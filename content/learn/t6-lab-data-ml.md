@@ -8,7 +8,7 @@ level: core
 status: researched-unchecked
 as_of: 2026-12-17
 answer_status: draft
-summary: Answer a fraud, recommender or capacity question the way a PM does, by finding where the truth comes from, setting the cut-off from what each mistake costs, sizing the people the system needs, and keeping personal data inside what users agreed to.
+summary: How to answer a fraud, recommender or capacity question as a PM. Find out where the truth comes from, set the cut-off from what each mistake costs, work out how many people the system needs, and use only the data users agreed to.
 prereqs: [t5-lab-models, b6-metrics]
 tags: [data, recommender, cold-start, fraud, rules-vs-models, precision, recall, threshold, queues, capacity, littles-law, privacy, dpdp, health-data]
 group: labs
@@ -19,30 +19,30 @@ related: [t3-lab-evals, t5-lab-models, b6-metrics, b13-tech, i01-payments-upi, r
 
 # Tech lab 6: Data, recommenders, fraud, queues and privacy
 
-After this page you can answer "one of our merchants has a fraud problem" or "design a recommender" with a threshold, a headcount and a privacy line instead of "we would train a model". Reading takes about 20 minutes. Every number in the examples is illustrative unless a footnote gives its source.
+If someone tells you a merchant has a fraud problem, or asks you to design a recommender, "we would train a model" is the answer most people reach for, and it leaves out everything the PM has to decide. The interviewer wants to hear where you'd set the cut-off, how many people you'd need and what you'd tell users about their data. This page goes through all three in about 20 minutes. The numbers in the examples are made up unless a footnote gives a source.
 
 ::: try
 **Test yourself first.** Set a 60-second timer and answer out loud: "One of our merchants is experiencing increased fraud. How would you address this issue?" This was reported at DoorDash, TikTok and Stripe on Aced, last in June 2026.[^1] Answer it as a PM at an Indian payment gateway whose merchant is a D2C electronics store. Write three lines: your first question, rules or a model, and the one number you would set before you switch anything on.
 
-The worked answer below comes back to this exact question. Trying first is step one of the [Prep Loop](#prep-loop).
+The worked answer below uses this exact question. Trying first is step one of the [Prep Loop](#prep-loop).
 :::
 
 ## What the interviewer is testing
 
-A fraud check, a recommender and a support queue are the same machine. Each one guesses about every item (this order, this dish, this ticket), acts on the guess, and pays for being wrong in both directions. Engineers can build the scorer. Only the PM can say what a wrong guess costs, how many wrong guesses the team can absorb, and what users were told about their data. "We would train a model" answers none of that.
+A fraud check, a recommender and a support queue look like different questions, but I think of them as the same machine. Each one guesses about every item (this order, this dish, this ticket), acts on the guess, and pays for being wrong in both directions. Engineers can build the part that scores. They need the PM to say what a wrong guess costs, how many wrong guesses the team can absorb, and what users were told about their data.
 
-What gets scored:
-- Whether you ask where the ground truth comes from and when it arrives. Card fraud is often confirmed weeks later, when a chargeback lands.
-- Whether you start with rules when you have no labels, and say what would make you move to a model.
-- Whether you set the cut-off from the cost of a miss against the cost of a false alarm, and report precision and recall at it, not accuracy.
-- Whether you size the human work the system creates: reviewers, wait time, how busy they are.
-- Whether you collect only the data the feature needs and can say what the user was told.
+They're listening for whether you:
+- ask where the truth comes from and when it arrives. Card fraud is often confirmed weeks later, when a chargeback comes in.
+- start with rules when you have no labels, and say what would make you move to a model.
+- set the cut-off from the cost of a miss against the cost of a false alarm, and report precision and recall at it (accuracy won't help here).
+- size the human work the system creates: reviewers, wait time, how busy they are.
+- collect only the data the feature needs and can say what the user was told.
 
 ## The approach
 
-**1. Size it, and find where the truth comes from.** Ask how big the problem is and how you know a case was bad. For fraud, the truth arrives late and only for cases someone checked. For a recommender, a click arrives in seconds, but what you care about (did they come back) arrives in weeks. If the truth is slow, pick a faster stand-in metric and check it against the slow one. Say: "Before I pick a fix: how many cases, and how long until we know which ones were bad?"
+**1. Size it, and find where the truth comes from.** Ask how big the problem is and how you know a case was bad. For fraud, the truth arrives late and only for cases someone checked. For a recommender, a click arrives in seconds, but what you care about (did they come back) takes weeks. If the truth is slow, pick a faster stand-in metric and check it against the slow one. You could ask: "Before I pick a fix: how many cases, and how long until we know which ones were bad?"
 
-**2. Rules first if you have no labels.** A label is a past case with a known answer. A rule is a line anyone can read: "hold orders over Rs 50,000 from accounts less than a day old". Rules ship in days, are easy to explain to the merchant or customer you inconvenience, and need no history. They are also brittle: fraudsters learn them and route around them.
+**2. Rules first if you have no labels.** A label is a past case with a known answer. A rule is a line anyone can read: "hold orders over Rs 50,000 from accounts less than a day old". You can ship rules in days, you can explain them to the merchant or customer you inconvenience, and you don't need any history. The catch is that they're brittle, because fraudsters learn them and route around them.
 
 | | Rules | Model |
 |---|---|---|
@@ -52,15 +52,17 @@ What gets scored:
 | Breaks when | Fraudsters learn the rule | Behaviour drifts; it needs retraining |
 | Best for | Launch, hard limits, legal rules | Scale, subtle patterns, ranking |
 
-The usual path is rules first, people review what the rules catch, and those review decisions become the labels a model learns from. Say: "Three rules and a review queue now. At a few hundred confirmed cases, I test a model against the rules on last month's data."
+I'd go with rules first and have people review what the rules catch, because those review decisions become the labels a model learns from. You could say: "Three rules and a review queue now. At a few hundred confirmed cases, I'd test a model against the rules on last month's data."
 
-**3. Set the cut-off from what each mistake costs.** There are two mistakes. A miss costs the fraud loss. A false alarm costs review time, and a blocked genuine customer who may not come back. If a miss costs Rs 2,000 and a review costs Rs 100, it pays to review anything more than 100 / (2,000 + 100), about 5 percent likely to be fraud. That is the cost-weighted threshold from [t5](#t5-lab-models). Then report **precision** (of what you flagged, the share that was really fraud) and **recall** (of all the fraud, the share you flagged) at that cut-off. Never quote accuracy on a rare event: if 1 order in 100 is fraud, a check that flags nothing is 99 percent accurate. The formulas are on the [precision and recall card](#r6-technical-and-ai-fundamentals~precision-recall-and-f1). Say: "A miss costs about twenty times a review, so I review anything above roughly 5 percent and accept that most reviews will be genuine."
+**3. Set the cut-off from what each mistake costs.** You can be wrong in two ways. A miss costs the fraud loss. A false alarm costs review time, and a blocked genuine customer who may not come back. If a miss costs Rs 2,000 and a review costs Rs 100, it pays to review anything more than 100 / (2,000 + 100), about 5 percent likely to be fraud. That's the cost-weighted threshold from [t5](#t5-lab-models).
 
-**4. Use three bands, not one switch.** Let most orders through. Send the middle band to a person, or add friction instead of a decision: a one-time password, a call from the merchant, a short cooling period. Block only what breaks a hard rule. Friction is cheaper than a reviewer and kinder than a block. Say: "Pass, check, block, and the middle band gets an OTP before it gets a human."
+Then report **precision** (of what you flagged, the share that was really fraud) and **recall** (of all the fraud, the share you flagged) at that cut-off. Never quote accuracy on a rare event: if 1 order in 100 is fraud, a check that flags nothing is 99 percent accurate. The formulas are on the [precision and recall card](#r6-technical-and-ai-fundamentals~precision-recall-and-f1). You could say: "A miss costs about twenty times a review, so I'd review anything above roughly 5 percent and accept that most reviews will be genuine."
 
-**5. Size the queue the system creates.** Every flag is someone's work. You need three numbers: how many items arrive a day, how many one person clears a day, and how busy you let them get. Two rules of thumb do most of the work.
+**4. Use three bands.** Let most orders through, and block only what breaks a hard rule. For the ones in the middle, send them to a person, or add a bit of friction so you don't have to decide: a one-time password, a call from the merchant, a short cooling period. Friction is cheaper than a reviewer and kinder than a block. You could say: "Pass, check, block, and the middle band gets an OTP before it gets a human."
 
-- **Little's law.** Items waiting = items arriving per day × days each item spends in the system. If 100 flags arrive a day and each takes 2 days to clear, about 200 sit in the queue.
+**5. Size the queue the system creates.** Every flag is someone's work. You need to know how many items arrive a day, how many one person clears a day, and how busy you'll let them get. After that, two rules of thumb are usually enough.
+
+- **Little's law.** Items waiting = items arriving per day × days each item spends in the system. If 100 flags arrive a day and each takes 2 days to clear, there are about 200 in the queue.
 - **Waits climb sharply near full.** In the simplest queue model, the wait before service is about utilisation / (1 − utilisation) times one task's length.
 
 ```diagram
@@ -73,53 +75,65 @@ stages:
   - 95 percent busy | 19x | The backlog never clears
 ```
 
-Real queues differ, but the shape holds, which is why teams plan for 70 to 80 percent busy, not 100. Say: "If every one of 110 flags a day goes to a person, at 40 reviews per person per day three reviewers would be over 90 percent busy. I would staff four, send part of the band to an OTP first, or raise the cut-off."
+Real queues differ, but the shape holds, which is why teams plan for people to be 70 to 80 percent busy and leave some slack below 100. You could say: "If every one of 110 flags a day goes to a person, at 40 reviews per person per day three reviewers would be over 90 percent busy. I'd staff four, send part of the band to an OTP first, or raise the cut-off."
 
-**6. For a recommender, use two stages and name two problems.** Pull a few hundred candidates cheaply (popular nearby, similar to what you liked, what people like you bought). Rank them with a model that predicts the action you want. Re-rank for rules: in stock, not shown five times already, some variety. Then name the two problems every interviewer asks about. **Cold start**: a new user has no history, so start from location and one onboarding question. **Feedback loops**: the system learns only from what it showed, so popular items get more popular; keep a small share of slots for new items. Judge it on the slow outcome (repeat orders, sessions completed, 4-week retention), not clicks. Say: "Candidates, ranking, rules. Cold start from city and one question. Judged on 4-week repeat rate, with irrelevant-suggestion complaints as the guardrail."
+**6. For a recommender, use two stages and name two problems.** First pull a few hundred candidates cheaply (popular nearby, similar to what you liked, what people like you bought). Then rank them with a model that predicts the action you want, and re-rank for rules: in stock, not shown five times already, some variety.
 
-A sketch for a food delivery home screen (illustrative, not how Swiggy or Zomato build theirs): candidates are the 300 restaurants that deliver to your pin code within 40 minutes; the ranker orders them by the chance you order in this session; the rules drop anything closed or out of stock, cap one cuisine at three slots and keep two slots for new restaurants. A first-time user in Indore gets the most-ordered places in their pin code at that hour, plus one question ("veg only?"). Success is the share of new users who order again within four weeks, not taps on the row.
+Interviewers will ask about two problems, so bring them up yourself. **Cold start** means a new user has no history, so start from location and one onboarding question. **Feedback loops** happen because the system learns only from what it showed, so popular items get more popular, and you should keep a small share of slots for new items. Clicks come in fast, but I'd judge it on the slow outcome (repeat orders, sessions completed, 4-week retention). You could say: "Candidates, ranking, rules. Cold start from city and one question. Judged on 4-week repeat rate, with irrelevant-suggestion complaints as the guardrail."
 
-**7. Collect less, say why, keep a trail.** India's Digital Personal Data Protection Act, 2023 and its Rules, notified on 14 November 2025, set the frame. The Act's principles include purpose limitation, data minimisation and storage limitation. The Rules give an eighteen-month phase-in, require a separate, plain consent notice that states the specific purpose, require the company to tell affected users without delay after a breach, and give people the right to access, correct and erase their data, with requests answered within ninety days. A child's data needs verifiable consent from a parent, except for essential services such as healthcare and education. Penalties go up to Rs 250 crore for failing to keep reasonable security safeguards.[^2] For a PM this is product work: one purpose per consent line, only the fields the feature needs, a deletion flow that works, a log of who opened which record. Check the current dates before you quote one; the phase-in is still running. Say: "Reviewers see the order, the device and the pin code, not the customer's full history. Every record they open is logged."
+Here's a sketch for a food delivery home screen (made up, so don't quote it as how Swiggy or Zomato build theirs). The candidates are the 300 restaurants that deliver to your pin code within 40 minutes, and the ranker orders them by the chance you order in this session. The rules drop anything closed or out of stock, cap one cuisine at three slots and keep two slots for new restaurants. A first-time user in Indore gets the most-ordered places in their pin code at that hour, plus one question ("veg only?"). Success is the share of new users who order again within four weeks, whatever the taps on the row say.
 
-**When not to build any of this.** If the problem is small, one rule and a weekly check beat a system. Twenty bad orders a month need an audit, not a model or a review team. Size first, then design.
+**7. Collect less, say why, keep a trail.** You should know the basics of India's Digital Personal Data Protection Act, 2023 and its Rules, notified on 14 November 2025. The Act's principles include purpose limitation, data minimisation and storage limitation. The Rules:
+- give an eighteen-month phase-in.
+- require a separate, plain consent notice that states the specific purpose.
+- require the company to tell affected users without delay after a breach.
+- give people the right to access, correct and erase their data, with requests answered within ninety days.
+
+A child's data needs verifiable consent from a parent, except for essential services such as healthcare and education. Penalties go up to Rs 250 crore for failing to keep reasonable security safeguards.[^2]
+
+For you as the PM, this turns into product work: one purpose per consent line, only the fields the feature needs, a deletion flow that works, and a log of who opened which record. The phase-in is still running, so look up the dates before you quote one. You could say: "Reviewers see the order, the device and the pin code, and nothing else about the customer's history. Every record they open is logged."
+
+**When not to build any of this.** If the problem is small, one rule and a weekly check will do better than a system. Twenty bad orders a month need an audit, and building a model or a review team for them would be a waste. So size it before you design anything.
 
 ## Worked answer
 
-The question from the top of the page, as a PM at an Indian payment gateway. The numbers are illustrative.
+This is the question from the top of the page, answered as a PM at an Indian payment gateway. I made up the numbers.
 
-**Clarify.** "Which merchant, what changed, and how do we know it is fraud? Is it stolen cards, accounts taken over, or customers disputing real orders? Who pays when we miss one?" Assume the answers: a D2C electronics store with about 40,000 card orders a month at Rs 2,000 each. Disputed orders rose from about 3 in 1,000 to 12 in 1,000 over two months. Most are stolen cards on new accounts. The merchant loses the order value plus a dispute fee, and disputes arrive three to six weeks after the order.
+**Clarify.** "Which merchant, what changed, and how do we know it's fraud? Is it stolen cards, accounts taken over, or customers disputing real orders? Who pays when we miss one?"
 
-::: why
-Three questions, each one changing the design: the type of fraud, the size, and how late the truth arrives.
-:::
-
-**Size it.** "12 in 1,000 of 40,000 is about 480 bad orders a month, close to Rs 10 lakh. Worth a focused fix. Not worth a six-month model project before we know the pattern."
-
-**Find the pattern.** "Before any rule, I would cut the last two months of disputed orders by account age, order value, delivery pin code and device. If most sit on accounts under a day old buying phones over Rs 15,000, that is the first rule."
+Assume it's a D2C electronics store with about 40,000 card orders a month at Rs 2,000 each. Disputed orders rose from about 3 in 1,000 to 12 in 1,000 over two months. Most are stolen cards on new accounts. The merchant loses the order value plus a dispute fee, and disputes arrive three to six weeks after the order.
 
 ::: why
-Hypothesis first, then one cut to test it. The interviewer is watching whether you ask for data with a reason.
+Each of these questions changes the design, because it tells you the type of fraud, the size, and how late the truth arrives.
 :::
 
-**Rules and bands.** "Three rules: new account plus high value, many cards tried on one device within an hour, and a delivery address shared by accounts with past disputes. The middle band gets an OTP and a callback from the merchant. Only the shared-address rule with a past confirmed dispute blocks outright."
+**Size it.** "12 in 1,000 of 40,000 is about 480 bad orders a month, close to Rs 10 lakh. That's worth a focused fix, but I wouldn't start a six-month model project before we know the pattern."
 
-**The cut-off.** "A missed fraud order costs about Rs 2,000 plus the fee. A review costs about Rs 100. So reviewing anything over roughly 5 percent likely to be fraud pays. Rules do not give a probability, and disputes take up to six weeks, so I judge each rule early on its OTP and call outcomes, and again on orders at least six weeks old. I drop any rule where fewer than 5 in 100 flags turn out to be fraud."
+**Find the pattern.** "Before any rule, I'd cut the last two months of disputed orders by account age, order value, delivery pin code and device. If most come from accounts under a day old buying phones over Rs 15,000, that's the first rule."
+
+::: why
+The candidate says what they expect to find, then makes one cut to test it. The interviewer is watching whether you ask for data with a reason.
+:::
+
+**Rules and bands.** "I'd start with three rules: new account plus high value, many cards tried on one device within an hour, and a delivery address shared by accounts with past disputes. The middle band gets an OTP and a callback from the merchant. Only the shared-address rule with a past confirmed dispute blocks outright."
+
+**The cut-off.** "A missed fraud order costs about Rs 2,000 plus the fee. A review costs about Rs 100. So reviewing anything over roughly 5 percent likely to be fraud pays. Rules don't give a probability, and disputes take up to six weeks, so I'd judge each rule early on its OTP and call outcomes, and again on orders at least six weeks old. I'd drop any rule where fewer than 5 in 100 flags turn out to be fraud."
 
 **The interviewer pushes.** "Your rules flag 2,400 orders a month and only 240 are fraud. Ninety percent of the people you stopped were genuine. Isn't that terrible?"
 
-"Precision is 10 percent and recall is 50 percent: we catch half the fraud, and nine in ten checks are genuine buyers. It still pays: 240 caught orders save about Rs 5 lakh, and even if all 2,400 checks went to a person they would cost about Rs 2.4 lakh; most clear on OTP, so the real cost is lower. The cost I worry about is the genuine buyer who drops at the OTP. So my guardrail is the share of genuine flagged orders that still complete. If that falls below 80 percent, the rule costs more in lost sales than it saves."
+"Precision is 10 percent and recall is 50 percent: we catch half the fraud, and nine in ten checks are genuine buyers. It still pays. 240 caught orders save about Rs 5 lakh, and even if all 2,400 checks went to a person they'd cost about Rs 2.4 lakh. Most clear on OTP, so the real cost is lower. What worries me is the genuine buyer who drops at the OTP. So my guardrail is the share of genuine flagged orders that still complete. If that falls below 80 percent, the rule costs more in lost sales than it saves."
 
 ::: why
-Read precision and recall as a trade, not a grade. Then name who pays for the false alarms and turn it into a guardrail with a number.
+Low precision sounded like a failing grade, and the answer explains what it buys in recall. Then it names who pays for the false alarms, and turns that into a guardrail with a number.
 :::
 
 **Size the queue.** "2,400 flags a month is about 110 a working day. Most clear on OTP. Say a third need the merchant's call, about 35 a day. At 10 minutes a call and 7 working hours, one person clears about 40 a day, so one person would be close to 90 percent busy. Two people keep the wait under a day."
 
-**When to move to a model.** "After three months, review gives us several hundred confirmed fraud orders and thousands of confirmed genuine ones. Then I test a model against the rules on last month's orders, and switch only if it catches at least a quarter more fraud at the same number of checks. The shared-address block stays a rule."
+**When to move to a model.** "After three months, review gives us several hundred confirmed fraud orders and thousands of confirmed genuine ones. Then I'd test a model against the rules on last month's orders, and switch only if it catches at least a quarter more fraud at the same number of checks. The shared-address block stays a rule."
 
-**Privacy.** "The person calling sees the order, the device and the pin code, not the customer's other purchases. Every record opened is logged, and dispute data is kept for the dispute window, not forever."
+**Privacy.** "The person calling sees the order, the device and the pin code. They don't see the customer's other purchases. Every record opened is logged, and we delete dispute data once the dispute window is over."
 
-**Close.** "Three rules, an OTP band and two people on calls. Success is disputed orders down from 12 to about 6 in 1,000 within two months, lower once a model is in, with at least 80 percent of genuine flagged buyers completing. If completion drops below that for two weeks, I pull the weakest rule."
+**Close.** "Three rules, an OTP band and two people on calls. Success is disputed orders down from 12 to about 6 in 1,000 within two months, lower once a model is in, with at least 80 percent of genuine flagged buyers completing. If completion drops below that for two weeks, I'd pull the weakest rule."
 
 ## Weak vs strong
 
@@ -127,31 +141,31 @@ Read precision and recall as a trade, not a grade. Then name who pays for the fa
 |---|---|---|
 | First move | "We would train an ML model on past orders." | "What kind of fraud, how many orders, and when do disputes arrive?" |
 | Metric | "98 percent accuracy." | "Precision and recall at a cut-off set from a Rs 2,000 miss and a Rs 100 review." |
-| Action | Block everything flagged. | Pass, check with an OTP or a call, block only the hard rule. |
+| Action | Block everything flagged. | Lets most pass, checks some with an OTP or a call, and blocks only on the hard rule. |
 | People | Not mentioned. | "35 calls a day, 40 per person, so two people." |
-| Recommender | "Use collaborative filtering." | "Candidates, ranking, rules; cold start from city; judged on repeat rate." |
-| Data | "We use all the data we have." | "Only the fields the check needs, purpose in the consent notice, every view logged." |
+| Recommender | "Use collaborative filtering." | "Candidates, ranking, rules. Cold start from city, and I'd judge it on repeat rate." |
+| Data | "We use all the data we have." | "Only the fields the check needs, the purpose in the consent notice, and every view logged." |
 
 ## Mistakes to avoid
 
 ::: trap
-**Quoting accuracy on a rare event.** When 1 in 100 cases is bad, 99 percent accuracy is what doing nothing scores. **Fix:** give the base rate, then precision and recall at a stated cut-off.
+**Quoting accuracy on a rare event.** When 1 in 100 cases is bad, you'd score 99 percent by doing nothing. **Fix:** give the base rate, then precision and recall at a stated cut-off.
 :::
 
 ::: trap
-**A model with no labels.** There is nothing to train on yet, and the first version must be explainable to the people it stops. **Fix:** rules plus review first; say how many confirmed cases you need before you test a model.
+**A model with no labels.** You have nothing to train on yet, and the first version has to be explainable to the people it stops. **Fix:** start with rules plus review, and say how many confirmed cases you need before you test a model.
 :::
 
 ::: trap
-**Forgetting the truth arrives late.** If disputes land weeks later, last week looks clean because nobody knows yet. **Fix:** say when labels arrive, and judge the system on cases old enough to have them.
+**Forgetting the truth arrives late.** If disputes come in weeks later, last week looks clean because nobody knows yet. **Fix:** say when labels arrive, and judge the system on cases old enough to have them.
 :::
 
 ::: trap
-**A cut-off nobody can staff.** A flag rate that needs five reviewers when you have two means genuine customers wait for days. **Fix:** work out arrivals, clears per person and how busy they will be before you commit to a cut-off.
+**A cut-off nobody can staff.** If your flag rate needs five reviewers and you have two, genuine customers wait for days. **Fix:** work out arrivals, clears per person and how busy they will be before you commit to a cut-off.
 :::
 
 ::: trap
-**Judging a recommender on clicks.** Clicks reward bait and keep showing the same popular items. **Fix:** a slower outcome metric plus a guardrail.
+**Judging a recommender on clicks.** Clicks reward bait and keep showing the same popular items. **Fix:** use a slower outcome metric plus a guardrail.
 :::
 
 ::: trap
@@ -161,24 +175,24 @@ Read precision and recall as a trade, not a grade. Then name who pays for the fa
 ## When the question changes
 
 - **Payments and lending.** Decisions happen in milliseconds and the loss is the full amount, so rules and scores run before the money moves, and friction does much of the work. See the [payments brief](#i01-payments-upi).
-- **Marketplaces and delivery.** The queue is riders or kitchens, not reviewers. Same sum: orders per hour, deliveries per rider per hour, and how busy you let the fleet get. Peaks such as rain or Friday dinner set the staffing, not the average.
-- **Content and social.** Recommenders and abuse detection share data. A feed tuned only for watch time can raise reports and blocks; make those guardrails.
-- **Healthcare and insurance.** A wrong hold can delay someone's care or a small clinic's cash, so false alarms cost more than in retail. Take Asha, a PM at a health-tech startup that sells diabetes coaching through insurers: if clinics claim sessions that never happened, her reviewers should see session dates and counts, not diagnoses or glucose readings, and a person, not a score, should decide any denial.
-- **Tier 2 and 3 India.** Data is thinner and phones are often shared, so one device can carry a family's behaviour. Lean on location and popularity, and do not treat a shared phone or a cash-heavy pattern as suspicious on its own.
-- **Small B2B products.** Volumes are low enough that rules and a weekly report beat any model. Say so.
+- **Marketplaces and delivery.** Here the queue is made of riders or kitchens. It's the same sum: orders per hour, deliveries per rider per hour, and how busy you let the fleet get. Staff for the peaks, such as rain or Friday dinner, because the average will mislead you.
+- **Content and social.** Recommenders and abuse detection share data. A feed tuned only for watch time can raise reports and blocks, so make those your guardrails.
+- **Healthcare and insurance.** A wrong hold can delay someone's care or a small clinic's cash, so false alarms cost more than in retail. Take Asha, a PM at a health-tech startup that sells diabetes coaching through insurers. If clinics claimed sessions that never happened, her reviewers would need session dates and counts, and shouldn't see diagnoses or glucose readings. A person should decide any denial, whatever the score says.
+- **Tier 2 and 3 India.** Data is thinner and phones are often shared, so one device can carry a whole family's behaviour. I'd lean on location and popularity, and I wouldn't treat a shared phone or a cash-heavy pattern as suspicious on its own.
+- **Small B2B products.** Volumes are low enough that rules and a weekly report beat any model, and it's fine to say so.
 
 ## Practise
 
-**Time box.** Six to eight minutes live: one on size and truth, one on rules or model, two on the cut-off and bands, one on the queue, one on privacy and the close. That split is this guide's suggestion.
+**Time box.** Take six to eight minutes live. I'd spend one on size and truth, one on rules or model, two on the cut-off and bands, one on the queue, and one on privacy and the close.
 
-**Score yourself.** Run one prompt on a timer and score each row from 1 to 5. Any row at 2 is tomorrow's drill.
+**Score yourself.** Run one prompt on a timer and score each row from 1 to 5. If a row is at 2, practise that tomorrow.
 
 | Criterion | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Truth and size | "We have lots of data." | "About 480 bad orders a month; disputes arrive in three to six weeks, so I judge on older orders." |
-| Approach | "Train a model." | "Rules and review now, a model once we hold a few hundred confirmed cases." |
-| Cut-off and metric | "High accuracy." | "Review above about 5 percent; precision and recall at that point; base rate stated." |
-| People and privacy | Neither mentioned. | "Two people at 35 calls a day; reviewers see three fields; every view logged." |
+| Truth and size | "We have lots of data." | "About 480 bad orders a month. Disputes arrive in three to six weeks, so I'd judge on older orders." |
+| Approach | "Train a model." | "Rules and review now, and a model once we have a few hundred confirmed cases." |
+| Cut-off and metric | "High accuracy." | "Review above about 5 percent. Here's precision and recall at that point, and here's the base rate." |
+| People and privacy | Neither mentioned. | "Two people at 35 calls a day. Reviewers see three fields, and every view is logged." |
 
 **Prompts, easy to hard.**
 1. **Explain precision, recall and confidence to a head of product.** Trains saying the trade in plain words. (ISB BTC Handbook 2024, p.60)
@@ -202,26 +216,25 @@ A: 100 / (2,000 + 100), about 5 percent.
 Q: Your rules flag 2,400 orders, 240 are fraud, and there were 480 fraud orders in all. Precision and recall?
 A: Precision 240 / 2,400 = 10 percent. Recall 240 / 480 = 50 percent.
 Q: Why start with rules rather than a model?
-A: No labels yet, rules ship fast and can be explained, and reviewing what they flag creates the labels a model needs.
+A: You have no labels yet, rules ship fast and can be explained, and reviewing what they flag creates the labels a model needs.
 Q: State Little's law and use it once.
 A: Items waiting = arrivals per day × days in the system. 100 a day that each take 2 days means about 200 waiting.
 Q: Why plan reviewers at 80 percent busy, not 100?
-A: Waits climb sharply near full: about 4 times one task's length at 80 percent, 19 times at 95, in the simple model.
+A: Waits climb sharply as people get close to full. In the simple model it's about 4 times one task's length at 80 percent, and 19 times at 95.
 Q: Name the stages of a recommender and the two problems you will be asked about.
-A: Candidates, ranking, re-ranking with rules. Cold start and feedback loops.
+A: The stages are candidates, ranking, and re-ranking with rules. The problems are cold start and feedback loops.
 Q: Your fraud check's precision doubled this week. Why might you not believe it yet?
-A: Recent cases have not had time to be disputed or reviewed, so the truth is not in.
+A: Recent cases haven't had time to be disputed or reviewed, so you don't know yet which ones were bad.
 :::
 
 ## Go deeper
 
-- [PIB backgrounder on the DPDP Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655): the plain-language summary behind step 7. Read it before any fintech or health interview.
+- [PIB backgrounder on the DPDP Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655): the plain-language summary behind step 7. I'd read it before any fintech or health interview.
 - [Precision recall and F1](#r6-technical-and-ai-fundamentals~precision-recall-and-f1) and lab [t3](#t3-lab-evals): how to evaluate any classifier, including a fraud check.
 - Lab [t5](#t5-lab-models): the cost-weighted threshold and when to build your own model.
-- [Message queues](#r6-technical-and-ai-fundamentals~message-queues): how systems hold work they cannot do yet, for the engineering side of step 5.
-- [How would you improve YouTube's recommendation algorithm?](https://www.aced.io/questions/5452): a reported question, asked at Google and Meta, to run step 6 against.
-- IIMB Sigma PM Casebook 2025-26, p.66-67: the banking fraud case, after step 4.
-
+- [Message queues](#r6-technical-and-ai-fundamentals~message-queues): how systems hold work they can't do yet, for the engineering side of step 5.
+- [How would you improve YouTube's recommendation algorithm?](https://www.aced.io/questions/5452): a reported question, asked at Google and Meta. Try step 6 on it.
+- IIMB Sigma PM Casebook 2025-26, p.66-67: the banking fraud case. Read it after step 4.
 
 ::: sources
 Built on:

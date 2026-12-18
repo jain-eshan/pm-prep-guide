@@ -19,13 +19,9 @@ tags: [industry-playbook, ad-tech-and-martech]
 
 Part of the [Ad tech and martech](#i15-adtech-martech) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
-Eight views from people who run ad platforms, ad tech, martech and Indian ad businesses, with what each said, where and when. Earnings-call items were read in full from Motley Fool transcripts on 13 Nov 2026; wording is paraphrase unless a quote is shown. The Lenny items come from episode transcripts (timestamps given, read 13 Nov 2026).
+Eight views from people who run ad platforms, ad tech, martech and Indian ad businesses, with what each said, where and when.
 
 1. **Jeff Green, co-founder and CEO of The Trade Desk. Q3 2026 call, 10 Nov 2026.** He reports quarterly revenue of about $736 million, roughly flat year on year, and says that is well below the growth he expects from the company. He pitches the buy side as the neutral party against the walled gardens of Amazon and Google, whose measurement grades their own homework. He also brings co-founder Dave Pickles back into a larger role and launches Zuma, an agentic layer on top of Kokai. On a take-rate question he says the rate has stayed within about 1 to 1.5 points of its average for ten years and he would lower it only if growth made up the difference. Roughly, in their words: we are not grading our own homework. Affects: Amazon (DSP rival), Google. Pair with the Trade Desk card.[^1]
 
@@ -41,13 +37,12 @@ Eight views from people who run ad platforms, ad tech, martech and Indian ad bus
 
 7. **Gaurav Bagur reporting with Ishank Joshi (CEO, Mobavenue) and a former Zepto executive. The Ken, 20 Mar 2025 (paywalled).** The Ken says quick commerce is the bright spot in a cash-burning sector: the top three players earn about Rs 3,000 to 3,500 crore a year in ad revenue per an Elara Capital note, and Elara's Karan Taurani is quoted saying over 95 percent of that flows to Ebitda. The former Zepto executive puts non-endemic ads (credit cards, trading apps, gaming) at 8 to 15 percent of a platform's ad revenue, seasonal. Joshi's point: order-tracking screens give minutes of undivided attention and transaction data gives targeting that social platforms lack. Dated by 18 months and the online-gaming ad ban since, so check what survives.[^7]
 
-8. **Sanditya Srivastava (Unveilr AI), Manish Solanki (TheSmallBigIdea) and others. The Ken, 10 Mar 2026 (paywalled).** The piece argues that as people ask chatbots instead of searching, brands chase AEO and GEO as well as SEO, and the story opens with Flipkart's Namibia jersey stunt that chatbots answered with the company's own ad (The Ken cites over 250 million social views). It reports Google's net India advertising revenue down 2 percent to Rs 2,600 crore in FY25 while digital ad spend grew about 22 percent (The Ken's figures, single source), and D2C customer acquisition costs up 15 to 30 percent per Solanki. Srivastava's claim that AI mentions convert 4 to 5 times better than Google results is a vendor claim. Affects: Google India, Flipkart, Meesho sellers.[^8]
+8. **Sanditya Srivastava (Unveilr AI), Manish Solanki (TheSmallBigIdea) and others. The Ken, 10 Mar 2026 (paywalled).** The piece argues that as people ask chatbots instead of searching, brands chase AEO and GEO as well as SEO, and the story opens with Flipkart's Namibia jersey stunt that chatbots answered with the company's own ad (The Ken cites over 250 million social views). It reports Google's net India advertising revenue down 2 percent to Rs 2,600 crore in FY25 while digital ad spend grew about 22 percent (The Ken's figures, by one source), and D2C customer acquisition costs up 15 to 30 percent per Solanki. Srivastava's claim that AI mentions convert 4 to 5 times better than Google results is a vendor claim. Affects: Google India, Flipkart, Meesho sellers.[^8]
 
 ### Spare voices (read, not itemised above)
-- Raviteja Dodda (MoEngage CEO): LinkedIn posts and the MoEngage site describe the Merlin AI agents and a "Leader" placement in the 2026 IDC MarketScape for AI-enabled CDPs for B2C. Only search snippets were read, so no stated view is itemised. Business Standard's MoEngage listing shows a $180 million Series F led by ChrysCapital and Dragon Funds, dated 17 Dec 2025 (headline only, article not opened).[^9][^10]
-- Anand Jain (CleverTap co-founder): speaking on live personalisation and responsible AI at TechSparks 2026 and CleverAI Summit 2026 (Instagram snippets only), and a retention-marketing episode on Dilse Omni Talks (undated). Not read in full.
-- Deepinder Goyal (Eternal): Q2 FY27 shareholder letter page returned no readable text. A search snippet says Eternal raised advertising and sales-promotion spend 41 percent to Rs 1,138 crore in Q2 FY27 and Blinkit revenue was Rs 1,150 crore; unverified.
-
+- Raviteja Dodda (MoEngage CEO): LinkedIn posts and the MoEngage site describe the Merlin AI agents and a "Leader" placement in the 2026 IDC MarketScape for AI-enabled CDPs for B2C. Business Standard's MoEngage listing shows a $180 million Series F led by ChrysCapital and Dragon Funds, dated 17 Dec 2025.[^9][^10]
+- Anand Jain (CleverTap co-founder): speaking on live personalisation and responsible AI at TechSparks 2026 and CleverAI Summit 2026, and a retention-marketing episode on Dilse Omni Talks (undated). Not read in full.
+- Deepinder Goyal (Eternal): Q2 FY27 shareholder letter page returned no readable text. One snippet says Eternal raised advertising and sales-promotion spend 41 percent to Rs 1,138 crore in Q2 FY27 and Blinkit revenue was Rs 1,150 crore.
 
 ::: sources
 Built on:

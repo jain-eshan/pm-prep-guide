@@ -25,18 +25,18 @@ answer_status: none
 
 # Find out why Revolut's stock trading product lost gross profit
 
-In 30 minutes you practise breaking a profit drop into the cost lines and users behind it, then fixing it without stalling growth. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+"Profit is down" can mean fewer customers, higher costs, or both, and you don't know which yet. You'll practise breaking the drop into the cost lines and users behind it, then fixing it without stalling growth. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You're the PM for our stock trading product. With gross profit dropping significantly over the last month, what would you do?"
 
-**Setting.** Reported at Revolut as a PM interview question.[^1] Give yourself 30 minutes, the length of a typical campus case. You need no trading background beyond the [Wealth, insurance and crypto brief](#i18-wealth-insurance-crypto).
+**Setting.** Reported at Revolut as a PM interview question.[^1] Take 30 minutes, the length of a typical campus case. The only trading background you need is in the [Wealth, insurance and crypto brief](#i18-wealth-insurance-crypto).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other. Give money only as an index where last month's trading revenue is 100.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up. Give money only as an index where last month's trading revenue is 100.
 
 | If they ask about | Tell them |
 |---|---|
@@ -65,19 +65,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Late in the case: "Growth and the CEO say the campaign stays exactly as it is. You cannot touch it." A strong candidate keeps the diagnosis, moves to the levers they still own (order economics, a controlled comparison of reward terms on part of new sign-ups) and shows Growth the cohort's profit and loss.
+- Late in the case: "Growth and the CEO say the campaign stays exactly as it is. You cannot touch it." A strong candidate keeps the diagnosis and moves to the levers they still own (order economics, a controlled comparison of reward terms on part of new sign-ups). They also show Growth the cohort's profit and loss.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you break gross profit into revenue and cost lines and keep cutting until one cut explains the whole gap. Then whether your fix protects the growth the company still wants.
+Gross profit is revenue minus several costs, and the interviewer wants to see you break it up and keep splitting until one split explains the whole gap. Then they check whether your fix protects the growth the company still wants.
 
 ### 2. The shape of a good answer
 
@@ -86,34 +86,34 @@ Whether you break gross profit into revenue and cost lines and keep cutting unti
 | Clarify | What goes into gross profit here, and over which two periods? | About a tenth |
 | Is it real | Did measurement change, and is anything outside the product moving? | About a tenth |
 | Draw the tree | Which line moved: revenue, the per-order cost or the promo cost? | About a sixth |
-| Rank causes | Which causes fit volume up and margin down, and what would kill each? | About a sixth |
-| Confirm and size | Which cut explains the whole gap, and what does one trade earn and cost? | About a sixth |
+| Rank causes | Which causes fit volume up and margin down, and what would rule each out? | About a sixth |
+| Confirm and size | Which split explains the whole gap, and what does one trade earn and cost? | About a sixth |
 | Fix and test | Which lever covers most of the loss soonest, and how do I prove it worked? | About a fifth |
-| Close | Which line of the profit bridge does my fix move, and how soon? | About a twentieth |
+| Close | Which line of the profit sum does my fix move, and how soon? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Where to look first | Revenue, because "profit down" sounds like fewer customers, or the cost lines | Asking which side moved before guessing; the split points the search |
-| How to cut the users | Country, platform and asset, or when people joined | A cut that matches a recent change; flat cuts are evidence too, say so |
-| What to fix | Switch off whatever drove the change, raise prices for everyone, or change the economics of the trades that lose money | A lever that removes the loss without touching users who did nothing different |
-| How to judge the users behind the loss | Write them off, or ask whether some of them become valuable | Checking retention and larger orders before calling the spend a waste |
+| Where to look first | Revenue, because "profit down" sounds like fewer customers, or the cost lines | You asked which side moved before guessing, because that tells you where to search |
+| How to split the users | Country, platform and asset, or when people joined | Your split matches a recent change, and when a split came back flat you said what that ruled out |
+| What to fix | Switch off whatever drove the change, raise prices for everyone, or change the economics of the trades that lose money | It removes the loss without touching users who did nothing different |
+| How to judge the users behind the loss | Write them off, or ask whether some of them become valuable | You checked retention and larger orders before calling the spend a waste |
 
 ### 4. Numbers worth reaching for
 
 - The bridge: last month's gross profit, plus the revenue change, minus each cost line's change, equals this month's.
-- Each group's profit, once you find the cut: its revenue minus its broker cost minus its promo cost. Compare it with the total change.
+- Each group's profit, once you find the right split: its revenue minus its broker cost minus its promo cost. Compare it with the total change.
 - Per trade: revenue per trade against cost per order, for each group.
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to check early whether volume and profit moved the same way, and when they part, they treat it as a question of mix rather than demand. They look for a cut that matches a recent change, then check that the users outside it explain none of the gap. Their fixes tend to sit on more than one lever, one quick and one built, and they keep growth running while changing its economics. They refuse to penalise users who did nothing different.
+Strong answers tend to check early whether volume and profit moved the same way, and when they part, they treat it as a question of mix, because demand hasn't fallen. They look for a split that matches a recent change, then check that the users outside it explain none of the gap. Their fixes work on more than one lever, one quick and one built, and they keep growth running while changing its economics. Users who did nothing different don't pay for it.
 
 ### 6. Traps
 
-- Reading "profit down" as "revenue down": ask which side moved before naming a cause.
-- Three flat cuts and no new idea: flat cuts mean the cause is not there, so switch to a cut that matches something that changed recently.
+- Reading "profit down" as "revenue down": ask which side moved before settling on a cause.
+- Three flat splits and no new idea: flat results mean the cause isn't there, so switch to a split that matches something that changed recently.
 - Ignoring a cost line once you hear it: every line that moved needs a cause, so come back to it when you rank causes.
 - Switching off the cause outright: size what the company loses and look for a lever that keeps the growth.
 - A minimum order or new fee for all users: if only some users changed, a blanket fix punishes the rest.
@@ -122,22 +122,22 @@ Strong answers tend to check early whether volume and profit moved the same way,
 
 - Did I define gross profit and the comparison window before any cause?
 - Did I bridge the change line by line in round numbers?
-- Did every hypothesis come with a result that would kill it?
-- Did one cut explain the whole gap, and did I check the rest were flat?
+- Did every hypothesis come with a result that would rule it out?
+- Did one split explain the whole gap, and did I check the rest were flat?
 - Did I work out what one trade earns against what it costs, for the users behind the loss?
 - Did I name the profit number my fix should move and the growth number it must not hurt?
 :::
 
 ## Score yourself
 
-This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Guesses quiet markets, then asks for "all the data" | A profit tree, ranked causes with a kill check each, and a cut that changes direction |
+| Investigation | Guesses quiet markets, then asks for "all the data" | A profit tree, ranked causes with a way to rule out each, and a split that changes direction |
 | Metric judgment | "Watch gross profit" | One profit number for the users behind the loss, guarded by a growth number and by the users who did not change |
 | Execution | "Stop the campaign and monitor" | Tests the fix against a control group, can see profit per order, and states the number that undoes it |
-| Communication | Reads out every cut in the order they came | States the cause, the size and the fix first, then the evidence |
+| Communication | Reads out every split in the order they came | States the cause, the size and the fix first, then the evidence |
 | Curiosity | Accepts every cost line as given | Asks what each order costs to run, and whether the users behind the loss could become valuable |
 
 ::: sources

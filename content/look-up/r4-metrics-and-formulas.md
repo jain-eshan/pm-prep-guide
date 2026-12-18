@@ -40,8 +40,8 @@ This shelf holds 44 cards in two groups: metric frameworks with the core formula
 
 | Source | Stages | Note |
 |---|---|---|
-| IIMB-CB, FMS, IIMA | Acquisition, Activation, Retention, Referral, Revenue | Referral before Revenue.[^14][^15] |
-| D&C | Acquisition, Activation, Retention, Monetization (AARM) | No Referral stage; invites count as retention.[^16] |
+| IIMB ConceptBook, FMS, IIMA | Acquisition, Activation, Retention, Referral, Revenue | Referral before Revenue.[^14][^15] |
+| Decode and Conquer | Acquisition, Activation, Retention, Monetization (AARM) | No Referral stage; invites count as retention.[^16] |
 | XLRI | Awareness, Acquisition, Activation, Engagement, Retention, Monetisation, Referral | A metric list under each.[^17] |
 | Lean Analytics, Product Compass | Acquisition, Activation, Retention, Revenue, Referral | Revenue before Referral.[^8] |
 
@@ -58,12 +58,12 @@ This shelf holds 44 cards in two groups: metric frameworks with the core formula
 Activation looks healthy. Chronic-care users should refill monthly, so dig into retention first; refill reminders are the lever.
 
 **What each source adds.**
-- **D&C** defines acquisition as a lazy registration and activation as turning it into a full one. Retention is any repeat behaviour that helps the user or the business, picked from three loops (data, compulsion, viral). Lin calls a framework a mental checklist, not a script.[^18][^12]
+- **Decode and Conquer** defines acquisition as a lazy registration and activation as turning it into a full one. Retention is any repeat behaviour that helps the user or the business, picked from three loops (data, compulsion, viral). Lin calls a framework a mental checklist, not a script.[^18][^12]
 - **IIMA** renames stages to fit the feature (awareness, engagement, conversion for a creator tool) and ties emphasis to the life cycle.[^19][^20]
-- **IIMB-CB and FMS** give a metric menu per stage, such as the share of new users doing the key action in day one or week one for activation.[^14][^15]
+- **IIMB ConceptBook and FMS** give a metric menu per stage, such as the share of new users doing the key action in day one or week one for activation.[^14][^15]
 - **Naomi Gleit** frames growth accounting: actives equal last period's actives plus new plus resurrected minus stale (churned) users.[^21]
 
-**Where sources disagree.** Stage count, order, and where a metric sits: IIMB-CB files new users under retention, FMS files sign-ups under acquisition and DAU under retention. Say which stage you assign and why.[^22][^23]
+**Where sources disagree.** Stage count, order, and where a metric sits: The IIMB ConceptBook files new users under retention, FMS files sign-ups under acquisition and DAU under retention. Say which stage you assign and why.[^22][^23]
 
 **In the interview.** The interviewer checks that you choose stages instead of reciting them. It sits in the middle of a metrics answer for two to three minutes. Expect "which stage matters most". Answer by product stage: a new product lives in the first three letters, a mature one in retention and revenue.[^20]
 
@@ -107,14 +107,14 @@ Activation looks healthy. Chronic-care users should refill monthly, so dig into 
 
 **What each source adds.**
 - **IIMA** reads it as a diagnosis: retention falling while happiness stays high means people like the app but do not need it often. Its B2B example counts retention in teams, so name your unit.[^28]
-- **IIMB-S** shows task success overruling engagement: after a search box went into a Q&A section, engagement per Q&A fell while conversion rose, so the fix was engagement per Q&A viewed.[^29]
-- **IIMB-CB** pairs HEART (consumer) with Google's SUPER for business products: serviceability and system health, user sentiment, productivity, engagement, revenue.[^30]
+- **IIMB casebook** shows task success overruling engagement: after a search box went into a Q&A section, engagement per Q&A fell while conversion rose, so the fix was engagement per Q&A viewed.[^29]
+- **IIMB ConceptBook** pairs HEART (consumer) with Google's SUPER for business products: serviceability and system health, user sentiment, productivity, engagement, revenue.[^30]
 - **The paper** contrasts HEART with older PULSE metrics (page views, uptime, seven-day actives): rising page views can mean confusion. Filter bots from log metrics.[^25]
 - **Aakash Gupta** prefers HEART for mature products and AARRR for new ones.[^4]
 
-**Where sources disagree.** Which letter a metric belongs to. IIMB-S files customer lifetime value under Retention, D&C under monetisation; IIMA files DAU/MAU under Retention on p.41 and Engagement on p.178; XLRI fills Adoption and Retention with app-level counts for a feature. Fix one home per metric.[^31][^32][^33][^34][^35]
+**Where sources disagree.** Which letter a metric belongs to. The IIMB casebook files customer lifetime value under Retention, Decode and Conquer under monetisation; IIMA files DAU/MAU under Retention on p.41 and Engagement on p.178; XLRI fills Adoption and Retention with app-level counts for a feature. Fix one home per metric.[^31][^32][^33][^34][^35]
 
-**In the interview.** Use it for "how would you know the redesign worked", two to three minutes. The IIMB-S answers list flat metrics under adoption, engagement, retention and satisfaction; the goal-signal-metric chain goes a step beyond. Expect "what does HEART miss". Answer: system health, so add one technical line such as latency or delivery failures.[^36][^37]
+**In the interview.** Use it for "how would you know the redesign worked", two to three minutes. The IIMB casebook answers list flat metrics under adoption, engagement, retention and satisfaction; the goal-signal-metric chain goes a step beyond. Expect "what does HEART miss". Answer: system health, so add one technical line such as latency or delivery failures.[^36][^37]
 
 **Traps.**
 - Happiness measured only by NPS. **Fix:** add a rating and a repeat behaviour.
@@ -143,7 +143,7 @@ Activation looks healthy. Chronic-care users should refill monthly, so dig into 
 1. **Goal.** State your understanding of the product, the goal you infer and your assumptions, then confirm. Put the goal in the user's words.[^5]
 2. **Action.** List the relevant user actions from a journey for one use case, without excess detail. A stranger watching the screen should see each one happen.[^5][^39]
 3. **Metric.** Brainstorm five to ten, cut to one to three, say what you dropped. Give each a numerator, denominator and window, and say whether it is direct or a proxy. Name the population; if the metric misses it, rewrite the metric.[^39][^41]
-4. **Evaluate.** Name the limits of your metrics and the trade-offs. The SWPM course adds a rule fixed before you look: "If [metric] is below [x] by [date], we [action]", with an owner.[^42][^43]
+4. **Evaluate.** Name the limits of your metrics and the trade-offs. The ISB product management course course adds a rule fixed before you look: "If [metric] is below [x] by [date], we [action]", with an owner.[^42][^43]
 
 | Step | Example: first booking by a Tier 3 patient (invented) |
 |---|---|
@@ -155,11 +155,11 @@ Activation looks healthy. Chronic-care users should refill monthly, so dig into 
 **What each source adds.**
 - **IIMA** teaches a sibling routine: clarify goal, map the journey, list metrics per stage, shortlist three to four KPIs with one or two north stars, close with counter-metrics. Its transcripts restate the product and ask the interviewer to correct them.[^13][^44]
 - **IIMA** also treats instrumentation as part of the answer, and offers a relative metric: share of users who act with the feature minus share who do the equivalent without it.[^45][^46]
-- **IIMB-S** ends a design answer with a KPI step that is GAME in miniature: one north star, a few metrics per feature, and the metrics that may fall.[^47]
-- **D&C** gives a tie-break when two metrics disagree: ask for the current objective and follow it.[^48]
-- **SWPM** adds a tracking spec: event, fires when, properties, which metric it feeds.[^43]
+- **IIMB casebook** ends a design answer with a KPI step that is GAME in miniature: one north star, a few metrics per feature, and the metrics that may fall.[^47]
+- **Decode and Conquer** gives a tie-break when two metrics disagree: ask for the current objective and follow it.[^48]
+- **ISB product management course** adds a tracking spec: event, fires when, properties, which metric it feeds.[^43]
 
-**Where sources disagree.** "Evaluate" means limits (BTC-HB), trade-offs and guardrails (IGotAnOffer, Aakash) or a decision rule (class). They fit together; say all three.
+**Where sources disagree.** "Evaluate" means limits (ISB's handbook), trade-offs and guardrails (IGotAnOffer, Aakash) or a decision rule (class). They fit together; say all three.
 
 **In the interview.** The interviewer checks a clear goal, a trackable action, a precise metric and honest limits, in about five minutes of a 20 to 25 minute round. Expect "what else besides the north star" and "what is your blind spot". Answer with the counter metric and the segment your metric ignores. A monetisation answer may be followed by "guardrail and kill metrics"; the handbook leaves kill undefined, so read it as the threshold at which you stop the feature.[^49][^39]
 
@@ -178,7 +178,7 @@ Activation looks healthy. Chronic-care users should refill monthly, so dig into 
 - IIMA ProdMan PrepBook 2025-26, p.277: relative and leakage metrics for a feature, book page
 - ISB BTC Handbook 2024, p.92: launch metrics for a reactions feature (pilot, A/B, DAU/MAU as the one overall metric), handbook page
 - [next.igotanoffer.com](https://next.igotanoffer.com/blogs/product-manager/product-metric-interview-questions): GAME for define questions plus the change-question method (Max Serrano, 12 Nov 2019), article
-- [news.aakashg.com](https://news.aakashg.com/p/product-metrics-interview): grading rubric and five question types (paywalled, preview only), article
+- [news.aakashg.com](https://news.aakashg.com/p/product-metrics-interview): grading rubric and five question types (paywalled), article
 
 ## North Star
 
@@ -194,7 +194,7 @@ Activation looks healthy. Chronic-care users should refill monthly, so dig into 
 5. Break it into breadth, depth, frequency and hang three to five inputs under it ([Input and output metrics](#r4-metrics-and-formulas~input-and-output-metrics)).[^43]
 6. Justify it in one sentence tied to the goal, then add a counter metric.[^56][^57]
 
-**Formula or scale.** Picks differ by book and none is the answer; defend your choice, not the list. The IIMB-S appendix itself says its list may differ from what companies use.[^58]
+**Formula or scale.** Picks differ by book and none is the answer; defend your choice, not the list. The IIMB casebook appendix itself says its list may differ from what companies use.[^58]
 
 | Company | Picks in the books |
 |---|---|
@@ -210,18 +210,17 @@ Activation looks healthy. Chronic-care users should refill monthly, so dig into 
 **What each source adds.**
 - **IIMC** says a product has one north star plus complementary metrics, and the pick changes as the product matures.[^55]
 - **XLRI** gives reasons bad picks fail: DAU ignores depth, monthly revenue can be promotion-driven, installs ignore retention.[^51]
-- **SWPM** gives a case where time is the wrong game: a ledger app that auto-reconciles UPI payments cuts session time and raises retention, so count tasks done.[^43]
+- **ISB product management course** gives a case where time is the wrong game: a ledger app that auto-reconciles UPI payments cuts session time and raises retention, so count tasks done.[^43]
 - **Itamar Gilad** separates the north star (value delivered) from the top business metric (value captured).[^60]
 - **Tim Holley** kept gross merchandise sales in front at Etsy; every project had to say how it drove sales.[^61]
 - **Archie Abrams** warns that optimising conversion at one step is a local optimisation that can hurt the step before.[^62]
 
 **Where sources disagree.** One or several: IIMB Sigma casebook p.9[^47] says one per product, p.70 names two (one per feature); call the second a feature north star. Revenue or flywheel: Aakash notes no consensus between revenue picks (Amplitude, Notion, Figma) and flywheel drivers (Airbnb nights, Lyft rides). Erez rejects averages and ratios, though many published picks are ratios. "Moves directly": class notes carry both "movable this month" and "nobody moves it directly"; use the second, which is also Cutler's rule.[^47][^63][^64][^65][^43]
 
-
 **Traps.**
 - DAU, installs, registered users or monthly revenue as the pick. **Fix:** count the value action.[^51]
 - Time as the pick for a productivity product. **Fix:** count tasks done.
-- A pick that rests on surveys, such as satisfaction (one IIMB-S answer measures it with surveys, feedback and repeat purchase). **Fix:** lead with the behavioural part.[^66]
+- A pick that rests on surveys, such as satisfaction (one the IIMB casebook answer measures it with surveys, feedback and repeat purchase). **Fix:** lead with the behavioural part.[^66]
 
 ::: say
 "My north star is consults completed per monthly active patient. Opening the app is not value. Revenue sits on the board deck as the business metric."
@@ -231,14 +230,14 @@ Activation looks healthy. Chronic-care users should refill monthly, so dig into 
 - IIMA ProdMan PrepBook 2025-26, p.45-46: the book's definition and examples, book pages
 - IIMC PM Casebook 2023-24, p.17: criteria and example table, casebook page
 - XLRI Prometheus PM Casebook 2025, p.75-77: three tiers, why common metrics fail, bad versus actual table, casebook pages
-- IIMB Sigma PM Casebook 2025-26, p.117: the IIMB-S north star list with its own caveat, casebook page
+- IIMB Sigma PM Casebook 2025-26, p.117: the IIMB casebook north star list with its own caveat, casebook page
 - [amplitude.com](https://amplitude.com/blog/good-bad-north-star-metric): criteria, bad and good lists, selection steps (Julia Sholtz, 15 Aug 2024), article
 - [news.aakashg.com](https://news.aakashg.com/p/do-you-really-need-a-north-star-metric): the one-metric-that-matters pairing and the revenue versus flywheel debate, article
 - [Lenny's Podcast, Tim Holley, 00:09:29](https://www.youtube.com/watch?v=n4hRs2FsRug&t=569s): living with one north star, podcast
 
 ## Input and output metrics
 
-**What it is.** An **output** metric is the result you care about and cannot move directly: orders, revenue, retention. An **input** metric is a lever a team can move this quarter that mechanically feeds the output. Outputs are lagging (easy to measure, hard to move), inputs are leading (they predict and are more actionable).[^53] Amazon calls inputs "controllable input metrics" and Amplitude calls them input drivers; it is one idea with three names.[^67][^52] The SWPM course put it as: inputs go in the stand-up, outputs in the board deck.[^43]
+**What it is.** An **output** metric is the result you care about and cannot move directly: orders, revenue, retention. An **input** metric is a lever a team can move this quarter that mechanically feeds the output. Outputs are lagging (easy to measure, hard to move), inputs are leading (they predict and are more actionable).[^53] Amazon calls inputs "controllable input metrics" and Amplitude calls them input drivers; it is one idea with three names.[^67][^52] The ISB product management course course put it as: inputs go in the stand-up, outputs in the board deck.[^43]
 
 **Use it when** you break down a goal, or the interviewer asks "what would you track beside the north star". **Skip it when** the numbers are already fixed and you only diagnose a drop ([Metric trees and RCA](#r4-metrics-and-formulas~metric-trees-and-rca)).
 
@@ -303,16 +302,16 @@ Inputs, owned by:
 | Primary | Counter or guardrail |
 |---|---|
 | Ad clicks | Session time, complaints, block rate (IIMA PrepBook p.48[^81]) |
-| DAU | Uninstalls per 1,000 users (SWPM S6) |
-| Orders | Contribution margin per order (SWPM S6) |
-| Time in app | Share of sessions ending in a completed task (SWPM S6) |
+| DAU | Uninstalls per 1,000 users (ISB's product management course S6) |
+| Orders | Contribution margin per order (ISB's product management course S6) |
+| Time in app | Share of sessions ending in a completed task (ISB's product management course S6) |
 | Revenue per user | Cart abandonment (XLRI casebook p.83[^82]) |
 | Notifications sent | Opt-out rate, delivery failures, queue backlog, latency (IIMB Sigma casebook p.73[^37]) |
 
 **What each source adds.**
 - **XLRI** gives three reasons (prevent trade-off pitfalls, sustain business health, keep the user central) and three traits: complementary, proactive, cross-functional. In a teardown it calls them "do not disturb" metrics.[^79][^83]
 - **IIMA** lists trust guardrails by sector: complaint rate, fraud or promo abuse, cold-chain breaches (quick commerce), safety incidents per million rides (ride-hailing).[^84][^85]
-- **BTC-HB** shows that interviewers ask: "why this feature, counter metrics" in a case defence and "success, guardrail and kill metrics" in a game round. If stuck, say so and name the failure mode; a candidate got credit for that.[^86][^49][^87]
+- **ISB handbook** shows that interviewers ask: "why this feature, counter metrics" in a case defence and "success, guardrail and kill metrics" in a game round. If stuck, say so and name the failure mode; a candidate got credit for that.[^86][^49][^87]
 - **Ronny Kohavi** describes the Bing ads trade-off: more ads make more money short term, so his team mapped how ad load raises churn and time to find a result and built one evaluation metric from it.[^88][^89]
 - **Archie Abrams** warns about pull-forward: a short-term lift often adds no value a year later, so keep long-term holdouts.[^90]
 - **Nick Turley** measures sycophancy in every release after a regression, a guardrail for model behaviour.[^91]
@@ -362,7 +361,7 @@ Drop-off           | users at step n minus users at step n+1    | users | down
 Time to convert    | median time from first step to last step   | min   | down
 Trial conversion   | paying customers / trial users             | %     | up
 ```
-Trial conversion and bounce rate (visitors who see one page and leave) are printed in IIMB-CB.[^99]
+Trial conversion and bounce rate (visitors who see one page and leave) are printed in the IIMB ConceptBook.[^99]
 
 **Mini example (illustrative).** A diagnostics app, one day.
 
@@ -379,13 +378,13 @@ Overall conversion is 410 / 10,000 = 4.1%. The top step loses the most people (4
 
 **What each source adds.**
 - **XLRI** gives a shopping-funnel checklist for finding drops: channel, search, listing, cart, address, offers, payment mode, confirmation, delivery by pin code.[^101]
-- **IIMB-S** attaches metrics to five journey stages (sign-up, browse, order, delivery, post-delivery).[^70]
+- **IIMB casebook** attaches metrics to five journey stages (sign-up, browse, order, delivery, post-delivery).[^70]
 - **IIMA** shows a marketing funnel with a tactic per stage (awareness, interest, decision, adoption) and warns of the "leaky bucket": all effort at sign-ups with no plan to activate.[^102][^103]
 - **Archie Abrams** says to think in absolute people: an easier sign-up lowers the rate while CAC usually falls by more. And making your step convert better can make the previous step worse.[^62][^104]
 - **Hila Qu** says learn both funnels: in product-led growth product usage leads, in sales-led pipeline stages lead.[^105]
-- **SWPM** tells the PM to own the tracking spec; dashboards disagree because of unowned definitions, bots and silently broken events.[^43]
+- **ISB product management course** tells the PM to own the tracking spec; dashboards disagree because of unowned definitions, bots and silently broken events.[^43]
 
-**Where sources disagree.** Benchmarks. The IIMB-S datasheet shows e-commerce conversion 2.5% and cart abandonment 70% (undated, India); Baymard averages 70.22% across 50 studies but does not say how abandonment was counted. Treat both as sanity checks, not norms.[^106][^100]
+**Where sources disagree.** Benchmarks. The IIMB casebook datasheet shows e-commerce conversion 2.5% and cart abandonment 70% (undated, India); Baymard averages 70.22% across 50 studies but does not say how abandonment was counted. Treat both as sanity checks, not norms.[^106][^100]
 
 **In the interview.** Use the funnel in diagnosis and in feature metrics, in two minutes. Expect "conversion fell, what do you do". Answer: check measurement, then segment, then find the step ([Metric trees and RCA](#r4-metrics-and-formulas~metric-trees-and-rca)). A fix at one step needs a [counter metric](#r4-metrics-and-formulas~guardrail-and-counter-metrics), and the first step after sign-up is [Activation](#r4-metrics-and-formulas~activation).
 
@@ -431,11 +430,11 @@ Onboarding drop-off    | users who start KYC and do not finish / starters  | %  
 
 | Source | What counts as activation |
 |---|---|
-| D&C | Turning a lazy registration into a full one (photo, finished profile)[^16] |
+| Decode and Conquer | Turning a lazy registration into a full one (photo, finished profile)[^16] |
 | IIMC | Sign-up[^111] |
 | IIMA | Onboarding completion or a key feature used in session one[^3] |
 | FMS, XLRI | A key action or milestone in the first day or week[^23][^112] |
-| IIMB-S | Key activities by onboarded users; on a feature, engagement with its content[^57][^6] |
+| IIMB casebook | Key activities by onboarded users; on a feature, engagement with its content[^57][^6] |
 | Lenny and Timen survey | Milestone reached, over users who finished sign-up[^109] |
 
 Use the stronger rule: the event that predicts retention. Sign-up is onboarding.
@@ -445,9 +444,9 @@ Use the stronger rule: the event that predicts retention. Sign-up is onboarding.
 **What each source adds.**
 - **Lauryn Isford**: Airtable chose a high bar (real work built and weekly collaboration) because it correlated with retention. A strict event reached by 5 to 15% can beat a loose one at 40%. Airtable's onboarding work lifted activation about 20% (her claim).[^113][^114][^115]
 - **Lenny and Yuriy Timen** (25 Oct 2022, 500+ self-reported responses): average 34%, median 25%; SaaS average 36%. Marketplaces run lowest because the milestone is a first transaction. Pitfalls: too early, too late, not predictive, not actionable, too complicated.[^109]
-- **D&C**: moving the photo request into sign-up raised profile completeness but sign-up completion fell 13.21 percent.[^116]
+- **Decode and Conquer**: moving the photo request into sign-up raised profile completeness but sign-up completion fell 13.21 percent.[^116]
 - **Aakash Gupta** splits onboarding into Setup, Aha and Habit; "X in Y days" rules fit complex B2B products poorly.[^117]
-- **SWPM**: a P2P transfer above Rs 100 within 72 hours gave 42% retention in a wallet example from class, which put acquisition quality with marketing and retention after activation with product.[^96]
+- **ISB product management course**: a P2P transfer above Rs 100 within 72 hours gave 42% retention in a wallet example from class, which put acquisition quality with marketing and retention after activation with product.[^96]
 
 **Where sources disagree.** Definition (table above), plus the bar. Isford wants a strict event; Naomi Gleit says any point on the curve works if the team rallies on it. Lenny's denominator is users who finished sign-up, not sign-ups.[^77]
 
@@ -455,7 +454,7 @@ Use the stronger rule: the event that predicts retention. Sign-up is onboarding.
 
 **Traps.**
 - The definition drifts until the number looks good. **Fix:** freeze it before you look.
-- Activated users would have stayed anyway. **Fix:** test causation, not only correlation.
+- Activated users would have stayed anyway. **Fix:** test causation as well as correlation.
 - Incentive-acquired users leave when the incentive ends. **Fix:** segment by feature usage and add touchpoints at first open.[^118]
 
 ::: say
@@ -510,11 +509,11 @@ Blended D30 is (150 + 180) / 4,000 = 8.25%. The product did not worsen. The mix 
 
 **What each source adds.**
 - **IIMA** says to pick a window the product can produce (a grocery app asks whether the user returns within two weeks) and to compare year on year before reading a drop as real: a 15% fall is set against a usual 3 to 5% seasonal swing.[^126][^127]
-- **D&C** looks at returns within 1, 7 and 30 days.[^128]
+- **Decode and Conquer** looks at returns within 1, 7 and 30 days.[^128]
 - **Sarah Tavel**: read cohorts of weekly users completing the core action, and look inside each cohort at activity level. Good retention means the core action makes the product better over time.[^129][^130]
 - **Jackson Shuttleworth**: Duolingo's most effective lever on daily users is current user retention, users who are neither new nor resurrected returning the next day. As a ratio: returning existing users over existing users at the start of the period.[^75]
 
-**Where sources disagree.** IIMB-CB prints retention as period-2 users over period-1 users, which new joiners inflate, and prints churn as the flipped fraction, which gives a number above 1. Do not copy it; use the same cohort and 1 minus retention. XLRI turns 20% churn into a 5 year lifetime, true only if churn is yearly.  Chen's older essay treats a plateau as the sign of love while his 2025 piece stresses half-life decay.[^99][^131][^132]
+**Where sources disagree.** the IIMB ConceptBook prints retention as period-2 users over period-1 users, which new joiners inflate, and prints churn as the flipped fraction, which gives a number above 1. Do not copy it; use the same cohort and 1 minus retention. XLRI turns 20% churn into a 5 year lifetime, true only if churn is yearly.  Chen's older essay treats a plateau as the sign of love while his 2025 piece stresses half-life decay.[^99][^131][^132]
 
 **In the interview.** Define churn first, because interviewers press on what leaving means. Give window, event and cohort in 30 seconds. Expect "retention is flat, what do you do". Answer with the [retention hierarchy of needs](#r4-metrics-and-formulas~retention-hierarchy-of-needs).[^133]
 
@@ -564,7 +563,7 @@ Stickiness bands from a vendor blog (Eppo, 9 May 2024; general guidance): under 
 **Mini example (illustrative).** A regional-language news app has 2,00,000 DAU and 8,00,000 MAU. Stickiness is 25%, so the typical monthly user visits about 7.5 days a month. A push alert lifts DAU to 2,40,000 but uninstalls per 1,000 users rise from 8 to 15. Stickiness went up while health went down.
 
 **What each source adds.**
-- **IIMB-CB** lists engagement KPIs as MAU, average session duration and actions per session.[^135]
+- **IIMB ConceptBook** lists engagement KPIs as MAU, average session duration and actions per session.[^135]
 - **XLRI** adds session duration, scroll depth and engagement rate.[^112]
 - **IIMA** shows a qualified DAU (users who finish a lesson, Duolingo) as a metric that carries value, and an OTT set: watch time, completion rate, binge rate, plus buffering and startup time because technical quality gates engagement.[^59][^136]
 - **a16z** suggests a power-user curve (histogram of days active in 7 or 30) as a finer read than DAU/MAU.[^137]
@@ -684,7 +683,7 @@ Per order (quick commerce, invented): basket Rs 600 with 22% platform margin is 
 **What each source adds.**
 - **XLRI** measures customer profitability as LTV minus CAC, an absolute amount.[^146]
 - **IIMA** warns of unit economics myopia (deep discounts), negative unit economics (LTV below CAC) and low-density scaling; it speaks in basis points on MDR or NIM for fintech.[^158][^159]
-- **BTC-HB** sets break-even pay for a delivery agent: fixed monthly costs over deliveries plus variable cost per delivery.[^160]
+- **ISB handbook** sets break-even pay for a delivery agent: fixed monthly costs over deliveries plus variable cost per delivery.[^160]
 - **Gibson Biddle**: a saved customer is worth lifetime value times a word-of-mouth multiple.[^161]
 - **Dan Hockenmaier**: early marketplaces often lose money per order, so understand the components.[^162]
 - **Kunal Shah**: ARPU follows per-capita income; copying Western monetisation across hundreds of millions of Indian users can fail.[^163]
@@ -718,7 +717,7 @@ Per order (quick commerce, invented): basket Rs 600 with 22% platform margin is 
 **Use it when** you must organise a long metric list into something an interviewer can follow. **Skip it when** the question is a pure formula or a one-number estimate.
 
 **How, step by step.**
-1. Tier 1: one [North Star](#r4-metrics-and-formulas~north-star) for the product. IIMB-S design answers name one for the overall objective.[^47]
+1. Tier 1: one [North Star](#r4-metrics-and-formulas~north-star) for the product. The IIMB casebook design answers name one for the overall objective.[^47]
 2. Tier 2: success metrics for the goal on the table. Shortlist three to four and commit to one or two, with a reason.[^13]
 3. Tier 3: [guardrail and counter metrics](#r4-metrics-and-formulas~guardrail-and-counter-metrics) for what could fall.
 4. Add stage metrics from [AARRR](#r4-metrics-and-formulas~aarrr), then one to three metrics for the feature itself.
@@ -784,12 +783,12 @@ One metric that matters by company stage (class notes): problem fit, confirming 
 **Mini example (illustrative).** A clinic-booking app, one metric per stage: awareness, clicks on the ad; acquisition, cost per install; activation, first booking within 7 days; engagement, bookings per active patient per quarter; retention, rebooking within 90 days; monetisation, take rate per booking; referral, invites per active patient.
 
 **What each source adds.**
-- **IIMB-CB** maps a journey to metrics: bounce rate under activation, new users and DAU under retention, CAC and ROI under revenue.[^22]
+- **IIMB ConceptBook** maps a journey to metrics: bounce rate under activation, new users and DAU under retention, CAC and ROI under revenue.[^22]
 - **IIMA** gives a shorter menu per AARRR stage and ties emphasis to the life cycle.[^3][^20]
 - **FMS** gives key metrics per stage and uses stage-to-stage ratios to find the bottleneck.[^15]
 - **Aakash Gupta** splits onboarding into sign-up, setup, aha and habit, with metrics for each.[^117]
 
-**Where sources disagree.** Stage placement. IIMB-CB files new users under retention; FMS files sign-ups under acquisition. IIMC counts sign-up as activation. State your placement.[^22][^23][^111]
+**Where sources disagree.** Stage placement. The IIMB ConceptBook files new users under retention; FMS files sign-ups under acquisition. IIMC counts sign-up as activation. State your placement.[^22][^23][^111]
 
 **In the interview.** Use it for the "list metrics" step, one minute for the menu and three minutes to prioritise. Expect "which two matter most". Answer from the goal. The stages are those of [AARRR](#r4-metrics-and-formulas~aarrr); the sorting is [Metric tiers](#r4-metrics-and-formulas~metric-tiers).
 
@@ -899,7 +898,7 @@ Then run the class's four tests: comparative (against something), understandable
 
 **What each source adds.**
 - **XLRI** gives reasons: DAU ignores depth, monthly revenue can be promotion-driven, installs ignore retention, registered users ignore activity.[^51]
-- **SWPM** warns that every metric is a proxy and proxies drift: a support chat that auto-closes after four idle minutes to hit "tickets closed" shows a target being gamed.[^43]
+- **ISB product management course** warns that every metric is a proxy and proxies drift: a support chat that auto-closes after four idle minutes to hit "tickets closed" shows a target being gamed.[^43]
 - **a16z** flags downloads as vanity; engagement and cohort retention matter more.[^144]
 - **Cutler** allows nuance: a north star may not be immediately actionable but can be a long-term leading indicator, and exploratory metrics are fine if labelled.[^173]
 
@@ -937,7 +936,7 @@ Then run the class's four tests: comparative (against something), understandable
 **What each source adds.**
 - **Amplitude** says a north star is fed by three to five input drivers, and "If you can move your North Star directly, it's probably not a good North Star" (John Cutler).[^52]
 - **Mixpanel** says build one pilot tree, then let each department build its own and standardise definitions.[^174]
-- **SWPM**: inputs go in the stand-up, outputs in the board deck.[^43]
+- **ISB product management course**: inputs go in the stand-up, outputs in the board deck.[^43]
 
 **In the interview.** "How would you choose an input metric" is answered by this story in 30 seconds. Link it to [OKRs](#r2-prioritisation-and-delivery-frameworks~okrs) when a team sets key results. See [Input and output metrics](#r4-metrics-and-formulas~input-and-output-metrics) for the tree.
 
@@ -1012,7 +1011,7 @@ Proxy = users in a defined group who take a minimum action within a set period /
 | Churn prevention | Failed payments recovered; cancel reasons |
 
 **What each source adds.**
-- **Aakash Gupta** suggests charts: a cohort table, a retention curve (look for early cliffs and flattening) and a layer cake of stacked cohorts. His company examples are stated by him and unverified.[^119]
+- **Aakash Gupta** suggests charts: a cohort table, a retention curve (look for early cliffs and flattening) and a layer cake of stacked cohorts. His company examples are his own.[^119]
 - **Sarah Tavel** adds that good retention means the core action makes the product better with use, so leaving costs more.[^130]
 
 **In the interview.** Walk the layers upward; fix the lowest broken one first. See also [Retention and cohorts](#r4-metrics-and-formulas~retention-and-cohorts), [Hierarchy of engagement](#r3-strategy-growth-and-pricing-frameworks~hierarchy-of-engagement) and [Activation](#r4-metrics-and-formulas~activation).
@@ -1147,13 +1146,13 @@ Utilisation and acceptance are named but not defined in IIMA, so those two lines
 **What each source adds.**
 - **IIMA** lists ride-hailing metrics in buckets (growth, tech and ops, trust, unit economics) with safety incidents per million rides.[^85] For food it names prep time at p95 and warns about "prep-time blindness": great dispatch, slow kitchens.[^195][^196] For travel it adds search-to-book conversion and supplier retention.[^197][^198]
 - **IIMA on platform economics** explains why the numbers behave: network effects are local, multi-homing caps mark-ups, and leakage is fought by making on-platform safer (payments, escrow, disputes).[^192][^199][^200]
-- **IIMB-S** diagnoses a supply fall by first checking whether requests fell, then acceptance, idle time, pick-up distance and income.[^71]
+- **IIMB casebook** diagnoses a supply fall by first checking whether requests fell, then acceptance, idle time, pick-up distance and income.[^71]
 - **a16z** (21 Feb 2020) adds market depth (supply a user sees at once; too much causes choice overload), concentration, and retention by geography, compared at the same city age.[^137]
 - **Dan Hockenmaier** keeps four health metrics: GMV, unit economics, liquidity and share of wallet. He would take 10% more wallet over 10% more customers, because depth signals retention.[^201][^202][^203]
 - **Sarah Tavel** says one million dollars of GMV in one city is stronger than the same spread thin, and that healthy supplier churn is ranking pushing out weak sellers.[^204][^205]
 - **Ramesh Johari** frames the data job as three problems: find matches, make matches, learn from matches.[^206]
 
-**Where sources disagree.** "Liquidity" is slippery. Lenny calls the word ambiguous and prefers fill rate; a16z has no single liquidity metric and uses match rate, depth and time to match. This guide's "demand liquidity" is a time-bounded match rate. "Fill rate" also differs: IIMA means orders delivered as ordered, Lenny means sessions with intent that convert. Say which you mean. Hockenmaier warns teams over-rotate on supply when demand wins; Tavel's tipping logic watches supply saturation first.[^207][^208]
+**Where sources disagree.** "Liquidity" is slippery. Lenny calls the word ambiguous and prefers fill rate; a16z has no single liquidity metric and uses match rate, depth and time to match. My "demand liquidity" is a time-bounded match rate. "Fill rate" also differs: IIMA means orders delivered as ordered, Lenny means sessions with intent that convert. Say which you mean. Hockenmaier warns teams over-rotate on supply when demand wins; Tavel's tipping logic watches supply saturation first.[^207][^208]
 
 **In the interview.** The grader checks that you treat both sides and read by zone. Spend two to three minutes. Expect: "GMV is up 30%, is the marketplace healthy?" Short answer: split by zone, check liquidity, repeat and supplier earnings, and strip subsidised or cancelled orders from GMV.
 
@@ -1172,7 +1171,7 @@ Utilisation and acceptance are named but not defined in IIMA, so those two lines
 - IIMA ProdMan PrepBook 2025-26, p.94-97: platform economics in four pages (casebook pages)
 - IIMB Sigma PM Casebook 2025-26, p.55; IIMB Sigma PM Casebook 2025-26, p.99: supply-side RCA and supply sizing (casebook pages)
 - [a16z.com](https://a16z.com/13-metrics-for-marketplace-companies): the canonical list with cautions (article)
-- [lennysnewsletter.com](https://lennysnewsletter.com/p/the-most-important-marketplace-metrics): fill rate and bookings, 29 Mar 2022 (article, paywalled after the bookings section, preview only)
+- [lennysnewsletter.com](https://lennysnewsletter.com/p/the-most-important-marketplace-metrics): fill rate and bookings, 29 Mar 2022 (article, paywalled after the bookings section)
 - [Lenny's Podcast, Dan Hockenmaier, 00:28:36](https://www.youtube.com/watch?v=AlTQ6O2qooI&t=1716s): marketplace metrics walk-through (podcast)
 
 ## SaaS metrics
@@ -1208,7 +1207,7 @@ IIMA ProdMan PrepBook 2025-26, p.162; XLRI Prometheus PM Casebook 2025, p.80-81;
 | IIMA | dev tools | above 130% | book claim[^210] |
 | Lenny and Winters, 9 Jun 2020 | bottom-up, SMB land-and-expand, enterprise | 100 good, 120 great; 90 and 110; 110 and 130 | twelve-month NRR[^125] |
 | Bessemer, data to 1H21 | $1M to $10M ARR, then $10M to $100M+ | about 140%, then about 120% | gross retention 85 to 90%[^157] |
-| SWPM course | any | about 120% makes a business viable |[^164] |
+| ISB product management course course | any | about 120% makes a business viable |[^164] |
 
 The gap is segment, not disagreement. Always name the segment before you quote a number.
 
@@ -1218,7 +1217,7 @@ The gap is segment, not disagreement. Always name the segment before you quote a
 - **IIMA** says the most efficient growth comes from the existing base, so anchor on upsell and cross-sell. It lists pitfalls: a vitamin instead of a painkiller, no GTM fit, missing enterprise table stakes (SOC 2, SSO, audit logs, role-based access), weak onboarding.[^156][^209] For dev tools add weekly active teams, activation (first successful build) and time to value.[^210]
 - **IIMA on pricing** names the risk of each model: per-user penalises adding colleagues, usage-based makes bills unpredictable, tiers can use a decoy.[^211]
 - **XLRI** adds net revenue churn and expansion revenue as the two levers, and says a conversion push needs guardrails: churn after the first cycle, onboarding NPS, operating cost. Its example thresholds are churn above 5% and uptime below 99.9%.[^146][^80]
-- **IIMB-CB** gives MRR, ARPU, trial conversion and churn as the basic KPIs, and Google's SUPER (system health, sentiment, productivity, engagement, revenue) for business products.[^135][^30]
+- **IIMB ConceptBook** gives MRR, ARPU, trial conversion and churn as the basic KPIs, and Google's SUPER (system health, sentiment, productivity, engagement, revenue) for business products.[^135][^30]
 - **David Skok** says monthly net revenue churn above 2% is serious, about a fifth of revenue a year (1 - 0.98^12 is 21.5%). Negative churn happens when expansion from kept customers beats losses.[^152]
 - **a16z** warns that net churn blends upsell into losses and so hides the real loss. Report gross and net together.[^144]
 - **Elena Verna** (2023 claim): self-serve revenue caps near $10k per account, while product-led sales turns usage into deals of about $15k to $100k and above. **Hila Qu**: product-qualified leads replace marketing-qualified ones.[^212][^213]
@@ -1229,7 +1228,7 @@ The gap is segment, not disagreement. Always name the segment before you quote a
 **Traps.**
 - **NRR as the whole story.** A few big expansions can hide heavy logo churn. Show GRR and logo churn beside it.
 - **ARR with pilots in it.** One-off and pilot revenue is not recurring. Ask what counts.
-- **Annual contracts.** They delay sight of churn by a year. Read renewals and usage, not only billing.
+- **Annual contracts.** They delay sight of churn by a year. Read renewals and usage as well as billing.
 - **Payback copied from class.** The class used "LTV minus cost to serve". Use CAC over monthly gross margin per customer in interviews.[^164]
 
 ::: say
@@ -1276,7 +1275,7 @@ Razorpay defines success rate as above and notes retries count as separate attem
 **What each source adds.**
 - **IIMA** adds merchant-side measures: time to integrate, settlement time (T+2 to T+1 is the named upgrade), dispute handling. It names the pitfalls: long KYC, compliance as an afterthought, shallow rule-only fraud detection instead of layers (models, velocity checks, manual review), negative unit economics.[^148][^219][^159] Authorization rate is the bank-approval step; success rate is the user-level result.
 - **XLRI** names a north star for a payments app: successful transactions per user per month, with success rate, CSAT and feature use under it.[^220] When failure rises, check each payment mode and any mode that was removed.[^101]
-- **BTC-HB** shows failure rates as RCA answers: a game's revenue fall traced to app-store payment failures, and a login failure traced to OTPs not reaching other networks.[^49][^221] Razorpay candidates were told the company is very particular about metrics.[^222]
+- **ISB handbook** shows failure rates as RCA answers: a game's revenue fall traced to app-store payment failures, and a login failure traced to OTPs not reaching other networks.[^49][^221] Razorpay candidates were told the company is very particular about metrics.[^222]
 - **FMS** reports fintech asks (list KPIs for a new app, define engagement) and a blockchain set: throughput, gas fees, latency, wallet activation.[^133][^223]
 - **Kunal Shah** argues low-ARPU, low-trust markets favour concentrated trust. **Dan Hockenmaier** calls credit against defaults a tension to manage, not a funnel.[^224][^225]
 - **Scale, dated.** NPCI lists September 2026 at about 24,068 million UPI transactions worth about Rs 29,37,397 crore, 756 banks live. Average ticket is about Rs 1,220 (my division).[^226]
@@ -1360,7 +1359,7 @@ Success rate        | successful / initiated x 100                             |
 Technical success   | successful / (initiated minus business declines) x 100   | %
 TD trend            | about 8 to 10% in 2016, about 0.7 to 0.8% in 2024 to 2025 | %
 ```
-The second line is my restatement of the split. NPCI's own BD and TD statistics page returned an error when the research brief was written, so the official formula is unconfirmed. The trend figure is from NPCI's CEO on 19 Nov 2024, relayed by Inc42.[^236]
+The second line is my restatement of the split. The trend figure is from NPCI's CEO on 19 Nov 2024, relayed by Inc42.[^236]
 
 **Mini example (numbers invented).** A merchant checkout logs 1,00,000 UPI attempts: 95,300 succeed, 4,000 are BD (wrong PIN 2,000, limit exceeded 1,000, user cancelled 1,000), 700 are TD. Success rate 95.3%. Technical success = 95,300 / 96,000 = 99.3%. The merchant can lift the first number through checkout design and can do little about the 700 beyond routing and retry.
 
@@ -1425,7 +1424,7 @@ FMS's figures and IIMA's norms are the books' own and undated.[^240][^241]
 
 **What each source adds.**
 - **IIMA** gives the sector sets: quick commerce adds retail-media share, speed-promise accuracy, cold-chain breach rate; e-commerce adds sell-through, perfect order, ad CTR, CPC and ROAS, counterfeit complaints.[^84][^149] Its pitfalls: scaling into low-density areas dilutes orders per hour, overpromised ETAs, a narrow assortment, cluttered ads.[^158][^228]
-- **IIMB-S** lists ten metrics with an investor reason each for a food-delivery IPO answer (MAU, DAU to MAU, retention, orders, AOV, delivery time, NPS, churn, efficiency).[^242] It also warns to check post-delivery metrics early in a revenue RCA.[^70] Its datasheet lists conversion 2.5%, AOV Rs 1,500 and abandonment 70%, undated.[^106]
+- **IIMB casebook** lists ten metrics with an investor reason each for a food-delivery IPO answer (MAU, DAU to MAU, retention, orders, AOV, delivery time, NPS, churn, efficiency).[^242] It also warns to check post-delivery metrics early in a revenue RCA.[^70] Its datasheet lists conversion 2.5%, AOV Rs 1,500 and abandonment 70%, undated.[^106]
 - **XLRI** adds cut-lists for a cancellation diagnosis (age of issue, trend, rivals, product type, region, channel) and says to watch cart abandonment while optimising revenue per user.[^243][^101][^82]
 - **FMS** has a grocery candidate who chose repeat monthly orders per household as the north star, with fill rate and out-of-stock cancellations beneath.[^244]
 - **Baymard** puts documented cart abandonment near 70% across 50 studies and says 42% of US shoppers abandoned while only browsing. Reasons given: extra costs (40%), slow delivery (20%), distrust (19%), forced account creation (18%). Definitions vary, so do not quote 70% as a norm for an Indian quick-commerce app.[^100]
@@ -1483,7 +1482,7 @@ IIMA names no-show, turnaround, completion and care-plan adherence without formu
 
 **What each source adds.**
 - **IIMA** groups metrics into growth (acquisition, churn, free to paid, CLV, CAC payback, ARPU), ops and engagement (MAU, session frequency, wait time, no-show, turnaround), functional performance and technical performance.[^231] It names four prompts: consult volume not converting into medicine orders, wellness users lost after month one, elderly adoption (simple UI, voice, caregiver accounts), and data fragmentation across apps.[^250] Pitfalls: connectivity, complex navigation, privacy and consent gaps, drop-off after first use.[^232] Revenue lines: consult commissions, diagnostics, chronic-care subscriptions, hospital SaaS, corporate packs.[^251]
-- **SWPM S7** gives a diagnostics-app funnel (open, search test, view test, add to cart, address and slot, payment) with drop reasons: price comparison, fasting and slot limits, GST making the price feel higher, no pay-later for a Rs 12,000 test.[^96]
+- **ISB product management course S7** gives a diagnostics-app funnel (open, search test, view test, add to cart, address and slot, payment) with drop reasons: price comparison, fasting and slot limits, GST making the price feel higher, no pay-later for a Rs 12,000 test.[^96]
 - **GPM** shows an older-shopper answer that uses NPS from seniors and adoption among seniors as headline measures.[^252]
 - **FMS** lists wearables sending vitals to doctors as an IoT use case.[^253]
 - **Marily Nika** says the accuracy bar for a launch is the PM's decision, set before shipping. It applies to any AI triage feature, where a clinical use sets a higher bar.[^254]
@@ -1582,12 +1581,12 @@ pass@k, pass^k    | at least one of k succeeds; all k succeed       | %      | c
 ```
 [developers.google.com](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall); [lennysnewsletter.com](https://lennysnewsletter.com/p/building-eval-systems-that-improve); [huyenchip.com](https://huyenchip.com/2025/01/07/agents.html); [anthropic.com](https://anthropic.com/engineering/demystifying-evals-for-ai-agents): Failure-mode rate is my restatement of the error-analysis count.
 
-**Mini example (numbers invented).** A TB screen in 1,000 camp attendees, 20 truly positive. The model flags 30 and 15 are right. Precision 50%, recall 75%, F1 0.6. Accuracy is 98%, and a model that flags nobody also scores 98%. Cost: at Rs 40 and Rs 250 per million input and output tokens, 1,400 in and 800 out cost Rs 0.056 + Rs 0.20 = Rs 0.26 a request. Real prices vary: Anthropic's page, fetched 11 Oct 2026, lists output at 5x input for every model shown, cached reads at a fraction, and a 50% batch discount.[^259]
+**Mini example (numbers invented).** A TB screen in 1,000 camp attendees, 20 truly positive. The model flags 30 and 15 are right. Precision 50%, recall 75%, F1 0.6. Accuracy is 98%, and a model that flags nobody also scores 98%. Cost: at Rs 40 and Rs 250 per million input and output tokens, 1,400 in and 800 out cost Rs 0.056 + Rs 0.20 = Rs 0.26 a request. Real prices vary: Anthropic's page, as of 11 Oct 2026, lists output at 5x input for every model shown, cached reads at a fraction, and a 50% batch discount.[^259]
 
 **What each source adds.**
 - **IIMA** groups AI metrics into model performance (groundedness or hallucination rate, p95 latency, accuracy, F1, eval coverage), engagement (task success, feature adoption) and business (cost per resolved task, API uptime, customer ROI). It defines none of them.[^233] It ties pitfalls to numbers: high inference cost makes every action loss-making, shallow evals give untrustworthy products, a demo can fail in production on latency or cost.[^234] I read eval coverage as the share of use cases and known failure modes with a test.
-- **BTC-HB** records a head of product asking about precision, recall and confidence. Expect it outside ML roles.[^86] **IIMB-S** lists AI feature KPIs: time saved per creation, adoption, ad impressions per user.[^63] **XLRI** adds user time saved, cognitive load and fairness with audit trails.[^260][^261]
-- **SWPM S10** says a better benchmark model can break your product: human handover went from 18% to 42% after a model swap in his example, so re-run your eval on every model change. Success signals he lists: prompt edit distance, escalation, retry.[^262]
+- **ISB handbook** records a head of product asking about precision, recall and confidence. Expect it outside ML roles.[^86] **IIMB casebook** lists AI feature KPIs: time saved per creation, adoption, ad impressions per user.[^63] **XLRI** adds user time saved, cognitive load and fairness with audit trails.[^260][^261]
+- **ISB product management course S10** says a better benchmark model can break your product: human handover went from 18% to 42% after a model swap in his example, so re-run your eval on every model change. Success signals he lists: prompt edit distance, escalation, retry.[^262]
 - **Nick Turley**: ChatGPT's team looks at retention and has no incentive for time spent, and after a sycophancy problem it measures that in every release.[^139][^91]
 - **Hamel Husain and Shreya Shankar**: count failure modes from error analysis, grade pass or fail per mode, and sample production traces (their example is 1,000 a day). Validate a judge with TPR and TNR, not overall accuracy.[^263][^264][^265]
 - **Chip Huyen**: measure eval coverage and confidence in where the app fails, not the number of evals.[^266]
@@ -1702,7 +1701,7 @@ The 16 rule is Evan Miller's, the per-arm size for about 80% power at the 5% lev
 
 **SRM, with arithmetic.** On 1,000,000 users planned 50/50, a 502,000 to 498,000 split gives chi-squared 16 on one degree of freedom, p about 0.00006, roughly 1 in 16,000. That is my arithmetic. Kohavi said a 50.2 to 49.8 split on a million users could be a one-in-half-a-million event, which does not reproduce at those numbers, so use the calculation, not the spoken figure. Bots are the most common cause, then pipeline errors, and about 8% of Microsoft experiments had SRM in a 2018 paper.[^282][^283][^284]
 
-**False positive risk: what is and is not verified.** A p below 0.05 does not mean a 5% chance the win is false. It also depends on how often ideas work. Kohavi, Deng and Vermeer (KDD 2022, Table 2) give the formula above, assume 80% power, and plug in alpha 0.025 "because only statistically significant improvements are considered successful in two-tailed t-tests". Their table: success rate 33% gives 5.9%, 20% gives 11.1%, 15% gives 15.0%, 10% gives 22.0%, and Airbnb search at 8% gives 26.4%.[^285] I reproduced the 26.4%: 0.025 x 0.92 / (0.025 x 0.92 + 0.8 x 0.08) = 0.264. With alpha 0.05 the same inputs give about 42%, which is the textbook number the Lenny research brief computed, so the two figures do not conflict, they count different things. Kohavi gave 26% aloud on the podcast.[^286]
+**False positive risk.** A p below 0.05 does not mean a 5% chance the win is false. It also depends on how often ideas work. Kohavi, Deng and Vermeer (KDD 2022, Table 2) give the formula above, assume 80% power, and plug in alpha 0.025 "because only statistically significant improvements are considered successful in two-tailed t-tests". Their table: success rate 33% gives 5.9%, 20% gives 11.1%, 15% gives 15.0%, 10% gives 22.0%, and Airbnb search at 8% gives 26.4%.[^285] I reproduced the 26.4%: 0.025 x 0.92 / (0.025 x 0.92 + 0.8 x 0.08) = 0.264. With alpha 0.05 the same inputs give about 42%, which is the textbook number the Lenny research brief computed, so the two figures do not conflict, they count different things. Kohavi gave 26% aloud on the podcast.[^286]
 - **Verified:** the formula, the 26.4% and its assumptions, the table values above.
 - **Not verified:** the success rates themselves are company-reported and unaudited. Kohavi says about two thirds of ideas fail at Microsoft, about 85% at Bing, 92% at Airbnb search, 80 to 90% at Booking and Google Ads (others' published numbers).[^287][^288] Albert Cheng reports 30 to 50% wins in his consumer-app work.[^289]
 - **Not the same number:** Miller's 26.1% (peeking) and Kohavi's 26.4% (false positive risk) are unrelated.
@@ -1712,7 +1711,7 @@ The 16 rule is Evan Miller's, the per-arm size for about 80% power at the 5% lev
 
 **What each source adds.**
 - **IIMA** supplies the PM routine: a hypothesis with change, metric, size and reason; a counter metric chosen first; three outcomes; one variable at a time; a sample-size calculator beforehand.[^81] Its own example on p.49 declares a 14% higher completion a win with no sample size or interval. Do not copy that shortcut.[^276]
-- **IIMB-CB** defines A/B testing in words and notes Spotify validates problems with experiments and ships in phases.[^291][^292] **BTC-HB** shows pilots in the likeliest-to-adopt pool, then A/B in comparable pools, and A/B on a fix before rollout.[^293][^294][^221] **XLRI** and **IIMC** say to use A/B tests to quantify features and to test a senior's idea instead of arguing.[^295][^169]
+- **IIMB ConceptBook** defines A/B testing in words and notes Spotify validates problems with experiments and ships in phases.[^291][^292] **ISB handbook** shows pilots in the likeliest-to-adopt pool, then A/B in comparable pools, and A/B on a fix before rollout.[^293][^294][^221] **XLRI** and **IIMC** say to use A/B tests to quantify features and to test a senior's idea instead of arguing.[^295][^169]
 - **Kohavi** says define an OEC, change one factor at a time, and be ready to fail 80% of the time on big bets. Large redesigns bundling many changes tend to fail.[^296][^297] If p falls between 0.01 and 0.05, rerun and combine with Fisher or Stouffer methods.[^298] Kohavi, Deng, Longbotham and Xu (2014): typical wins move key metrics 0.1 to 1% once diluted to overall impact; Microsoft's average success was about one in three.[^278]
 - **Aakash Gupta** (20 Nov 2025): 95% confidence, size beforehand, at least one full week and ideally two, 50/50 on a stable id, an A/A test, no peeking for the first seven days, watch novelty for two to four weeks.[^92] **Aced** gives a five-step answer: hypothesis, methodology, metrics, impact, trade-offs.[^299]
 - **Lauryn Isford**: use experiments for risk mitigation and ship without one when the effect is plainly visible. **Archie Abrams**: keep long-term holdouts and revisit past winners a year or two later.[^300][^301] **Marty Cagan**: match evidence to risk, with large live tests only for high-consequence decisions.[^302]
@@ -1846,7 +1845,7 @@ Traffic multiplier | 1 / (1 - R^2)
 Readout: signup completion fell 9%, the biggest and a significant mover. Invites and transactions rose, so those who stay are more active. But D1 and D7 retention do not clear 0.05, so "engaged users will stay" is not shown, and D30 is missing. If the quarter's goal is user growth, do not ship; if it is depth, extend the test to D30 and check segments.
 
 **What each source adds.**
-- **D&C** frames it as an online-business interview where you pick metrics, evaluate data and decide. In its table the retention rows have p of 0.07 and 0.20 and users posting sits at exactly 0.05, so the sample answer's claim that engagement will last is not yet supported, and a stronger answer would ask for 30-day retention.[^116] Lin's gloss that results "cannot be explained by anything other than the feature" overstates what a p-value says.[^316]
+- **Decode and Conquer** frames it as an online-business interview where you pick metrics, evaluate data and decide. In its table the retention rows have p of 0.07 and 0.20 and users posting sits at exactly 0.05, so the sample answer's claim that engagement will last is not yet supported, and a stronger answer would ask for 30-day retention.[^116] Lin's gloss that results "cannot be explained by anything other than the feature" overstates what a p-value says.[^316]
 - **IIMA** lists three outcomes to plan for: success, failure, and inconclusive or interesting.[^81] **Aced** gives a five-step answer: hypothesis, methodology, metrics, impact, trade-offs not visible in the data.[^299]
 
 **In the interview.** Two to three minutes. Expect: "Why is the p-value column there?" Answer: it is the chance of a gap this large if the change did nothing, so a small value says the gap is unlikely to be noise. It is not the chance the feature works.
@@ -1885,8 +1884,8 @@ Readout: signup completion fell 9%, the biggest and a significant mover. Invites
 **Mini example (numbers invented).** Orders on a Tier 2 grocery app fall 12% week on week. Revenue = active users x orders per user x AOV. Actives are flat, AOV is flat, orders per user fell. Cut by city: one pin-code cluster accounts for most of it, and a rider payout change went live there on Monday. Hypothesis: fewer riders accept orders in that cluster, so fill rate fell. Test: acceptance rate by cluster before and after. Fix: restore the payout, watch acceptance daily.
 
 **What each source adds.**
-- **BTC-HB** gives four steps: clarify, external, internal journey, conclude with recommendations even if not asked. Its external checklist: outage when the trend is not gradual, regulation, new entrants, social sentiment.[^42][^97] A winning answer named the sudden-or-gradual question and the platform cut at the start.[^68] A 40% dip in one phone category traced to the old-phone exchange step on the product page.[^142]
-- **IIMB-CB** adds verify the metric, demographic affected, recent internal changes, journey as input, process, output, then drill with 5 Whys or a fishbone and prioritise fixes by impact and effort.[^317][^324]
+- **ISB handbook** gives four steps: clarify, external, internal journey, conclude with recommendations even if not asked. Its external checklist: outage when the trend is not gradual, regulation, new entrants, social sentiment.[^42][^97] A winning answer named the sudden-or-gradual question and the platform cut at the start.[^68] A 40% dip in one phone category traced to the old-phone exchange step on the product page.[^142]
+- **IIMB ConceptBook** adds verify the metric, demographic affected, recent internal changes, journey as input, process, output, then drill with 5 Whys or a fishbone and prioritise fixes by impact and effort.[^317][^324]
 - **IIMA** names the blast radius (period, geography, user segment), then internal journey, releases, offering changes and qualitative signals, then external. It lists five habits: think aloud without naming the framework, state assumptions, collaborate, tie to the product stage, end with a next step.[^325][^326] Its transcripts check tracking events and last year's seasonality.[^127][^322]
 - **XLRI** scopes on geography, time, metric quality, platform and recent changes, and gives full internal and external lists.[^243][^319][^327] **IIMC** warns interviewer pushback often means you are fishing with broad questions instead of forming hypotheses.[^328][^329]
 - **Aced** sizes the answer at 25 minutes and names four hypothesis sources: a bug, a product change with side effects, an operational change, an external event. Isolate by variables that correlate with the drop (one example: 90% of affected users on one phone model).[^330]
@@ -1936,9 +1935,9 @@ Readout: signup completion fell 9%, the biggest and a significant mover. Invites
 **Mini example (invented).** Repeat orders in a Tier 2 city fell. Why? More deliveries ran late. Why? Riders rejected orders from the far cluster. Why? Payout per order did not cover the distance. Why? The city's payout table was copied from a metro. Why? No one owns a payout review by city tier. The root is ownership, not riders.
 
 **What each source adds.**
-- **D&C** (Lewis Lin) uses it for pains users never state: a production line stops every third Sunday, the whys run through cleaning and a cheap foil cover to an approval stuck in procurement. The cause is a process, not the machine. It suits processes and existing workflows.[^337]
+- **Decode and Conquer** (Lewis Lin) uses it for pains users never state: a production line stops every third Sunday, the whys run through cleaning and a cheap foil cover to an approval stuck in procurement. The cause is a process, not the machine. It suits processes and existing workflows.[^337]
 - **IIMC** shows a falling MAU chain that ends at a feature released too early, and warns that over-reliance narrows the view and misses interconnected causes. Pair it with metrics. It also says to use it for the first clarifying questions.[^336]
-- **IIMB-CB** pairs it with a fishbone in the top-down step of an RCA.[^324] **XLRI** uses it inside a teardown with JTBD.[^83]
+- **IIMB ConceptBook** pairs it with a fishbone in the top-down step of an RCA.[^324] **XLRI** uses it inside a teardown with JTBD.[^83]
 
 **Traps.**
 - **Stopping at a person.** "Engineer error" is not a root. Ask why the system allowed it.
@@ -1980,8 +1979,8 @@ XLRI Prometheus PM Casebook 2025, p.50; XLRI Prometheus PM Casebook 2025, p.217;
 **What each source adds.**
 - **XLRI** scopes on geography, time, metric quality, platform and recent changes, and starter questions: how long, only this product or rivals too, which service line, product type, region, channel.[^243][^101]
 - **IIMA** calls it the blast radius: time period (sudden or gradual, seasonality, start date), geography, user segment (new or existing, Android or iOS), after checking calculation and data pipelines.[^325]
-- **BTC-HB** asks how long, whether the data is reliable and the cuts by geography and platform; also whether it is industry-wide or company-specific.[^42]
-- **SWPM S7** orders it: measurement and instrumentation first, then segment, then external events on a timeline, then the smallest, worst-hit group.[^96]
+- **ISB handbook** asks how long, whether the data is reliable and the cuts by geography and platform; also whether it is industry-wide or company-specific.[^42]
+- **ISB product management course S7** orders it: measurement and instrumentation first, then segment, then external events on a timeline, then the smallest, worst-hit group.[^96]
 
 **Traps.**
 - **A question dump.** Ten questions with no purpose read as fishing. IIMC comments say interviewer pushback often signals this.[^328][^329] Say why you ask each.
@@ -2029,7 +2028,7 @@ IIMB One Stop ConceptBook, p.87
 
 ## Estimation toolkit
 
-**What it is.** A way to produce a defensible number with no data. The interviewer grades the structure and the assumptions, not the answer. BTC-HB ranks structured thinking, logic, comfort with numbers and communication as critical, assumptions and presence of mind as important, sanity checks and common sense as the rest.[^340][^341][^342]
+**What it is.** A way to produce a defensible number with no data. The interviewer grades the structure and the assumptions, not the answer. ISB's handbook ranks structured thinking, logic, comfort with numbers and communication as critical, assumptions and presence of mind as important, sanity checks and common sense as the rest.[^340][^341][^342]
 
 **Use it when.** The prompt says "how many", "how much" or "size the market". **Skip it when.** Data exists. Ask for it. See [Estimation patterns](#r4-metrics-and-formulas~estimation-patterns) for reusable skeletons and the Estimation answer card in module r7 for delivery.
 
@@ -2073,25 +2072,25 @@ XLRI Prometheus PM Casebook 2025, p.218; IIMB Sigma PM Casebook 2025-26, p.97; I
 |---|---|---|---|
 | IIMA | 1.4 billion | 40% | area 3.3 million sq km, 4 per household, age 0-20 40%, 60+ 10%, income low 50 / middle 30 / upper middle 15 / high 5[^358] |
 | XLRI | 141 crore | n/a | area 3 million sq km, literacy 80%, life expectancy 70[^359] |
-| IIMB-CB | 1,412,000,000 (2021 est.) | 30% | literacy 74%, mobile 120 crore, smartphone 75 crore, internet users 65 crore[^360] |
+| IIMB ConceptBook | 1,412,000,000 (2021 est.) | 30% | literacy 74%, mobile 120 crore, smartphone 75 crore, internet users 65 crore[^360] |
 | FMS | 1.4 billion (2024) | 35% | used in a filter-funnel answer[^361] |
-| IIMB-S datasheet | 1.4 billion | n/a | internet users 800 million at 55% penetration, smartphone 70%, undated[^106] |
+| IIMB casebook datasheet | 1.4 billion | n/a | internet users 800 million at 55% penetration, smartphone 70%, undated[^106] |
 
-The IIMB-S datasheet does not add up: 55% of 1.4 billion is 770 million, and its urban 400 million plus rural 450 million is 850 million, not 800. Pick one set, say it aloud, move on.
+The IIMB casebook datasheet does not add up: 55% of 1.4 billion is 770 million, and its urban 400 million plus rural 450 million is 850 million, not 800. Pick one set, say it aloud, move on.
 
 **Mini example (numbers invented).** Adults in India with a long-term condition. Top-down: 140 crore x 60% aged 21 and above = 84 crore adults. Assume 15% have a long-term condition: 12.6 crore (an assumption, not data). Bottom-up check: a town clinic sees 40 patients a day, 15 of them chronic; with 1 lakh such clinics that is 15 lakh chronic visits a day. To compare, convert the top-down figure: if each patient visits once a month, 12.6 crore patients give 42 lakh visits a day. The clinics cover about a third. Reconcile: many patients visit hospitals or pharmacies, or the clinic count is low. Say which you believe and why.
 
 **What each source adds.**
-- **BTC-HB** gives ten steps in three groups (define and confirm; build the equation; assumptions then plug in), and says break-even style estimates start from costs split fixed and variable.[^362][^160]
-- **D&C** (Lewis Lin): confirm number or process, give a short overview first, multiply as you go, write the working, take a pause. When told the true value, name the likely cause of the gap and the fix. A candidate who overshot a store's revenue said he overestimated customers per hour and should have shaved 20 to 30 percent.[^344][^363] For durable goods with a two-year contract, about half of owners buy each year.[^364]
+- **ISB handbook** gives ten steps in three groups (define and confirm; build the equation; assumptions then plug in), and says break-even style estimates start from costs split fixed and variable.[^362][^160]
+- **Decode and Conquer** (Lewis Lin): confirm number or process, give a short overview first, multiply as you go, write the working, take a pause. When told the true value, name the likely cause of the gap and the fix. A candidate who overshot a store's revenue said he overestimated customers per hour and should have shaved 20 to 30 percent.[^344][^363] For durable goods with a two-year contract, about half of owners buy each year.[^364]
 - **IIMA** lists seven tips: clarify, ask scope and definitions, look from supply and demand and take the more reliable side, use whole numbers, segment, keep neat working, triangulate.[^346] It prefers demand-side for a media estimate because capacity is not the limit.[^365]
 - **XLRI** says segment by the cut that changes the answer most, and weight weekdays and weekends 5 and 2 in a time-slot estimate.[^341][^366] **IIMC** says discuss the approach first and keep a top-down figure ready if asked for the exact number.[^367][^368]
-- **IIMB-S** adds its own habits: clarify scope (one city, Android only), segment by usage or city tier, add a 10% buffer for spares, and size for the peak hour.[^369][^239]
+- **IIMB casebook** adds its own habits: clarify scope (one city, Android only), segment by usage or city tier, add a 10% buffer for spares, and size for the peak hour.[^369][^239]
 - **FMS** calls the filtered head count the TAM and head count times price the market size.[^370]
 - **IGotAnOffer** (updated 4 Aug 2026) names the usual mistakes: calculating before the interviewer agrees the approach, silence, waiting to be judged, and unrounded assumptions.[^352]
 - **Rahul Vohra** gives a sanity check: $100 million of ARR needs about 300,000 subscribers at $30 a month.[^151]
 
-**Where sources disagree.** Urban share (30, 35, 40%), India's area (3.3 or 3 million sq km), and what TAM means (head count in FMS, revenue in most strategy usage). Say which you use. D&C's world and US figures are from 2013, so use its method, not its numbers.
+**Where sources disagree.** Urban share (30, 35, 40%), India's area (3.3 or 3 million sq km), and what TAM means (head count in FMS, revenue in most strategy usage). Say which you use. Decode and Conquer's world and US figures are from 2013, so use its method, not its numbers.
 
 **In the interview.** The grader checks structure, stated assumptions, comfort with numbers and a sanity check. Five to eight minutes. Expect: "Your answer is 3 times the real figure, why?" Answer: name the biggest assumption, say which way it errs and what you would change.
 
@@ -2145,7 +2144,7 @@ The IIMB-S datasheet does not add up: 55% of 1.4 billion is 770 million, and its
 **What each source adds.**
 - **IIMA** says choose demand or supply side and take the simpler, more reliable one, and check in with the interviewer in the middle of a long computation.[^346][^378] CPM over 1,000 gives revenue per ad view.[^365]
 - **XLRI** adds a time-slot method: capacity x occupancy x hours x average bill, weighting weekdays and weekends 5 and 2.[^356] Check its arithmetic before you borrow it (see the toolkit card).
-- **D&C** works a capacity answer at the peak (demand against capacity) and a queries-per-second answer from weekly actions.[^380][^381]
+- **Decode and Conquer** works a capacity answer at the peak (demand against capacity) and a queries-per-second answer from weekly actions.[^380][^381]
 
 **Traps.**
 - **Filter on a filter without a reason.** Each cut needs a stated why.
@@ -2167,7 +2166,7 @@ The IIMB-S datasheet does not add up: 55% of 1.4 billion is 770 million, and its
 **Use it when.** An interviewer says "what metrics for X" or "what is the north star". **Skip it when.** You have not yet stated the goal. Goal first, then metric. See [North Star](#r4-metrics-and-formulas~north-star) and [Guardrail and counter metrics](#r4-metrics-and-formulas~guardrail-and-counter-metrics).
 
 **How, step by step.**
-1. State the goal and the product stage. The IIMB-S Gmail answer chose engagement and retention as the goal and gave a reason for each goal it dropped.[^11]
+1. State the goal and the product stage. The IIMB casebook Gmail answer chose engagement and retention as the goal and gave a reason for each goal it dropped.[^11]
 2. Pick one north star that expresses user value and can rise for a year without hurting the business.
 3. List two or three inputs a team can move.
 4. Name one counter metric or guardrail.
@@ -2195,8 +2194,8 @@ XLRI Prometheus PM Casebook 2025, p.77; XLRI Prometheus PM Casebook 2025, p.97; 
 
 **What each source adds.**
 - **XLRI** prints good picks: music app time spent listening, home-stay nights booked, ride app rides per week, storage app files saved, fitness tracker steps. It sets weaker picks beside the better ones.[^54] **IIMC** prints content apps time spent per user, dating matches per week, job portal shortlists created.[^55]
-- **IIMB-CB** gives dashboard KPI families: customer, product quality, engagement, business, and says to derive metrics from the objective.[^382][^168]
-- **IIMB-S** lists sample picks for a cooking app, a sports app and a pet-care app, and says its list is indicative.[^36][^57][^56][^58] **BTC-HB** names practice prompts: YouTube Shorts, two-wheeler rides on Ola, Memories on Google Photos.[^383]
+- **IIMB ConceptBook** gives dashboard KPI families: customer, product quality, engagement, business, and says to derive metrics from the objective.[^382][^168]
+- **IIMB casebook** lists sample picks for a cooking app, a sports app and a pet-care app, and says its list is indicative.[^36][^57][^56][^58] **ISB handbook** names practice prompts: YouTube Shorts, two-wheeler rides on Ola, Memories on Google Photos.[^383]
 - **IIMA** lists how a PM herself is judged: monthly revenue, on-time delivery, product quality, customer count growth, stickiness, retention, satisfaction. Use it for "how would your performance be measured".[^140]
 - **Lenny guests** name company picks: Duolingo current user retention rate (streaks as the lever), Etsy gross merchandise sales, Facebook friends added within a window, Netflix monthly cancel rate, Superhuman the share who would be very disappointed.[^75][^61][^74][^384][^191]
 - **Amplitude** (15 Aug 2024) cites Spotify time spent listening, Airbnb nights booked, Amazon purchases per month, Uber rides per week.[^52] **Aakash Gupta** gives active-user definitions: Uber completes a ride, Instagram views three or more posts, Affirm views a merchant or loan.[^119]
@@ -2240,14 +2239,14 @@ XLRI Prometheus PM Casebook 2025, p.77; XLRI Prometheus PM Casebook 2025, p.97; 
 **Mini example (invented).** CEO of a Tier 2 teleconsult platform, viewed daily. Revenue: completed consults per day. Growth: new patients per day. Retention: follow-up within 14 days. Satisfaction: complaint rate. Cost: cost per consult. Safety: clinical escalation rate. Each tile shows a seven-day trend and a red line.
 
 **What each source adds.**
-- **BTC-HB** records a Grammarly CEO dashboard answer: top tile is new subscribers per day because revenue comes from subscriptions, then a subscriber time chart, sign-ups, average and cohort conversion.[^386]
-- **IIMB-CB** groups dashboard KPIs into customer, product quality, engagement and business families, with prompts for an Uber health dashboard and a Flipkart cart page.[^382]
-- **FMS** reports interviewers asking for the top five metrics of a marketplace CPO or a new fintech app.[^133] **IIMB-S** shows ten investor metrics, each with a reason.[^242]
+- **ISB handbook** records a Grammarly CEO dashboard answer: top tile is new subscribers per day because revenue comes from subscriptions, then a subscriber time chart, sign-ups, average and cohort conversion.[^386]
+- **IIMB ConceptBook** groups dashboard KPIs into customer, product quality, engagement and business families, with prompts for an Uber health dashboard and a Flipkart cart page.[^382]
+- **FMS** reports interviewers asking for the top five metrics of a marketplace CPO or a new fintech app.[^133] **IIMB casebook** shows ten investor metrics, each with a reason.[^242]
 - **Google SUPER** suits business products: system health, sentiment, productivity, engagement, revenue.[^30]
 
 **Traps.**
 - **Twenty tiles.** An executive reads none. Cap at seven.
-- **No reason per metric.** Say why each tile earns its place.
+- **No reason per metric.** Say why each tile is there.
 - **All lagging metrics.** Add one input metric so the CXO can act.
 
 ::: say
@@ -2261,7 +2260,7 @@ XLRI Prometheus PM Casebook 2025, p.77; XLRI Prometheus PM Casebook 2025, p.97; 
 
 ::: recall
 Q: How many AARRR stages do the sources use, and where do they differ?
-A: The casebooks use five (Referral before Revenue), D&C uses four (AARM, no Referral), XLRI uses seven (adds Awareness and Engagement), and Lean Analytics puts Revenue before Referral. Say which you use.[^16][^17][^14]
+A: The casebooks use five (Referral before Revenue), Decode and Conquer uses four (AARM, no Referral), XLRI uses seven (adds Awareness and Engagement), and Lean Analytics puts Revenue before Referral. Say which you use.[^16][^17][^14]
 Q: Who created HEART and what process comes with it?
 A: Kerry Rodden, Hilary Hutchinson and Xin Fu at Google (CHI 2010). Goals, then Signals with a data source, then Metrics; use three or four letters and normalise counts.[^25][^26]
 Q: What are the four GAME steps and what does Evaluate cover?
@@ -2271,7 +2270,7 @@ A: It reflects customer value and strategy, is measurable and clear, and is an o
 Q: What is the difference between classic (N-day) and unbounded retention?
 A: Classic counts users active on exactly day N; unbounded counts users active on day N or any later day. One game showed 43% classic against 59% unbounded on day 1.[^122]
 Q: How do you check that an activation event is the right one?
-A: Users who hit it should retain at least twice as well as users who do not, and an experiment that pushes users to it should raise retention, not only the event.[^109][^72]
+A: Users who hit it should retain at least twice as well as users who do not, and an experiment that pushes users to it should raise retention as well as the event.[^109][^72]
 Q: How do you compute CAC payback and the LTV to CAC ratio?
 A: Payback is CAC over monthly gross margin per customer; the ratio is LTV over CAC, with 3 as the usual floor. XLRI instead uses LTV minus CAC as an absolute profit.[^155][^146][^156]
 Q: Why is IIMA's brand lift example misleading and what is the fix?
@@ -2281,25 +2280,25 @@ A: The share of recent, repeat users who say they would be very disappointed wit
 Q: What is a proxy metric and how do you test one?
 A: The share of a defined group taking a minimum action within a set period. It must be movable, correlate with the slow metric, reflect value and pick an A/B winner; avoid averages.[^175]
 SOURCES (r4a)
-Books relied on: IIMA (p.8, 11, 39-46, 104-107, 153, 162, 168, 178, 205, 207-210, 271-278, 287), IIMB-S (p.9, 21, 24, 27, 43, 50, 55, 70, 73, 85, 108, 113-119), IIMB-CB (p.35-39, 58-59, 71, 79), IIMC (p.15-17, 19), XLRI (p.41-42, 51, 53, 75-83, 90), FMS (p.44-46, 58-61, 164), BTC-HB (p.22-24, 60, 65, 69, 81, 91-92, 104, 134, 137-139, 141), D&C (p.126-137), Google PM Q&A q.1[^167], SWPM S6, S7 and S9. Pages spot-checked with tools/pg.py: IIMA 40, 43, 44, 46, 104 to 107, 205, 208, 210; IIMC 17, 19; XLRI 75, 77 to 81, 83; IIMB-CB 37, 71; IIMB-S 114, 117, 118; BTC-HB 22 to 24, 137, 138; FMS 45, 60; D&C 130, 133. The rest rely on the research briefs.
+Books relied on: IIMA (p.8, 11, 39-46, 104-107, 153, 162, 168, 178, 205, 207-210, 271-278, 287), the IIMB casebook (p.9, 21, 24, 27, 43, 50, 55, 70, 73, 85, 108, 113-119), the IIMB ConceptBook (p.35-39, 58-59, 71, 79), IIMC (p.15-17, 19), XLRI (p.41-42, 51, 53, 75-83, 90), FMS (p.44-46, 58-61, 164), ISB's handbook (p.22-24, 60, 65, 69, 81, 91-92, 104, 134, 137-139, 141), Decode and Conquer (p.126-137), Google PM Q&A q.1[^167], ISB's product management course S6, S7 and S9. Pages spot-checked with tools/pg.py: IIMA 40, 43, 44, 46, 104 to 107, 205, 208, 210; IIMC 17, 19; XLRI 75, 77 to 81, 83; the IIMB ConceptBook 37, 71; the IIMB casebook 114, 117, 118; ISB's handbook 22 to 24, 137, 138; FMS 45, 60; Decode and Conquer 130, 133.
 Web: Google CHI 2010 HEART paper and Google Research record, Amplitude (north star, vanity metrics, retention guide, N-day article), Lenny's Newsletter (activation benchmarks, cohort retention, good retention), Andrew Chen (three essays), Holistics (Amazon inputs), Mixpanel, Baymard, a16z (16 metrics, marketplace metrics), Stripe, David Skok, Bessemer, Product Compass, Lean Analytics ch.5 preview, Eppo, Superhuman (Vohra), Biddle on proxy metrics, Aakash Gupta (frameworks, retention, onboarding, north star, A/B practices, metrics interview preview), Aced, IGotAnOffer, MAD Interview, Mode (Stancil), Vermeer on SRM, Google SRE, Cambridge excerpt of Kohavi.
 Lenny: Naomi Gleit, Jackson Shuttleworth, Lauryn Isford, Hila Qu, Sarah Tavel, Itamar Gilad, Tim Holley, Archie Abrams, Tobi Lutke, Ronny Kohavi, Nick Turley, Gibson Biddle, Dan Hockenmaier, Elena Verna 4.0, Rahul Vohra, Sean Ellis, Kunal Shah, Ben Williams. Timestamps are paragraph starts from the briefs; I re-read Abrams 28:23 and 29:05, Lutke 14:39, Shuttleworth 36:15, Gilad 26:34, Ellis 03:19 to 17:53, Vohra 55:30 to 59:04 and 01:08:27, Kohavi 28:53 and 29:13, Gleit 28:48, Hockenmaier 16:00 and 28:54, Verna 12:22, Isford 15:53 and 25:23, Tavel 04:48, 05:45, 12:10 and 28:00, Holley 09:29, Turley 57:25, Biddle 13:13 against the transcripts.
 Synth and verify items left: virality coefficient as invites per user x invite conversion (Metric menu); current user retention rate as a ratio (Retention and cohorts); brand lift as difference in differences (Brand lift study); the AARRR mapping of REAN (REAN, Synth only); IIMB Sigma casebook p.119[^106] conversion and abandonment benchmarks are undated (in Funnel metrics). All worked numbers are invented and labelled illustrative.
 Definition disagreements recorded in the cards:
-- Activation: lazy to full registration (Decode and Conquer p.130[^16]), sign-up (IIMC casebook p.15[^111]), onboarding completion or key feature in session one (IIMA PrepBook p.43[^3]), key action or milestone (FMS casebook p.60[^23], XLRI casebook p.79[^112]), content engagement on a feature (IIMB Sigma casebook p.85[^6]), Lenny and Timen denominator is users who finished sign-up not sign-ups; SWPM S7 separates onboarding from activation and gives acquisition quality to marketing; Isford wants a strict event, Gleit says any point on the curve works.
-- LTV minus CAC (XLRI casebook p.81[^146]) against LTV over CAC (FMS casebook p.46[^155], IIMA, Skok, Bessemer); IIMA PrepBook p.178[^34] inverts the ratio as CAC over LTV below 1:3; LTV on revenue (IIMB ConceptBook p.37[^99], XLRI casebook p.80[^132]), margin (card), contribution margin (a16z); CAC marketing only (IIMB-CB) against marketing plus sales (FMS, XLRI, Stripe); payback targets: IIMA under 12 to 18, Skok best 5 to 7, Bessemer 12, 18, 24 by segment; Skok divides by revenue, Bessemer by margin-adjusted ARR; class said payback is LTV minus cost to serve (SWPM S9).
-- North Star picks: Uber (IIMB-S weekly active riders, XLRI rides per week, IIMA rides completed, IIMC bookings or distance); Instagram DAU against minutes per week; Netflix new subscribers (IIMC) against weekly viewing hours (XLRI); Facebook MAU is a weak example by the book's own logic; one product north star (IIMB Sigma casebook p.9[^47], IIMC) against one per feature (IIMB Sigma casebook p.70[^63]); revenue picks against flywheel picks (Aakash); ratios and averages (Erez rejects them); Holley one KPI in front against Abrams on step-level distortion; SWPM S6 says both "movable this month" and "nobody moves it directly".
+- Activation: lazy to full registration (Decode and Conquer p.130[^16]), sign-up (IIMC casebook p.15[^111]), onboarding completion or key feature in session one (IIMA PrepBook p.43[^3]), key action or milestone (FMS casebook p.60[^23], XLRI casebook p.79[^112]), content engagement on a feature (IIMB Sigma casebook p.85[^6]), Lenny and Timen denominator is users who finished sign-up not sign-ups; ISB's product management course S7 separates onboarding from activation and gives acquisition quality to marketing; Isford wants a strict event, Gleit says any point on the curve works.
+- LTV minus CAC (XLRI casebook p.81[^146]) against LTV over CAC (FMS casebook p.46[^155], IIMA, Skok, Bessemer); IIMA PrepBook p.178[^34] inverts the ratio as CAC over LTV below 1:3; LTV on revenue (IIMB ConceptBook p.37[^99], XLRI casebook p.80[^132]), margin (card), contribution margin (a16z); CAC marketing only (the IIMB ConceptBook) against marketing plus sales (FMS, XLRI, Stripe); payback targets: IIMA under 12 to 18, Skok best 5 to 7, Bessemer 12, 18, 24 by segment; Skok divides by revenue, Bessemer by margin-adjusted ARR; class said payback is LTV minus cost to serve (ISB's product management course S9).
+- North Star picks: Uber (the IIMB casebook weekly active riders, XLRI rides per week, IIMA rides completed, IIMC bookings or distance); Instagram DAU against minutes per week; Netflix new subscribers (IIMC) against weekly viewing hours (XLRI); Facebook MAU is a weak example by the book's own logic; one product north star (IIMB Sigma casebook p.9[^47], IIMC) against one per feature (IIMB Sigma casebook p.70[^63]); revenue picks against flywheel picks (Aakash); ratios and averages (Erez rejects them); Holley one KPI in front against Abrams on step-level distortion; ISB's product management course S6 says both "movable this month" and "nobody moves it directly".
 - Stage models: AARRR order and count; where a metric sits (IIMB ConceptBook p.38-39[^22] against FMS casebook p.60[^23]); HEART letters (CLV, DAU/MAU, app-level counts); guardrail counts (Aakash 5 to 10 against casebooks 1 to 2); IIMA uses counter-metric for both counter and guardrail; PMF 40% as a focusing target (Ellis) against a line (Vohra); Chen plateau against half-life.
 Defects fixed from the old r4 cards and briefs:
 - HEART chip pointed to a mirror copy (sunzhida.github.io); now the Google CHI 2010 paper and the Google Research record.
 - Retention: "classic versus rolling" was marked Synth verify; Amplitude and Berezovsky confirm N-day (bounded) versus unbounded, and "rolling" is a trailing window. Verify tag removed. The XLRI casebook p.102[^387] chip had no brief support and was dropped.
-- Activation: the old line "D&C and IIMC treat activation as finishing signup, IIMA treats it as first use" was wrong for IIMA PrepBook p.43[^3] (onboarding completion counts there); replaced by a six-row table.
+- Activation: the old line "Decode and Conquer and IIMC treat activation as finishing signup, IIMA treats it as first use" was wrong for IIMA PrepBook p.43[^3] (onboarding completion counts there); replaced by a six-row table.
 - Unit economics: the old line "XLRI and FMS say total revenue over the lifetime" was wrong for FMS (FMS casebook p.46[^155] gives CAC and the 3x rule, no LTV formula); CAC scope difference added; IIMA PrepBook p.178[^34] inverted notation added.
 - IIMA arithmetic and notation errors not copied: brand lift 20-point example (p.106), CAC over LTV "below 1:3" (p.178), DAU over "daily monthly user" (p.8), DAU as leading input (p.40) and vanity (p.46). IIMB ConceptBook p.37[^99] labels and the flipped churn fraction flagged; XLRI casebook p.80[^132] lifetime unit flagged.
 - Brief error: the Lenny brief states Archie Abrams said adding friction lowers conversion but cuts CAC more. The transcript (28:23 to 29:05) says making sign-up easier lowers the conversion rate but CAC falls by more. The old Funnel card was right and is kept.
 - The Kohavi "driver metrics" naming in the web brief was Synth from memory; dropped. The 16 sample-size rule (Evan Miller, not Kohavi) belongs to r4b and is not used here.
 - BTC Handbook 2024 p.137[^68] L1 to L4 answer is one candidate's, not a winning answer.
-Merged or kept separate: Controllable input metrics overlaps Input and output metrics (kept separate, short, built on the Amazon story); Metric tiers overlaps North Star and GAME; Measurement vocabulary ladder is thin (IIMA PrepBook p.208[^170] and FMS casebook p.45[^171] only). No new headings needed. Not verified: McClure's original deck (SlideShare blocked), Aakash paywalled posts beyond previews, Aakash company examples.
+Merged or kept separate: Controllable input metrics overlaps Input and output metrics (kept separate, short, built on the Amazon story); Metric tiers overlaps North Star and GAME; Measurement vocabulary ladder is thin (IIMA PrepBook p.208[^170] and FMS casebook p.45[^171] only). No new headings needed.
 Q: What is the per-arm sample size rule of thumb for a conversion test?
 A: n = 16 x p(1-p) / delta^2 for about 80% power at the 5% level, with delta the absolute lift. For p = 4% and delta = 0.4 points that is about 38,400 per arm.[^277]
 Q: What does peeking at a test do, with a number?
@@ -2321,10 +2320,10 @@ A: It adds user counts by age group (150, 100, 50, 12 million) and calls the 312
 Q: Which IIMA page holds the healthcare metrics?
 A: p.171 lists the growth, ops and engagement, functional and technical groups. The old p.158 cite was a ride-hailing page; the health section runs p.169-173.[^231]
 SOURCES
-Casebooks: IIMA (sector pages p.95, 134-138, 157-173, 187, 215-222, 296-299), IIMB-CB (p.40-44, 51-52, 58-59, 79, 87), IIMB-S (p.41, 99, 113), XLRI (p.50-64, 77-97, 148, 217-220), IIMC (p.18, 47-49), FMS (p.42, 112-128), BTC-HB (p.23-24, 78, 81, 134-137), D&C (p.83, 113-137), Google PM Q&A q.4[^252], SWPM S7 and S9. Web: Evan Miller on peeking; Kohavi et al. 2014 rules of thumb and KDD 2022 "A/B testing intuition busters"; Microsoft Research CUPED article; Statsig and Eppo docs; Google SRE book; a16z marketplace and 16 metrics; Lenny marketplace metrics; Razorpay, PhonePe Business, D91 Labs and NPCI statistics for payments; Baymard; Aced; Aakash Gupta; Lewis Lin TROPIC; Interview Query; Mixpanel; CMS HRRP and PQA for readmission and PDC; Abhay Sahukar hospital sector note. Lenny guests: Ronny Kohavi, Albert Cheng, Lauryn Isford, Archie Abrams, Marily Nika, Hamel Husain & Shreya Shankar, Naomi Gleit, Dan Hockenmaier, Julie Zhuo.
+Casebooks: IIMA (sector pages p.95, 134-138, 157-173, 187, 215-222, 296-299), the IIMB ConceptBook (p.40-44, 51-52, 58-59, 79, 87), the IIMB casebook (p.41, 99, 113), XLRI (p.50-64, 77-97, 148, 217-220), IIMC (p.18, 47-49), FMS (p.42, 112-128), ISB's handbook (p.23-24, 78, 81, 134-137), Decode and Conquer (p.83, 113-137), Google PM Q&A q.4[^252], ISB's product management course S7 and S9. Web: Evan Miller on peeking; Kohavi et al. 2014 rules of thumb and KDD 2022 "A/B testing intuition busters"; Microsoft Research CUPED article; Statsig and Eppo docs; Google SRE book; a16z marketplace and 16 metrics; Lenny marketplace metrics; Razorpay, PhonePe Business, D91 Labs and NPCI statistics for payments; Baymard; Aced; Aakash Gupta; Lewis Lin TROPIC; Interview Query; Mixpanel; CMS HRRP and PQA for readmission and PDC; Abhay Sahukar hospital sector note. Lenny guests: Ronny Kohavi, Albert Cheng, Lauryn Isford, Archie Abrams, Marily Nika, Hamel Husain & Shreya Shankar, Naomi Gleit, Dan Hockenmaier, Julie Zhuo.
 Synth with verify left: ARPOB denominator and occupancy identity, PDC arithmetic, the technical-success restatement, error-budget formula and downtime arithmetic, perfect-order rate, utilisation and acceptance definitions, the mix-versus-rate worked example, the tokens-ratio example. Not verified: NPCI's official BD and TD formula, the PhonePe tokenisation lift claim, Kohavi's spoken SRM odds.
-Disagreements stated in cards: RCA order of attack (external first in BTC Handbook 2024 p.23[^42], IIMB Sigma casebook p.41[^320], XLRI casebook p.217[^319]; internal first in IIMA PrepBook p.215[^325]; data validity first in Interview Query); MDE planning (Aakash 1 to 5% against Kohavi's 0.1 to 1% typical wins); novelty window (about two weeks against two to four); fill rate (supply-side in IIMA and FMS, demand-side in Lenny); "liquidity" used two ways (Lenny against a16z); urban share (40, 30 and 35% across IIMA, IIMB-CB, FMS).
-Defects fixed from the old cards: Healthcare cite IIMA PrepBook p.158[^230] replaced with p.169-173 and p.171; Kohavi 26% confusion between false positive risk (26.4%) and peeking (Miller 26.1%; Kohavi spoken about 30%) resolved with Table 2; the 16 rule moved from Synth to Evan Miller; SRM odds no longer pinned on Kohavi @00:55:47; guest name now "Hamel Husain & Shreya Shankar"; XLRI estimation errors flagged (p.57 label against arithmetic, p.60-62 users summed as messages, p.62-64 McDonald's weekend revenue should be 162,000 so the weekend total is 248,400 and the weekly average about 173,800, not 158,400); IIMA PrepBook p.221[^357] stated formula against last line (answer about double); IIMB Sigma casebook p.119[^106] datasheet inconsistency (770M against 800M); the brief's IIMB-CB "p.87-88" cheat sheet is printed p.87; fintech authorization rate and success rate no longer conflated.
+Disagreements stated in cards: RCA order of attack (external first in BTC Handbook 2024 p.23[^42], IIMB Sigma casebook p.41[^320], XLRI casebook p.217[^319]; internal first in IIMA PrepBook p.215[^325]; data validity first in Interview Query); MDE planning (Aakash 1 to 5% against Kohavi's 0.1 to 1% typical wins); novelty window (about two weeks against two to four); fill rate (supply-side in IIMA and FMS, demand-side in Lenny); "liquidity" used two ways (Lenny against a16z); urban share (40, 30 and 35% across IIMA, the IIMB ConceptBook, FMS).
+Defects fixed from the old cards: Healthcare cite IIMA PrepBook p.158[^230] replaced with p.169-173 and p.171; Kohavi 26% confusion between false positive risk (26.4%) and peeking (Miller 26.1%; Kohavi spoken about 30%) resolved with Table 2; the 16 rule moved from Synth to Evan Miller; SRM odds no longer pinned on Kohavi @00:55:47; guest name now "Hamel Husain & Shreya Shankar"; XLRI estimation errors flagged (p.57 label against arithmetic, p.60-62 users summed as messages, p.62-64 McDonald's weekend revenue should be 162,000 so the weekend total is 248,400 and the weekly average about 173,800, not 158,400); IIMA PrepBook p.221[^357] stated formula against last line (answer about double); IIMB Sigma casebook p.119[^106] datasheet inconsistency (770M against 800M); the brief's the IIMB ConceptBook "p.87-88" cheat sheet is printed p.87; fintech authorization rate and success rate no longer conflated.
 :::
 
 ::: sources
@@ -2343,7 +2342,6 @@ Cited: 84 web sources, 89 podcast moments, 0 subscriber articles (all in the foo
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
-
 
 [^1]: [oreilly.com](https://oreilly.com/library/view/lean-analytics/9781098168179/ch05.html)
 [^2]: IIMB One Stop ConceptBook, p.35-36

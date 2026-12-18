@@ -19,13 +19,9 @@ tags: [industry-playbook, media-and-entertainment]
 
 Part of the [Streaming, music and entertainment](#i09-streaming-music-entertainment) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts that casebooks and handbooks report for streaming, music and entertainment products, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; the company is the heading the handbook prints above the write-up, and where that is unclear the row says so. "Handbook practice list" and "Practice case" rows are the books' own drills. Aced rows come from the question bank in `question-bank/` (questions only, no page). "Practice stand-in" rows are the guide's, built on a fact from the [streaming](#i09-streaming-music-entertainment) brief, with no page. Netflix and Spotify are favourite-product picks at many firms, so most rows were asked outside those two companies. Wynk's current status as a standalone app needs a check before you use it as a live example.
+Rows marked "Reported" were asked in a real interview, going by the candidate's own account, and the row says where. The others come from practice lists in handbooks and casebooks, from Aced, or were added for practice, and each row says which. Netflix and Spotify are favourite-product picks at many firms, so most rows were asked outside those two companies.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -421,7 +417,7 @@ A: Operating revenue Rs 31,048 crore and EBITDA Rs 4,885 crore, with weekly TV r
 Q: How was JioHotstar formed and how big was it at the start?
 A: Reliance merged its media assets with Disney's India business in Oct 2024 into a venture valued at Rs 70,350 crore, and had over 50 million paid subscribers by Mar 2025.[^55]
 Q: What were Netflix's Q3 2026 numbers?
-A: Revenue $12.87 billion (+12%), net income $3.66 billion, operating margin 34.6%, with a 31.5% full-year margin guide (reported 21 Oct 2026, single source).[^54]
+A: Revenue $12.87 billion (+12%), net income $3.66 billion, operating margin 34.6%, with a 31.5% full-year margin guide (reported 21 Oct 2026, by one source).[^54]
 Q: How is Netflix's ad tier doing?
 A: The 2026 ad revenue target was cut to about $2.7 billion from $3 billion, ads still grow over 80%, and 15 more countries get the tier from March 2027 (Oct 2026).[^54]
 Q: What does Netflix cost in India?
@@ -429,17 +425,16 @@ A: Rs 149 Mobile, Rs 199 Basic, Rs 499 Standard and Rs 649 Premium a month, all 
 Q: What were Spotify's Q3 2026 numbers?
 A: 788 million monthly users (+11%), 306 million Premium subscribers (+9%), revenue EUR 4.97 billion (+16%), gross margin 33.0% (22 Oct 2026).[^64][^65]
 Q: What is Spotify's Q4 2026 guide and its audiobook plan?
-A: 316 million subscribers, 818 million users and EUR 5.2 billion revenue; audiobooks go from 22 markets to over 180 by end-2026 (single source).[^65]
+A: 316 million subscribers, 818 million users and EUR 5.2 billion revenue; audiobooks go from 22 markets to over 180 by end-2026 (by one source).[^65]
 Q: How does Prime Video work inside Amazon, and what did Amazon's Prime bundle add?
 A: Prime Video was run as single-threaded teams by device (TV sets, consoles, phones), and Prime grew from shipping to Video, Music and Gaming; no 2026 India figures were verified (Lenny, Nov 2023 and Jan 2024).[^66][^58]
 Q: What do you know about Audible?
-A: A wholly owned Amazon Entertainment subsidiary; members get monthly credits that expire after a year, and 2020 prices were $14.95 for one credit or $7.95 without credits; India launch and 2026 prices were not verified.[^67]
+A: A wholly owned Amazon Entertainment subsidiary; members get monthly credits that expire after a year, and 2020 prices were $14.95 for one credit or $7.95 without credits.[^67]
 Q: What went wrong with BookMyShow's Coldplay sale?
 A: Demand and bots overloaded the five-date India on-sale of Sep 2024; CEO Ashish Hemrajani said it had worked to manage the traffic fairly and denied acting as a black marketeer (29 Jan 2025, quotes via summary).[^68]
 Q: How do Kuku FM and Pocket FM differ?
 A: Kuku charges Rs 399 a year, over 99% subscription, FY25 revenue Rs 242 crore; Pocket FM sells coins, or episodes opened by watching ads, with almost 80% of revenue from the US and a claimed $500 million-plus run rate (Apr and Oct 2026; Kuku FY26 revenue given as about Rs 1,400 crore does not match).[^59][^57]
 :::
-
 
 ::: sources
 Built on:

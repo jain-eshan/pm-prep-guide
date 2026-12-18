@@ -19,13 +19,9 @@ tags: [industry-playbook, mobility]
 
 Part of the [Mobility and ride-hailing](#i02-mobility) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-Company names in "Asked at" are candidate reports from the book, not confirmed interview records. Questions are paraphrased.
+Company names in "Asked at" come from the book's reports and aren't verified interview records. Questions are paraphrased.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -316,7 +312,6 @@ A: It wins driver sign-ups and avoids commission anger, but the platform earns t
 Q: Name two state-level moves against bike taxis in 2026.
 A: Maharashtra's nine-month all-electric directive and Pune's suspension of Rapido (Oct 2026), and Karnataka's Supreme Court appeal against the High Court's permit-based allowance (Apr 2026).
 :::
-
 
 ::: sources
 Built on:

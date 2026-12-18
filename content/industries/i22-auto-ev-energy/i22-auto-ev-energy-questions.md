@@ -19,19 +19,15 @@ tags: [industry-playbook, auto-ev-and-energy]
 
 Part of the [Auto, EV and energy](#i22-auto-ev-energy) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts that candidates report in the BTC Handbook 2026 and the casebooks, plus several written for this guide on the Cars24, Ola Electric, Ather, Tesla, Tata Power and Uber links, all in the guide's own wording. Rows marked "Reported" come from candidate write-ups on the page named; the handbook groups them by interview year (2026 section from page 69, 2025 from 95, 2024 from 123, 2023 from 147, 2022 from 161), and where an excerpt does not show the company, the row says so. Rows marked "Handbook practice list" are the book's own drills, "Casebook prompt" rows come from a casebook list or worked example, and "Own seed question" rows are the guide's and not reported anywhere. No book holds answers, so every way in here is this guide's own. Page numbers are the PDF page numbers.
+If a row says "Reported", a candidate says they were asked it, and you can see where. The rest are practice questions from handbooks, casebooks and Aced, plus some added here, and each row is labelled. Page numbers are the PDF page numbers.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
 | 1 | Estimation | Estimate how many Tata Nexon EVs were sold in 2023 (the candidate was told afterwards to weigh how thin rural charging is) | Reported, ThoughtSpot, PM round 1 (2025 section) | ISB BTC Handbook 2026, p.110; ISB BTC Handbook 2025, p.41 |
 | 2 | Estimation | Estimate how many EVs were sold in Bangalore in the past year; the candidate asked personal or commercial, then split urban and rural and by age | Reported, PM round 1, on a page that lists ThoughtSpot (2025 section) | ISB BTC Handbook 2026, p.111; ISB BTC Handbook 2025, p.42 |
-| 3 | Estimation | How many public chargers would a rural district of 10 lakh people need if 5 percent of its two-wheelers went electric | Own seed question, built from the rural-infrastructure feedback on p.110 | own seed, not reported |
+| 3 | Estimation | How many public chargers would a rural district of 10 lakh people need if 5 percent of its two-wheelers went electric | Practice, built from the rural-infrastructure feedback on p.110 | Practice, not reported |
 | 4 | Strategy | A car maker owns many physical garages that refurbish and sell second-hand cars: digitise the business and stand apart from Cars24 | Reported, BCG-X, PM round 2, described as a real BCG X case (2023 section) | ISB BTC Handbook 2026, p.150; ISB BTC Handbook 2025, p.81 |
 | 5 | Design | Design a driverless electric vehicle and its safety system for India | Reported, PM round 1 with a VP, listed beside the ThoughtSpot and TVS Motors entries (2024 section) | ISB BTC Handbook 2026, p.144; ISB BTC Handbook 2025, p.75 |
 | 6 | Strategy | It is 2050 and the driverless car is perfected: what problems does Uber face and how does it improve | Reported, Airtel, PM round 1 (2023 section) | ISB BTC Handbook 2026, p.148; ISB BTC Handbook 2025, p.79 |
@@ -43,28 +39,28 @@ These are prompts that candidates report in the BTC Handbook 2026 and the casebo
 | 12 | RCA | Ola sessions per user fell 25 percent in two weeks, in Bangalore only | Handbook practice list (RCA drills) | ISB BTC Handbook 2026, p.183 |
 | 13 | Metrics | You own 10 cabs listed on Uber (the guide's twist: they are electric): what goes on your dashboard | Reported base question, Darwinbox, PM2 round 2 (2025 section); the EV twist is the guide's | ISB BTC Handbook 2026, p.104; ISB BTC Handbook 2025, p.35 |
 | 14 | Pricing | Tesla is both premium and penetration priced in the casebook example: which should it be in India, and at what price | Casebook prompt, XLRI (pricing strategies) | XLRI Prometheus PM Casebook 2025, p.69 |
-| 15 | GTM | Go-to-market for Tesla in India: wedge, supply, demand, charging, when to expand | Own seed question | own seed, not reported |
+| 15 | GTM | Go-to-market for Tesla in India: wedge, supply, demand, charging, when to expand | Practice | Practice, not reported |
 | 16 | GTM | Launch a driverless car service (Google): where, with whom, how to price | Casebook worked example, XLRI | XLRI Prometheus PM Casebook 2025, p.72; XLRI Prometheus PM Casebook 2025, p.74 |
 | 17 | Design | You are a Google PM: design a self-driving car for kids in India | Casebook prompt, IIMB Sigma case book | IIMB Sigma PM Casebook 2025-26, p.33 |
 | 18 | Design | Design a car for the deaf | Casebook prompt, IIMB Sigma case book (tagged Flipkart) | IIMB Sigma PM Casebook 2025-26, p.36 |
 | 19 | Design | Create a new car-buying experience for people who have no time to visit a dealership | Casebook example, XLRI (reversal technique) | XLRI Prometheus PM Casebook 2025, p.34 |
-| 20 | Design | Cars24 supply side: redesign how a private owner sells a car so that more inspected cars get bought | Own seed question | own seed, not reported |
-| 21 | Metrics | Set the north star, inputs and guardrails for Cars24's supply side | Own seed question | own seed, not reported |
-| 22 | RCA | Cars24 seller leads are up 15 percent but cars bought are flat: find the cause | Own seed question | own seed, not reported |
-| 23 | Strategy | Spinny is heading to an IPO on a hub-and-refurbish model: should it add an asset-light marketplace, and how | Own seed question | own seed, not reported |
-| 24 | Strategy | CarDekho earns from listings, loans and insurance while Cars24 and Spinny hold stock: where should CarDekho play | Own seed question | own seed, not reported |
-| 25 | AI | Use AI to price used cars at the moment a seller asks for a quote: design it, and say where a human stays in the loop | Own seed question | own seed, not reported |
-| 26 | Design | Design a battery-health certificate that makes a used EV easier to sell | Own seed question | own seed, not reported |
-| 27 | RCA | Ola Electric service complaints keep rising and share is falling: diagnose and fix | Own seed question | own seed, not reported |
-| 28 | Pricing | Ather runs its plant near full while TVS and Bajaj gain share: hold, raise or cut the price of the Rizta | Own seed question | own seed, not reported |
-| 29 | Improve | A public fast charger sits idle 95 percent of the day: lift utilisation | Own seed question | own seed, not reported |
-| 30 | Design | Design UPI payment at public chargers for a payments app (PhonePe, Paytm or Razorpay) | Own seed question | own seed, not reported |
-| 31 | Strategy | Should Tata Power build its own charging network everywhere or partner with Statiq, ChargeZone and Jio-bp | Own seed question | own seed, not reported |
-| 32 | Strategy | How should Uber bring EV fleets, and later robotaxis, to India | Own seed question (the [mobility](#i02-mobility) brief holds the mobility detail) | own seed, not reported |
-| 33 | Strategy | Flipkart or Zepto wants to move its last-mile fleet to EVs: how, and who owns the vehicles | Own seed question (the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief holds logistics) | own seed, not reported |
-| 34 | Pricing | Would you sell an electric SUV at Rs 10.99 lakh with the battery rented per kilometre | Own seed question | own seed, not reported |
-| 35 | Improve | Improve Android Auto for an Indian EV driver on a long trip | Own seed question (the [Google ecosystem](#i07-google-ecosystem) brief holds Google) | own seed, not reported |
-| 36 | Estimation | How many used cars change hands each month in a Tier 2 city of 10 lakh people, and how many through organised players | Own seed question | own seed, not reported |
+| 20 | Design | Cars24 supply side: redesign how a private owner sells a car so that more inspected cars get bought | Practice | Practice, not reported |
+| 21 | Metrics | Set the north star, inputs and guardrails for Cars24's supply side | Practice | Practice, not reported |
+| 22 | RCA | Cars24 seller leads are up 15 percent but cars bought are flat: find the cause | Practice | Practice, not reported |
+| 23 | Strategy | Spinny is heading to an IPO on a hub-and-refurbish model: should it add an asset-light marketplace, and how | Practice | Practice, not reported |
+| 24 | Strategy | CarDekho earns from listings, loans and insurance while Cars24 and Spinny hold stock: where should CarDekho play | Practice | Practice, not reported |
+| 25 | AI | Use AI to price used cars at the moment a seller asks for a quote: design it, and say where a human stays in the loop | Practice | Practice, not reported |
+| 26 | Design | Design a battery-health certificate that makes a used EV easier to sell | Practice | Practice, not reported |
+| 27 | RCA | Ola Electric service complaints keep rising and share is falling: diagnose and fix | Practice | Practice, not reported |
+| 28 | Pricing | Ather runs its plant near full while TVS and Bajaj gain share: hold, raise or cut the price of the Rizta | Practice | Practice, not reported |
+| 29 | Improve | A public fast charger sits idle 95 percent of the day: lift utilisation | Practice | Practice, not reported |
+| 30 | Design | Design UPI payment at public chargers for a payments app (PhonePe, Paytm or Razorpay) | Practice | Practice, not reported |
+| 31 | Strategy | Should Tata Power build its own charging network everywhere or partner with Statiq, ChargeZone and Jio-bp | Practice | Practice, not reported |
+| 32 | Strategy | How should Uber bring EV fleets, and later robotaxis, to India | Practice (the [mobility](#i02-mobility) brief holds the mobility detail) | Practice, not reported |
+| 33 | Strategy | Flipkart or Zepto wants to move its last-mile fleet to EVs: how, and who owns the vehicles | Practice (the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief holds logistics) | Practice, not reported |
+| 34 | Pricing | Would you sell an electric SUV at Rs 10.99 lakh with the battery rented per kilometre | Practice | Practice, not reported |
+| 35 | Improve | Improve Android Auto for an Indian EV driver on a long trip | Practice (the [Google ecosystem](#i07-google-ecosystem) brief holds Google) | Practice, not reported |
+| 36 | Estimation | How many used cars change hands each month in a Tier 2 city of 10 lakh people, and how many through organised players | Practice | Practice, not reported |
 
 ### A way into each question
 
@@ -253,7 +249,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B7. Driverless electric vehicle for India (Design).** BTC Handbook 2026 p.144[^2], ThoughtSpot, Product Manager R1, as reported.[^2]
 - *Asked.* Design a driverless EV and its safety system for India. The interviewer, a VP with 15 years or more, pressed on fundamentals.
 - *Structure.* Start from first principles: who rides, which trips, what must never fail. Then sensors and fallback, remote help, geofenced routes, safety metrics, rollout.
-- *Bring.* Lane markings are often inconsistent in India, which hurts lane-keeping[^23]. Waymo reached 500,000 paid rides a week by March 2026[^24]. A search turned up no Indian approval path for driverless cars.
+- *Bring.* Lane markings are often inconsistent in India, which hurts lane-keeping[^23]. Waymo reached 500,000 paid rides a week by March 2026[^24].
 - *Strong looks like.* The page says focus on fundamentals and a business sense beyond frameworks. Trap: a gadget list with no economics.
 
 **B8. AI in TVS dealership software (Behavioural, resume).** BTC Handbook 2026 pp.144, 145[^25], TVS Motors, Senior Manager, Lead Digital Owner R1, as reported.[^2][^26]
@@ -283,7 +279,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B12. Petrol pumps Delhi needs in two years (Guesstimate).** BTC Handbook 2026 p.155[^36], Media.net, APM R2, as reported.[^36]
 - *Asked.* How many petrol pumps are needed to serve Delhi's traffic over the next 2 years.
 - *Structure.* Vehicles by type, fuel per vehicle per day, litres a pump serves a day, pumps needed, minus existing pumps. Then adjust for growth and the shift to electric.
-- *Bring.* Delhi EV Policy 2.0 took effect on 1 July 2026 and phases out new petrol two-wheelers from 1 April 2028[^37]. PV EV share was 7.30 percent in October 2026[^38]. The research opened no pump count; label it an assumption.
+- *Bring.* Delhi EV Policy 2.0 took effect on 1 July 2026 and phases out new petrol two-wheelers from 1 April 2028[^37]. PV EV share was 7.30 percent in October 2026[^38]. Label any pump count as an assumption.
 - *Strong looks like.* The page gives no feedback. Trap: assuming fuel demand only grows.
 
 **B13. Market size for an EV battery maker entering India (Guesstimate, design).** BTC Handbook 2026 pp.159, 174[^39], Swiggy, APM R1, as reported.[^40][^41]
@@ -301,7 +297,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B15. Area of the parking lot at Delhi Airport (Guesstimate).** BTC Handbook 2026 p.170[^43], company not named on the page, R2, as reported.[^43]
 - *Asked.* Find the area of the parking lot of an international airport such as Delhi. The round also asked how to explain an app's functions to engineers.
 - *Structure.* Peak cars parked: passengers a day, share arriving by car, average stay. Multiply by area per bay including aisles, then add pick-up lanes and EV bays.
-- *Bring.* The research opened no sourced airport figure, so every input is an assumption. For EV bays: India had about 190 EVs per public station[^14].
+- *Bring.* Every airport input is an assumption. For EV bays: India had about 190 EVs per public station[^14].
 - *Strong looks like.* The page says to converse with the interviewer. Trap: a number with no peak-hour logic.
 
 ## Perform
@@ -389,7 +385,6 @@ A: 10,000+ chargers in 100+ cities after an $18 million round in Feb 2026, but F
 Q: What are the sizes of the used-car market and its organised share?
 A: Redseer puts FY26 at about $35 billion and 6 million units; organised share is 20%, 26% or one-third depending on the source and definition.[^32][^61]
 :::
-
 
 ::: sources
 Built on:

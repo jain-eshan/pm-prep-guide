@@ -19,13 +19,9 @@ tags: [industry-playbook, google]
 
 Part of the [Google ecosystem](#i07-google-ecosystem) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books report for Google and its products, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where the handbook does not name the company clearly, the row says so. "Handbook practice list" and "Practice case" rows are the books' own drills, and "practice (not reported)" rows are the guide's, with no source chip. Round numbers are the ones the write-up gives. Most Google product questions were asked at other companies, because candidates are asked to pick Maps, YouTube or Gmail as a favourite product; the Google rows are the ones marked "Reported, Google".
+If a row says "Reported", a candidate says they were asked it, and you can see where. The rest are practice questions from handbooks, casebooks and Aced, plus some added here, and each row is labelled. Most Google product questions were asked at other companies, because candidates are asked to pick Maps, YouTube or Gmail as a favourite product; the Google rows are the ones marked "Reported, Google".
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -541,7 +537,7 @@ A: Over 1 billion users, announced with Q3 2026 results.[^73]
 Q: How much did Alphabet spend on capex and what is the guide?
 A: $51.4 billion in Q3 2026; full-year 2026 guidance $195 to $205 billion.[^75]
 Q: What were the Indian competition fines on Google?
-A: Rs 1,337.76 crore for Android (Oct 2022) and Rs 936.44 crore for Play billing, cut to Rs 216.69 crore by NCLAT on 28 Mar 2025; Supreme Court outcomes are unconfirmed.[^83][^84]
+A: Rs 1,337.76 crore for Android (Oct 2022) and Rs 936.44 crore for Play billing, cut to Rs 216.69 crore by NCLAT on 28 Mar 2025; Supreme Court outcomes are unclear.[^83][^84]
 Q: What came to Chrome in India on 8 Oct 2026?
 A: Gemini in Chrome on Android with auto browse; desktop supports eight Indian languages.[^85]
 Q: What is new in Google Meet?
@@ -549,7 +545,6 @@ A: Live speech translation expanded to 63 languages with automatic detection, ro
 Q: How did YouTube's ads do in Q3 2026?
 A: $11.21 billion, up 9%, slower than the quarter before.[^1]
 :::
-
 
 ::: sources
 Built on:

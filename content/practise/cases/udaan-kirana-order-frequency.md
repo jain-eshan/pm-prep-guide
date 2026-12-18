@@ -25,18 +25,18 @@ answer_status: none
 
 # Decide whether fewer, bigger kirana orders are good news
 
-In 30 minutes, practise judging a change in how shops order before you call it good or bad: do the sum, name what would make it bad news, and pick a number that can tell the two apart. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+Shops are ordering differently, and you'll be pushed to say whether that's good or bad. Before you do, you'll practise doing the sum, working out what would make it bad news, and picking a number that can tell the two apart. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "At Udaan, kirana retailers are ordering less often than a year ago, but each order is bigger. Is that good news or bad news, and how would you decide?"
 
-**Setting.** Udaan, a business-to-business (B2B) marketplace where kiranas, India's neighbourhood grocery shops, order stock for delivery. An original case written for this guide; every number in it is invented. Give yourself 30 minutes, the length of a typical campus case. The [Retail, FMCG and supply chain brief](#i23-retail-fmcg-supply-chain) covers how kiranas buy.
+**Setting.** Udaan, a business-to-business (B2B) marketplace where kiranas, India's neighbourhood grocery shops, order stock for delivery. This is an original case written for the guide, and every number in it is invented. Take 30 minutes, the length of a typical campus case. For how kiranas buy, read the [Retail, FMCG and supply chain brief](#i23-retail-fmcg-supply-chain).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -62,15 +62,14 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you do the simple sum that shows what changed. Then whether you hold the verdict until you have named what would make it bad news and how you would see it.
+One simple sum shows what changed, and the interviewer wants to see you do it. Then they want you to hold your verdict until you've said what would make it bad news and how you would see it.
 
 ### 2. The shape of a good answer
 
@@ -78,45 +77,45 @@ Whether you do the simple sum that shows what changed. Then whether you hold the
 |---|---|---|
 | Clarify | How does Udaan earn on an order, and what changed on delivery? | About a tenth |
 | Do the sum | What happened to spend per retailer, and what really moved? | About a tenth |
-| Good or bad | What makes this good news, what makes it bad, and which cut separates them? | About a sixth |
-| Hypotheses | What are the likely causes, and what check confirms or kills each? | About a sixth |
+| Good or bad | What makes this good news, what makes it bad, and which split tells them apart? | About a sixth |
+| Hypotheses | What are the likely causes, and what check confirms each or rules it out? | About a sixth |
 | Metric | Which North Star separates the two outcomes, with what guardrails? | About a fifth |
 | Target, stop and test | What level of my metric says the change is working, what drop in the stores most at risk says it is not, and how do I test the cause? | About a sixth |
 | Close | Can I say whether it is good news, and what would change my mind, before the finance head cuts in? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| The verdict | Good news now, bad news now, or conditional | A verdict that names the condition that would flip it |
-| The North Star | Basket size, spend per retailer, orders, contribution | A metric that tells a cheaper way to serve the same demand apart from quiet loss |
-| The cut | Region, category, store size | The cut where the drop is sharpest, asked as a hypothesis |
-| Share of wallet | Ignore it, or find a proxy | A sampled survey plus signals from your own data, with a sample size |
+| The verdict | Good news now, bad news now, or conditional | You gave the condition that would flip it |
+| The North Star | Basket size, spend per retailer, orders, contribution | It tells a cheaper way to serve the same demand apart from quiet loss |
+| How to split | Region, category, store size | You expected the drop to be steepest there, and asked for it as a hypothesis |
+| Share of wallet | Ignore it, or find a proxy | You ran a sampled survey and used signals from your own data, with a sample size |
 
 ### 4. Numbers worth reaching for
 
 - Spend per retailer: orders per retailer x basket size, then and now.
 - Delivery cost: orders a month x cost to serve one order, set against spend to get cost per rupee.
 - Contribution per retailer: margin on baskets minus cost to serve, per active retailer.
-- Test size: retailers per arm and weeks needed to read retention, not just spend.
+- Test size: retailers per arm and weeks needed to read retention as well as spend.
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to do the spend sum before giving any opinion, and say plainly what it shows. They hold the verdict until they have named what would make it bad news and the cut that would reveal it. They pick a metric that can tell a cheaper way of serving the same demand apart from a quiet loss, and set a floor on whatever the bad-news case would erode first. When a lever is closed off, they keep the question and change the test.
+Strong answers tend to do the spend sum before giving any opinion, and say plainly what it shows. They hold the verdict until they've said what would make it bad news and which split would reveal it. They pick a metric that can tell a cheaper way of serving the same demand apart from a quiet loss, and set a floor on whatever the bad-news case would hit first. When a lever is closed off, they keep the question and change the test.
 
 ### 6. Traps
 
-- Calling it early: averages can hide stores buying less from you and more elsewhere. Name the bad-news case first.
+- Calling it early: averages can hide stores buying less from you and more elsewhere, so set out the bad-news case first.
 - A North Star that cannot move: check what the spend sum says before you choose it.
-- Averages only: ask whether the drop is even, and cut where you expect it to differ.
+- Averages only: ask whether the drop is even, and split where you expect it to differ.
 - A stop number with no anchor: tie it to the baseline and label any placeholder.
-- No test of the cause: name the change most likely behind it and test that against a holdout.
+- No test of the cause: pick the change most likely to be behind it and test that against a holdout.
 
 ### 7. Check yourself after you try it
 
 - Did I work out spend per retailer before judging?
-- Did I name what would make this bad news?
-- Did each hypothesis have a check that confirms it and one that kills it?
+- Did I say what would make this bad news?
+- Did each hypothesis have a check that would confirm it and one that would rule it out?
 - Did my North Star have a numerator, a denominator and a window?
 - Did I say how the North Star could rise while things get worse?
 - Did I set a floor on the stores most at risk, and a test of the cause against a holdout?
@@ -124,11 +123,11 @@ Strong answers tend to do the spend sum before giving any opinion, and say plain
 
 ## Score yourself
 
-This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Asks for every number Udaan has | A few asks, each with a reason, and a cut asked as a hypothesis |
+| Investigation | Asks for every number Udaan has | A few questions, each with a reason, and one split asked for as a hypothesis |
 | Metric judgment | "Order value is up, so it is good" | A metric that separates cheaper serving from quiet loss, a floor on the group most at risk, and how it could mislead |
 | Execution | "Monitor retailer behaviour" | A test of the likeliest cause against a holdout, with a stop number tied to the baseline |
 | Communication | Verdict first, reasons later | A conditional verdict with the condition said out loud |

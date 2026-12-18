@@ -25,13 +25,13 @@ answer_status: none
 
 # Use pharmacy orders to grow doctor teleconsults
 
-In 30 minutes, practise turning "use our data" into a product people would agree to, and checking that a doctor's consult pays for itself in pharmacy orders. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+How would you feel if your pharmacy used your medicine history to sell you something? This prompt asks you to "use our data", and you'll practise turning that into a product people would agree to, then checking that a doctor's consult pays for itself in pharmacy orders. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a PM at Tata 1mg. Many people order medicines on our app, but few book a doctor teleconsult with us. How would you use what we know from pharmacy orders to grow teleconsults?"
 
-**Setting.** Tata 1mg, the online pharmacy that also offers teleconsults and lab tests. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Healthcare and pharma brief](#i19-healthcare-pharma) covers online pharmacy and teleconsults.
+**Setting.** Tata 1mg, the online pharmacy that also offers teleconsults and lab tests. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For online pharmacy and teleconsults, read the [Healthcare and pharma brief](#i19-healthcare-pharma).
 
 ## Interviewer kit
 
@@ -64,20 +64,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About 20 minutes in: "The doctors' panel says they will not renew diabetes medicines without a blood test from the last three months." A strong candidate keeps the idea, adds the test before the consult with the customer's consent, times it ahead of the refill date, and says what that does to cost and to the number of steps.
+- About 20 minutes in: "The doctors' panel says they will not renew diabetes medicines without a blood test from the last three months." A strong candidate keeps the idea and adds the test before the consult, with the customer's consent and timed ahead of the refill date. They say what that does to cost and to the number of steps.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you notice that "use what we know" raises consent and trust before the interviewer does, and whether you find a moment where a consult solves the customer's own problem and pays for itself.
+"Use what we know" raises questions about consent and trust, and the interviewer is waiting to see if you bring them up first. They also want you to find a moment where a consult solves the customer's own problem and pays for itself.
 
 ### 2. The shape of a good answer
 
@@ -93,12 +92,12 @@ Whether you notice that "use what we know" raises consent and trust before the i
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| How to use the data | Target people by what they buy, or act at a moment the customer starts | A moment the customer starts and agrees to, with consent asked in the flow |
-| Which customers | Everyone, one-off buyers, chronic customers | A group picked on how often they need a doctor and how much pharmacy business rides on them, said aloud |
-| Price of the consult | Free, at cost, at the usual price | A price checked against the doctor's cost and the orders the consult keeps |
-| What the doctor can do | Approve by default, or decide freely | The doctor decides every time, including saying no, with a clear path when the answer is no |
+| How to use the data | Target people by what they buy, or act at a moment the customer starts | The customer starts it and agrees to it, with consent asked in the flow |
+| Which customers | Everyone, one-off buyers, chronic customers | You said how often they need a doctor and how much pharmacy business depends on them |
+| Price of the consult | Free, at cost, at the usual price | You checked it against the doctor's cost and the orders the consult keeps |
+| What the doctor can do | Approve by default, or decide freely | The doctor decides every time, including saying no, and the customer has a clear path when the answer is no |
 
 ### 4. Numbers worth reaching for
 
@@ -109,13 +108,13 @@ Whether you notice that "use what we know" raises consent and trust before the i
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to raise consent before using any purchase data, then size where pharmacy orders leak today before designing anything. They split customers by how often they need a doctor and look for a moment the customer starts, rather than people to advertise to. The doctor stays in charge of every decision, and the customer chooses what to share. They judge consults by the pharmacy business they keep, and they avoid campaigns built on someone's medicine history.
+Strong answers tend to raise consent before using any purchase data, then size where pharmacy orders leak today before designing anything. They split customers by how often they need a doctor, and look for a moment the customer starts, so there's nobody to advertise to. The doctor stays in charge of every decision, and the customer chooses what to share. They judge consults by the pharmacy business they keep, and they avoid campaigns built on someone's medicine history.
 
 ### 6. Traps
 
-- Targeting by purchase history: it needs consent the customer did not give and can feel intrusive. Start from a moment the customer starts.
-- Free consults for everyone: the count grows and so does the loss. Say who pays the doctor.
-- Automatic renewals: a doctor must decide. Design for the no as well as the yes.
+- Targeting by purchase history: it needs consent the customer did not give and can feel intrusive, so begin with something the customer starts.
+- Free consults for everyone: the count grows and so does the loss. Who pays the doctor?
+- Automatic renewals: a doctor must decide, so design for the no as well as the yes.
 - An idea with no link to the pharmacy: a symptom checker grows nothing the business needs here.
 - Counting consults as the North Star: measure the orders and customers they keep.
 
@@ -124,21 +123,21 @@ Strong answers tend to raise consent before using any purchase data, then size w
 - Did I raise consent and trust before the interviewer did?
 - Did I size the leak in orders and rupees before my first idea?
 - Did I pick one moment on frequency and pain?
-- Could I walk one customer through the flow, including the doctor saying no?
+- Could I take one customer through the flow, including the doctor saying no?
 - Did I check whether a consult pays for itself, and when?
 - Did my main number count the pharmacy orders consults keep, with an opt-out level that would make me stop?
 :::
 
 ## Score yourself
 
-This is a product design case with a business call inside it. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product design case with a business call inside it. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "More consults means more revenue" | Sizes the orders lost at the chosen moment in orders and contribution, and works out when a consult pays back |
 | User-centricity | "Target diabetics with a consult offer" | Splits customers by how often they need a doctor, and picks one moment on frequency and pain, said aloud |
 | Product taste | A symptom checker or a blanket discount | A flow where the doctor decides and the customer consents, a clear answer when the doctor says no, and a reason for each idea dropped |
-| Communication | Consent comes up only when the interviewer asks | Raises consent unprompted, handles the flip without dropping the idea, and ends on the pharmacy number it should move |
+| Communication | Consent comes up only when the interviewer asks | Raises consent without being asked, handles the changed constraint without dropping the idea, and ends on the pharmacy number it should move |
 
 ::: sources
 Built on:

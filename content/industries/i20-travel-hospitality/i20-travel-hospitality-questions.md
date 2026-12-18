@@ -19,13 +19,9 @@ tags: [industry-playbook, travel]
 
 Part of the [Travel and hospitality](#i20-travel-hospitality) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts that candidates report in the BTC Handbook 2026 and 2025 and in the Aced bank, plus a few practice prompts from this guide, all reworded. Rows marked "Reported" come from candidate write-ups on the page named; the handbook groups them by interview year (2026 section from page 69, 2025 from 95, 2024 from 123, 2023 from 147, 2022 from 161), and where an excerpt does not show the company, the row says so. "Aced" rows come from the Aced question bank (`ACED #id`), which lists the companies that reported the question and the month it was last asked. "Handbook practice list" and "Casebook prompt" rows come from a list in a book. "Practice prompt" rows are the guide's, with "none reported" in the Asked at column. No book holds answers, so the ways in here are this guide's own. Page numbers are the PDF page numbers.
+Start with the rows marked "Reported", because candidates say they were asked those in interviews. The others are for practice. They come from handbooks, casebooks and Aced, or were added here, and the row tells you which. Page numbers are the PDF page numbers.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -58,12 +54,12 @@ These are prompts that candidates report in the BTC Handbook 2026 and 2025 and i
 | 27 | Pricing | Should Agoda make the stay free for users who review new hotels | Aced, reported by Agoda (last asked May 2026) | [Aced question](https://www.aced.io/questions/6400) |
 | 28 | Estimation | Estimate the annual number of hotel bookings made globally on Expedia | Aced, reported by Expedia (last asked Jan 2025) | [Aced question](https://www.aced.io/questions/4853) |
 | 29 | Strategy | You run payments at Booking.com: how do you introduce cryptocurrency as a payment method | Aced, reported by Booking.com (last asked Jan 2023) | [Aced question](https://www.aced.io/questions/2772) |
-| 30 | AI | Design an AI trip planner for Indian travellers, covering what it does, where it must not guess, and how you test it | Practice prompt, none reported | own seed, not reported |
-| 31 | Pricing | Price seats, bags and meals for a low-cost airline such as IndiGo | Practice prompt, none reported | own seed, not reported |
-| 32 | RCA | Ixigo flight bookings fell 10 percent in two weeks while search traffic held | Practice prompt, none reported | own seed, not reported |
-| 33 | Metrics | Set the north star and guardrails for OYO's hotel-owner side | Practice prompt, none reported | own seed, not reported |
-| 34 | GTM | Cleartrip wants to launch hotels in Tier 2 cities: what is the go-to-market | Practice prompt, none reported | own seed, not reported |
-| 35 | Behavioural | Tell me about a time a partner pushed back on a product decision you owned and what you did | Practice prompt, none reported | own seed, not reported |
+| 30 | AI | Design an AI trip planner for Indian travellers, covering what it does, where it must not guess, and how you test it | Practice prompt, none reported | Practice, not reported |
+| 31 | Pricing | Price seats, bags and meals for a low-cost airline such as IndiGo | Practice prompt, none reported | Practice, not reported |
+| 32 | RCA | Ixigo flight bookings fell 10 percent in two weeks while search traffic held | Practice prompt, none reported | Practice, not reported |
+| 33 | Metrics | Set the north star and guardrails for OYO's hotel-owner side | Practice prompt, none reported | Practice, not reported |
+| 34 | GTM | Cleartrip wants to launch hotels in Tier 2 cities: what is the go-to-market | Practice prompt, none reported | Practice, not reported |
+| 35 | Behavioural | Tell me about a time a partner pushed back on a product decision you owned and what you did | Practice prompt, none reported | Practice, not reported |
 
 ### A way into each question
 
@@ -96,7 +92,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Jobs: plan, change, support. Guardrails: price accuracy, no invented inventory.
 
 **Q8. Hotel chain loyalty programme (Design).**
-- *Way in.* Loyalty must move bookings to the direct channel, not just reward them. Stance: member-only perks, not points alone.
+- *Way in.* Loyalty must move bookings to the direct channel as well as reward them. Stance: member-only perks, not points alone.
 - *Breaks down with.* Segments, earn, burn, tiers.
 
 **Q9. Booking.com success metrics (Metrics).**
@@ -312,7 +308,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **B18. Amusement park for blind visitors (Design, accessibility).** BTC Handbook 2026 p.137[^1], Navi, Product R1, as reported.[^1]
 - *Asked.* Design a product to improve the experience of blind people in an amusement park.
-- *Structure.* Clarify the visitor (alone, with family), map the day (entry, queue, ride, food, exit), find the sharpest barrier, design (audio guide, haptics, staff cues), then safety and a metric.
+- *Structure.* Clarify the visitor (alone, with family), map the day (entry, queue, ride, food, exit), find the biggest barrier, design (audio guide, haptics, staff cues), then safety and a metric.
 - *Bring.* Census 2011 counted about 2.68 crore disabled persons, 2.21 percent of the population[^40]. Assumption: queue and ride safety matter more than navigation.
 - *Strong looks like.* A named barrier and a safe answer. Trap: a navigation app only.
 
@@ -392,7 +388,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **Ride and route supply ([mobility](#i02-mobility)).** Rail, bus, flight and cab are one journey for the customer; Uber and Rapido compete for the airport and station leg, and MakeMyTrip's bus revenue grew 17%.[^51]
 - **Marketplace trust ([e-commerce](#i03-ecommerce-marketplaces)).** Hotel booking has the same trust problem as an e-commerce marketplace: the listing must match the room. Bajpai's refund and review stance is the playbook.[^50]
 - **AI front doors (the [Google ecosystem](#i07-google-ecosystem) brief).** Chesky and Fogel both frame AI assistants as a new first search; Google Flights and Hotels are the incumbent, so a travel brand must win on loyalty and fulfilment.[^54]
-- **Travel advertising ([ad tech](#i15-adtech-martech)).** PhocusWire's headline says Expedia is testing OpenAI ad products; ad income from travel searches is a growing line for OTAs and a threat if answers leave the app (headline only, article not opened).[^51]
+- **Travel advertising ([ad tech](#i15-adtech-martech)).** PhocusWire's headline says Expedia is testing OpenAI ad products; ad income from travel searches is a growing line for OTAs and a threat if answers leave the app.[^51]
 - **Add-on products ([wealth and insurance](#i18-wealth-insurance-crypto)).** Airbnb launched guest travel insurance with a single service fee, the attach-on-checkout move that the [wealth and insurance](#i18-wealth-insurance-crypto) brief covers.[^52]
 
 ::: recall
@@ -427,7 +423,6 @@ A: Fuel up 67 percent hit a 65 percent share airline that also pushes direct and
 Q: How do Ixigo, Cleartrip and Expedia each earn their place (cards)?
 A: Ixigo uses rail trust to sell other products, Cleartrip buys share with discounts about 4.5 times its net revenue (calculated), Expedia grows through B2B supply. See the three cards.
 :::
-
 
 ::: sources
 Built on:

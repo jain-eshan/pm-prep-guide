@@ -9,7 +9,7 @@ status: researched-unchecked
 as_of: 2026-10-29
 edited: 2026-12-18
 answer_status: draft
-summary: Answer "how would you launch X" with one first customer, a reason to switch, operations that can keep the promise, a staged rollout and a number that would make you stop.
+summary: Answer "how would you launch X" by picking one first customer, a reason they'd switch, operations that can keep the promise, a staged rollout and a number that would make you stop.
 prereqs: [b9-strategy]
 group: question-types
 question_type: gtm
@@ -19,28 +19,28 @@ tags: [gtm, launch, positioning, icp, channels, marketplace-supply, phased-rollo
 
 # Go-to-market and launch
 
-After this page you can take any "how would you launch X" question, pick the first customer, say why they would switch, plan channels, operations and a staged rollout, and name the number that would make you stop. Reading takes about 20 minutes; the practice prompts at the end fill a week.
+"How would you launch X" often comes when you think you've finished the case. Most people reach for ads and offers, because marketing is the part of a launch we all see. Then the interviewer asks who is going to cook a meal in time for 10-minute delivery, and there's no plan for that. This page shows you how to pick the first customer, say why they'd switch, plan channels, operations and a staged rollout, and name the number that would make you stop. It takes about 20 minutes to read.
 
 ::: try
 **Test yourself first.** You are a product manager (PM) at Zomato: "How would you launch 10-minute food delivery?" Take 60 seconds, no notes. Write down who you would launch it to first, and the one thing most likely to make the whole launch fail.
 
-The worked answer below returns to this question. Check then whether your "one thing" was about marketing or about operations.
+The worked answer below uses this question. Check then whether your "one thing" was about marketing or about operations.
 :::
 
 ## What the interviewer is testing
 
-A go-to-market (GTM) answer is a plan to put one product in front of one kind of customer, persuade them to switch, and prove it works before you spend big. The ISB handbook says these questions usually come at the end of a design or strategy problem ("you built X, now take it to market") and test strategy, operations, marketing and product sense together.[^1] One point from the XLRI casebook is worth carrying in: launches usually go wrong when a business assumes a need that is not there.[^2]
+A go-to-market (GTM) answer is a plan to put one product in front of one kind of customer, get them to switch, and prove it works before you spend big. The ISB handbook says these questions usually come at the end of a design or strategy problem ("you built X, now take it to market") and test strategy, operations, marketing and product sense together.[^1] I'd also keep a point from the XLRI casebook in mind: launches usually go wrong when a business assumes a need that isn't there.[^2]
 
 What gets scored:
-- **Sharpness.** You pick one first customer instead of "everyone in India".
-- **Reason to switch.** You can say why this customer would change what they do today.
+- **Who you launch to.** You pick one first customer instead of "everyone in India".
+- **Why they'd switch.** You can say what would make this customer change what they do today.
 - **Realism.** A company could actually run your channels and operations.
-- **Sequencing.** You start small, learn, then widen, with a check at each stage.
+- **The order you do things in.** You start small, learn, then widen, with a check at each stage.
 - **Measurement.** You know what success and failure look like before launch.
 
 ## The approach
 
-You will not have time for all of it, so say your structure first and let the interviewer steer you to a part or two.[^3]
+You won't have time for all of it, so say your structure first and let the interviewer steer you to a part or two.[^3]
 
 ::: say
 "I'll cover who we launch to first and why, how we reach them, price, what has to be true on the ground, how we roll out and how we know it's working. Tell me if you want to go deep on one."
@@ -62,17 +62,17 @@ steps:
 
 ### 1. Clarify what is launching
 
-Three situations call for a GTM plan: a new product in an existing market, an existing product in a new market, or a new feature for existing users.[^2][^4] Ask which one, what the launch should achieve (proof of demand, quick profit, or goodwill at the cost of slower growth), what limits you, and whether this is a limited or a full version.[^5] The IIMA prepbook frames this as what, why, who and how.[^6]
+You need a GTM plan when there's a new product in an existing market, an existing product in a new market, or a new feature for existing users.[^2][^4] Ask which one this is and what the launch should achieve (proof of demand, quick profit, or goodwill at the cost of slower growth). Also ask what limits you, and whether this is a limited or a full version.[^5] The IIMA prepbook frames this as what, why, who and how.[^6]
 
-Then check that it should launch at all. In a reported Airtel round about partnering with a real-money gaming company, the candidate first argued whether the partnership helps both sides, then how to partner and with which products, and only then planned before, during and after launch, with the revenue model.[^7] Skip "should we" and a weak idea sinks the whole plan.
+Then check that it should launch at all. In a reported Airtel round about partnering with a real-money gaming company, the candidate first argued whether the partnership helps both sides, then how to partner and with which products. Only then did they plan before, during and after launch, with the revenue model.[^7] If you skip "should we" and the idea is weak, the rest of your plan goes down with it.
 
 ### 2. Pick the first customer
 
-Choose one segment, meaning one group of customers who share a need, and say why them. A good first segment has a sharp pain, is easy to reach and sits next to what the company already does. For 10-minute delivery, the ISB handbook's own example is breakfast for working professionals, who have no time to wait or cook.[^8]
+Choose one segment, meaning one group of customers who share a need, and say why them. I'd look for a group that feels the problem badly, is easy to reach and is close to what the company already does. For 10-minute delivery, the ISB handbook's own example is breakfast for working professionals, who have no time to wait or cook.[^8]
 
-Geoffrey Moore compares this to starting a fire. When growth stalls, the temptation is to take any customer you can find, like running a lit match back and forth under a log. Hold the match to a small pile of kindling until that burns.[^9] Then extend next door: the same customer with a new use, or the same use with a new kind of customer.[^10] In business-to-business (B2B) selling this first target is called the ideal customer profile: the customer who gets a large benefit and returns enough value to make the business profitable.[^11]
+Geoffrey Moore compares this to starting a fire. When growth stalls, it's tempting to take any customer you can find, which is like running a lit match back and forth under a log. He'd have you hold the match to a small pile of kindling until that burns.[^9] Then extend next door: the same customer with a new use, or the same use with a new kind of customer.[^10] In business-to-business (B2B) selling this first target is called the ideal customer profile, which means the customer who gets a large benefit and returns enough value to make the business profitable.[^11]
 
-Frequency of use matters too, and it is why Flipkart and Amazon chase quick commerce, which is delivery in minutes.[^12]
+Think about how often they'd use it, too. Frequency is why Flipkart and Amazon chase quick commerce, which is delivery in minutes.[^12]
 
 ::: say
 "I'd start with working professionals at breakfast. Lunch for the same people comes next."
@@ -80,46 +80,46 @@ Frequency of use matters too, and it is why Flipkart and Amazon chase quick comm
 
 ### 3. Say why they would switch
 
-Positioning answers "why should this person change what they do". April Dunford starts from the alternatives: if your product did not exist, what would the customer do? Often it is the way things are now, such as a spreadsheet or a manual process, and no rival product at all. Then say what you do differently and why that matters to them.[^13] A software product management course at ISB adds two checks. The real alternative is often Excel, WhatsApp, a person or living with the problem. And avoid fighting on the leader's strengths: a "cheaper delivery app" gets compared on catalogue and price, while "your local kirana online" is compared with the walk down the street.[^14]
+Positioning answers "why should this person change what they do". April Dunford starts from the alternatives: if your product did not exist, what would the customer do? Often there's no rival product at all, and they'd carry on as they are, with a spreadsheet or a manual process. Then say what you do differently and why that matters to them.[^13] A software product management course at ISB adds two checks. The real alternative is often Excel, WhatsApp, a person or living with the problem. And avoid fighting on the leader's strengths, because a "cheaper delivery app" gets compared on catalogue and price, while "your local kirana online" is compared with the walk down the street.[^14] She has also written that marketing, product, sales and founders often name different competitors, so go by what the customer would do without you.[^28]
 
-Dunford also says you often lose to indecision, because customers fear making a mistake more than they fear missing out. Offer a trial, a guarantee or a small first purchase.[^15] A new company often starts as a niche player in an existing category, because people already know what it is.[^16]
+Dunford also says you often lose to indecision, because customers fear making a mistake more than they fear missing out. So offer a trial, a guarantee or a small first purchase.[^15] A new company often starts as a niche player in an existing category, since people already know what that category is.[^16]
 
-Then say it in one breath with IIMA's template: for this customer with this need, our product is this kind of thing and gives this benefit; unlike the main alternative, it does this differently.[^17] Add why they would switch now: a technology that has become good enough, or a change in habits or rules. The why-now check is reported from [Exponent's PM course](https://www.aced.io/courses/pm). Say: "Today they skip breakfast or wait for a normal delivery."
+Then put it in one sentence. IIMA's template goes: for this customer with this need, our product is this kind of thing and gives this benefit; unlike the main alternative, it does this differently.[^17] Add why they'd switch now, which could be a technology that has become good enough, or a change in habits or rules. The why-now check is reported from [Exponent's PM course](https://www.aced.io/courses/pm). Say: "Today they skip breakfast or wait for a normal delivery."
 
 ### 4. Choose channels
 
-A channel is a route by which customers hear of you and try you. Split channels two ways: existing users against new ones, online against offline.[^8]
+A channel is a route by which customers hear of you and try you. The easiest way to lay them out is existing users against new ones, and online against offline.[^8]
 
 | | Existing users | New users |
 |---|---|---|
 | Online | In-app banner, push notification, email, home-screen tile | Search and social ads, creators, referrals |
 | Offline | Prompts from delivery partners, inserts in packaging | Hoardings near the first cluster, office and college tie-ups, local events |
 
-For a feature in a busy app, start with your own users, because reaching them is nearly free. For new users, ask where the first segment already spends time, and check you have a channel for each stage: awareness, interest, decision and adoption.[^18]
+For a feature in a busy app, I'd start with your own users, because reaching them is nearly free. For new users, ask where the first segment already spends time, and check you have a channel for each stage: awareness, interest, decision and adoption.[^18]
 
-The ISB course adds discipline. Run channels one at a time and judge each on cost per activated user, meaning a user who has reached first real use. Prefer attention you own or earn to paid ads, because paid needs a known lifetime value (what a customer earns you over time) or a budget you can afford to lose. For the first 100 users, recruit one at a time from WhatsApp groups, forums, Reddit and friends, and do the work behind the product by hand.[^14]
+The ISB course is strict about testing channels. Run them one at a time and judge each on cost per activated user, meaning a user who has reached first real use. Prefer attention you own or earn to paid ads, because paid needs a known lifetime value (what a customer earns you over time) or a budget you can afford to lose. For the first 100 users, recruit one at a time from WhatsApp groups, forums, Reddit and friends, and do the work behind the product by hand.[^14]
 
-Then say who does the selling. In a product-led motion the product itself gets and keeps users, as Calendly and Slack do. In a sales-led one, marketing draws interest and salespeople convert it.[^19] Go product-led when someone can try the product alone and get value fast, and sales-led when a company buys through a long approval path. Elena Verna's product-led sales sits between: the product wins and activates customers, then hands sales the accounts whose volume, speed or breadth of use shows they are ready.[^20] Say: "Our own users first, and one channel for new ones at a time."
+Then say who does the selling. In a product-led motion the product itself gets and keeps users, as Calendly and Slack do. In a sales-led one, marketing draws interest and salespeople convert it.[^19] Go product-led when someone can try the product alone and get value fast, and sales-led when a company buys through a long approval path. Elena Verna's product-led sales is in between: the product wins and activates customers, then hands sales the accounts whose volume, speed or breadth of use shows they are ready.[^20] Say: "Our own users first, and one channel for new ones at a time."
 
 ### 5. Set price and offers
 
-Keep this short unless [pricing](#b11-pricing) is the whole question. Pick a logic: value-based (near what the customer gains, or pays today to solve the problem), competitor-based (near rivals, trading share against margin) or dynamic (price moves with demand). IIMA advises against cost plus a margin in launch cases.[^21] Add an offer, such as a free trial or a first-order discount, and say what it costs and what behaviour it buys.[^8] Say: "I'd price near what they pay today, and discount only to earn a second try."
+Keep this short unless [pricing](#b11-pricing) is the whole question. Pick how you'll set the price: value-based (near what the customer gains, or pays today to solve the problem), competitor-based (near rivals, trading share against margin) or dynamic (price moves with demand). IIMA advises against cost plus a margin in launch cases.[^21] If you add an offer, such as a free trial or a first-order discount, say what it costs and what behaviour you get for the money.[^8] Say: "I'd price near what they pay today, and discount only to earn a second try."
 
 ### 6. Make the promise deliverable
 
-In a marketplace, which connects buyers with sellers, or in a new category, supply matters as much as demand. The handbook asks, for 10-minute delivery, how meals will be ready in time, which restaurants come first and why they would join.[^3] Casey Winters describes a heavily managed marketplace as one where the company hires the drivers and runs the logistics, so it carries out the transaction instead of only introducing buyer and seller.[^22] Delivery businesses are like this, which is why operations can decide the launch. Say: "Who supplies this, and why would they join?"
+In a marketplace, which connects buyers with sellers, or in a new category, supply matters as much as demand. For 10-minute delivery, the handbook asks how meals will be ready in time, which restaurants come first and why they would join.[^3] Casey Winters describes a heavily managed marketplace as one where the company hires the drivers and runs the logistics, so it carries out the transaction instead of only introducing buyer and seller.[^22] Delivery businesses are like this, which is why operations can decide the launch. Say: "Who supplies this, and why would they join?"
 
 ### 7. Roll out in stages, with a gate
 
-Plan before, during and after launch.[^23][^24] Before launch, seed supply, test with insiders and build awareness cheaply. At launch, start limited: one city or cluster of streets, an invited group or a trimmed version. After launch, measure, then widen, fix or stop. A gate is the bar you must clear before you widen. Know how you would roll back a release and who needs to be told.[^14] Say: "One city first, and we widen only when the gate is passed."
+Plan before, during and after launch.[^23][^24] Before launch, line up supply, test with insiders and build awareness cheaply. At launch, start limited, with one city or cluster of streets, an invited group or a trimmed version. After launch, measure, then widen, fix or stop. A gate is the bar you must clear before you widen. Know how you would roll back a release and who needs to be told.[^14] Say: "One city first, and we widen only when the gate is passed."
 
 ### 8. Measure, set a stop rule, name risks
 
-Decide before launch what you will watch: activation (first real use), repeat use, cost to acquire a customer, contribution (what is left from an order after the costs that come with it) and operating quality, such as promised time met and cancellations. Exponent's course also counts time to second use. Say how you will judge success and what you will do if you miss it.[^23] Then give a stop rule with a number: "If fewer than X in 100 first-time users reorder within 30 days in the pilot, we pause and fix before widening."
+Decide before launch what you'll watch. I'd cover activation (first real use), repeat use, cost to acquire a customer, contribution (what is left from an order after the costs that come with it) and operating quality, such as promised time met and cancellations. Exponent's course also counts time to second use. Say how you'll judge success and what you'll do if you miss it.[^23] Then give a stop rule with a number: "If fewer than X in 100 first-time users reorder within 30 days in the pilot, we pause and fix before widening."
 
 Name two or three risks (law, operations, a rival's reply, or cannibalisation, meaning lost sales of your own products) with an early signal for each.
 
-**When not to run all eight.** If the question is whether to enter at all, that is [strategy](#b9-strategy). If you are asked for one part, answer it and name the rest in a line. The handbook allows memory aids such as 3C (company, customers, competitors), 4P (product, price, place, promotion) and segment, target and position, and warns against applying them blindly.[^8] In an ISB interview a candidate used 4P to plan an offline laundry service for students, and was then pressed on students who feel lazy, cancel bookings or do not show up.[^25]
+**When not to run all eight.** If the question is whether to enter at all, that's [strategy](#b9-strategy). If you're asked for one part, answer it and name the rest in a line. The handbook allows memory aids such as 3C (company, customers, competitors), 4P (product, price, place, promotion) and segment, target and position, and warns against applying them blindly.[^8] In an ISB interview a candidate used 4P to plan an offline laundry service for students, and was then pressed on students who feel lazy, cancel bookings or do not show up.[^25]
 
 ## Worked answer
 
@@ -139,7 +139,7 @@ The prompt is the one you tried, built on an ISB handbook question.[^26] The num
 **Operations.** "This is where it lives or dies. Restaurants have to cook ahead, so I'd use a trimmed menu of items that hold well: rolls, idli, sandwiches, bowls. I'd sign a small set of restaurants within about 1.5 km of each cluster, and their reason to join is guaranteed volume at breakfast, usually their slow hour. Riders wait in that pocket so pickup is instant."
 
 ::: why
-It builds supply as seriously as demand and gives the restaurant a reason of its own.[^3]
+This takes supply as seriously as demand, and gives the restaurant a reason of its own to join.[^3]
 :::
 
 **The interviewer pushes.** "You're parking riders in a small pocket for a breakfast rush. What are they doing at 11? That idle time will wreck your margin."
@@ -147,7 +147,7 @@ It builds supply as seriously as demand and gives the restaurant a reason of its
 **The correction.** "You're right, and I'd change the supply plan. No riders are held only for this. I'd pick clusters where normal orders already keep riders close by, offer the 10-minute menu only in set breakfast and lunch hours, and show a normal ETA (estimated time of arrival) for the rest of the day. I'd count rider waiting time inside contribution per order. A cluster that can't keep the promise this way is dropped."
 
 ::: why
-The goal stays and the plan changes. Defending the waiting riders would have ignored the cost the interviewer named.
+The goal stays and the plan changes. If you'd defended the waiting riders, you'd have ignored the cost the interviewer had just named.
 :::
 
 **Rollout.** "Before launch: 3 to 4 clusters, a few dozen partner restaurants, testing with staff and friendly users. Pilot: those clusters for 6 to 8 weeks. Gate: promised time met on at least 90 percent of orders, cancellations under an agreed level, repeat orders within 14 days above a set level, and contribution per order not negative after offers. Pass, and we widen across Bengaluru, then to other metros. Fail, and we fix supply first. I'd set the real numbers with the operations team."
@@ -155,7 +155,7 @@ The goal stays and the plan changes. Defending the waiting riders would have ign
 **Measures and risks.** "I'd watch first orders, repeat within 14 days, cost per new customer, contribution per order, on-time rate and cancellations. Stop rule: if on-time falls below 90 percent we pause, because the promise is the product. Three risks: food quality drops when rushed, so watch freshness ratings; a rival matches the offer, so watch orders lost in pilot clusters; and the new option only moves orders Zomato already had, so watch whether these customers order more in total."
 :::
 
-Compare with your 60 seconds. If your one thing was an ad campaign, you missed the likelier failure, which is supply.
+Now look at what you wrote in 60 seconds. If your one thing was an ad campaign, you missed the likelier failure, which is supply.
 
 ## Weak vs strong
 
@@ -176,34 +176,34 @@ The same question answered two ways: "How would you launch Stories on Blinkit?"[
 :::
 
 ::: trap
-**Listing tactics first.** Ads and offers with no argument behind them. **Fix:** write the positioning sentence, then test each channel against it.
+**Listing tactics first.** You suggest ads and offers, and there's no argument behind them. **Fix:** write the positioning sentence, then test each channel against it.
 :::
 
 ::: trap
-**Ignoring supply.** In marketplaces and new categories, demand shows up and nothing arrives. **Fix:** ask who supplies, why they join and whether they can keep the promise.[^3]
+**Ignoring supply.** In marketplaces and new categories, the customers show up and there's nothing to give them. **Fix:** ask who supplies, why they join and whether they can keep the promise.[^3]
 :::
 
 ::: trap
-**Launching everywhere at once.** No pilot and no gate. **Fix:** start with one group or city, set thresholds and say what you do if they are missed.
+**Launching everywhere at once.** If there's no pilot and no gate, you can't stop early. **Fix:** start with one group or city, set thresholds and say what you'll do if they're missed.
 :::
 
 ::: trap
-**Vanity metrics.** Downloads and awareness decide nothing. **Fix:** tie each metric to a decision.
+**Vanity metrics.** Nobody decides anything from downloads or awareness. **Fix:** tie each metric to a decision.
 :::
 
 ## When the question changes
 
-- **B2B.** There is a buyer, a user and often someone who can block the deal. Launch is slower: a low-risk pilot with a few customers, someone inside one who wants it to work, and often a security review.[^15] Success is pilots turning into contracts. Count trade shows, sales staff and a 3 to 6 month sales cycle in customer acquisition cost (CAC). Payback is CAC divided by monthly gross margin per customer.[^14]
-- **Marketplace.** Phase by city and by side, seeding the harder side first. If one supplier would serve all the demand, buyers have no reason to want more sellers, so plan what keeps both sides active.[^27]
-- **Hardware.** Add lead time, stock, retail, service and warranty. A launch is hard to undo, so pre-orders and small production runs act as your pilot.
-- **AI features.** Cost per use matters, quality varies and trust comes slowly. Start with a small group, keep a fallback and track failures.
-- **Health, and smaller Indian cities (Tier 2 and 3).** Ask early which rules apply, since medical device, telemedicine, online pharmacy and health data rules can decide what you may launch. A first-time user in a small town may trust the local doctor or chemist more than an app, so the doctor is a channel. Plan for field teams, local language and cash, and pilot with one clinic or town.
+- **B2B.** There's a buyer, a user and often someone who can block the deal, so launches are slower. Plan a low-risk pilot with a few customers and someone inside one who wants it to work, and often a security review.[^15] You've succeeded when pilots turn into contracts. Count trade shows, sales staff and a 3 to 6 month sales cycle in customer acquisition cost (CAC). Payback is CAC divided by monthly gross margin per customer.[^14]
+- **Marketplace.** Go city by city and side by side, starting with the side that's harder to get. If one supplier would serve all the demand, buyers have no reason to want more sellers, so plan what keeps both sides active.[^27]
+- **Hardware.** Add lead time, stock, retail, service and warranty. You can't easily undo a hardware launch, so use pre-orders and small production runs as your pilot.
+- **AI features.** Every use costs money, quality varies and people are slow to trust it. Start with a small group, keep a fallback and track failures.
+- **Health, and smaller Indian cities (Tier 2 and 3).** Ask early which rules apply, since medical device, telemedicine, online pharmacy and health data rules can decide what you may launch. A first-time user in a small town may trust the local doctor or chemist more than an app, so treat the doctor as a channel. Plan for field teams, local language and cash, and pilot with one clinic or town.
 
 ## Practise
 
-**Time box.** A full live answer takes six to eight minutes and ends with the first cluster and the number that would stop you.
+**Time box.** Take six to eight minutes for a full live answer, and end with the first cluster and the number that would stop you.
 
-**Score yourself.** Run one prompt on a timer and score each row from 1 to 5. Any row at 2 is your next drill.
+**Score yourself.** Run one prompt on a timer and score each row from 1 to 5. If a row is at 2, practise that next.
 
 | Criterion | A 2 sounds like | A 5 sounds like |
 |---|---|---|
@@ -227,7 +227,7 @@ The same question answered two ways: "How would you launch Stories on Blinkit?"[
 
 ::: recall
 Q: Why start with one narrow segment?
-A: A sharp pain and easy reach let you learn whether it works before you widen to the group next to it.[^9]
+A: If they feel the problem badly and are easy to reach, you learn whether it works before you widen to the group next to it.[^9]
 Q: How does Dunford find the competitive alternative?
 A: She asks what customers would do if you did not exist. Often it is the way they manage today.[^13]
 Q: Why does supply matter so much in a marketplace launch?
@@ -258,7 +258,7 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
-Cited: 0 web sources, 8 podcast moments, 0 subscriber articles (all in the footnotes)
+Cited: 0 web sources, 8 podcast moments, 1 subscriber article (all in the footnotes)
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
@@ -290,3 +290,4 @@ Casebooks and handbooks are not hosted here. [Ask for a copy through the contact
 [^25]: ISB BTC Handbook 2024, p.54
 [^26]: ISB BTC Handbook 2024, p.25-26
 [^27]: [Lenny's Podcast, Casey Winters, 01:01:38](https://www.youtube.com/watch?v=QMFvz8utx-Q&t=3698s)
+[^28]: [A guide to advanced B2B positioning, by April Dunford, Lenny's Newsletter, 2026](https://www.lennysnewsletter.com/p/a-guide-to-advanced-b2b-positioning) (subscriber article)

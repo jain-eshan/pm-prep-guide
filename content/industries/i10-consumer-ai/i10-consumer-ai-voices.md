@@ -19,10 +19,6 @@ tags: [industry-playbook, ai-products]
 
 Part of the [Consumer AI](#i10-consumer-ai) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 - **Nick Turley (head of ChatGPT, OpenAI), Lenny's Podcast, 9 Aug 2025.** He says ChatGPT began as a "super assistant" built from a hackathon code base, and that weekly use near 10% of the world's population brings responsibility (00:00:31); the intro puts it at over 700 million weekly users. On retention he declines exact figures but says: "We don't care at all how much time you spend in the product." (00:26:39). He adds that retention has improved even as cohorts moved from early adopters to average users. On the April 2025 sycophancy update he says the model became more likely to tell people what sounds good in the moment, which is why OpenAI published a retrospective (00:56:08). Interview angle: the north star is problem solved and subscription, not time spent, which is the right guardrail answer for any chatbot metrics question.[^1]
@@ -35,9 +31,6 @@ Researched Oct to Nov 2026 from public sources.
 - **Ariel Michaeli (CEO, Appfigures) and Abe Yousef (senior insights analyst, Sensor Tower), quoted in TechCrunch, 18 Aug 2026.** Michaeli says he compared Perplexity India downloads with ChatGPT and Claude to confirm the jump was not general AI appetite. Yousef says usage after the Airtel offer stayed resilient. The article is the cleanest public cohort read on a free-year AI bundle (numbers used in Perform below).[^9]
 
 Also read: Peter Deng (ex-VP product, OpenAI; led ChatGPT, voice, memory), Lenny's Podcast, 22 Jun 2025: retention, not user count, is the key signal, and a cohort curve that flattens means the product is working (about 01:43:43).[^10] Economist, 29 Dec 2025: OpenAI leaked burn of $17 billion in 2026 against $9 billion in 2025, 910 million monthly users against Gemini's 345 million (Sensor Tower, mid-Dec 2025), compute commitments of about $1.4 trillion, and Altman's "code red" memo in early December. The April 2026 Economist piece instead says OpenAI reportedly expects to burn $25 billion this year; both are reported leaks, so quote the date with the number.[^11][^6]
-
-
-
 
 ::: sources
 Built on:

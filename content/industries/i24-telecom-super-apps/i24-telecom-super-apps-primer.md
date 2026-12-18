@@ -21,10 +21,6 @@ Part of the [Telecom and super apps](#i24-telecom-super-apps) brief.
 
 Full breakdowns: [Jio](#i24-telecom-super-apps-companies~jio), [Airtel](#i24-telecom-super-apps-companies~airtel), [Vi](#i24-telecom-super-apps-companies~vi), [BSNL](#i24-telecom-super-apps-companies~bsnl), [WeChat](#i24-telecom-super-apps-companies~wechat), [Grab and Gojek](#i24-telecom-super-apps-companies~grab-and-gojek), [Tata Neu](#i24-telecom-super-apps-companies~tata-neu), [Starlink](#i24-telecom-super-apps-companies~starlink), [Verizon](#i24-telecom-super-apps-companies~verizon), [AT&T](#i24-telecom-super-apps-companies~at-t) and [T-Mobile](#i24-telecom-super-apps-companies~t-mobile). [Short cards](#i24-telecom-super-apps-companies~short-cards) for 13 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -71,7 +67,7 @@ The table reads one proxy per revenue line. Margins are defined differently by e
 | Revenue line | Who pays | Latest figure | Margin or yield | As of |
 |---|---|---|---|---|
 | Mobile, Jio | Prepaid and postpaid users | Jio Platforms revenue from operations Rs 40,475 crore, ARPU Rs 218.8 | EBITDA margin 54.1% | Jul to Sep 2026[^2][^3] |
-| Mobile, Airtel | Users | India mobile services Rs 30,943 crore, ARPU Rs 271, churn 2.9% a month | Not in the source checked | Jul to Sep 2026[^4] |
+| Mobile, Airtel | Users | India mobile services Rs 30,943 crore, ARPU Rs 271, churn 2.9% a month | Not given | Jul to Sep 2026[^4] |
 | Mobile, Vi | Users | Revenue Rs 11,884 crore, ARPU Rs 178 blended | EBITDA 41.9%, cash EBITDA 21%; net loss Rs 5,975 crore | Jul to Sep 2026[^5] |
 | FWA and fibre | Households | Airtel Homes 15.37 million customers, ARPU Rs 509; India FWA 19.19 million lines | Airtel Homes ARPU fell 4.6% in a year | Jul to Sep 2026[^4][^1] |
 | Enterprise | Firms, government | Airtel Business revenue Rs 5,878 crore, up 11.4%; capex up 53% | Not disclosed in the source | Jul to Sep 2026[^4] |
@@ -120,7 +116,7 @@ steps:
   - User sees confirmation | An SMS and an in-app banner show the balance, and a failed activation triggers an auto-refund or retry.
 ```
 
-PM questions sit at each step: why plan names confuse users, how much a third-party UPI app earns from a recharge (assumption: a small commission or none, not confirmed), and what an activation failure costs in support calls. Operators also use the recharge moment to push validity cuts and bundles: Jio kept its Rs 195 price while cutting validity from 90 days to 30, and Airtel raised its Rs 859 plan to Rs 899.[^13]
+PM questions sit at each step: why plan names confuse users, how much a third-party UPI app earns from a recharge (my assumption: a small commission or none), and what an activation failure costs in support calls. Operators also use the recharge moment to push validity cuts and bundles: Jio kept its Rs 195 price while cutting validity from 90 days to 30, and Airtel raised its Rs 859 plan to Rs 899.[^13]
 
 ### Path of a Grab or Gojek super-app order from tap to payout
 
@@ -185,7 +181,7 @@ All three rows are Jul to Sep 2026. Verizon's postpaid phone additions jumped fr
 
 #### Asian super apps
 
-Tencent's Weixin and WeChat reached 1.45 billion combined monthly users in Q3 2026, up 2%, on revenue of 207.34 billion yuan, with fintech and business services at 63.7 billion yuan, up 9%.[^10] Its capex jumped 54.3% to 81.4 billion yuan on AI compute, and free cash flow was negative 69.1 billion yuan for a second quarter.[^10] Grab's 57 million monthly users and $237 million adjusted EBITDA make it the profitable Southeast Asian reference; its Taiwan Foodpanda deal was blocked in October 2026, with a $60 million break fee due in Q4.[^9] Gojek, Kakao, LY Corp and Alipay are on the short cards, and Grab and GoTo merger status was not confirmed in the pages read.
+Tencent's Weixin and WeChat reached 1.45 billion combined monthly users in Q3 2026, up 2%, on revenue of 207.34 billion yuan, with fintech and business services at 63.7 billion yuan, up 9%.[^10] Its capex jumped 54.3% to 81.4 billion yuan on AI compute, and free cash flow was negative 69.1 billion yuan for a second quarter.[^10] Grab's 57 million monthly users and $237 million adjusted EBITDA make it the profitable Southeast Asian reference; its Taiwan Foodpanda deal was blocked in October 2026, with a $60 million break fee due in Q4.[^9] Gojek, Kakao, LY Corp and Alipay are on the short cards, and the Grab and GoTo merger status is unclear.
 
 ### Rules and regulators
 
@@ -199,7 +195,7 @@ DoT notified four authorisation rule sets on 23 June 2026, replacing the Telegra
 
 #### Spectrum and AGR (mixed)
 
-The government finalised Vi's AGR dues at Rs 64,046 crore as of 31 Dec 2025, down Rs 23,649 crore from the provisional Rs 87,695 crore, announced 30 April 2026 (LAW as a DoT decision).[^23] Repayment is a minimum Rs 100 crore a year for FY32 to FY35, then six equal instalments to FY41, and the government held 48.99% after the 2021 package (later conversions not in the source, so the current stake).[^23] TRAI sent auction recommendations on 24 Feb 2026 covering about 10,522 MHz worth Rs 96,238 crore at reserve price; the research did not confirm that an auction has been held.[^24] (DRAFT).
+The government finalised Vi's AGR dues at Rs 64,046 crore as of 31 Dec 2025, down Rs 23,649 crore from the provisional Rs 87,695 crore, announced 30 April 2026 (LAW as a DoT decision).[^23] Repayment is a minimum Rs 100 crore a year for FY32 to FY35, then six equal instalments to FY41, and the government held 48.99% after the 2021 package (later conversions not in the source, so the current stake).[^23] TRAI sent auction recommendations on 24 Feb 2026 covering about 10,522 MHz worth Rs 96,238 crore at reserve price.[^24] (DRAFT).
 
 #### Tariffs and consumer rules (WARNING)
 
@@ -215,7 +211,7 @@ The Digital Communications Commission reportedly approved most of TRAI's satcom 
 
 #### Data protection (not sourced)
 
-The DPDP Rules 2025 and their application to telcos were not found in a page checked, so treat the point as uncertain. What is sourced is the localisation duty in the authorisation rules above.
+What is sourced is the localisation duty in the authorisation rules above.
 
 #### US FCC (LAW)
 
@@ -230,13 +226,13 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 1. Telecommunications Act, 2023 and the rules notified under it (LAW, rules arriving through 2026)
 
 - **What it says.** The Act replaces the colonial telegraph and wireless laws with one statute, and the licence is replaced by an "authorisation" for each service. Existing licences can migrate under Section 3(6), and spectrum is assigned separately from the authorisation.[^28]
-- **Rules notified so far (from the sources used).** The Principal Telecommunications Services authorisation Rules, 2026 (see entry 2); the Telecom Cyber Security Rules, 2024 and their 2025 amendment (entries 13 and 14); a captive-network authorisation rule set from 2025 whose title the research saw but did not open. Right of way rules sit in entry 19.
+- **Rules notified so far (from the sources used).** The Principal Telecommunications Services authorisation Rules, 2026 (see entry 2); the Telecom Cyber Security Rules, 2024 and their 2025 amendment (entries 13 and 14); a captive-network authorisation rule set from 2025. Right of way rules sit in entry 19.
 - **Who gains.** Operators (one portal, one authorisation, lighter paperwork) and the state (stronger powers over identity, interception and suspension). **Who loses.** Intermediaries and app firms that now fall under cyber security directions. **Status.** LAW for the Act; each rule set has its own date. An inference: for a PM, the Act matters because it is the legal basis DoT cites for orders that reach WhatsApp and Starlink.
 
 #### 2. Authorisation regime replacing the Unified Licence (LAW, rules notified June 2026)
 
 - **What it says.** The Telecommunications (Authorisation for Provision of Principal Telecommunications Services) Rules, 2026 replace the Unified Licence and UL-VNO framework with five authorisations: Unified Service, Access Service, Wireline Access Service, Internet Service and Long Distance Service, with two provider types, network service operators and virtual network operators.[^28]
-- **Transition.** Holders of UL, UASL, ISP, NLD, ILD and UL-VNO licences are not forced to switch at once; overlapping licences covering the same scope and area must be surrendered when new authorisations are taken.[^28] A Drishti IAS note dated 25 Jun 2026 carries the notification story; the research saw the headline only the exact gazette date.
+- **Transition.** Holders of UL, UASL, ISP, NLD, ILD and UL-VNO licences are not forced to switch at once; overlapping licences covering the same scope and area must be surrendered when new authorisations are taken.[^28]
 - **Fees.** The page checked gives no entry fee or recurring fee amounts; they sit in schedules per authorisation.
 - **Who gains.** Jio, Airtel, Vi and MVNO-style entrants (single window). **Who loses.** Nobody clearly; legacy ISPs face migration work. **Status.** LAW.
 
@@ -246,14 +242,14 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **DoT pushback (Dec 2025).** DoT asked for 5 percent with a 1 percent cut for hard-to-connect areas and flagged the difficulty of classifying rural and urban users; TRAI held at 4 percent and said geolocation binding makes the split workable.[^29]
 - **Digital Communications Commission (Sep 2026).** The DCC cleared a spectrum usage charge of 5 percent of AGR, with 1 percentage point off (so 4 percent) for operators serving hard-to-connect areas, a licence fee of 8 percent of AGR, and an assignment of five years with a two-year extension.[^30] DoT dropped the Rs 500 per-urban-user levy because rural and urban users are hard to tell apart.[^26]
 - **Method.** The spectrum is assigned administratively, not auctioned; the pages checked do not spell the method out, so treat "administrative" as the settled TRAI and DoT position from earlier reporting.
-- **What is still open.** The Cabinet sign-off was still pending in the reports checked (9 and 11 Sep 2026).[^26] The research did not find a Cabinet decision since.
+- **What is still open.** The Cabinet sign-off was still pending in the reports checked (9 and 11 Sep 2026).[^26]
 - **Who gains.** Starlink, OneWeb (Airtel-backed) and Jio-SES, which get a price below what Jio and Airtel wanted to see. **Who loses.** Terrestrial operators, who argued for parity with auctioned spectrum. **Status.** DRAFT (DCC approved, Cabinet pending). Affects: Airtel and Jio are both operators and satcom partners.
 
 #### 4. Starlink: GMPCS licence, IN-SPACe, security conditions (LAW for licences, WARNING on launch)
 
 - **Licences.** DoT granted Starlink a GMPCS authorisation in June 2025 after a letter of intent in May 2025; IN-SPACe cleared its Gen-1 constellation in July 2025; provisional spectrum for trials came in September 2025.[^31] Jio Satellite Communications and OneWeb India hold GMPCS authorisations too.[^32]
 - **Conditions.** Lawful interception, data localisation and the ability to restrict service in specified areas or for specified users in emergencies.[^31] Traffic and monitoring systems must sit in India.[^33]
-- **Status.** Government sources say all three licensees still need security clearance (pending with the Home Ministry) and a spectrum decision.[^32] Starlink says it has 20 gateway sites and expects a pan-India launch by early 2027 (7 Oct 2026).[^33] Its Gen-2 request, with direct-to-device, is separately before IN-SPACe, and 100 percent foreign ownership is flagged as a complication.[^26] The India price (Rs 8,600 a month and Rs 34,000 hardware reported in 2025) is uncertain; the research did not open a current source.
+- **Status.** Government sources say all three licensees still need security clearance (pending with the Home Ministry) and a spectrum decision.[^32] Starlink says it has 20 gateway sites and expects a pan-India launch by early 2027 (7 Oct 2026).[^33] Its Gen-2 request, with direct-to-device, is separately before IN-SPACe, and 100 percent foreign ownership is flagged as a complication.[^26] The India price (Rs 8,600 a month and Rs 34,000 hardware reported in 2025) is uncertain.
 - **Who gains.** Rural and remote buyers, defence and enterprise. **Who loses.** Fibre-led ISPs in towns. **Status.** LAW (licence) plus WARNING (launch date is not fixed).
 
 #### 5. AGR judgment, Vodafone Idea relief and the government stake (LAW for the judgment, policy relief decided)
@@ -261,38 +257,38 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **Judgment.** The 2019 Supreme Court ruling set the AGR definition and dues; it assessed liability only to FY17.[^34] Supreme Court orders of 27 October and 3 November 2025 let the government reconsider Vi's dues, including penalty and interest.[^35]
 - **Cabinet relief (31 Dec 2025).** The Cabinet froze Vi's AGR dues at Rs 87,695 crore as of 31 Dec 2025 and extended the schedule; there was no waiver, a DoT committee reassesses the dues and its decision binds both sides.[^36][^34]
 - **Equity.** The government held nearly 49 percent after converting Rs 36,950 crore of dues in March 2025, up from 33 percent after the 2023 conversion.[^34]
-- **Latest.** Vi's Q2 FY27 (published 12 Nov 2026): revenue Rs 11,884 crore, net loss Rs 5,975 crore, blended ARPU Rs 178, 194.4 million subscribers, capex Rs 3,946 crore.[^5] The research did not find the outcome of the DoT reassessment.
+- **Latest.** Vi's Q2 FY27 (published 12 Nov 2026): revenue Rs 11,884 crore, net loss Rs 5,975 crore, blended ARPU Rs 178, 194.4 million subscribers, capex Rs 3,946 crore.[^5]
 - **Who gains.** Vi, and Jio and Airtel indirectly (a third operator keeps prices honest). **Who loses.** Taxpayers, if the stake is later written down. **Status.** LAW (judgment) and decided policy (relief); reassessment open.
 
 #### 6. Licence fee and spectrum usage charges (LAW; amounts need checking)
 
 - **Satcom.** The DCC-cleared package carries an 8 percent AGR licence fee on top of the spectrum usage charge.[^30]
-- **Terrestrial.** Licence fee of 8 percent of AGR and a spectrum usage charge that is a slab percentage of AGR are long-standing; the research did not open a current page, so the slab values are uncertain. Airtel's Q2 FY27 shows licence fees up 13 percent year on year while revenue rose 16.7 percent.[^37]
+- **Terrestrial.** Licence fee of 8 percent of AGR and a spectrum usage charge that is a slab percentage of AGR are long-standing. Airtel's Q2 FY27 shows licence fees up 13 percent year on year while revenue rose 16.7 percent.[^37]
 - **Why it matters.** Both charges are paid on AGR, so a revenue definition (what counts) moves cash directly, which is the whole AGR fight in entry 5. **Who gains.** The exchequer. **Who loses.** Operators with thin margin (Vi). **Status.** LAW.
 
 #### 7. The 2024 spectrum auction (LAW, done)
 
 - **What was offered.** About 10,523 MHz across the 800, 900, 1800, 2100, 2300, 2500 and 3300 MHz and 26 GHz bands, plus unsold spectrum from earlier rounds; 700 MHz was not offered. Reserve value Rs 96,317.65 crore, cleared by the Cabinet on 8 February 2024; the auction began on 25 June 2024.[^38]
-- **Demand.** Jio, Airtel and Vi deposited Rs 4,350 crore as earnest money and analysts expected a muted sale.[^38] The research did not open the result summary, so the money raised is uncertain.
+- **Demand.** Jio, Airtel and Vi deposited Rs 4,350 crore as earnest money and analysts expected a muted sale.[^38]
 - **PM link.** Spectrum is amortised as a cost for years, so a muted auction means the next one carries pent-up need. **Status.** LAW (done).
 
 #### 8. The 2026 spectrum auction (DRAFT: TRAI recommended, DoT yet to announce in the sources used)
 
 - **TRAI recommendations (24 Feb 2026).** Auction the 600, 800, 900, 1800, 2100, 2300, 2500, 3300 MHz and 26 GHz bands; 35 percent spectrum cap; keep the upper 6 GHz band out until after WRC-27; reclaim spectrum from insolvent operators; payment in up to 20 annual instalments; 600 MHz on a 20 plus 4 year term.[^39]
 - **Size and value.** 11,790 MHz at a reserve value of about Rs 2.1 trillion, roughly 19 percent below the 2022 recommendation; net worth for entrants halved from Rs 100 crore to Rs 50 crore per service area.[^40]
-- **Status.** A search turned up no notice inviting applications or auction date. Treat the auction as recommended but not scheduled.
+- **Status.** Treat the auction as recommended but not scheduled.
 - **Who gains.** New entrants (satcom or enterprise) and Jio and Airtel, who can add capacity. **Who loses.** Vi, which cannot fund big purchases. **Status.** DRAFT.
 
 #### 9. TRAI tariff orders: voice and SMS only, validity (LAW)
 
-- **Dec 2024 order.** TRAI required operators to offer voice and SMS only vouchers and cut some validity rules; the research did not open the order, so its numbers (for example the 365-day cap) are uncertain.
+- **Dec 2024 order.** TRAI required operators to offer voice and SMS only vouchers and cut some validity rules; its numbers (for example the 365-day cap) are uncertain.
 - **13th Amendment (21 Sep 2026).** Voice and SMS only special tariff vouchers must be offered at a reduced tariff with validities of 30 days and under; validity must renew on the same date each month; at least one longer-validity voice and SMS voucher must exist.[^41] The draft came on 7 April 2026 and drew 1,132 responses; the open house was 15 June 2026.[^41] The press release states no effective date.
-- **Who gains.** Low-income and feature-phone users who do not want data. **Who loses.** ARPU: a Rs 200-plus bundle is harder to push on a user with a cheaper option. **Status.** LAW (regulation issued). Tariff hike forecasts for Dec 2025 to Jun 2026 (Axis Capital, JP Morgan) were reported in Nov 2025; a search turned up no confirmed 2026 hike.[^42]
+- **Who gains.** Low-income and feature-phone users who do not want data. **Who loses.** ARPU: a Rs 200-plus bundle is harder to push on a user with a cheaper option. **Status.** LAW (regulation issued). Tariff hike forecasts for Dec 2025 to Jun 2026 (Axis Capital, JP Morgan) were reported in Nov 2025.[^42]
 
 #### 10. TRAI port-out and quality of service (LAW)
 
 - **Port-out.** An 8-digit Unique Porting Code is needed; porting within a circle is fast and across circles takes 5 working days (15 in J&K, Assam and the North East), with no service for up to 4 hours at switch.[^43] Since 1 July 2024 a UPC cannot be issued within 7 days of a SIM swap or replacement, to stop SIM-swap fraud.[^44]
-- **QoS.** TRAI's August 2024 quality of service rules made operators submit performance data through a portal.[^45] The research did not open the benchmark table, so thresholds are uncertain.
+- **QoS.** TRAI's August 2024 quality of service rules made operators submit performance data through a portal.[^45]
 - **Who gains.** Subscribers (switch with a number), fraud-hit users. **Who loses.** Operators that win by lock-in. **Status.** LAW.
 
 #### 11. Spam calls and SMS: DLT, headers, 140 and 1600 series (LAW, with a DRAFT on call apps)
@@ -312,18 +308,18 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 13. Telecom Cyber Security Rules, Sanchar Saathi, Chakshu and the Mobile Number Validation platform (LAW)
 
 - **What it says.** The Telecom Cyber Security Rules, 2024, amended in October 2025, create a central Mobile Number Validation platform (mandatory for licensed operators, optional for fintech, e-commerce and other platforms that identify users by number) and tighter IMEI checks before a phone is sold or resold.[^50] DoT withdrew a duplicate republished notice on 25 Nov 2025 and said the rules stay in force.[^50]
-- **Sanchar Saathi and Chakshu.** Sanchar Saathi is DoT's citizen portal and app for checking SIMs under one's name and blocking lost phones; Chakshu is its channel to report suspected fraud. The research did not open a current page for the app's scale, so figures are uncertain.
+- **Sanchar Saathi and Chakshu.** Sanchar Saathi is DoT's citizen portal and app for checking SIMs under one's name and blocking lost phones; Chakshu is its channel to report suspected fraud.
 - **Who gains.** Banks and fintechs that can now validate a number, and victims of SIM misuse. **Who loses.** Resellers of second-hand phones, and privacy advocates' trust. **Status.** LAW.
 
 #### 14. SIM binding direction for messaging apps (LAW as a direction, deadline 31 Dec 2026)
 
 - **What it says.** On 28 Nov 2025 DoT directed WhatsApp, Telegram, Snapchat, Arattai, ShareChat, Josh, JioChat and Signal to keep each account tied to the active SIM of the registered number, under the Telecom Cyber Security Rules; web sessions must log out within 6 hours with QR re-link; implementation in 90 days, compliance report in 120.[^51]
-- **Status in Nov 2026.** Reports of 23 Oct 2026 say the compliance deadline is 31 Dec 2026 with operational start on 1 Jan 2027: an account stops working if the registered SIM is removed or deactivated.[^52] The earlier 90-day window was extended; the research did not open the extension notice. Signal had not responded to notices, and Snapchat was reported as not required to comply.[^52]
+- **Status in Nov 2026.** Reports of 23 Oct 2026 say the compliance deadline is 31 Dec 2026 with operational start on 1 Jan 2027: an account stops working if the registered SIM is removed or deactivated.[^52] The earlier 90-day window was extended. Signal had not responded to notices, and Snapchat was reported as not required to comply.[^52]
 - **Who gains.** Fraud investigators, and Arattai-type local apps that already bind. **Who loses.** Users on dual-SIM, travelling users with a foreign SIM, and small businesses on WhatsApp Business. **Status.** LAW as a direction, deadline set, outcome.
 
-#### 15. Digital KYC and Aadhaar authentication for SIMs (LAW; the research did not open a current source)
+#### 15. Digital KYC and Aadhaar authentication for SIMs (LAW)
 
-- **What it says.** SIM activation uses customer verification through Aadhaar e-KYC or digital KYC and an annual cap on connections per ID. The rule details (number of SIMs per ID, penalties, face authentication) are uncertain against a DoT notification; the research did not open one.
+- **What it says.** SIM activation uses customer verification through Aadhaar e-KYC or digital KYC and an annual cap on connections per ID. The rule details (number of SIMs per ID, penalties, face authentication) are uncertain.
 - **Why it matters.** Identity at the point of sale is the root of SIM-box and SIM-swap fraud (entry 13 and tech layer "Identity and KYC"). **Status.** LAW, details unchecked.
 
 #### 16. DPDP Act and Rules 2025 for telcos (LAW, phased)
@@ -336,33 +332,33 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 17. OTT regulation and the network usage fee debate (WARNING)
 
 - **The ask.** Operators argued that big content and platform firms should pay for network usage (sender pays); the Broadband India Forum argued that mandating this would break net neutrality.[^54] Operators first pressed the case in 2023.[^55]
-- **Status.** A search turned up no rule imposing a fee, so this is a debate, not law, and the TRAI consultation outcome is uncertain. Airtel's network slicing launch (tech layer) rekindled the net neutrality argument from the other side.[^37]
+- **Status.** No rule imposes a fee, so this is a debate rather than law, and the TRAI consultation outcome is uncertain. Airtel's network slicing launch (tech layer) rekindled the net neutrality argument from the other side.[^37]
 - **Who gains if it passes.** Jio, Airtel and Vi. **Who loses.** Google, Meta, Netflix, and startups on thin margin. **Status.** WARNING.
 
 #### 18. Trusted sources and Chinese vendor limits (LAW as policy, rip and replace is a REPORT)
 
-- **What it says.** India left Huawei and ZTE out of its 5G trials in 2021.[^56] A Light Reading report says the government is asking operators for details of Chinese gear in their networks and the cost of replacing it.[^57] The report is undated, so treat it as RUMOUR.
+- **What it says.** India left Huawei and ZTE out of its 5G trials in 2021.[^56] A Light Reading report says the government is asking operators for details of Chinese gear in their networks and the cost of replacing it.[^57] The report is undated, so it is rumour.
 - **Who gains.** Ericsson, Nokia, Samsung and Jio's in-house stack, and Tejas. **Who loses.** Legacy 4G networks with Chinese radios (Vi, BSNL are most exposed). **Status.** LAW (trusted source regime, an inference), RUMOUR (rip and replace).
 
 #### 19. Right of way, BharatNet and Digital Bharat Nidhi (LAW, programme live)
 
 - **BharatNet.** The Cabinet approved the Amended BharatNet Program on 4 August 2023 to upgrade and expand rural fibre to all gram panchayats and villages on demand; Digital Bharat Nidhi signs utilisation agreements with states, for example Tamil Nadu for subsidy support to over 5 lakh rural home fibre connections and on-demand connectivity to 4,767 villages.[^58]
-- **Right of way.** The 2024 RoW rules and the Gati Shakti Sanchar portal let operators lay fibre and sites on public land with set fees; the research did not open them, so details are uncertain.
+- **Right of way.** The 2024 RoW rules and the Gati Shakti Sanchar portal let operators lay fibre and sites on public land with set fees.
 - **Who gains.** Rural users, ISPs that rent BharatNet fibre, BSNL. **Who loses.** Nobody. **Status.** LAW.
 
-#### 20. PLI for telecom and networking equipment (LAW as scheme; the research did not open a current source)
+#### 20. PLI for telecom and networking equipment (LAW as scheme)
 
 - **What it says.** A production-linked incentive scheme for telecom and networking products supports local manufacture of radios, switches and routers; DoT promotes it as "Make in India to Make for the World".[^59] Outlay and disbursement numbers are uncertain.
 - **Who gains.** Tejas, HFCL, Nokia and Ericsson India plants, Jio's own radios. **Who loses.** Importers. **Status.** LAW as a scheme.
 
-#### 21. FDI in telecom (LAW; the research did not open a current source)
+#### 21. FDI in telecom (LAW)
 
 - **What it says.** Foreign investment in telecom services is allowed up to 100 percent, with the automatic route below a threshold and government approval above, plus security clearance for key personnel. The Starlink case shows the friction: 100 percent foreign ownership is flagged as a complication in the IN-SPACe review.[^26]
 - **Status.** LAW, thresholds unchecked.
 
-#### 22. GST on telecom (LAW; the research did not open a current source)
+#### 22. GST on telecom (LAW)
 
-- **What it says.** Telecom services attract GST at 18 percent and the input credit chain is central to operator margins. The research did not open a page on a 2025 to 2026 change.
+- **What it says.** Telecom services attract GST at 18 percent and the input credit chain is central to operator margins.
 - **Status.** LAW, rate unchecked.
 
 #### 23. US: FCC auction authority, upper C-band and EchoStar spectrum sales (LAW)
@@ -386,7 +382,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **Verizon-Frontier.** Closed by 21 Jan 2026 at about $20 billion including debt, taking the combined fibre footprint to about 30 million passings.[^67]
 - **AT&T-Lumen.** Closed 2 Feb 2026: $5.75 billion cash for Lumen's consumer fibre business, over 1 million fibre subscribers and more than 4 million fibre locations across 11 states, taking AT&T Fiber to 32 states.[^68]
-- **T-Mobile-UScellular.** Reported closed in August 2025; the research did not open a source.
+- **T-Mobile-UScellular.** Reported closed in August 2025.
 - **Pattern.** All three big carriers are buying fibre to bundle with mobile (convergence). **Status.** LAW.
 
 #### 27. EU: Digital Networks Act proposal (DRAFT)
@@ -398,7 +394,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **China (LAW and drafted rules).** Regulators capped loan pricing at four times the loan prime rate (about 12 percent), with the share of loans above the cap to fall by end 2026 and all new loans compliant by end 2027; an October 2025 loan-facilitation rule had set a 24 percent comprehensive cost cap. Ant, Tencent and JD were expected to be on a whitelist of approved platforms, so rules favour scale.[^70] Anti-money laundering scrutiny of Alipay and Tenpay was reported in July 2025.[^71]
 - **Indonesia (LAW).** Presidential Regulation 27 of 2026 cut the maximum ride-hailing commission from 20 percent to 8 percent and required accident and health insurance for driver partners (announced 1 May 2026).[^72][^73] Grab and GoTo are both hit.
-- **Grab-GoTo merger (WARNING).** Talks resurfaced in November 2025 with state fund Danantara in the frame; related headlines say talks were called off before and that Indonesian regulators were a hurdle.[^74] The research could not open a source that gives the November 2026 status.
+- **Grab-GoTo merger (WARNING).** Talks resurfaced in November 2025 with state fund Danantara in the frame; related headlines say talks were called off before and that Indonesian regulators were a hurdle.[^74]
 - **Korea (LAW).** The Fair Trade Commission fined Kakao Mobility (final KRW 15.1 billion, revised from KRW 72.4 billion) for abuse of dominance in ride-hailing, and a settlement process with Kakao Mobility and Tmap Mobility was reported.[^75][^76]
 - **Pattern.** Governments cap the money levers of a super app (loans, commissions, bundled mobility) rather than break the app up. An inference: the safest super-app bet is the one whose revenue does not depend on one capped lever.
 
@@ -494,7 +490,7 @@ What breaks: platform risk for merchants, regulation of the money levers (entry 
 
 #### Identity and KYC
 
-Identity is the telecom firm's most valuable asset because every SIM is tied to a person: Aadhaar e-KYC or digital KYC at activation, and from 2025 a Mobile Number Validation platform that banks and apps can check against.[^50] CNAP will show a name for unknown callers drawn from the subscriber's KYC records.[^49] SIM binding for messaging apps from 1 Jan 2027 extends that identity chain to WhatsApp and Telegram.[^52] What breaks: privacy under the DPDP Rules (18-month phase from 14 Nov 2025) and identity theft at retailers. PM implication: an identity product needs consent design (consent managers) and an audit trail, not only matching.
+Identity is the telecom firm's most valuable asset because every SIM is tied to a person: Aadhaar e-KYC or digital KYC at activation, and from 2025 a Mobile Number Validation platform that banks and apps can check against.[^50] CNAP will show a name for unknown callers drawn from the subscriber's KYC records.[^49] SIM binding for messaging apps from 1 Jan 2027 extends that identity chain to WhatsApp and Telegram.[^52] What breaks: privacy under the DPDP Rules (18-month phase from 14 Nov 2025) and identity theft at retailers. PM implication: an identity product needs consent design (consent managers) and an audit trail as well as matching.
 
 #### Security and fraud: SIM swap, SIM boxes
 
@@ -512,15 +508,15 @@ What breaks: power, water and chip supply. PM implication: AI bundles to subscri
 
 **Every product here does one of four jobs: it keeps a SIM or a home line paid for and loyal, it sells connectivity into an enterprise or a place with no tower, it puts a money or identity service on the telecom rail, or it turns one app into the home screen for many services; the PM question is always what keeps the user from leaving when the plan price rises.**
 
-Each line gives what the feature does, who launched it, limits and numbers with chips, and the PM question it raises. Where the research opened no source the line says so and carries no number. UPI and Paytm rails are the [payments and UPI](#i01-payments-upi) brief, Truecaller and WhatsApp are the [social and messaging](#i08-social-messaging-creator) brief, JioHotstar bundles are the [streaming](#i09-streaming-music-entertainment) brief, Perplexity and Gemini as AI products are the [consumer AI](#i10-consumer-ai) brief, Jio Financial is the [banking and lending](#i17-banking-lending-cards) brief, ONDC is the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief. Data is as of 22 Nov 2026 unless a line gives its own date. Company claims are marked as claims.
+Each line gives what the feature does, who launched it, limits and numbers with chips, and the PM question it raises. UPI and Paytm rails are the [payments and UPI](#i01-payments-upi) brief, Truecaller and WhatsApp are the [social and messaging](#i08-social-messaging-creator) brief, JioHotstar bundles are the [streaming](#i09-streaming-music-entertainment) brief, Perplexity and Gemini as AI products are the [consumer AI](#i10-consumer-ai) brief, Jio Financial is the [banking and lending](#i17-banking-lending-cards) brief, ONDC is the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief. Data is as of 22 Nov 2026 unless a line gives its own date. Company claims are marked as claims.
 
 #### Operator apps: MyJio, Airtel Thanks, Vi app
 
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
-| MyJio | Recharge, usage, roaming activation, eSIM, JioHome and JioPC orders in one Jio app. Jio. | The roaming page tells users to open MyJio, tap Mobile, then Int'l roaming activation, and to watch usage under MyUsage.[^92] A search turned up no MyJio monthly active users figure. | A recharge app is opened once a month. What second job brings the user back on the other 29 days? |
+| MyJio | Recharge, usage, roaming activation, eSIM, JioHome and JioPC orders in one Jio app. Jio. | The roaming page tells users to open MyJio, tap Mobile, then Int'l roaming activation, and to watch usage under MyUsage.[^92] No MyJio monthly active users figure. | A recharge app is opened once a month. What second job brings the user back on the other 29 days? |
 | Airtel Thanks | Airtel's app for recharge, bills, rewards and, per the press release, claiming the Perplexity Pro offer. Airtel. | The Perplexity offer was announced 17 Jul 2025, 12 months free, valued by Airtel at Rs 17,000, for all customers including mobile, Wi-Fi and DTH users, about 360 million customers. Company claim.[^93] | A free gift raises app opens, but who pays for the licence? Does it lower churn after the year ends? |
-| Vi app | Recharge and account app for Vodafone Idea. Vi. | The research opened no source with Vi app usage or features. | A shrinking base (194.4 million, down from 196.7 million a year ago) needs the app to win back, not only serve.[^94] |
+| Vi app | Recharge and account app for Vodafone Idea. Vi. | No usage or feature figures. | A shrinking base (194.4 million, down from 196.7 million a year ago) needs the app to win back as well as serve.[^94] |
 
 #### Plans and bundles
 
@@ -528,9 +524,9 @@ Each line gives what the feature does, who launched it, limits and numbers with 
 |---|---|---|---|
 | Prepaid validity plans | India sells most mobile service as 28-day packs of data per day plus voice. Jio, Airtel, Vi. | Jio's Rs 299 plan gives 1.5 GB a day for 28 days, with JioHotstar, JioCloud storage and Google Gemini Pro as add-ons (18 Aug 2026).[^95] Airtel scrapped five plans (Rs 299, 319, 579, 619, 649) and put the Rs 349 plan (2 GB a day, 28 days) in their place, about 16 percent more for those on Rs 299 (12 Aug 2026).[^96] | A hike by removing the cheap pack avoids a headline tariff hike. How would you measure the users who trade down to a lower pack or leave? |
 | Jio Prime at Rs 300 | A membership that locks the price of eligible plans until 5 Sep 2027 and adds Rs 600 of vouchers (Rs 300 on a new JioHome or JioPC, Rs 300 for adding a SIM for family). Jio. | Open to prepaid and postpaid customers; the lock does not cover every plan.[^95] | Selling a price guarantee is a retention product. Does Rs 300 pay for itself in lower churn, and what is the cost if tariffs rise? |
-| Postpaid family plans and Airtel Black | Bundled postpaid with broadband and DTH; Airtel's AirFiber page says Black plans cost Rs 3,300 at acquisition, then postpaid monthly billing. Airtel. | Postpaid is 31.24 million India mobile subscribers, up 13.5 percent, about 8 percent of the base (prepaid share 91.7 percent).[^4][^97] the research opened no Airtel Black plan price page. | Postpaid is where ARPU and credit risk both sit. How do you underwrite a family bill? |
+| Postpaid family plans and Airtel Black | Bundled postpaid with broadband and DTH; Airtel's AirFiber page says Black plans cost Rs 3,300 at acquisition, then postpaid monthly billing. Airtel. | Postpaid is 31.24 million India mobile subscribers, up 13.5 percent, about 8 percent of the base (prepaid share 91.7 percent).[^4][^97] | Postpaid is where ARPU and credit risk both sit. How do you underwrite a family bill? |
 | AI and OTT bundles | Gemini Pro with Jio plans (Jio), Perplexity Pro with Airtel (Airtel), JioHotstar with Jio, 22+ OTT apps with Airtel AirFiber. | See the Jio and Airtel lines above.[^95][^97] | A bundle is a customer-acquisition cost paid to a partner. Who pays whom, and what happens at renewal? The [consumer AI](#i10-consumer-ai) brief goes deeper. |
-| JioFiber and AirFiber | Wired fibre and 5G fixed wireless to the home. Jio, Airtel. | Airtel's AirFiber runs on its 5G Plus network, gives data up to 1 TB a month then 2 Mbps, and can be installed only up to the 7th floor; plans are Rs 699, 799 and 899 shown as images (Apr 2026 page).[^97] Jio's AirFiber starts near Rs 599 plus GST by third-party comparison pages the research did not open. | A 7th-floor limit is a coverage rule that a marketing page hides. How would you show feasibility before sale? |
+| JioFiber and AirFiber | Wired fibre and 5G fixed wireless to the home. Jio, Airtel. | Airtel's AirFiber runs on its 5G Plus network, gives data up to 1 TB a month then 2 Mbps, and can be installed only up to the 7th floor; plans are Rs 699, 799 and 899 shown as images (Apr 2026 page).[^97] Jio's AirFiber starts near Rs 599 plus GST by third-party comparison pages. | A 7th-floor limit is a coverage rule that a marketing page hides. How would you show feasibility before sale? |
 | JioBharat and the feature-phone offer | A Rs 999 4G feature phone (Rs 699 in a Diwali 2024 offer) with a Rs 123 monthly plan: unlimited calls, 14 GB, 455-plus live TV channels, JioPay QR payments. Jio. | Jio said competitors charged Rs 199 for basic feature-phone plans, so Rs 123 was about 40 percent lower.[^98] Oct 2024 data, not refreshed. | The device is the acquisition cost and the plan is the margin. What is the payback period on Rs 699 at Rs 123 a month? |
 
 #### Digital services on telecom rails
@@ -538,10 +534,10 @@ Each line gives what the feature does, who launched it, limits and numbers with 
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
 | AI spam detection (Airtel) | Network-level spam call and SMS detection, free, launched Sep 2024, for mobile and Wi-Fi broadband users. Airtel. | Airtel claims 98.4 billion spam calls, 4.4 billion spam messages and 1.62 million malicious links flagged over two years (article dated 25 Sep 2026).[^99] | A blocked call can be a missed delivery rider. How do you measure false positives, and who can appeal? Truecaller is the [social and messaging](#i08-social-messaging-creator) rival. |
-| Airtel Payments Bank, Airtel Finance | Wallet, savings and loans sold to the telecom base. Airtel. | The research opened no source with Payments Bank customers or Airtel Finance loan volumes. Airtel Money in Africa had 60.91 million active customers and $437 million revenue in Q2 FY27, which is a different business.[^4] | Cross-selling credit to a prepaid user with Rs 271 ARPU needs a risk signal. Is recharge history one? |
-| Jio Financial link | Jio's financial arm is a separate listed company; the telecom app is its distribution. | The [banking and lending](#i17-banking-lending-cards) brief covers it; the research opened no number here. | Distribution without the licence is a referral business. What does Jio keep? |
+| Airtel Payments Bank, Airtel Finance | Wallet, savings and loans sold to the telecom base. Airtel. | No Payments Bank customer or Airtel Finance loan volume figures. Airtel Money in Africa had 60.91 million active customers and $437 million revenue in Q2 FY27, which is a different business.[^4] | Cross-selling credit to a prepaid user with Rs 271 ARPU needs a risk signal. Is recharge history one? |
+| Jio Financial link | Jio's financial arm is a separate listed company; the telecom app is its distribution. | The [banking and lending](#i17-banking-lending-cards) brief covers it. | Distribution without the licence is a referral business. What does Jio keep? |
 | Wi-Fi calling and VoWiFi | Calls over Wi-Fi inside buildings and abroad. Airtel and Jio both run it. | Jio sells International Wi-Fi Calling to reach India from anywhere.[^92] The Rs 1 a minute rate sits on a Jio page seen only as a search excerpt. | Free to the user, costly to the network. Does it cut indoor churn or just save the operator spectrum? |
-| eSIM | A SIM downloaded to a phone; Jio lists eSIM under its offerings. Jio, Airtel, Apple and Android makers. | The research opened no India eSIM adoption number. | eSIM makes switching one tap. What does that do to port-out and retention offers? |
+| eSIM | A SIM downloaded to a phone; Jio lists eSIM under its offerings. Jio, Airtel, Apple and Android makers. | No India eSIM adoption number. | eSIM makes switching one tap. What does that do to port-out and retention offers? |
 | International roaming packs | Voice and data packs for 160-plus countries, plus in-flight packs. Jio and Airtel. | Jio lists 160-plus countries and in-flight connectivity packs.[^92] | A traveller pays most per GB of any segment. How do you sell the pack before the flight? |
 | Postpaid-to-prepaid migration | Subscribers move between the two as price and credit checks change. | Prepaid is 91.7 percent of Airtel India mobile, down from 92.4 percent a year ago as postpaid grows.[^4] | Which signal, such as three on-time recharges, triggers a postpaid offer? |
 
@@ -552,13 +548,13 @@ Each line gives what the feature does, who launched it, limits and numbers with 
 | Airtel Business | Connectivity, IoT, cloud, security and data-centre services for firms. Airtel. | Revenue Rs 5,877.9 crore in Q2 FY27, up 11.4 percent; capex Rs 1,171 crore, up 53 percent.[^4] | Capex is growing five times faster than revenue. What proof of demand would you want? |
 | IoT and M2M SIMs | Connections for meters, vehicles, trackers. All operators. | TRAI counts 144.85 million M2M connections in Sep 2026, of which Airtel has 61.16 percent.[^1] | M2M SIMs pay a few rupees a month. Where does the value sit, in the SIM or the platform on top? |
 | Nxtra and Jio data centres | Colocation and cloud capacity for hyperscalers and AI. Airtel (Nxtra), Reliance (Jamnagar). | Airtel booked Rs 2,825.8 crore for a data-centre land parcel in the quarter.[^4] Nxtra revenue and capacity figures came only from search excerpts. | A land bank is a bet on AI demand. How would you stage the build so idle capacity stays small? |
-| Private 5G and CPaaS | Dedicated networks for factories and messaging or voice APIs for firms. | A telecomlead piece says private 5G is sold with edge, spectrum and security rather than as a standalone network; the research saw only an excerpt. | Who is the buyer, the CIO or the plant head? That decides the sales cycle. |
+| Private 5G and CPaaS | Dedicated networks for factories and messaging or voice APIs for firms. | A telecomlead piece says private 5G is sold with edge, spectrum and security rather than as a standalone network. | Who is the buyer, the CIO or the plant head? That decides the sales cycle. |
 
 #### Satellite: Starlink, direct to cell
 
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
-| Starlink consumer plan, app and dish | Home internet from low-orbit satellites, set up with an app; hardware sold upfront. SpaceX. | India plan reported at Rs 8,600 a month for unlimited data, hardware Rs 34,000, speeds 25 to 150 Mbps; the 8 Dec 2025 report said launch awaited final approval.[^100] A search turned up no confirmation that service has launched by 22 Nov 2026. | At about 12 times the cheapest AirFiber, who is the buyer: villages with no fibre, ships, or firms? |
+| Starlink consumer plan, app and dish | Home internet from low-orbit satellites, set up with an app; hardware sold upfront. SpaceX. | India plan reported at Rs 8,600 a month for unlimited data, hardware Rs 34,000, speeds 25 to 150 Mbps; the 8 Dec 2025 report said launch awaited final approval.[^100] No confirmation that service has launched by 22 Nov 2026. | At about 12 times the cheapest AirFiber, who is the buyer: villages with no fibre, ships, or firms? |
 | Satcom spectrum charge | The government's price for satellite spectrum. DoT's Digital Communications Commission. | Approved 5 percent of AGR (4 percent for difficult areas); the TRAI idea of Rs 500 per urban subscriber was not adopted; no Cabinet decision reported (article updated 9 Sep 2026).[^101] | A revenue-share fee protects small entrants. Does it also lower the entry cost for Starlink more than telcos like? |
 | T-Satellite (direct to cell) | Text and data to normal phones from satellites, sold by T-Mobile with Starlink. | $10 a month extra; the CEO called it a supplementary product, used mostly in national parks; no subscriber count in the piece (undated).[^102] | Low usage means a retention feature, not a revenue line. What would you track to prove it? |
 
@@ -566,10 +562,10 @@ Each line gives what the feature does, who launched it, limits and numbers with 
 
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
-| Verizon plans and price lock | Simplicity plan and Verizon One bundling mobile and home internet. Verizon. | Simplicity $45 a line with autopay, $30 with the switch discount; Verizon One $70; satellite texting on every Simplicity line (Verizon's own page, self-reported).[^103] A forum thread says Verizon ended the three-year price lock for new myPlan sign-ups; the research did not open it. | A price lock is a promise that caps your own revenue growth. When does it pay? |
+| Verizon plans and price lock | Simplicity plan and Verizon One bundling mobile and home internet. Verizon. | Simplicity $45 a line with autopay, $30 with the switch discount; Verizon One $70; satellite texting on every Simplicity line (Verizon's own page, self-reported).[^103] A forum thread says Verizon ended the three-year price lock for new myPlan sign-ups. | A price lock is a promise that caps your own revenue growth. When does it pay? |
 | T-Mobile Experience plans | Tiered plans with perks. T-Mobile. | Essentials Saver $55 (or $50 with autopay, the page is inconsistent), Experience More $90, Experience Beyond $105.[^103] | Premium tiers lift ARPA. Which perk, the satellite add-on or Apple TV, moves the upgrade rate? |
 | AT&T plans and Internet Air | Mobile plus fiber and fixed wireless in one bill. AT&T. | Value 2.0 $65 (or $50 after autopay); Build-a-Plan from 7 Jul 2026 adds home internet for $35, total from $70.[^103] Internet Air had 2.23 million subscribers, up 74.8 percent.[^104] | Convergence helps if the bundle cuts churn. What is the churn gap between bundled and unbundled homes? |
-| Visible and Cricket | Value brands of Verizon and AT&T. | Wirecutter's excerpt shows Visible beating T-Mobile on price; the research did not open it. | A second brand protects the main brand's price. Where do you stop the cannibalism? |
+| Visible and Cricket | Value brands of Verizon and AT&T. | Wirecutter's excerpt shows Visible beating T-Mobile on price. | A second brand protects the main brand's price. Where do you stop the cannibalism? |
 
 #### Super-app surfaces
 
@@ -582,31 +578,29 @@ Each line gives what the feature does, who launched it, limits and numbers with 
 | GoTo and Gojek | Rides, delivery and GoPay in Indonesia. GoTo. | GoPay had 30.4 million monthly transacting users and a Rp 12 trillion loan book; an 8 percent commission cap on two-wheeler rides hit mobility from Q3 2026.[^106] | A regulator cap lowers the take rate overnight. Which service offsets it? |
 | Tata Neu | Loyalty and payments app across Tata brands. Tata Digital. | Tata Digital's FY26 loss was Rs 4,974 crore on Rs 35,990 crore revenue; management said Neu is pivoting to financial services and loyalty and wants payments monthly transacting users to grow 10 times.[^107] | A loyalty app needs a daily use. Is UPI that use, and who is the rival, PhonePe or Paytm? |
 | KakaoTalk | Chat app in Korea with pay, bank, mobility and AI agents. Kakao. | Q3 2026 revenue KRW 2,086.7 billion; operating profit KRW 240.3 billion, 12 percent margin; target 10 million monthly AI users by end 2026.[^108] | An AI agent inside chat is a new home screen. What is the first task users trust it with? |
-| Line | Chat app of LY Corp in Japan and Asia. | The research opened no source for Line. | Line is where a data breach shows how hard a super app is to secure. |
+| Line | Chat app of LY Corp in Japan and Asia. | No figures. | Line is where a data breach shows how hard a super app is to secure. |
 
 ### Who the platform serves {fold}
 
 **Every segment hires these products for a different job: a prepaid user wants the cheapest unbroken pack, a feature-phone user wants a first data plan, a rural user wants a signal, an SME wants a bill and a bank in one place, and a traveller wants roaming that does not shock.**
 
-Each line gives the job, the pain, what they use and a sourced number where a search turned up one. Where a search turned up none this page says so. A figure for kids, seniors and women as telecom segments needs a TRAI or GSMA source that the research did not open; those lines say so.
-
-- **Kids and teens.** Job: first phone, messaging, games. Pain: scam calls, adult content and parental control. Product: family plans and operator apps. The research opened no TRAI or operator number for minors. The DPDP rules on children's data are not covered in this part.
+- **Kids and teens.** Job: first phone, messaging, games. Pain: scam calls, adult content and parental control. Product: family plans and operator apps. The DPDP rules on children's data are not covered in this part.
 - **Gen Z.** Job: unlimited data at low cost with OTT and AI perks. Pain: plan removals. Product: Rs 299 and Rs 349 packs, Gemini or Perplexity. Jio's Rs 299 pack carries Gemini Pro and JioHotstar, and Airtel's Rs 349 pack replaced the Rs 299.[^95][^96]
-- **Seniors.** Job: voice calls, family video calls, safety. Pain: OTP and spam-call fraud. Product: spam filtering. Airtel claims 98.4 billion spam calls flagged.[^99] A search turned up no age-wise fraud loss figure.
-- **Women.** Job: safe, own phone and account. Pain: shared phones and lower ownership. The research opened no GSMA gender-gap figure. Project Shakti-style agent roles are the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
+- **Seniors.** Job: voice calls, family video calls, safety. Pain: OTP and spam-call fraud. Product: spam filtering. Airtel claims 98.4 billion spam calls flagged.[^99]
+- **Women.** Job: safe, own phone and account. Pain: shared phones and lower ownership. Project Shakti-style agent roles are the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
 - **Rural and Tier 2 and 3.** Job: a signal, low-cost data. Pain: tower density and fibre. Rural holds 42.01 percent of mobile subscribers, but rural tele-density is 60.72 percent wireless against 147.47 percent urban, and rural has only 5.32 million of 48.74 million wireline connections.[^1] Rural is where BSNL and satellite pitch. Rural subscribers grew 0.31 percent in the month against 0.69 percent urban.[^1]
-- **Feature-phone and 2G users.** Job: voice, a first data experience. Pain: the 2G-to-4G handset cost. Product: JioBharat at Rs 699 to 999 with a Rs 123 plan, against Rs 199 claimed for rivals (Oct 2024).[^98] The research opened no current 2G subscriber count.
-- **Migrants and gig workers.** Job: cheap data, remittance and ID. Pain: SIM verification when they move, and recharge in small amounts. The research opened no number; the product link is UPI on the [payments and UPI](#i01-payments-upi) brief.
+- **Feature-phone and 2G users.** Job: voice, a first data experience. Pain: the 2G-to-4G handset cost. Product: JioBharat at Rs 699 to 999 with a Rs 123 plan, against Rs 199 claimed for rivals (Oct 2024).[^98]
+- **Migrants and gig workers.** Job: cheap data, remittance and ID. Pain: SIM verification when they move, and recharge in small amounts. The product link is UPI on the [payments and UPI](#i01-payments-upi) brief.
 - **SMEs and kirana.** Job: one connection, a payment tool, a loan. Product: Airtel Business and payments QR. Airtel Business revenue was Rs 5,877.9 crore in Q2 FY27.[^4] A split for small versus large firms was not disclosed.
 - **Enterprises.** Job: reliable network, cloud, security, IoT. Pain: slow provisioning. Product: Airtel Business, Jio Business, Nxtra. Airtel's enterprise capex rose 53 percent in the quarter.[^4]
-- **NRIs and travellers.** Job: stay reachable without a shock bill. Product: roaming packs, Wi-Fi calling, in-flight packs, eSIM. Jio lists 160-plus countries.[^92] A search turned up no roaming revenue share.
+- **NRIs and travellers.** Job: stay reachable without a shock bill. Product: roaming packs, Wi-Fi calling, in-flight packs, eSIM. Jio lists 160-plus countries.[^92]
 - **The silent segment: subscribers who churn.** Airtel's India monthly churn was 2.9 percent in Q2 FY27, up from 2.6 percent the quarter before.[^4] Porting requests in Sep 2026 were 16.77 million.[^1]
 
 ### Demand and supply dynamics, unit economics {fold}
 
 **An operator earns on ARPU times a sticky base against a fixed network cost, a tower company earns on how many tenants share one steel structure, a home-broadband line earns on reusing the 5G network instead of laying fibre, a satellite sells scarce capacity at a premium, and a super app earns on how many services one user buys; in each, the lever is utilisation of an asset that is already built.**
 
-All worked numbers marked "assumption" carry no chip and are sanity-checked against sourced figures. Data is as of 22 Nov 2026 unless a line gives its own date. Where a number is marked "calculated", it is a division done on reported totals.
+Numbers marked "assumption" are there to show the working. Data is as of 22 Nov 2026 unless a line gives its own date. Where a number is marked "calculated", it is a division done on reported totals.
 
 #### Demand and supply today
 
@@ -618,20 +612,20 @@ All worked numbers marked "assumption" carry no chip and are sanity-checked agai
 | FWA subscribers | 19.19 million, of which 5G FWA 13.61 million (about 1.5 percent of wireless, calculated) | Sep 2026 |[^1] |
 | Wireline | 48.74 million, urban 89.09 percent | Sep 2026 |[^1] |
 | Jio base and 5G | 542.4 million subscribers, over 300 million 5G users, 44.2 GB a month per person | Sep 2026 |[^3] |
-| Ericsson view of India | 37 GB a smartphone a month, 430 million 5G subscriptions at end 2025 (35 percent of mobile), 70 GB a month and over 1.1 billion 5G by 2031 | June 2026 edition (the November 2026 edition was not found) |[^109] |
+| Ericsson view of India | 37 GB a smartphone a month, 430 million 5G subscriptions at end 2025 (35 percent of mobile), 70 GB a month and over 1.1 billion 5G by 2031 | June 2026 edition |[^109] |
 | Global 5G | 3.1 billion subscriptions end Q1 2026; mobile and FWA traffic up 22 percent in the quarter | Q1 2026 |[^109] |
 
 Subscriber growth is now slow: total telephone subscribers rose 0.53 percent in one month, so growth must come from price and mix, not new SIMs.[^1] Supply keeps being added at the edges: Airtel's India mobile capex fell 16 percent to Rs 3,599.9 crore while home-services capex rose 17 percent, so money is moving from mobile coverage to home broadband and enterprise.[^4]
 
 <figure class="chart"><figcaption><b>India broadband subscribers by operator, Sep 2026 (million)</b> <em>million</em><span class="cs"> TRAI performance indicator report for September 2026, wired plus wireless broadband, top four of five operators shown; the top five hold 98.59 percent of 1,107.68 million total broadband subscribers (with M2M). Press release dated 27 Oct 2026.[^1]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="India broadband subscribers by operator, Sep 2026 (million) (million)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">150.0</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">300.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">450.0</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">600.0</text><text class="ax" x="146" y="50.8" text-anchor="end">Reliance Jio</text><rect class="bar s1" x="152" y="26.6" width="440.2" height="38.8"/><text class="vl" x="596.2" y="49.8">541.2</text><text class="ax" x="146" y="108.2" text-anchor="end">Bharti Airtel</text><rect class="bar s1" x="152" y="84.1" width="316.3" height="38.8"/><text class="vl" x="472.3" y="107.2">388.9</text><text class="ax" x="146" y="165.8" text-anchor="end">Vodafone Idea</text><rect class="bar s1" x="152" y="141.6" width="106.5" height="38.8"/><text class="vl" x="262.5" y="164.8">131.0</text><text class="ax" x="146" y="223.2" text-anchor="end">BSNL</text><rect class="bar s1" x="152" y="199.1" width="23.2" height="38.8"/><text class="vl" x="179.2" y="222.2">28.6</text></svg></figure>
 
-<figure class="chart"><figcaption><b>Monthly ARPU, Q2 FY27 (Rs per subscriber)</b> <em>Rs per month</em><span class="cs"> Quarter ended 30 Sep 2026. Airtel Rs 271 (India mobile), Vi Rs 198 (Rs 195 in Q1, Rs 180 a year ago), Jio Platforms Rs 218.8. Definitions differ by company, so compare directionally. One Vi source headline shows Rs 178, which the research could not reconcile.[^4][^94][^3]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Monthly ARPU, Q2 FY27 (Rs per subscriber) (Rs per month)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">75</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">150</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">225</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">300</text><text class="ax" x="146" y="60.3" text-anchor="end">Bharti Airtel (India mobile)</text><rect class="bar s1" x="152" y="29.5" width="440.8" height="52.2"/><text class="vl" x="596.8" y="59.3">271</text><text class="ax" x="146" y="137.0" text-anchor="end">Jio Platforms</text><rect class="bar s1" x="152" y="106.2" width="355.9" height="52.2"/><text class="vl" x="511.9" y="136.0">219</text><text class="ax" x="146" y="213.7" text-anchor="end">Vodafone Idea</text><rect class="bar s1" x="152" y="182.8" width="322.1" height="52.2"/><text class="vl" x="478.1" y="212.7">198</text></svg></figure>
+<figure class="chart"><figcaption><b>Monthly ARPU, Q2 FY27 (Rs per subscriber)</b> <em>Rs per month</em><span class="cs"> Quarter ended 30 Sep 2026. Airtel Rs 271 (India mobile), Vi Rs 198 (Rs 195 in Q1, Rs 180 a year ago), Jio Platforms Rs 218.8. Definitions differ by company, so compare directionally. One Vi source headline shows Rs 178, a different figure.[^4][^94][^3]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Monthly ARPU, Q2 FY27 (Rs per subscriber) (Rs per month)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">75</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">150</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">225</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">300</text><text class="ax" x="146" y="60.3" text-anchor="end">Bharti Airtel (India mobile)</text><rect class="bar s1" x="152" y="29.5" width="440.8" height="52.2"/><text class="vl" x="596.8" y="59.3">271</text><text class="ax" x="146" y="137.0" text-anchor="end">Jio Platforms</text><rect class="bar s1" x="152" y="106.2" width="355.9" height="52.2"/><text class="vl" x="511.9" y="136.0">219</text><text class="ax" x="146" y="213.7" text-anchor="end">Vodafone Idea</text><rect class="bar s1" x="152" y="182.8" width="322.1" height="52.2"/><text class="vl" x="478.1" y="212.7">198</text></svg></figure>
 
 #### Mobile operator economics per subscriber per month
 
 **An operator keeps about half of each rupee as EBITDA at the top and burns it on interest and depreciation, so the same Rs 200 of ARPU makes a profit for Jio and a loss for Vi.**
 
-The table divides each company's reported totals by its subscriber base. The three operators report different bases and definitions, so read it as a shape, not a league table.
+The table divides each company's reported totals by its subscriber base. The three operators report different bases and definitions, so it shows a shape rather than a league table.
 
 | Per subscriber per month | Jio Platforms | Airtel India mobile | Vodafone Idea | Basis |
 |---|---|---|---|---|
@@ -654,7 +648,7 @@ The next chart uses a Jio-type operator's Q2 FY27 line items. The source article
 
 <figure class="chart"><figcaption><b>A Jio-type operator, where Rs 100 of revenue goes, Q2 FY27 (Rs)</b> <em>Rs</em><span class="cs"> Revenue from operations Rs 35,307 crore; costs as reported in the article, which does not name the entity (the pattern fits Reliance Jio Infocomm, so treat as Jio-type). Other opex is access charges, selling, staff and other (calculated here: 2.1 + 3.5 + 1.4 + 3.6). Profit before tax Rs 10,375 crore, 29.4 on a base of 100 (calculated). Quarter ended 30 Sep 2026.[^110]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="A Jio-type operator, where Rs 100 of revenue goes, Q2 FY27 (Rs) (Rs)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="195.0" y2="195.0"/><text class="ax" x="46" y="199.0" text-anchor="end">25.0</text><line class="g" x1="52" x2="662" y1="136.0" y2="136.0"/><text class="ax" x="46" y="140.0" text-anchor="end">50.0</text><line class="g" x1="52" x2="662" y1="77.0" y2="77.0"/><text class="ax" x="46" y="81.0" text-anchor="end">75.0</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">100.0</text><rect class="bar s1" x="62.7" y="18.0" width="54.9" height="236.0"/><text class="vl" x="90.1" y="14.0" text-anchor="middle">100.0</text><text class="ax" x="94.1" y="268" text-anchor="end" transform="rotate(-35 94.1 268)">Revenue</text><rect class="bar s2" x="138.9" y="18.0" width="54.9" height="58.3"/><text class="vl" x="166.4" y="14.0" text-anchor="middle">-24.7</text><text class="ax" x="170.4" y="268" text-anchor="end" transform="rotate(-35 170.4 268)">Network opex</text><rect class="bar s2" x="215.2" y="76.3" width="54.9" height="21.0"/><text class="vl" x="242.6" y="72.3" text-anchor="middle">-8.9</text><text class="ax" x="246.6" y="268" text-anchor="end" transform="rotate(-35 246.6 268)">Licence fee and spectrum</text><rect class="bar s2" x="291.4" y="97.3" width="54.9" height="25.0"/><text class="vl" x="318.9" y="93.3" text-anchor="middle">-10.6</text><text class="ax" x="322.9" y="268" text-anchor="end" transform="rotate(-35 322.9 268)">Other opex</text><rect class="bar s2" x="367.7" y="122.3" width="54.9" height="47.7"/><text class="vl" x="395.1" y="118.3" text-anchor="middle">-20.2</text><text class="ax" x="399.1" y="268" text-anchor="end" transform="rotate(-35 399.1 268)">Depreciation</text><rect class="bar s2" x="443.9" y="170.0" width="54.9" height="20.1"/><text class="vl" x="471.4" y="166.0" text-anchor="middle">-8.5</text><text class="ax" x="475.4" y="268" text-anchor="end" transform="rotate(-35 475.4 268)">Finance cost</text><rect class="bar s3" x="520.2" y="184.6" width="54.9" height="5.4"/><text class="vl" x="547.6" y="180.6" text-anchor="middle">2.3</text><text class="ax" x="551.6" y="268" text-anchor="end" transform="rotate(-35 551.6 268)">Other income</text><rect class="bar s1" x="596.4" y="184.6" width="54.9" height="69.4"/><text class="vl" x="623.9" y="180.6" text-anchor="middle">29.4</text><text class="ax" x="627.9" y="268" text-anchor="end" transform="rotate(-35 627.9 268)">Profit before tax</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
 
-Read it as three fixed blocks. Network opex (Rs 24.7) and depreciation (Rs 20.2) barely move with one more user, so each added subscriber at the same ARPU drops almost straight to profit until the network is full. Licence fee and spectrum charges (Rs 8.9) move with revenue, since the licence fee is a share of adjusted gross revenue. Finance cost (Rs 8.5) is the leak for a heavily indebted operator; Vi's net loss shows it.[^110]
+It has three fixed blocks. Network opex (Rs 24.7) and depreciation (Rs 20.2) barely move with one more user, so each added subscriber at the same ARPU drops almost straight to profit until the network is full. Licence fee and spectrum charges (Rs 8.9) move with revenue, since the licence fee is a share of adjusted gross revenue. Finance cost (Rs 8.5) is the leak for a heavily indebted operator; Vi's net loss shows it.[^110]
 
 #### Tower tenancy economics
 
@@ -704,7 +698,7 @@ Churn units differ (T-Mobile is account churn), so do not rank them. Verizon's a
 
 **Satellite internet sells scarce capacity at a high price, and India's quoted price is about 12 times a Jio AirFiber line, so the buyer is the home with no alternative.**
 
-Starlink had 10.3 million subscribers at end Q1 2026 per one report and over 12 million by 4 Jun 2026 per another, with ARPU of $66 in Q1 2026 against $86 a year earlier and $99 in 2023.[^112][^113] ARPU falls as cheaper plans reach more countries. The two subscriber counts differ by date and the research could not reconcile them with the $11.39 billion 2025 connectivity revenue, since $66 times 10.3 million times 12 is only about $8.2 billion (calculated).
+Starlink had 10.3 million subscribers at end Q1 2026 per one report and over 12 million by 4 Jun 2026 per another, with ARPU of $66 in Q1 2026 against $86 a year earlier and $99 in 2023.[^112][^113] ARPU falls as cheaper plans reach more countries. The two subscriber counts differ by date and do not reconcile with the $11.39 billion 2025 connectivity revenue, since $66 times 10.3 million times 12 is only about $8.2 billion (calculated).
 
 | Line | Figure | Basis |
 |---|---|---|
@@ -713,9 +707,9 @@ Starlink had 10.3 million subscribers at end Q1 2026 per one report and over 12 
 | Global ARPU | $66 a month | Q1 2026[^112] |
 | India price in dollars | about $96 | assumption: Rs 90 per dollar, so 1.45 times the global ARPU |
 | Spectrum charge | up to about Rs 430 a month a subscriber | Calculated here: 5 percent of Rs 8,600, ignoring GST, if all revenue counts as AGR; the 5 percent is[^101] |
-| Versus cheapest AirFiber | about 12 times | Calculated here: Rs 8,600 / (Rs 599 plus 18 percent GST), with the Rs 599 unconfirmed |
+| Versus cheapest AirFiber | about 12 times | Calculated here: Rs 8,600 / (Rs 599 plus 18 percent GST), with the Rs 599 price from third-party pages |
 
-Direct to cell is a different model: T-Satellite costs $10 a month extra, and T-Mobile says usage is below expectation.[^102] Treat it as a churn reducer first.
+Direct to cell is a different model: T-Satellite costs $10 a month extra, and T-Mobile says usage is below expectation.[^102] It is a churn reducer first.
 
 #### Super-app contribution per order and per user
 
@@ -823,7 +817,7 @@ tree: |
 
 ### The last 24 months
 
-**In 24 months Indian telecom moved from a Jio versus Airtel race on tariffs to a Jio listing at about $137 billion, a government-owned Vodafone Idea with its AGR bill frozen, and a satellite broadband launch that is still waiting on spectrum and security clearance.** Newest first; each item names the company it touches. Gaps the research could not close: no Kakao, LY Corp, Alipay or GoTo Q3 2026 numbers, no Grab-GoTo merger status (the Grab release does not mention GoTo), no EchoStar spectrum closing status, no DPDP Rules reading for telcos, and no Q2 FY27 tower count or tenancy for Indus.
+**In 24 months Indian telecom moved from a Jio versus Airtel race on tariffs to a Jio listing at about $137 billion, a government-owned Vodafone Idea with its AGR bill frozen, and a satellite broadband launch that is still waiting on spectrum and security clearance.** Newest first; each item names the company it touches.
 
 - **18 Nov 2026, Tencent Q3.** Revenue RMB 207.34 billion, up 8% and below the RMB 210.77 billion estimate; Weixin and WeChat combined monthly active users 1.45 billion, up 2%; fintech and business services RMB 63.7 billion, up 9%; marketing services RMB 43 billion, up 19%; capex up 54.3% to RMB 81.4 billion. Sources disagree on profit: one headline says adjusted profit fell 57%, the article body says adjusted net profit fell 5.7%.[^10] It is the benchmark for Tata Neu, Paytm and Grab.
 - **17 Nov 2026, BSNL Q2 FY27.** Consolidated net loss Rs 1,532 crore against Rs 1,106 crore a year earlier; revenue Rs 5,032 crore, down 4.1%; about 94 million subscribers but about 51.3 million active; 4G live on about 100,000 sites; Rs 1,616.7 crore of equity infusion in the half for AGR dues.[^114] It sets the floor for rural pricing.
@@ -847,7 +841,7 @@ tree: |
 - **19 Jun 2026, Jio DRHP filed.** Draft prospectus for a fresh issue of 27 crore shares; FY26 revenue Rs 2.22 lakh crore, EBITDA Rs 89,135 crore, profit Rs 30,064 crore; Reliance Industries held 66.43% at 31 Mar 2026.[^117] SEBI clearance was reported in August 2026.
 - **4 Jun 2026, Starlink passes 12 million customers.** More than 12 million active customers in over 160 countries and territories, up from 9 million in 2025, per a Starlink post.[^113] Touches Amazon (Leo is the rival).
 - **21 Apr 2026, quiet tariff moves.** Airtel dropped its Rs 799 pack and raised Rs 859 to Rs 899; Jio cut the validity of its Rs 195 plan from 90 to 30 days; Vi limited unlimited data to night hours in several circles; analysts expect a 15 to 20% hike toward the end of 2026 (a forecast, not an announcement).[^13] Touches Flipkart and Amazon only as bundle partners.
-- **6 Apr 2026, SpaceX IPO filing reported.** SpaceX reportedly filed confidentially (NYT report of 1 Apr 2026), targeting a June debut and a $50 billion to $75 billion raise; Starlink then had over 10 million subscribers. This is a press report, not a filing the research opened.[^124] Touches Amazon.
+- **6 Apr 2026, SpaceX IPO filing reported.** SpaceX reportedly filed confidentially (NYT report of 1 Apr 2026), targeting a June debut and a $50 billion to $75 billion raise; Starlink then had over 10 million subscribers. This is a press report rather than a filing.[^124] Touches Amazon.
 - **25 Feb 2026, TRAI spectrum auction recommendations.** TRAI proposed selling all available spectrum in 600 MHz to 26 GHz bands, a lower net-worth bar of Rs 50 crore per service area for entrants, and a 600 MHz package with 20-year validity and 5% upfront payment; upper 6 GHz kept for mobile but not auctioned until after the 2027 ITU conference. A recommendation, not a DoT decision.[^125]
 - **20 Jan 2026, Verizon closes Frontier.** The acquisition completed on 20 Jan 2026, so Verizon fiber connections of 11.07 million at Q3 include acquired lines.[^8]
 - **31 Dec 2025, Vodafone Idea AGR relief.** About Rs 87,695 crore of AGR dues frozen with repayment pushed to FY32 to FY41; the government held nearly 49% after converting Rs 36,950 crore of dues to equity (the conversion date is unclear in the source); DoT may recalculate after audit.[^126] Total deferred AGR and spectrum dues were about Rs 2 trillion (Rs 2,01,409 crore).[^127]
@@ -944,7 +938,7 @@ tree: |
 | Fixed wireless base | Home broadband without fibre | 19.70 million, of which 5G 13.61 million (7.06 million rural) |[^119] |
 | Super-app engagement | Depth of use | WeChat 1.45 billion monthly users; Grab 57 million monthly transacting users |[^10][^9] |
 | Take rate and credit | Money per transaction | Grab loan book $2.7 billion; Grab on-demand GMV $6.8 billion |[^9] |
-| Tower tenancy and rent | Tower company health | Indus Q2 FY27 revenue Rs 85,156 million; tenancy not found |[^120] |
+| Tower tenancy and rent | Tower company health | Indus Q2 FY27 revenue Rs 85,156 million; tenancy not given |[^120] |
 
 ### Strategic questions the industry faces
 

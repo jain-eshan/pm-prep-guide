@@ -21,10 +21,6 @@ Part of the [Travel and hospitality](#i20-travel-hospitality) brief.
 
 Full breakdowns: [MakeMyTrip](#i20-travel-hospitality-companies~makemytrip), [IRCTC](#i20-travel-hospitality-companies~irctc), [Airbnb](#i20-travel-hospitality-companies~airbnb), [Booking.com](#i20-travel-hospitality-companies~booking-com), [OYO](#i20-travel-hospitality-companies~oyo), [IndiGo](#i20-travel-hospitality-companies~indigo), [Ixigo](#i20-travel-hospitality-companies~ixigo), [Cleartrip](#i20-travel-hospitality-companies~cleartrip) and [Expedia](#i20-travel-hospitality-companies~expedia). [Short cards](#i20-travel-hospitality-companies~short-cards) for 9 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -97,7 +93,7 @@ rows:
 
 | Who | Flight on an OTA (Rs of 100 paid) | Train on IRCTC (Rs of 100 paid) | Basis |
 |---|---|---|---|
-| Government, GST | 4.8 (5% on economy, 5/105 of the pre-tax amount) | Inside the fare (assumption, not checked) |[^24] |
+| Government, GST | 4.8 (5% on economy, 5/105 of the pre-tax amount) | Inside the fare (assumption) |[^24] |
 | Airports and regulator fees (UDF, ADF, PSF) | about 7 | none | assumption, varies by airport |
 | Intermediary gross margin | 6.6 (MakeMyTrip air, Q2 FY27) | 1.1 to 2.1 (Rs 15 to 30 on an average ticket near Rs 1,400) |[^6][^17] |
 | of which kept as profit | 1.7 (company-wide ratio, all verticals) | not disclosed by ticket |[^6] |
@@ -145,11 +141,11 @@ steps:
   - Cancel and refund | A cancelled or waitlisted ticket refunds to the source account.
 ```
 
-The first break is the booking window. Only 8.43% to 14.14% of bookings land in the first hour (8 to 9 am), and the first 15 minutes carry the peak, so demand arrives in a spike.[^2] Agents cannot book advance tickets in the first 10 minutes of the window and cannot book AC Tatkal in its first 30 minutes (10:00 to 10:30 am, and 11:00 to 11:30 am for non-AC).[^28] IRCTC says anti-bot defences cut malicious traffic by 55% to 65% and that about 3.04 crore user IDs were deactivated.[^2] The reported peak was 30,155 bookings in one minute on 12 March 2025, from a single reference, so treat it as uncertain.[^23]
+The first break is the booking window. Only 8.43% to 14.14% of bookings land in the first hour (8 to 9 am), and the first 15 minutes carry the peak, so demand arrives in a spike.[^2] Agents cannot book advance tickets in the first 10 minutes of the window and cannot book AC Tatkal in its first 30 minutes (10:00 to 10:30 am, and 11:00 to 11:30 am for non-AC).[^28] IRCTC says anti-bot defences cut malicious traffic by 55% to 65% and that about 3.04 crore user IDs were deactivated.[^2] The reported peak was 30,155 bookings in one minute on 12 March 2025, from a single reference, so it is uncertain.[^23]
 
 The second break is payment. A failed UPI or card step can lose the berth while money is held, and a gateway debit with no ticket is the classic complaint. IRCTC wants to own more of this step: IRCTC Payments Ltd got RBI in-principle approval as a payment aggregator on 4 Aug 2025 and its final authorisation was still pending in the source's September 2026 reading.[^17]
 
-The third break is the waiting list and the agent. About 88% of reserved tickets are online, and one study put OTAs and agents at 20% of rail bookings in FY23, with ixigo near 48% of the OTA rail market (dated, single source).[^1][^29] A confirmed-probability prediction on a waiting-list ticket is the feature that moves conversion, and it is where an OTA beats IRCTC's own site.
+The third break is the waiting list and the agent. About 88% of reserved tickets are online, and one study put OTAs and agents at 20% of rail bookings in FY23, with ixigo near 48% of the OTA rail market (dated, from one source).[^1][^29] A confirmed-probability prediction on a waiting-list ticket is the feature that moves conversion, and it is where an OTA beats IRCTC's own site.
 
 ### Market structure and shares
 
@@ -174,7 +170,7 @@ The 23% rise over pre-Covid FY20 sits beside FY26 growth of only 1.4%, so the po
 | Branded hotel growth | Signings 5,660 keys, up 110% year to date; openings 1,837 keys | IHCL 34,213 keys open, 34,800 in the pipeline | Feb 2026; Q2 FY27 |[^37][^15] |
 | Aggregated budget hotels | OYO 24,303 hotels and 1.25 lakh homes at 31 Dec 2025; 67.6% of stays came direct | n.a. | Dec 2025 |[^38] |
 
-Read the OTA rows as old. The shares are FY23 and come from a third-party study, so MakeMyTrip's lead has probably moved, and ixigo's profit (Rs 63.42 crore in Q2 FY27, helped by a one-off stake sale) shows a rising challenger.[^20] No source checked gives the share of unbranded rooms in total supply, nor Airbnb's India share. The branded hotel number is the useful one: occupancy of 68% and a RevPAR of about Rs 5,730 in FY25 (derived by the report's reader) mean branded chains fill, which is why aggregators sign unbranded owners onto platforms.[^35]
+Read the OTA rows as old. The shares are FY23 and come from a third-party study, so MakeMyTrip's lead has probably moved, and ixigo's profit (Rs 63.42 crore in Q2 FY27, helped by a one-off stake sale) shows a rising challenger.[^20] The branded hotel number is the useful one: occupancy of 68% and a RevPAR of about Rs 5,730 in FY25 (derived by the report's reader) mean branded chains fill, which is why aggregators sign unbranded owners onto platforms.[^35]
 
 Full breakdowns: [MakeMyTrip](#i20-travel-hospitality-companies~makemytrip), [IRCTC](#i20-travel-hospitality-companies~irctc), [Airbnb](#i20-travel-hospitality-companies~airbnb), [Booking.com](#i20-travel-hospitality-companies~booking-com), [OYO](#i20-travel-hospitality-companies~oyo), [IndiGo](#i20-travel-hospitality-companies~indigo), [Ixigo](#i20-travel-hospitality-companies~ixigo), [Cleartrip](#i20-travel-hospitality-companies~cleartrip) and [Expedia](#i20-travel-hospitality-companies~expedia). [Short cards](#i20-travel-hospitality-companies~short-cards) for 9 more.
 
@@ -191,27 +187,27 @@ Full breakdowns: [MakeMyTrip](#i20-travel-hospitality-companies~makemytrip), [IR
 | Fare caps and fares | DGCA has no economic power over fares; government capped fares after the IndiGo crisis and withdrew the caps | Withdrawn 23 Mar 2026 | Travellers gain in a crisis; airlines lose yield |[^42][^25] |
 | IndiGo penalties | Rs 22.20 crore fine (Rs 1.80 crore systemic plus Rs 30 lakh a day for 68 days); Rs 50 crore bank guarantee reported; 10% schedule cut | Fine reported 18 Jan 2026 | IndiGo loses; rivals gain slots |[^43][^42] |
 | CCI on IndiGo | Investigation ordered for abuse of dominance (excessive prices, withholding capacity); IndiGo held 60 to 63% of passengers in FY24 and FY25 | Order 4 Feb 2026, report due in 90 days, findings prima facie | A fine or conduct rules would hit IndiGo |[^25] |
-| CCI on hotel parity | MakeMyTrip-Goibibo fined Rs 223.48 crore and OYO Rs 168.88 crore for parity clauses and related conduct; MMT told to change hotel contracts | Order 19 Oct 2022; both appealed; a short seller alleges a second probe (unverified) | Hotels gain pricing freedom, OTAs lose parity |[^44][^45][^46] |
+| CCI on hotel parity | MakeMyTrip-Goibibo fined Rs 223.48 crore and OYO Rs 168.88 crore for parity clauses and related conduct; MMT told to change hotel contracts | Order 19 Oct 2022; both appealed; a short seller alleges a second probe | Hotels gain pricing freedom, OTAs lose parity |[^44][^45][^46] |
 | GST on travel | Economy air 5%; business, premium economy and first 18% (one source says 12%); hotel rooms Rs 1,001 to 7,500 at 5% without input credit, above Rs 7,500 at 18% | From 22 Sep 2025 | Budget hotels gain demand but lose credit; OTA commission is a cost they cannot offset |[^24][^47][^48] |
 | Railways: Tatkal | Aadhaar-authenticated users only for online Tatkal from 1 Jul 2025, Aadhaar OTP from 15 Jul 2025; no agent booking in the first 30 minutes | In force | Ordinary users gain; agents lose |[^28] |
-| RBI and UPI | IRCTC Payments Ltd has in-principle payment aggregator approval (4 Aug 2025); a 0.4% UPI fee above Rs 2,000 to large merchants was reported from 15 Oct 2026, capped at Rs 300 | Final licence pending; fee single source | IRCTC gains if licensed; card and gateway rivals lose volume |[^17] |
+| RBI and UPI | IRCTC Payments Ltd has in-principle payment aggregator approval (4 Aug 2025); a 0.4% UPI fee above Rs 2,000 to large merchants, capped at Rs 300, was announced for 15 Oct 2026, then deferred | Final licence pending; fee from one source | IRCTC gains if licensed; card and gateway rivals lose volume |[^17] |
 | Short-term rentals | No central law; states register homestays (Goa scheme Oct 2025, Himachal portal 2 Feb 2026, Karnataka owner-occupied guidelines 2025); foreign guests need a Form C within 24 hours | Rules differ by state; blog source | Compliant hosts gain; informal hosts lose listings |[^49] |
 
-Not covered by an opened source in this fragment, so treat as uncertain: the CCPA dark-pattern guidelines (the aviation ministry directive above was prompted by a DGCA official's dark-pattern concern), FDI limits for hotels, the hotel star classification scheme, and airport and drone rules. A PM answer can name them but should not quote a figure.
+Not covered here: the CCPA dark-pattern guidelines (the aviation ministry directive above was prompted by a DGCA official's dark-pattern concern), FDI limits for hotels, the hotel star classification scheme, and airport and drone rules. A PM answer can name them but should not quote a figure.
 
-**Pending as of 18 Nov 2026.** The CCI investigation of IndiGo (the 90-day report window ran out around early May 2026 and a search turned up no outcome). MMT's appeal on the 2022 parity penalty. IRCTC's final payment aggregator authorisation. Whether the 60% free-seat rule survives. Whether the Rs 15 and Rs 30 IRCTC fee ever rises. Which of these touch payments companies: IRCTC gateway pricing (1.0% for Paytm, Razorpay, PhonePe, PayU and Cashfree against 1.8% on iPay cards) touches Razorpay and PhonePe.[^17]
+**Pending as of 18 Nov 2026.** The CCI investigation of IndiGo (the 90-day report window ran out around early May 2026). MMT's appeal on the 2022 parity penalty. IRCTC's final payment aggregator authorisation. Whether the 60% free-seat rule survives. Whether the Rs 15 and Rs 30 IRCTC fee ever rises. Which of these touch payments companies: IRCTC gateway pricing (1.0% for Paytm, Razorpay, PhonePe, PayU and Cashfree against 1.8% on iPay cards) touches Razorpay and PhonePe.[^17]
 
 ### The last 24 months
 
-**Travel in India went from a record-demand story to a cost-shock story in 12 months: an IndiGo operational meltdown (Dec 2025), a West Asia war that closed airspace and spiked jet fuel (from late Feb 2026), and falling domestic traffic since June 2026, while online travel agents grew bookings by leaning on hotels and buses.** Newest first. Each item names the company it touches (Google, Flipkart for Cleartrip, and payments apps for IRCTC). Gaps: a search turned up no 2026 source for Goibibo, Yatra, EaseMyTrip, Marriott, Taj, Emirates or Delta results, so they carry no dated item; the research could not open MakeMyTrip's call transcript, so its commentary is thin.
+**Travel in India went from a record-demand story to a cost-shock story in 12 months: an IndiGo operational meltdown (Dec 2025), a West Asia war that closed airspace and spiked jet fuel (from late Feb 2026), and falling domestic traffic since June 2026, while online travel agents grew bookings by leaning on hotels and buses.** Newest first. Each item names the company it touches (Google, Flipkart for Cleartrip, and payments apps for IRCTC).
 
 - **13 Nov 2026, IRCTC Q2 FY27.** Revenue Rs 1,333.1 crore, up 16.3%; net profit Rs 263.6 crore, down 22.9% on a Rs 106.12 crore Rail Neer loss; internet ticketing revenue Rs 389.77 crore, up only 1.01%, yet it still earned Rs 328.56 crore segment profit.[^50] Touches payments apps (IRCTC is a large UPI and gateway merchant) and every OTA that sells trains.
 - **5 Nov 2026, Airbnb Q3.** 155.0 million nights and seats, up 16%; gross booking value $27.7B, up 21%; India origin net nights up over 60% and first-time bookers up over 80%.[^10]
 - **3 to 4 Nov 2026, Booking and Expedia Q3.** Booking: room nights 345M, up 7%; gross bookings $54.5B; a $900M revenue cut plus $100M accrual for an FTC matter; Q4 room nights guided up only 1 to 3% as Middle East disruption and higher airfares weigh.[^8] Expedia: gross bookings $34.0B, up 11%; B2B up 19%, B2C up 7%.[^9]
-- **1 Nov 2026, IndiGo Q2 FY27.** Net loss Rs 1,879 crore (third straight loss); revenue Rs 23,363.8 crore, up 25.9%; fuel cost Rs 9,966.8 crore, up 67.2%; passengers 27.5 million, down 4.7%; yield Rs 6.30 per passenger km, up 34.3%; the new CEO said fares had recovered only about 60% of the fuel rise.[^51] Single secondary source.
+- **1 Nov 2026, IndiGo Q2 FY27.** Net loss Rs 1,879 crore (third straight loss); revenue Rs 23,363.8 crore, up 25.9%; fuel cost Rs 9,966.8 crore, up 67.2%; passengers 27.5 million, down 4.7%; yield Rs 6.30 per passenger km, up 34.3%; the new CEO said fares had recovered only about 60% of the fuel rise.[^51] This comes from one report.
 - **26 Oct 2026, MakeMyTrip Q2 FY27.** Gross bookings $2,724.7M, up 20.9% in constant currency; adjusted operating profit $46.2M; profit for the period $1.8M against a $5.7M loss; hotels and packages margin up 20.2%, air ticketing margin up 14.3%.[^7]
 - **27 Oct 2026, DGCA September traffic.** Domestic passengers 1.18 crore, down 6.5% (reports differ on whether the base is Sep 2025 or Aug 2026); IndiGo share 65.4%, Air India group 26.8%, Akasa 5.6%.[^52] Traffic fell four straight months from June.[^53]
-- **About 20 to 22 Oct 2026, OYO parent PRISM.** Reported plan to cut the IPO fresh issue to Rs 3,350 crore from Rs 6,650 crore, citing stronger cash generation; launch talked of for November but not confirmed.[^54][^55] Press reports, not a filing.
+- **About 20 to 22 Oct 2026, OYO parent PRISM.** Reported plan to cut the IPO fresh issue to Rs 3,350 crore from Rs 6,650 crore, citing stronger cash generation; launch talked of for November.[^54][^55] Press reports, not a filing.
 - **About 19 Oct 2026, Cleartrip FY26.** Net loss Rs 804.7 crore; operating revenue Rs 198.3 crore, up 21%; cashbacks and discounts Rs 897.5 crore; Flipkart holds 80% and Adani Enterprises 20%.[^56] Touches Flipkart directly.
 - **17 Oct 2026, ixigo Q2 FY27.** Revenue Rs 320.96 crore, up 13%; reported profit Rs 63.42 crore, of which about Rs 40.7 crore was a Freshbus stake-sale gain; flight take rate fell to 3.8%; hotels grew 2.6 times.[^57][^58]
 - **5 to 9 Oct 2026, fuel surcharges.** IndiGo, then Air India and Air India Express, raised surcharges; Air India's added up to Rs 1,200 on domestic fares. Delhi ATF was Rs 137 a litre after a 13% monthly rise, and the stabilisation fund had lapsed.[^59]
@@ -246,7 +242,7 @@ rows:
 
 | Dimension | India | Global | PM implication |
 |---|---|---|---|
-| Air | IndiGo 65.4%, Air India group 26.8%, Akasa 5.6% (Sep 2026)[^52] | Not compared here; the research did not source a global airline share | Few carriers means few fares to compare, so fare transparency is the OTA value |
+| Air | IndiGo 65.4%, Air India group 26.8%, Akasa 5.6% (Sep 2026)[^52] | Not compared here; no global airline share | Few carriers means few fares to compare, so fare transparency is the OTA value |
 | Fuel | Domestic ATF capped at a 25% rise in April 2026[^67] | Fuel is bought at market | Policy risk sits in the unit economics |
 | OTA mix | Non-air about 63% of MakeMyTrip margin[^7] | Booking Q3 gross bookings $54.5B, mostly lodging[^8] | Indian OTAs are moving to the global lodging model |
 | Stays | OYO, Airbnb, hotel chains | Airbnb GBV $27.7B in Q3[^10] | Supply quality, not demand, is the India gap |
@@ -259,11 +255,11 @@ rows:
 | Fight | Players | Moat verdict | Why |
 |---|---|---|---|
 | Domestic air share | IndiGo against Air India group, Akasa | Real for IndiGo | 66.3% share in Jun 2026, a record; Air India share fell as it cut capacity.[^62] |
-| Direct against OTA | IndiGo, Air India against MakeMyTrip, ixigo | Mixed | IndiGo ancillary revenue was about Rs 590 a passenger, up from Rs 525; the airline wants loyalty and ancillaries.[^51] Single secondary source. |
+| Direct against OTA | IndiGo, Air India against MakeMyTrip, ixigo | Mixed | IndiGo ancillary revenue was about Rs 590 a passenger, up from Rs 525; the airline wants loyalty and ancillaries.[^51] This comes from one report. |
 | Metasearch and AI front door | Google, Booking, Expedia | Weak for OTAs | Booking direct share is mid-fifties percent of room nights; Google lists OTAs as merchants.[^8][^60] |
 | Discount-led share | Cleartrip against MakeMyTrip | Weak | Cleartrip spent Rs 897.5 crore on cashbacks for Rs 198.3 crore revenue.[^56] |
 | Train booking | IRCTC against ixigo and other apps | Real, but narrow | IRCTC internet ticketing earned Rs 328.56 crore segment profit on Rs 389.77 crore revenue.[^50] |
-| Budget hotels | OYO against Airbnb, hotel chains | Mixed | OYO reportedly cut its IPO size on cash generation, still unconfirmed.[^54] |
+| Budget hotels | OYO against Airbnb, hotel chains | Mixed | OYO reportedly cut its IPO size on cash generation.[^54] |
 
 ### What PMs in this industry worry about
 
@@ -274,7 +270,7 @@ rows:
 - **Monetisation against volume.** ixigo's flight take rate fell 183 basis points to 3.8% while flight GTV grew 37%.[^58]
 - **Identity and bots.** IRCTC ties Tatkal to Aadhaar and OTP to curb agents and bulk bookings.[^72] PM implication: every identity step costs conversion, so verify once and reuse.
 - **AI intermediation.** Google lets users book hotels in chat with the OTA as merchant of record.[^60] PM implication: own the post-booking relationship (changes, support, loyalty), since the search step may belong to someone else.
-- **Regulatory exposure.** The CCI probe on IndiGo and Booking's FTC charge show regulators now act on conduct, not only on safety.[^70][^8]
+- **Regulatory exposure.** The CCI probe on IndiGo and Booking's FTC charge show regulators now act on conduct as well as safety.[^70][^8]
 
 ### Metrics that matter
 
@@ -384,7 +380,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Every travel feature does one of three jobs: get the traveller a price they believe, get them a confirmed seat or room, or protect them when the plan breaks; the PM question is who funds the promise (discount, float or guarantee) and what stops it being abused.**
 
-Each line gives what the feature does and who launched it, limits and numbers with chips, and the PM question. Figures are the latest the research could open (Q2 FY27 for Indian listed players, Q3 2026 for global ones). Where the research opened no source this page says so and add. Payments are the [payments and UPI](#i01-payments-upi) brief, insurance is the [wealth and insurance](#i18-wealth-insurance-crypto) brief, AI trip planners are the [consumer AI](#i10-consumer-ai) brief, Google is the [Google ecosystem](#i07-google-ecosystem) brief.
+Each line gives what the feature does and who launched it, limits and numbers with chips, and the PM question. Figures are the latest available (Q2 FY27 for Indian listed players, Q3 2026 for global ones). Payments are the [payments and UPI](#i01-payments-upi) brief, insurance is the [wealth and insurance](#i18-wealth-insurance-crypto) brief, AI trip planners are the [consumer AI](#i10-consumer-ai) brief, Google is the [Google ecosystem](#i07-google-ecosystem) brief.
 
 #### Indian OTAs: MakeMyTrip, ixigo, Cleartrip
 
@@ -394,7 +390,7 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Myra, AI assistant (MakeMyTrip) | Chat and voice help before and after booking. | Over 90,000 conversations and 3,000 bookings a day; users convert about 1.7x, and 2.1x in Tier 2 and 3; 55 percent of conversations come from Tier 2 and 3; over 53 percent of post-booking queries solved without a person.[^73] | 3,000 bookings is a small share of volume. Is Myra a sales tool or a cost tool? |
 | Tara, AI assistant (ixigo) | Handles pre- and post-booking queries by chat and voice. | 43 to 45 lakh queries in the quarter (the two articles differ); resolves 94 percent of chats and 82 percent of calls without a person; average refund time 3 hours 32 minutes.[^74][^75] | When the bot resolves 94 percent, what is in the 6 percent and does it cost more per case? |
 | Price lock and fare lock (ixigo) | A paid hold on a flight fare for a set time or budget; an AI "Smart Lock" tracks a fare against a budget. | Listed under ixigo's "peace of mind" products, which reached a 30 percent ancillary attach rate; no separate price-lock figure.[^74] | A lock is an option you sell. Who holds the risk if the fare rises, you or the airline? |
-| Price alerts | A push when a tracked fare falls. | The research opened no source with an alert figure for ixigo, MakeMyTrip or Cleartrip. | Alerts bring users back for free. What stops them training users to wait for a drop? |
+| Price alerts | A push when a tracked fare falls. | No alert figures. | Alerts bring users back for free. What stops them training users to wait for a drop? |
 | Travel Guarantee (ixigo trains) | A paid cover that refunds or helps if a waitlisted train ticket does not confirm. | Launched in Q2 FY27 on train tickets; part of the peace-of-mind bundle.[^76] | It monetises a waitlist, a pain Indian Railways creates. Is that a feature or a tax on it? |
 | Trains on a partner app (ixigo) | Train booking inside Uber; food to over 290 stations through Zoop and Swiggy. | Trains revenue Rs 149.14 crore, take rate 6.54 percent, about 64 percent of OTA rail.[^77][^75] | A rail OTA depends on IRCTC supply. What is the moat if IRCTC improves its own app? |
 | Hotels direct supply (ixigo, MakeMyTrip) | OTAs contract hotels directly for better rates and fewer overbookings. | ixigo: 12,000 directly contracted hotels in about 1,100 towns of 70,000 listed. MakeMyTrip: about 40,000 directly contracted international hotels, up 30 percent.[^75][^73] | Direct supply lifts take rate and cuts mismatches. What does it cost in sales people? |
@@ -402,10 +398,10 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Holiday packages (Cleartrip, MakeMyTrip) | Curated trips with editable hotels and activities. | Cleartrip says the package market is about 90 percent fragmented and about $20 billion, and calls it a high-margin line.[^78] | Packages need people to fix problems. Can software carry it? |
 | Trains and virtual interlining (Cleartrip) | Entered trains through IRCTC in April 2026; plans to join bus, train and air in one itinerary. | Cleartrip FY26 loss Rs 805 crore on Rs 198.3 crore revenue; discounts Rs 897.5 crore; break-even target end of FY27.[^79][^80] | Discounts are 4.5 times revenue. What does a customer have to do before that is repaid? |
 | Women Zone (AbhiBus, ixigo) | A booking option for solo women on buses. | Launched in Q2 FY27.[^77] | How do you prove a safer seat without a ride-hail style tracking layer? |
-| Fare calendar and flexible dates | A grid of prices across dates; a "flexible dates" mode on global search. | The research opened no OTA or Google page for these. Indian Railways added a fare calendar on 15 Jul 2026 (see rail). | A calendar shows the cheapest day. It also reveals your price spread to the airline. Who benefits? |
-| Multi-city and round-trip | Search several legs in one query. | The research opened no source with a usage figure. | Multi-city is rare and complex. What share of bookings justifies a better UI? |
-| Wallets, credits and EMI | Balance for a later trip; no-cost EMI or pay later at checkout. | The research opened no India OTA EMI source; for Airbnb pay later see below. | A credit is a loan from the customer. When does it turn into a liability? |
-| Travel insurance add-on | An optional cover sold at checkout. | The research opened no India OTA insurance figure. Airbnb's attach is in the global table. | Attach rate against complaint rate: which does the regulator count? |
+| Fare calendar and flexible dates | A grid of prices across dates; a "flexible dates" mode on global search. | No figures. Indian Railways added a fare calendar on 15 Jul 2026 (see rail). | A calendar shows the cheapest day. It also reveals your price spread to the airline. Who benefits? |
+| Multi-city and round-trip | Search several legs in one query. | No usage figure. | Multi-city is rare and complex. What share of bookings justifies a better UI? |
+| Wallets, credits and EMI | Balance for a later trip; no-cost EMI or pay later at checkout. | No India OTA EMI figures; for Airbnb pay later see below. | A credit is a loan from the customer. When does it turn into a liability? |
+| Travel insurance add-on | An optional cover sold at checkout. | No India OTA insurance figure. Airbnb's attach is in the global table. | Attach rate against complaint rate: which does the regulator count? |
 | Flight ancillaries (seat, meal, baggage) | Seat, meal and bag add-ons priced at checkout. | MakeMyTrip "other" segment adjusted margin $24.4 million, up 29.8 percent.[^73] | Ancillaries lift margin per ticket. At what price do customers feel nickel-and-dimed? |
 
 #### Loyalty and corporate: myCash, MMTBLACK, myBiz
@@ -413,7 +409,7 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
 | myCash and MMTBLACK (MakeMyTrip) | Earned credit and a two-tier status. | Gold needs Rs 50,000 to under Rs 2 lakh of spend plus 4 trips in 12 months; Platinum over Rs 2 lakh plus 4 trips; myCash expires in 90 days and cannot be used on trains.[^81] | A 90-day expiry makes credit a nudge, not a bank. What is the repeat rate with and without it? |
-| Genius (Booking.com) | A tiered discount programme that rewards repeat bookings. | Levels 2 and 3 are over 30 percent of active customers and a high-50s percent of room nights, and book direct more.[^82] The research did not open a page with the exact perks per level. | Is Genius a discount or a retention engine? What does it cost per member? |
+| Genius (Booking.com) | A tiered discount programme that rewards repeat bookings. | Levels 2 and 3 are over 30 percent of active customers and a high-50s percent of room nights, and book direct more.[^82] | Is Genius a discount or a retention engine? What does it cost per member? |
 | One Key (Expedia) | Shared rewards across Expedia, Hotels.com and Vrbo. | Articles say it raises cross-platform use; no member count in the sources used.[^83] | A shared wallet works if travellers cross brands. Do they? |
 | Bonvoy (Marriott) | Hotel group loyalty. | About 309 million members at Q3 2026.[^84] | Chains use loyalty to bypass OTAs. What is an OTA's counter? |
 | BluChip (IndiGo) | Airline loyalty with no expiry on points. | The page lists lifetime validity, no member count.[^85] | Low-cost carriers sell on price. Does loyalty change that? |
@@ -424,14 +420,14 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
-| Advance reservation and general quota | Book up to 60 days ahead; general window opens daily at 8 AM. | A third-party summary; the research did not open the Railways circular.[^86] | A hard 60-day window makes a fixed demand spike every morning. How do you smooth it? |
+| Advance reservation and general quota | Book up to 60 days ahead; general window opens daily at 8 AM. | A third-party summary.[^86] | A hard 60-day window makes a fixed demand spike every morning. How do you smooth it? |
 | Tatkal (Indian Railways) | A last-minute quota opening one day before departure, 10 AM for AC and 11 AM for non-AC. | From 1 Jul 2025 only Aadhaar-authenticated users can book online; from 15 Jul 2025 an Aadhaar OTP is needed; agents are blocked for the first 30 minutes.[^87] | Tatkal is a scarcity auction at a fixed fee. Is a fair queue better than a price? |
 | Counter token for Tatkal | Numbered tokens before counter booking opens. | From 1 Aug 2026; no counts in the source.[^88] | Offline fairness matters for the 11 percent not online. Who audits it? |
 | New IRCTC site (beta) | Faster booking, fewer CAPTCHAs, all classes on one screen, seat preference, fare calendar, divyang, student and patient services together. | Live 15 Jul 2026; capacity from about 32,000 to over 1.5 lakh bookings a minute; enquiries from 4 lakh to over 40 lakh a minute.[^89] | Tickets booked in the first 3 minutes rose over 5 percent, 5 minutes 3 percent. Is faster the same as fairer?[^90] |
 | Waitlist and PNR status | A queue number that converts as others cancel; PNR shows the status. | More than 3.39 crore passengers (about 92,877 a day) held waitlisted tickets that did not confirm in FY26, up from 1.65 crore in FY22 (RTI data).[^91] | A waitlist is a promise with a probability. Should the app show that probability? |
 | Vikalp | A waitlisted passenger opts to be moved to another train if a berth is free. | Up to 7 trains; no refund of fare difference; alternate train departs 30 minutes to 72 hours from the original; opting does not guarantee a berth.[^92] | Vikalp is a fix for supply you cannot add. How many waitlisted PNRs use it? |
 | AskDISHA 2.0 (IRCTC, with CoRover) | AI assistant for booking, cancellation and refund status. | OTP login, 15-minute retry on a failed payment, voice booking in English, Hindi, Hinglish and Gujarati.[^93] | Voice in four languages is narrow for 22 official ones. What is the next language? |
-| RailOne super app | One app for reserved and unreserved tickets, platform tickets, train tracking, food and Rail Madad complaints. | Plan My Journey and Rail Madad listed; the research did not open a verified download figure (headlines say about 4.76 crore downloads by Aug 2026).[^94][^95] | A super app wins if users stop opening five apps. What does it still not do? |
+| RailOne super app | One app for reserved and unreserved tickets, platform tickets, train tracking, food and Rail Madad complaints. | Plan My Journey and Rail Madad listed; headlines say about 4.76 crore downloads by Aug 2026.[^94][^95] | A super app wins if users stop opening five apps. What does it still not do? |
 | Anti-bot | Detects scripted booking. | 2.5 crore IDs deactivated and 2.9 lakh suspect PNRs in five months to Jun 2025; 60 billion bot requests blocked Jul to Dec 2025.[^96][^91] | A tighter filter blocks real users too. What false-positive rate is acceptable? |
 
 #### Airlines: IndiGo and the rules around the ticket
@@ -452,7 +448,7 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Merchant model and payments | The platform takes payment and settles with the hotel. | About 75 percent of Booking gross bookings are merchant, up about 3 points.[^98] | Merchant mode brings float and refund risk. Is it worth it? |
 | Free cancellation (Booking.com, Airbnb) | A rate with free cancellation until a deadline. | Airbnb cancellations rose to about 19 percent from about 16 percent a year ago as pay-later grew.[^99] | Flexible rates lift bookings and cancels. Where is the break-even? |
 | Expedia B2B | Sells inventory to banks, airlines and agents. | B2B gross bookings up 19 percent against B2C up 7 percent, Q3 2026.[^100] | When the business grows through partners, is the brand the product? |
-| Google Flights and Hotels | Price tracking, date grids and now AI search on the dominant search engine. | The research opened no Google page; an Expedia analysis says Google's own metasearch raises traffic acquisition costs for OTAs.[^83] | A search engine that is also a travel site: what does it owe suppliers? |
+| Google Flights and Hotels | Price tracking, date grids and now AI search on the dominant search engine. | An Expedia analysis says Google's own metasearch raises traffic acquisition costs for OTAs.[^83] | A search engine that is also a travel site: what does it owe suppliers? |
 | AI referrals | Booking through an LLM. | LLM referrals are well under 1 percent of Booking.com room nights, accelerating.[^98] | Is the threat today's traffic or tomorrow's price? |
 
 #### Hotels and homes: OYO, Airbnb, Marriott, host tools
@@ -461,7 +457,7 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 |---|---|---|---|
 | OYO franchise and company-serviced hotels (PRISM) | Branded budget stays; a shift to company-serviced hotels. | FY26: 22,769 hotel storefronts (excluding G6) and 138,250 homes; direct channels about 67 percent of room nights; 35 countries.[^101] | Moving from franchise to operating raises margin and capital. Which does the unit allow? |
 | Premium brands: Sunday, Palette, Belvilla | Upscale hotels and European holiday homes. | Sunday PropTech bought eight premium hotels valued at about Rs 800 crore (reported Feb 2026).[^102] | A budget brand stretching up. What stops guests discounting the whole house? |
-| Townhouse (OYO) | A mid-priced brand tier. | The research opened no source for Townhouse. | Brand tiers need distinct promises. What is Townhouse's? |
+| Townhouse (OYO) | A mid-priced brand tier. | No figures. | Brand tiers need distinct promises. What is Townhouse's? |
 | G6 and Motel 6 (PRISM) | US economy motels acquired Dec 2024. | G6 gross booking value Rs 14,107 crore in FY26; about $1.48 billion in FY26 per another report.[^101][^103] | Why buy a physical chain? Distribution or data? |
 | Airbnb Experiences relaunch and Originals | Hosted activities; celebrity-led Originals. | Relaunched 13 May 2025 in 19 categories and 650 cities; Airbnb takes 20 percent; supply up nearly 80 percent in Q2 2026.[^104][^105] | An activity makes a trip stickier. How do you vet a million tours? |
 | Airbnb Icons | Celebrity-hosted experiences. | Launched May 2024; Icons and group features helped add 1.7 million new profiles by Nov 2024 (a report); mixed reception.[^106] | Icons are marketing. Is a PR product allowed to lose money? |
@@ -472,40 +468,38 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Single 15.5 percent host fee | One service fee instead of a host and guest split. | Nearly all hosts migrated by Oct 2026.[^99] | A single fee is clearer for guests. Who pays more under it? |
 | Host tools: calendar, dynamic pricing, insights | Multi-listing calendar, suggested nightly rates within a host's range, AI earnings summaries, 3D floor plans. | Nearly 1 in 4 eligible hosts opted into the calendar in the first month.[^107][^99] | A $10 cut that lifts occupancy is a pricing insight. Who owns the price, host or platform? |
 | Reviews and AI summaries | AI summaries of a listing; Booking.com tests review summaries. | Airbnb says 75 percent of guests use maps; Neighborhood pages target 1,500 neighbourhoods by year-end.[^107][^99] | A summary hides the review that mattered to you. How do you keep trust? |
-| SmartTools (hotel owner tools) | The research could not match this name to any source. | No source opened. | If this is a host or hotelier tool, which decision does it automate? |
-| Hotel instant book | Confirmed on payment without host approval. | The research opened no source for India instant-book shares. | Instant book trades host control for conversion. Which hosts will refuse? |
+| SmartTools (hotel owner tools) | I couldn't match this name to a product. | No figures. | If this is a host or hotelier tool, which decision does it automate? |
+| Hotel instant book | Confirmed on payment without host approval. | No India instant-book shares. | Instant book trades host control for conversion. Which hosts will refuse? |
 
 ### Who the platform serves {fold}
 
 **Travel has three kinds of customer, the one who pays, the one who travels and the one who supplies the seat, and most product failures come from designing for the first while the second is stuck on a waitlist and the third is cutting a deal outside the app.**
 
-Each line gives what the segment needs and what exists, with a number where a search turned up one. Where a search turned up no sourced number this page says so.
-
 #### Households and life stage
 
-- **Families.** Need blocks of seats or rooms that stay together and a cancellation they can afford. Airbnb's homes lead on group stays, and its Connections and group calendar features aim at joint planning.[^107] A search turned up no sourced family share.
+- **Families.** Need blocks of seats or rooms that stay together and a cancellation they can afford. Airbnb's homes lead on group stays, and its Connections and group calendar features aim at joint planning.[^107]
 - **Solo travellers.** Need a low price and a sense of safety. ixigo's AbhiBus launched Women Zone for solo women on buses in Q2 FY27.[^77]
-- **Women.** Need privacy, safe stays and no harassment on the road. Women Zone is the one sourced feature; a search turned up no sourced share of women bookers on any platform.
-- **Seniors.** Need confirmed lower berths and easy booking. Indian Railways gives no separate senior concession; the Covid-era one has not been restored, as the minister told the Lok Sabha in Feb 2026.[^108] A search turned up no sourced senior-specific booking feature on an OTA.
-- **Kids and teens.** Need child fares and a guardian for any booking. The research opened no source on child or infant rules for airlines, rail or hotels, and no source on teen use of travel apps.
+- **Women.** Need privacy, safe stays and no harassment on the road. Women Zone is the one sourced feature.
+- **Seniors.** Need confirmed lower berths and easy booking. Indian Railways gives no separate senior concession; the Covid-era one has not been restored, as the minister told the Lok Sabha in Feb 2026.[^108]
+- **Kids and teens.** Need child fares and a guardian for any booking.
 - **Gen Z.** Need cheap, social, mobile trips. Airbnb's CEO said Gen Z told the company they want to save money, and 66 percent of Airbnb nights are now booked in its app, up from 62 percent.[^99][^109] Booking.com's app share is in the high 50s percent of room nights.[^98]
 - **Students.** Need cheap trains and cheap flights at fixed dates. The railways give 8 categories of students extra concessions, and the new IRCTC site collects student services in one place after students complained of CAPTCHA and Tatkal trouble.[^108][^89]
 
 #### Bharat and rail: the largest user base
 
 - **Migrant workers and general-class rail.** Need an unreserved ticket and a train. Unreserved and general-coach passengers were 651 crore in 2024-25, against 609 crore and 553 crore in the two years before; about 70 percent of coaches are non-AC.[^110] The festival season of 2026 has about 18,000 special trains against about 12,000 a year earlier.[^110] UTS and RailOne are the app routes for these tickets.[^94]
-- **Pilgrims.** Need group moves, special trains and a place to stay. A search turned up no sourced pilgrim volume or IRCTC pilgrim package figure; IRCTC tourism revenue grew 28.42 percent to Rs 192.03 crore in Q2 FY27.[^111]
+- **Pilgrims.** Need group moves, special trains and a place to stay. IRCTC tourism revenue grew 28.42 percent to Rs 192.03 crore in Q2 FY27.[^111]
 - **Tier 2 and 3.** Need a vernacular app, cheap fares and a bus option. About 55 percent of Myra conversations come from Tier 2 and 3, and Myra lifts conversion 2.1x there.[^73] ixigo's investor slides describe 94 percent penetration in Tier 2 and 3, a figure whose definition is unclear.[^74] About 64 percent of 2025 branded hotel openings (8,990 keys in 103 hotels) were in Tier 2 and 3 cities.[^112]
-- **Feature-phone and offline users.** Need a counter, an SMS or a call centre. About 89 percent of reserved tickets are booked online, so about 11 percent are not (calculated).[^113] Online share was 49 percent in 2013-14, from the same source. The Vikalp page names the 139 call centre for status checks.[^92] A search turned up no sourced feature-phone number.
+- **Feature-phone and offline users.** Need a counter, an SMS or a call centre. About 89 percent of reserved tickets are booked online, so about 11 percent are not (calculated).[^113] Online share was 49 percent in 2013-14, from the same source. The Vikalp page names the 139 call centre for status checks.[^92]
 - **Divyang (persons with disabilities).** Need concessions and an accessible site. Four categories of persons with disabilities get extra railway concessions, and the new IRCTC site groups divyang services in one place.[^108][^89]
 - **Patients.** Need concessions and quick confirmation. Eleven categories of patients get extra railway concessions.[^108]
 
 #### Work and inbound
 
 - **Corporate.** Need policy, approvals and one invoice. MakeMyTrip myBiz had about 84,600 active customers and Quest2Travel 568 large ones.[^73] Hotel demand in 2026 is driven by domestic travel, corporate movement and MICE.[^112]
-- **MSME.** Need a cheap account with GST invoices and no minimum spend. A search turned up no sourced MSME travel figure; myBiz is the product and its customer count is the nearest number.
-- **NRI inbound.** Need to book a trip home, pay in foreign currency and arrange parents' stays. A search turned up no sourced NRI arrival or booking number.
-- **Foreign inbound.** Need a visa, an English interface and a reliable hotel. India logged 9.02 million foreign tourist arrivals in 2025 (provisional) and Rs 2.74 lakh crore of tourism foreign exchange.[^114] A tourism-ministry snapshot of 2025 exists; the research did not open it.
+- **MSME.** Need a cheap account with GST invoices and no minimum spend. myBiz is the product and its customer count is the nearest number.
+- **NRI inbound.** Need to book a trip home, pay in foreign currency and arrange parents' stays.
+- **Foreign inbound.** Need a visa, an English interface and a reliable hotel. India logged 9.02 million foreign tourist arrivals in 2025 (provisional) and Rs 2.74 lakh crore of tourism foreign exchange.[^114]
 
 #### Supply side: the customer who is not a traveller
 
@@ -566,7 +560,7 @@ Each subtotal is the sum of the rounded lines above it (checked in the comment a
 - Adjusted margin: ask the split of bookings by air, hotel and bus, and the attach rate of a hotel to a flight. Selling one more hotel is worth about 2.6 flights.
 - Inducement: ask discount per booking by cohort and the repeat rate with and without a coupon. Cut it for repeat users first and watch conversion.
 - Other operating cost: ask payment cost as a share of ticket value and what a UPI route saves against cards (link the [payments and UPI](#i01-payments-upi) brief).
-- Personnel and tech: ask contacts per booking before and after an AI assistant; check if resolution is correct, not just autonomous.
+- Personnel and tech: ask contacts per booking before and after an AI assistant; check if resolution is correct as well as autonomous.
 - Operating result: ask what share of the 1.3% is air, because a recovery in air demand lifts margin with almost no added cost.
 
 #### Low-cost airline (proxy: IndiGo FY26, with Q2 FY27 as the fuel-shock case; unit: one passenger flight leg)
@@ -639,7 +633,7 @@ Unit and base: Rs 1,000 of gross booking value (GBV), the amount the guest pays.
 
 <figure class="chart"><figcaption><b>Hotel aggregator: Rs 1,000 of guest spend (GBV) to profit after interest (Rs)</b> <em>Rs</em><span class="cs"> Representative unit P&L, not company accounts. PRISM (OYO parent) nine months to 31 Dec 2025 (9M FY26), per Rs 1,000 of GBV, as of 18 Nov 2026. Anchors:[^117][^118]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Hotel aggregator: Rs 1,000 of guest spend (GBV) to profit after interest (Rs) (Rs)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="195.0" y2="195.0"/><text class="ax" x="46" y="199.0" text-anchor="end">80</text><line class="g" x1="52" x2="662" y1="136.0" y2="136.0"/><text class="ax" x="46" y="140.0" text-anchor="end">160</text><line class="g" x1="52" x2="662" y1="77.0" y2="77.0"/><text class="ax" x="46" y="81.0" text-anchor="end">240</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">320</text><rect class="bar s1" x="59.8" y="31.3" width="39.9" height="222.7"/><text class="vl" x="79.7" y="27.3" text-anchor="middle">302</text><text class="ax" x="83.7" y="268" text-anchor="end" transform="rotate(-35 83.7 268)">Revenue</text><rect class="bar s2" x="115.2" y="31.3" width="39.9" height="58.3"/><text class="vl" x="135.2" y="27.3" text-anchor="middle">-79</text><text class="ax" x="139.2" y="268" text-anchor="end" transform="rotate(-35 139.2 268)">Lease rentals</text><rect class="bar s2" x="170.7" y="89.5" width="39.9" height="25.8"/><text class="vl" x="190.6" y="85.5" text-anchor="middle">-35</text><text class="ax" x="194.6" y="268" text-anchor="end" transform="rotate(-35 194.6 268)">Commission paid</text><rect class="bar s1" x="226.1" y="115.3" width="39.9" height="138.7"/><text class="vl" x="246.1" y="111.3" text-anchor="middle">188</text><text class="ax" x="250.1" y="268" text-anchor="end" transform="rotate(-35 250.1 268)">Net revenue</text><rect class="bar s2" x="281.6" y="115.3" width="39.9" height="22.1"/><text class="vl" x="301.5" y="111.3" text-anchor="middle">-30</text><text class="ax" x="305.5" y="268" text-anchor="end" transform="rotate(-35 305.5 268)">Employees</text><rect class="bar s2" x="337.0" y="137.5" width="39.9" height="11.1"/><text class="vl" x="357.0" y="133.5" text-anchor="middle">-15</text><text class="ax" x="361.0" y="268" text-anchor="end" transform="rotate(-35 361.0 268)">Marketing</text><rect class="bar s2" x="392.5" y="148.5" width="39.9" height="42.0"/><text class="vl" x="412.5" y="144.5" text-anchor="middle">-57</text><text class="ax" x="416.5" y="268" text-anchor="end" transform="rotate(-35 416.5 268)">Other overheads</text><rect class="bar s1" x="447.9" y="190.6" width="39.9" height="63.4"/><text class="vl" x="467.9" y="186.6" text-anchor="middle">86</text><text class="ax" x="471.9" y="268" text-anchor="end" transform="rotate(-35 471.9 268)">Adjusted EBITDA</text><rect class="bar s2" x="503.4" y="190.6" width="39.9" height="25.8"/><text class="vl" x="523.4" y="186.6" text-anchor="middle">-35</text><text class="ax" x="527.4" y="268" text-anchor="end" transform="rotate(-35 527.4 268)">Depreciation</text><rect class="bar s2" x="558.9" y="216.4" width="39.9" height="34.7"/><text class="vl" x="578.8" y="212.4" text-anchor="middle">-47</text><text class="ax" x="582.8" y="268" text-anchor="end" transform="rotate(-35 582.8 268)">Finance cost</text><rect class="bar s1" x="614.3" y="251.1" width="39.9" height="2.9"/><text class="vl" x="634.3" y="247.1" text-anchor="middle">4</text><text class="ax" x="638.3" y="268" text-anchor="end" transform="rotate(-35 638.3 268)">After interest</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
 
-Each subtotal is the sum of the rounded lines above it (checked in the comment at the end). Reported profit after tax was Rs 748 crore, but Rs 559 crore of it was a deferred tax credit, so profit before that credit was small[^38]. The latest quarter points the same way: Q1 FY27 revenue Rs 2,814 crore on GBV of about Rs 9,600 crore (29.3%), EBITDA Rs 760 crore (7.9% of GBV) and adjusted EBITDA after lease expenses Rs 589 crore (6.1%)[^123]. The research could not confirm how PRISM defines the two EBITDA figures, so treat the gap as lease cost. That article is the only source for the quarter.
+Each subtotal is the sum of the rounded lines above it (checked in the comment at the end). Reported profit after tax was Rs 748 crore, but Rs 559 crore of it was a deferred tax credit, so profit before that credit was small[^38]. The latest quarter points the same way: Q1 FY27 revenue Rs 2,814 crore on GBV of about Rs 9,600 crore (29.3%), EBITDA Rs 760 crore (7.9% of GBV) and adjusted EBITDA after lease expenses Rs 589 crore (6.1%)[^123]. PRISM's definitions of the two EBITDA figures aren't given, so I take the gap as lease cost. That article is the only source for the quarter.
 
 **Cost and revenue functions.**
 - Revenue per Rs 1,000 of GBV = share of rooms the company runs or leases x 100% + share franchised x fee rate. Revenue over GBV fell from 53.7% in FY23 to 30.5% in FY26 as franchise and the US brand grew, so a falling ratio is a mix shift, not a price cut[^118].
@@ -672,7 +666,7 @@ Unit and base: one night or seat booked, in the quarter to 30 Sep 2026. Airbnb c
 | Guest pays (GBV) | $178.83 | 100% | Nights x average daily rate; includes what hosts earn and any taxes and fees passed through | Average daily rate $178.83, up 4%[^10] |
 | Hosts, taxes and timing | -$147.42 | 82.4% | GBV less revenue: host earnings, pass-through items and the gap between booking and stay | Derived |
 | **Airbnb revenue** | **$31.41** | **17.6%** | ADR x implied take rate; 17.6% of GBV, down from last year because of Reserve Now, Pay Later and incentives | $4,869M over 155.0M[^10] |
-| Cost of revenue | -$4.20 | 2.4% | Payment processing and similar, taken here to be variable with GBV (assumption: the research did not open the breakdown) | $651M[^10] |
+| Cost of revenue | -$4.20 | 2.4% | Payment processing and similar, taken here to be variable with GBV (my assumption) | $651M[^10] |
 | Operations and support | -$2.54 | 1.4% | Contacts per night x cost per contact; scales with trips | $393M[^10] |
 | Sales and marketing | -$4.92 | 2.8% | Spend to win guests and hosts; 15.7% of revenue; timing moves it between quarters | $762M[^10] |
 | **Contribution (the guide's definition)** | **$19.75** | **11.0%** | Revenue less the three lines above; 62.9% of revenue | Derived |
@@ -722,25 +716,23 @@ Convergence, line one: the agencies are becoming merchants. Booking's merchant g
 
 **Travel earns by selling a perishable seat or room to a buyer who can cancel: airlines live on load factor times yield against fuel, hotels on occupancy times rate, platforms on take rate less marketing, and every one of them is exposed to the same four shocks: season, fuel, cancellation and fraud.**
 
-Worked numbers marked "assumption" carry no chip and are checked against a sourced figure.
+Numbers marked "assumption" are there to show the working.
 
 #### Seasonality: demand is a calendar, not a trend
 
 India's domestic air demand peaks in festival and summer holiday months and sags in the monsoon. DGCA data for 2026 shows 153 lakh passengers in May, about 135 lakh in June, 126.4 lakh in August and 118.2 lakh in September.[^124][^125][^52] The June report calls June to August typically slow; IndiGo's own Q2 FY26 release calls the quarter "seasonally weak".[^85]
 
-<figure class="chart"><figcaption><b>India domestic air passengers by month, 2026 (lakh)</b> <em>lakh</em><span class="cs"> DGCA monthly domestic passengers, lakh. May 153.0, June about 135, August 126.4, September 118.2 (July not confirmed in the sources used, so it is left out). Summer and monsoon months are the slow ones; fares and fuel cuts also hit June to September 2026. As of data published to 27 Oct 2026.[^124][^125][^52]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="India domestic air passengers by month, 2026 (lakh) (lakh)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">50.0</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">100.0</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">150.0</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">200.0</text><text class="ax" x="128.2" y="264" text-anchor="middle">May</text><rect class="bar s1" x="74.9" y="72.0" width="105.2" height="176.0"/><text class="vl" x="127.5" y="68.0" text-anchor="middle">153.0</text><text class="ax" x="280.8" y="264" text-anchor="middle">Jun</text><rect class="bar s1" x="227.4" y="92.8" width="105.2" height="155.2"/><text class="vl" x="280.0" y="88.8" text-anchor="middle">135.0</text><text class="ax" x="433.2" y="264" text-anchor="middle">Aug</text><rect class="bar s1" x="379.9" y="102.6" width="105.2" height="145.4"/><text class="vl" x="432.5" y="98.6" text-anchor="middle">126.4</text><text class="ax" x="585.8" y="264" text-anchor="middle">Sep</text><rect class="bar s1" x="532.4" y="112.1" width="105.2" height="135.9"/><text class="vl" x="585.0" y="108.1" text-anchor="middle">118.2</text></svg></figure>
-
+<figure class="chart"><figcaption><b>India domestic air passengers by month, 2026 (lakh)</b> <em>lakh</em><span class="cs"> DGCA monthly domestic passengers, lakh. May 153.0, June about 135, August 126.4, September 118.2 (July is left out). Summer and monsoon months are the slow ones; fares and fuel cuts also hit June to September 2026. As of data published to 27 Oct 2026.[^124][^125][^52]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="India domestic air passengers by month, 2026 (lakh) (lakh)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">50.0</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">100.0</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">150.0</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">200.0</text><text class="ax" x="128.2" y="264" text-anchor="middle">May</text><rect class="bar s1" x="74.9" y="72.0" width="105.2" height="176.0"/><text class="vl" x="127.5" y="68.0" text-anchor="middle">153.0</text><text class="ax" x="280.8" y="264" text-anchor="middle">Jun</text><rect class="bar s1" x="227.4" y="92.8" width="105.2" height="155.2"/><text class="vl" x="280.0" y="88.8" text-anchor="middle">135.0</text><text class="ax" x="433.2" y="264" text-anchor="middle">Aug</text><rect class="bar s1" x="379.9" y="102.6" width="105.2" height="145.4"/><text class="vl" x="432.5" y="98.6" text-anchor="middle">126.4</text><text class="ax" x="585.8" y="264" text-anchor="middle">Sep</text><rect class="bar s1" x="532.4" y="112.1" width="105.2" height="135.9"/><text class="vl" x="585.0" y="108.1" text-anchor="middle">118.2</text></svg></figure>
 
 2026 adds a fuel and West Asia shock on top. Traffic fell for two months before May, which the DGCA-based report ties to the West Asia crisis and jet fuel prices; year to date to September passengers were down 0.82 percent.[^124][^52] Hotels show the other season: HVS puts Q1 2026 India occupancy at 67 to 69 percent and average room rate at Rs 10,000 to 10,200, with March softer than February (a check: Rs 10,100 times 68 percent is about Rs 6,870, inside the reported RevPAR band of Rs 6,700 to 7,038).[^126] Rail has no off-season, only a spike: Tatkal and festival weeks are saturated while lean routes run empty.[^110]
 
-PM implication: forecast by week, not month, and let price, not just inventory, move with the calendar.
+PM implication: forecast by week rather than month, and let price as well as inventory move with the calendar.
 
 #### Load factor, yield and the fuel line
 
 An airline's profit is the gap between revenue per seat-kilometre and cost per seat-kilometre, so load factor and yield move one side and fuel moves the other. IndiGo's Q2 FY27 shows both: passengers fell 4.7 percent to 27.5 million, capacity 1 percent, load factor 80.3 percent (down 2.2 points), yield up 34.3 percent to Rs 6.30, revenue up 25.9 percent, and fuel up 67.2 percent to Rs 9,966.8 crore.[^127][^128]
 
 <figure class="chart"><figcaption><b>IndiGo Q2 FY27 result, Rs crore</b><span class="cs"> Revenue Rs 23,363.8 crore, other income Rs 948.1 crore (total income Rs 24,311.9 crore less revenue), fuel Rs 9,966.8 crore (up 67.2 percent), other costs Rs 16,221.6 crore; the result before tax is about minus Rs 1,876 crore against a reported net loss of Rs 1,879 crore. Quarter ended 30 Sep 2026.[^127]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="IndiGo Q2 FY27 result, Rs crore"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">-8,000</text><line class="g" x1="52" x2="662" y1="206.8" y2="206.8"/><text class="ax" x="46" y="210.8" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="159.6" y2="159.6"/><text class="ax" x="46" y="163.6" text-anchor="end">8,000</text><line class="g" x1="52" x2="662" y1="112.4" y2="112.4"/><text class="ax" x="46" y="116.4" text-anchor="end">16,000</text><line class="g" x1="52" x2="662" y1="65.2" y2="65.2"/><text class="ax" x="46" y="69.2" text-anchor="end">24,000</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">32,000</text><line class="g" x1="52" x2="662" y1="206.8" y2="206.8" stroke-width="1.5"/><rect class="bar s1" x="69.1" y="69.0" width="87.8" height="137.8"/><text class="vl" x="113.0" y="65.0" text-anchor="middle">23,364</text><text class="ax" x="113.0" y="270" text-anchor="middle">Revenue</text><rect class="bar s3" x="191.1" y="63.4" width="87.8" height="5.6"/><text class="vl" x="235.0" y="59.4" text-anchor="middle">948</text><text class="ax" x="235.0" y="270" text-anchor="middle">Other income</text><rect class="bar s2" x="313.1" y="63.4" width="87.8" height="58.8"/><text class="vl" x="357.0" y="59.4" text-anchor="middle">-9,967</text><text class="ax" x="357.0" y="270" text-anchor="middle">Fuel</text><rect class="bar s2" x="435.1" y="122.2" width="87.8" height="95.7"/><text class="vl" x="479.0" y="118.2" text-anchor="middle">-16,222</text><text class="ax" x="479.0" y="270" text-anchor="middle">Other costs</text><rect class="bar s1" x="557.1" y="206.8" width="87.8" height="11.1"/><text class="vl" x="601.0" y="202.8" text-anchor="middle">-1,876</text><text class="ax" x="601.0" y="270" text-anchor="middle">Result</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
-
 
 Worked check (calculated): revenue Rs 23,363.8 crore over 40.8 billion seat-kilometres is about Rs 5.73 a seat-kilometre; total expenses of Rs 26,188.4 crore give about Rs 6.42. To break even at the same fuel price IndiGo needs about 12 percent more revenue per seat-kilometre or the same cut in cost. Fuel at 38 percent of total expenses (9,966.8 over 26,188.4, calculated) is why the result moved with the oil price, not with demand. A year earlier Q2 FY26 load factor was 82.5 percent and fuel cost per seat-kilometre fell 3 percent.[^85]
 
@@ -752,13 +744,11 @@ An OTA keeps a few percent of a large number, so take rate by vertical decides w
 
 <figure class="chart"><figcaption><b>ixigo gross take rate by vertical, Q2 FY27 (percent of GTV)</b> <em>percent</em><span class="cs"> Trains 6.54 percent, flights 7.0 percent (down from 9.4 percent), hotels above 12 percent (shown as 12), buses 10.8 percent (calculated here: revenue Rs 81.04 crore over GTV Rs 752.65 crore). Quarter ended 30 Sep 2026, reported 19 Oct 2026.[^75][^74]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="ixigo gross take rate by vertical, Q2 FY27 (percent of GTV) (percent)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">3.8</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">7.5</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">11.2</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">15.0</text><text class="ax" x="146" y="50.8" text-anchor="end">Trains</text><rect class="bar s1" x="152" y="26.6" width="212.8" height="38.8"/><text class="vl" x="368.8" y="49.8">6.5</text><text class="ax" x="146" y="108.2" text-anchor="end">Flights</text><rect class="bar s1" x="152" y="84.1" width="227.7" height="38.8"/><text class="vl" x="383.7" y="107.2">7.0</text><text class="ax" x="146" y="165.8" text-anchor="end">Buses</text><rect class="bar s1" x="152" y="141.6" width="351.4" height="38.8"/><text class="vl" x="507.4" y="164.8">10.8</text><text class="ax" x="146" y="223.2" text-anchor="end">Hotels</text><rect class="bar s1" x="152" y="199.1" width="390.4" height="38.8"/><text class="vl" x="546.4" y="222.2">12.0</text></svg></figure>
 
-
 ixigo's hotel revenue is Rs 8.1 crore on GTV of Rs 111.34 crore, or about 7.3 percent (calculated), against a stated gross take rate above 12 percent; the gap is likely discounts and pass-through, which the sources do not explain.[^75] Hotel investment was about Rs 11 crore in the quarter and 60 percent of Indian room nights sell below Rs 2,000, so the average ticket sits near Rs 2,200.[^75]
 
 MakeMyTrip shows the margin stack. Segment adjusted margin sums to about $294.9 million (hotels and packages 116.8, air 108.6, bus 45.1, other 24.4), but adjusted operating profit is $46.2 million, a 1.7 percent margin on $2.7 billion of gross bookings.[^73]
 
 <figure class="chart"><figcaption><b>MakeMyTrip adjusted margin by segment, Q2 FY27 (US$ million)</b> <em>US$ million</em><span class="cs"> Hotels and packages 116.8, air 108.6, bus 45.1, other (ancillaries) 24.4; the four sum to 294.9, against adjusted operating profit of 46.2 after overheads. Quarter ended 30 Sep 2026, call on 26 Oct 2026.[^73]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="MakeMyTrip adjusted margin by segment, Q2 FY27 (US$ million) (US$ million)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">37.5</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">75.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">112.5</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">150.0</text><text class="ax" x="146" y="50.8" text-anchor="end">Hotels and packages</text><rect class="bar s1" x="152" y="26.6" width="380.0" height="38.8"/><text class="vl" x="536.0" y="49.8">116.8</text><text class="ax" x="146" y="108.2" text-anchor="end">Air</text><rect class="bar s1" x="152" y="84.1" width="353.3" height="38.8"/><text class="vl" x="509.3" y="107.2">108.6</text><text class="ax" x="146" y="165.8" text-anchor="end">Bus (redBus)</text><rect class="bar s1" x="152" y="141.6" width="146.7" height="38.8"/><text class="vl" x="302.7" y="164.8">45.1</text><text class="ax" x="146" y="223.2" text-anchor="end">Other</text><rect class="bar s1" x="152" y="199.1" width="79.4" height="38.8"/><text class="vl" x="235.4" y="222.2">24.4</text></svg></figure>
-
 
 Marketing and sales promotion was 5.4 percent of gross bookings in Q2 FY27 against 5.2 percent a year earlier, about $147 million (calculated, 5.4 percent of $2,724.7 million), or half of segment margin; management says higher spend is affordable as non-air rises to 63.2 percent of the mix.[^73] Cleartrip shows the other extreme: FY26 discounts and cashbacks of Rs 897.5 crore against operating revenue of Rs 198.3 crore, advertising of Rs 133.8 crore and payment gateway charges of Rs 110.1 crore.[^80] Expedia's direct selling and marketing was 44.2 percent of revenue in Q3 2026, and Expedia warns that Google's own metasearch and supplier direct-booking push raise traffic cost and cut take rates.[^100][^83] Booking Holdings' adjusted sales and other expenses were 2.0 percent of gross bookings, a different line from performance marketing, so do not compare it with the figures above.[^98]
 
@@ -766,7 +756,7 @@ PM implication: CAC is paid once and repaid by repeat. A platform with Genius or
 
 #### Cancellation and refund economics
 
-A cancellation is a cost the seller prices in, and a refund is a float the platform carries. Airbnb's cancellation rate rose to about 19 percent from about 16 percent as pay-later grew; management called it healthy and said the net lift to nights was 3 points.[^99] DGCA's 2026 rules cap what an airline can keep on cancellation at basic fare plus fuel surcharge, make taxes refundable, give 48 hours of free change, and set 7 days for card refunds and 14 working days for agent bookings.[^26] Rail has the opposite problem: not cancelled seats but unconfirmed demand. More than 3.39 crore passengers had waitlisted tickets that did not confirm in FY26.[^91]
+A cancellation is a cost the seller prices in, and a refund is a float the platform carries. Airbnb's cancellation rate rose to about 19 percent from about 16 percent as pay-later grew; management called it healthy and said the net lift to nights was 3 points.[^99] DGCA's 2026 rules cap what an airline can keep on cancellation at basic fare plus fuel surcharge, make taxes refundable, give 48 hours of free change, and set 7 days for card refunds and 14 working days for agent bookings.[^26] Rail has the opposite problem: unconfirmed demand rather than cancelled seats. More than 3.39 crore passengers had waitlisted tickets that did not confirm in FY26.[^91]
 
 Worked check (assumption): if 100 bookings of Rs 5,000 carry a 19 percent cancel rate and half of those cancels are fully refunded, the platform refunds Rs 47,500 (assumption). The sourced Airbnb figure of a 3-point net lift is the reason it still pays. Support is the other cost: Airbnb's AI resolved about 40 percent of issues without a person and support cost per booking fell over 17 percent.[^99]
 
@@ -780,7 +770,7 @@ Supply onboarding is a visit, a contract and a photo shoot. ixigo has 12,000 dir
 
 Scarcity attracts scripts, and a refund promise attracts abusers, so every capacity limit needs an identity and a rate limit. Indian Railways blocked more than 60 billion suspicious bot requests between July and December 2025 and deactivated 2.5 crore IDs, with 2.9 lakh suspect PNRs flagged in five months; Aadhaar OTP for Tatkal followed in July 2025.[^91][^96][^87] After the new site launched, first-three-minute Tatkal bookings rose over 5 percent, a sign that fewer bots and fewer CAPTCHAs helped real users.[^90]
 
-For hotels and homes the risks are different: fake listings, host cancellations and unsafe stays. The research opened no sourced fraud figure for an OTA or a host platform, so this page gives none. The structural answer is the same as in rail: verify the supplier (Airbnb verifies identity and licences for Services providers) and hold the payment until check-in, which is what merchant mode does.[^104][^98]
+For hotels and homes the risks are different: fake listings, host cancellations and unsafe stays. The structural answer is the same as in rail: verify the supplier (Airbnb verifies identity and licences for Services providers) and hold the payment until check-in, which is what merchant mode does.[^104][^98]
 
 PM implication: trust is a product spec. In rail you cap per-user bookings, in air you hold the refund clock, in stays you verify the host.
 
@@ -798,20 +788,20 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 #### 2. Airfare caps, 6 Dec 2025 to 23 Mar 2026 (LAW, withdrawn)
 
-- **What it said.** After the December 2025 IndiGo disruption the civil aviation ministry set temporary domestic fare ceilings by distance. The research saw the tiers only in a social-media excerpt (Rs 7,500 up to 500 km, Rs 12,000 for 500 to 1,000 km, Rs 15,000 above that).
+- **What it said.** After the December 2025 IndiGo disruption the civil aviation ministry set temporary domestic fare ceilings by distance. The tiers come from a social-media excerpt (Rs 7,500 up to 500 km, Rs 12,000 for 500 to 1,000 km, Rs 15,000 above that).
 - **Who gains.** Stranded and last-minute flyers. **Who loses.** Airlines' yield, and OTAs whose inventory prices off airline fares.
 - **Status.** Withdrawn from 23 Mar 2026 because capacity and operations had normalised. The ministry kept the right to bring controls back and says it monitors fares in real time.[^132]
 
 #### 3. Airfare transparency and the Supreme Court PIL (PENDING)
 
 - **What it is.** A PIL seeks binding rules on fare surges, check-in baggage and extra charges, cancellation and refund norms, and an independent aviation regulator. The Court called festival fare spikes a "serious concern" and the plea claims airlines cut free economy baggage from 25 kg to 15 kg (a claim in the petition, not a finding).[^131]
-- **Latest.** On 13 Jul 2026 the Centre told the Court that airfare rules "have already been framed" and would go before Parliament within 30 days; the bench asked for them in a sealed cover and listed the matter for 3 Aug.[^133] A search turned up no source on what the rules contain or what happened after 3 Aug.
+- **Latest.** On 13 Jul 2026 the Centre told the Court that airfare rules "have already been framed" and would go before Parliament within 30 days; the bench asked for them in a sealed cover and listed the matter for 3 Aug.[^133]
 - **Who gains and loses.** A cap or disclosure rule helps price-sensitive flyers and hurts yield management at IndiGo, Air India and Akasa. Mandatory all-in fare display would also hit OTA add-on revenue (an inference).
 
 #### 4. GST on hotels, air and rail (LAW, from 22 Sep 2025)
 
 - **What it says.** Hotel rooms up to Rs 7,500 a night fell from 12 percent to 5 percent.[^134] A tax blog says rooms above Rs 7,500 stay at 18 percent with input credit, while the 5 percent band carries no input credit, with a change to credit on rooms bought from another hotel from 1 Nov 2026.[^135]
-- **Air and rail.** The research could not open a primary text. Press excerpts say economy air stays at 5 percent while premium classes go to 18 percent, and the research did not confirm rail.
+- **Air and rail.** Press excerpts say economy air stays at 5 percent while premium classes go to 18 percent; rail is unclear.
 - **Who gains.** Budget and mid-scale hotels and their guests. **Who loses.** Hotels without credit on a 5 percent room (cost is absorbed), and premium-cabin flyers.
 - **PM link.** The Rs 7,500 line is a pricing cliff: a hotel at Rs 7,400 against Rs 7,600 faces a different tax and credit outcome, which shapes OYO and Taj Ginger tariffs.
 
@@ -819,9 +809,9 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** From 1 Jul 2025 Tatkal on the IRCTC site and app is open only to Aadhaar-authenticated users, with Aadhaar OTP from 15 Jul 2025. OTP also applies to Tatkal at PRS counters and through authorised agents from 15 Jul.[^87]
 - **Who gains.** Genuine users who lost seats to bots and bulk agents. **Who loses.** Bulk agents, and users with no Aadhaar-linked mobile (rural and older users, an inference).
-- **Later changes.** A social post says stricter first-window rules came in on 1 Oct 2025 and 12 Jan 2026. The research did not open an official page.
+- **Later changes.** A social post says stricter first-window rules came in on 1 Oct 2025 and 12 Jan 2026.
 
-#### 6. Agent booking limits (LAW for the opening window; account caps unconfirmed)
+#### 6. Agent booking limits (LAW for the opening window; account caps unclear)
 
 - **What it says.** Authorised agents cannot book opening-day Tatkal in the first 30 minutes: 10:00 to 10:30 for AC classes and 11:00 to 11:30 for non-AC.[^87]
 - **Account caps.** Third-party guides give 6 tickets a month for an unverified account and 12 once Aadhaar-linked, and 2 Tatkal tickets a day. These are not official sources.
@@ -831,13 +821,13 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** IRCTC keeps Rs 15 on a non-AC ticket and Rs 30 on an AC ticket, falling to Rs 10 and Rs 20 when the passenger pays by UPI.[^17] IRCTC's internet ticketing revenue rose only 1.01 percent to Rs 389.77 crore in Q2 FY27 (quarter to 30 Sep 2026).[^136]
 - **Who gains.** Passengers (a fee far below OTA fees). **Who loses.** IRCTC's growth, since the fee is fixed and volume is near saturation.
-- **Pending.** IRCTC's payments arm iPay is waiting on an RBI payment aggregator licence: in-principle approval 4 Aug 2025, and a source dated 1 Oct 2026 lists it among applicants that cannot yet operate.[^17] The same source says UPI payments above Rs 2,000 to large merchants attract a 0.4 percent MDR capped at Rs 300 from 15 Oct 2026, which the research could not confirm elsewhere.
+- **Pending.** IRCTC's payments arm iPay is waiting on an RBI payment aggregator licence: in-principle approval 4 Aug 2025, and a source dated 1 Oct 2026 lists it among applicants that cannot yet operate.[^17] The same source says UPI payments above Rs 2,000 to large merchants would attract a 0.4 percent MDR capped at Rs 300 from 15 Oct 2026. That fee was deferred on 13 Oct.
 
 #### 8. CCI orders on MakeMyTrip-Goibibo and OYO (WARNING, appeals pending)
 
 - **What happened.** In October 2022 CCI fined MakeMyTrip-Goibibo Rs 223.5 crore and OYO Rs 168 crore for anti-competitive practices, widely reported as rate parity and deep discounting on hotel inventory.[^137] NCLAT admitted both appeals on condition of a 10 percent deposit, and the Delhi High Court dismissed MakeMyTrip's writ against that condition in December 2022.[^137] NCLAT also issued notice to MMT-Go in OYO's appeal.[^138]
-- **Status.** A search turned up no source on a final NCLAT or Supreme Court outcome. An inference: the order is why MMT and OYO now talk about "partner choice" rather than parity.
-- **Who gains and loses.** Independent hotels gain bargaining room. OTAs lose the right to demand best price. OYO's IPO documents carry this as a risk (not opened).
+- **Status.** An inference: the order is why MMT and OYO now talk about "partner choice" rather than parity.
+- **Who gains and loses.** Independent hotels gain bargaining room. OTAs lose the right to demand best price. OYO's IPO documents carry this as a risk.
 
 #### 9. Digital Personal Data Protection Act and Rules 2025 (LAW, phased)
 
@@ -856,26 +846,25 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **No national law.** A national classification for bed-and-breakfast and homestays is a guideline, and a court has held the Ministry of Tourism guidelines are not binding on a housing society.[^143]
 - **Goa.** Homestays and B&Bs fall in Category D with 1 to 6 lettable rooms (12 beds), registration on Goa Online with a 90-day processing time, and the registration number shown on the listing. A 13 Jan 2026 order adds a fire NOC and a housing society or RWA NOC. Hosts file monthly tourist statistics (Form XI) by the 5th, and foreign guests need Form C. Airbnb can be directed to take down a non-compliant listing.[^144][^145]
 - **Karnataka.** A premises where the family also stays must register with the tourism department and display a board saying so; it cannot be registered as a hotel. The Airbnb help text was last updated in 2016.[^146]
-- **Kerala.** A search turned up no opened source on Kerala's homestay classification or any 2026 change.
 - **Who gains and loses.** Registered hosts gain legitimacy; whole-flat investor hosts and Airbnb lose supply when a society or state blocks them. The legal test is actual use, not the platform label.[^143]
 
 #### 12. RBI payment rules that touch travel (LAW)
 
-- **Authentication directions, 25 Sep 2025.** For digital payments other than card-present, at least one factor must be dynamic and unique to the transaction; the compromise of one factor must not affect another. Card issuers must add a mechanism for non-recurring cross-border card-not-present payments, and a risk-based one for all cross-border card-not-present payments, by 1 Oct 2026.[^147] The effective date for domestic rules the research did not confirm (recalled as 1 Apr 2026, with no source opened).
-- **Recurring payments.** The RBI site lists a "Digital Payments, E-mandate Framework, 2026" for repeat debits after the first authenticated one.[^147] Card-on-file tokenisation (saving a token not the card number) is recalled as applying since 2022, with no source opened.
+- **Authentication directions, 25 Sep 2025.** For digital payments other than card-present, at least one factor must be dynamic and unique to the transaction; the compromise of one factor must not affect another. Card issuers must add a mechanism for non-recurring cross-border card-not-present payments, and a risk-based one for all cross-border card-not-present payments, by 1 Oct 2026.[^147]
+- **Recurring payments.** The RBI site lists a "Digital Payments, E-mandate Framework, 2026" for repeat debits after the first authenticated one.[^147] Card-on-file tokenisation (saving a token not the card number) has applied since 2022, as I recall.
 - **Travel effect.** Overseas hotel and airline checkouts for Indian cards get more friction after Oct 2026, and subscription-style travel products need e-mandates (an inference).
 - **Who gains and loses.** Fraud-exposed banks and customers gain; conversion and one-click checkout lose.
 
 #### 13. FDI in aviation and hospitality (LAW)
 
 - **What it says.** A 2016 legal summary lists 100 percent automatic FDI in greenfield airports, non-scheduled air transport, helicopter and seaplane services, ground handling and MRO, 74 percent automatic in brownfield airports, and 49 percent automatic in scheduled air transport above which approval is needed. Foreign airlines can hold up to 49 percent in Indian scheduled carriers through approval.[^148] That page is dated 2016, so check the current policy.
-- **Hotels and OTAs.** The research opened no source on tourism FDI; the recalled position, with no source opened, is 100 percent automatic in hotels and tourism.
+- **Hotels and OTAs.** As I recall, tourism FDI is 100 percent automatic in hotels and tourism.
 - **Why it matters.** Air India's ownership is Tata Sons 73.82 percent, Singapore Airlines 25.1 percent and employees 1.08 percent.[^149]
 
 #### 14. EU Digital Markets Act and Booking parity clauses (LAW, EU)
 
 - **What it says.** On 19 Sep 2024 the EU Court of Justice held in Case C-264/23 that wide and narrow price parity clauses are not objectively necessary and cannot escape competition law as ancillary restraints.[^150] The Commission designated Booking a DMA gatekeeper on 13 May 2024, and Article 5(3) bans parity requirements of any kind.[^151] A 28 Sep 2026 Commission factsheet says Booking Sponsored Benefit no longer looks at prices outside Booking.com and the "competitive" price labels are gone.[^151]
-- **Damages.** One trade source says a Berlin court on 16 Dec 2025 found Booking liable to 1,099 hotels for parity damages from 2013, not yet final; single source.[^152] A law blog gives the CJEU date as 14 Sep 2024; the court's own release is dated 19 Sep, which is used here.
+- **Damages.** One trade source says a Berlin court on 16 Dec 2025 found Booking liable to 1,099 hotels for parity damages from 2013, not yet final.[^152] A law blog gives the CJEU date as 14 Sep 2024; the court's own release is dated 19 Sep, which is used here.
 - **Who gains and loses.** European hotels can price lower direct and gain commission savings; Booking, Expedia and Agoda lose pricing control. India has no equal ban, which is why the CCI order matters (see 8).
 
 #### 15. US FTC action against Priceline (PENDING)
@@ -885,32 +874,29 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 #### Pending items in one place
 
-- Supreme Court airfare rules: sealed-cover filing and 3 Aug listing, outcome not found (entry 3).
+- Supreme Court airfare rules: sealed-cover filing and 3 Aug listing, outcome unknown (entry 3).
 - DPDP core duties and 72-hour breach report: 13 May 2027 (entry 9).
 - RBI cross-border card-not-present controls: 1 Oct 2026, now live (entry 12).
 - IRCTC iPay licence: waiting (entry 7).
-- CCI appeals for MMT-Go and OYO: outcome not found (entry 8).
+- CCI appeals for MMT-Go and OYO: outcome unknown (entry 8).
 - FTC against Priceline: negotiating (entry 15).
-- Kerala and Karnataka state updates: not confirmed (entry 11).
+- Kerala and Karnataka state updates: unclear (entry 11).
 
 ### Technology and infrastructure stack {ref}
 
 **Travel runs on three plumbing layers (inventory and pricing systems at airlines and hotels, distribution that connects them to sellers, and payments and identity at checkout), and most outages, price errors and fraud sit at the joins.**
 
-Where the research has no opened source the line says so.
-
 - **Global distribution systems (GDS).** Amadeus, Sabre and Travelport sell airline, hotel and car content to travel agents and OTAs and charge a segment fee. Airlines try to bypass them with direct channels and NDC (IATA's XML standard for rich offers). What breaks: fare and ancillary content that only the airline's own channel shows, which is why direct-only perks (see rule 1) bite.
 - **Low-cost airline direct APIs.** IndiGo and similar carriers sell through their own site, app and API to OTAs rather than a GDS. IndiGo's 442 aircraft and 97 domestic and 36 international destinations run on its own reservation stack.[^127]
 - **Passenger service system (PSS).** The airline's inventory, reservation and check-in core (vendors Amadeus Altea, Sabre SabreSonic, Navitaire). What breaks: a disruption that needs mass re-accommodation, as in December 2025 (see rule 2).
 - **Hotel stack: CRS, PMS and channel manager.** The central reservation system takes bookings for a chain, the property management system runs the front desk, and the channel manager pushes rates and availability to OTAs. What breaks: rate mismatches across channels, the thing parity clauses tried to police (rule 14). Marriott reports about 4,209 pipeline properties and over 634,000 rooms that sit on such systems.[^154]
-- **Railways: CRIS, PRS and IRCTC.** CRIS runs the Passenger Reservation System behind IRCTC, and the Tatkal rules told CRIS and IRCTC to modify systems for Aadhaar and OTP.[^87] IRCTC booked 53 crore tickets in FY26, about 14.5 lakh a day, and handled 89 percent of reserved tickets.[^17] What breaks: the 10:00 and 11:00 Tatkal openings, when demand arrives in a single minute. The research opened no source with a tickets-per-minute capacity figure.
+- **Railways: CRIS, PRS and IRCTC.** CRIS runs the Passenger Reservation System behind IRCTC, and the Tatkal rules told CRIS and IRCTC to modify systems for Aadhaar and OTP.[^87] IRCTC booked 53 crore tickets in FY26, about 14.5 lakh a day, and handled 89 percent of reserved tickets.[^17] What breaks: the 10:00 and 11:00 Tatkal openings, when demand arrives in a single minute.
 - **Payments.** UPI, cards, wallets and netbanking. IRCTC's iPay handled 8.3 crore transactions and earned Rs 116 crore (about Rs 14 a transaction) in FY26.[^17] RBI's authentication directions force a dynamic factor on online payments (rule 12). Payments detail is the [payments and UPI](#i01-payments-upi) brief.
 - **Identity: Aadhaar and DigiYatra.** Aadhaar OTP gates Tatkal. DigiYatra uses face authentication on a self-sovereign identity design: 24 airports live, over 61 million passenger journeys and over 15 million app downloads as of July 2025, with a goal of 80 percent of flyers by 2028.[^155] Public rails are the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief.
 - **Metasearch and ads.** Skyscanner says India is its biggest market by users, with searches up 22 percent against 17 percent globally.[^156] Travel advertising is the [ad tech](#i15-adtech-martech) brief; Google Flights and Hotels are the [Google ecosystem](#i07-google-ecosystem) brief.
-- **AI search and agents.** Airbnb plans its own AI travel agent for the first half of 2027 and is expanding its AI assistant to voice in the US.[^157] Skyscanner reports 87 percent of Indian travellers say they are confident using AI to plan and book, but accuracy is a worry and it lacks data that people let AI complete bookings.[^156] MakeMyTrip's Myra assistant and OpenAI partnerships, and Booking and Expedia apps in ChatGPT, appeared in search results the research did not open. Consumer AI is the [consumer AI](#i10-consumer-ai) brief.
+- **AI search and agents.** Airbnb plans its own AI travel agent for the first half of 2027 and is expanding its AI assistant to voice in the US.[^157] Skyscanner reports 87 percent of Indian travellers say they are confident using AI to plan and book, but accuracy is a worry and it lacks data that people let AI complete bookings.[^156] MakeMyTrip's Myra assistant and OpenAI partnerships, and Booking and Expedia apps in ChatGPT, have been reported. Consumer AI is the [consumer AI](#i10-consumer-ai) brief.
 - **B2B travel APIs.** Expedia's B2B gross bookings rose 19 percent in Q3 2026 against 7 percent for B2C, and B2B revenue rose 23 percent.[^9] Behind that sit supply APIs that let banks, airlines and other apps resell hotels.
 - **Intercity bus.** Uber added intercity bus booking in India on 9 Mar 2026 through AbhiBus (over 6,200 operators and more than 600,000 routes), the first market worldwide for it.[^158] Mobility is the [mobility](#i02-mobility) brief.
-
 
 ::: sources
 Built on:

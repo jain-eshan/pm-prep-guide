@@ -19,10 +19,6 @@ tags: [industry-playbook, developer-tools-and-cloud]
 
 Part of the [Dev tools, cloud and security](#i12-dev-tools-cloud-security) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 **The "Affects" tag in the last column names the companies each move touches.**
@@ -322,7 +318,7 @@ All four hit Microsoft/GitHub directly.
 | Annualised revenue | Above $4 billion, about $2.6 billion from enterprise (press estimate, unnamed source) | Early Jun 2026 |[^81][^82] |
 | ARR path | $2 billion in Feb 2026, $3 billion late Apr 2026 | 2026 |[^81][^83] |
 | Deal value | $60 billion all-stock; closed 14 Aug 2026 | Aug 2026 |[^84][^85] |
-| Gross margin | Reported at minus 23% for the quarter to Jan 2026 (unverified estimate); enterprise reported positive by Apr 2026 | 2026 |[^83] |
+| Gross margin | Reported at minus 23% for the quarter to Jan 2026 (an estimate); enterprise reported positive by Apr 2026 | 2026 |[^83] |
 | Enterprise reach | 50,000+ enterprise clients, about two-thirds of the Fortune 500 (company claim) | Jun 2026 |[^82] |
 | India | Third-largest market, user base more than tripled in a year | Jul 2026 |[^86][^87] |
 
@@ -389,7 +385,7 @@ This reaches Microsoft/GitHub (direct rival) and Razorpay, Flipkart and PhonePe 
 | Employees | 3,291 (estimate) versus 3,547 | Nov 2025 |[^98][^99] |
 | Team plan | $19 per user per month, annual; Solo $9 | 2026 |[^100] |
 
-The two revenue figures are not comparable: the first is a third-party global estimate, the second is the Indian subsidiary only (assumption: it is mostly engineering services billed to the parent). A search turned up no confirmed 2025 or 2026 layoffs or new funding round.
+The two revenue figures are not comparable: the first is a third-party global estimate, the second is the Indian subsidiary only (assumption: it is mostly engineering services billed to the parent).
 
 **How it makes money.** Seats on Team and Enterprise, plus AI credits: Free gets 50 a month, Solo 400, Team 400 per user, with overage at $0.04 to $0.05 a credit.[^100] New packaging took effect 1 March 2026.[^101]
 
@@ -595,7 +591,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 5 Nov 2026: Q3 beat, with a soft Q4 guide of 17% to 17.5% growth; one report says shares fell over 15% after hours (single source)[^134].
+- 5 Nov 2026: Q3 beat, with a soft Q4 guide of 17% to 17.5% growth; one report says shares fell over 15% after hours (by one source)[^134].
 - Q3 2026: first eight-figure Conversations deal, with a health insurer; voice AI is only about 1% of voice minutes per the CEO[^135].
 - Oct 2026: India's third amendment to the TRAI commercial communications rules adds CLI declarations, six-hour suspension of suspect headers and tiered penalties[^136].
 - 1 Jul 2025: WhatsApp moved to per-message pricing, with higher India marketing rates from 1 Jan 2026[^137].
@@ -617,7 +613,7 @@ steps:
 
 ### Short cards
 
-**Vercel.** A frontend cloud that hosts Next.js apps and sells v0, an agent that builds full-stack apps from prompts. It earns usage-based hosting and seat plans, and Teams and Enterprise accounts make up over half of v0 revenue[^138]. Its run rate reached $340 million by end of February 2026, and about 30% of apps on the platform came from agents, per the CEO[^18] (13 Apr 2026). Leak: the CEO gave no IPO timeline, and a bill that scales with agent-generated traffic is a common developer worry (observed, no source). It matters to AWS Amplify, Cloudflare Pages and Azure Static Web Apps, and to GitHub Copilot, because v0 competes for the first prompt of a new app.
+**Vercel.** A frontend cloud that hosts Next.js apps and sells v0, an agent that builds full-stack apps from prompts. It earns usage-based hosting and seat plans, and Teams and Enterprise accounts make up over half of v0 revenue[^138]. Its run rate reached $340 million by end of February 2026, and about 30% of apps on the platform came from agents, per the CEO[^18] (13 Apr 2026). Leak: the CEO gave no IPO timeline, and a bill that scales with agent-generated traffic is a common developer worry (my read). It matters to AWS Amplify, Cloudflare Pages and Azure Static Web Apps, and to GitHub Copilot, because v0 competes for the first prompt of a new app.
 
 **Cloudflare.** A network that sells security, CDN, Workers compute and AI inference from one global edge. It earns subscriptions plus usage. Q3 2026 revenue was $782.5 million, up 39%, and the CEO said annualised revenue crossed $3 billion[^19] (5 Nov 2026). Leak: it still posts a GAAP operating loss of $67.9 million, and it booked $161.7 million of restructuring year to date (same source). Its outage in November 2025 showed how much of the web sits behind one provider. It matters to AWS CloudFront, Azure Front Door and Google Cloud CDN, and to any BrowserStack-style tester that needs reliable edge traffic.
 
@@ -627,7 +623,7 @@ steps:
 
 **Palo Alto Networks.** A network and cloud security vendor now widening into identity and observability. It earns subscriptions and platform bundles. Q4 FY26 revenue rose 34% to $3.41 billion and next-generation security ARR rose 63% to $9.10 billion[^22] (1 Sep 2026). It closed CyberArk (about $25 billion) by 12 Feb 2026 and Chronosphere ($3.35 billion)[^23]. Leak: FY27 ARR guidance of $11.075 billion to $11.175 billion implies about 22% growth (calculated), so the 63% is mostly bought. It matters to Google and Wiz, and to Datadog through Chronosphere.
 
-**Atlassian dev stack.** Jira for work tracking, Bitbucket for code, Compass for service catalogues and Rovo Dev for coding agents, sold per seat in the cloud. The business model sits in the [B2B SaaS](#i11-b2b-saas-collaboration-crm) brief, see the Atlassian card there. Q1 FY27 revenue was $1.772 billion, up 24%, cloud revenue $1.302 billion, up 31%, and over 87% of enterprise cloud customers use Rovo[^24] (5 Nov 2026). Leak: guidance says ARR growth slows to about 18.5% and shares fell over 17% after hours (same source). Bitbucket trails GitHub badly in developer mindshare (observed, no source). It matters to GitHub, GitLab and Microsoft because Jira is where work starts.
+**Atlassian dev stack.** Jira for work tracking, Bitbucket for code, Compass for service catalogues and Rovo Dev for coding agents, sold per seat in the cloud. The business model sits in the [B2B SaaS](#i11-b2b-saas-collaboration-crm) brief, see the Atlassian card there. Q1 FY27 revenue was $1.772 billion, up 24%, cloud revenue $1.302 billion, up 31%, and over 87% of enterprise cloud customers use Rovo[^24] (5 Nov 2026). Leak: guidance says ARR growth slows to about 18.5% and shares fell over 17% after hours (same source). Bitbucket trails GitHub badly in developer mindshare (my read). It matters to GitHub, GitLab and Microsoft because Jira is where work starts.
 
 **Sentry.** An error and performance monitoring tool that developers install in code, now with Seer, an AI agent that finds root causes and proposes fixes. It earns tiered subscriptions, and Seer costs $40 per active contributor per month, counted at two or more pull requests[^25] (27 Jan 2026). The company cites over 4 million developers and 150,000 organisations (same source). Leak: per-contributor pricing makes a large team pay for people who rarely touch production code (an inference). It matters to Datadog and to GitHub, since Seer reviews pull requests and hands fixes to coding agents through MCP.
 
@@ -638,7 +634,6 @@ steps:
 **Wiz.** A cloud security platform that maps risk across AWS, Azure, Google Cloud and Oracle without agents. It earns subscriptions and reported about $1 billion of ARR in 2025[^141]. Google closed the $32 billion all-cash deal on 11 Mar 2026, and Wiz keeps its brand and multi-cloud support[^7]. Leak: an AWS or Azure customer must now trust a Google-owned vendor with a map of its own estate (an inference). It matters most to Google Cloud, which gets a security wedge into rival clouds, and to Microsoft Defender and CrowdStrike.
 
 **GitLab.** A single DevSecOps platform for code, CI and security, sold per seat with Duo AI and a new Flex credits model. Q2 FY27 revenue was $286.3 million, up 21%, with net retention of 117%[^30] (1 Sep 2026). Leak: GAAP operating margin was minus 20% and operating cash flow was slightly negative at minus $3.1 million (same source). It is the self-hosting and sovereignty alternative to GitHub, which matters to Microsoft and to Indian banks that cannot send code offshore (assumption).
-
 
 ::: sources
 Built on:

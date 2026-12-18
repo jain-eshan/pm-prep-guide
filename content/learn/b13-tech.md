@@ -9,7 +9,7 @@ status: researched-unchecked
 as_of: 2026-10-29
 edited: 2026-12-18
 answer_status: draft
-summary: Explain how a product works in plain words, sketch a system with its trade-offs and failures, and ask engineers questions that move the work forward.
+summary: Explain how a product works in plain words, sketch a system with its trade-offs and failures, and ask engineers useful questions.
 prereqs: [a2-toolkit]
 group: question-types
 question_type: technical
@@ -19,28 +19,28 @@ tags: [apis, databases, caching, queues, microservices, reliability, security, u
 
 # Technical fluency and system design for PMs
 
-After this page you can take "design this system" or "how does this work", ask the right questions, sketch it in boxes, say what breaks and what you would ask engineers. Reading takes about 20 minutes; the practice prompts at the end fill a week.
+If you don't write code, "design this system" can sound like a question meant for someone else. It's closer to your job than it sounds, because you're being asked what the product has to promise, what happens when a step fails and what the user sees then. This page shows you how to ask the right questions, sketch a system in boxes, say what breaks, and talk to engineers about it. It takes about 20 minutes to read.
 
 ::: try
 **Test yourself first.** You tap Pay on a UPI app (UPI is India's instant bank-to-bank payment system) to book a doctor's appointment. After 30 seconds the app says "Payment failed", but your bank's SMS says Rs 500 has left your account. You tap Pay again. In 60 seconds, write what could have happened behind the screen, what the app should have shown, and two questions you would ask the engineers.
 
-The worked answer below returns to this moment.
+The worked answer below starts from this moment.
 :::
 
 ## What the interviewer is testing
 
-A technical round checks that you can describe how a product works with boxes and arrows, name the trade-off behind each choice and predict what breaks under load or failure.[^1][^2] A product manager (PM) decides what the product promises while engineers write the code, and each promise (instant confirmation, no lost money) costs engineering effort. [Exponent's PM course](https://www.aced.io/courses/pm) reports that many big companies have no separate technical round, and the depth shows up in follow-ups elsewhere.
+In a technical round you have to describe how a product works with boxes and arrows, name the trade-off behind each choice and predict what breaks under load or failure.[^1][^2] A product manager (PM) decides what the product promises while engineers write the code, and each promise (instant confirmation, no lost money) costs engineering effort. [Exponent's PM course](https://www.aced.io/courses/pm) reports that many big companies have no separate technical round, and your depth shows up in follow-ups elsewhere.
 
 What gets scored:
 - **Plain explanation.** You can explain an idea to a non-engineer in two sentences.
-- **Scope first.** You ask what it must do and how big it is before drawing.
+- **Scope first.** Before you draw, you ask what it must do and how big it is.
 - **Trade-offs.** You commit to a choice and say what would change it.
-- **Failure.** You raise duplicates, outages and spikes before you are asked.
-- **Honest depth.** You say what you do not know and what you would ask.
+- **Failure.** You bring up duplicates, outages and spikes before anyone asks.
+- **Being honest about depth.** You say what you don't know and what you would ask.
 
 ## The approach
 
-Six moves, built from the four steps in the IIMB concept book and the habits in Decode and Conquer.[^3][^1]
+There are six moves here, built from the four steps in the IIMB concept book and the habits in Decode and Conquer.[^3][^1]
 
 ```diagram
 type: flow
@@ -56,11 +56,11 @@ steps:
 
 ### 1. Pin the requirements
 
-Ask for three things: what it must do (functional), how well it must do it (non-functional: speed, uptime, correctness, privacy) and how big it is. Write them from the user's journey, one step at a time, and say them back. The same product needs a different design for 1,000 users and for 10 million.[^2][^4]
+Ask what it must do (functional), how well it must do it (non-functional: speed, uptime, correctness, privacy) and how big it is. Write these from the user's journey, one step at a time, and say them back. The same product needs a different design for 1,000 users and for 10 million.[^2][^4]
 
-Uptime is a percentage: 99.9% allows about 8.8 hours of downtime a year, 99.99% about 53 minutes and 99.999% about 5. Each extra 9 in that figure costs far more.[^5]
+Uptime is a percentage: 99.9% allows about 8.8 hours of downtime a year, 99.99% about 53 minutes and 99.999% about 5. Each extra 9 costs far more than the last.[^5]
 
-Security belongs here too: who you are (authentication), what you may do (authorisation), and personal data collected only if needed, encrypted and kept out of logs. An OTP (one-time password) proves you hold a phone, but SMS can be late or fail. India's Digital Personal Data Protection Act, 2023 centres on consent and purpose limits, and its Rules were notified in November 2025 with about 18 months of phasing.[^6][^7]
+Bring up security here too. It covers who you are (authentication), what you may do (authorisation), and personal data, which should be collected only if needed, encrypted and kept out of logs. An OTP (one-time password) proves you hold a phone, but SMS can be late or fail. India's Digital Personal Data Protection Act, 2023 centres on consent and purpose limits, and its Rules were notified in November 2025 with about 18 months of phasing.[^6][^7]
 
 ::: say
 "What must it do, how many users and requests, and what must never go wrong?"
@@ -68,7 +68,7 @@ Security belongs here too: who you are (authentication), what you may do (author
 
 ### 2. Do the rough sums
 
-Daily actions divided by 86,400 seconds gives requests per second, and the peak on a sale or advertising day is often 5 to 10 times the average. This decides whether you need one server or many.
+Divide daily actions by 86,400 seconds and you have requests per second. The peak on a sale or advertising day is often 5 to 10 times the average. These two numbers decide whether you need one server or many.
 
 ::: say
 "10 million users doing 5 actions a day is about 600 a second on average, and maybe 5,000 at peak."
@@ -76,7 +76,7 @@ Daily actions divided by 86,400 seconds gives requests per second, and the peak 
 
 ### 3. Draw the main flow
 
-The happy path is the flow when all works. Keep it to five to seven boxes. Draw the screens' states too: loading, empty, error and pending.[^8]
+The happy path is the flow when everything works. Keep it to five to seven boxes. Draw the states of each screen too: loading, empty, error and pending.[^8]
 
 ```diagram
 type: flow
@@ -94,9 +94,9 @@ steps:
 
 IIMA ProdMan PrepBook 2025-26, p.122-127; FMS ProdSoc Product Casebook 2025-26, p.28-31
 
-The client is the app or browser, and the server is a computer in a data centre holding the rules and data. Anything on the phone can be tampered with, so price, stock and payment status are decided on the server.[^9][^10] An API (application programming interface) is the waiter between two programs. The common style, REST, uses plain verbs (GET reads, POST creates) and status codes: 200 is fine, 400 means your mistake, 500 means theirs. A webhook reverses direction: the other system calls your address when something happens, so you stop asking every few seconds.[^11][^12]
+The client is the app or browser, and the server is a computer in a data centre holding the rules and data. Anything on the phone can be tampered with, so price, stock and payment status are decided on the server.[^9][^10] An API (application programming interface) is the waiter between two programs. The common style, REST, uses plain verbs (GET reads, POST creates) and status codes: 200 is fine, 400 means your mistake, 500 means theirs. A webhook works the other way round. The other system calls your address when something happens, so you don't have to keep asking every few seconds.[^11][^12]
 
-One codebase (a monolith) is simple; many small services (microservices) can be scaled one by one, but calls between them can fail. Will Larson says Stripe deliberately kept one Ruby codebase so engineers built user features.[^6][^13]
+You may also be asked about monoliths and microservices. One codebase (a monolith) is simple. Many small services (microservices) can be scaled one by one, but calls between them can fail. Will Larson says Stripe deliberately kept one Ruby codebase so engineers built user features.[^6][^13]
 
 ::: say
 "Here is the main flow. Tell me where you want me to go deeper."
@@ -104,11 +104,11 @@ One codebase (a monolith) is simple; many small services (microservices) can be 
 
 ### 4. Walk the data
 
-Ask what is stored, who writes it, who reads it and which happens more. A relational (SQL) database stores tables and guarantees a transaction completes in full or not at all, so use it for money, bookings and stock. NoSQL (non-relational) stores have a flexible shape and spread across machines more easily, often with weaker guarantees: sessions, catalogues, feeds. An index lets the database jump to the right rows, like the index of a book, at a small cost to writes.[^14][^15][^1]
+Ask what is stored, who writes it, who reads it and which happens more. A relational (SQL) database stores tables and guarantees a transaction completes in full or not at all, so use it for money, bookings and stock. NoSQL (non-relational) stores have a flexible shape and spread across machines more easily, often with weaker guarantees, so they suit sessions, catalogues and feeds. An index lets the database jump to the right rows, like the index of a book, at a small cost to writes.[^14][^15][^1]
 
-A cache keeps a copy of an answer somewhere faster: the phone, server memory, or a CDN (content delivery network, copies of files kept in many cities). The price is staleness. Cache what is read often and rarely changes, such as doctor profiles. Never cache what must be exact when a decision is made, such as a wallet balance or slot availability at payment.[^16][^1]
+A cache keeps a copy of an answer somewhere faster: the phone, server memory, or a CDN (content delivery network, copies of files kept in many cities). The catch is that the copy can be out of date. Cache what is read often and rarely changes, such as doctor profiles. Never cache what must be exact when a decision is made, such as a wallet balance or slot availability at payment.[^16][^1]
 
-Name the events you will log ("user tapped Pay, order number, time"), because your metrics are only as good as these.[^17]
+Name the events you'll log as well ("user tapped Pay, order number, time"), because your metrics are only as good as these.[^17]
 
 ::: say
 "Doctor profiles can be cached. The slot and the money cannot."
@@ -116,17 +116,16 @@ Name the events you will log ("user tapped Pay, order number, time"), because yo
 
 ### 5. Break it on purpose
 
-For every arrow ask what happens if it fails, repeats or never returns.[^2]
+Go along every arrow in your drawing and ask what happens if it fails, repeats or never returns.[^2] These are the ideas you'll need:
 
-- **Timeout.** The longest a caller waits. It means "unknown", not "failed".
-- **Retry.** Try again after a wait that doubles each time, plus a little randomness so thousands of phones do not retry in the same second.
-- **Idempotency.** Doing it twice equals doing it once. A charge is safe to retry only if it carries a unique key the server remembers.
+- **Timeout.** This is the longest a caller waits. When it runs out, you don't know whether the request worked, so treat it as "unknown" and don't call it "failed".
+- **Retry.** Try again after a wait that doubles each time, plus a little randomness so thousands of phones don't retry in the same second.
+- **Idempotency.** Doing it twice has the same effect as doing it once. A charge is safe to retry only if it carries a unique key the server remembers.
 - **Webhooks.** They can arrive twice, late or out of order. Store each event's number, ignore old ones, check the sender's signature and poll (ask again) as a backup.
-- **Payment states.** Created, authorised, captured, failed, pending or refunded. "Pending" is the honest answer while the bank has not replied. Never show "failed" while money may still move.
-- **Circuit breaker.** After many failures from a partner, stop calling it for a while and fall back, so it does not slow everything.
+- **Payment states.** Created, authorised, captured, failed, pending or refunded. "Pending" is the honest answer while the bank hasn't replied. Never show "failed" while money may still move.
+- **Circuit breaker.** After many failures from a partner, stop calling it for a while and use a fallback, so it doesn't slow everything else down.
 - **Queue.** Slow jobs such as SMS wait in line for background workers, which absorbs spikes. Jobs can run twice, and failed ones need somewhere to wait.[^6]
-- **Rate limit.** A cap on calls per user per minute. The product decision is what that user sees.
-
+- **Rate limit.** This is a cap on calls per user per minute. As the PM, you decide what the user sees when they hit it.
 
 ::: say
 "What happens if this call succeeds but the reply never arrives?"
@@ -134,17 +133,17 @@ For every arrow ask what happens if it fails, repeats or never returns.[^2]
 
 ### 6. Close with a call
 
-Name the bottleneck, the trade-off you chose and what would flip it, what changes at twice the scale, what you would measure and what you would ask engineers.[^18] Measure the slow tail: p95 and p99 are the times within which 95 and 99 of 100 requests finish, and an average can look fine while one user in twenty times out. Say how you would ship it: a feature flag switches it on for a slice of users, a staged rollout widens in steps, and a force update retires a broken app version. Buy what is not your edge (payments, maps, SMS) and build what sets you apart.
+Finish by naming the bottleneck, the trade-off you chose and what would flip it, and what changes at twice the scale. Add what you'd measure and what you'd ask engineers.[^18] I'd measure the slow end. p95 and p99 are the times within which 95 and 99 of 100 requests finish, and an average can look fine while one user in twenty times out. Say how you'd ship it, too: a feature flag switches it on for a slice of users, a staged rollout widens in steps, and a force update retires a broken app version. If building or buying comes up, buy what isn't your edge (payments, maps, SMS) and build what sets you apart.
 
 ::: say
 "I'd ship it behind a flag, watch p95 payment time, and ask engineers what the gateway does when it is slow."
 :::
 
-**When not to run all six.** Asked for an algorithm, think aloud in pseudo code (code-like plain words).[^1] One senior Airtel interviewer wanted strategy and no technicalities.[^19]
+**When not to run all six.** If you're asked for an algorithm, think aloud in pseudo code (code-like plain words).[^1] And read the interviewer: one senior Airtel interviewer wanted strategy and no technicalities.[^19]
 
 ## Worked answer
 
-The prompt extends the one you tried, using payment questions candidates reported.[^20]
+The prompt picks up from the one you tried, using payment questions candidates reported.[^20]
 
 ::: example title="Worked answer: Payment flow for a doctor-booking app"
 **Interviewer:** You are the PM for a doctor-booking app, think Practo. Patients pick a slot and prepay Rs 500 by UPI. Design the flow and tell me what can go wrong.
@@ -158,7 +157,7 @@ The prompt extends the one you tried, using payment questions candidates reporte
 **Data.** "Slots, orders with their ID and state, and bookings. Slot lists are read far more than written, so they can be cached, but the hold and the payment state come from the database."
 
 ::: why
-Hold before pay, because slots are contested and payment is slow. A webhook tells the server the outcome even if the app is closed.
+You hold before you pay, because several people may want the slot and payment is slow. A webhook tells the server the outcome even if the app is closed.
 :::
 
 **The interviewer pushes.** "You said a timeout shows 'failed' with a retry. The bank has already debited the patient, and they tap Pay again. Now what?"
@@ -166,7 +165,7 @@ Hold before pay, because slots are contested and payment is slow. A webhook tell
 **The correction.** "That was wrong. A timeout is an unknown. First, a pending state: the app says 'Confirming your payment, please do not pay again', and the slot stays held. Second, one key and one order ID for each booking attempt, so a second tap reuses the order, and any second real payment on a paid order is flagged for automatic refund. Third, we settle the unknown: wait for the webhook, ask the gateway about pending orders at growing gaps, and match its daily settlement file against our bookings. Money without a booking means confirm or refund. A booking without money means release the slot. Failed debits reverse through the banks, and RBI (Reserve Bank of India) turnaround rules require reversal by the next day, with Rs 100 a day of compensation for delay."
 
 ::: why
-The candidate admits the first design trusted the network, then adds a state, a key and a matching job, each against a named failure.
+The candidate admits the first design trusted the network too much, then adds a state, a key and a matching job. Each one deals with a specific failure.
 :::
 
 **Other failures.** "If payment is still pending when the hold ends, I'd extend to a cap, say 15 minutes, then refund and offer the next slot with a small credit. If the gateway is down, we stop offering that method and say why. A slow SMS vendor only delays the queue. In an advert spike, a rate limit stops one client flooding us."
@@ -174,7 +173,7 @@ The candidate admits the first design trusted the network, then adds a state, a 
 **Close.** "The trade-off is hold length: a longer hold saves more patients and wastes more doctor time, so I'd ask operations and finance for numbers. I'd watch payment success by method and bank, time from pending to final, double-debit complaints per 10,000 bookings and unmatched records. I'd release it behind a flag to a small group first. For engineers: does the gateway honour our key when we create an order, how often does it resend a webhook, and how long does a UPI request stay valid?"
 :::
 
-The RBI rule and the design choices are the guide's reading; check current rules before quoting them.[^21]
+The design choices here are mine, and so is the reading of the RBI rule.[^21]
 
 ## Weak vs strong
 
@@ -191,11 +190,11 @@ The same prompt, "design a notifications service":
 ## Mistakes to avoid
 
 ::: trap
-**Name-dropping.** A brand name with no reason sounds rehearsed. **Fix:** state the problem first ("SMS is slow and comes in bursts, so a queue"), and say "a cache" unless you can say why one product beats another.
+**Name-dropping.** If you name a tool and don't say why, you sound rehearsed. **Fix:** state the problem first ("SMS is slow and comes in bursts, so a queue"), and say "a cache" unless you can say why one product beats another.
 :::
 
 ::: trap
-**Skipping scale or the unhappy path.** A design with no numbers cannot be judged, and interviewers probe failure. **Fix:** ask for users and peak, then break each arrow.[^2]
+**Skipping scale or the unhappy path.** Nobody can judge a design with no numbers, and interviewers will ask about failure. **Fix:** ask for users and peak, then break each arrow.[^2]
 :::
 
 ::: trap
@@ -203,16 +202,16 @@ The same prompt, "design a notifications service":
 :::
 
 ::: trap
-**Bluffing.** Going deep on a half-known topic invites a follow-up you lose. **Fix:** state your depth, give the effect on the product and list what you would ask.[^1]
+**Bluffing.** If you go deep on something you half know, you'll get a follow-up you can't answer. **Fix:** say how deep you can go, give the effect on the product and list what you would ask.[^1]
 :::
 
 ::: trap
-**Designing for a billion users on day one.** Early scale costs money and time. **Fix:** size for the stated users and mention the next step up.
+**Designing for a billion users on day one.** You'd be spending money and time on scale you don't need yet. **Fix:** size for the stated users and mention the next step up.
 :::
 
 ## When the question changes
 
-- **"Explain X."** Give two sentences, then go one level deeper each time you are asked, and stop where your knowledge stops. For a CDN: copies of files near users; on a miss it fetches from your own server and keeps the copy for a set time; if your server is down, serve the old copy a little longer. It suits images, not live payment status. Cookie against cache: a cookie is a small note a site keeps in your browser to remember you; a cache keeps copies of content to load it faster.[^22]
+- **"Explain X."** Give two sentences, then go one level deeper each time you're asked, and stop where your knowledge stops. Take a CDN. It keeps copies of files near users. On a miss it fetches from your own server and keeps the copy for a set time, and if your server is down it can serve the old copy a little longer. It suits images, and it's wrong for live payment status. Cookie against cache is another common one: a cookie is a small note a site keeps in your browser to remember you, and a cache keeps copies of content to load it faster.[^22]
 - **Four classic systems.**
 
 | Prompt | Ask first | The hard part |
@@ -224,18 +223,18 @@ The same prompt, "design a notifications service":
 
 IIMB Sigma PM Casebook 2025-26, p.72-73; IIMB One Stop ConceptBook, p.75-77
 
-- **Developer and business API products (Razorpay, Stripe).** The API is the product: stable versions, clear error codes, a sandbox (test copy), webhook retries and a published uptime promise. Larson's line on Stripe: "If the API is down, you lose money."[^24]
-- **AI features.** Add delay, cost per call and a fallback for slow or wrong answers. The model is one part; the checks, fallbacks and human steps around it are the rest.[^25] See [AI product sense](#b14-ai).
+- **Developer and business API products (Razorpay, Stripe).** Here the API is the product, so think about stable versions, clear error codes, a sandbox (test copy), webhook retries and a published uptime promise. Larson's line on Stripe: "If the API is down, you lose money."[^24]
+- **AI features.** Add delay, cost per call and a fallback for slow or wrong answers. The model is only one part, and the checks, fallbacks and human steps around it are the rest.[^25] See [AI product sense](#b14-ai).
 - **A fault such as "login fails for some users".** Check the measurement first, then split by app version, phone and network, line up what shipped, and find the smallest broken group.[^26] One Airtel candidate traced a login failure to OTPs not reaching other operators' numbers.[^27] See [root cause analysis](#b8-rca).
-- **Working with engineers.** Instead of "when will it be done", ask: small, medium or large, how sure, what is the riskiest unknown and what can we cut. Ryan Singer suggests starting from appetite, the most time you are willing to spend, then fitting the scope to it.[^28] Tech debt is a shortcut that makes later changes slower. Camille Fournier warns that rewrites are a trap, because teams badly underestimate the migration, and prefers improving one contained part at a time.[^29] She also says success is in the details, so follow what you can before asking an engineer to explain the rest.[^30] Marty Cagan gives engineers feasibility (can it be built), so bring them in early.[^31]
-- **"Walk me through a system you built."** Exponent reports this at Stripe. Prepare one you know cold: the parts, the data flow, the main trade-off and one thing you would change.
-- **Health and smaller cities (Tier 2 and 3).** Design for weak networks and cheap phones. Offline-first means the app works from a copy on the device and syncs later, so decide who wins when two edits collide. Support local languages and add SMS fallbacks. A website that installs to the home screen suits low-end phones better than an app from a store. India's digital health system, the Ayushman Bharat Digital Mission (ABDM), gives patients a health ID called an ABHA (Ayushman Bharat Health Account) number, which its documentation says can be created with a mobile number or Aadhaar, and records move on consent.[^32][^33] Check current ABDM and UIDAI (Aadhaar authority) rules.
+- **Working with engineers.** "When will it be done" rarely gets you a useful answer. I'd ask whether it's small, medium or large, how sure they are, what the riskiest unknown is and what you can cut. Ryan Singer suggests starting from appetite, the most time you are willing to spend, then fitting the scope to it.[^28] Tech debt is a shortcut that makes later changes slower. Camille Fournier warns that rewrites are a trap, because teams badly underestimate the migration, and prefers improving one contained part at a time.[^29] She also says success is in the details, so follow what you can before asking an engineer to explain the rest.[^30] Marty Cagan gives engineers feasibility (can it be built), so bring them in early.[^31]
+- **"Walk me through a system you built."** Exponent reports this at Stripe. Prepare one you know cold, so you can talk through the parts, the data flow, the main trade-off and one thing you would change.
+- **Health and smaller cities (Tier 2 and 3).** Design for weak networks and cheap phones. Offline-first means the app works from a copy on the device and syncs later, so decide who wins when two edits collide. Support local languages and add SMS fallbacks. A website that installs to the home screen suits low-end phones better than an app from a store. India's digital health system, the Ayushman Bharat Digital Mission (ABDM), gives patients a health ID called an ABHA (Ayushman Bharat Health Account) number, which its documentation says can be created with a mobile number or Aadhaar, and records move on consent.[^32][^33] If you're designing around this, start from the current ABDM and UIDAI (Aadhaar authority) rules.
 
 ## Practise
 
-**Time box.** Six to eight minutes for a full design answer, ending in a choice.
+**Time box.** Take six to eight minutes for a full design answer, and end with a choice.
 
-**Score yourself.** Score each row from 1 to 5. Any row at 2 is your next drill.
+**Score yourself.** Score each row from 1 to 5. If a row is at 2, practise that next.
 
 | Criterion | A 2 sounds like | A 5 sounds like |
 |---|---|---|
@@ -261,13 +260,13 @@ IIMB Sigma PM Casebook 2025-26, p.72-73; IIMB One Stop ConceptBook, p.75-77
 Q: Why must price and stock be decided on the server?
 A: Anything on the phone can be altered, so rules and money belong where the user cannot touch them.
 Q: What is idempotency, and why do payments need it?
-A: Doing a request twice equals doing it once. Retries after timeouts are normal, so without a key a retry can charge twice.
+A: Doing a request twice has the same effect as doing it once. Retries after timeouts are normal, so without a key a retry can charge twice.
 Q: How much downtime a year do 99.9% and 99.99% allow?
 A: About 8.8 hours and about 53 minutes.
 Q: The money left the account but your call timed out. What do you do?
 A: Show pending, reuse the same order on retry, settle by webhook and status check, then confirm, refund or release.
 Q: How do you stop an OTP waiting behind a marketing blast?
-A: Separate queues for each message type, each with its own workers and limits.
+A: Use separate queues for each message type, each with its own workers and limits.
 Q: An engineer says "three weeks". What do you ask?
 A: How sure, the riskiest unknown, what can be cut to hit a date and which outside companies it depends on.
 :::

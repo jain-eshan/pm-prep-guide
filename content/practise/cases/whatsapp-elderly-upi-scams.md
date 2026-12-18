@@ -25,18 +25,18 @@ answer_status: none
 
 # Design a WhatsApp feature that protects older users from payment scams
 
-In 30 minutes, practise finding the one moment a messaging app can still stop a scam before the money moves, and designing for it without reading anyone's messages. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+WhatsApp can't read its users' messages, which makes this harder than it first looks. You're practising how to find the one moment a messaging app can still stop a scam before the money moves, and how to design for it. Give it 30 minutes and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Design a feature inside WhatsApp to protect elderly Indian users from UPI and digital payment scams."
 
-**Setting.** WhatsApp, in India. UPI (Unified Payments Interface) is India's bank-to-bank payment network, used through apps such as PhonePe and Google Pay. Picture an older user whose son set up her payment app and who opens WhatsApp mostly for the family group and calls. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Social, messaging and creator brief](#i08-social-messaging-creator) covers WhatsApp.
+**Setting.** WhatsApp, in India. UPI (Unified Payments Interface) is India's bank-to-bank payment network, used through apps such as PhonePe and Google Pay. Picture an older user whose son set up her payment app and who opens WhatsApp mostly for the family group and calls. This is an original case written for the guide, and 30 minutes is the length of a typical campus case. If you want to read up on WhatsApp first, use the [Social, messaging and creator brief](#i08-social-messaging-creator).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case. Each number has a reason to be asked for; if they ask with none, say "What would that tell you?"
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. If they ask for a number without saying why, say "What would that tell you?" Every number here is invented for this case.
 
 | If they ask about | Tell them |
 |---|---|
@@ -60,59 +60,59 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In the solutions stage: "Legal says even on-device reading of message text is out." A strong candidate keeps the same moment, rebuilds the trigger on signals WhatsApp already holds without content, says what catch rate that gives up, and moves the next feature up the plan.
+- While they're on solutions: "Legal says even on-device reading of message text is out." A strong candidate keeps the same moment and rebuilds the trigger on signals WhatsApp already holds without content. They say how many scams they'll now miss, and move the next feature up the plan.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you find the one moment WhatsApp can still act before money moves, and design for it inside the limits of encryption and a payment that happens in another app.
+The money leaves through another app and the messages are encrypted, so WhatsApp has very little room to act. The interviewer wants to see whether you can find the one moment where it still can, before the money moves.
 
 ### 2. The shape of a good answer
 
 | Stage | The question to ask yourself | Share of time |
 |---|---|---|
-| Clarify | What does WhatsApp want, who is elderly, and what can I not touch? | About a tenth |
-| Goal and size | What is the baseline rate of complaints, per user, before any idea? | About a tenth |
-| Users | How does a scam reach a 60-plus user, and which path do I pick? | About a sixth |
-| Problem | Step by step, what happens from first message to lost money, and where does it break? | About a sixth |
-| Solutions | Which idea reaches the user inside the window the money moves in, and ships in six months? | About a fifth |
+| Clarify | What does WhatsApp want, who counts as elderly, and what can I not touch? | About a tenth |
+| Goal and size | How many complaints are there per user today, before any idea of mine? | About a tenth |
+| Users | How does a scam reach a 60-plus user, and which of those routes do I pick? | About a sixth |
+| Problem | What happens, step by step, from the first message to the lost money, and where could it be stopped? | About a sixth |
+| Solutions | Which idea reaches the user before the money moves, and can ship in six months? | About a fifth |
 | Mechanism | How does it decide to act, and where does the user's data stay? | About a tenth |
-| Metrics, risks, close | Which complaint rate falls, and how many genuine strangers am I willing to flag? | About a sixth |
+| Metrics, risks, close | Which complaint rate should fall, and how many genuine strangers am I willing to flag by mistake? | About a sixth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| How to segment | By age, income or job, or by how the scam reaches the user | A cut the fix can attach to, so the pick leads straight to a design |
-| Where to act | At payment, at first contact, or after the loss | A moment WhatsApp owns and that comes before the money moves |
-| Who the feature runs for | Only users known to be 60 plus, or everyone with a stronger version on opt-in | An honest answer to how WhatsApp knows a user's age |
-| How it decides | Server-side reading, on-device checks, or signals only | A trigger that keeps the encryption promise, with the catch rate it gives up said aloud |
+| How to segment | By age, income or job, or by how the scam reaches the user | The split tells you what to build, so your pick leads straight to a design |
+| Where to act | At payment, at first contact, or after the loss | WhatsApp controls that moment, and it comes before the money moves |
+| Who the feature runs for | Only users known to be 60 plus, or everyone with a stronger version on opt-in | You've dealt with how WhatsApp would know a user's age |
+| How it decides | Server-side reading, on-device checks, or signals only | It keeps the encryption promise, and you've said out loud how many scams it will miss |
 
 ### 4. Numbers worth reaching for
 
 - Baseline: complaints a year x the share from 60-plus users, divided by 60-plus users in lakh.
 - Size of the slice: the baseline x the share of complaints your scam path covers.
-- Time budget: how fast the money moves, against when your feature reaches the user.
+- Time you have: how fast the money moves, against when your feature reaches the user.
 - False alarms: first messages from strangers x the share that are genuine x the share your trigger would flag.
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to split scams by how they reach the user and pick a path on stated criteria. They walk one older user's journey and test each possible moment against how fast the money moves and which app it leaves through, then act at a moment WhatsApp controls. They keep message content away from servers and name the cost of doing so. They set a baseline before any idea and put a number on harm to genuine strangers.
+Strong answers tend to split scams by how they reach the user, and pick one route for stated reasons. They follow one older user from the first message onwards. At each step they ask how fast the money moves and which app it leaves through, and they act at a moment WhatsApp controls. They keep message content off the servers and say what that costs them. They also set a baseline before any idea, and put a number on how many genuine strangers would be flagged by mistake.
 
 ### 6. Traps
 
-- Personas on mixed axes: split on how the scam reaches the user, so each group points to a fix.
-- Fixing the payment step: most money leaves through other apps. Act where WhatsApp owns the screen.
-- A model with no mechanism: say what it looks at, what it returns and where the data stays.
-- Ignoring the six-month limit: ship the simple version first and name what comes next.
-- No guardrail: a warning on every stranger hurts small businesses. Put a number on false flags.
+- Personas that mix age, job and income: split by how the scam reaches the user, so each group points to a fix.
+- Fixing the payment step: most of the money leaves through other apps, so act on a screen WhatsApp owns.
+- "AI will detect it", with nothing behind it: say what the model looks at, what it returns and where the data stays.
+- Forgetting the six-month limit: ship the simple version first and say what comes next.
+- No guardrail: a warning on every stranger hurts small businesses. Put a number on how many false flags you'd accept.
 
 ### 7. Check yourself after you try it
 
@@ -126,14 +126,14 @@ Strong answers tend to split scams by how they reach the user and pick a path on
 
 ## Score yourself
 
-This is a product sense case with an AI part. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) and, for the last row, the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case with an AI part. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) and, for the last row, the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Add a fraud button" | Sets a baseline rate before any idea, and a goal WhatsApp can own inside the encryption promise |
-| User-centricity | A 55-year-old shop owner, picked without a reason | Splits users by how the scam reaches them, picks one path on stated criteria, and walks one user to the moment they lose the thread |
-| Product taste | A biometric check on every payment | Ideas judged on what could sink each, one pick that ships in six months, and a cut list |
-| Communication | Accepts the six-month limit and then plans for a year | Repeats the limits back, holds the pick under the legal flip and ends on the complaint rate it should move |
+| User-centricity | A 55-year-old shop owner, picked without a reason | Splits users by how the scam reaches them, picks one route for stated reasons, and follows one user to the moment they get fooled |
+| Product taste | A biometric check on every payment | Says what could go wrong with each idea, picks one that ships in six months, and names what was cut |
+| Communication | Accepts the six-month limit and then plans for a year | Repeats the limits back, keeps the pick when legal changes the rules, and ends on the complaint rate it should move |
 | Failure mode awareness | "The AI will detect scams" | Names false flags and changed scam wording before being asked, with a threshold and a fix for each |
 
 ::: sources

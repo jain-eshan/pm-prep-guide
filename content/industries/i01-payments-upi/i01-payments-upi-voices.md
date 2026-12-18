@@ -19,16 +19,12 @@ tags: [industry-playbook, payments-and-fintech, upi, npci, payment-aggregators]
 
 Part of the [Payments and UPI](#i01-payments-upi) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators
 
 - **Kunal Shah (CRED, Lenny's Podcast, 24 Mar 2024).** On why India is hard for consumer monetisation, he says: "India becomes a great MAU farm but very low on ARPU."[^1] A few minutes later he discusses low-trust markets and why trust concentrates in a few places.[^2] Use it for: why a premium member base beats mass reach, and why CRED's bet differs from PhonePe's.
 - **Jeff Weinstein (ex-Stripe payments infrastructure, Lenny's Podcast, 11 Jul 2024).** Early in the episode he mentions study groups as a way the payments team learns.[^3] Use it for: how a payments product team builds depth, and a story for "how do you get up to speed on a new domain".
 - **Kevin Yien (Lenny's Podcast, 18 Aug 2024).** Talks about keeping a decision log.[^4] Use it for: the behavioural answer on how you make and record a hard call.
-- **Sameer Nigam (PhonePe CEO, Business Standard BFSI summit, 27 Oct 2026).** Defended the UPI merchant fee and said PhonePe spent about $1.7-1.8 billion on UPI over a decade.[^5] Use it for: the pro-fee argument from the largest app. Treat it as an interested party.
+- **Sameer Nigam (PhonePe CEO, Business Standard BFSI summit, 27 Oct 2026).** Defended the UPI merchant fee and said PhonePe spent about $1.7-1.8 billion on UPI over a decade.[^5] Use it for: the pro-fee argument from the largest app. It comes from a company with a stake in the fee.
 - **Rahul Chari (PhonePe co-founder, Reuters, 22 Sep 2026).** Said: "The introduction of MDR is a positive step towards offsetting substantial operational costs and liabilities."[^6] Use it for: the same argument in one line. Checked word for word against the Reuters page on 30 Oct 2026.
 
 PhonePe's CEO told Moneycontrol on 16 Sep 2026 that the fee pushes the company closer to an IPO filing and that it could list within FY27, which ends in March 2027.[^7] Bloomberg's Stripe piece was readable only to its lede, which confirms the $159 billion figure.
@@ -62,7 +58,6 @@ Paraphrased notes. Read the full pieces at the links.
 - RBI cancelled the Paytm Payments Bank licence on 24 Apr 2026 under section 22(4) of the Banking Regulation Act, with deposits of ₹1,395 crore at 31 Mar 2025.[^26]
 
 **What to do with this.** Use the cost-against-recovery gap and the 13 to 15 paise against 2 paise point to argue that the fee is about funding, not greed. Use the 79% share and the failed cap to argue that the fee should not start before competition improves. Use Nigam's and Setty's views as the two operator positions, and the Economist as the outside voice.
-
 
 ::: sources
 Built on:

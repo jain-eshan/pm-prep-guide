@@ -25,18 +25,18 @@ answer_status: none
 
 # Build a leaderboard for Ludo STAR that grows revenue
 
-After this case you can turn a vague "grow revenue" request into an equation, and design a feature that moves one named term of it. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. A friend playing the interviewer opens the kit; you do not.
+A leaderboard is easy to design and hard to connect to revenue. In this case you'll turn a vague "grow revenue" request into an equation, and design a feature that moves one term of it. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are the PM for Ludo STAR at Gameberry Labs. The CEO wants a leaderboard in the game, and wants it to grow revenue. How would you go about it?"
 
-**Setting.** Company: Gameberry Labs. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Gaming brief](#i16-gaming) covers how free-to-play games earn.
+**Setting.** Company: Gameberry Labs. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For how free-to-play games earn, read the [Gaming brief](#i16-gaming).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,19 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Fifteen minutes in: "Analytics says 70% of daily players only ever play random opponents. No friends, no club." A strong candidate says exactly what this changes: any idea built on friends or clubs drops to a side bet, the pick is reshaped around strangers, and they name a test that could still prove the pick wrong.
+- Fifteen minutes in: "Analytics says 70% of daily players only ever play random opponents. No friends, no club." A strong candidate says exactly what this changes. Any idea built on friends or clubs drops to a side bet, and the pick is reshaped around strangers. They also give a test that could still prove the pick wrong.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you turn "grow revenue" into an equation before you design, and whether your leaderboard names the screen, the moment and the source of every ad view or purchase it creates.
+The interviewer wants "grow revenue" written as an equation before you design anything. Then, for every ad view or purchase your leaderboard is supposed to create, can you say which screen it comes from and when?
 
 ### 2. The shape of a good answer
 
@@ -79,44 +79,44 @@ Whether you turn "grow revenue" into an equation before you design, and whether 
 | Clarify | What ranking already exists, how many use it, and what is the target? | About a tenth |
 | Goal as an equation | Which terms make up revenue per daily player, and which can a leaderboard move? | About a tenth |
 | Users | Which group of players, split by why they play, has the most room to move that term? | About a sixth |
-| Problem | In one player's session, what moment loses the next match? | About a sixth |
+| Problem | In one player's session, what makes them stop before the next match? | About a sixth |
 | Ideas and pick | Do my ideas move different terms of the equation, and which wins on a stated criterion? | About a fifth |
-| Mechanism and scope | What does the player see each day, and what is cut from version one? | About a tenth |
+| Mechanism and scope | What does the player see each day, and what is left out of version one? | About a tenth |
 | Metrics and close | What do I steer by, what is the holdout, and what makes me undo it? | About a sixth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Ads or purchases | Build for payers, or for more matches and ad views | Sizing both terms in one line each and building for the bigger one first |
-| Which players | Competitive players, social players, or casual players killing time | A group large enough to matter, with headroom, whose behaviour moves the chosen term |
-| Global or reachable | A bigger global list, friends ladders, or small groups that reset | A rank the player can actually climb this week, and a reason it beats the list few people open |
-| Fairness in a dice game | Ignore luck, or design around it | Scoring and timing that average out luck, shown plainly on screen, and nothing that touches a roll |
+| Ads or purchases | Build for payers, or for more matches and ad views | You sized both terms in one line each and built for the bigger one first |
+| Which players | Competitive players, social players, or casual players killing time | The group is large enough to matter, has room to grow, and its behaviour moves the term you chose |
+| Global or reachable | A bigger global list, friends ladders, or small groups that reset | The player can climb it this week, and you've said why it beats the list few people open |
+| Fairness in a dice game | Ignore luck, or design around it | Scoring and timing average out luck, the screen shows that plainly, and nothing touches a roll |
 
 ### 4. Numbers worth reaching for
 
 - Revenue per daily player = ad views per player x ad rate + share of players who pay x spend per payer.
 - The lift from each lever: a change in matches per day x the ad share of revenue, against a change in payer share x the purchase share.
 - New revenue only: extra ad views and purchases minus ones that simply moved from elsewhere in the game.
-- The baseline for matches per player per day, fetched, not guessed.
+- The baseline for matches per player per day: look it up, don't guess it.
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to size both revenue terms in a line each before designing, and let that sum decide which player behaviour to move. They choose players on size and headroom rather than on who sounds most competitive, and they design a rank the player can climb soon, on a screen they already see. They keep money away from outcomes, treat luck as a design problem, and test against a holdout long enough to outlast novelty.
+Strong answers tend to size both revenue terms in a line each before designing, and let that sum decide which player behaviour to move. They choose players by how many there are and how much room they have to grow, even if another group sounds more competitive. The rank they design is one the player can climb soon, on a screen they already see. They keep money away from who wins, treat luck as a design problem, and run the holdout long enough for the novelty to wear off.
 
 ### 6. Traps
 
 - Designing before the equation: write how revenue is made, then say which term your idea moves.
-- Pitching what already exists: ask what ranking is there and how many use it before proposing one.
+- Pitching what already exists: ask what ranking is there, and how many use it, before proposing one.
 - Two leaderboards that differ only in layout: make each idea move a different term or a different player.
-- Pay to win: any purchase near a ranking must not change a roll. Say so before you are asked.
-- A metric with no stop: name the holdout, its length, and the retention drop that makes you undo it.
+- Pay to win: no purchase near a ranking may change a roll, and it's better to say so before you're asked.
+- A metric with no stop: give the holdout, its length, and the retention drop that makes you undo it.
 
 ### 7. Check yourself after you try it
 
 - Did I write revenue per daily player as an equation before my first idea?
 - Did I size both levers in round numbers and pick the larger?
-- Did I choose one player group on stated criteria and keep it when the flip came?
+- Did I choose one player group on stated criteria and keep it when the constraint changed?
 - Did I describe one player's week down to the screen and the source of each ad view?
 - Did I address luck and pay to win without being pushed twice?
 - Did I name the retention fall, measured against a holdout, that would make me switch the leaderboard off?
@@ -124,13 +124,13 @@ Strong answers tend to size both revenue terms in a line each before designing, 
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "A leaderboard will drive engagement and revenue" | Revenue split into ads and purchases, both sized, and the build aimed at the bigger term |
-| User-centricity | "Competitive players love leaderboards" | One group chosen on size and headroom, and one moment in a session where the next match is lost |
-| Product taste | Two leaderboards that differ in layout | Ideas that move different terms, one picked on a criterion, with what is cut from version one |
+| User-centricity | "Competitive players love leaderboards" | One group chosen on size and room to grow, and one moment in a session where the next match is lost |
+| Product taste | Two leaderboards that differ in layout | Ideas that move different terms, one picked on a criterion, with what is left out of version one |
 | Communication | Ideas and metrics in no order, the given numbers never used again | A plan said once, given figures reused, and a close in the same order as the plan |
 
 ::: sources

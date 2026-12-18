@@ -25,18 +25,18 @@ answer_status: none
 
 # Find why apparel orders fell 25% and fix it
 
-After this case you can cut a sudden order drop down to one cause and act on it the same day, in 30 minutes plus about 10 to score. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+Orders have dropped suddenly and the business is losing money every day you spend thinking about it. You'll practise narrowing the drop to one cause and acting on it the same day. It takes 30 minutes, plus about 10 to score. Answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Amazon's apparel orders in India are down 25%. Find the root cause, then tell me how you would fix it."
 
-**Setting.** Amazon India. The prompt is adapted from a case in the FMS (Faculty of Management Studies, Delhi) casebook, where the drop is in apparel order fulfilment; the facts below are written for this guide.[^1] Give yourself 30 minutes, the length of a typical campus case. The [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces) covers the shopping funnel.
+**Setting.** Amazon India. The prompt is adapted from a case in the FMS (Faculty of Management Studies, Delhi) casebook, where the drop is in apparel order fulfilment; the facts below are written for this guide.[^1] Take 30 minutes, the length of a typical campus case. If the shopping funnel is new to you, read the [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces) first.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -62,27 +62,27 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About 22 minutes in: "Assume try-on has no server flag after all." A strong candidate switches to a hotfix build with an update prompt, accepts a slower recovery, still keeps a holdout to confirm the cause, and asks why a feature this heavy shipped without a kill switch.
+- About 22 minutes in: "Assume try-on has no server flag after all." A strong candidate switches to a hotfix build with an update prompt and accepts that recovery will be slower. They still keep a holdout to confirm the cause, and they ask why a feature this heavy shipped without a kill switch.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether each cut you make ends with what it rules out, and whether you stop a large daily loss before you design the perfect fix.
+Anyone can ask for ten ways to split the data. The interviewer is listening for what each split rules out, and for whether you stop a large daily loss before you start designing the perfect fix.
 
 ### 2. The shape of a good answer
 
 | Stage | The question to ask yourself | Share of time |
 |---|---|---|
 | Clarify | Same definition, from what to what, since when, and is anything external or seasonal? | About a tenth |
-| Locate | Which platform, which users and which funnel step hold the drop? | About a fifth |
-| Name what changed | What shipped in that place, and through which mechanism could it hurt? | About a fifth |
+| Locate | Which platform, which users and which funnel step does the drop come from? | About a fifth |
+| Name what changed | What shipped in that place, and how exactly could it hurt orders? | About a fifth |
 | Confirm | Which check on data I already hold could prove me wrong? | About a tenth |
 | Fix | What stops the loss today, and what rebuild follows? | About a fifth |
 | Measure and prevent | What number says it worked, what makes me undo it, and how does this not happen again? | About a tenth |
@@ -90,12 +90,12 @@ Whether each cut you make ends with what it rules out, and whether you stop a la
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Open the release first, or cut first | Jump to the new feature, or locate the drop before looking inside it | Cuts that earn the cause, each said with what it rules out |
-| Does the feature put people off, or cost everyone | Treat it as one theory, or split it in two | Two branches with different data checks, and noticing that users who choose a feature are not a fair comparison |
-| Which side effect ranks first | List them as a combination, or rank them | A ranking with a tiebreaker, such as which one explains the gap between platforms |
-| Order of the fix | Redesign the feature, or stop the loss first | Something that stops the loss today and can be undone, with a way to confirm the cause, before any rebuild |
+| Open the release first, or cut first | Jump to the new feature, or locate the drop before looking inside it | You got to the cause by splitting the data, and you said what each split ruled out |
+| Does the feature put people off, or cost everyone | Treat it as one theory, or split it in two | You have two branches with different data checks, and you noticed that users who choose a feature aren't a fair comparison |
+| Which side effect ranks first | List them as a combination, or rank them | You ranked them with a tiebreaker, such as which one explains the gap between platforms |
+| Order of the fix | Redesign the feature, or stop the loss first | Before any rebuild, something stops the loss today, can be undone, and gives you a way to confirm the cause |
 
 ### 4. Numbers worth reaching for
 
@@ -106,15 +106,15 @@ Whether each cut you make ends with what it rules out, and whether you stop a la
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to locate the drop before naming any cause, and use whatever part of the business did not fall as a control, said out loud. Once a suspect appears they look for the mechanism, and they ask whether a comparison is fair before trusting it. They stop the daily loss with something reversible, keep a small group back to confirm the cause, and leave redesign for later. They refuse to spend weeks rebuilding while orders leak.
+Strong answers tend to find where the drop is before naming any cause, and they say out loud which part of the business didn't fall so they can use it as a control. Once they have a suspect, they ask how it could do the damage, and whether the comparison they're looking at is fair. They stop the daily loss with something they can undo, keep a small group back to confirm the cause, and leave the redesign for later, because a rebuild that takes weeks means orders leak the whole time.
 
 ### 6. Traps
 
-- Saying "understood" after a cut: say what the result rules in or out.
-- Reading feature users' higher conversion as proof the feature helps: they chose it, so they were already keen.
+- Saying "understood" after a result: say what it rules in or out.
+- Reading feature users' higher conversion as proof the feature helps: they chose it, so they were already keen to buy.
 - Two causes listed with no ranking: pick one and say what decides between them.
-- Fixes that take weeks while the loss runs daily: stop the bleed first, then rebuild.
-- No prevention: name the release process change that would have caught this in days.
+- Fixes that take weeks while the loss runs daily: stop the loss first, then rebuild.
+- No prevention: what change to the release process would have caught this in days?
 
 ### 7. Check yourself after you try it
 
@@ -129,13 +129,13 @@ Strong answers tend to locate the drop before naming any cause, and use whatever
 
 ## Score yourself
 
-This is a root cause case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a root cause case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Cuts the data but says nothing about what each cut showed | Uses whatever did not fall as a control, and each result changes the next ask |
+| Investigation | Splits the data but says nothing about what each result showed | Uses whatever did not fall as a control, and each result changes the next question |
 | Metric judgment | "Watch orders" | A headline metric, the drivers that explain it, and a guardrail on what the fix could hurt |
-| Execution | "Redesign the whole page" | A reversible step today with a group held back, and a stop number that reopens the diagnosis |
+| Execution | "Redesign the whole page" | A step today that can be undone, with a group held back, and a stop number that reopens the diagnosis |
 | Communication | Two causes offered as a combination | One cause in a sentence the user would recognise, with a ranked second |
 | Curiosity | Accepts a gap between slices as a fact | Asks why one slice fell much harder than another, and uses the answer to rank causes |
 

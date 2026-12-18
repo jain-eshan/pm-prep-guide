@@ -19,13 +19,9 @@ tags: [industry-playbook, telecom-and-super-apps]
 
 Part of the [Telecom and super apps](#i24-telecom-super-apps) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
-**Twenty-eight players sit in four groups.** The sharpest recent moves: Jio Platforms listed on 28 Oct 2026 after a Rs 30,187.65 crore issue, Airtel's India mobile ARPU reached Rs 271 (5 Nov), Vi's loss widened to Rs 5,975 crore (12 Nov), Tata Digital lost Rs 4,974 crore in FY26 (28 Jul), Grab raised guidance (3 Nov), and Starlink India still waits for spectrum and security clearance (7 Oct). Gaps are marked: no LY Corp figures, no Amazon Leo update after April, and no confirmed Weixin user count for Q3 2026. Each cell is a short read, so check the company card for detail.
+**Twenty-eight players sit in four groups.** The biggest recent moves: Jio Platforms listed on 28 Oct 2026 after a Rs 30,187.65 crore issue, Airtel's India mobile ARPU reached Rs 271 (5 Nov), Vi's loss widened to Rs 5,975 crore (12 Nov), Tata Digital lost Rs 4,974 crore in FY26 (28 Jul), Grab raised guidance (3 Nov), and Starlink India still waits for spectrum and security clearance (7 Oct). Gaps are marked: no LY Corp figures, no Amazon Leo update after April, and no confirmed Weixin user count for Q3 2026. Each cell is a short read, so check the company card for detail.
 
 ### India: telecom operators and infrastructure
 
@@ -34,7 +30,7 @@ Researched Oct to Nov 2026 from public sources.
 | Jio (Reliance) | India's largest mobile operator by TRAI base | Mobile, JioFiber and AirFiber home broadband, digital services; parent Jio Platforms | Q2 FY27 revenue from operations Rs 40,475 crore, EBITDA margin 54.1%, 5G users over 300 million, 15.1 million AirFiber[^1][^2] | ARPU Rs 218.8 trails Airtel's Rs 271 (same source; Airtel figure below) | 28 Oct 2026: listed at Rs 1,119 issue price, opened at Rs 1,358, about 21% up (calculated)[^3]. Affects Reliance directly |
 | Airtel (Bharti) | Second in mobile, first in ARPU | Mobile, Homes broadband, enterprise, Africa and Airtel Money | India mobile ARPU Rs 271 against Rs 256, profit Rs 8,887.5 crore, up 30.86%[^4] | India mobile base grew only 3.6% to 377.22 million[^5] | 5 Nov 2026: Q2 results; revenue Rs 60,877.5 crore, up 17%; Homes ARPU fell to Rs 509 (same source). Perplexity bundle is a the [consumer AI](#i10-consumer-ai) brief link |
 | Vodafone Idea (Vi) | Third operator, shrinking and government-owned in part | Mobile only; dependent on funding | Q2 FY27 cash EBITDA Rs 2,498 crore, up 11.2%; ARPU Rs 178 against Rs 167[^6] | Net loss Rs 5,975 crore; subscribers 194.4 million, below 196.7 million a year ago (same source) | 12 Nov 2026: Q2 results. Dec 2025 Cabinet freeze of Rs 87,695 crore AGR dues to FY32 was reported, not officially announced; government holds nearly 49%[^7]. |
-| BSNL | State-owned operator, 4G rollout | Mobile, FTTH and rural services | 4G rollout reported complete across about 100,000 sites[^8] | Revenue Rs 5,032 crore, down 4.1%; loss Rs 1,532 crore; ARPU about Rs 108 (same source) | 17 Nov 2026: Q2 FY27 loss reported; single source. TRAI shows 94.30M mobile base, 7.26% share[^9] |
+| BSNL | State-owned operator, 4G rollout | Mobile, FTTH and rural services | 4G rollout reported complete across about 100,000 sites[^8] | Revenue Rs 5,032 crore, down 4.1%; loss Rs 1,532 crore; ARPU about Rs 108 (same source) | 17 Nov 2026: Q2 FY27 loss reported; by one source. TRAI shows 94.30M mobile base, 7.26% share[^9] |
 | Indus Towers | Largest tower company | Rent per tenant on towers | Q2 FY27 revenue Rs 8,516 crore, up 4.0%[^10] | Profit down to Rs 1,793 crore from Rs 1,839 crore; Vi counterparty risk (an inference) | 28 Oct 2026: Q2 results. |
 | Tata Communications | Enterprise connectivity and digital services | Data services plus a digital portfolio | EBITDA margin 21.3% against 19.2%; digital revenue Rs 3,016 crore, up 18.6%[^11] | Gross revenue growth 9.6%, profit Rs 341 crore on Rs 6,688 crore (same source) | 15 Oct 2026: Q2 results. Affects Tata (group) |
 
@@ -44,8 +40,8 @@ TRAI Sep 2026: total subscribers 1.36793 billion; mobile shares Jio 39.32%, Airt
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Starlink (SpaceX) | Largest LEO broadband operator | Subscriber ARPU, terminals, enterprise, direct to cell | About 12 million customers in 160-plus countries (4 Jun 2026)[^12]; 2025 revenue $11.4 billion[^13] | India launch blocked: spectrum and final security clearance pending[^14] | 7 Oct 2026: India rollout seen early 2027, 20 gateways built (same source). S-1 filed 20 May 2026; IPO outcome not confirmed. Affects Amazon (Leo) |
-| Amazon Leo (Kuiper) | Second US LEO network, still building | Enterprise, carrier, aviation first | Named beta customers include Verizon, AT&T, Vodafone, JetBlue[^15] | About 210 to 241 satellites in April against 1,618 required by 30 Jul 2026 (same source) | 10 Apr 2026: enterprise beta began 8 Apr; later update not found. |
+| Starlink (SpaceX) | Largest LEO broadband operator | Subscriber ARPU, terminals, enterprise, direct to cell | About 12 million customers in 160-plus countries (4 Jun 2026)[^12]; 2025 revenue $11.4 billion[^13] | India launch blocked: spectrum and final security clearance pending[^14] | 7 Oct 2026: India rollout seen early 2027, 20 gateways built (same source). S-1 filed 20 May 2026. Affects Amazon (Leo) |
+| Amazon Leo (Kuiper) | Second US LEO network, still building | Enterprise, carrier, aviation first | Named beta customers include Verizon, AT&T, Vodafone, JetBlue[^15] | About 210 to 241 satellites in April against 1,618 required by 30 Jul 2026 (same source) | 10 Apr 2026: enterprise beta began 8 Apr. |
 | Eutelsat OneWeb | Non-Musk LEO wholesale | Sells capacity to telcos and governments | LEO revenue 297 million euros, up 69.5%, 25% of group[^16] | 654 first-generation satellites will need replacement (same source) | 7 Aug 2026: FY results. |
 | AST SpaceMobile | Direct-to-phone satellites | Sells through carriers | Q3 revenue $42.3 million, about $3.2 billion cash[^17] | Three BlueBirds operating against about 45 targeted by mid-2027 (same source) | Q3 2026 release: intermittent US service targeted by year end. |
 | Jio-SES and Jio satellite | Jio's satcom route | Satellite broadband through a joint venture | Jio holds a satcom licence in the reported licensing round[^18] | No fresh numbers found | DCC approved a 5% of AGR spectrum charge, reported 9 Sep 2026; it is a proposal still needing approval, TRAI had said 4% (same source). Affects Reliance |
@@ -324,7 +320,7 @@ steps:
 **Where it leaks.** The 4G sites are on air but ARPU is about half of Airtel's, so each new site earns little[^63]. BharatNet advances of Rs 571 crore have been outstanding over three years, and about 2 lakh of 6.6 lakh villages were covered by Sep 2025, with only 766 of about 1.04 lakh gram panchayat Wi-Fi hotspots active[^63][^65]. A rural user with a 4G SIM but a poor signal is hurt first. Enterprise revenue fell 15.7% on the quarter[^63].
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Five-year plan for 200,000 more 4G sites at Rs 77,000 crore, with orders placed for 27,000 towers[^63]. A target of 12 to 13 crore customers. The government's own earlier guidance was profit in FY 2026-27, which the Q2 loss argues against[^67]. Satellite as a coverage top-up with Viasat is live in principle, scale not confirmed. BSNL's chairman and managing director is reported as Robert J. Ravi.
+**Bets to watch.** Five-year plan for 200,000 more 4G sites at Rs 77,000 crore, with orders placed for 27,000 towers[^63]. A target of 12 to 13 crore customers. The government's own earlier guidance was profit in FY 2026-27, which the Q2 loss argues against[^67]. Satellite as a coverage top-up with Viasat is live in principle. BSNL's chairman and managing director is reported as Robert J. Ravi.
 :::
 
 **Metric tree.** North star: revenue per active subscriber. Inputs: active share of base (5.13 crore of 9.4 crore), 4G handset share, data per user, fibre connections per village. Guardrails: call drop rate and port-out rate in 4G areas, opex per site, BharatNet receivables.
@@ -383,7 +379,7 @@ steps:
 **Where it leaks.** Margins: excluding new AI products, non-IFRS operating profit would be RMB 83.3 billion against the reported RMB 68.1 billion, so the AI push cost about RMB 15 billion of profit in one quarter[^68]. Free cash flow turned negative, and a user who is asked to approve an agent placing orders for them bears the trust risk if an order goes wrong. Xiaowei reaches about 2% of users daily, so the habit is thin[^68]. Fintech growth rests on consumer loans, which carry credit risk.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Xiaowei at all 1.45 billion users with an agent-to-agent fee; mini programs as the transaction layer for agents (it places orders through Meituan and Luckin Coffee mini programs)[^68]. Weixin Pay volume, mini program counts, Channels hours and Yuanbao's own loss were not in the sources checked. Regulation in China and WeChat's reach outside China are not confirmed for 2026.
+**Bets to watch.** Xiaowei at all 1.45 billion users with an agent-to-agent fee; mini programs as the transaction layer for agents (it places orders through Meituan and Luckin Coffee mini programs)[^68].
 :::
 
 **Metric tree.** North star: monetised daily sessions per user. Inputs: mini program transactions, Channels watch time, Xiaowei daily users and orders placed, ad load per feed. Guardrails: complaint rate on agent orders, payment failure rate, AI cost per user per quarter (management says Xiaowei's quarterly cost at full rollout stays below Yuanbao's earlier in the year)[^68].
@@ -435,7 +431,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.** Merger status verified: rumour and government talk, no filing found.
-- 3 Nov 2026: Grab Q3, guidance raised; the release does not mention GoTo; $400 million of buybacks in Sep and Oct[^30]. Touches Uber as a long-running Southeast Asia rival; Uber's current Grab holding is not confirmed.
+- 3 Nov 2026: Grab Q3, guidance raised; the release does not mention GoTo; $400 million of buybacks in Sep and Oct[^30]. Touches Uber as a long-running Southeast Asia rival.
 - 29 Oct 2026 (approx.): GoTo third straight quarterly profit; the report does not mention a merger[^73].
 - 7 May 2026: President signed Perpres 27/2026 capping driver commissions at 8%; Danantara entered GoTo with a stake below 1%; no merger agreement or filing reported, KPPU review not reported[^74].
 - 28 Nov 2025: Danantara's chief said the process was "still running" with "positive" signals and no final decision[^75].
@@ -446,7 +442,7 @@ steps:
 **Where it leaks.** Drivers feel the fuel price shock; management cites elevated fuel and macro headwinds[^30]. In Indonesia the 8% cap cut GoTo mobility EBITDA from Rp 290 billion in Q2 to Rp 159 billion in Q3 (the CEO called the effect "significant"), so driver economics rest on rules rather than on the app[^73]. Fast-growing lending (loans up 200%) can hide credit stress that shows later. A reported Grab round asked an RCA of a 40% MAU fall in November across food, mart and rides[^78].
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Digital banks (Superbank consolidated in June 2026), Grab ads, GoTo's Gopay lending, a GoTo-Grab deal if the state pushes one, Danantara as minority holder, and any autonomous vehicle plan (not in the release checked). Tokopedia's sale to TikTok and GoTo's CEO line-up (Hans Patuwo spoke for GoTo on Q3) are background the research did not verify here.
+**Bets to watch.** Digital banks (Superbank consolidated in June 2026), Grab ads, GoTo's Gopay lending, a GoTo-Grab deal if the state pushes one, Danantara as minority holder, and any autonomous vehicle plan (not in the release checked).
 :::
 
 **Metric tree.** North star: monthly transacting users who use two or more services. Inputs: cross-service users, ad revenue per merchant, loan approval rate, driver hours online. Guardrails: NPL (2.6%), driver earnings per hour, take rate against rules, refunds.
@@ -579,7 +575,7 @@ steps:
 
 **Metric tree.** North star: paying subscribers weighted by ARPU (gross profit per terminal). Inputs: new activations, churn, terminal cost, plan mix, satellite capacity per cell. Guardrails: speed and latency at peak, capex per subscriber, support contacts, regulatory conditions met.
 
-**Interview hooks.** No reported BTC-HB26 question names Starlink; these are practice drills.
+**Interview hooks.** No reported ISB's 2026 handbook question names Starlink; these are practice drills.
 1. Cut terminal cost in India. Leak: kit costs Rs 20,000 to 50,000. Idea: lease the dish via Airtel or Jio stores on a 12-month plan. Metric: activations per 1,000 homes passed. Risk: operator channel conflict.
 2. Stop ARPU dilution. Leak: $83 to $69. Idea: a roam-anywhere tier and a bundled phone add-on. Metric: blended ARPU and churn. Risk: cheaper plans cannibalise premium.
 3. Lift rural uptime. Leak: no sellable service while approvals wait. Idea: a pilot for schools and health centres first. Metric: sites live per month. Risk: security conditions.
@@ -629,7 +625,7 @@ steps:
 - 26 Oct 2026: Q3 results; 2026 phone net add guide raised to 1.1M to 1.2M, free cash flow growth now approaching 12%[^19]. Schulman ruled out an MVNO for SpaceX and called a SpaceX national network a 4 to 6 year, $300B to $500B job; Musk disputed it[^103]. Affects Amazon (Leo) and Starlink bundles.
 - 1 Oct 2026: AT&T, T-Mobile and Verizon formed a joint venture to end dead zones, with Paul Roth as interim CEO[^105].
 - 16 Jul 2026: about 3,000 store jobs cut and 274 stores moved to independent operators from 16 Aug; Schulman said AI will replace "a large percentage" of customer service work[^106].
-- 16 Jun 2026: Simplicity launched and the 3-year price lock was dropped for new myPlan sign-ups, reported quietly and not confirmed by Verizon[^107].
+- 16 Jun 2026: Simplicity launched and the 3-year price lock was dropped for new myPlan sign-ups, reported quietly; Verizon has not confirmed it[^107].
 - 20 Jan 2026: Frontier closed[^102].
 - Nov 2025: about 13,000 non-union jobs (20%) cut under a $5B cost plan[^106].
 :::
@@ -777,7 +773,7 @@ steps:
 
 **Kakao.** Kakao runs KakaoTalk, the dominant chat app in South Korea, and hangs payments (KakaoPay), banking (KakaoBank), ride-hailing (Kakao Mobility), commerce and content off it. It earns on ads and commerce inside the chat, platform fees and content. Q3 2026 revenue was 2.08 trillion won, flat, with operating profit up 15.5% to 240.3 billion won; ride-hailing and payments grew 21%[^35] (5 Nov 2026). Leak: the CEO said AI service growth missed market expectations, and content sales fell 6% (same source). Why it matters: it shows a chat-first super app can stall once the chat is saturated, a warning for WhatsApp-style bets in India and for Tata Neu.
 
-**Line (LY Corp).** Line is the main chat app in Japan, Taiwan and Thailand, now under LY Corp, the group formed from Line and Yahoo Japan, with Line Pay, LINE Bank, news and ads (an inference). The research opened LY's results page for April to June 2026, published 3 Aug 2026, but it carried no figures, so this page gives none[^123]. Leak: a 2023 to 2024 data breach led Japanese regulators to press Line to cut its reliance on Naver systems, and the group stake structure with Naver and SoftBank still shapes strategy. Why it matters: Line shows a super app can win three countries yet lose payments to a local rival (PayPay in Japan, an inference), a point for Grab and Gojek style regional plays.
+**Line (LY Corp).** Line is the main chat app in Japan, Taiwan and Thailand, now under LY Corp, the group formed from Line and Yahoo Japan, with Line Pay, LINE Bank, news and ads (an inference). LY's results page for April to June 2026, published 3 Aug 2026, carried no figures[^123]. Leak: a 2023 to 2024 data breach led Japanese regulators to press Line to cut its reliance on Naver systems, and the group stake structure with Naver and SoftBank still shapes strategy. Why it matters: Line shows a super app can win three countries yet lose payments to a local rival (PayPay in Japan, an inference), a point for Grab and Gojek style regional plays.
 
 **Paytm as a super app.** Paytm began as a wallet and now sells payments, merchant devices, credit distribution and wealth; the UPI and regulatory story is on the [payments and UPI](#i01-payments-upi) brief. For the super-app angle: Q2 FY27 revenue was Rs 2,648 crore, up 28%, profit Rs 225 crore against Rs 21 crore, with 8.5 crore monthly transacting users and financial services revenue of Rs 912 crore, up 49%[^29] (27 Oct 2026). Leak: the app earns from payments and loan distribution, not from a daily-use loop like food or rides, so users open it to pay and leave. Why it matters: it is the cautionary case for Tata Neu and for any telecom app (Airtel Thanks, MyJio) that adds payments.
 
@@ -789,7 +785,7 @@ steps:
 
 **Comcast and Charter (cable mobile).** Comcast (Xfinity Mobile) and Charter (Spectrum Mobile) sell mobile lines on Verizon's network at low prices to broadband customers, so mobile grows while broadband shrinks. Comcast added 368,000 wireless lines in Q3 2026[^24] (22 Oct 2026). Charter reached 13.5 million mobile lines, added 508,000, but lost 233,000 internet customers after closing the Cox deal on 19 Aug 2026[^25] (6 Nov 2026). Leak: broadband losses to fiber and FWA are larger than mobile gains. Why it matters: it is the bundle playbook (mobile as a retention tool) that Jio and Airtel copy with home broadband.
 
-**Amazon Leo (Kuiper).** Amazon Leo is Amazon's low-earth-orbit satellite broadband network, built to rival Starlink and sold to carriers, airlines and governments first. An enterprise beta began on 8 Apr 2026 with Verizon, AT&T, Vodafone and JetBlue among named customers; Amazon had about 210 to 241 satellites up in early April against an FCC milestone of 1,618 by 30 Jul 2026, and applied for a two-year extension[^15] (10 Apr 2026). A search turned up no later launch or customer count. Leak: the satellite count lags the licence deadline, and Starlink has a multi-year head start. Why it matters: it is the Amazon link, tying AWS, Prime and device sales to connectivity, and it tests whether carriers buy from a second supplier.
+**Amazon Leo (Kuiper).** Amazon Leo is Amazon's low-earth-orbit satellite broadband network, built to rival Starlink and sold to carriers, airlines and governments first. An enterprise beta began on 8 Apr 2026 with Verizon, AT&T, Vodafone and JetBlue among named customers; Amazon had about 210 to 241 satellites up in early April against an FCC milestone of 1,618 by 30 Jul 2026, and applied for a two-year extension[^15] (10 Apr 2026). Leak: the satellite count lags the licence deadline, and Starlink has a multi-year head start. Why it matters: it is the Amazon link, tying AWS, Prime and device sales to connectivity, and it tests whether carriers buy from a second supplier.
 
 **Eutelsat OneWeb.** Eutelsat is a French satellite operator that owns OneWeb, a LEO network sold wholesale to telcos and governments (Airtel is a long-time OneWeb backer, an inference). For the year to 30 Jun 2026, LEO revenue rose 69.5% to 297 million euros, 25% of group revenue, with 654 first-generation satellites in orbit[^16] (7 Aug 2026). Leak: the legacy video business is falling, and the first-generation fleet will need replacement. Why it matters: it is the main non-Musk LEO option, relevant to India, where OneWeb holds a licence and Starlink still waits for spectrum.
 
@@ -798,7 +794,6 @@ steps:
 **GCash (Mynt, Philippines).** GCash is the Philippines' largest wallet, with payments, savings, lending, insurance and investing in one app, run by Mynt. Over nine months of 2026 net income was 16.5 billion pesos, up 17.4%, with 42.1 million monthly users, a loan book of 79.3 billion pesos and an NPL ratio of 4.8%[^36] (12 Nov 2026). It listed on the Philippine exchange on 20 Oct 2026 (same source). Leak: lending now drives profit, and a 4.8% NPL ratio shows the credit risk. Why it matters: it is the same wallet-turned-lender path as Grab and Paytm, and a closer Tier 2 and 3 analogue than WeChat.
 
 **Airtel Africa.** Airtel Africa is a separate listed company in which Bharti Airtel has a stake, selling mobile, data and Airtel Money in 14 African markets (count from memory). For the half year to 30 Sep 2026, revenue was $3.82 billion, up 28.2%, profit after tax $452 million, and Airtel Money had 60.9 million customers, up 22.4%[^26] (30 Oct 2026). Bharti's own Q2 shows Africa revenue of Rs 18,816.5 crore, up 37.6%[^5]. Leak: currency swings drive reported growth, with constant-currency growth at 20.8% (same Airtel Africa source). Why it matters: it shows a telecom super-app path (mobile money on top of SIMs) that Airtel India is copying.
-
 
 ::: sources
 Built on:

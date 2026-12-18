@@ -25,18 +25,18 @@ answer_status: none
 
 # Design Navi health cover for parents who live in another city
 
-In 45 minutes you practise designing insurance that one person buys for two others in a different city, and choosing the moment that distance makes hardest. Read the prompt, close the page and answer out loud for 40 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+One person pays for this insurance, and two other people in a different city depend on it. You'll practise designing for all three, and choosing the moment that distance makes hardest. It takes 45 minutes. Read the prompt, close the page and answer out loud for 40 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Design Navi health insurance for a family's elderly parents who live in another city."
 
-**Setting.** Company: Navi. An original case written for this guide. Give yourself 45 minutes, the length of a typical big-tech product case. The [Wealth, insurance and crypto brief](#i18-wealth-insurance-crypto) and the [Healthcare and pharma brief](#i19-healthcare-pharma) give the background.
+**Setting.** Company: Navi. This is an original case written for the guide. Take 45 minutes, the length of a typical big-tech product case. The [Wealth, insurance and crypto brief](#i18-wealth-insurance-crypto) and the [Healthcare and pharma brief](#i19-healthcare-pharma) give the background.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Everything here is invented for this case, including the hospital network, except the two rows with a footnote.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Everything here is invented for this case, including the hospital network, except the two rows with a footnote.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,19 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Twenty minutes in: "The government now gives everyone aged 70 and above free hospital cover of up to ₹5 lakh a year. Why would a family pay us?" A strong candidate uses it to sharpen the plan, not to defend it: lead with parents under 70, position cover for older parents as a top-up with a wider hospital choice, and note that help with the claim is worth paying for whoever pays the bill.
+- Twenty minutes in: "The government now gives everyone aged 70 and above free hospital cover of up to ₹5 lakh a year. Why would a family pay us?" A strong candidate uses it to improve the plan. They lead with parents under 70, and position cover for older parents as a top-up with a wider hospital choice. They also note that help with the claim is worth paying for, whoever pays the bill.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you see that the buyer, the insured and the people who decide a claim are different parties, and whether you design for the moment the words "another city" point at.
+The buyer, the insured and the people who decide a claim are all different here, and the interviewer wants to see that you notice. They're also listening for whether you design for the moment the words "another city" point at.
 
 ### 2. The shape of a good answer
 
@@ -79,7 +79,7 @@ Whether you see that the buyer, the insured and the people who decide a claim ar
 | Clarify and name the type | Does the cover exist, and is the gap in the product or the experience? | About a tenth |
 | Why Navi | Why should this company build it for its users? | About a twentieth |
 | Who is involved | Who buys, who is insured, who stands between them and a smooth claim? | About a tenth |
-| What is scarce | Which party is hardest to get, and where does that bite? | About a twentieth |
+| What is scarce | Which party is hardest to get, and where does that hurt most? | About a twentieth |
 | The moment and the pick | Of buying, choosing and claiming, which moment is the prompt really about? | About a sixth |
 | Solutions and version one | Which ideas act at different moments, and what makes the cover's promise real for this family? | About a fifth |
 | What can go wrong | Non-disclosure, hospital readiness, privacy, cost of older buyers | About a tenth |
@@ -87,12 +87,12 @@ Whether you see that the buyer, the insured and the people who decide a claim ar
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Product or experience | A new policy, or a design around the cover that exists | Using what exists when the terms cannot change this year |
-| Which moment | Buying, choosing a hospital, or the night of admission | The moment the distance makes worst, and one that also gives a reason to buy |
-| Rare events | Design for every user, or for the night only a few face | A reason, said aloud, why a rare event deserves the design, and how families who never face it still feel it |
-| Who to target first | Parents, children, or both | A first group picked on who decides the purchase and where the product can keep its promise, with what was left out |
+| Product or experience | A new policy, or a design around the cover that exists | You used what exists, since the terms can't change this year |
+| Which moment | Buying, choosing a hospital, or the night of admission | Distance makes it worst, and it also gives people a reason to buy |
+| Rare events | Design for every user, or for the night only a few face | You gave a reason why a rare event deserves the design, and said how families who never face it still feel it |
+| Who to target first | Parents, children, or both | You picked on who decides the purchase and where the product can keep its promise, and said who you left out |
 
 ### 4. Numbers worth reaching for
 
@@ -103,14 +103,14 @@ Whether you see that the buyer, the insured and the people who decide a claim ar
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to name every party between the payment and a smooth claim before they pick anyone, and they choose the moment the prompt's words point at, not the one easiest to design. They make sure the product is felt before anyone falls ill, not only on the day it is needed. When the market shifts, they change who they serve first rather than defend the plan. They keep honest medical answers and hospital readiness inside the design.
+Strong answers tend to list every party between the payment and a smooth claim before they pick anyone. They choose the moment the prompt's words point at, even when another one is easier to design. They make sure families feel the product before anyone falls ill. When the market shifts, they change who they serve first and don't argue for the old plan. Honest medical answers and hospital readiness stay inside the design.
 
 ### 6. Traps
 
 - Stalling when data is refused: say what you would expect and why, then build on it as a labelled assumption.
-- Treating "the family" as one user: name who pays, who is insured and who holds the documents.
+- Treating "the family" as one user: say who pays, who is insured and who holds the documents.
 - A claim flow with no fallback: say what happens at a hospital outside the network and for a parent without a smartphone.
-- Discounting to raise uptake: older buyers claim more, and the terms cannot change. Do not buy growth with price.
+- Discounting to raise uptake: older buyers claim more and the terms can't change, so don't buy growth with price.
 - Arguing away the government cover: use it to choose the first segment and the positioning.
 
 ### 7. Check yourself after you try it
@@ -118,14 +118,14 @@ Strong answers tend to name every party between the payment and a smooth claim b
 - Did I check whether the cover already exists before designing a new one?
 - Did I name the buyer, the insured and the hospital as separate parties?
 - Did my chosen moment come from the words "another city"?
-- Did I walk the night of admission step by step, with a fallback?
-- Did I handle the government scheme by changing the segment, not by defending the idea?
+- Did I go through the night of admission step by step, with a fallback?
+- When the government scheme came up, did I change the segment, or did I just defend the idea?
 - Did I say how I would know families were helped when it mattered, and what rate of refused claims would make me stop?
 :::
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|

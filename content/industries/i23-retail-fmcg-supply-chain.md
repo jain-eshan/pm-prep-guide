@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-22
-summary: "How goods move from factory to shelf to door, where the margin sits, why stock and failed deliveries decide profit, and the questions you will get."
+summary: "How goods move from factory to shelf to door, who earns the margin, why stock and failed deliveries decide profit, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i23-retail-fmcg-supply-chain
@@ -16,23 +16,20 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 
 # Retail, FMCG and supply chain
 
-Read this before any interview at a consumer goods, retail, parcel or supply chain company, or any case about missing stock, failed deliveries or store margins. In 15 minutes you will know who pays at each step, who holds the stock, what PMs here worry about, and the questions you are likely to get. Five depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+A grocery service is getting more complaints about missing items, and you have to find the cause. That one was asked at Tesco, and you can only answer it if you can picture every pair of hands the goods pass through. This brief covers who pays at each step, who holds the stock, what PMs here worry about, and the questions you're likely to get at a consumer goods, retail, parcel or supply chain company. It takes about 15 minutes, and the five longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** move goods from a factory or farm to a person's hands at a price and speed that person will pay. You will work on one of three loops: get the pack onto a shelf, get the order to a door, or get the cash back. FMCG (fast-moving consumer goods, such as soap and biscuits) is the goods side. A kirana is a neighbourhood grocery shop.
+- **The job:** move goods from a factory or farm to a person's hands at a price and speed that person will pay. As a PM you'll work on getting the pack onto a shelf, getting the order to a door, or getting the cash back. FMCG (fast-moving consumer goods, such as soap and biscuits) is the goods side. A kirana is a neighbourhood grocery shop.
 - **The money:** margins are richer at the brand and the shipping line, and thin in the middle. Hindustan Unilever (HUL) earned a 22.6% EBITDA margin (operating profit before interest, tax and asset write-downs, as a share of sales) in July to September 2026. The grocery chain DMart earned 7.3% on its stores.[^1][^2]
-- **The fight now:** the market was weak in April to June, though the largest maker grew strongly the next quarter. The research firm NIQ put India's FMCG market in April to June 2026 at value up 0.8% and volume down 2.0%. HUL grew volume 7% in July to September; market data for that quarter was not found.[^3][^1] Quick commerce (delivery in minutes) is now 85% of online FMCG, and a distributors' federation has complained about it to the Competition Commission of India (CCI).[^3][^4]
-- **Say in an interview:** ask who pays at each step, who holds the stock and for how long, who bears a failure, and which rule or tax can change the price overnight.
-- **Anchors:** HUL, DMart, Reliance Retail and Delhivery. Dark stores are in the [quick commerce](#i04-quick-commerce-grocery) brief, online marketplaces in [e-commerce](#i03-ecommerce-marketplaces), cash on delivery and UPI in [payments](#i01-payments-upi), and farm supply in [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech).
+- **What's changing:** the market was weak in April to June, though the largest maker grew strongly the next quarter. The research firm NIQ put India's FMCG market in April to June 2026 at value up 0.8% and volume down 2.0%, and HUL then grew volume 7% in July to September.[^3][^1] Quick commerce (delivery in minutes) is now 85% of online FMCG, and a distributors' federation has complained about it to the Competition Commission of India (CCI).[^3][^4]
+- **Companies to know:** HUL, DMart, Reliance Retail and Delhivery. Dark stores are in the [quick commerce](#i04-quick-commerce-grocery) brief, online marketplaces in [e-commerce](#i03-ecommerce-marketplaces), cash on delivery and UPI in [payments](#i01-payments-upi), and farm supply in [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech).
+
+If someone asked me to explain this industry quickly, I'd follow one pack. I'd say who pays at each step, who holds the stock and for how long, and who bears the cost when a delivery fails. I'd finish with the rule or tax that can change the price overnight.
 
 ## How the money flows
 
-A small pack passes through several paid hands before a shopper buys it. Most of them give credit, so their money is stuck in stock.
+A small pack passes through several hands before a shopper buys it, and each of them takes a cut. Most of them give credit, so their money is stuck in stock.
 
 ```diagram
 type: flow
@@ -46,7 +43,7 @@ steps:
   - Data | Sales numbers set the next price, pack and scheme
 ```
 
-| Revenue line | Who pays | What filings and reports show |
+| Revenue line | Who pays | Size, with date |
 |---|---|---|
 | Brand margin | Shopper, through the trade | HUL EBITDA margin 22.6%, down 140 basis points (1.4 percentage points), July to September 2026[^1] |
 | Distributor spread | Built into the pack price | 3 to 5% margin while giving 30 to 60 days of credit[^5] |
@@ -55,11 +52,11 @@ steps:
 | Sea freight | Importer or exporter | Maersk EBITDA $4.7 billion, about 26% of revenue (calculated), July to September 2026[^7] |
 | Membership fee | Shopper, at a warehouse club | Costco collected $1.85 billion in the 16 weeks to 30 August 2026[^8] |
 
-The parcel chain has its own trap. Many Indian orders are cash on delivery (COD): the shopper pays at the door and can refuse. A parcel that goes back to the seller is called return to origin (RTO). In Meesho's IPO filing, COD shipments failed on 24.15% of attempts against 3.61% for prepaid ones, April to September 2025.[^9] One software vendor estimates a failed round trip costs ₹120 to 140, against ₹60 to 70 earned per shipment. Treat that as an estimate, not a filing.[^9]
+Parcels have a problem of their own. Many Indian orders are cash on delivery (COD), where the shopper pays at the door and can refuse. A parcel that goes back to the seller is called return to origin (RTO). In Meesho's IPO filing, COD shipments failed on 24.15% of attempts against 3.61% for prepaid ones, April to September 2025.[^9] By one software vendor's estimate, a failed round trip costs ₹120 to 140, against ₹60 to 70 earned per shipment.[^9]
 
-The one sentence to remember: **margins here are thin in most of the chain, so scale, money stuck in stock and failure rates decide who profits.**
+Put together, **margins here are thin in most of the chain, so scale, money stuck in stock and failure rates decide who profits.**
 
-A worked line for a case: take a ₹100 MRP (the printed maximum price) pack with 5% GST (goods and services tax). The price before tax is ₹95.24. After an assumed 12% shop margin and a 4% distributor margin, the brand books about ₹80 (calculated).[^5]
+If you need a worked example in a case, take a ₹100 MRP (the printed maximum price) pack with 5% GST (goods and services tax). The price before tax is ₹95.24. After an assumed 12% shop margin and a 4% distributor margin, the brand books about ₹80 (calculated).[^5]
 
 ## The players
 
@@ -79,16 +76,16 @@ Full breakdowns: [Hindustan Unilever](#i23-retail-fmcg-supply-chain-companies~hi
 
 ## What PMs here worry about
 
-- **Growth against margin.** HUL grew volume 7% and price about 8% in July to September 2026, yet its EBITDA margin fell 140 basis points.[^1][^17] Price rises covered the extra rupee cost but not the margin percentage, so a pricing tool has to show margin per pack.
-- **The cost of each parcel.** Meesho's delivery cost per order fell from ₹55.6 to ₹46.3 between FY23 and FY25.[^18] Routing and address features are judged against that rupee number.
-- **Channel conflict.** Shops and distributors say quick commerce undercuts them. The CCI began a preliminary inquiry in June 2025. It has made no finding.[^4] No report of a formal investigation was found.
+- **Growth against margin.** HUL grew volume 7% and price about 8% in July to September 2026, yet its EBITDA margin fell 140 basis points.[^1][^17] Price rises covered the extra rupee cost but not the margin percentage, so I'd want a pricing tool here to show margin per pack.
+- **The cost of each parcel.** Meesho's delivery cost per order fell from ₹55.6 to ₹46.3 between FY23 and FY25.[^18] Routing and address features are judged by what they do to that number.
+- **Shops against quick commerce.** Shops and distributors say quick commerce undercuts them. The CCI began a preliminary inquiry in June 2025 and has made no finding.[^4]
 - **Weak stores.** Reliance Retail opened 303 stores and still ended July to September 2026 with 222 fewer.[^12] Choosing sites and stock can matter more than app features.
-- **Riders under new rules.** A gig worker qualifies for social security after 90 days with one platform or 120 across several in the previous year.[^19] Platforms pay 1 to 2% of turnover into the fund, within a cap.[^20] Sign-up, day counting and payout screens change.
-- **A rule that reprices the shelf.** GST cuts from 22 September 2025 moved soap, shampoo and toothpaste to 5%.[^21] A brand must then choose: cut the price, add grams or keep the saving.
+- **Riders under new rules.** A gig worker qualifies for social security after 90 days with one platform or 120 across several in the previous year.[^19] Platforms pay 1 to 2% of turnover into the fund, within a cap.[^20] So sign-up, day counting and payout screens all have to change.
+- **A rule that reprices the shelf.** GST cuts from 22 September 2025 moved soap, shampoo and toothpaste to 5%.[^21] A brand then has to decide whether to cut the price, add grams or keep the saving.
 
 ## Metrics that matter
 
-Each model counts something different. A brand watches gross profit per pack after trade discounts, and a store watches sales per square foot a year. For a parcel network, use this north star, the one number that shows users getting value: **contribution from shipments delivered on the promised date** (contribution is what a shipment leaves after its own costs).
+Each business counts something different. A brand watches gross profit per pack after trade discounts, and a store watches sales per square foot a year. For a parcel network, I'd use this as the north star, the one number that shows users getting value: **contribution from shipments delivered on the promised date** (contribution is what a shipment leaves after its own costs).
 
 ```diagram
 type: tree
@@ -109,24 +106,24 @@ tree: |
       Return to origin trips
 ```
 
-Using the tree: Delhivery's revenue per express parcel fell 7.9% to about ₹60.3 (calculated) while its transport margin (parcels and part-load freight together) rose from 4.1% to 6.3%, July to September 2026 against a year earlier.[^6][^22] Cheaper revenue with a better margin points you to the cost branch, such as fuller trucks, though you would check the parcel mix before claiming it.
+Delhivery is a good company to try this tree on. Its revenue per express parcel fell 7.9% to about ₹60.3 (calculated) while its transport margin (parcels and part-load freight together) rose from 4.1% to 6.3%, July to September 2026 against a year earlier.[^6][^22] When revenue per parcel falls and the margin improves, look at the cost branch, such as fuller trucks. I'd check the parcel mix before claiming it, though.
 
-Guardrails: late deliveries, RTO rate, damage and loss claims, rider earnings and churn, and the share of volume from the three biggest shippers.
+Watch late deliveries, RTO rate, damage and loss claims, rider earnings and churn, and the share of volume from the three biggest shippers as guardrails.
 
 ## Questions you will get
 
-The [questions page](#i23-retail-fmcg-supply-chain-questions) has them all, with a way into each. Practice marks a prompt from a handbook's list or this guide, not a reported interview.
+One to seven were reported by candidates. Eight is from a casebook, nine is from a handbook's practice list, and I've added ten. The [questions page](#i23-retail-fmcg-supply-chain-questions) has them all, with a way into each.
 
-1. **"A rapid grocery service sees more complaints of 'not getting all the items I ordered'. Find the cause."** Reported: Tesco, Associate PM, round 1.[^23] Way in: walk the order from shelf record to picking, packing and substitution, store by store, before blaming the rider.
-2. **"There is an issue with a store's inventory movement. Find the likely causes and the metrics to improve."** Reported: Walmart, Associate PM, round 1.[^24] Way in: ask first whether stock is stuck or running out, since the fixes are opposite.
-3. **"PS5 sales on the Walmart app fell after Christmas. Why?"** Reported: Walmart, round 2.[^25] Way in: compare with the same weeks last year before hunting for a bug.
-4. **"Ship packages on a fixed budget, with three delivery options of different reliability. Make the most reliable one fit."** Reported: Target, Product Manager, round 2.[^26] Way in: compare cost per parcel delivered on time, then find savings elsewhere in the chain.
-5. **"One city gets four delivery stores of 2,000 sq ft (60 to 80 minute delivery), another sixteen of 500 sq ft (10 to 15 minutes). Which model?"** Reported: Myntra, PM.[^27] Way in: total space is equal, so the trade is range against speed, by category.
-6. **"Design a dashboard for Walmart managers to monitor the store."** Reported: Microsoft, round 4.[^28] Way in: name the manager's daily decisions, then show only what changes one.
-7. **"Below what order value should a delivery charge apply?"** Reported: Myntra, PM, round 3.[^29] Way in: set cost per order against what people abandon at each threshold, then test.
-8. **"Cut distribution cost by 20% for a group of Unilever countries and improve servicing."** Casebook transcript of a Unilever interview.[^30] Way in: split the cost into trucks, warehouses and handling, and state your assumptions aloud.
-9. **"A logistics company wants business customers to see shipment disruptions sooner. Design the product."** Handbook practice list.[^31] Way in: the user is a planner who needs a short list of parcels to act on, more than a map.
-10. **"GST on soap fell from 18% to 5%. Cut the price, add grams or hold the pack price?"** This guide's practice prompt. Way in: start with what the buyer notices at ₹5 and ₹10 price points.
+1. **"A rapid grocery service sees more complaints of 'not getting all the items I ordered'. Find the cause."** Reported at Tesco, Associate PM, round 1.[^23] It's easy to blame the rider. Go store by store first, and follow the order from shelf record to picking, packing and substitution.
+2. **"There is an issue with a store's inventory movement. Find the likely causes and the metrics to improve."** Reported at Walmart, Associate PM, round 1.[^24] Ask whether stock is stuck or running out, since the fixes are opposite.
+3. **"PS5 sales on the Walmart app fell after Christmas. Why?"** Reported at Walmart, round 2.[^25] Compare with the same weeks last year before you go looking for a bug.
+4. **"Ship packages on a fixed budget, with three delivery options of different reliability. Make the most reliable one fit."** Reported at Target, Product Manager, round 2.[^26] I'd compare the options on cost per parcel delivered on time, then find the savings elsewhere in the chain.
+5. **"One city gets four delivery stores of 2,000 sq ft (60 to 80 minute delivery), another sixteen of 500 sq ft (10 to 15 minutes). Which model?"** Reported at Myntra, PM.[^27] The total space is the same in both, so you're trading range against speed. The answer can differ by category.
+6. **"Design a dashboard for Walmart managers to monitor the store."** Reported at Microsoft, round 4.[^28] Name the decisions a manager makes every day, and show only what would change one of them.
+7. **"Below what order value should a delivery charge apply?"** Reported at Myntra, PM, round 3.[^29] Set the cost per order against how many people abandon at each threshold, then test it.
+8. **"Cut distribution cost by 20% for a group of Unilever countries and improve servicing."** From the XLRI casebook's transcript of a Unilever interview.[^30] Split the cost into trucks, warehouses and handling, and state your assumptions aloud.
+9. **"A logistics company wants business customers to see shipment disruptions sooner. Design the product."** The user is a planner, and a short list of parcels to act on will help them more than a map.[^31]
+10. **"GST on soap fell from 18% to 5%. Cut the price, add grams or hold the pack price?"** Start with what the buyer notices at ₹5 and ₹10 price points.
 
 ## Go deeper
 

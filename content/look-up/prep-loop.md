@@ -18,7 +18,7 @@ related: [index, case-spine, mock-partner, r8-interviewer-rubrics]
 
 # The Prep Loop: how each page and each week is meant to run
 
-Reading feels like progress and mostly is not. The Prep Loop is the order that turns a page into something you can do in an interview. Every Learn page is built in this order, and every week on a path runs it. Four minutes.
+You can read a page, nod along, and still have nothing to say when someone asks you the question. The Prep Loop is the order I'd work in so that doesn't happen. Every Learn page is built in this order, and you go through it every week on a path. This page takes four minutes.
 
 ## The seven steps
 
@@ -48,19 +48,19 @@ steps:
 
 A week on [Designing a new product](#b2-product-design), about three hours:
 
-- **Monday, 20 minutes.** The page's 60-second question cold, out loud: design a fridge for the blind. Then the worked answer. You jumped to features before picking one user, so you read only the steps on choosing a user and finding their problem.
-- **Tuesday, 30 minutes.** Say the approach back without the page. Answer the Check yourself cards. The page is now done.
-- **Wednesday to Friday, 30 minutes a day.** Two of the page's practice prompts a day on a timer, scored with its table.
+- **Monday, 20 minutes.** Answer the page's 60-second question cold, out loud: design a fridge for the blind. Then read the worked answer. Say you jumped to features before picking one user. You'd read only the steps on choosing a user and finding their problem.
+- **Tuesday, 30 minutes.** Say the approach back without the page, then answer the Check yourself cards. That's the page done.
+- **Wednesday to Friday, 30 minutes a day.** Do two of the page's practice prompts a day on a timer, and score them with its table.
 - **Saturday, 30 minutes.** A friend runs one design case with you.
 - **Day 2, 7 and 21 after Tuesday.** Five minutes each: the recall cards again, then one new prompt.
 
-The [Start page](#index) has a sample week for each path; this is what one page inside such a week looks like.
+The [Start page](#index) shows what a full week looks like. This is one page inside a week like that.
 
 ## When to cut steps
 
-- **Interview in two days.** Skip "learn that piece" for anything new. Try cold, mock and review what you already know.
-- **A type you scored 4 or 5 on in the self-test.** Try cold, and if you score 4 or more again, go straight to mocks.
-- **Never cut the cold try or the mock.** They are the two steps that tell you the truth.
+- **Your interview is in two days.** Skip "learn that piece" for anything new. Try questions cold, do mocks and review what you already know.
+- **You scored 4 or 5 on a type in the self-test.** Try it cold, and if you score 4 or more again, go straight to mocks.
+- **Keep the cold try and the mock whatever happens.** They're the two steps that show you whether you can do it.
 
 ::: sources
 Built on: the guide's own study method and the pm-prep-buddy coach skill

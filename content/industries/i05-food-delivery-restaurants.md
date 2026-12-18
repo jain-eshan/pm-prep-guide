@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: spot-checked
 as_of: 2026-11-04
-summary: "How food delivery makes money from commission, fees and ads, what restaurants and riders are pushing back on, who the players are, and the questions you will get."
+summary: "How food delivery makes money from commission, fees and ads, what restaurants and riders are pushing back on, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i05-food-delivery-restaurants
@@ -16,23 +16,20 @@ tags: [industry-playbook, food-delivery]
 
 # Food delivery and restaurants
 
-Read this before any interview at a food delivery or restaurant tech company, or any case about an order, a rider or a restaurant. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Zomato asked one candidate how it could go from 60% of Delhi to 70%. To answer something like that you need to know what the customer, the restaurant and the rider each want, and which of them pays when you change something. Reading this takes about 15 minutes. It covers how the money moves, who earns what, what PMs here worry about, and the questions you're likely to get, and the four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
 - **The job:** get a hot meal to the door without cooking or travel, and sell a table and a deal to people going out. The platform connects a customer, a kitchen and a rider, and takes a cut.[^1]
-- **The money:** commission, customer fees and ads. Both Indian leaders make money on food delivery now. In the September 2026 quarter Eternal's food delivery earned ₹627 crore of adjusted EBITDA (operating profit before some non-cash costs), 5.5% of net order value (orders after discounts and refunds). Swiggy earned ₹341 crore, 3.4% of gross order value (orders before them).[^2][^3] Net and gross are different bases, so compare trends, not the two percentages.
-- **The fight now:** who pays for delivery. Restaurants object to commission of 16 to 30% plus ads and discounts. Rapido's Ownly charges them nothing and charges the customer a flat fee. Riders are the second front, with new labour codes, state gig laws and strikes.
-- **Say in an interview:** the scarce resource is the rider's time at the evening peak. Commission is still the biggest revenue line, but restaurants resist it, so the room to grow is in platform fees and ads. The next growth is cheap meals (Swiggy's Toing app and 99 Store), dining out (Eternal's District, Swiggy's Dineout) and smaller cities.
-- **Anchors:** Zomato (part of Eternal), Swiggy, DoorDash and Uber Eats. Ten-minute groceries are in the [quick commerce](#i04-quick-commerce-grocery) brief.
+- **The money:** commission, customer fees and ads. Both Indian leaders make money on food delivery now. In the September 2026 quarter Eternal's food delivery earned ₹627 crore of adjusted EBITDA (operating profit before some non-cash costs), 5.5% of net order value (orders after discounts and refunds). Swiggy earned ₹341 crore, 3.4% of gross order value (orders before them).[^2][^3] Net and gross are different bases, so I'd compare how each company is trending and leave the two percentages apart.
+- **What's changing:** who pays for delivery. Restaurants object to commission of 16 to 30% plus ads and discounts, while Rapido's Ownly charges them nothing and charges the customer a flat fee. Riders are pushing back too, with new labour codes, state gig laws and strikes.
+- **Companies to know:** Zomato (part of Eternal), Swiggy, DoorDash and Uber Eats. Ten-minute groceries are in the [quick commerce](#i04-quick-commerce-grocery) brief.
+
+The first point I'd make in an interview is that the thing you're short of is the rider's time at the evening peak. Commission is still the biggest revenue line, but restaurants resist it, so there's more room to grow in platform fees and ads. For new demand, I'd point to cheap meals (Swiggy's Toing app and 99 Store), dining out (Eternal's District, Swiggy's Dineout) and smaller cities.
 
 ## How the money flows
 
-An order is six hand-offs, and the costliest delays are in the kitchen and the wait for a rider.
+An order goes through six steps, and the delays that cost the most are in the kitchen and the wait for a rider.
 
 ```diagram
 type: flow
@@ -55,9 +52,9 @@ steps:
 | Supplies to restaurants | Restaurant | Eternal's Hyperpure: ₹1,154 crore revenue at a 0.9% margin[^2] |
 | Dine-out and events | Customer, restaurant | Eternal's District: ₹3,259 crore net order value, still loss-making[^2] |
 
-The one sentence to remember: **the customer charge moved from "delivery" to a fixed platform fee, and ads are where the platforms push restaurants.**
+If you want one line to remember, **the customer charge moved from "delivery" to a fixed platform fee, and ads are where the platforms push restaurants.**
 
-From the restaurant's side, an illustrative ₹450 bill earns about ₹54 at the table and ₹17 through an app, because commission, GST on it and paid visibility take about a third. These are assumptions built on published ratios, not any restaurant's accounts. Delivery pays when it fills idle kitchen hours: in a slack hour, when rent and staff are already paid, the same order leaves about ₹125.
+It looks different from the restaurant's side. An illustrative ₹450 bill earns about ₹54 at the table and ₹17 through an app, because commission, GST on it and paid visibility take about a third. (These are assumptions built on published ratios, not any restaurant's accounts.) Delivery pays when it fills idle kitchen hours: in a slack hour, when rent and staff are already paid, the same order leaves about ₹125.
 
 ## The players
 
@@ -72,14 +69,14 @@ From the restaurant's side, an illustrative ₹450 bill earns about ₹54 at the
 
 Full breakdowns: [Zomato](#i05-food-delivery-restaurants-companies~zomato-eternal), [Swiggy](#i05-food-delivery-restaurants-companies~swiggy), [DoorDash](#i05-food-delivery-restaurants-companies~doordash) and [Uber Eats](#i05-food-delivery-restaurants-companies~uber-eats). [Short cards](#i05-food-delivery-restaurants-companies~short-cards) for 11 more.
 
-No current independent India share figure exists. The last one the research found was a brokerage note putting Zomato at 58% and Swiggy at 42% for April to June 2024, and the outlet that reported it had not seen the note.[^8]
+Be careful with market share here, because there's no current independent figure for India. The last one is a brokerage note putting Zomato at 58% and Swiggy at 42% for April to June 2024, and the outlet that reported it had not seen the note.[^8]
 
 ## What PMs here worry about
 
-- **A restaurant leaving or boycotting.** Selection is the product. Bengaluru associations threatened a boycott from 15 August 2026 and asked for no automatic refund deductions and no ads without written consent.[^9]
-- **Riders at the peak.** Delivery is the highest variable cost. Strikes on 25 and 31 December 2025 pushed peak payouts up.[^10] Eternal reports 736,000 average monthly delivery partners in the September 2026 quarter, though it is unclear whether that is food only.[^2]
-- **Fee backlash.** Zomato's platform fee rose to ₹14.90 before GST in March 2026.[^11] A fee shown late also raises consumer-protection risk.
-- **Rules that change unit economics overnight.** 18% GST on delivery services from September 2025,[^12] labour codes, state gig laws and food-safety display rules.
+- **A restaurant leaving or boycotting.** People open the app for the choice of restaurants. Bengaluru associations threatened a boycott from 15 August 2026 and asked for no automatic refund deductions and no ads without written consent.[^9]
+- **Riders at the peak.** Delivery is the highest variable cost. Strikes on 25 and 31 December 2025 pushed peak payouts up.[^10] Eternal reports 736,000 average monthly delivery partners in the September 2026 quarter, though that may not be food only.[^2]
+- **Fee backlash.** Zomato's platform fee rose to ₹14.90 before GST in March 2026.[^11] Showing a fee late is also a consumer-protection risk.
+- **Rules that change the sums overnight.** There's 18% GST on delivery services from September 2025,[^12] and then labour codes, state gig laws and food-safety display rules.
 - **Cheap orders.** A ₹99 meal still needs a rider. Swiggy says short-distance orders (Bolt and 99 Store) are over 25% of its food volume.[^3]
 - **Own channels.** Domino's and McDonald's push their own apps to avoid commission, and Domino's has 17.1 million monthly active app users.[^13]
 
@@ -106,22 +103,22 @@ tree: |
       Minus rider cost, discount, refunds, payment cost
 ```
 
-Guardrails: complaints per 1,000 orders, restaurant churn, rider earnings per hour, refund rate and late-order rate. Contribution per order is what is left after variable costs: 10.3% of net order value at Eternal and 7.7% of gross order value at Swiggy in the September 2026 quarter.[^2][^3] If orders rise and contribution falls, look at rider cost and discounts first.
+Guardrails: complaints per 1,000 orders, restaurant churn, rider earnings per hour, refund rate and late-order rate. Contribution per order is what is left after variable costs: 10.3% of net order value at Eternal and 7.7% of gross order value at Swiggy in the September 2026 quarter.[^2][^3] If orders rise and contribution falls, I'd look at rider cost and discounts first.
 
 ## Questions you will get
 
-The [questions page](#i05-food-delivery-restaurants-questions) has them all, with sources and a way into each.
+Where a company is named, a candidate reported the question from there. The higher prices, home services and 10-minute ones come from handbooks. The [questions page](#i05-food-delivery-restaurants-questions) has them all, with sources and a way into each.
 
-1. **"Zomato holds 60% of Delhi. How do you reach 70%?"** Reported: Zomato, round 1.[^14] Way in: find which pincodes and occasions you lose, then fix selection or price there.
-2. **"Zomato revenue is down 20%. Find the cause."** Reported: Zynga, round 1.[^15] Way in: revenue is orders times basket times take rate, so find which of the three moved.
-3. **"Swiggy's satisfaction score fell from 4.7 to 4."** Reported: Flipkart, round 1.[^16] Way in: check the survey itself, then split by late, wrong and refund complaints.
-4. **"Restaurants list higher prices on the app than in the shop."** A handbook prompt.[^17] Way in: ask what commission the price is covering before you police it.
-5. **"Improve delivery efficiency for Swiggy."** Reported: Razorpay, round 3.[^18] Way in: break a rider's hour into waiting, riding and idle, and attack the biggest block.
-6. **"Add a way to order from several restaurants at once."** Reported: Dream11, round 1.[^19] Way in: who wants it, and what happens when one kitchen is late.
-7. **"The Swiggy CEO asks you to grow the business 50%."** Reported: WinZo, round 1.[^20] Way in: fix the unit of growth and the period, then size new users, frequency and basket.
-8. **"Should Swiggy expand into home services?"** A handbook practice prompt.[^21] Way in: say what riders and the app give you that a specialist lacks.
-9. **"What is the break-even pay for a Swiggy delivery agent?"** Reported: eGovernment Foundations, round 1.[^22] Way in: start from orders per hour and contribution per order.
-10. **"Launch 10-minute food delivery on Zomato."** A handbook example.[^23] Way in: the labour ministry told quick commerce firms to drop the 10-minute claim in January 2026, so ask what time you can keep.
+1. **"Zomato holds 60% of Delhi. How do you reach 70%?"** Reported at Zomato, round 1.[^14] Find which pincodes and occasions you're losing, then fix selection or price there.
+2. **"Zomato revenue is down 20%. Find the cause."** Reported at Zynga, round 1.[^15] Revenue is orders times basket times take rate, so start by finding which of the three moved.
+3. **"Swiggy's satisfaction score fell from 4.7 to 4."** Reported at Flipkart, round 1.[^16] I'd check the survey itself before anything else, then split by late, wrong and refund complaints.
+4. **"Restaurants list higher prices on the app than in the shop."** A handbook prompt.[^17] Before you police it, ask what commission the higher price is covering.
+5. **"Improve delivery efficiency for Swiggy."** Reported at Razorpay, round 3.[^18] Break a rider's hour into waiting, riding and idle, and go after the biggest block.
+6. **"Add a way to order from several restaurants at once."** Reported at Dream11, round 1.[^19] Who wants this, and what happens when one kitchen is late? I'd answer both before drawing a screen.
+7. **"The Swiggy CEO asks you to grow the business 50%."** Reported at WinZo, round 1.[^20] Agree what you're growing and by when, then size new users, frequency and basket.
+8. **"Should Swiggy expand into home services?"** A handbook practice prompt.[^21] Say what riders and the app give you that a specialist doesn't have.
+9. **"What is the break-even pay for a Swiggy delivery agent?"** Reported at eGovernment Foundations, round 1.[^22] Build it up from orders per hour and contribution per order.
+10. **"Launch 10-minute food delivery on Zomato."** A handbook example.[^23] The labour ministry told quick commerce firms to drop the 10-minute claim in January 2026, so ask what time you can keep.
 
 ## Go deeper
 

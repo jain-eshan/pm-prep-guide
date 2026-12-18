@@ -39,7 +39,7 @@ This shelf holds 73 cards in three groups. Read a card in order the first time: 
 **Mini example (illustrative).** A Tier 2 diagnostics chain weighs home sample collection. Strength: trusted local brand and 40 collection centres. Weakness: no rider network. Opportunity: working families cannot reach a centre before 10 am. Threat: a national lab app sells cheaper packages. Pairing says start with existing customers in two towns and partner for the last mile instead of matching the national price.
 
 **What each source adds.**
-- **IIMB-CB** lists SWOT with VRIN as the "core capabilities" check inside a market-entry answer, without teaching either.[^3]
+- **IIMB ConceptBook** lists SWOT with VRIN as the "core capabilities" check inside a market-entry answer, without teaching either.[^3]
 - **GPM** answers open with a current-state SWOT, then trends, scenarios, a vision and pillars. One answer maps its SWOT straight onto four pillars, so each pillar fixes a weakness or builds on a strength.[^4][^5]
 - **Maggie Crowley** puts SWOT in the market section of a team strategy doc, after the mission and before the goals. The doc then narrows to one or two opportunities.[^6][^7]
 - **Richard Rumelt** calls Five Forces and 2x2 matrices analytical tools, not strategy. His fix is to name the crux, the thing that makes the problem hard.[^8][^9]
@@ -161,9 +161,9 @@ Source:[^20]
 **Mini example (illustrative).** Diagnostic labs in a Tier 2 city. Buyers are mostly individuals (low power), but insurers and corporate tie-ups are few and large (high). Analyser and reagent suppliers are concentrated (high). Entry is easy for collection points, hard for accredited labs. Hospital labs are the substitute. Dominant forces: supplier power and buyer concentration. Implication: pool purchasing and win insurer contracts early.
 
 **What each source adds.**
-- **IIMB-CB** uses it as one line in market entry, next to market size and growth, followed by a competitor scan.[^3]
+- **IIMB ConceptBook** uses it as one line in market entry, next to market size and growth, followed by a competitor scan.[^3]
 - **IIMA** gives platform equivalents: low cost of copying means barriers come from data, exclusive deals, dense networks and brand, and easy multihoming keeps mark-ups in check.[^22][^23]
-- **D&C** offers threat templates: a demand-side and a supply-side issue per threat, or threats split by business division. It calls Five Forces a convenient checklist for competitive threats.[^24][^25]
+- **Decode and Conquer** offers threat templates: a demand-side and a supply-side issue per threat, or threats split by business division. It calls Five Forces a convenient checklist for competitive threats.[^24][^25]
 - **Roger Martin** says Porter names the destination (low cost or differentiation) but not the route, so he adds a choice cascade. See [Playing to Win](#r3-strategy-growth-and-pricing-frameworks~playing-to-win).[^26]
 - **Hamilton Helmer** offers a sharper filter: a force matters only if it moves margin durably, meaning a benefit plus a barrier.[^27]
 
@@ -202,7 +202,7 @@ Source:[^20]
 
 **What each source adds.**
 - **Exponent** illustrates the method with Zillow's move from home search into agents, mortgages and valuation.[^2]
-- **IIMB-CB** uses "value chain" in a different sense, as part of the operational feasibility check in market entry, meaning the company's own operations.[^3]
+- **IIMB ConceptBook** uses "value chain" in a different sense, as part of the operational feasibility check in market entry, meaning the company's own operations.[^3]
 
 **Where sources disagree.** The term has two readings: the company's activities (casebook feasibility check) and the customer's process (Exponent). Say which one you mean.
 
@@ -237,7 +237,7 @@ Source:[^20]
 
 **What each source adds.**
 - **IIMA** extends it to five Cs. See [Five Cs](#r3-strategy-growth-and-pricing-frameworks~five-cs).[^29]
-- **IIMB-CB** groups the market-entry questions the same way: company (goal, capabilities, edge), industry and competitors, then customers.[^3]
+- **IIMB ConceptBook** groups the market-entry questions the same way: company (goal, capabilities, edge), industry and competitors, then customers.[^3]
 - **April Dunford** defines the competitor set from the customer's side: what they would do if you did not exist, plus indecision.[^30][^31]
 - **Krithika Shankarraman** says use competitor analysis to set a baseline, not to copy, which traps you at a local maximum.[^32]
 - **Roger Martin** asks the company lens for capabilities rivals lack and the management systems that keep them.[^33]
@@ -246,7 +246,7 @@ Source:[^20]
 
 **Traps.**
 - Starting with the company and building inside-out. Fix: start with the customer.
-- Filling the boxes mechanically. D&C marks down a phone-launch answer that did exactly this and missed that the real purpose was to defend existing media sales. Fix: ask how the company makes money first.[^34]
+- Filling the boxes mechanically. Decode and Conquer marks down a phone-launch answer that did exactly this and missed that the real purpose was to defend existing media sales. Fix: ask how the company makes money first.[^34]
 - Three paragraphs and no overlap. Fix: end on the overlap sentence.
 
 ::: say
@@ -373,7 +373,7 @@ Use the cow's cash to back one question mark, not all of them.
 **What each source adds.**
 - **BCG** says Alan Zakon sketched it and Bruce Henderson popularised it in a 1970 essay, "The Product Portfolio". Its own warning: every product ends as a cash cow or a pet, so value depends on reaching leadership before growth slows.[^44]
 - **Wikipedia** lists fair criticisms: weak evidence that it improves results, an arbitrary 10 percent growth cut-off, a static snapshot, and advice to milk cows that may hurt. Pets can still serve as loss leaders.[^45]
-- **IIMB-CB** lists it on the strategy cheat sheet and teaches nothing more.[^46] The nearest teaching in the books is the [Product life cycle](#r3-strategy-growth-and-pricing-frameworks~product-life-cycle).[^38][^40]
+- **IIMB ConceptBook** lists it on the strategy cheat sheet and teaches nothing more.[^46] The nearest teaching in the books is the [Product life cycle](#r3-strategy-growth-and-pricing-frameworks~product-life-cycle).[^38][^40]
 - **Operators** show the same idea in practice: a 70-20-10 split of effort across core, adjacent and riskier bets, and three product groups on different time horizons. See [4BBs](#r3-strategy-growth-and-pricing-frameworks~4bbs).[^47][^48]
 
 **Where sources disagree.** Pets (BCG) or dogs (most textbooks). Use the BCG wording with a BCG interviewer. On cash cows BCG says harvest while one critic says defend.
@@ -413,8 +413,8 @@ Use the cow's cash to back one question mark, not all of them.
 
 **What each source adds.**
 - **Strategic Management Insight** splits diversification into related (shares resources or know-how) and unrelated (financial logic), and product development into follower and pioneer. It also states the limits: direction not steps, no test of capability to execute.[^49]
-- **BTC-HB** lists Ansoff with segmentation for white space and Five Forces as the toolkit for product strategy, and says none fits every question.[^52]
-- **IIMB-CB and XLRI** name three launch situations (new product in an existing market, existing product in a new market, testing a market) that read like Ansoff cells. That mapping is my reading.[^53][^37]
+- **ISB handbook** lists Ansoff with segmentation for white space and Five Forces as the toolkit for product strategy, and says none fits every question.[^52]
+- **IIMB ConceptBook and XLRI** name three launch situations (new product in an existing market, existing product in a new market, testing a market) that read like Ansoff cells. That mapping is my reading.[^53][^37]
 - **Rahul Vohra** separates deepening the solution for current users from widening the market, and spent his early years deepening.[^54]
 
 **Where sources disagree.** Aced writes market expansion where Ansoff wrote market development. Same cell. Some authors rank market development above product development on risk, others the reverse, so say "medium".
@@ -453,7 +453,7 @@ Use the cow's cash to back one question mark, not all of them.
 **Mini example (illustrative).** A teleconsult app for Tier 2 families. Segments: parents of young children, elderly people with chronic illness, young workers, and adult children in metros who pay for their parents' care. Target the fourth first. They have money, worry often and can set up the app for the parent. Position: "a doctor your parents already trust, one call away".
 
 **What each source adds.**
-- **BTC-HB** says to open a launch answer by defining the first segment sharply (its example narrows a 10-minute delivery launch to breakfast for working professionals) and to use segmentation to find white space.[^57][^52]
+- **ISB handbook** says to open a launch answer by defining the first segment sharply (its example narrows a 10-minute delivery launch to breakfast for working professionals) and to use segmentation to find white space.[^57][^52]
 - **IIMA** segments by behaviour or by constraints that change the offer (distance, affordability), then targets by unmet need and size.[^58][^59]
 - **Geoffrey Moore** tests a segment as big enough to matter, small enough to lead and a good fit with your crown jewels. A usable one shares geography, industry and a compelling use case, so references travel.[^60][^61]
 - **Jeanne Grosser** segments by how customers buy and by growth potential, not by size alone.[^62] 
@@ -464,7 +464,7 @@ Use the cow's cash to back one question mark, not all of them.
 **Traps.**
 - Segmenting by age and city only. Fix: add the job to be done.
 - Targeting "everyone with a phone". Fix: pick one and say why first.
-- Choosing a segment and then designing for another. IIMB-CB says justify the choice and respect it.[^56]
+- Choosing a segment and then designing for another. The IIMB ConceptBook says justify the choice and respect it.[^56]
 
 ::: say
 "I would split by need, then target the person who pays and worries, not the person who is ill."
@@ -487,7 +487,7 @@ Use the cow's cash to back one question mark, not all of them.
 1. Product: how could the offer develop, and what is the smallest version.
 2. Price: how could the revenue model change, and what is the first number.
 3. Place: which access channels, and where supply sits. For services, Place is about accessibility.
-4. Promotion: the mix of paid, owned and earned, and who you tell first. For services it draws on front-line staff, not only ads.[^64]
+4. Promotion: the mix of paid, owned and earned, and who you tell first. For services it draws on front-line staff as well as ads.[^64]
 5. People: skills gaps. Process: do workflows block value. Physical evidence: what cues reassure the customer.
 6. Pick the one or two Ps that decide success and say so. Choose the target first with [STP](#r3-strategy-growth-and-pricing-frameworks~stp) and the message with [Positioning](#r3-strategy-growth-and-pricing-frameworks~positioning). For the price number see [Pricing strategies](#r3-strategy-growth-and-pricing-frameworks~pricing-strategies), and for the launch sequence see [GTM plan](#r3-strategy-growth-and-pricing-frameworks~gtm-plan).
 
@@ -497,7 +497,7 @@ Use four Ps for a small, product-focused sale. Use seven when service quality ma
 
 **What each source adds.**
 - **IIMA** turns the Ps into a time plan: pre-launch (pricing option, buzz, invite-only beta), launch (place, promotion) and post-launch. Promotion maps to funnel stages with one tactic each: awareness, interest, decision, adoption.[^66][^67]
-- **BTC-HB** shows an ISB candidate using 4P for a student laundry launch, then facing a stress test on no-shows and answering with gamification and cancellation fines. Its design-round feedback also asks for 4Ps and metrics, not only a ranked solution.[^68][^69]
+- **ISB handbook** shows an ISB candidate using 4P for a student laundry launch, then facing a stress test on no-shows and answering with gamification and cancellation fines. Its design-round feedback also asks for 4Ps and metrics as well as a ranked solution.[^68][^69]
 - **Patrick Campbell** lists the price levers: price, packaging, add-ons, discounts, localisation, freemium. His rule is one pricing action per quarter.[^70][^71]
 - **Claire Butler** gives a Place example for B2B software: Figma had no sales team for its first three years and sold through individual champions.[^72]
 
@@ -541,7 +541,7 @@ Use four Ps for a small, product-focused sale. Use seven when service quality ma
 - **Dunford** names three category stances: head to head, big fish in a small pond, create a new game. Customers often lose you to indecision, so lower the risk of trying. Test the pitch by having your best sales rep give it to qualified prospects, not existing customers.[^77][^31][^78]
 - **IIMA** says differentiation lives in perception. It separates horizontal (different tastes or identities) from vertical (objectively better: faster, safer, better matched).[^22]
 - **XLRI** asks for a one-line USP and two or three clear advantages.[^79]
-- **D&C** gives a teardown for a rival's pitch: list each value proposition, rank which customers value most, and name the weakest link in the status quo.[^80]
+- **Decode and Conquer** gives a teardown for a rival's pitch: list each value proposition, rank which customers value most, and name the weakest link in the status quo.[^80]
 - **Krithika Shankarraman** reads the funnel for positioning: if prospects convert once in the room, add top-of-funnel; if they ask comparison and price questions, fix positioning, not demand.[^81]
 
 **Link.** Positioning follows [STP](#r3-strategy-growth-and-pricing-frameworks~stp). It names the advantage that [Seven Powers](#r3-strategy-growth-and-pricing-frameworks~seven-powers) tests, and it sets the frame for [Pricing strategies](#r3-strategy-growth-and-pricing-frameworks~pricing-strategies).
@@ -668,7 +668,7 @@ Lists in Ed Biden's strategy doc and in a secondary summary agree.[^84][^85] Con
 
 **How, step by step.**
 1. Name the job and the old way people do it today.
-2. Score the old way and the new way for efficiency, out of 10. Ask real users, not only the team.
+2. Score the old way and the new way for efficiency, out of 10. Ask real users as well as the team.
 3. Take the gap. A delta of at least 4 brings three effects: use is irreversible, users tolerate occasional failure, and users brag about it, which Shah calls a unique brag-worthy proposition, so acquisition cost is low or zero.[^108][^109][^110]
 4. Below 4, switching stays reversible and users tolerate no failure. His example is buying a suit online against offline.[^111]
 5. If the gap is under 4, find the step you can make much easier, or change the segment.
@@ -855,7 +855,7 @@ Lists in Ed Biden's strategy doc and in a secondary summary agree.[^84][^85] Con
 
 **Go deeper.**
 - [blog.logrocket.com](https://blog.logrocket.com/product-management/decision-making-support-cynefin-framework): Cynefin for PMs (Jun 2023), article.
-- [hbr.org](https://hbr.org/2007/11/a-leaders-framework-for-decision-making): Snowden and Boone, HBR 2007 (paywalled, summary only), article.
+- [hbr.org](https://hbr.org/2007/11/a-leaders-framework-for-decision-making): Snowden and Boone, HBR 2007 (paywalled), article.
 - [Lenny's Podcast, Kevin Weil, 00:26:53](https://www.youtube.com/watch?v=scsW6_2SPC4&t=1613s): planning under uncertainty, podcast.
 
 ## Decision matrix
@@ -899,7 +899,7 @@ Indore wins at 3.8. Now shift 20 points from demand to nurse supply (demand 20, 
 - **ASQ** says word every criterion so a high score is good ("ease", not "difficulty"). When people disagree on a rating, talk it through to consensus instead of averaging. Showing unweighted totals beside weighted ones is also useful.[^141]
 - **IIMA** has a three-criteria variant: rate each option high, medium or low on revenue impact, cost impact and business risk, add a short evaluation, recommend one now and queue another.[^144][^145]
 - **GPM** weighs acquisition candidates in a scorecard and settles a tie with qualitative judgment, not extra decimals.[^96]
-- **IIMB-CB** allows a simple high, medium, low table in a time-boxed interview.[^146]
+- **IIMB ConceptBook** allows a simple high, medium, low table in a time-boxed interview.[^146]
 - **Where it is used.** [Weighted scoring](#r2-prioritisation-and-delivery-frameworks~weighted-scoring) is the prioritisation twin, [STP](#r3-strategy-growth-and-pricing-frameworks~stp) uses it to pick a segment, and [Delta 4](#r3-strategy-growth-and-pricing-frameworks~delta-4) or the three [DHM and GEM](#r3-strategy-growth-and-pricing-frameworks~dhm-and-gem) questions make good criteria.
 - **Gibson Biddle** reminds you that about six of ten strategies fail, so the matrix ranks bets and does not predict winners.[^106]
 
@@ -1263,7 +1263,7 @@ A move that works in all four: build the trusted follow-up relationship with the
 **Mini example (illustrative).** Billing software sold to Tier 2 hospitals. Serviceability: uptime and support tickets per hospital. User sentiment: satisfaction of billing staff. Productivity: bills generated per staff hour. Engagement: weekly active staff per account. Revenue: renewals and add-on modules.
 
 **What each source adds.**
-- **IIMB-CB** says the framework gives a whole-product view and a common reference for UX, PM and engineering, from ideation through launch.[^185]
+- **IIMB ConceptBook** says the framework gives a whole-product view and a common reference for UX, PM and engineering, from ideation through launch.[^185]
 - **Spotify's** Think It, Build It, Ship It, Tweak It sits next to it in the same book as a company delivery framework.[^186]
 
 **Link.** Pick the lead metric with [North Star](#r4-metrics-and-formulas~north-star). For delivery steps see [Think It Build It Ship It Tweak It](#r2-prioritisation-and-delivery-frameworks~think-it-build-it-ship-it-tweak-it).
@@ -1298,9 +1298,9 @@ A move that works in all four: build the trusted follow-up relationship with the
 **Mini example (illustrative).** A food delivery app weighs buying a cloud-kitchen chain. Money: orders per day x basket x commission, minus delivery cost and discounts. Drivers: order volume, restaurant supply, delivery cost per order. Effect of the kitchens: more exclusive supply and a higher commission share, but capital tied up and channel conflict with restaurants. Verdict: buy only if own supply lifts margin per order enough to repay the capital, and test it with two cities first.
 
 **What each source adds.**
-- **D&C** shows the cost of skipping this in a failed sample: an online retailer selling a phone gave a tidy answer that missed the real purpose, which was to defend physical-media revenue as sales moved to rival digital stores.[^188]
-- **D&C** also praises a supply-side and demand-side split for forcing a complete discussion of a platform's challenges, and a split of threats by business division.[^189][^190] One answer on a rival's threat to a search company used a distribution on-ramps lens: protect default placement, build alternatives and own an operating system.[^24]
-- **BTC-HB** advises anchoring one key metric (customer lifetime value) and running the argument through how the build moves it.[^191]
+- **Decode and Conquer** shows the cost of skipping this in a failed sample: an online retailer selling a phone gave a tidy answer that missed the real purpose, which was to defend physical-media revenue as sales moved to rival digital stores.[^188]
+- **Decode and Conquer** also praises a supply-side and demand-side split for forcing a complete discussion of a platform's challenges, and a split of threats by business division.[^189][^190] One answer on a rival's threat to a search company used a distribution on-ramps lens: protect default placement, build alternatives and own an operating system.[^24]
+- **ISB handbook** advises anchoring one key metric (customer lifetime value) and running the argument through how the build moves it.[^191]
 
 **In the interview.** The interviewer checks that your reasoning is tied to the company's economics. Use it in the first two minutes of any CEO-level question. Follow-up: "what if the target is cheap?" Return to the drivers: price is not the point, fit with the drivers is.
 
@@ -1341,13 +1341,13 @@ A move that works in all four: build the trusted follow-up relationship with the
 **Mini example (illustrative).** "Every family in a Tier 3 town has a doctor they trust within a day." Hook: a farmer's daughter with a fever on a Sunday. Scale: hundreds of millions of people outside metros. Fact: most first contacts in small towns go through a chemist. Obstacle: too few doctors. Bridge: voice triage in local languages plus nurses and chemists. First step: ten towns, one chronic condition.
 
 **What each source adds.**
-- **D&C** gives two answers that make a big idea credible, one opened with a personal hook and ended with an early-stage technology that could bridge the gap, one defended a "key step is impossible" challenge by explaining the technical path in detail. The commentary prizes the real problem, the audacious goal and the technology gap.[^193][^194]
-- **D&C on credibility** uses a 1960s national goal as proof that a goal can be audacious and dated and still credible if a related step has just been achieved.[^192]
-- **BTC-HB** lists reported ISB prompts: what a streaming platform should build in five years, and a driverless vehicle for India, where a VP pressed on whether time and roads suit it. Fundamental thinking was the test.[^52][^195]
+- **Decode and Conquer** gives two answers that make a big idea credible, one opened with a personal hook and ended with an early-stage technology that could bridge the gap, one defended a "key step is impossible" challenge by explaining the technical path in detail. The commentary prizes the real problem, the audacious goal and the technology gap.[^193][^194]
+- **Decode and Conquer on credibility** uses a 1960s national goal as proof that a goal can be audacious and dated and still credible if a related step has just been achieved.[^192]
+- **ISB handbook** lists reported ISB prompts: what a streaming platform should build in five years, and a driverless vehicle for India, where a VP pressed on whether time and roads suit it. Fundamental thinking was the test.[^52][^195]
 
 **Link.** After the vision, show the route with the [Strategy kernel](#r3-strategy-growth-and-pricing-frameworks~strategy-kernel) and the layers in the [Product strategy stack](#r3-strategy-growth-and-pricing-frameworks~product-strategy-stack).
 
-**In the interview.** The interviewer checks scale, memorability and the path. Give three minutes, split evenly between vision and how. Follow-up: "that sounds impossible". Explain the technical or operating path in specifics, as the D&C candidate did.
+**In the interview.** The interviewer checks scale, memorability and the path. Give three minutes, split evenly between vision and how. Follow-up: "that sounds impossible". Explain the technical or operating path in specifics, as the Decode and Conquer candidate did.
 
 **Traps.**
 - A vision with no how. Fix: give the path equal time.
@@ -1387,7 +1387,7 @@ Treat all numbers as illustrative.[^180] The pieces link to [SWOT](#r3-strategy-
 **Mini example (illustrative).** "What is your strategy for a regional pharmacy chain in a Tier 2 state?" Clarify: goal is profit growth. Scan: national e-pharmacies, trust, drug-pricing rules, UPI. Diagnose: customers trust the chemist, but refills are lost to delivery apps. Principle: no price war. Options: loyalty refill programme, own delivery, partnership. Decide: refill programme first. Pillars: refills, chronic-care counselling, stock availability. Metrics: refill rate, stock-outs.
 
 **What each source adds.**
-- **Aakash Gupta** says to state the core challenge and a gut reaction first, and to know when to put the framework down. Opening with a named framework before the challenge is a flagged error (preview only).[^201]
+- **Aakash Gupta** says to state the core challenge and a gut reaction first, and to know when to put the framework down. Opening with a named framework before the challenge is a flagged error.[^201]
 - **Aced** names the common mistakes: not driving to a decision and ignoring trade-offs.[^18] Mixing up product strategy with product design is another.[^202]
 
 **In the interview.** The interviewer checks structure and a decision. Budget about 30 to 35 minutes for the full thing, a short version of five minutes for a phone round. Follow-up: "which pillar first?" Pick by impact on the goal and cost to reach.
@@ -1406,7 +1406,7 @@ Treat all numbers as illustrative.[^180] The pieces link to [SWOT](#r3-strategy-
 - Google PM Strategy Q&A Series, Ashish Gayakwar, q.12: a pillar-based cloud strategy (method only), example.
 - XLRI Prometheus PM Casebook 2025, p.83: a product strategy case structure, casebook page.
 - [aced.io](https://aced.io/courses/product-strategy/how-to-answer-product-strategy-questions): the seven-step framework, course page.
-- [news.aakashg.com](https://news.aakashg.com/p/how-to-nail-your-product-strategy): a strategy interview walk-through (preview only), article.
+- [news.aakashg.com](https://news.aakashg.com/p/how-to-nail-your-product-strategy): a strategy interview walk-through (paywalled), article.
 
 ## Strategy interview rubric
 
@@ -1427,7 +1427,7 @@ Treat all numbers as illustrative.[^180] The pieces link to [SWOT](#r3-strategy-
 **Senior moves.** Name the tension between mission and business model. Name the timing signal. Name the strongest counter-argument. Name what would change your mind.[^203]
 
 **What each source adds.**
-- **Aced** claims interviewers have raised the bar because polished framework answers are now cheap to generate. Treat that as opinion.[^155]
+- **Aced** claims interviewers have raised the bar because polished framework answers are now cheap to generate. That is opinion.[^155]
 - **Aakash Gupta** frames what good looks like as knowing when to use a framework and when to put it down.[^201]
 - **Ken Norton** lists strong signals: raising your product's real problems, teaching the interviewer something, ideas that feel obvious in hindsight. Weak: flattering or deferring.[^204]
 
@@ -1471,14 +1471,14 @@ Treat all numbers as illustrative.[^180] The pieces link to [SWOT](#r3-strategy-
 | Delayed | Little value until a threshold | OpenTable |
 | Asymptotic | Extra supply adds little once the need is met | Uber once the wait is short |
 
-Metcalfe's law (value grows with the square of users) and Reed's law (grows roughly exponentially through subgroups) are the idealised upper ends. Treat them as shapes, not forecasts.[^209]
+Metcalfe's law (value grows with the square of users) and Reed's law (grows roughly exponentially through subgroups) are the idealised upper ends. They are shapes rather than forecasts.[^209]
 
 **Mini example (illustrative, invented numbers).** A doctor-booking app, Practo style. A patient in Nagpur gains nothing from a new clinic in Kochi, so the network is local and the unit is the town. Target: 70% of searches in a town end with a slot inside 24 hours. Measures: search-to-booking rate, time to first slot, repeat bookings per patient.
 
 **What each source adds.**
 - **IIMA** says local effects are more competitive because each city needs fresh investment, and shows a network-effects S-curve.[^205] Lock-in, expectations and tipping are on the next two pages (see [Platform differentiation](#r3-strategy-growth-and-pricing-frameworks~platform-differentiation)).[^23]
-- **D&C** shows reciprocity as a loop inside one feature: the person endorsed feels pushed to return the favour and data piles up, but the data gets biased because friends endorse friends.[^214]
-- **FMS, GPM, IIMB-CB** tie habit, referral and loyalty to network effects: habit-forming products can add them, referrals pay partly because users attract users, and in one IIMB-CB answer a loyalty programme has limited reach early while a support group needs strong network effects to pay off over the long term.[^215][^216][^217]
+- **Decode and Conquer** shows reciprocity as a loop inside one feature: the person endorsed feels pushed to return the favour and data piles up, but the data gets biased because friends endorse friends.[^214]
+- **FMS, GPM, the IIMB ConceptBook** tie habit, referral and loyalty to network effects: habit-forming products can add them, referrals pay partly because users attract users, and in one the IIMB ConceptBook answer a loyalty programme has limited reach early while a support group needs strong network effects to pay off over the long term.[^215][^216][^217]
 - **Oji Udezue** says value rises for passive members as others join, with a critical mass below which nothing works.[^218][^219] **Casey Winters** adds that Zillow's live pricing data made it stickier on both sides.[^220]
 
 **Where sources disagree.** Hamilton Helmer counts only material network economies as a power and doubts Uber and Lyft qualify. Winters and Udezue treat network effects as defensible but open to attacks on selection, price and negative spirals.[^91] See [Seven Powers](#r3-strategy-growth-and-pricing-frameworks~seven-powers).
@@ -1558,9 +1558,9 @@ Metcalfe's law (value grows with the square of users) and Reed's law (grows roug
 
 **What each source adds.**
 - **IIMA** seeds supply first in ride-hail, notes drivers multihome and cancel in surge zones when rivals pay better, and suggests loyalty mechanisms and earning parity.[^226][^227]
-- **D&C** lists supply-side risks when a retailer fulfils from neighbourhood shops: sign up stores, integrate systems, control quality, keep inventory accurate, stock peaks, and buyers going straight to the shop.[^228]
+- **Decode and Conquer** lists supply-side risks when a retailer fulfils from neighbourhood shops: sign up stores, integrate systems, control quality, keep inventory accurate, stock peaks, and buyers going straight to the shop.[^228]
 - **FMS** launches a category as a marketplace first (partners hold stock, low warehousing cost), then moves to inventory at volume, and gives suppliers incentives such as demand visibility and lower launch commission.[^229][^230][^231] It frames e-commerce as scale and selection, quick commerce as speed and habit.[^232]
-- **IIMB-CB** cheat sheet lists marketplace learnings: watch indirect competition, build trust, use partners to scale, find a network effect, treat data as central, give each customer equal care.[^233]
+- **IIMB ConceptBook** cheat sheet lists marketplace learnings: watch indirect competition, build trust, use partners to scale, find a network effect, treat data as central, give each customer equal care.[^233]
 - **Ramesh Johari** names three data problems: finding matches, making them, learning from them. A fee change creates winners and losers on the two sides.[^234][^235]
 - **Casey Winters** separates a pure marketplace from a managed one where you hire drivers or run logistics. His mistakes list: low-frequency markets, over-discounting, relying on suppliers to bring demand, ignoring supplier churn and ignoring fast followers.[^236][^237]
 
@@ -1717,7 +1717,7 @@ Balfour's advice is to be early and plan the exit as you go. In August 2025 he p
 **What each source adds.**
 - **IIMA** treats PMF as the gate between introduction and growth: prove the core hypothesis with early adopters, then scale.[^38] **FMS** places it at the end of the validation stage.[^270]
 - **XLRI** warns that launches usually fail when a team assumes need and builds without evidence, and that a launch goal can simply be to validate fit.[^37]
-- **SWPM** gives one metric by stage: problem fit is confirming interviews, early product is week-1 repeat rate, product-market fit is a flattening retention curve.[^263]
+- **ISB product management course** gives one metric by stage: problem fit is confirming interviews, early product is week-1 repeat rate, product-market fit is a flattening retention curve.[^263]
 - **Sean Ellis** says the 40% was not in his original work. It began as a filter to find feedback from people who care, and it works on day one without analytics.[^271]
 - **Aakash Gupta** says good retention means flattening curves, the best products see it rise, and newer cohorts beat older ones.[^264]
 
@@ -1769,7 +1769,7 @@ Balfour's advice is to be early and plan the exit as you go. In August 2025 he p
 **In the interview.** The interviewer checks that you can act on a metric. Place it after you state a PMF measure, 60 seconds. Expect: "Your score is 28%. What now?" Short answer: find the main benefit fans share, fix the blockers of near-fans with the same benefit, ignore the rest, re-survey next cycle.
 
 **Traps.**
-- **Reading the survey as a pass or fail.** Fix: use the verbatims, not only the number.
+- **Reading the survey as a pass or fail.** Fix: use the verbatims as well as the number.
 - **Chasing every "somewhat" answer.** Fix: only the group sharing the fans' benefit.
 - **Re-surveying the same users.** Fix: sample new users each cycle.
 
@@ -1847,7 +1847,7 @@ Balfour's advice is to be early and plan the exit as you go. In August 2025 he p
 
 **What each source adds.**
 - **IIMA** shows the bridge for a bottom-up developer tool: individual adoption, team proof of concept, security and compliance review, procurement, team rollout. Missing governance features is the classic gap. SSO, role-based access, audit logs and SOC2 are table stakes for enterprise buyers.[^298][^266][^299][^265]
-- **IIMB-CB** lists the chasm on its cheat sheet and pairs it with the [B2B growth phases](#r3-strategy-growth-and-pricing-frameworks~b2b-growth-phases).[^233]
+- **IIMB ConceptBook** lists the chasm on its cheat sheet and pairs it with the [B2B growth phases](#r3-strategy-growth-and-pricing-frameworks~b2b-growth-phases).[^233]
 - **April Dunford** calls the same move the bowling pin: shave a niche, dominate, branch out.[^300]
 - **Aced** offers a nearby sequence: private beta, limited launch, broad launch, each earning the next, plus a "why now" trigger.[^301]
 
@@ -1890,16 +1890,16 @@ Balfour's advice is to be early and plan the exit as you go. In August 2025 he p
 |---|---|
 | IIMA | What, Why, Who, How (value statement, pricing, marketing, launch, metrics, risks)[^310] |
 | XLRI | Clarify, analyse (product, customers, competition, environment), design the launch, phases, success measures[^37] |
-| BTC-HB | Five questions: who and pain, position, reach, price and promote, operations[^311] |
-| IIMB-CB | Six stages: ICP, competitors, messaging, targets, tactics, feedback loop[^305] |
+| ISB handbook | Five questions: who and pain, position, reach, price and promote, operations[^311] |
+| IIMB ConceptBook | Six stages: ICP, competitors, messaging, targets, tactics, feedback loop[^305] |
 | Aced | Clarify, map the market, choose a motion, sequence and define success[^301] |
 
 **Mini example (illustrative).** Launching refill reminders inside a pharmacy app in Pune. Segment: chronic-care patients over 45. Positioning: never run out of medicine. Reach: push to existing users, QR at partner chemists. Price: free for three months. Operations: pharmacist verification. Gate: 30% of pilot users set a reminder and 60% reorder on time before going city-wide.
 
 **What each source adds.**
 - **IIMA** SaaS targets (book claims): LTV to CAC above 3, payback under 12 to 18 months, net revenue retention above 120% for the best, gross revenue retention above 90%; devtools aim above 130% NRR. First ask whether the motion is product-led or sales-led, and whether the focus is the buyer (ROI) or the user (workflow).[^286][^312][^265] See [SaaS metrics](#r4-metrics-and-formulas~saas-metrics).
-- **SWPM** says about 120% net retention makes B2B viable and counts trade shows, reps and a 3 to 6 month cycle in CAC. His payback definition (lifetime value minus cost to serve) differs from the standard (CAC divided by monthly gross margin per customer). Use the standard form.[^73]
-- **BTC-HB** says you cannot cover everything: announce the parts you will address so the interviewer can steer.[^308] For a partnership launch, first say whether it is good for both firms.[^313]
+- **ISB product management course** says about 120% net retention makes B2B viable and counts trade shows, reps and a 3 to 6 month cycle in CAC. His payback definition (lifetime value minus cost to serve) differs from the standard (CAC divided by monthly gross margin per customer). Use the standard form.[^73]
+- **ISB handbook** says you cannot cover everything: announce the parts you will address so the interviewer can steer.[^308] For a partnership launch, first say whether it is good for both firms.[^313]
 - **IIMC** says depth varies by case, so name the factors you skip. For "what should the company do next", start from strengths, then gaps, then threats.[^314][^315]
 - **Jeanne Grosser** says founder-led selling continues until you can write the ideal customer profile, then hand over with a playbook of content, discovery questions and objection handling.[^316][^317]
 
@@ -1923,14 +1923,14 @@ Balfour's advice is to be early and plan the exit as you go. In August 2025 he p
 
 ## GTM motions PLG and SLG
 
-**What it is.** A motion is how a product reaches and converts customers. IIMB-CB names two: product-led (the product sells itself; Calendly and Slack are the examples) and sales-led (marketing creates interest, then sales contacts the leads).[^319] Aced adds three more: community-led, content-led, and ecosystem or API-led.[^301]
+**What it is.** A motion is how a product reaches and converts customers. The IIMB ConceptBook names two: product-led (the product sells itself; Calendly and Slack are the examples) and sales-led (marketing creates interest, then sales contacts the leads).[^319] Aced adds three more: community-led, content-led, and ecosystem or API-led.[^301]
 
 **Use it when.** An interviewer says "which GTM motion" or the product is software. **Skip it when.** The product is sold only through retail or door-to-door. Use [GTM plan](#r3-strategy-growth-and-pricing-frameworks~gtm-plan).
 
 **How, step by step.**
 1. Ask first: product-led or sales-led, and is the buyer (cares about ROI) different from the user (cares about workflow)?[^265]
 2. Match the motion to the conditions (table).
-3. Test two or three motions and commit one to three months before judging.[^320] (paywalled, visible part only)
+3. Test two or three motions and commit one to three months before judging.[^320] (paywalled)
 4. Sequence them. One motion need not last forever: Stripe started developer-first and self-serve, then needed sales for enterprise contracts.[^301]
 
 | Motion | Works when | Watch |
@@ -2017,7 +2017,7 @@ The Aced rows are from one course page.[^301]
 
 ## Market entry
 
-**What it is.** The "should we enter X" decision, then "how". Decode and Conquer groups the checklist into market characteristics (size, growth, margins, trends including rules), the competitive environment (number of rivals, their resources, their strengths) and company fit (expertise, scale, distribution, supplier ties, brand promise).[^331] IIMB-CB splits it in two stages: whether to enter, then how.[^332]
+**What it is.** The "should we enter X" decision, then "how". Decode and Conquer groups the checklist into market characteristics (size, growth, margins, trends including rules), the competitive environment (number of rivals, their resources, their strengths) and company fit (expertise, scale, distribution, supplier ties, brand promise).[^331] The IIMB ConceptBook splits it in two stages: whether to enter, then how.[^332]
 
 **Use it when.** The question says enter, expand or build a new category. **Skip it when.** The decision is made. Then it is a [GTM plan](#r3-strategy-growth-and-pricing-frameworks~gtm-plan).
 
@@ -2035,8 +2035,8 @@ The Aced rows are from one course page.[^301]
 **Mini example (illustrative).** Should a diagnostics chain enter health-insurance advice? Market: large but regulated. Competition: well-funded brokers. Fit: weak. The chain has patient trust but no licence or insurer ties. Recommend a referral partnership with a licensed broker, and revisit after 12 months.
 
 **What each source adds.**
-- **D&C** shows why strengths decide a pick: where the company's brand, distribution and fulfilment apply, and why some categories are blocked by rules or bulk.[^337] The "why not already there" move: hypothesise reasons (shoppers want to see big items, bulky fulfilment, installation) and use them to score.[^333]
-- **BTC-HB** says strategy questions are interviewer-led: narrow the question and name the aspects you will cover. An unscripted round moved from moats to a size guess to a go or no-go to operations, with the interviewer as a sounding board.[^338][^339]
+- **Decode and Conquer** shows why strengths decide a pick: where the company's brand, distribution and fulfilment apply, and why some categories are blocked by rules or bulk.[^337] The "why not already there" move: hypothesise reasons (shoppers want to see big items, bulky fulfilment, installation) and use them to score.[^333]
+- **ISB handbook** says strategy questions are interviewer-led: narrow the question and name the aspects you will cover. An unscripted round moved from moats to a size guess to a go or no-go to operations, with the interviewer as a sounding board.[^338][^339]
 - **IIMA** covers country entry: seed enough supply, give it better terms than rivals, train it (it is the brand's face) and localise the product mix. A feature inside an existing app gains awareness faster than a new app.[^340][^341][^342]
 - **IIMC** says to start from strengths, then market gaps, then threats, and to check the idea against the firm's culture and record.[^315][^343]
 - **GPM** lists pros and cons, then stages the move with a partner first.[^344] **FMS** ranks market entry below design, improvement and RCA cases.[^345]
@@ -2189,7 +2189,7 @@ IIMB One Stop ConceptBook, p.87
 1. Pick the trigger: the user's core action.
 2. Name the output it creates: an invite, a shared link, content, a signature.
 3. Name how the output reaches a new person and why they act.
-4. Ask Balfour's three questions (as Aakash Gupta reports them): what triggers it, who takes part (free, paying, supply), why they keep acting.[^360] (paywalled, visible part only)
+4. Ask Balfour's three questions (as Aakash Gupta reports them): what triggers it, who takes part (free, paying, supply), why they keep acting.[^360] (paywalled)
 5. Count it (formula below). Check payback and quality: do looped users retain like others?
 6. Shorten the loop. Andrew Chen stresses two or three pages, testing drop-off at each step. Cutting drop-off from 80% to 50% compounds hugely over many loops.[^361]
 7. Keep one or two major loops. The fastest growers run few, and prefer an initiative that compounds at 10% a week over a single burst.[^359]
@@ -2199,14 +2199,14 @@ IIMB One Stop ConceptBook, p.87
 **Mini example (illustrative, invented numbers).** A reseller app. A seller shares a catalogue on WhatsApp to 20 contacts, 5% order, and 4% of those buyers become sellers. 20 x 0.05 x 0.04 = 0.04 new sellers per seller. Far below 1, so fix the weakest step, share to order.
 
 **What each source adds.**
-- **D&C** names Three Loops (its own trademarked model): a data loop (the user adds information), a compulsion loop (checking back often) and a viral loop (inviting friends). Each feeds the others. The viral loop makes the service more useful and lowers acquisition cost. Metrics: items added, return frequency, invites sent and accepted.[^363]
+- **Decode and Conquer** names Three Loops (its own trademarked model): a data loop (the user adds information), a compulsion loop (checking back often) and a viral loop (inviting friends). Each feeds the others. The viral loop makes the service more useful and lowers acquisition cost. Metrics: items added, return frequency, invites sent and accepted.[^363]
 - **IIMA** lists referral metrics in AARRR (viral coefficient, invites sent) and a mechanic of rewarding users after a set number of friends join. It warns per-user pricing can stop a user adding colleagues.[^364][^342][^43] **FMS** counts viral loops as a soft PMF signal.[^262]
 - **Ben Williams** says document your micro and macro loops, then add numbers to choose the quarter's focus. After PMF, if acquisition is product-led, designing loops in is the founder's job. Content loop: Snyk Advisor generated package pages with calls to action.[^365][^366] Pinterest's loop: a user saves content, Pinterest distributes it to search engines, searchers sign up.[^359]
 - **Casey Winters** says founders now build loops in before PMF to be ready.[^367]
 
 **Where sources disagree.** Williams says design the loop into the product. Oji Udezue says forced virality fails when the product is poor (Slack was not viral by design). They agree a loop amplifies retained users and does not create them.[^368]
 
-**In the interview.** The interviewer checks that you count the loop, not just name it. Time: 2 minutes. Expect: "K is 0.4. Is it worth it?" Short answer: it will not compound, but it lowers blended CAC if referred users retain as well.
+**In the interview.** The interviewer checks that you count the loop as well as name it. Time: 2 minutes. Expect: "K is 0.4. Is it worth it?" Short answer: it will not compound, but it lowers blended CAC if referred users retain as well.
 
 **Traps.**
 - **Calling referrals a loop without counting.** Fix: write the formula with numbers.
@@ -2223,7 +2223,7 @@ IIMB One Stop ConceptBook, p.87
 - [andrewchen.com](https://andrewchen.com/whats-your-viral-loop-understanding-the-engine-of-adoption): Shorten the loop. Article.
 - [Lenny's Podcast, Ben Williams, 00:19:43](https://www.youtube.com/watch?v=21sFTZzIfUk&t=1183s): The founder's role in designing loops. Podcast.
 - [Lenny's Podcast, Julian Shapiro, 00:13:51](https://www.lennysnewsletter.com/p/building-a-product-led-acquisition): Product-led acquisition. Podcast.
-- [lennysnewsletter.com](https://lennysnewsletter.com/p/magical-growth-loops): The standard reference on loops (paywalled, headline only). Newsletter.
+- [lennysnewsletter.com](https://lennysnewsletter.com/p/magical-growth-loops): The standard reference on loops (paywalled). Newsletter.
 - [news.aakashg.com](https://news.aakashg.com/p/ultimate-guide-growth-loops): Company loop cases (Nov 2023, paywalled in part). Newsletter.
 
 ## Flywheel
@@ -2282,7 +2282,7 @@ IIMB One Stop ConceptBook, p.87
 3. Model the funnel: referrers x invites per referrer x invite conversion x activation.[^216]
 4. Cut the benefit by the share who would have joined anyway (cannibalisation).[^216]
 5. Subtract fraud losses and add a fraud guardrail.[^216]
-6. Measure incrementality with a holdout, not just attributed sign-ups.
+6. Measure incrementality with a holdout as well as attributed sign-ups.
 7. Say why it pays: lower CAC, better retention among referred users, and more users attract more users.[^216]
 
 **Formula or scale.** Referred users = referrers x invites each x conversion x activation. Net benefit = users x payoff x (1 minus cannibalisation share) minus rewards minus fraud losses. K-factor = invites per user x conversion. Benchmarks in Google PM Q&A q.6[^216] are the author's claims, not facts: referred conversion 5 to 10% against 1 to 2% for ads, referred six-month retention 60% against 40%, referred LTV 20 to 30% higher, K 0.1 to 0.3 for most apps.[^216]
@@ -2402,19 +2402,19 @@ IIMB One Stop ConceptBook, p.87
 | Cost-plus | Total cost times (1 + markup) |[^404] |
 | Break-even on a cut | Volume must rise by at least ΔP ÷ (m − ΔP), where m is unit margin | Own algebra, |
 | Break-even on a rise | Volume can fall by up to ΔP ÷ (m + ΔP) before profit drops | Own algebra, |
-| Value capture share | Price ÷ value delivered. IIMB-S says about one third |[^405] |
+| Value capture share | Price ÷ value delivered. The IIMB casebook says about one third |[^405] |
 
 XLRI names eleven strategies: cost-plus, competitive, penetration, dynamic, price discrimination, economy, premium, loss leader, value-based, skimming and bundle. Read each for its failure mode: cost-plus ignores the customer, penetration is hard to raise later, skimming irritates early buyers if prices fall fast, a loss leader needs repeat buying, and a bundle makes people pay for parts they do not use.[^406]
 
 **Mini example (invented numbers).** A home blood-sample add-on in a diagnostics app. Unit cost Rs 90. A rival app charges Rs 199 for the same visit. The customer's alternative, going to a lab, costs about Rs 450 all in (fare Rs 120, half a day's wage Rs 250, waiting Rs 80). Range: Rs 90 to Rs 450, reference Rs 199. The goal is share in a young market, so land under the rival at Rs 179 and test Rs 149 and Rs 199. On margin, take a separate line with a Rs 40 unit margin: a Rs 10 cut needs 10 ÷ 30 = 33% more units, while a Rs 10 rise can lose up to 10 ÷ 50 = 20%.
 
 **What each source adds.**
-- **D&C** defines willingness to pay as the cost of building it yourself for a new category, and rival price plus the extras needed to match for an existing one. It says live price tests beat surveys, which run optimistic.[^407]
+- **Decode and Conquer** defines willingness to pay as the cost of building it yourself for a new category, and rival price plus the extras needed to match for an existing one. It says live price tests beat surveys, which run optimistic.[^407]
 - **IIMA** has a five-row frame: objective, segment, quantifiable value, willingness to pay, model and tactic. It also says avoid cost-plus in go-to-market cases.[^397][^404]
 - **Patrick Campbell** says settle the order of magnitude first (about $10, $100 or $1k) and do not discount over 20%, because discount size tracks higher churn.[^408][^70]
 - **India case.** Jio's 2016 free offer is the penetration case.[^409]
 
-**Where sources disagree.** Cost-plus: IIMA says avoid it, BTC-HB uses it as the lower bound. Share of value to take: IIMB-S says about a third, Ramanujam says 10 to 20% for classic software and 25 to 50% for autonomous AI (his 2025 claim). New category: D&C uses build-it-yourself cost, the others use value to the customer.[^404][^394][^410]
+**Where sources disagree.** Cost-plus: IIMA says avoid it, ISB's handbook uses it as the lower bound. Share of value to take: The IIMB casebook says about a third, Ramanujam says 10 to 20% for classic software and 25 to 50% for autonomous AI (his 2025 claim). New category: Decode and Conquer uses build-it-yourself cost, the others use value to the customer.[^404][^394][^410]
 
 **In the interview.** The interviewer checks that you ask about goal and market before naming a number, use two anchors, and commit. Spend 5 to 7 minutes. Expect "which single price?". Answer with the number, the one assumption it rests on, and the live test that would change it.
 
@@ -2630,7 +2630,7 @@ Ranges sum to 5.1. Price loses 2.0 utils across Rs 400, so one util is worth Rs 
 
 **What each source adds.**
 - **Patrick Campbell** claims a good value metric cuts churn by 20 to 25% and roughly doubles expansion revenue (his figures). He also notes that products where usage is a cost, not a goal, retain well.[^428][^429]
-- **India.** Rapido moved auto drivers from a per-ride commission to a flat daily access fee, so the driver now carries the variable cost. Zerodha charges a flat Rs 20 per trade instead of a percentage of trade value. Both changed what the customer is charged per, not only how much.[^430][^431]
+- **India.** Rapido moved auto drivers from a per-ride commission to a flat daily access fee, so the driver now carries the variable cost. Zerodha charges a flat Rs 20 per trade instead of a percentage of trade value. Both changed what the customer is charged per as well as how much.[^430][^431]
 
 **In the interview.** Raise it right after you pick a model: "what do we charge per?" Spend one minute. Expect "seat or usage?". Answer: whichever rises with customer value and stays predictable, and say what you would test.
 
@@ -2740,7 +2740,7 @@ The sign-up rates are from one B2B SaaS dataset.[^435]
 5. For AI and B2B, place the product on the attribution and autonomy grid below.
 6. Offer a choice of model: fixed fee, or a base plus a share of incremental value.[^443]
 
-**Formula or scale.** The models that matter, merged from the books' lists (IIMB-CB lists seven, FMS eight, and only freemium, advertising, subscription and bundling appear in both).[^433][^436]
+**Formula or scale.** The models that matter, merged from the books' lists (the IIMB ConceptBook lists seven, FMS eight, and only freemium, advertising, subscription and bundling appear in both).[^433][^436]
 
 | Model | Fits when | Watch out |
 |---|---|---|
@@ -2768,7 +2768,7 @@ Madhavan Ramanujam's grid for AI and B2B, with the axes attribution (can you pro
 
 **What each source adds.**
 - **IIMA** gives sector revenue lines with Indian names: quick commerce (platform, delivery and surge fees, ads), food delivery (commissions, Swiggy One, retail media, B2B supply), fintech (MDR, net interest margin, API fees), healthtech (consult commissions, diagnostics, wellness subscriptions, Practo Ray licences).[^448][^372][^449][^450]
-- **D&C** says do not answer "ads and subscriptions". Name each division and its model, and use ads to serve the customer when you can (an ad for a rival who has the item in stock beats a lost visit).[^190][^451]
+- **Decode and Conquer** says do not answer "ads and subscriptions". Name each division and its model, and use ads to serve the customer when you can (an ad for a rival who has the item in stock beats a lost visit).[^190][^451]
 - **Madhavan Ramanujam** says AI shifts the model from paying for access to paying for work delivered, so plan cost dynamics and value capture from day one. He says outcome-priced revenue is about 5% today and may reach about 25% in three years, his belief as of 2025.[^452][^453]
 - **Vikas Kansal** gives the AI cases: Intercom's Fin charges $0.99 per resolved issue, and prepaid tiers avoid bill shock.[^432]
 - **ISB's Software Product Management course** gives an outcome-pricing example: a software firm moving from a fixed licence fee towards commission tied to results, tested in cycles.[^454]
@@ -2808,7 +2808,7 @@ Madhavan Ramanujam's grid for AI and B2B, with the axes attribution (can you pro
 **Mini example (invented numbers).** A food-delivery membership with 2,000,000 members at Rs 600 a year. The VP proposes Rs 500, a cut of Rs 100 (16.7%). Existing loss: 2,000,000 × 100 = Rs 20 crore. Assume the cut adds 15%, or 300,000 members. Each new member pays Rs 500, costs Rs 220 a year in extra delivery subsidy, and brings Rs 150 of margin from extra orders: Rs 430 net. Gain: 300,000 × 430 = Rs 12.9 crore. Net: −Rs 7.1 crore. Break-even needs 200,000,000 ÷ 430 = 465,000 new members, a 23% lift, an implied response of 1.4. Recommend no, unless you can show a lift above 23%, or limit the cut to lapsed users.
 
 **What each source adds.**
-- **D&C** shows the shape with both groups, a stated assumption and a committed answer, and praises covering both customer groups.[^455]
+- **Decode and Conquer** shows the shape with both groups, a stated assumption and a committed answer, and praises covering both customer groups.[^455]
 - **IIMA** frames the same split for a streaming-style price cut and extends it to a family plan priced just below rival bundles, validated by experiment.[^456][^459]
 
 **In the interview.** The interviewer checks that you cover both customer groups, state assumptions, commit, and check break-even. Spend 5 minutes. Expect "what if the lift is half what you assumed?". Answer by rerunning the net with 150,000 new members: −Rs 20 crore + Rs 6.5 crore, a loss of about Rs 13.5 crore.
@@ -2867,11 +2867,11 @@ Madhavan Ramanujam's grid for AI and B2B, with the axes attribution (can you pro
 
 **Go deeper.**
 - [pair.withgoogle.com](https://pair.withgoogle.com/chapter/user-needs): the best page on "should this be AI at all" and automate versus augment (guidebook chapter).
-- [lennysnewsletter.com](https://lennysnewsletter.com/p/building-ai-product-sense-part-2): minimum viable quality and cost envelope, February 2026 (newsletter, paywalled after preview).
+- [lennysnewsletter.com](https://lennysnewsletter.com/p/building-ai-product-sense-part-2): minimum viable quality and cost envelope, February 2026 (newsletter, paywalled).
 
 ## Build, prompt, RAG or fine-tune
 
-**What it is.** How you make a model do your job. Treat it as two levers, not one ladder. Context optimisation fixes what the model knows, which is the job of RAG. Behaviour optimisation fixes how it responds (format, tone, reasoning), which is the job of fine-tuning. Prompt first, and diagnose which failure you have before climbing.[^468] Basics live in [Fine-tuning vs prompting](#r6-technical-and-ai-fundamentals~fine-tuning-vs-prompting) and [RAG vs MCP](#r6-technical-and-ai-fundamentals~rag-vs-mcp).
+**What it is.** How you make a model do your job. It is two levers rather than one ladder. Context optimisation fixes what the model knows, which is the job of RAG. Behaviour optimisation fixes how it responds (format, tone, reasoning), which is the job of fine-tuning. Prompt first, and diagnose which failure you have before climbing.[^468] Basics live in [Fine-tuning vs prompting](#r6-technical-and-ai-fundamentals~fine-tuning-vs-prompting) and [RAG vs MCP](#r6-technical-and-ai-fundamentals~rag-vs-mcp).
 
 **Use it when.** You choose how to build an AI feature. **Skip it when.** A rule, lookup table or fixed workflow solves it. Say so early.
 
@@ -2912,7 +2912,7 @@ Agent reliability compounds: success over n steps = p to the power n. At 95% per
 - **IIMA** lists prompt techniques (zero, one, few-shot, role, chain-of-thought, ReAct), a five-step RAG flow, and model types (small, reasoning, multimodal, domain). It says RAG fixes stale or missing knowledge without retraining.[^478][^489][^490]
 - **Chip Huyen** says what improves apps is talking to users, better data and better prompts, not the newest framework. Chunks without the keyword are unretrievable, so add summaries or metadata per chunk.[^491][^492][^493]
 
-**Where sources disagree.** Ladder (most interview write-ups) versus two levers (OpenAI). Both say prompt first and let the eval decide. Huyen puts data and prompts ahead of fine-tuning, while Weil expects fine-tuning on use-case data to grow. In your own SWPM class RAG was called "retrieval augmented grounding" and fine-tuning was suggested for fresh data. Say retrieval-augmented generation, and use RAG for facts that change.[^465][^494]
+**Where sources disagree.** Ladder (most interview write-ups) versus two levers (OpenAI). Both say prompt first and let the eval decide. Huyen puts data and prompts ahead of fine-tuning, while Weil expects fine-tuning on use-case data to grow. In your own ISB's product management course class RAG was called "retrieval augmented grounding" and fine-tuning was suggested for fresh data. Say retrieval-augmented generation, and use RAG for facts that change.[^465][^494]
 
 **In the interview.** The interviewer checks that you diagnose before choosing and give cost, speed and upkeep trade-offs, not "it depends". Spend 3 minutes. Expect "retrieval returns the wrong chunk, now what?". Answer: check chunking and keyword search, add context to chunks, rerank, then measure again.[^321][^483]
 
@@ -2952,7 +2952,7 @@ Agent reliability compounds: success over n steps = p to the power n. At 95% per
 **Mini example (invented numbers).** Per 100 voice sessions: AI cost Rs 6 each is Rs 600. 30 escalate to a human at Rs 40, Rs 1,200. Total Rs 1,800. With 80 resolved, that is Rs 22.5 per resolved case, against about Rs 47 all-human (Rs 40 a session, 85 resolved).
 
 **What each source adds.**
-- **SWPM S10** says an AI ships a distribution of behaviours, so the PM defines good enough. Read real messages, grade each, prefer yes or no, and run an LLM judge nightly with humans per release.[^465]
+- **ISB product management course S10** says an AI ships a distribution of behaviours, so the PM defines good enough. Read real messages, grade each, prefer yes or no, and run an LLM judge nightly with humans per release.[^465]
 - **Eugene Yan** wants at least 50 to 100 failures inside 200 or more samples, a judge aligned on about 75% of labels with 25% held out, and agreement reported as precision, recall and Cohen's kappa.[^503]
 - **Hamel Husain** tells the NurtureBoss story: date requests failed about 66% of the time, targeted fixes took success from 33% to 95%, and generic "helpfulness" scores had shown progress while real problems stayed.[^505]
 
@@ -3019,7 +3019,7 @@ Agent reliability compounds: success over n steps = p to the power n. At 95% per
 
 ## Human in the loop
 
-**What it is.** The decision on how much a person checks an AI's work. Three settings, which are this guide's own scheme. Suggest: the AI drafts, a human decides (the default for risky work). Approve: the AI acts after a human yes. Auto with audit: the AI acts and humans sample the logs (only when mistakes are cheap). XLRI separates assistants, where the final decision stays with the user, from agents, which act with more independence.[^481][^522]
+**What it is.** The decision on how much a person checks an AI's work. Three settings, which are my own scheme. Suggest: the AI drafts, a human decides (the default for risky work). Approve: the AI acts after a human yes. Auto with audit: the AI acts and humans sample the logs (only when mistakes are cheap). XLRI separates assistants, where the final decision stays with the user, from agents, which act with more independence.[^481][^522]
 
 **Use it when.** You set the autonomy of any AI feature. **Skip it when.** The task is a rule with no uncertainty.
 
@@ -3042,7 +3042,7 @@ Agent reliability compounds: success over n steps = p to the power n. At 95% per
 - **IIMA** gives advise-versus-act examples: summarising patient history suits an advisory model, a diagnosis does not. Filing documents suits an agent because a wrong placement is cheap and a human move teaches it. It warns that a vague goal like "maximise sales" can send an agent spamming discounts.[^137]
 - **Sander Schulhoff** argues a guardrail model is not a lock, so limit what the AI can see and do. See [Guardrails and prompt injection](#r3-strategy-growth-and-pricing-frameworks~guardrails-and-prompt-injection).[^528]
 
-**Where sources disagree.** IIMA says costly errors need humans but gives no tiers, so the three settings are this guide's own. Reganti and Badam favour staged autonomy with monitoring, Schulhoff says rely on permissions rather than filters, and Weil pushes to deploy and iterate.[^178]
+**Where sources disagree.** IIMA says costly errors need humans but gives no tiers, so the three settings are my own. Reganti and Badam favour staged autonomy with monitoring, Schulhoff says rely on permissions rather than filters, and Weil pushes to deploy and iterate.[^178]
 
 **In the interview.** The interviewer checks that autonomy matches the cost of error and that you thought about the human's workload. Spend 2 to 3 minutes. Expect "what if reviewers just click approve?". Answer: audit a sample of reviews and track edit rates.
 
@@ -3127,7 +3127,7 @@ The rungs follow the customer-support walk-through in the episode. The promotion
 
 **Where sources disagree.** OpenAI and Huyen recommend layered guardrails. Schulhoff says a model-based guardrail is not a lock. They fit together if you add a deterministic layer (permissions, code validation, approvals) beneath the model-based checks. The framing that a model-based guardrail alone is not a lock is my synthesis.
 
-**In the interview.** The interviewer checks that you think about attackers and about blast radius, not only content moderation. Spend 2 minutes. Expect "how do you stop prompt injection?". Answer: you cannot fully, so you limit what the AI can reach and require approval for risky actions. Link to [Trust lens](#r6-technical-and-ai-fundamentals~trust-lens).
+**In the interview.** The interviewer checks that you think about attackers and about blast radius as well as content moderation. Spend 2 minutes. Expect "how do you stop prompt injection?". Answer: you cannot fully, so you limit what the AI can reach and require approval for risky actions. Link to [Trust lens](#r6-technical-and-ai-fundamentals~trust-lens).
 
 **Traps.**
 - "We added a guardrail model, so we are safe." **Fix:** add permissions and code checks.
@@ -3209,9 +3209,9 @@ A: Route, draft, act on sampled low-risk cases, then end to end with audit and a
 Q: How do you answer "how do you stop prompt injection?"
 A: You cannot fully, so limit what the AI can read and do, keep credentials in the app, validate actions in code and require human approval for irreversible steps.[^528][^540]
 SOURCES
-Books: IIMA (pricing ladder p.201-214, price change p.280-281, AI framework p.69-71, p.100-115, p.182-184), IIMB Sigma casebook p.61-64[^547], IIMB ConceptBook p.81[^433], IIMC casebook p.87-99[^548], XLRI casebook p.14-16, p.65-70, p.85-86, p.212-213[^549], FMS casebook p.44[^436], Google PM Q&A q.5, q.7, q.9[^550], D&C (p.122-127 pricing and price-change projection, p.175-177 revenue streams), BTC Handbook 2024 p.28-29[^551], SWPM S10. Web: Lenny's Newsletter (Campbell saas-pricing-strategy, Berman willingness guide, Poyar benchmarks, Nika AI product sense, Kansal freemium for AI), ybrikman.com notes on Ramanujam, bvp.com Atlas, conjointly.com, surveymonkey.com, cleverx.com, OpenAI optimizing-llm-accuracy and evals pages, Anthropic (contextual retrieval, building effective agents, demystifying evals, docs), hamel.dev evals-faq, eugeneyan.com product-evals, huyenchip.com, Google PAIR guidebook, OWASP LLM01, a16z marketplace metrics, medianama.com (Rapido), the-ken.com (Zerodha). Lenny podcast: Madhavan Ramanujam, Patrick Campbell, Rahul Vohra, Nick Turley, Grant Lee, Naomi Ionita, Hila Qu, Elena Verna 4.0, Hamel Husain & Shreya Shankar, Aishwarya Naresh Reganti + Kiriti Badam, Chip Huyen, Kevin Weil, Julie Zhuo, Sander Schulhoff 2.0, Gibson Biddle, Marily Nika, Albert Cheng. Timestamps were spot-checked against the transcripts for Hamel, Weil, Vohra, Ramanujam, Reganti and Badam, and Huyen.
-Synth and verify items left: the break-even formulas on a cut and a rise (own algebra), the Gabor-Granger profit index, the price-change net and break-even formulas, the 95% interval for a defect rate, the Gabor and Granger naming, the Van Westendorp 100-respondent rule of thumb and crossing convention, the BDM worked example, the three human-in-the-loop settings and the ladder promotion gates (this guide's own schemes), and the layered-plus-deterministic synthesis in Guardrails. All mini-example numbers are invented and labelled.
-Disagreements handled: cost-plus (IIMA avoid, BTC-HB floor); share of value (IIMB-S one third against Ramanujam bands); Van Westendorp and Gabor-Granger vendor conventions for crossings, price points and direction; freemium from day one versus earn it first; Ramanujam outcome-pricing forecast versus Campbell value metric (both sell pricing work); prompt, RAG and fine-tune as a ladder versus OpenAI's two levers; binary versus 1 to 5 grading; same versus different judge model; Weil build-at-the-edge versus staged autonomy.
+Books: IIMA (pricing ladder p.201-214, price change p.280-281, AI framework p.69-71, p.100-115, p.182-184), IIMB Sigma casebook p.61-64[^547], IIMB ConceptBook p.81[^433], IIMC casebook p.87-99[^548], XLRI casebook p.14-16, p.65-70, p.85-86, p.212-213[^549], FMS casebook p.44[^436], Google PM Q&A q.5, q.7, q.9[^550], Decode and Conquer (p.122-127 pricing and price-change projection, p.175-177 revenue streams), BTC Handbook 2024 p.28-29[^551], ISB's product management course S10. Web: Lenny's Newsletter (Campbell saas-pricing-strategy, Berman willingness guide, Poyar benchmarks, Nika AI product sense, Kansal freemium for AI), ybrikman.com notes on Ramanujam, bvp.com Atlas, conjointly.com, surveymonkey.com, cleverx.com, OpenAI optimizing-llm-accuracy and evals pages, Anthropic (contextual retrieval, building effective agents, demystifying evals, docs), hamel.dev evals-faq, eugeneyan.com product-evals, huyenchip.com, Google PAIR guidebook, OWASP LLM01, a16z marketplace metrics, medianama.com (Rapido), the-ken.com (Zerodha). Lenny podcast: Madhavan Ramanujam, Patrick Campbell, Rahul Vohra, Nick Turley, Grant Lee, Naomi Ionita, Hila Qu, Elena Verna 4.0, Hamel Husain & Shreya Shankar, Aishwarya Naresh Reganti + Kiriti Badam, Chip Huyen, Kevin Weil, Julie Zhuo, Sander Schulhoff 2.0, Gibson Biddle, Marily Nika, Albert Cheng.
+All mini-example numbers are invented and labelled.
+Disagreements handled: cost-plus (IIMA avoid, ISB's handbook floor); share of value (the IIMB casebook one third against Ramanujam bands); Van Westendorp and Gabor-Granger vendor conventions for crossings, price points and direction; freemium from day one versus earn it first; Ramanujam outcome-pricing forecast versus Campbell value metric (both sell pricing work); prompt, RAG and fine-tune as a ladder versus OpenAI's two levers; binary versus 1 to 5 grading; same versus different judge model; Weil build-at-the-edge versus staged autonomy.
 Defects fixed: the old Van Westendorp card said to use it for new products, which Conjointly warns against, and it mixed crossing names; the old Gabor-Granger card stressed overstatement alone and gave one price-point count; the old Monetisation card cited IIMA PrepBook p.149[^442] for take rate as revenue over gross value moved, but that page only names the metric (a16z source added); the IIMA PrepBook p.280[^456] price-cut case mixes two base figures, flagged in Price change impact; temperature advice is date-stamped because Anthropic's current docs accept only the default for Claude 4.7 and later; the OpenAI hosted Evals platform is stamped read-only on 31 October 2026 and shut down on 30 November 2026; XLRI's "fine-tuning" (prompt refinement) and IIMA's RAG cut-off are flagged as dated terms; a Vohra point and a Hamel @00:47:56 use in the briefs did not match the transcripts and were reworded.
 Dropped or merged: none of the 17 headings dropped. Suggest merging Free-to-paid conversion into Freemium and tiers if the module needs to shrink; Human in the loop and Agency-control ladder overlap on staging.
 :::
@@ -3233,7 +3233,6 @@ Cited: 116 web sources, 254 podcast moments, 1 subscriber articles (all in the f
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
-
 
 [^1]: [umbrex.com](https://umbrex.com/?p=241321)
 [^2]: [tryexponent.com](https://tryexponent.com/blog/product-strategy-tools)

@@ -25,18 +25,18 @@ answer_status: none
 
 # Design a better experience for attending large events, then build and test it
 
-In 30 minutes you practise carrying one idea for a 24,000-person event all the way through: who it is for, how it works, what the attendee sees and how you would test it. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+The prompt asks you for four things at once, and it's easy to do two of them well and run out of time. You'll practise carrying one idea for a 24,000-person event all the way through: who it's for, how it works, what the attendee sees and how you'd test it. It takes 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Design a better experience for attending large events. How would you implement and test it? What would the user experience look like?"
 
-**Setting.** No company is named in the prompt; the kit sets it at a ticketing and live events app in India. Reported on Aced by candidates at JP Morgan and Uber.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Streaming, music and entertainment brief](#i09-streaming-music-entertainment) covers live events and ticketing.
+**Setting.** No company is named in the prompt; the kit sets it at a ticketing and live events app in India. Reported on Aced by candidates at JP Morgan and Uber.[^1] Take 30 minutes, the length of a typical campus case. For live events and ticketing, read the [Streaming, music and entertainment brief](#i09-streaming-music-entertainment).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case and the numbers agree with each other. Only the survey in the news row is real. The prompt has four asks: design it, implement it, test it, show the experience. Probe each once.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case and the numbers agree with each other. Only the survey in the news row is real. The prompt has four asks: design it, implement it, test it, show the experience. Probe each once.
 
 | If they ask about | Tell them |
 |---|---|
@@ -66,12 +66,12 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether one thread holds from goal to user to problem to metric, and whether you can say how your pick works and how a test would prove it. The weakest of the four asks sets the score.
+The weakest of the four asks sets your score. The interviewer is checking that the goal, the user, the problem and the metric all connect, and that you can say how your pick works and how a test would prove it.
 
 ### 2. The shape of a good answer
 
@@ -79,21 +79,21 @@ Whether one thread holds from goal to user to problem to metric, and whether you
 |---|---|---|
 | Clarify and plan | Whose product, which events, what does leadership want, what can I touch? | About a tenth |
 | Goal | Which business outcome do I chase, and which becomes a guardrail? | About a fifteenth |
-| Users | Which group carries the pain and the next purchase? | About a tenth |
+| Users | Which group feels the pain and decides the next purchase? | About a tenth |
 | Problems | What is one person's day, and which moment can we act on before it happens? | About a seventh |
-| Solutions and pick | Which ideas use different levers, which one ships, what is cut? | About a sixth |
+| Solutions and pick | Which ideas use different levers, which one ships, what is dropped? | About a sixth |
 | Experience and mechanism | What does one person see, moment by moment, and what does the system need to know? | About a fifth |
 | Metrics and test | What number measures the moment, what is the unit of the test, and when do I stop? | About a sixth |
 | Close | Did I answer all four asks, and which one would I defend first if pushed? | About a thirtieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which goal | Repeat attendance, spend at the event, or crowd safety | A goal the app can move after the sale, with safety kept as a guardrail |
-| Which moment | Getting in, finding friends, or getting home | A moment a sum from the kit shows is painful, that the app can reach with data it already holds |
-| What lever | A venue tool, a social map, or a plan on the attendee's phone | One that does not need the venue to change anything |
-| The unit of the test | Randomise people, or randomise gates or events | Gates or events, because one person's choice shortens the queue for everyone behind them |
+| Which goal | Repeat attendance, spend at the event, or crowd safety | The app can move it after the sale, and safety stays as a guardrail |
+| Which moment | Getting in, finding friends, or getting home | A sum from the kit shows it's painful, and the app can reach it with data it already holds |
+| What lever | A venue tool, a social map, or a plan on the attendee's phone | The venue doesn't have to change anything |
+| The unit of the test | Randomise people, or randomise gates or events | You chose gates or events, because one person's choice shortens the queue for everyone behind them |
 
 ### 4. Numbers worth reaching for
 
@@ -104,21 +104,21 @@ Whether one thread holds from goal to user to problem to metric, and whether you
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to pick the user by who carries the day's work and the next purchase, and the moment by a sum on the kit's numbers rather than by what is most fun to design. They check what the app already knows before anyone reaches the venue. They justify the idea with arithmetic rather than a feeling and plan for weak signal on site. They refuse anything that pulls the crowd onto phones during the show itself.
+Strong answers tend to pick the user by who carries the day's work and the next purchase. They pick the moment with a sum on the kit's numbers, even if another moment would be more fun to design. They check what the app already knows before anyone reaches the venue, show arithmetic for why the idea could work, and plan for weak signal on site. They don't pull the crowd onto their phones during the show itself.
 
 ### 6. Traps
 
 - Running every idea through build and test: take only your pick through the last three asks.
 - A metric that does not measure your moment: if the problem is entry, measure entry, and read repeat attendance later.
-- A threshold with no source: derive the target from your own sum, or say what you would measure first.
-- Randomising people for a queue problem: the control group stands in the same queue. Randomise gates or events.
+- A threshold from nowhere: derive the target from your own sum, or say what you would measure first.
+- Randomising people for a queue problem: the control group stands in the same queue, so randomise gates or events.
 - Forgetting the network: a phone feature at a 24,000-person gate needs to work offline.
 
 ### 7. Check yourself after you try it
 
 - Did I pick one goal, one user and one moment before ideas?
 - Did my problem sentence have no fix inside it?
-- Did I walk one person through the experience, moment by moment?
+- Did I take one person through the experience, moment by moment?
 - Did I say what the system knows, where from, and what breaks?
 - Did I show a sum that explains why the idea could work?
 - Would my test still give a clean answer when the control group stands in the same queue?
@@ -126,15 +126,15 @@ Strong answers tend to pick the user by who carries the day's work and the next 
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Make events more fun" | A goal the app can move after the sale, a guardrail named, and why an app that sells tickets can act here at all |
 | User-centricity | "Young people who like concerts" | One user named by the job they carry on the day, with the 40 minutes before doors described |
-| Product taste | A friend map, a food app and an augmented reality show | Ideas on different levers, one pick that needs nothing from the venue, a cut list and a moment-by-moment walk |
+| Product taste | A friend map, a food app and an augmented reality show | Ideas on different levers, one pick that needs nothing from the venue, a list of what's dropped and a moment-by-moment account |
 | Metrics and test | "Measure satisfaction, run an A/B test" | A metric that measures the picked moment, a target derived from a sum, a test unit that suits a shared queue, and a stop rule |
-| Communication | Covers three of the four asks | Answers all four asks on one thread and closes answer first |
+| Communication | Covers three of the four asks | Answers all four asks around one idea, and closes with the answer first |
 
 ::: sources
 Built on:

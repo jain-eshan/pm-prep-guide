@@ -19,23 +19,18 @@ tags: [industry-playbook, e-commerce-and-marketplaces]
 
 Part of the [E-commerce and marketplaces](#i03-ecommerce-marketplaces) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators
 
 - **Aakriti Bhalla, The Ken, Trade Tricks, 3 Mar 2026 (subscriber only).** Argues Amazon's zero fee under Rs 1,000 is a move to win back sellers from Meesho in Tier 2 and 3, and that the harder task is the buyer side: Meesho's search is discovery-led for window shoppers, and it is piloting month-long credit like a neighbourhood grocer. Quoted analyst, not Amazon.[^1]
 - **Adarsh Menon, Fireside Ventures, and Ganesh Nagarsekar, GSN Invest, The Ken Two by Two, 28 Nov 2025 (subscriber only).** Menon describes the zero-commission flywheel: sellers undercut each other on price, which draws buyers, which makes sellers more loyal. Nagarsekar notes later seller cohorts tripled their volume faster than the FY22 cohort, and calls Meesho a logistics giant masquerading as an e-commerce platform.[^2]
-- **Vidit Aatrey, Meesho CEO, McKinsey Future of Asia piece, 12 Oct 2026.** His case for Meesho Mall: "You cannot build a single private label for a billion diverse people." Read it as the argument for brands on the platform over one house brand.[^3]
+- **Vidit Aatrey, Meesho CEO, McKinsey Future of Asia piece, 12 Oct 2026.** His case for Meesho Mall: "You cannot build a single private label for a billion diverse people." It's the argument for brands on the platform over one house brand.[^3]
 - **Vidit Aatrey, Inc42 interview, 1 Dec 2025.** Valmo is a moat, quick commerce is not a priority, and AI-run ad tools are meant to let non-technical sellers buy ads.[^4]
 - **Samir Kumar, Amazon India country manager, Outlook Business, 10 Dec 2025.** Customers love quick commerce, but he would not say whether it makes money by 2026. A rare admission from an incumbent.[^5]
-- **Andy Jassy, Amazon CEO, Q1 2026 call, 29 Apr 2026, as reported by Modern Retail.** Rufus is growing fast, and outside shopping agents lack the pricing, product and personal data Amazon holds. Treat it as a company view, not a neutral one.[^6]
+- **Andy Jassy, Amazon CEO, Q1 2026 call, 29 Apr 2026, as reported by Modern Retail.** Rufus is growing fast, and outside shopping agents lack the pricing, product and personal data Amazon holds. That is the company's view, so it isn't neutral.[^6]
 - **Shopify, company announcement, 11 Jan 2026.** The bet is an open protocol so any agent can buy from any merchant, with Google as the first big partner.[^7]
 - **Sarah Tavel, Lenny's Podcast.** Marketplace health is not total GMV; she says "not all GMV is created equal". Pair it with repeat behaviour.[^8]
 - **Bill Carr, former Amazon executive, Lenny's Podcast.** Map the whole customer experience, then ask how you would measure speed, quality and ease at each step. Use it to build any metric tree above.[^9]
 - **Ian McAllister, former Amazon product leader, Lenny's Podcast.** The most common mistake is retrofitting a problem onto a solution you already wanted to build. Apply it to "copy Meesho" or "add quick commerce" answers.[^10]
-
 
 ::: sources
 Built on:

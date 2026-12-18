@@ -14,7 +14,7 @@ tags: [coach, claude, skills, project, templates, setup]
 
 # Your AI coach
 
-Two Claude skills turn the guide into a coach. The study buddy runs the Prep Loop with you and remembers where you are. The case interviewer runs mock interviews that push back and scores them honestly. Setup takes about 15 minutes, once.
+This is how I did most of my own prep, so I've put the setup here for you to use. There are two Claude skills (small packs of instructions you add to Claude). The study buddy takes you through each page and picks up where you left off. The case interviewer plays the interviewer, pushes back and scores you. Setting it up takes about 15 minutes, and you only do it once.
 
 ## What you get
 
@@ -24,9 +24,11 @@ Two Claude skills turn the guide into a coach. The study buddy runs the Prep Loo
 | [pm-case-interviewer.zip](/pm-prep/downloads/skills/pm-case-interviewer.zip) | The case interviewer skill, with its rubric, its pushes and candidate reports from Indian companies' PM interviews | Install it in Claude |
 | [core-pack.zip](/pm-prep/downloads/core-pack.zip) | The Learn modules, the Look up shelf and the Project instructions | Add it to a Claude Project or a folder |
 
-The skills are free to use for your own prep. The interviewer skill carries candidates' interview reports from the ISB Business Technology Club's 2026 handbook. Other casebooks and handbooks are cited by name and page, not included. To practise a casebook case, load your own copy into the chat. If you need a copy, ask through the [contact section](/#contact).
+The skills are free to use for your own prep. The interviewer skill carries candidates' interview reports from the ISB Business Technology Club's 2026 handbook. Other casebooks and handbooks are cited by name and page, and aren't included. To practise a casebook case, load your own copy into the chat. If you need a copy, ask through the [contact section](/#contact).
 
 ## Pick where you will work
+
+If you're not sure, use the Claude app. You can do mocks in voice mode on your phone, and you'll want that.
 
 | | Claude app (web or desktop) | Claude Code |
 |---|---|---|
@@ -48,7 +50,7 @@ Download both skill zips. Do not unzip them: Claude wants the zip, with the skil
 - If your sidebar shows Customize instead of Plugins: Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 - Check that both are switched on in your skills list.
 
-Skills you upload are private to you unless you share them. Anthropic's help pages list skills on the Free plan as well as paid plans, while its developer docs list custom skill uploads on paid plans only. If the upload option is missing on a Free account, that is why.
+Skills you upload are private to you unless you share them. Anthropic's help pages list skills on the Free plan as well as paid plans, while its developer docs list custom skill uploads on paid plans only. If you're on a Free account and can't see the upload option, that's probably why.
 
 ### 3. Create a Project
 
@@ -59,11 +61,11 @@ Skills you upload are private to you unless you share them. Anthropic's help pag
 
 ### 4. Start
 
-Open a chat inside the Project and type `start`. The buddy asks you a few questions once (background, dates, hours, target companies, strongest and weakest question types), helps you pick a path, and sets up your files.
+Open a chat inside the Project and type `start`. The buddy asks you a few questions once (background, dates, hours, target companies, strongest and weakest question types), helps you pick a path, and sets up your files. Be honest about the weak types, since it plans around them.
 
 ### How your progress is saved
 
-Claude cannot edit a Project's files from inside a chat. So at each checkpoint and at the end of each session the buddy prints a block headed `EXPORT` with each changed file in full and the line to add to your session log, and says which file is which. Replace those files in the Project. The first time, it prints your starting files: add them as new files. If a chat stops before the end, paste the last EXPORT block it printed at the start of your next chat. Projects also have their own memory, which helps, but your files are the record the coach trusts.
+Claude can't edit a Project's files from inside a chat, so you do one small job at the end. At each checkpoint and at the end of each session, the buddy prints a block headed `EXPORT` with each changed file in full and the line to add to your session log, and says which file is which. Replace those files in the Project. The first time, it prints your starting files, and you add them as new files. If a chat stops before the end, paste the last EXPORT block it printed at the start of your next chat. Projects also have their own memory, which helps, but the coach goes by your files.
 
 ## Option B: Claude Code
 
@@ -74,6 +76,8 @@ Claude cannot edit a Project's files from inside a chat. So at each checkpoint a
 Claude writes your progress files straight into the folder, so there is nothing to paste.
 
 ## What to type
+
+If you only remember one of these, remember `start`.
 
 | Type this | What happens |
 |---|---|
@@ -105,13 +109,14 @@ The buddy zip carries the blank templates in its `templates/` folder. It sets th
 
 ## Good to know
 
-- The coach is only as current as your files. Read its EXPORT block before you paste it.
-- Mock scores are practice scores built from sourced principles. No company has confirmed them.
-- Reported questions and interview loops come from candidates' own reports, one season each. Use them for the shape of an interview, not as a script.
-- Found something wrong? Use the corrections link on the About page.
+- The coach only knows what's in your files, so read its EXPORT block before you paste it.
+- Mock scores are for practice. They're built from published interview advice, and no company has confirmed them. I'd watch whether the same weakness keeps coming up and worry less about the number.
+- Reported questions and interview loops come from candidates' own reports, one season each. They'll give you the shape of an interview, but yours may go differently.
+- Claude will sometimes be wrong. If an answer doesn't sound right to you, argue with it.
+- Found something wrong in the guide? Use the corrections link on the About page.
 
 ::: sources
-Built on: Anthropic's help centre and documentation, read on 17 Dec 2026: Using skills in Claude (support.claude.com/en/articles/12512180), How to create custom skills (support.claude.com/en/articles/12512198), What are skills (support.claude.com/en/articles/12512176), Upload files to Claude (support.claude.com/en/articles/8241126), What are projects (support.claude.com/en/articles/9517075), How can I create and manage projects (support.claude.com/en/articles/9519177), Chat search and memory (support.claude.com/en/articles/11817273), Agent Skills overview and best practices (platform.claude.com/docs/en/agents-and-tools/agent-skills), Claude Code skills (code.claude.com/docs/en/skills)
+Built on: Anthropic's help centre and documentation: Using skills in Claude (support.claude.com/en/articles/12512180), How to create custom skills (support.claude.com/en/articles/12512198), What are skills (support.claude.com/en/articles/12512176), Upload files to Claude (support.claude.com/en/articles/8241126), What are projects (support.claude.com/en/articles/9517075), How can I create and manage projects (support.claude.com/en/articles/9519177), Chat search and memory (support.claude.com/en/articles/11817273), Agent Skills overview and best practices (platform.claude.com/docs/en/agents-and-tools/agent-skills), Claude Code skills (code.claude.com/docs/en/skills)
 Cited: 9 Anthropic pages, listed above
 As of: 2026-12-17
 :::

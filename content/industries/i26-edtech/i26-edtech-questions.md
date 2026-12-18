@@ -19,13 +19,9 @@ tags: [industry-playbook, edtech]
 
 Part of the [Edtech](#i26-edtech) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts that candidates report in the BTC Handbook 2026 (BTC-HB26) and its 2025 edition (BTC-HB25), and worked examples and sample frames in the IIMA, XLRI and FMS product handbooks. Rows marked "Reported" come from candidate write-ups or handbook examples on the page named; the company shows only where the page names it. Rows marked "Own set" are practice prompts written for this guide from the facts on these pages, covering Google, Microsoft, Razorpay and the Indian edtech players; no interviewer is reported to have asked them. Aced has no edtech-specific questions for Razorpay, PhonePe, Cred or Acko, so none are listed from it. Candidate accounts are not official; the Duolingo rows are practice prompts and worked examples, not confirmed Duolingo interviews.
+If a row says "Reported", a candidate says they were asked it, and you can see where. The rest are practice questions from handbooks, casebooks and Aced, plus some added here, and each row is labelled.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -40,30 +36,30 @@ These are prompts that candidates report in the BTC Handbook 2026 (BTC-HB26) and
 | 9 | Improve | Duolingo's habit loop runs on a daily push and streak animations: which part would you change and why | Reported worked example, company not named | IIMA ProdMan PrepBook 2025-26, p.23 |
 | 10 | Pricing | Duolingo is freemium: how generous should the free tier be and what makes people upgrade | Reported example, company not named | FMS ProdSoc Product Casebook 2025-26, p.44; IIMA ProdMan PrepBook 2025-26, p.213 |
 | 11 | Metrics | Duolingo runs a marketing campaign: how do you measure growth after it | Reported example, company not named | XLRI Prometheus PM Casebook 2025, p.79; FMS ProdSoc Product Casebook 2025-26, p.25 |
-| 12 | Strategy | Coursera and Udemy are now one company: what do you do with two catalogues, two brands and two subscriptions | Own set | Own set |
-| 13 | Strategy | Khan Academy is a nonprofit with a free AI tutor: should it charge for Khanmigo and who pays | Own set | Own set |
-| 14 | GTM | Google wants Gemini in Classroom to be the default AI tool in Indian private schools: plan the launch | Own set | Own set |
-| 15 | Strategy | Microsoft has the Khan Academy partnership and Teams for Education: how should it compete with Google Classroom in India | Own set | Own set |
-| 16 | Design | Design a fee payment product for a school chain with 50 branches (Razorpay angle) | Own set | Own set |
-| 17 | Pricing | Razorpay lists 2 percent for education payments: how do you price for a coaching chain that collects Rs 500 crore a year | Own set | Own set |
-| 18 | GTM | Razorpay wants to be the default payments partner for edtech and coaching: wedge, supply, demand and expansion | Own set | Own set |
-| 19 | RCA | An online test-prep company sees paid enrolments drop 15 percent in a month during a delayed exam cycle: find the cause | Own set | Own set |
-| 20 | Strategy | PhysicsWallah has Rs 541 crore a quarter offline and Rs 694 crore online: where does the next Rs 500 crore go | Own set | Own set |
-| 21 | Metrics | Build the metric tree for a hybrid test-prep company: online app and offline centres | Own set | Own set |
-| 22 | Improve | Improve the refund and no-cost EMI experience for an edtech so that trust recovers after the Byju's years | Own set | Own set |
-| 23 | Strategy | Byju's is in insolvency: what product and business decisions would you have made differently | Own set | Own set |
-| 24 | Strategy | upGrad bought Unacademy for about 90 percent less than its peak: keep the brand, merge it or shut it | Own set | Own set |
-| 25 | Pricing | Price a premium AI tutor tier for a test-prep app with a free doubt-solving bot | Own set | Own set |
-| 26 | AI | Build an AI doubt-solver for NEET students: scope, accuracy guardrails and metrics | Own set | Own set |
-| 27 | AI | Free ChatGPT, Gemini and Claude study modes are in every student's phone: how does a paid edtech respond | Own set | Own set |
-| 28 | GTM | Launch a Duolingo-style spoken-English app for Hindi-speaking Tier 2 and 3 learners | Own set | Own set |
-| 29 | Estimation | Estimate the annual market for NEET coaching in India | Own set | Own set |
-| 30 | Estimation | Estimate Duolingo's daily active users in India | Own set | Own set |
-| 31 | Estimation | Estimate how many students sit in PhysicsWallah's 370 offline centres | Own set | Own set |
-| 32 | Strategy | Chegg's revenue fell 40 percent and it is pivoting to employability: sell, pivot or shrink | Own set | Own set |
-| 33 | Design | Design a student wellbeing feature for a coaching app, given court and state rules on coaching centres | Own set | Own set |
-| 34 | Improve | A regulator fined a coaching institute for dark patterns: redesign the purchase flow of a test-prep app | Own set | Own set |
-| 35 | Behavioural | Why do you want to build education products, and what is the honest risk of working in edtech after 2022 | Own set | Own set |
+| 12 | Strategy | Coursera and Udemy are now one company: what do you do with two catalogues, two brands and two subscriptions | Practice | Practice |
+| 13 | Strategy | Khan Academy is a nonprofit with a free AI tutor: should it charge for Khanmigo and who pays | Practice | Practice |
+| 14 | GTM | Google wants Gemini in Classroom to be the default AI tool in Indian private schools: plan the launch | Practice | Practice |
+| 15 | Strategy | Microsoft has the Khan Academy partnership and Teams for Education: how should it compete with Google Classroom in India | Practice | Practice |
+| 16 | Design | Design a fee payment product for a school chain with 50 branches (Razorpay angle) | Practice | Practice |
+| 17 | Pricing | Razorpay lists 2 percent for education payments: how do you price for a coaching chain that collects Rs 500 crore a year | Practice | Practice |
+| 18 | GTM | Razorpay wants to be the default payments partner for edtech and coaching: wedge, supply, demand and expansion | Practice | Practice |
+| 19 | RCA | An online test-prep company sees paid enrolments drop 15 percent in a month during a delayed exam cycle: find the cause | Practice | Practice |
+| 20 | Strategy | PhysicsWallah has Rs 541 crore a quarter offline and Rs 694 crore online: where does the next Rs 500 crore go | Practice | Practice |
+| 21 | Metrics | Build the metric tree for a hybrid test-prep company: online app and offline centres | Practice | Practice |
+| 22 | Improve | Improve the refund and no-cost EMI experience for an edtech so that trust recovers after the Byju's years | Practice | Practice |
+| 23 | Strategy | Byju's is in insolvency: what product and business decisions would you have made differently | Practice | Practice |
+| 24 | Strategy | upGrad bought Unacademy for about 90 percent less than its peak: keep the brand, merge it or shut it | Practice | Practice |
+| 25 | Pricing | Price a premium AI tutor tier for a test-prep app with a free doubt-solving bot | Practice | Practice |
+| 26 | AI | Build an AI doubt-solver for NEET students: scope, accuracy guardrails and metrics | Practice | Practice |
+| 27 | AI | Free ChatGPT, Gemini and Claude study modes are in every student's phone: how does a paid edtech respond | Practice | Practice |
+| 28 | GTM | Launch a Duolingo-style spoken-English app for Hindi-speaking Tier 2 and 3 learners | Practice | Practice |
+| 29 | Estimation | Estimate the annual market for NEET coaching in India | Practice | Practice |
+| 30 | Estimation | Estimate Duolingo's daily active users in India | Practice | Practice |
+| 31 | Estimation | Estimate how many students sit in PhysicsWallah's 370 offline centres | Practice | Practice |
+| 32 | Strategy | Chegg's revenue fell 40 percent and it is pivoting to employability: sell, pivot or shrink | Practice | Practice |
+| 33 | Design | Design a student wellbeing feature for a coaching app, given court and state rules on coaching centres | Practice | Practice |
+| 34 | Improve | A regulator fined a coaching institute for dark patterns: redesign the purchase flow of a test-prep app | Practice | Practice |
+| 35 | Behavioural | Why do you want to build education products, and what is the honest risk of working in edtech after 2022 | Practice | Practice |
 
 ### A way into each question
 
@@ -130,7 +126,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Options, criteria, pick, what would change it.
 
 **Q16. School fee payments (Design).**
-- *Way in.* Fee collection is a workflow problem, not only a gateway. Stance: design around the parent and the accounts team.
+- *Way in.* Fee collection is a workflow problem as well as a gateway. Stance: design around the parent and the accounts team.
 - *Breaks down with.* User, moment, three ideas, pick, metric, risk.
 
 **Q17. Education payments pricing (Pricing).**
@@ -338,7 +334,7 @@ Q: What did AI do to Chegg?
 A: Q3 2026 revenue fell 40 percent to 46.5 million dollars.[^25]
 
 Q: What does PW's operating profit per Rs 100 of revenue look like?
-A: See the test-prep P&L in this module: Rs 22.19 of operating profit, of which treasury income lifts profit before tax. 
+A: See the test-prep P&L in this module: Rs 22.19 of operating profit, of which treasury income lifts profit before tax.
 
 Q: What is the margin lesson from the Coursera P&L?
 A: Enterprise earns 81 percent segment gross margin against 66 percent consumer, and operating profit was minus 7.7 percent. See the marketplace P&L.
@@ -355,7 +351,6 @@ A: A nonprofit with trust built over 15 years, offering Khanmigo to teachers, fu
 Q: How does Google compete in edtech?
 A: Gemini in Classroom opened to students of all ages in Aug 2026 and free AI Plus for eligible Indian students; see the short cards.
 :::
-
 
 ::: sources
 Built on:

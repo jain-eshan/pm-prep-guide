@@ -25,18 +25,18 @@ answer_status: none
 
 # Design an AI agent that summarises a patient's medical history
 
-In 30 minutes you practise designing an AI system for doctors with a bounded job, a check before anything reaches them and a clear line on what it must never do. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+A wrong summary here can hurt a patient, which makes it very different from most AI feature prompts. You'll practise designing an AI system for doctors with a bounded job, a check before anything reaches them, and a clear line on what it must never do. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "The chief medical officer of our hospital network asked me this morning: design a system for a healthcare agent that summarises a patient's medical history."
 
-**Setting.** Reported at Snap as a PM interview question.[^1] This version places it in a private hospital network in India. Give yourself 30 minutes, the length of a typical campus case. The [Healthcare and pharma brief](#i19-healthcare-pharma) and the [AI module](#b14-ai) give you the background.
+**Setting.** Reported at Snap as a PM interview question.[^1] This version places it in a private hospital network in India. Take 30 minutes, the length of a typical campus case. The [Healthcare and pharma brief](#i19-healthcare-pharma) and the [AI module](#b14-ai) give you the background.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -62,19 +62,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In the solution stage: "Legal says patient documents cannot leave our premises. No external model API (application programming interface). What changes?" A strong candidate keeps the pipeline, moves the model inside the network or the region, reruns the evals before switching and names the accuracy it may lose. A weak one says the vendor is compliant, so nothing changes.
+- In the solution stage: "Legal says patient documents cannot leave our premises. No external model API (application programming interface). What changes?" A strong candidate keeps the pipeline and moves the model inside the network or the region. They rerun the evals before switching, and say how much accuracy they may lose. A weak one says the vendor is compliant, so nothing changes.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you can design an AI system with a bounded job, a check before anything reaches the doctor and a clear line on what it must never do. And whether you weigh the different ways a medical summary can be wrong by what each costs a patient.
+A medical summary can be wrong in several ways, and the interviewer wants you to weigh each by what it costs a patient. They're also checking that the AI's job is bounded, that something checks the output before the doctor sees it, and that you've said what it must never do.
 
 ### 2. The shape of a good answer
 
@@ -90,12 +90,12 @@ Whether you can design an AI system with a bounded job, a check before anything 
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which moment | Emergency, ward handoff, referral, the patient, or a returning outpatient visit | A moment with high volume and a clear time loss, where a wrong summary can still be checked |
-| How open the AI is | An "ask the chart anything" chat, or a fixed summary format | A bounded output you can test against a labelled set, said with what you give up |
-| What the model returns | A paragraph of prose, or typed facts with a source for each | Output a program can check before the doctor sees it, with conflicts shown instead of resolved |
-| How you prove it is safe | A disclaimer, a demo on a few charts, or a sized eval and a live audit | A test set labelled by clinicians, a pass bar on critical items, and a stop rule once live |
+| Which moment | Emergency, ward handoff, referral, the patient, or a returning outpatient visit | It has high volume and a clear time loss, and a wrong summary can still be checked |
+| How open the AI is | An "ask the chart anything" chat, or a fixed summary format | You can test the output against a labelled set, and you've said what you give up |
+| What the model returns | A paragraph of prose, or typed facts with a source for each | A program can check it before the doctor sees it, and conflicts are shown, so nobody hides them by picking one |
+| How you prove it is safe | A disclaimer, a demo on a few charts, or a sized eval and a live audit | You have a test set labelled by clinicians, a pass bar on critical items, and a stop rule once live |
 
 ### 4. Numbers worth reaching for
 
@@ -106,22 +106,22 @@ Whether you can design an AI system with a bounded job, a check before anything 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to pick one doctor at one moment where time is lost and a wrong summary can still be caught, and they keep the AI's job narrow enough to test. They rank the ways a summary can be wrong by the harm each does to a patient, and put a check in front of the worst. They say what the doctor sees when the system is unsure, and keep a fallback that needs no AI. They refuse to let a disclaimer stand in for a safety plan.
+Strong answers tend to pick one doctor at one moment where time is lost and a wrong summary can still be caught, and they keep the AI's job narrow enough to test. They rank the ways a summary can be wrong by the harm each does to a patient, and put a check in front of the worst. They say what the doctor sees when the system is unsure, and keep a fallback that needs no AI. They know a disclaimer isn't a safety plan.
 
 ### 6. Traps
 
 - Guarding only against invented text: list every way a summary can be wrong and say which one costs a patient most.
-- Assuming clean digital records: a third of documents are scans or photos. Say what happens to a page the system cannot read.
+- Assuming clean digital records: a third of documents are scans or photos, so what happens to a page the system can't read?
 - "We use RAG (retrieval-augmented generation) and an LLM (large language model)": say what each step returns and what is checked, in order.
-- A North Star of adoption or satisfaction: it can rise while errors rise. Pair a speed metric with a clinician audit.
-- A threshold with no derivation: say where the number comes from, or use a stop rule tied to a specific miss.
+- A North Star of adoption or satisfaction: it can rise while errors rise, so pair a speed metric with a clinician audit.
+- A threshold from nowhere: say where the number comes from, or use a stop rule tied to a specific miss.
 
 ### 7. Check yourself after you try it
 
 - Did I ask what the network wants and who the user is before designing?
-- Did I say why this needs AI, rather than a plain timeline of records?
-- Did I name the worst error, and say why it beats the others?
-- Could I walk through what the model returns and what is checked before the doctor sees it?
+- Did I say why this needs AI, when a plain timeline of records might do?
+- Did I pick the worst error, and say why it's worse than the others?
+- Could I explain what the model returns and what is checked before the doctor sees it?
 - Did I say what the agent must never do?
 - Did I size the test set, and say what result in the pilot would stop it?
 - When the external API was ruled out, did I keep the design and change only the hosting?
@@ -129,12 +129,12 @@ Strong answers tend to pick one doctor at one moment where time is lost and a wr
 
 ## Score yourself
 
-This is an AI product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), plus one row from the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an AI product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), plus one row from the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | User-centricity | "Doctors are busy, so summaries help them" | One doctor, one moment, a problem sentence with no fix inside, and the volume that makes it worth solving |
-| Product taste | One model call that summarises everything | Options that fail for different reasons, a bounded pick, a fallback and a cut list |
+| Product taste | One model call that summarises everything | Options that fail for different reasons, a bounded pick, a fallback and a list of what's dropped |
 | Business acumen | Never mentions cost or the network's goal | Ties the design to review time and safety, with a rough cost per summary set against minutes saved |
 | Failure mode awareness | Adds a disclaimer and "a human reviews it" | Names the errors that would hurt a patient most before being asked, each with a check |
 | Communication | Restarts the design when the API is ruled out | Keeps the design steady when a constraint changes, and says what the change costs |

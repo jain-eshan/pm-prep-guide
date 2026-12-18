@@ -25,18 +25,18 @@ answer_status: none
 
 # Should Rapido move bike taxis from commission to a flat fee?
 
-In 30 minutes you practise turning a yes-or-no pricing question into rupees per Rapido captain per day, then picking the option that gives away least. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+You're asked for a yes or a no, and either one is a guess until you've done the sums. You'll practise turning a pricing question into rupees per Rapido captain per day, then picking the option that gives away least. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Rapido charges its autos and cabs a flat daily fee, but it still takes a commission on bike taxis. Should it move bike taxis to a flat fee too?"
 
-**Setting.** Rapido, the bike-taxi and ride-hailing app. An original case written for this guide. The fee split in the prompt is the case's premise, not a checked description of Rapido's terms. Give yourself 30 minutes, the length of a typical campus case. The [Mobility brief](#i02-mobility) covers how ride-hailing apps charge drivers.
+**Setting.** Rapido, the bike-taxi and ride-hailing app. This is an original case written for the guide. The fee split in the prompt is part of the case, so don't quote it as Rapido's actual terms. Take 30 minutes, the length of a typical campus case. For how ride-hailing apps charge drivers, read the [Mobility brief](#i02-mobility).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other. Give the CEO's goal only when asked.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up. Give the CEO's goal only when asked.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,26 +58,26 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In the pilot stage: "The chief financial officer (CFO) says bike revenue cannot fall in the first two quarters." A strong candidate keeps the idea and cuts the exposure, for example by offering it to part of the busy captains with a holdout, and re-sizes the cost on the same numbers.
+- In the pilot stage: "The chief financial officer (CFO) says bike revenue cannot fall in the first two quarters." A strong candidate keeps the idea and limits the exposure, for example by offering it to part of the busy captains with a holdout. They re-size the cost on the same numbers.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you turn a yes-or-no pricing question into a goal you can size, and compare every option in the same unit before you pick.
+The interviewer wants the yes-or-no question turned into a goal you can size. After that they're checking that you compare every option in the same unit before you pick.
 
 ### 2. The shape of a good answer
 
 | Stage | The question to ask yourself | Share of time |
 |---|---|---|
 | Clarify | Why is it commission today, and what does Rapido want from the move? | About a tenth |
-| Goal as an equation | What drives rides, what drives revenue, and which side is tight? | About a tenth |
+| Goal as an equation | What drives rides, what drives revenue, and which side is short? | About a tenth |
 | Who leaves and why | Which captains are leaving, and what does leaving save them per day? | About a sixth |
 | Options | Which options are there, each sized per captain per day against today? | About a fifth |
 | Pick | Which option gives away the least to keep the captains who matter? | About a tenth |
@@ -86,12 +86,12 @@ Whether you turn a yes-or-no pricing question into a goal you can size, and comp
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Verdict timing | Say yes or no up front, or size first | No verdict until the options sit side by side in rupees per captain per day |
-| Who the change is for | All captains, or the busy ones who are leaving | The group whose savings from leaving are largest |
-| The design | Keep commission, flat fee for all, or an opt-in pass | The option that gives away least per captain kept, with the break-even said out loud |
-| How to roll out | Everywhere, or contested cities with a holdout | A pilot with a control group, so a rival's move does not look like your result |
+| Verdict timing | Say yes or no up front, or size first | You gave no verdict until the options were side by side in rupees per captain per day |
+| Who the change is for | All captains, or the busy ones who are leaving | You picked the group whose savings from leaving are largest |
+| The design | Keep commission, flat fee for all, or an opt-in pass | It gives away least per captain kept, and you said the break-even out loud |
+| How to roll out | Everywhere, or contested cities with a holdout | Your pilot has a control group, so a rival's move doesn't look like your result |
 
 ### 4. Numbers worth reaching for
 
@@ -102,29 +102,29 @@ Whether you turn a yes-or-no pricing question into a goal you can size, and comp
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to split captains by how much they ride before sizing anything, and ask which of them are leaving and what leaving saves them. They size each option in the same unit and check who gains and who loses under it, not just the average captain. They say plainly when the numbers only break even and what has to be true for the move to pay. They test where the threat is real, with a holdout, before any national change.
+Strong answers tend to split captains by how much they ride before sizing anything, and ask which of them are leaving and what leaving saves them. They size each option in the same unit and check who gains and who loses under it, because the average captain hides both. They say plainly when the numbers only break even, and what has to be true for the move to pay. They test where rivals are really pulling captains away, with a holdout, before any national change.
 
 ### 6. Traps
 
 - A yes before sizing: put each option in rupees per captain per day first.
 - Treating captains as one group: split them by how much they ride before you size anything.
-- Building a top-down market size: the per-captain numbers carry this case. Skip the population build.
+- Building a top-down market size: the per-captain numbers carry this case, so skip the population build.
 - A pass priced too low: check how many rides a day a captain needs before the pass beats commission.
-- No answer for the no-ride day: say what happens when a captain pays and earns nothing.
+- No answer for the no-ride day: what happens when a captain pays and earns nothing?
 
 ### 7. Check yourself after you try it
 
 - Did I write the goal as rides and revenue before any option?
 - Did I find out which captains are leaving and what leaving saves them?
 - Were all my options sized in the same unit?
-- Did I name one criterion before the pick?
+- Did I state one criterion before the pick?
 - Did I say what I will not do, with a reason for each?
 - Did my pilot count captains kept against rupees given away, with a holdout to compare against?
 :::
 
 ## Score yourself
 
-This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|

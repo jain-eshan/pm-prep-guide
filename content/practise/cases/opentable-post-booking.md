@@ -25,18 +25,18 @@ answer_status: none
 
 # Improve the worst moment after a diner books on OpenTable
 
-In 30 minutes you practise turning a vague word, "worst", into a rule you can defend, then improving the moment it picks for OpenTable diners and hosts. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+"Worst" is a vague word, and the prompt leaves you to decide what it means. You'll practise turning it into a rule you can defend, then improving the moment it picks for OpenTable diners and hosts. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "How would you improve the worst post-booking experience for OpenTable?"
 
-**Setting.** OpenTable, the restaurant booking app. Reported on Aced by candidates at WeRize and DoorDash.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Food delivery and restaurants brief](#i05-food-delivery-restaurants) covers how restaurants think about tables and covers.
+**Setting.** OpenTable, the restaurant booking app. Reported on Aced by candidates at WeRize and DoorDash.[^1] Take 30 minutes, the length of a typical campus case. For how restaurants think about tables and covers, read the [Food delivery and restaurants brief](#i05-food-delivery-restaurants).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case and the numbers agree with each other. Only the recent news row is real. The prompt hides three asks: define post-booking, decide what is worst and how, improve it. Probe each once.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case and the numbers agree with each other. Only the recent news row is real. The prompt hides three asks: define post-booking, decide what is worst and how, improve it. Probe each once.
 
 | If they ask about | Tell them |
 |---|---|
@@ -72,12 +72,12 @@ The tension is on purpose: waiting is the top complaint, while late changes lose
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you define "worst" before you pick it, and tie that definition to how OpenTable earns money. The prompt has three asks; the interviewer checks you answer all three.
+The interviewer checks whether you define "worst" before you pick it, and whether that definition has anything to do with how OpenTable earns money. The prompt also has three asks, and they'll notice if you only answer two.
 
 ### 2. The shape of a good answer
 
@@ -85,20 +85,20 @@ Whether you define "worst" before you pick it, and tie that definition to how Op
 |---|---|---|
 | Clarify and scope | What does post-booking cover, and who pays OpenTable for what? | About a tenth |
 | Goal | Which one outcome matters here, and why that one? | About a twentieth |
-| Users | Who is in the picture, and which behaviour-based group do I design for? | About a sixth |
+| Users | Who is in the picture, and which group, split by behaviour, do I design for? | About a sixth |
 | Journey and worst moment | What are the moments after booking, and by what rule is one the worst? | About a sixth |
-| Solutions and first version | Which ideas fail for different reasons, which one ships first, and what is cut? | About a quarter |
+| Solutions and first version | Which ideas fail for different reasons, which one ships first, and what is dropped? | About a quarter |
 | Metrics and test | What number moves only if this moment gets better, and how do I test it fairly? | About a sixth |
 | Close | Would the interviewer know which moment I picked, by what rule, and what it asks of the host? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Diner or restaurant | Design for the diner, for the host, or both | One side picked with a reason, and a check that the other side is not hurt |
-| What "worst" means | The most common complaint, or how bad it is times how often, tied to seats | A rule said before the pick, so the pick follows from it |
-| Which moment | Waiting at the stand, late changes and cancels, or fee surprises | The moment your rule ranks first, with a reason the others rank lower |
-| How to test | Randomise diners, or randomise restaurants | Randomising by restaurant when the change touches what the host sees |
+| Diner or restaurant | Design for the diner, for the host, or both | You picked one side with a reason, and checked that the other side isn't hurt |
+| What "worst" means | The most common complaint, or how bad it is times how often, tied to seats | You said the rule before the pick, so the pick follows from it |
+| Which moment | Waiting at the stand, late changes and cancels, or fee surprises | Your rule ranks it first, and you can say why the others rank lower |
+| How to test | Randomise diners, or randomise restaurants | You randomised by restaurant if the change touches what the host sees |
 
 ### 4. Numbers worth reaching for
 
@@ -109,7 +109,7 @@ Whether you define "worst" before you pick it, and tie that definition to how Op
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to set a rule for "worst" that counts filled seats and rebooking, then let the rule choose the moment, and they defend the choice against the loudest complaint if the two differ. They name one kind of diner whose behaviour drives that moment and design around what that diner actually does. They keep the host's Friday night free of new steps. They avoid fixing a fee by adding another fee, and they say what they would watch so that problems do not just move later in the evening.
+Strong answers tend to set a rule for "worst" that counts filled seats and rebooking, then let the rule choose the moment, and they defend the choice if the loudest complaint is a different one. They describe one kind of diner whose behaviour drives that moment, and design around what that diner actually does. They keep the host's Friday night free of new steps. They don't fix a fee by adding another fee, and they say what they would watch so that problems don't just move later in the evening.
 
 ### 6. Traps
 
@@ -117,7 +117,7 @@ Strong answers tend to set a rule for "worst" that counts filled seats and reboo
 - A problem sentence with the fix inside it: describe what goes wrong for the person, with no feature named.
 - Adding work for the host: check every idea against a host who has no spare seconds.
 - A metric that rises while diners suffer: blocking cancels lifts seated share and kills trust, so pair it with a guardrail.
-- Randomising diners for a host-side change: the host sees both groups, so randomise by restaurant.
+- Randomising diners for a host-side change: the host sees both groups, so randomise by restaurant instead.
 
 ### 7. Check yourself after you try it
 
@@ -131,15 +131,15 @@ Strong answers tend to set a rule for "worst" that counts filled seats and reboo
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "OpenTable wants happy diners" | Ties the goal to how OpenTable gets paid, and says why that outcome comes first |
 | User-centricity | Segments by age or city | Segments by behaviour and picks one group on a reason tied to the goal |
-| Product taste | Three screens of one app idea | Ideas that fail for different reasons, a clear first version and what is cut |
+| Product taste | Three screens of one app idea | Ideas that fail for different reasons, a clear first version and what is dropped |
 | Metrics | "We will track engagement" | A metric with a formula and baseline, a derived target and a guardrail with a reason |
-| Communication | Defends the pick only after the second push | States the rule for "worst" before the pick and holds the pick under pressure |
+| Communication | Defends the pick only after the second push | States the rule for "worst" before the pick and keeps the pick under pressure |
 
 ::: sources
 Built on:

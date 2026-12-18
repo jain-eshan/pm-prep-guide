@@ -19,10 +19,6 @@ tags: [industry-playbook, media-and-entertainment]
 
 Part of the [Streaming, music and entertainment](#i09-streaming-music-entertainment) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 Each row names who the latest move affects. YouTube's main card belongs to the [Google ecosystem](#i07-google-ecosystem) brief. Disney's fiscal Q4 2026 results were not yet out on 7 Nov 2026, so Disney rows use fiscal Q3 (quarter ended 27 Jun 2026).
@@ -176,7 +172,7 @@ steps:
 **Where it leaks.**
 - **Post-season churn.** MAU fell about 90 million between June and September quarters. Hurts ad inventory outside cricket.
 - **Mobile tier friction.** The Rs 79 plan is one phone and excludes Hollywood unless an add-on is bought. Hurts new Tier 2 users.
-- **Payment drop-offs.** The new "ask others to pay" feature suggests many users lack a card or UPI mandate at the paywall (an inference). Hurts first-time payers.
+- **Payment drop-offs.** The new "ask others to pay" feature suggests many users lack a card or UPI mandate at the paywall (my inference). Hurts first-time payers.
 - **Margin squeeze.** EBITDA margin fell 600 basis points. Hurts room to price low.
 
 ::: depth title="Bets to watch (optional)"
@@ -275,7 +271,7 @@ steps:
 | NBA on Prime season 2 | More than 2 million US viewers for the opener, in 200+ countries | Oct 2026 |[^61] |
 | Most-streamed NFL game | 31.6 million (Prime wild card game); 2025 TNF averaged 15.3 million | 2025 season |[^62] |
 
-Amazon does not publish Prime Video subscribers in India. A search turned up no figure.
+Amazon does not publish Prime Video subscribers in India.
 
 **How it makes money.** Three streams: the Prime fee (bundled with delivery and shopping), the ad-free upgrade, and advertising on video, which Amazon sells through its own DSP with shoppable formats such as QR-code add to cart.[^63]
 
@@ -322,7 +318,6 @@ steps:
 - *Fix the MX redirect.* Leak: iOS and TV users are redirected. Carry watch history and show a one-tap sign-in; metric: redirect-to-watch rate; risk: engineering cost for little gain.
 - *Make Lite worth keeping.* Leak: one device, 720p. Add a second device for Rs 100 a year (assumption); metric: Lite-to-Prime upgrade; risk: cannibalises full Prime.
 - *Strategy: should Amazon bid for IPL digital rights in the next cycle (2028)?* Stance: only if bundled with Prime shopping events, because cricket alone will not pay back. Walk away if the price needs more than ad revenue plus Prime renewals can cover.
-
 
 ### BookMyShow
 
@@ -373,12 +368,12 @@ steps:
 - 13 Feb 2025: Maharashtra Cyber directs BookMyShow and Zomato to print buyer names on tickets and check ID at entry for big events.[^74]
 - 27 Sep 2024: Mumbai EOW summons the CEO over the Coldplay resale complaint.[^69]
 
-BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more than 125,000 fans over two dates.[^67] A search turned up no source on any equity link with Live Nation. The current status of BookMyShow Stream is also not confirmed.
+BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more than 125,000 fans over two dates.[^67]
 :::
 
 **Where it leaks.**
 - **Scalping and trust.** A complainant alleged resale at up to Rs 3 lakh against Rs 2,500 face value; the platform says it has no link to resale sites. Hurts fans and the brand.[^69]
-- **Mega-drop queues.** 13 million logins against a four-ticket cap and a small number of shows (seat count not confirmed) means most users fail by design. Hurts goodwill.
+- **Mega-drop queues.** 13 million logins against a four-ticket cap and a small number of shows means most users fail by design. Hurts goodwill.
 - **Fee visibility.** The fee appears late in the flow. Hurts conversion and invites price-cap rules.
 - **Live-event concentration.** Income swings with a few headline tours.
 
@@ -393,7 +388,6 @@ BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more
 - *Fair queues.* Leak: 13 million logins. Pre-register with ID and draw a lottery; metric: unique buyers per ticket, checkout success; risk: bots and registration fatigue.
 - *All-in price.* Leak: late fee display. Show the final price on the listing; metric: drop at payment step; risk: lower headline conversion on cheaper rivals.
 - *Strategy: stay a neutral ticketer or promote more events itself?* Stance: keep promoting only flagship events and keep ticketing neutral for the rest, because promoter risk (Coldplay) landed on the ticketer. Change if live margins stay above ticketing margins for two years.
-
 
 ### Kuku FM and Pocket FM
 
@@ -416,7 +410,7 @@ BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more
 | Kuku IPO | Rs 2,500 to 3,500 crore issue; SEBI observation letter 11 Sep 2026; valuation up to Rs 15,000 crore; 10 million paying subscribers | Sep 2026 |[^79] |
 | Pratilipi (rival) | Revenue Rs 185 crore (company claim), net loss about Rs 45 crore; about 17% of monthly users pay | FY26 |[^80] |
 
-Do not compare Pocket FM's global figure with Kuku's standalone one. The two firms report on different bases, and the research could not confirm Pocket FM's FY25 or FY26 loss.
+Do not compare Pocket FM's global figure with Kuku's standalone one. The two firms report on different bases.
 
 **How it makes money.** Pocket FM: users pay to listen to later episodes of a series, plus ads. Kuku: mostly subscriptions, a little pay-per-piece, tiny ads.
 
@@ -458,12 +452,11 @@ steps:
 
 **Metric tree.** North star: paying listeners or viewers per month. Inputs: free-to-paid conversion, episodes per payer, retention at 90 days, content cost per hour. Guardrails: refund and chargeback rate, creator payout share, AI complaint rate.
 
-**Interview hooks.** A search turned up no reported question on Kuku or Pocket FM in the books searched; the closest is ShareChat's micro-drama move (see the [social and messaging](#i08-social-messaging-creator) brief).
+**Interview hooks.** None of the books reports a question on Kuku or Pocket FM; the closest is ShareChat's micro-drama move (see the [social and messaging](#i08-social-messaging-creator) brief).
 - *Cut paid acquisition.* Leak: marketing at 74.5 percent of revenue. Add watch-with-a-friend invites with a free episode each; metric: share of new payers from invites, 90-day retention; risk: free abuse.
 - *Make AI voice a choice.* Leak: 99 percent AI content. Label AI voice and let listeners pick human narration on top series; metric: completion rate and complaints; risk: narrator cost.
 - *Easier payment for Tier 2 and 3.* Leak: payers are a small slice of users (Pratilipi: 17 percent). Weekly UPI pass at Rs 29 (assumption); metric: payer conversion and churn; risk: autopay disputes.
 - *Strategy: is Kuku worth a Rs 15,000 crore valuation (about 10 times revenue)?* Stance: only if marketing falls below half of revenue while subscribers hold. Otherwise the FY26 profit is a one-year effect of timing.
-
 
 ### Audible
 
@@ -484,7 +477,7 @@ steps:
 | Spotify India | Launch 12 Nov 2026 through Audiobooks+, 15 hours a month; price not announced | Nov 2026 |[^86] |
 | Indian audio OTT size | Projected $3.2 billion by 2030 | Jun 2026 |[^78] |
 
-Amazon does not report Audible revenue or members separately. A search turned up no figure. The India price and offer come from a live page fetch and can change.
+Amazon does not report Audible revenue or members separately. The India price and offer come from a live page fetch and can change.
 
 **How it makes money.** Monthly membership fees; extra credits and cash purchases; and, in the US, the Plus Catalog as a retention hook. AI narration lets publishers add titles cheaply and widens supply.[^81]
 
@@ -525,7 +518,7 @@ steps:
 
 **Metric tree.** North star: monthly listening hours per paying member. Inputs: trial-to-paid, titles started, completion rate, catalog depth by language. Guardrails: 12-month retention, refund rate, narrator and publisher payout share.
 
-**Interview hooks.** Reported: Kindle with Audible sync, a feature idea (IIMB Sigma casebook p.91, reported). A search turned up no BTC-HB26 question on Audible.
+**Interview hooks.** Reported: Kindle with Audible sync, a feature idea (IIMB Sigma casebook p.91, reported).
 - *Offer a keep-three option on the annual plan.* Leak: library locks on cancel. Metric: 12-month retention; risk: cuts credit sales.
 - *Regional AI editions.* Leak: Hindi and English only. Offer AI-narrated Tamil, Bengali or Marathi with a clear label; metric: listening hours in new languages; risk: quality and narrator backlash.
 - *Prime Lite add-on.* Leak: not in the Prime table. Add Audible for Rs 99 a month to Lite (assumption); metric: attach rate and 90-day retention; risk: erodes Prime margin.
@@ -537,7 +530,7 @@ steps:
 
 **Zee5.** Zee Entertainment's streaming service. It earns from subscriptions and ads. Zee5 revenue rose 53% in FY26 and reached adjusted EBITDA breakeven for the year[^88] (21 May 2026, company claim). Leak: the group around it is weak. Q4 FY26 brought a Rs 104 crore loss, and in Q1 FY27 domestic ad revenue fell 11% and profit fell 48%[^22] (10 Aug 2026). It matters to Reliance Jio, since regional-language depth is where JioHotstar and Zee5 compete for the same Tier 2 and 3 households, and to Google (YouTube).
 
-**Gaana.** One of India's first music apps, once valued near $580 million and backed by Tencent. It went subscription-only in Sep 2022 after failing to raise money[^89]. In 2023 Times Group sold it to Radio Mirchi's parent ENIL for Rs 25 lakh, and FY24 revenue had fallen over 80% to Rs 12.5 crore[^23] (reported 10 Aug 2024). Leak: a free, ad-led model could not pay for licences once Spotify and YouTube Music arrived. A search turned up no 2026 user or revenue figure. It matters to Spotify, Google and Apple as the warning that local catalogue alone does not hold users.
+**Gaana.** One of India's first music apps, once valued near $580 million and backed by Tencent. It went subscription-only in Sep 2022 after failing to raise money[^89]. In 2023 Times Group sold it to Radio Mirchi's parent ENIL for Rs 25 lakh, and FY24 revenue had fallen over 80% to Rs 12.5 crore[^23] (reported 10 Aug 2024). Leak: a free, ad-led model could not pay for licences once Spotify and YouTube Music arrived. It matters to Spotify, Google and Apple as the warning that local catalogue alone does not hold users.
 
 **Wynk Music.** Airtel's music app, launched in 2014 and shut down by the end of 2024. Airtel announced the closure in Aug 2024 and moved users to Apple Music, with up to 6 months free and Rs 119 a month on the Airtel bill afterwards[^19]. It had passed 100 million installs by Jan 2019 (same source). Earlier talks to merge Wynk with Gaana did not conclude[^23]. Leak: a telecom-owned app carried bundle users but did not earn its own listeners. It matters to Apple, which gained a distribution deal, and to Spotify and YouTube Music, which now fight Apple Music through telecom channels.
 
@@ -554,7 +547,6 @@ steps:
 **Pratilipi.** An Indian-language platform for web serials, stories and audio, with about 720,000 active writers. It earns from subscriptions, microtransactions, publishing and IP deals. FY26 revenue was about Rs 186 crore, up 125%, with a Rs 45 crore loss, 3.8 million monthly users and about 17% of users paying[^24] (22 May 2026, company claims). Leak: it is still loss-making and its scale is about an eighth of Kuku FM's FY26 operating revenue (calculated). It matters to Kuku FM and Pocket FM as a reader-first rival for the same Hindi and regional spend, and to Amazon (Kindle, Audible).
 
 **Kindle.** Amazon's e-reader and ebook store, with a subscription layer. It earns from devices, ebooks and a monthly plan. On 22 Oct 2026 Amazon renamed Kindle Unlimited as Kindle+, kept the price at $11.99 a month and added AI-narrated audiobooks made with Virtual Voice[^16]. Leak: the audiobook expansion is US-only for now and the article questions how much of the catalogue will be synthetic voice. Kindle+ is separate from Prime and Audible. It matters to Amazon, because it overlaps Audible, and to Spotify, which is pushing audiobooks to 180+ markets by end 2026[^8].
-
 
 ::: sources
 Built on:

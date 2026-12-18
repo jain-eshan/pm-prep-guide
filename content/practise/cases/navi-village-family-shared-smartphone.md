@@ -25,18 +25,18 @@ answer_status: none
 
 # Design Navi for a village family of five who share one smartphone
 
-In 30 minutes you practise finding the tension inside "share one smartphone", building for the family member who feels it, and being exact about whose money moves. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+One phone, one family, several people's money. The prompt sounds friendly until you ask whose money is moving. You'll practise finding that tension, building for the family member who feels it, and being exact about whose PIN goes in. It takes 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Design Navi for a family of five in a village who share one smartphone."
 
-**Setting.** Company: Navi. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Payments and UPI brief](#i01-payments-upi) explains how a UPI payment works.
+**Setting.** Company: Navi. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. The [Payments and UPI brief](#i01-payments-upi) explains how a UPI payment works.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. The family and every number are invented for this case.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. The family and every number are invented for this case.
 
 | If they ask about | Tell them |
 |---|---|
@@ -56,19 +56,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Fifteen minutes in: "For this case, assume legal says one phone can usually hold only one UPI identity per SIM." A strong candidate adapts instead of dropping the idea: they look for a way to link more than one person's account under the rules, name what needs a second SIM or a later version, and say what they would confirm with legal and the partner bank.
+- Fifteen minutes in: "For this case, assume legal says one phone can usually hold only one UPI identity per SIM." A strong candidate adapts the idea and doesn't drop it. They look for a way to link more than one person's account under the rules, and say what needs a second SIM or a later version. They also say what they'd confirm with legal and the partner bank.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you find the tension in "share one smartphone" and build for someone who feels it, and whether your design is exact about whose money moves and whose PIN is entered.
+There's a tension in "share one smartphone", and the interviewer wants to see whether you find it and build for someone who feels it. They'll also check whether your design is exact about whose money moves and whose PIN is entered.
 
 ### 2. The shape of a good answer
 
@@ -80,16 +80,16 @@ Whether you find the tension in "share one smartphone" and build for someone who
 | User and moment | Which family member who does not hold the phone feels the problem most, and when? | About a sixth |
 | Solutions and version one | Which ideas differ in kind, and which can Navi build without anyone else's help? | About a quarter |
 | What can go wrong | Privacy and control inside the family, fraud on a shared phone, consent | About a sixth |
-| Metrics, launch and close | What counts the sharing problem solved, where do I start, and what stops it? | About a sixth |
+| Metrics, launch and close | What tells me the sharing problem is solved, where do I start, and what stops it? | About a sixth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Who to build for | The phone owner, the earner in the city, or someone without the phone | A person picked on who feels the tension in "share one smartphone", with the reason said aloud |
-| Which problem | Using your own money on the shared phone, or paying when the phone is elsewhere | Saying which problem the app can solve on its own and which needs something outside it |
-| How identity works | A face or fingerprint login, or each person's own account and PIN | Being exact that opening an app is not the same as authorising a payment from an account |
-| How to launch | App store ads, or channels the family already uses | Channels picked from where the family already pays and whom they already trust |
+| Who to build for | The phone owner, the earner in the city, or someone without the phone | This person feels the tension in "share one smartphone", and you said why you picked them |
+| Which problem | Using your own money on the shared phone, or paying when the phone is elsewhere | You said which problem the app can solve on its own and which needs something outside it |
+| How identity works | A face or fingerprint login, or each person's own account and PIN | You were exact that opening an app isn't the same as authorising a payment from an account |
+| How to launch | App store ads, or channels the family already uses | You picked channels from where the family already pays and whom they already trust |
 
 ### 4. Numbers worth reaching for
 
@@ -100,14 +100,14 @@ Whether you find the tension in "share one smartphone" and build for someone who
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask whose money is whose before they pick anyone, and they choose by who feels the tension in the prompt rather than by who holds the phone. They say plainly what the app can fix on its own and what it cannot. They tend to be exact about whose account pays and whose PIN is entered, treat control inside the family as a risk to design against, and size targets to a pilot.
+Strong answers tend to ask whose money is whose before they pick anyone, and they choose the person who feels the tension in the prompt, who may not be the one holding the phone. They say plainly what the app can fix on its own and what it can't. They're exact about whose account pays and whose PIN is entered, and they treat control inside the family as a risk to design against. Their targets are sized to a pilot.
 
 ### 6. Traps
 
-- Building for the phone owner: he already pays. Ask who is stuck without the device.
+- Building for the phone owner: he already pays, so ask who is stuck without the device.
 - A login that sounds like payment: a fingerprint opens the app; a UPI payment still needs the account holder's own PIN.
-- Ideas that fail the same way: three controls inside one app share one weakness. Vary them.
-- Skipping harm: one family member controlling another's money is the main risk. Design against it by default.
+- Ideas that fail the same way: three controls inside one app share one weakness, so vary them.
+- Skipping harm: one family member controlling another's money is the main risk, so design against it by default.
 - A company-sized target from a first pilot: size the target to the pilot, with a stop number.
 
 ### 7. Check yourself after you try it
@@ -115,19 +115,19 @@ Strong answers tend to ask whose money is whose before they pick anyone, and the
 - Did I ask whose money is whose before picking a user?
 - Did I pick one person with a reason tied to the sharing problem?
 - Did I say which problems my design fixes and which it leaves for later?
-- Did my walkthrough say whose account pays and whose PIN is entered?
+- When I described a payment, did I say whose account pays and whose PIN is entered?
 - Did I cover privacy, control inside the family and consent without being asked?
 - Would my metric notice if one family member started controlling another's money?
 :::
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Rural India is the next big market" | Ties the design to Navi's path from UPI to savings and insurance, with no credit push |
-| User-centricity | Picks the father because he holds the phone | Picks one family member on a stated reason, and names the exact moment that person cannot pay |
+| User-centricity | Picks the father because he holds the phone | Picks one family member for a stated reason, and describes the exact moment that person cannot pay |
 | Product taste | Three settings inside one app | Ideas that differ in kind, a version one a single squad ships in six months, and an honest note on what it cannot fix |
 | Communication | Answers a different question from the one pushed | Hears the exact word being challenged, answers it, and closes on the question asked |
 

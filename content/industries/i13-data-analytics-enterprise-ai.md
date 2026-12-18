@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-12
-summary: "How data and AI companies charge by usage, why trust in answers and bill shock decide deals, who the players are, and the questions you will get."
+summary: "How data and AI companies charge by usage, why trust in answers and bill shock decide deals, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i13-data-analytics-enterprise-ai
@@ -16,23 +16,20 @@ tags: [industry-playbook, data-and-enterprise-ai]
 
 # Data, analytics and enterprise AI
 
-Read this before any interview at a data platform, analytics or enterprise AI company, or any case about dashboards, mismatched numbers or an AI feature sold to businesses. In 15 minutes you will know how the money moves, who pays, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Imagine two dashboards at the same company showing different sales for the same day. People stop trusting the data after something like that, and it gets harder when an AI tool gives the wrong number and sounds sure of it. If you're talking to a data platform, analytics or enterprise AI company, expect questions about that, and about how to price and roll out AI for businesses. You'll need about 15 minutes for this brief. It covers how the money moves, who pays, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
 - **The job:** turn a company's scattered records into decisions, and now into actions taken by agents (software that takes steps on its own). Data platforms store and query the data, analytics tools explain it, search and agent products find things and act on them, and model makers rent out the AI underneath. The buyer is usually a chief information, data or finance officer, or a head of product. The user is an engineer, an analyst, a business user or an agent.
-- **The money:** most of it is metered, billed by how much you use. Snowflake, a data warehouse company, had $1.49B of product revenue in the quarter to 31 July 2026, up 37%.[^1] Its next quarter, due in late November 2026, is not covered here. Databricks, its closest rival, says it passed a $7B run-rate (recent revenue stretched to a full year) by August 2026.[^2]
-- **The fight now:** who earns from AI work while its running cost cuts margins and surprises buyers. Enterprise AI spend reached 4.7 times the 2025 level on average, against a plan of 1.9 times, in a survey by the investment firm Menlo Ventures.[^3]
-- **Say in an interview:** the hard-to-leave part is where data and metric definitions live. Dashboards and model connections are easier to swap. Metered pricing needs spend caps and cost previews before you give an agent freedom. One wrong number in front of a leader loses trust.
-- **Anchors:** Snowflake, Databricks, ThoughtSpot, Amplitude, Palantir, Glean and the model platforms. Cloud providers are in the [developer tools](#i12-dev-tools-cloud-security) brief, chat apps for the public in [consumer AI](#i10-consumer-ai), office suites in [B2B SaaS](#i11-b2b-saas-collaboration-crm) and customer data tools in [ad tech](#i15-adtech-martech).
+- **The money:** most of it is metered, billed by how much you use. Snowflake, a data warehouse company, had $1.49B of product revenue in the quarter to 31 July 2026, up 37%.[^1] That leaves out its next quarter, due in late November 2026. Databricks, its closest rival, says it passed a $7B run-rate (recent revenue stretched to a full year) by August 2026.[^2]
+- **What's changing:** everyone wants to earn from AI work, but running it cuts margins and the bills surprise buyers. Enterprise AI spend reached 4.7 times the 2025 level on average, against a plan of 1.9 times, in a survey by the investment firm Menlo Ventures.[^3]
+- **Companies to know:** Snowflake, Databricks, ThoughtSpot, Amplitude, Palantir, Glean and the model platforms. Cloud providers are in the [developer tools](#i12-dev-tools-cloud-security) brief, chat apps for the public in [consumer AI](#i10-consumer-ai), office suites in [B2B SaaS](#i11-b2b-saas-collaboration-crm) and customer data tools in [ad tech](#i15-adtech-martech).
+
+What I'd want an interviewer to hear is that customers find it hard to leave the place where their data and metric definitions live, while dashboards and model connections are easier to swap. I'd also say that with metered pricing you need spend caps and cost previews before you give an agent freedom, and that one wrong number in front of a leader loses trust.
 
 ## How the money flows
 
-A usage-billed account starts small and grows with the work put on it. The bill grows the same way.
+An account billed by usage starts small and grows as the customer puts more work on it, and the bill grows the same way.
 
 ```diagram
 type: flow
@@ -56,11 +53,11 @@ steps:
 | Large platform contracts | Governments and big firms | Palantir: $2.31B revenue, July to September 2026[^6] |
 | Services | Enterprises | Fractal, an Indian AI services firm: ₹956.5 crore revenue, July to September 2026[^7] |
 
-The one sentence to remember: **the meter that grows the vendor's revenue is the same one that shocks the customer's finance team.**
+**The meter that grows the vendor's revenue is the same one that shocks the customer's finance team.** Keep that in mind for any pricing question here.
 
 A warehouse bill is mainly credits used times the price per credit, plus storage.[^8] Gross margin (what is left after the direct cost of serving) looks healthy, but selling and building are expensive. Out of each $100 of product revenue, Snowflake keeps about $69.50 as gross profit and still loses money under standard US accounting (calculated).[^8] AI adds cost: Snowflake guided its product gross margin, on its own adjusted measure, down to about 74% for the year.[^9]
 
-India is mainly a buyer and talent market here. It has 2,117 global capability centres (GCCs, the offices foreign firms run in India for their own work), and more than 1,200 have embedded AI and machine learning.[^10] A GCC often buys these platforms for its parent company, so an Indian user may sit under a contract signed abroad.
+India is mainly a buyer and a source of talent here. It has 2,117 global capability centres (GCCs, the offices foreign firms run in India for their own work), and more than 1,200 have embedded AI and machine learning.[^10] A GCC often buys these platforms for its parent company, so an Indian user may be working under a contract signed abroad.
 
 ## The players
 
@@ -76,16 +73,16 @@ India is mainly a buyer and talent market here. It has 2,117 global capability c
 
 Full breakdowns: [Snowflake](#i13-data-analytics-enterprise-ai-companies~snowflake), [Databricks](#i13-data-analytics-enterprise-ai-companies~databricks), [ThoughtSpot](#i13-data-analytics-enterprise-ai-companies~thoughtspot), [Mixpanel and Amplitude](#i13-data-analytics-enterprise-ai-companies~mixpanel-and-amplitude), [Palantir](#i13-data-analytics-enterprise-ai-companies~palantir), [Glean](#i13-data-analytics-enterprise-ai-companies~glean) and [Enterprise LLM platforms](#i13-data-analytics-enterprise-ai-companies~enterprise-llm-platforms-openai-anthropic-bedroc). [Short cards](#i13-data-analytics-enterprise-ai-companies~short-cards) for 6 more.
 
-Menlo is an investor in Anthropic, so say "Menlo's estimate" when you quote that share. [Short cards](#i13-data-analytics-enterprise-ai-companies~short-cards) cover Scale AI, Fractal, Tableau and Power BI, dbt, Hugging Face and Sarvam, an Indian model maker.
+Menlo is an investor in Anthropic, so say "Menlo's estimate" when you quote that share. The [short cards](#i13-data-analytics-enterprise-ai-companies~short-cards) cover Scale AI, Fractal, Tableau and Power BI, dbt, Hugging Face and Sarvam, an Indian model maker.
 
 ## What PMs here worry about
 
 - **Wrong answers said with confidence.** A chat tool that writes database queries can use the wrong definition of a metric. In an invented practice case, it says on-time delivery was 91% while the company's own system says 86%, and the planner stops asking.
-- **Bill shock.** The average business spent 4.7 times its 2025 level on AI against a 1.9 times plan, while the middle (median) business spent 2.2 times against 1.8 times.[^3] A few heavy agent users seem to drive the overrun.
-- **Pilots that stall.** A preliminary report from NANDA, a research project at MIT, said 95% of organisations saw no measurable return; it was a self-reported sample.[^15] Menlo found 47% of AI deals reach production against 25% for ordinary software.[^16] These measure different things, so name the definition when you quote either.
+- **Bill shock.** The average business spent 4.7 times its 2025 level on AI against a 1.9 times plan, while the middle (median) business spent 2.2 times against 1.8 times.[^3] That gap suggests a few heavy agent users drive the overrun.
+- **Pilots that stall.** A preliminary report from NANDA, a research project at MIT, said 95% of organisations saw no measurable return, though from a self-reported sample.[^15] Menlo found 47% of AI deals reach production against 25% for ordinary software.[^16] The two measure different things, so say which one you mean when you quote it.
 - **Breaches through logins.** In 2024, attackers used stolen passwords on Snowflake customer accounts without a second login check, and about 165 organisations were notified as potentially exposed. Snowflake's own systems were not breached.[^17]
 - **AI cost against price.** Amplitude's adjusted gross margin fell from 75.9% in the September 2025 quarter to 69.6% in the September 2026 quarter.[^12]
-- **India's privacy law.** Under the Digital Personal Data Protection (DPDP) Rules, provisions for consent managers (registered services that handle a person's consent) apply from 13 November 2026 and the main duties from 13 May 2027.[^18] Consent, breach reporting and data handling become product features.
+- **India's privacy law.** Under the Digital Personal Data Protection (DPDP) Rules, provisions for consent managers (registered services that handle a person's consent) apply from 13 November 2026 and the main duties from 13 May 2027.[^18] That means building consent, breach reporting and data handling into the product.
 
 ## Metrics that matter
 
@@ -107,29 +104,31 @@ tree: |
       Share of requests sent to cheaper models
 ```
 
-Using the tree: if weekly users rise but correct tasks per user stay flat, check whether new users have a data source connected and whether test-set accuracy dropped before you build anything new.
+If weekly users rise but correct tasks per user stay flat, I'd check whether new users have a data source connected and whether test-set accuracy dropped before building anything new.
 
-Guardrails: data shown to someone without permission, wrong-answer reports, surprise-bill tickets and gross margin after model costs. For the business as a whole, the health check is net revenue retention: what last year's customers pay this year as a share of what they paid then. Snowflake reports 126% (July 2026)[^1] and Palantir 165% (September 2026 quarter).[^6] Above 100% means existing customers are spending more.
+Guardrails: data shown to someone without permission, wrong-answer reports, surprise-bill tickets and gross margin after model costs.
+
+For the business as a whole, look at net revenue retention: what last year's customers pay this year as a share of what they paid then. Snowflake reports 126% (July 2026)[^1] and Palantir 165% (September 2026 quarter).[^6] Above 100% means existing customers are spending more.
 
 ## Questions you will get
 
-The [questions page](#i13-data-analytics-enterprise-ai-questions) has them all, with sources and a way into each. Practice marks a prompt from a handbook's list or this guide, not a reported interview.
+Six of these were reported by candidates, for the roles shown. Three are handbook practice prompts, and I've added the one about two dashboards. The [questions page](#i13-data-analytics-enterprise-ai-questions) has them all, with sources and a way into each.
 
-1. **"Design a dashboard for the Swiggy CEO."** Reported: Media.net, Product Manager, round 1.[^19] Way in: name the decisions the CEO makes, then pick a north star, inputs and guardrails.
-2. **"Fewer first-time users are coming back to Swiggy; find the cause."** Reported: Navi, Associate Manager Analytics, round 2.[^20] Way in: rule out a tracking or definition change, then compare groups of users by when they joined.
-3. **"Design a dashboard for Walmart store managers to monitor the store, with AI features."** Reported: Microsoft, Product Manager, round 4.[^21] Way in: start with one manager, one moment in the day and the action AI should propose.
-4. **"What is your favourite data product, what is a data product, and is Flipkart one?"** Reported: Mastercard, Product Manager, round 3.[^22] Way in: set a short test first, covering who owns it, who uses it and what quality it promises.
-5. **"Design a product to engage children, and say who the buyer is and who the user is."** Reported: ThoughtSpot, Product Manager, round 1.[^23] Way in: map the buyer, the user and the payer before any feature.
-6. **"A US trading analytics company wants to enter India. Decide what to sell, design it and plan the go-to-market."** Reported: Razorpay section (company inferred from page order), Product Manager, round 3.[^24] Way in: choose a local customer and job before you reuse the US product.
-7. **"Most pilot customers of an enterprise AI product have not moved to full deployment. Diagnose it and plan the fix."** A handbook practice prompt.[^25] Way in: sort the blockers into owner, data, accuracy, cost and security.
-8. **"Your AI agent now does the work a seat used to do, so per-seat pricing punishes your own success. How do you reprice?"** A handbook practice prompt.[^26] Way in: find what drives your cost and what the customer values, since head count no longer tracks either.
-9. **"An AI copilot shows a rising suggestion-acceptance rate. How do you tell value from compliance with a mandate?"** A handbook practice prompt.[^27] Way in: ask whether the accepted output survives and whether outcomes differ from people without the tool.
-10. **"Two dashboards at a company like Flipkart show different sales value for the same day."** This guide's practice prompt. Way in: compare definitions, data freshness and sources before you suspect the business.
+1. **"Design a dashboard for the Swiggy CEO."** Reported at Media.net, Product Manager, round 1.[^19] Start with the decisions the CEO makes. The north star, inputs and guardrails should follow from those.
+2. **"Fewer first-time users are coming back to Swiggy; find the cause."** Reported at Navi, Associate Manager Analytics, round 2.[^20] Rule out a tracking or definition change, then compare groups of users by when they joined.
+3. **"Design a dashboard for Walmart store managers to monitor the store, with AI features."** Reported at Microsoft, Product Manager, round 4.[^21] I'd take one manager and one moment in the day, and decide what action AI should propose then.
+4. **"What is your favourite data product, what is a data product, and is Flipkart one?"** Reported at Mastercard, Product Manager, round 3.[^22] Set a short test before you answer: who owns it, who uses it and what quality it promises.
+5. **"Design a product to engage children, and say who the buyer is and who the user is."** Reported at ThoughtSpot, Product Manager, round 1.[^23] They've given you the hint, so map the buyer, the user and the payer before any feature.
+6. **"A US trading analytics company wants to enter India. Decide what to sell, design it and plan the go-to-market."** Reported for a Product Manager role, round 3, probably at Razorpay going by where it appears in the handbook.[^24] Choose a local customer and job before you reuse the US product.
+7. **"Most pilot customers of an enterprise AI product have not moved to full deployment. Diagnose it and plan the fix."** A handbook practice prompt.[^25] Sort what's blocking them into owner, data, accuracy, cost and security.
+8. **"Your AI agent now does the work a seat used to do, so per-seat pricing punishes your own success. How do you reprice?"** A handbook practice prompt.[^26] Head count no longer tracks your cost or what the customer values, so find what does.
+9. **"An AI copilot shows a rising suggestion-acceptance rate. How do you tell value from compliance with a mandate?"** A handbook practice prompt.[^27] Check whether people keep the output they accepted, and whether their outcomes differ from those of people without the tool.
+10. **"Two dashboards at a company like Flipkart show different sales value for the same day."** Compare definitions, data freshness and sources before you suspect the business.
 
 ## Go deeper
 
 - [Industry primer](#i13-data-analytics-enterprise-ai-primer): the value chain, how an agent gets from pilot to production, market figures, the rules, the last 24 months, India against global and four model P&Ls.
-- [Companies](#i13-data-analytics-enterprise-ai-companies): a players table, full breakdowns of the anchors and short cards on the others.
+- [Companies](#i13-data-analytics-enterprise-ai-companies): a players table, full breakdowns of the main companies and short cards on the others.
 - [Questions and drills](#i13-data-analytics-enterprise-ai-questions): the full question list with sources, a way into each, and timed drills.
 - [Voices and operators](#i13-data-analytics-enterprise-ai-voices): what founders and operators have said in public, with links.
 

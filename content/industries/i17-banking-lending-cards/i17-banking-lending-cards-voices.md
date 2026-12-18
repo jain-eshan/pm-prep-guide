@@ -19,10 +19,6 @@ tags: [industry-playbook, banking-and-lending]
 
 Part of the [Banking, lending and cards](#i17-banking-lending-cards) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 Eight views from people who run banks, lenders, cards and neobanks, in India and abroad. Earnings calls and press pieces were read as web pages on 15 Nov 2026; the wording is paraphrase. Two Lenny transcripts name the company "NewBank" because of a transcription quirk; the company is Nubank.
@@ -35,7 +31,7 @@ Eight views from people who run banks, lenders, cards and neobanks, in India and
 
 4. **Rajiv Naresh, CEO of Navi (leading non-lending businesses as of Feb 2025 per the article). Business Standard interview, 26 Nov 2025.** He wants Navi to be a large UPI player and called credit the white space, because it needs bank partners, technology, underwriting and collections together. The article puts Navi fourth in UPI by volume at a 2.77 percent share, with 574 million transactions worth Rs 30,618 crore in October 2025 against PhonePe's 9.41 billion (one source, the interview). His retention view: cashbacks buy early scale but people stay for the product. Navi offers credit line on UPI with Karnataka Bank since Aug 2024. Interview use: this is the exact ads, UPI and credit-line story behind BTC Handbook 2026 Navi questions. Affects Navi, PhonePe, Google Pay.[^4][^5]
 
-5. **Mutasim Khan, The Ken, "UPI is the Trojan horse carrying small banks into HDFC, Axis's credit-card empire", 21 Aug 2026 (paywalled, 12 minute read; partial read only).** From the summary bullets: credit line on UPI (CLOU) sat quiet for two years and is now taking off, led by small banks and fintechs. It lets a small bank issue card-like credit without a card franchise to protect, while big banks fear cannibalising their cards. The piece says a mature NPCI tech stack made CLOU look like a full credit card. It also argues the inclusion promise flipped: a Suryoday white paper puts 90 percent of its CLOU customers at a CIBIL score of 725 or higher, so the reach is to prime users, not the unserved. Named voices include Kiwi's Sumeet Basrani, who describes real-time risk checks on each transaction. This is a strong cross-industry hook for the [payments and UPI](#i01-payments-upi) brief UPI and the [payments and UPI](#i01-payments-upi) brief7 cards. The Ken lists Paytm's founder as an investor. Affects HDFC, ICICI, Axis, Paytm, PhonePe, Google Pay, Navi.[^6]
+5. **Mutasim Khan, The Ken, "UPI is the Trojan horse carrying small banks into HDFC, Axis's credit-card empire", 21 Aug 2026 (paywalled, 12 minute read).** From the summary bullets: credit line on UPI (CLOU) sat quiet for two years and is now taking off, led by small banks and fintechs. It lets a small bank issue card-like credit without a card franchise to protect, while big banks fear cannibalising their cards. The piece says a mature NPCI tech stack made CLOU look like a full credit card. It also argues the inclusion promise flipped: a Suryoday white paper puts 90 percent of its CLOU customers at a CIBIL score of 725 or higher, so the reach is to prime users, not the unserved. Named voices include Kiwi's Sumeet Basrani, who describes real-time risk checks on each transaction. This is a strong cross-industry hook for the [payments and UPI](#i01-payments-upi) brief UPI and the [payments and UPI](#i01-payments-upi) brief7 cards. The Ken lists Paytm's founder as an investor. Affects HDFC, ICICI, Axis, Paytm, PhonePe, Google Pay, Navi.[^6]
 
 6. **Anindya Banerjee (ICICI), Sandeep Bakhshi (ICICI), Anup Saha and Ashok Vaswani (Kotak). Q2 FY27 earnings calls, October 2026.** ICICI: loans grew 30 percent on the year, 24.1 percent excluding FCNR(B) loans, margin fell to 4.18 percent from 4.36 percent, personal loans grew 16.6 percent while the card book shrank 9.7 percent, which Banerjee called a date and base effect. Kotak: Saha said unsecured is for existing customers using deposit data, and never works as a customer acquisition tool; Vaswani credited digital NRI journeys for about $5.78 billion of FCNR(B) deposits and said technology stays near 13 percent of operating costs. Margin stays under pressure for both until the Q4 repricing. Use for any "why is bank X cautious on cards" answer. Affects ICICI, Kotak, HDFC (its own call was not read).[^7][^8]
 
@@ -48,7 +44,6 @@ Eight views from people who run banks, lenders, cards and neobanks, in India and
 - Geoff Charles, VP product at Ramp, Lenny's Podcast, 6 Aug 2023 (transcript read): bills are invoices to a company and an expense is an invoice to an employee, so card, expense and bill pay share one liability model; at 45:10 he calls Ramp a credit card, payments and software company at once. Good for B2B cards answers.[^12]
 - Inc42, "Inside slice's Bet To Fix A Broken Bank", 10 Mar 2026: unnamed sources say the first priority after the 27 Oct 2024 merger was fixing the balance sheet. Deposits Rs 4,349 crore and cost to income 83.4 percent at 9M FY26, own core banking stack. No on-record founder quote.[^13]
 - The Morning Context, 16 Aug 2026, "Sachin Bansal's IPO dream can't rest on Navi's lending business alone": only the headline and date came through.[^14]
-
 
 ::: sources
 Built on:

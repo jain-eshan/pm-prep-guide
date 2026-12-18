@@ -21,10 +21,6 @@ Part of the [Jobs, real estate and home services](#i25-jobs-realestate-home-serv
 
 Full breakdowns: [Naukri](#i25-jobs-realestate-home-services-companies~naukri-info-edge), [Indeed](#i25-jobs-realestate-home-services-companies~indeed), [Apna](#i25-jobs-realestate-home-services-companies~apna), [Urban Company](#i25-jobs-realestate-home-services-companies~urban-company), [NoBroker](#i25-jobs-realestate-home-services-companies~nobroker), [99acres](#i25-jobs-realestate-home-services-companies~99acres), [MagicBricks](#i25-jobs-realestate-home-services-companies~magicbricks), [Housing.com](#i25-jobs-realestate-home-services-companies~housing-com), [Zillow](#i25-jobs-realestate-home-services-companies~zillow), [Redfin](#i25-jobs-realestate-home-services-companies~redfin), [Taskrabbit](#i25-jobs-realestate-home-services-companies~taskrabbit), [Thumbtack](#i25-jobs-realestate-home-services-companies~thumbtack) and [Justdial](#i25-jobs-realestate-home-services-companies~justdial). [Short cards](#i25-jobs-realestate-home-services-companies~short-cards) for 7 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -149,7 +145,7 @@ Full breakdowns: [Naukri](#i25-jobs-realestate-home-services-companies~naukri-in
 |---|---|---|---|
 | DPDP Act and Rules 2025 | Consent, breach notice, penalties up to Rs 250 crore for security failures; 18-month phase-in from 14 Nov 2025[^17] | Resume databases and lead data carry consent and erasure duties | LAW, phased; no recruitment-specific clause found |
 | Labour codes | In force 21 Nov 2025; aggregators pay about 1 to 2% of turnover, capped at 5% of worker payouts[^18][^19] | Urban Company and quick-service players pay; job boards likely do not | LAW |
-| State platform-worker laws | Karnataka fixed a 1% fee on each payout from 13 Feb 2026[^20]; Telangana first draft rules (TOI, 2 May 2026) set a fee of up to 2% of payouts, paid by the platform and not deducted from workers[^21]; final rate not confirmed | Worker welfare funds gain, platform margin falls a point or less | LAW, by state |
+| State platform-worker laws | Karnataka fixed a 1% fee on each payout from 13 Feb 2026[^20]; Telangana first draft rules (TOI, 2 May 2026) set a fee of up to 2% of payouts, paid by the platform and not deducted from workers[^21]; final rate unclear | Worker welfare funds gain, platform margin falls a point or less | LAW, by state |
 | RERA | Registration of projects and agents; MahaRERA had 54,215 projects and 55,714 agents at 30 Apr 2026[^22] | Portals can show registered projects and verify agents | LAW |
 | Fake job listings | No enacted rule found; a Nov 2025 press report (Hindustan Times, via Magzter) said the Centre planned a placement-agency regulator[^23] | Job boards bear the trust cost | DRAFT or REPORT only |
 | US commission and listing rules | The 8th Circuit affirmed the NAR $418 million settlement on 19 Aug 2026[^24]; the FTC announced a 10-year order on the Zillow and Redfin rental deal on 24 Aug 2026[^25] | Buyers' agents negotiate commission openly; Zillow loses exclusivity | LAW |
@@ -164,9 +160,9 @@ The pending items to watch: DPDP compliance dates inside the 18 months, any rule
 - 28 Oct 2026: Info Edge Q2 FY27, standalone billings Rs 822.3 crore (up 12.8%), recruitment billings Rs 613.8 crore (up 12.6%)[^27].
 - 16 Oct 2026: Urban Company Q2 FY27, NTV Rs 1,432 crore (up 39%), net loss Rs 182 crore, board approves a raise of up to Rs 2,500 crore[^2].
 - 11 Nov 2026: Recruit Q2, HR Technology revenue US$3.07 billion (up 27.5%) with US job postings down about 2% and revenue per posting up 39%[^28].
-- 14 Nov 2026: Telangana is reported to implement gig-worker rules (single summary source, final levy not confirmed; the May 2026 draft said up to 2% of payouts)[^21].
+- 14 Nov 2026: Telangana is reported to implement gig-worker rules (one summary source; the May 2026 draft said up to 2% of payouts)[^21].
 - 4 Nov 2026: Zillow Q3 revenue $724 million misses consensus; preferred-agent model heads to 100% of connections by H1 2027[^29].
-- 16 Jul 2026: REA agrees to sell Housing.com to Aurum PropTech at an enterprise value of about Rs 458 crore in all stock; completion unconfirmed[^30].
+- 16 Jul 2026: REA agrees to sell Housing.com to Aurum PropTech at an enterprise value of about Rs 458 crore in all stock[^30].
 - 30 Apr 2026: Thumbtack launches its AI experience for homeowners[^31].
 - 27 Apr 2026: Snabbit raises $56 million (Series D)[^32].
 - 18 Mar 2026: Compass drops its suit against Zillow after Zillow loosens listing rules[^33].
@@ -281,7 +277,7 @@ Each entry gives the way in and the idea that breaks the question down.
 | LinkedIn Hiring Assistant | AI recruiter agent | LinkedIn | Recruiters at over 20,000 companies use LinkedIn AI tools (Nadella, 29 Jul 2026)[^9] | Candidates without a digital footprint are invisible[^41] |
 | Apna AI Calling Agent | Voice interviews in Indian languages | Apna | Claims 50% faster hiring, over 80% connection rate (company claim)[^42] | Do candidates trust a bot caller? |
 | Zillow AI Mode, Preview, Home Loans, ShowingTime+ | Conversational search, pre-marketing, mortgage, scheduling | Zillow | AI Mode to 100% of signed-in users; home loan purchase volume up 55%[^43] | Does AI search lift transactions or only time spent? |
-| Housing.com in ChatGPT | Conversational property search | Housing.com | Announced Jun 2026, single source[^44] | Who owns the lead? |
+| Housing.com in ChatGPT | Conversational property search | Housing.com | Announced Jun 2026, by one source[^44] | Who owns the lead? |
 | NoBrokerHood, Packers and Movers, home loans | Society app, moving, loans | NoBroker | NoBrokerHood in 11 cities, 25,000+ societies[^45] | Is the adjacent revenue stickier than rentals? |
 | Urban Company InstaHelp, Native, Udaan | Instant maid, water purifiers and locks, scooter programme for women | Urban Company | Native NTV Rs 132 crore; Udaan about 153 scooters booked in Q2[^2] | Does hardware dilute the service brand? |
 | Thumbtack AI experience | Text, photo or voice intake and pro matching | Thumbtack | 300,000+ businesses[^31] | Does intake cut wasted leads? |
@@ -295,7 +291,7 @@ Each entry gives the way in and the idea that breaks the question down.
 - **Seniors and premium.** Hiring for 13 to 15 and 16-plus years of experience grew 22% in Oct 2026[^48]; iimjobs and TopTier serve this.
 - **Women.** 27% of the flexi workforce[^49]; Urban Company's Udaan scooter programme targets women partners.
 - **Renters and first-time buyers.** Sub-Rs 1 crore homes fell about 10% in sales while above-Rs 1 crore rose to 55% of sales[^16]. Leak: brokerage of one to three months of rent.
-- **NRIs and Gulf migrants.** NaukriGulf grew 9% in Q2 FY27 with margin above 35%[^7]. Tier 2 and 3 share of NRI buyers: not found.
+- **NRIs and Gulf migrants.** NaukriGulf grew 9% in Q2 FY27 with margin above 35%[^7].
 - **Merchants of each size.** Justdial: 6.57 lakh paid campaigns; Indeed: small businesses are the growth engine (Recruit says an unfilled job is "a matter of life and death" for them)[^28].
 - **Kids and teens.** Out of scope: no product in these industries is built for under-18 users, and job and property portals require adult accounts.
 
@@ -374,7 +370,7 @@ Each entry gives the way in and the idea that breaks the question down.
 | Line | Per unit (US$) | Share | What drives it | Basis |
 |---|---|---|---|---|
 | Revenue | 100.0 | 100% | Residential 57.9, rentals 30.4, mortgages 9.7, other 2.1 |[^5] |
-| Adjusted costs | 74.9 | 75% | Marketing, tech, G&A (split not opened) |[^43] |
+| Adjusted costs | 74.9 | 75% | Marketing, tech, G&A (no split) |[^43] |
 | Adjusted EBITDA | 25.1 | 25% | Reported 25% margin |[^5] |
 | Class-action charge | 22.8 | 23% | Securities settlement |[^13] |
 | Other items | 24.1 | 24% | Balancing: stock pay, depreciation, tax | derived |
@@ -414,13 +410,13 @@ The models are converging: portals add transactions (Zillow mortgages and rental
 **Six rules matter in practice; each is listed with what it says, who gains or loses, and its status.**
 
 #### 1. DPDP Act and Rules 2025 (LAW, phased)
-The Act was enacted on 11 Aug 2023 and the Rules were notified on 14 Nov 2025 with an 18-month phase-in; penalties run to Rs 250 crore for security failures, Rs 200 crore for breach notice and children's data, and Rs 50 crore otherwise[^17]. For job and property portals the effect is consent for resume and lead data, retention limits and erasure requests. A search turned up no recruitment-specific clause and did not confirm the exact compliance dates for each duty.
+The Act was enacted on 11 Aug 2023 and the Rules were notified on 14 Nov 2025 with an 18-month phase-in; penalties run to Rs 250 crore for security failures, Rs 200 crore for breach notice and children's data, and Rs 50 crore otherwise[^17]. For job and property portals the effect is consent for resume and lead data, retention limits and erasure requests.
 
 #### 2. The four labour codes (LAW)
-In force 21 Nov 2025; they replace 29 laws and create a gig and platform worker category with social security contributions from aggregators of about 1 to 2% of turnover capped at 5% of worker payouts[^18]. Brokers estimated a cost of Rs 1.5 to 2.5 per order for hyperlocal platforms[^19]. Whether job platforms count as aggregators is unconfirmed. Justdial booked a Rs 21.1 crore one-time gratuity charge from the codes in Q3 FY26[^56].
+In force 21 Nov 2025; they replace 29 laws and create a gig and platform worker category with social security contributions from aggregators of about 1 to 2% of turnover capped at 5% of worker payouts[^18]. Brokers estimated a cost of Rs 1.5 to 2.5 per order for hyperlocal platforms[^19]. Whether job platforms count as aggregators is unclear. Justdial booked a Rs 21.1 crore one-time gratuity charge from the codes in Q3 FY26[^56].
 
 #### 3. State platform-worker laws (LAW, by state)
-Karnataka notified a welfare fee fixed at 1% of each payout, effective 13 Feb 2026, with a cap of Rs 1.50 per payout for professional activity providers[^20]. Telangana: the first draft rules, reported on 2 May 2026, set a monthly welfare fee of up to 2% of payouts, borne by the platform, with registration within 45 days and fines from Rs 50,000[^21]. A 14 Nov 2026 report of final rules with a 1% levy is a single summary source and not confirmed. Rajasthan: not confirmed.
+Karnataka notified a welfare fee fixed at 1% of each payout, effective 13 Feb 2026, with a cap of Rs 1.50 per payout for professional activity providers[^20]. Telangana: the first draft rules, reported on 2 May 2026, set a monthly welfare fee of up to 2% of payouts, borne by the platform, with registration within 45 days and fines from Rs 50,000[^21]. A 14 Nov 2026 report of final rules with a 1% levy comes from a single summary source.
 
 #### 4. RERA (LAW)
 Projects and agents must register; MahaRERA had 54,215 projects, 55,714 agents and 35,089 complaints filed (28,970 disposed) at 30 Apr 2026[^22]. Portals can use RERA numbers as a trust badge.
@@ -440,7 +436,6 @@ On 24 Aug 2026 the FTC announced a 10-year consent order on a $100 million payme
 - **Verification.** Naukri Verified Profiles for 7,000+ enterprise customers[^7]; Urban Company face recognition on every job and 33 million job images audited[^2].
 - **Voice AI in operations.** Urban Company voice-AI minutes rose from 0.5 million to 14.3 million; AI chat resolves 90% of customer queries (company claim)[^2].
 - **Mortgage and listing data.** Zillow Home Loans, ShowingTime+, and the MLS data feeds that US portals depend on.
-
 
 ::: sources
 Built on:

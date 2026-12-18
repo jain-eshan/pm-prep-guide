@@ -25,21 +25,18 @@ answer_status: none
 
 # Reach Navi borrowers who miss their first EMI and stop answering
 
-In 30 minutes you practise designing for borrowers who miss their first EMI (equated monthly instalment, the fixed monthly loan repayment) and stop answering, by asking why before you decide what to send them. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+A borrower misses their first EMI (equated monthly instalment, the fixed monthly loan repayment) and stops answering. Most people start by deciding what to send them. In this case you'll ask why they went silent first, and design from there. It takes 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "At Navi, some personal-loan borrowers miss their very first EMI and then stop answering our calls. Design what we should do."
 
-**Setting.** Company: Navi. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Banking, lending and cards brief](#i17-banking-lending-cards) covers how digital lenders work.
-
-
-
+**Setting.** Company: Navi. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For how digital lenders work, read the [Banking, lending and cards brief](#i17-banking-lending-cards).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
 
 | If they ask about | Tell them |
 |---|---|
@@ -60,27 +57,27 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Fifteen minutes in: "Correction from the data team: almost none of the silent group open the Navi app that week." A strong candidate keeps the diagnosis, that responding feels too costly, and moves the same private choices to the channel the borrower still reads, without falling back on more calls.
+- Fifteen minutes in: "Correction from the data team: almost none of the silent group open the Navi app that week." A strong candidate keeps the diagnosis, which is that responding feels too costly. They move the same private choices to the channel the borrower still reads, and don't fall back on more calls.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you ask why borrowers go silent before you design, and whether your design follows from that reason rather than from more pressure, with regulation and fraud kept inside it.
+Do you ask why borrowers go silent, and does your design follow from the answer? Adding more pressure is the obvious move, so the interviewer is watching for something better, with regulation and fraud dealt with inside it.
 
 ### 2. The shape of a good answer
 
 | Stage | The question to ask yourself | Share of time |
 |---|---|---|
 | Clarify | Is success the money, the borrower back on track, or both, and what are my limits? | About a tenth |
-| Size | How many borrowers a month go silent, and how much money sits with them? | About a tenth |
-| Why they go silent | What different reasons sit behind the same silence? | About a fifth |
+| Size | How many borrowers a month go silent, and how much money do they owe? | About a tenth |
+| Why they go silent | What different reasons could be behind the same silence? | About a fifth |
 | Problem | What does responding feel like from the borrower's side? | About a tenth |
 | Solutions and pick | Which ideas differ in kind, and which one fits what reached borrowers told us? | About a quarter |
 | Metrics | What do I steer by, what is the holdout, and what makes me undo it? | About a sixth |
@@ -88,12 +85,12 @@ Whether you ask why borrowers go silent before you design, and whether your desi
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Copy a past fix or diagnose | Reuse a reminder bot, or ask why this group is silent | Checking whether this group shares the motive of the group the old fix worked for |
-| How to segment | By income, job or age, or by the reason for silence | An axis that changes what you would build, found by asking what reached borrowers say |
-| More pressure or easier response | More calls and early visits, or private ways to respond | A choice argued from why borrowers are silent, with a separate path for borrowers who look like fraud |
-| How to prove it | Before and after, or a holdout | A randomised split of each month's silent group, with later EMIs watched too |
+| Copy a past fix or diagnose | Reuse a reminder bot, or ask why this group is silent | You checked whether this group has the same motive as the group the old fix worked for |
+| How to segment | By income, job or age, or by the reason for silence | You asked what reached borrowers say, and your split changes what you would build |
+| More pressure or easier response | More calls and early visits, or private ways to respond | You argued from why borrowers are silent, with a separate path for borrowers who look like fraud |
+| How to prove it | Before and after, or a holdout | You randomised each month's silent group, and watched later EMIs too |
 
 ### 4. Numbers worth reaching for
 
@@ -104,7 +101,7 @@ Whether you ask why borrowers go silent before you design, and whether your desi
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask what reached borrowers say before they design, and they split the silent group by reason rather than by who borrowers are. They check where borrowers still spend time before they choose a channel, and they treat what responding costs the borrower as something to design. They keep a separate path for likely fraud, and they prove the effect with a holdout that also watches the next EMIs.
+Strong answers tend to ask what reached borrowers say before they design, and they split the silent group by reason, because who borrowers are doesn't explain why they went quiet. They check where borrowers still spend time before they choose a channel, and they treat what responding costs the borrower as something to design. They keep a separate path for likely fraud, and they prove the effect with a holdout that also watches the next EMIs.
 
 ### 6. Traps
 
@@ -112,26 +109,26 @@ Strong answers tend to ask what reached borrowers say before they design, and th
 - Calling more often: ask what a collections call feels like from the borrower's side before you add more.
 - Reading app activity as willingness to pay: a small UPI payment is not the same as finding a full EMI.
 - Blocking a borrower's payments to force contact: it breaks trust and pushes them out of the app.
-- Ignoring later EMIs: a part payment can just move the miss to the next month. Watch the next two.
+- Ignoring later EMIs: a part payment can just move the miss to the next month, so watch the next two.
 
 ### 7. Check yourself after you try it
 
 - Did I turn the goal into one metric before designing?
 - Did I size the silent group and the money with it, in round numbers?
 - Did I segment by the reason for silence and pick one group on stated criteria?
-- Did my design change what responding costs the borrower, rather than how often we chase?
+- Did my design change what responding costs the borrower, or only how often we chase?
 - Did I handle the field-visit push by finding where it is right?
 - Did my test hold back part of each month's silent group, and did I watch their next two EMIs?
 :::
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Recovery is important for any lender" | Sizes the money at risk, weighs cost per rupee recovered and keeps regulation in view |
-| User-centricity | Segments borrowers by income and job | Segments on an axis that changes the design, and describes the moment of the call from the borrower's side |
+| User-centricity | Segments borrowers by income and job | Segments in a way that changes the design, and describes the moment of the call from the borrower's side |
 | Product taste | More reminders on more channels | Ideas that differ in kind, a pick that fits one squad and one quarter, and one thing it will never do |
 | Communication | Accepts the reminder-bot idea without question | Questions the reminder bot before reusing it, says the plan once, and closes on what ships this quarter |
 

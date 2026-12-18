@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-25
-summary: "How edtech gets paid, why trust, refunds and exam dates decide it, who the players are after the 2026 mergers, and the questions you will get."
+summary: "How edtech gets paid, why trust, refunds and exam dates matter so much, who the players are after the 2026 mergers, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i26-edtech
@@ -16,23 +16,20 @@ tags: [industry-playbook, edtech]
 
 # Edtech
 
-Read this before any interview at an edtech (education technology) company, or any case about course completion, refunds, free tiers or AI tutors. In 15 minutes you will know how the money moves, who pays and who uses, what PMs (product managers) here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Every student with a phone can now get a free AI study tool, so why would a family still pay an edtech (education technology) company? I'd have an answer to that ready before any interview in this industry, and it starts with knowing who pays, who uses the product and what they're buying. This brief takes about 15 minutes and covers those, what PMs (product managers) here worry about, and the questions you're likely to get, from course completion to teacher attrition. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** sell a result (an exam rank, a degree), a skill (a job skill, a language) or a tool (software for tutors and schools).[^1] The buyer often is not the user: a parent pays for a teenager's NEET batch (NEET is the national medical entrance exam), an employer pays for a course licence.
+- **The job:** sell a result (an exam rank, a degree), a skill (a job skill, a language) or a tool (software for tutors and schools).[^1] The buyer often isn't the user. A parent pays for a teenager's NEET batch (NEET is the national medical entrance exam), and an employer pays for a course licence.
 - **The money:** course fees paid up front, subscriptions, and shares of fees with universities or tutors. PhysicsWallah (PW), the listed leader in test prep, booked Rs 1,242 crore in Q2 FY27 (July to September 2026) with an 18.8% margin before interest, tax and wear on assets, counting rent as a cost (the 28% PW reports also includes income from its cash).[^2]
-- **The fight now:** consolidation and free AI. upGrad bought Unacademy, Coursera combined with Udemy in May 2026, Byju's is in insolvency, and Google gives students free AI study tools.[^3][^4][^5][^6] Money is scarce: Indian edtech raised $214 million in the first eight months of 2026, against $4.3 billion in 2021.[^7]
-- **Say in an interview:** name who pays and who uses before you design anything. Trust, refunds and the exam calendar move the numbers. If a free AI tool already does the job, a paid product is selling accountability, not content.
-- **Anchors:** PhysicsWallah, upGrad, Byju's, Coursera and Duolingo. Fee payments and loans are in the [payments](#i01-payments-upi) and [banking and lending](#i17-banking-lending-cards) briefs; free study modes are in [consumer AI](#i10-consumer-ai).
+- **What's changing:** companies are merging and AI is giving the basics away. upGrad bought Unacademy, Coursera combined with Udemy in May 2026, Byju's is in insolvency, and Google gives students free AI study tools.[^3][^4][^5][^6] Money is scarce too. Indian edtech raised $214 million in the first eight months of 2026, against $4.3 billion in 2021.[^7]
+- **Companies to know:** PhysicsWallah, upGrad, Byju's, Coursera and Duolingo. Fee payments and loans are in the [payments](#i01-payments-upi) and [banking and lending](#i17-banking-lending-cards) briefs; free study modes are in [consumer AI](#i10-consumer-ai).
+
+The first thing I'd say about any edtech product is who pays and who uses it, before designing anything. With the rest of the minute I'd explain that trust, refunds and the exam calendar move the numbers, and that once a free AI tool can do the job, what a paid product sells is accountability.
 
 ## How the money flows
 
-A test-prep family usually meets the product free and pays more at each step.
+A family preparing for an entrance exam usually meets the product free and pays more at each step:
 
 ```diagram
 type: flow
@@ -46,7 +43,7 @@ steps:
   - Renew or leave | Results and refund promises get tested
 ```
 
-| Revenue line | Who pays | What the figures show |
+| Revenue line | Who pays | Size, with date |
 |---|---|---|
 | Online batches (PW) | Students and parents | Rs 693.52 crore in July to September 2026, with Rs 4,280 collected per paying online user[^2] |
 | Classroom centres (PW) | Students and parents | Rs 540.87 crore in the same quarter from a network of 370 centres[^2] |
@@ -55,9 +52,9 @@ steps:
 | Course marketplace (Coursera with Udemy) | Employers and individuals | $200.9 million from enterprise (organisations) and $175.8 million from consumers, July to September 2026[^10] |
 | Tutor software (Classplus) | Tutors | Reported plans of Rs 13,000 to 50,000 a year plus 15% commission on course sales[^11] |
 
-The one sentence to remember: **the family pays first and judges the result months later, so trust is what you are selling.**
+**The family pays first and judges the result months later, so trust is what you are selling.** I'd test every idea in an edtech case against that.
 
-At PW the big costs are people and, for classrooms, centres. Employee cost was Rs 522.38 crore, about 42% of revenue, and marketing was about 7% in July to September 2026 (both calculated).[^2] Online earns the profit. With rent counted as a normal cost, classroom centres lost Rs 8 crore that quarter. A second source, using a different definition, shows a Rs 68 crore profit.[^2][^12]
+At PW the big costs are people and, for classrooms, centres. Employee cost was Rs 522.38 crore, about 42% of revenue, and marketing was about 7% in July to September 2026 (both calculated).[^2] The profit comes from online. With rent counted as a normal cost, classroom centres lost Rs 8 crore that quarter, though another source with a different definition shows a Rs 68 crore profit.[^2][^12]
 
 ## The players
 
@@ -65,7 +62,7 @@ At PW the big costs are people and, for classrooms, centres. Employee cost was R
 |---|---|---|---|---|
 | [PhysicsWallah](#i26-edtech-companies~physicswallah) | Online batches plus classroom centres | Rs 3,900 crore revenue, FY26[^13] | Teacher brand built on free lectures; low prices | Teachers can leave; it pays bonuses to hire teachers who bring students[^14] |
 | [upGrad](#i26-edtech-companies~upgrad), with [Unacademy](#i26-edtech-companies~unacademy) | Degrees, executive courses, test prep | Rs 2,070 crore gross revenue, FY26[^8] | University partners, and now an exam-prep audience | Still loss-making; Unacademy's revenue fell 16% in FY25[^15] |
-| [Eruditus](#i26-edtech-companies~eruditus) | Executive courses with universities | Rs 3,733 crore revenue, year to March 2024; later results not checked[^16] | Premium university brands | Adjusted EBITDA loss (profit measure with some costs removed) of Rs 69 crore that year[^16] |
+| [Eruditus](#i26-edtech-companies~eruditus) | Executive courses with universities | Rs 3,733 crore revenue, year to March 2024[^16] | Premium university brands | Adjusted EBITDA loss (profit measure with some costs removed) of Rs 69 crore that year[^16] |
 | [Byju's](#i26-edtech-companies~byju-s) | Test prep and school learning, now in insolvency | Valued at $22 billion in March 2022, later marked near $1 billion[^17] | What remains of value sits in Aakash, a coaching chain it partly owns[^18] | Sales-led growth, refund complaints and debt[^17] |
 | [Coursera](#i26-edtech-companies~coursera), with Udemy | Course marketplace and enterprise subscriptions | $376.7 million revenue, July to September 2026[^10] | Very large catalogue and employer customers | Consumer revenue down 9% after adjusting for the Udemy merger[^10] |
 | [Duolingo](#i26-edtech-companies~duolingo) | Freemium language app | 64.9 million daily users, 13.1 million paid subscribers, July to September 2026[^19] | A daily habit built on streaks | Paid subscribers grew 14% while daily users grew 29%[^9] |
@@ -75,16 +72,16 @@ Full breakdowns: [PhysicsWallah](#i26-edtech-companies~physicswallah), [Byju's](
 
 ## What PMs here worry about
 
-- **Result claims.** By late December 2025 the consumer regulator (the CCPA, Central Consumer Protection Authority) had fined 28 coaching institutes Rs 1.10 crore in total for inflated success claims and hidden course details.[^21] Your results page needs proof for each student it names.
-- **Refunds and hard selling.** Education Ministry guidelines ask for a pro-rata refund (for the unused part) within 10 days and no rank guarantees. They bite only where a state adopts them.[^22] Byju's shows where pressure selling can end.[^17]
-- **Children's data.** Under the DPDP Rules (India's data protection rules), anyone under 18 is a child: you need a parent's verifiable consent and cannot target ads at them. These duties apply from around May 2027 (calculated).[^23][^24]
-- **The exam calendar.** PW went from an Rs 87 crore loss in April to June 2026 to an Rs 142 crore profit the next quarter, as the NEET UG (undergraduate) result moved to 16 July and enrolments landed later.[^2] Never read one quarter alone.
-- **Free AI.** Chegg sold homework help in the US; its revenue fell 40% year on year in July to September 2026 as free AI took the job.[^25] PW estimates that the AI tutor it is building will cost about Rs 17 an hour to serve. It collected Rs 4,280 per paying online user in July to September 2026.[^2]
-- **Learning that does not stick.** In a trial of nearly 1,000 students, unrestricted AI help raised practice scores 48% and cut exam scores 17%. A tutor that gave hints raised practice scores 127% with exam scores about the same as the control group.[^26] And an AI tutor that waits to be asked may go unused: Khan Academy's founder called Khanmigo "a non-event" for many students.[^27]
+- **Result claims.** By late December 2025 the consumer regulator (the CCPA, Central Consumer Protection Authority) had fined 28 coaching institutes Rs 1.10 crore in total for inflated success claims and hidden course details.[^21] If you run the results page, you need proof for each student it names.
+- **Refunds and hard selling.** Education Ministry guidelines ask for a pro-rata refund (for the unused part) within 10 days and no rank guarantees, but they apply only where a state adopts them.[^22] Byju's shows where pressure selling can end.[^17]
+- **Children's data.** Under the DPDP Rules (India's data protection rules), anyone under 18 is a child, so you need a parent's verifiable consent and can't target ads at them. These duties apply from around May 2027 (calculated).[^23][^24]
+- **The exam calendar.** PW went from an Rs 87 crore loss in April to June 2026 to an Rs 142 crore profit the next quarter, as the NEET UG (undergraduate) result moved to 16 July and enrolments came later.[^2] I wouldn't read anything into one quarter alone.
+- **Free AI.** Chegg sold homework help in the US, and its revenue fell 40% year on year in July to September 2026 as free AI took the job.[^25] PW estimates that the AI tutor it is building will cost about Rs 17 an hour to serve. It collected Rs 4,280 per paying online user in July to September 2026.[^2]
+- **Learning that doesn't stick.** In a trial of nearly 1,000 students, unrestricted AI help raised practice scores 48% and cut exam scores 17%. A tutor that gave hints raised practice scores 127% with exam scores about the same as the control group.[^26] An AI tutor that waits to be asked may also go unused. Khan Academy's founder called Khanmigo "a non-event" for many students.[^27]
 
 ## Metrics that matter
 
-The north star, the one number that shows users getting value, is **learners who reach their goal and renew or refer**.
+For the north star, the one number that shows users getting value, I'd use **learners who reach their goal and renew or refer**.
 
 ```diagram
 type: tree
@@ -109,24 +106,24 @@ tree: |
         Upsell (test series, classroom centre, degree)
 ```
 
-Use the tree to find which branch moved. PW's classroom revenue grew 31% to Rs 1,774 crore in FY26 while revenue per classroom student fell 9% to Rs 36,625.[^13] So the growth came from more paying learners, helped by more lower-priced centres, not from price.
+The tree helps you find which branch moved. PW's classroom revenue grew 31% to Rs 1,774 crore in FY26 while revenue per classroom student fell 9% to Rs 36,625.[^13] Since each student paid less, the growth must have come from more paying learners, and more lower-priced centres helped.
 
-Guardrails: refund and complaint rate, the share of result claims you can prove per student, parental consent coverage, teacher attrition and AI cost per learner. For a habit app, watch daily users against monthly users, and the share who pay.
+Useful guardrails are refund and complaint rate, the share of result claims you can prove per student, parental consent coverage, teacher attrition and AI cost per learner. For a habit app, watch daily users against monthly users, and the share who pay.
 
 ## Questions you will get
 
-The [questions page](#i26-edtech-questions) has them all, with a way into each. "Handbook example" means a worked prompt from a casebook, not a confirmed interview.
+Five of these were reported by candidates and the next four are from casebooks. I've added the last one, because I think you should have an answer to it. The [questions page](#i26-edtech-questions) has them all, with a way into each.
 
-1. **"An edtech client has teacher attrition well above the industry norm: how do you solve it?"** Reported: AuxoAI, AI Strategist round 2.[^28] Way in: cut exits by teacher type, subject and tenure before you talk about pay.
-2. **"How would you move a web-based edtech platform to mobile?"** Reported: Microsoft, Product Manager round 3.[^29] Way in: find the job learners do daily and ship the smallest mobile slice of it first.
-3. **"Should Google get into the e-learning business?"** Reported: Google, Product Manager round 4.[^30] Way in: state the goal and what Google already runs, then weigh build, partner or stay a platform.
-4. **"Design a B2B SaaS platform for teachers, considering the stakeholders."** (B2B SaaS is subscription software sold to organisations.) Reported: TBO.com, Product Manager round 1.[^31] Way in: separate the buyer, usually a school, from the user, a teacher.
-5. **"Design a solution for students looking to apply to universities."** Reported: Brane Enterprises, Solution Leader SaaS round 1.[^32] Way in: split the path into shortlist, tests, application, visa and loan, then pick the step that loses most students.
-6. **"Define Duolingo's north star and say why raw DAU is a weak choice."** (DAU is daily active users.) Handbook example.[^33] Way in: tie the number to learning done, not app opens.
-7. **"Engagement on Duolingo fell over the last month: analyse the drop, propose fixes and a validation plan."** Handbook example.[^34] Way in: rule out measurement and releases, then product changes, then outside causes.
-8. **"Duolingo is freemium: how generous should the free tier be and what makes people upgrade?"** Handbook example.[^35] Way in: decide what must stay free to build the habit, then what friction paying removes.
-9. **"How would you raise course completion from 15 percent to 50 percent?"** Handbook sample frame.[^36] Way in: find the single biggest drop-off before you add features.
-10. **"Free ChatGPT, Gemini and Claude study modes are in every student's phone: how does a paid edtech respond?"** This guide's practice prompt. Way in: name which job is now free and which still needs a person or a deadline.
+1. **"An edtech client has teacher attrition well above the industry norm: how do you solve it?"** Reported at AuxoAI, AI Strategist round 2.[^28] Cut the exits by teacher type, subject and tenure before you talk about pay.
+2. **"How would you move a web-based edtech platform to mobile?"** Reported at Microsoft, Product Manager round 3.[^29] Find the job learners do daily, and ship the smallest mobile version of that first.
+3. **"Should Google get into the e-learning business?"** Reported at Google, Product Manager round 4.[^30] State the goal and what Google already runs. Then weigh building, partnering or staying a platform.
+4. **"Design a B2B SaaS platform for teachers, considering the stakeholders."** (B2B SaaS is subscription software sold to organisations.) Reported at TBO.com, Product Manager round 1.[^31] The buyer is usually a school and the user is a teacher, so keep the two separate.
+5. **"Design a solution for students looking to apply to universities."** Reported at Brane Enterprises, Solution Leader SaaS round 1.[^32] Applying means a shortlist, tests, the application, a visa and a loan. I'd pick the step that loses the most students.
+6. **"Define Duolingo's north star and say why raw DAU is a weak choice."** (DAU is daily active users.) From the IIM Ahmedabad prep book.[^33] Someone can open the app and learn nothing, so tie the number to learning done.
+7. **"Engagement on Duolingo fell over the last month: analyse the drop, propose fixes and a validation plan."** Also from the IIM Ahmedabad prep book.[^34] Rule out measurement and releases, then look at product changes, then at outside causes.
+8. **"Duolingo is freemium: how generous should the free tier be and what makes people upgrade?"** From the FMS casebook.[^35] Decide what must stay free to build the habit. Then say what friction a paying user gets rid of.
+9. **"How would you raise course completion from 15 percent to 50 percent?"** From the IIM Ahmedabad prep book.[^36] Before you add any feature, find the single biggest drop-off.
+10. **"Free ChatGPT, Gemini and Claude study modes are in every student's phone: how does a paid edtech respond?"** Name which job is now free, and which still needs a person or a deadline.
 
 ## Go deeper
 

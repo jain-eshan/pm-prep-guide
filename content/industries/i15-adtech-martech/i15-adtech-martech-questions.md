@@ -19,13 +19,9 @@ tags: [industry-playbook, ad-tech-and-martech]
 
 Part of the [Ad tech and martech](#i15-adtech-martech) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts candidates report and the books list for ad tech and martech, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where a page does not print a round or year, the row says so. "Handbook practice list" rows are the book's own drills. "Casebook prompt" rows come from a casebook that lists the topic. Rows tagged "Aced bank" are reported on Aced, with the question number and the date it was last asked as printed in the bank; the bank holds questions only. Rows marked "practice" are built by this guide from this module and are not reported at any company. No bank holds answers, so every answer here is this guide's own.
+Rows marked "Reported" were asked in a real interview, going by the candidate's own account, and the row says where. The others come from practice lists in handbooks and casebooks, from Aced, or were added for practice, and each row says which.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -357,7 +353,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Drill 4, strategy, 10 minutes.** You are the PM at The Trade Desk. Ritu, 41, heads programmatic at a Mumbai agency that puts about Rs 40 crore a year through you (assumption). Amazon's DSP quotes about 1%. Do you cut the fee, defend it with product, or both? The Trade Desk's revenue fell 0.5% to $736M, Q4 is guided at least $755M (about 11% below a year ago, calculated) and retention is above 95%.[^41][^42] Needham puts the fee gap at 12% to 15% against about 1%.[^43] Give a stance in two lines, the number you watch and what would change your mind.
 
-**Cross-apply A, with [quick commerce](#i04-quick-commerce-grocery) and [food delivery](#i05-food-delivery-restaurants), 10 minutes.** You are the PM for ads on a quick-commerce app. Sneha, 28, orders groceries in Hyderabad and sees an ad from a credit card and a trading app on the order-tracking screen. Should the app sell slots to banks and other non-endemic advertisers, and how do you size the line? Quick-commerce ads were about Rs 4,000 crore in 2025 and about Rs 6,000 crore in 2026.[^44] A former Zepto executive put non-endemic ads (brands that do not sell on the app) at 8 to 15% of ad revenue, and Elara counts Rs 3,000 to 3,500 crore across the top three (single source, The Ken, Mar 2025).[^45] Name the metric and the guardrail.
+**Cross-apply A, with [quick commerce](#i04-quick-commerce-grocery) and [food delivery](#i05-food-delivery-restaurants), 10 minutes.** You are the PM for ads on a quick-commerce app. Sneha, 28, orders groceries in Hyderabad and sees an ad from a credit card and a trading app on the order-tracking screen. Should the app sell slots to banks and other non-endemic advertisers, and how do you size the line? Quick-commerce ads were about Rs 4,000 crore in 2025 and about Rs 6,000 crore in 2026.[^44] A former Zepto executive put non-endemic ads (brands that do not sell on the app) at 8 to 15% of ad revenue, and Elara counts Rs 3,000 to 3,500 crore across the top three (by one source, The Ken, Mar 2025).[^45] Name the metric and the guardrail.
 
 **Cross-apply B, with [streaming](#i09-streaming-music-entertainment), 10 minutes.** You are the PM for an Indian streamer's ad tier. The Trade Desk opened Netflix audiences to its buyers from November 2026[^46]. Do you sell your inventory only through your own sales team, or also through The Trade Desk and Amazon DSP? India's connected TV (CTV) market is about Rs 6,000 crore against Rs 32,855 crore for linear TV.[^36][^44] Magnite, a seller-side platform, gets 53% of contribution ex-TAC (revenue after payments to publishers) from CTV.[^47] Name the metric, the guardrail and what would change your call.
 
@@ -393,19 +389,18 @@ A: Advertising was $19.64B in Q3 2026, up 10.9% (12% excluding currency), slowed
 Q: What is happening at The Trade Desk?
 A: Q3 2026 revenue was $736M, down 0.5% and its first fall since the 2016 IPO, adjusted EBITDA margin 36% against 43%, Q4 guide at least $755M, about 11% below a year ago (calculated), and retention above 95%. Amazon's DSP undercuts its fee (Needham estimate, 12% to 15% against about 1%), and about 575 roles were cut.[^46][^42][^43]
 Q: What do you know about Media.net?
-A: An Indian-founded contextual ad network, with just over $231M of revenue in 2015 and a $900M cash sale to a consortium led by Miteno on 22 Aug 2016. It claims over 100 billion ads a year across 500,000-plus sites and offices in Mumbai, Pune and Bengaluru. The founder says he reacquired it in 2023 (single source), and today's revenue is only a database estimate. Reported rounds ask why ad tech and the biggest AI threat to ads.[^71][^72][^73][^12]
+A: An Indian-founded contextual ad network, with just over $231M of revenue in 2015 and a $900M cash sale to a consortium led by Miteno on 22 Aug 2016. It claims over 100 billion ads a year across 500,000-plus sites and offices in Mumbai, Pune and Bengaluru. The founder says he reacquired it in 2023 (by one source), and today's revenue is only a database estimate. Reported rounds ask why ad tech and the biggest AI threat to ads.[^71][^72][^73][^12]
 Q: What do you know about AppsFlyer?
 A: The leading mobile measurement firm, with ARR above $500M (Jan 2026) and over 15,000 brands. A sale at about $1.9B collapsed in Mar 2026, and a Series E of over $1B at a $2.7B valuation came on 22 Jun 2026. In India, Android is 94% of installs and install fraud averaged 12%, above 30% for finance apps.[^74][^75][^40]
 Q: What do you know about MoEngage?
-A: An Indian-founded engagement platform with nearly $100M of ARR (company claim, not confirmed), more than 1,350 brands and a $280M Series F in Nov and Dec 2025. Enterprise net retention is about 120% and about 45% of revenue comes from India and Southeast Asia. It bought Aampe on 23 Jun 2026, and the FY24 India entity earned Rs 311.5 crore with a Rs 15.4 crore loss.[^76][^77][^78][^79]
+A: An Indian-founded engagement platform with nearly $100M of ARR (a company claim), more than 1,350 brands and a $280M Series F in Nov and Dec 2025. Enterprise net retention is about 120% and about 45% of revenue comes from India and Southeast Asia. It bought Aampe on 23 Jun 2026, and the FY24 India entity earned Rs 311.5 crore with a Rs 15.4 crore loss.[^76][^77][^78][^79]
 Q: What do you know about CleverTap?
-A: The profitable Indian engagement platform: FY25 revenue Rs 523.1 crore, up 17.9%, and profit after tax Rs 48.6 crore (9.3% margin), with 2,000-plus brands claimed. Inc42 describes a valuation of about $800M (not confirmed) and a 20% to 25% growth outlook. Its risk is Braze under Salesforce winning Indian banks.[^80][^81][^82]
+A: The profitable Indian engagement platform: FY25 revenue Rs 523.1 crore, up 17.9%, and profit after tax Rs 48.6 crore (9.3% margin), with 2,000-plus brands claimed. Inc42 describes a valuation of about $800M (the company hasn't confirmed it) and a 20% to 25% growth outlook. Its risk is Braze under Salesforce winning Indian banks.[^80][^81][^82]
 Q: What did Braze report, and what did Salesforce agree to?
 A: FQ2 FY27 revenue was $227.2M, up 26.2%, with 2,789 customers, 361 above $500K, net retention of 110% and non-GAAP operating margin of 9.7%. On 20 Oct 2026 Salesforce agreed to pay $47.50 a share in cash, about $5.66B enterprise value or 7.7 times trailing revenue (the article's arithmetic), with closing expected in Salesforce's fiscal 2028.[^83][^84][^56]
 Q: What did Klaviyo report in Q3 2026, and what is its leak?
 A: Revenue was $387.2M, up 25% (Q4 guide about 21%), with over 211,000 customers, non-GAAP operating income of $56.9M (15%) and net retention of 108%, down from 110% in Q1. Growth outside the Americas slowed to 32% from 41%, and Shopify holds an option on 15.7M Klaviyo shares, so the platform tie is both a source of customers and a risk.[^85][^86]
 :::
-
 
 ::: sources
 Built on:

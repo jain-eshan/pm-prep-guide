@@ -25,18 +25,18 @@ answer_status: none
 
 # Should a phone scan with AI replace the on-site car inspection?
 
-After this case you can decide whether an artificial intelligence (AI) model should take over a job people do today, with the saving and the cost of its mistakes in rupees, in 30 minutes plus about 10 to score. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+Should an artificial intelligence (AI) model take over a job people do today? You'll practise answering it with the saving and the cost of its mistakes, both in rupees. Set aside 30 minutes, plus about 10 to score, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Cars24 can now run its inspection from a phone scan plus AI instead of an inspector on site. Should it?"
 
-**Setting.** Cars24, which buys used cars from sellers and resells them. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Auto, electric vehicles and energy brief](#i22-auto-ev-energy) covers the used-car business, and [AI product management](#b14-ai) covers how to judge a model's errors.
+**Setting.** Cars24, which buys used cars from sellers and resells them. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. The [Auto, electric vehicles and energy brief](#i22-auto-ev-energy) covers the used-car business, and [AI product management](#b14-ai) covers how to judge a model's errors.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,20 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About 20 minutes in: "The regional head says the inspector at the door is the brand. Sellers trust the person. What changes?" A strong candidate keeps the decision but changes what the visit is for, holds inspector numbers steady while data comes in, and names the seller-trust number that would make them pause.
+- About 20 minutes in: "The regional head says the inspector at the door is the brand. Sellers trust the person. What changes?" A strong candidate keeps the decision but changes what the visit is for. They hold inspector numbers steady while data comes in, and say which seller-trust number would make them pause.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you size the saving and the cost of being wrong before you choose, and whether you can say exactly what the AI sees, what it misses and what checks a number before it reaches a seller.
+Being wrong costs money here, and the interviewer wants to see you size that next to the saving before you choose. They'll also ask what exactly the AI sees, what it misses, and what checks a number before it reaches a seller.
 
 ### 2. The shape of a good answer
 
@@ -87,12 +86,12 @@ Whether you size the saving and the cost of being wrong before you choose, and w
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Replace, add or keep | Scan only, scan first with a human check, AI to speed up the inspector, or nothing | A comparison sized in rupees a month, against one stated criterion |
-| How much error to accept | Trust the model, or set a bar first | A break-even error rate worked out from the saving and the cost of one wrong quote |
-| What a rejection means | The scan turns risky cars away, or routes them to a person | A choice tested against the goal the interviewer gave |
-| How to move toward more automation | Switch at once, or earn it | Steps that each produce the evidence the next one needs, with a bar to pass |
+| Replace, add or keep | Scan only, scan first with a human check, AI to speed up the inspector, or nothing | You compared them in rupees a month, against one stated criterion |
+| How much error to accept | Trust the model, or set a bar first | You worked out a break-even error rate from the saving and the cost of one wrong quote |
+| What a rejection means | The scan turns risky cars away, or routes them to a person | You tested the choice against the goal the interviewer gave |
+| How to move toward more automation | Switch at once, or earn it | Each step produces the evidence the next one needs, and has a bar to pass |
 
 ### 4. Numbers worth reaching for
 
@@ -103,14 +102,14 @@ Whether you size the saving and the cost of being wrong before you choose, and w
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to size where today's inspection money goes before they choose, and ask how much of it buys nothing. They compare options that put the scan in different places, against one criterion said out loud. They work out the error rate at which their pick stops paying, and they keep a person wherever the model is blind and a wrong price is expensive. They treat full automation as something data must earn, and refuse a design that quietly cuts the cars bought.
+Strong answers tend to size where today's inspection money goes before they choose, and ask how much of it buys nothing. They compare options that put the scan in different places, against one criterion they've said out loud. They work out the error rate at which their pick stops paying, and they keep a person wherever the model can't see and a wrong price is expensive. Full automation waits until the data supports it, and they check that no option quietly reduces the number of cars bought.
 
 ### 6. Traps
 
-- Saying "the AI will detect it": say what the model sees, what it misses and what checks it.
-- Picking before sizing: put the waste and the break-even on the table first.
-- One option argued as a preference: compare options that put the scan in different places, against one criterion.
-- A stop number with no source: derive it from the break-even you sized.
+- "The AI will detect it": say what the model sees, what it misses and what checks it.
+- Picking before sizing: work out the waste and the break-even first.
+- Arguing for one option as a preference: compare options that put the scan in different places, against one criterion.
+- A stop number from nowhere: derive it from the break-even you sized.
 - Mixing lakh and crore: write the unit every time you say a number.
 
 ### 7. Check yourself after you try it
@@ -126,7 +125,7 @@ Strong answers tend to size where today's inspection money goes before they choo
 
 ## Score yourself
 
-This is a strategy case with an AI product inside it. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric), and the last row with the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a strategy case with an AI product inside it. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric), and the last row with the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
@@ -134,7 +133,7 @@ This is a strategy case with an AI product inside it. Score each row from 1 to 5
 | Decision quality | Picks a hybrid as a preference | A sized pick, the strongest objection answered, and the error rate that would flip it |
 | Structural clarity | Jumps from the goal to one design | Goal, options, sizes, pick, mechanism, metrics, each step feeding the next |
 | Genuine point of view | "Run a pilot and see" | A stated view on what the scan should and should not decide, with the reason |
-| Failure mode awareness | "The model will improve" | Names what the model cannot see, says what happens when it is unsure, and sets an evaluation bar before launch |
+| Failure mode awareness | "The model will improve" | Says what the model cannot see and what happens when it is unsure, and sets an evaluation bar before launch |
 
 ::: sources
 Built on:

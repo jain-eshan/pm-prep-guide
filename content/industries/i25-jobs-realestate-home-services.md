@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-24
-summary: "How job boards, property portals and home-services apps make money, who the players are, and the questions you will get."
+summary: "How job boards, property portals and home-services apps make money, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i25-jobs-realestate-home-services
@@ -16,23 +16,20 @@ tags: [industry-playbook, jobs-real-estate-and-services]
 
 # Jobs, real estate and home services
 
-Read this before any interview at Naukri, 99acres, Urban Company, NoBroker or a similar company, or any case about job sign-ups, fake listings or home bookings. In 15 minutes you will know who pays, where each model leaks, what PMs here worry about and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Before an interview at Naukri, 99acres, Urban Company or NoBroker, work out whether the company sells listings or runs the service itself. Your answer to almost anything they ask, from falling sign-ups to fake listings to a drop in revenue, depends on which one it is. This brief takes about 15 minutes and covers who pays, where each model loses money or trust, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** sell trust in a rare or urgent, high-stakes choice: a job, a home, a repair. The user wants certainty, and the paying side wants a qualified lead, meaning a person likely to act. Ask of any company here: is it an advertiser or an operator? An advertiser sells listings and the deal happens elsewhere. An operator takes the booking, payment and quality control inside its app.
+- **The job:** sell trust when someone has to make a rare or urgent choice that matters a lot: a job, a home, a repair. The user wants certainty, and the paying side wants a qualified lead, meaning a person likely to act. An advertiser sells listings and the deal happens elsewhere. An operator takes the booking, payment and quality control inside its app.
 - **The money:** advertisers such as Naukri (the job site owned by Info Edge) sell prepaid plans to recruiters. Info Edge's recruitment segment ran at a 59.1% operating margin (profit from running the business, as a share of revenue) in July to September 2026.[^1] Operators such as Urban Company take a cut of the booking. In the same quarter its India core, which leaves out instant home help, kept about ₹35 of revenue from every ₹100 customers booked and about ₹3.5 of EBITDA (operating profit before some costs).[^2]
-- **The fight now:** AI agents (software that does a task for you) are changing hiring on both sides. Recruit, the owner of Indeed, says the job-seeker agent is becoming a commodity and the hard part is handling applications.[^3] Urban Company is spending heavily on instant home help. Info Edge announced that founder Sanjeev Bikhchandani would return as group CEO on 3 Dec 2026, subject to shareholder approval.[^4]
-- **Say in an interview:** a listing business runs on price and trust, and fake listings damage the product. In services, repeat bookings and partner earnings decide the margin more than new users do. When search gets cheap, the value moves to verified supply and what happens after the click.
-- **Anchors:** Naukri, 99acres, Indeed, Urban Company, NoBroker and Zillow (the leading US property portal). Hiring software sits in the [HR tech](#i14-hr-tech-vertical-saas) brief and home loans in the [banking and lending](#i17-banking-lending-cards) brief.
+- **What's changing:** AI agents (software that does a task for you) are changing hiring on both sides. Recruit, the owner of Indeed, says the job-seeker agent is becoming a commodity and the hard part is handling applications.[^3] Urban Company is spending heavily on instant home help. Info Edge announced that founder Sanjeev Bikhchandani would return as group CEO on 3 Dec 2026, subject to shareholder approval.[^4]
+- **Companies to know:** Naukri, 99acres, Indeed, Urban Company, NoBroker and Zillow (the leading US property portal). Hiring software is in the [HR tech](#i14-hr-tech-vertical-saas) brief and home loans in the [banking and lending](#i17-banking-lending-cards) brief.
+
+For listings, my minute would be about price and trust, because every fake listing damages the product. For services, I'd say that repeat bookings and partner earnings decide the margin more than new users do. I also think that as search gets cheap, the value moves to verified supply and to what happens after the click, and that applies to both.
 
 ## How the money flows
 
-A recruiter pays before the hire and finishes it outside the site. This is the path on a job board.
+A recruiter pays before the hire and finishes it outside the site. On a job board the path looks like this:
 
 ```diagram
 type: flow
@@ -45,9 +42,9 @@ steps:
   - Offer and join | The platform usually does not see it and earns no extra fee
 ```
 
-A home booking runs differently: the customer pays in the app, the platform picks a verified worker (the partner), takes its fee and pays the rest out.
+A home booking runs differently. The customer pays in the app, and the platform picks a verified worker (the partner), takes its fee and pays the rest out.
 
-| Revenue line | Who pays | What the research shows |
+| Revenue line | Who pays | Size, with date |
 |---|---|---|
 | Prepaid recruiter plans (Naukri) | Employers and staffing consultants | Recruitment billings of ₹613.8 crore, July to September 2026, up 12.6%[^5] |
 | Pay per click or apply (Indeed) | Employers | Recruit's HR Technology revenue of US$3.07 billion, July to September 2026, up 27.5%[^6] |
@@ -55,11 +52,11 @@ A home booking runs differently: the customer pays in the app, the platform pick
 | Cut of the booking (Urban Company) | Households; partners are paid from it | India core revenue of about 35% of net transaction value, same quarter[^2] |
 | Success fee on a closed deal (Zillow) | Property agents | 15 to 40% of the agent's commission, from one source[^9] |
 
-Three terms to get right. Billings is the value of plans sold in a period; revenue is the part counted as the plan runs. Net transaction value (NTV) is the value of services booked after discounts and cancellations. FY27 is the year to March 2027, so its second quarter is July to September 2026.
+These terms are easy to mix up. Billings is the value of plans sold in a period, and revenue is the part counted as the plan runs. Net transaction value (NTV) is the value of services booked after discounts and cancellations. FY27 is the year to March 2027, so its second quarter is July to September 2026.
 
-The one sentence to remember: **an advertiser is paid before the outcome and cannot see it, while an operator owns the outcome and pays for it when it goes wrong.**
+The difference between the two models comes down to this: **an advertiser is paid before the outcome and cannot see it, while an operator owns the outcome and pays for it when it goes wrong.**
 
-The operator's problem shows up in instant home help, a booking for a worker within the hour. In July to September 2026, Urban Company's InstaHelp lost ₹279 an order on a net order value (the order after discounts) of ₹114.[^2] The primer's rough sum for cost per order is the worker's pay per hour divided by orders per hour, plus support and marketing. So the levers are a denser area, less idle time and a higher order value.
+You can see the operator's problem in instant home help, a booking for a worker within the hour. In July to September 2026, Urban Company's InstaHelp lost ₹279 an order on a net order value (the order after discounts) of ₹114.[^2] Cost per order is roughly the worker's pay per hour divided by orders per hour, plus support and marketing. So if I had to fix it, I'd look at a denser area, less idle time and a higher order value.
 
 ## The players
 
@@ -75,20 +72,20 @@ The operator's problem shows up in instant home help, a booking for a worker wit
 
 Full breakdowns: [Naukri](#i25-jobs-realestate-home-services-companies~naukri-info-edge), [Indeed](#i25-jobs-realestate-home-services-companies~indeed), [Apna](#i25-jobs-realestate-home-services-companies~apna), [Urban Company](#i25-jobs-realestate-home-services-companies~urban-company), [NoBroker](#i25-jobs-realestate-home-services-companies~nobroker), [99acres](#i25-jobs-realestate-home-services-companies~99acres), [MagicBricks](#i25-jobs-realestate-home-services-companies~magicbricks), [Housing.com](#i25-jobs-realestate-home-services-companies~housing-com), [Zillow](#i25-jobs-realestate-home-services-companies~zillow), [Redfin](#i25-jobs-realestate-home-services-companies~redfin), [Taskrabbit](#i25-jobs-realestate-home-services-companies~taskrabbit), [Thumbtack](#i25-jobs-realestate-home-services-companies~thumbtack) and [Justdial](#i25-jobs-realestate-home-services-companies~justdial). [Short cards](#i25-jobs-realestate-home-services-companies~short-cards) for 7 more.
 
-Full cards are on the [companies page](#i25-jobs-realestate-home-services-companies), with [MagicBricks](#i25-jobs-realestate-home-services-companies~magicbricks), [Housing.com](#i25-jobs-realestate-home-services-companies~housing-com), [Justdial](#i25-jobs-realestate-home-services-companies~justdial) and [short cards](#i25-jobs-realestate-home-services-companies~short-cards) for others.
+The [companies page](#i25-jobs-realestate-home-services-companies) also has [MagicBricks](#i25-jobs-realestate-home-services-companies~magicbricks), [Housing.com](#i25-jobs-realestate-home-services-companies~housing-com), [Justdial](#i25-jobs-realestate-home-services-companies~justdial) and [short cards](#i25-jobs-realestate-home-services-companies~short-cards) for others.
 
 ## What PMs here worry about
 
-- **Fake supply.** Fake jobs, leads and stale listings break trust. In an Indeed survey, 93% of Indian job seekers reported suspicious offers; the sample size was not stated.[^16]
-- **Replies, not volume.** A job with no recruiter call, or a property enquiry with no site visit, is a failed product. Recruit's [company card](#i25-jobs-realestate-home-services-companies~indeed) notes enterprise clients saying AI agents send 100 to 1,000 applications per role.
-- **The payer going direct.** Management at Info Edge said developers spend on Facebook and Google and send little to 99acres.[^13] Elsewhere the leak is a deal that closes on WhatsApp after the app has made the match.
+- **Fake supply.** Fake jobs, leads and stale listings break trust. In an Indeed survey, 93% of Indian job seekers reported suspicious offers, though it didn't give the sample size.[^16]
+- **Nobody replying.** If a job gets no recruiter call, or a property enquiry never becomes a site visit, the product has failed that user. Recruit's [company card](#i25-jobs-realestate-home-services-companies~indeed) notes enterprise clients saying AI agents send 100 to 1,000 applications per role.
+- **The payer going direct.** Management at Info Edge said developers spend on Facebook and Google and send little to 99acres.[^13] Elsewhere, the app makes the match and the deal then closes on WhatsApp.
 - **Instant help.** InstaHelp lost ₹174 crore on ₹71 crore of NTV in July to September 2026, while management calls the category winner-takes-most.[^2]
-- **Workers.** An average Urban Company partner took home ₹30,708 a month on about 97 hours in April to September 2026.[^2] Women workers on instant-service apps have reported harassment.[^17]
+- **How workers are treated.** An average Urban Company partner took home ₹30,708 a month on about 97 hours in April to September 2026.[^2] Women workers on instant-service apps have reported harassment.[^17]
 - **Rules.** The labour codes that took effect on 21 Nov 2025 make aggregators (platforms that connect workers and customers) pay about 1 to 2% of turnover, capped at 5% of worker payouts.[^18] Karnataka set a 1% welfare fee on each payout from 13 Feb 2026.[^19] Also know DPDP (India's data protection law) for resume and lead data, and RERA (the property regulator law) for registered projects and agents. The [primer](#i25-jobs-realestate-home-services-primer) goes through them.
 
 ## Metrics that matter
 
-For a job board, take the north star, the one number that shows users getting value, as **qualified responses per job posted**: an applicant who fits for the employer, and a real reply for the person who applied. The money follows as billings, which is paying customers times price.
+For a job board, I'd take the north star, the one number that shows users getting value, as **qualified responses per job posted**. For the employer that's an applicant who fits, and for the person who applied it's a real reply. The money follows as billings, which is paying customers times price.
 
 ```diagram
 type: tree
@@ -109,24 +106,24 @@ tree: |
       Shortlisting tools
 ```
 
-If applications per posting fall while live jobs rise, the same seekers may be spread over more jobs, so compare seeker traffic with job supply before you change the matching.
+One pattern worth knowing is applications per posting falling while live jobs rise. The same seekers may just be spread over more jobs, so compare seeker traffic with job supply before you change the matching.
 
-For a property portal, swap in qualified leads per listing and the share that become site visits. For a home-services operator, watch repeat bookings; the company card uses NTV per active customer per year. Guardrails: fake listing rate, complaint and refund rates, cancellations, ratings, partner earnings per hour and loss per instant order.
+For a property portal, swap in qualified leads per listing and the share that become site visits. For a home-services operator, watch repeat bookings, or NTV per active customer per year, which the company card uses. Across all of them, the guardrails are fake listing rate, complaint and refund rates, cancellations, ratings, partner earnings per hour and loss per instant order.
 
 ## Questions you will get
 
-The [questions page](#i25-jobs-realestate-home-services-questions) has them all, with sources and a way into each. RCA means root cause analysis: finding why a number moved. Practice marks a prompt from a handbook's list or this guide, not a reported interview.
+The first seven were reported by candidates, two of them on Aced, a question bank. The next two are from a handbook's practice list, and the last is mine, with invented numbers. You'll find all of them on the [questions page](#i25-jobs-realestate-home-services-questions), with sources and a way into each.
 
-1. **"Sign-ups on naukri.com are falling. Find the cause."** Reported: a product manager interview, round 2; the company is not recorded.[^20] Way in: rule out a tracking change, then split by new and returning, device and source.
-2. **"How can UrbanClap gain share in on-demand house cleaning as competition rises?"** Reported: UrbanClap (now Urban Company), PM, round 1.[^21] Way in: pick one customer segment and one lever tied to repeat before listing ideas.
-3. **"A home-services company's revenue is falling. Find the reasons and propose growth."** Reported: ThoughtSpot, round 2, a case about Urban Company.[^22] Way in: break it into customers, frequency and order value, then cut by city tier and category.
-4. **"Plan the market entry of a real estate or brokerage platform and find the root of customer pain."** Reported: Product Associate, round 2.[^23] Way in: start with the user's pain, then who pays, then one city and segment.
-5. **"Why Housing.com, and where do you want to be in five years?"** Reported: Housing.com, round 2.[^24] Way in: check where the announced sale to Aurum PropTech stands, then tie your motive to the work.
-6. **"Listings on a jobs marketplace are up 20% but employer response time to applicants fell 20%. What do you do?"** Reported on Aced, a question bank: Meta (Facebook Jobs), last asked Oct 2024. [Aced](https://www.aced.io/questions/4367) Way in: ask what "fell" means, since a shorter response time would be good news; then compare job supply with employers' capacity to reply.
-7. **"Estimate how many people look for a job online each month in India."** Reported on Aced: Google, adapted, last asked Jan 2024. [Aced](https://www.aced.io/questions/3681) Way in: working-age population, share actively looking, share online, then a sanity check against resume counts.
-8. **"Improve LinkedIn's job matching for fresh graduates."** A handbook practice prompt.[^25] Way in: name the moment a fresher gets stuck, then pick one fix and its metric.
-9. **"Should Swiggy expand into home services?"** A handbook practice prompt.[^26] Way in: compare build, buy and partner on how often people book, margin and worker supply.
-10. **"Naukri raises recruiter plan prices 15% and renewals drop 4 points. Keep, roll back or split?"** This guide's practice prompt; the numbers are invented. Way in: price times customers kept, split by customer size.
+1. **"Sign-ups on naukri.com are falling. Find the cause."** Reported in round 2 of a product manager interview, company not recorded.[^20] This is a root cause analysis (RCA), so rule out a tracking change, then split by new and returning, device and source.
+2. **"How can UrbanClap gain share in on-demand house cleaning as competition rises?"** Reported at UrbanClap (now Urban Company), PM, round 1.[^21] Before listing ideas, pick one customer segment and one thing you could change that makes them book again.
+3. **"A home-services company's revenue is falling. Find the reasons and propose growth."** Reported at ThoughtSpot, round 2, a case about Urban Company.[^22] Break revenue into customers, frequency and order value, then cut by city tier and category.
+4. **"Plan the market entry of a real estate or brokerage platform and find the root of customer pain."** Reported for a Product Associate role, round 2.[^23] I'd begin with the user's pain and who pays to fix it. Then choose one city and one segment.
+5. **"Why Housing.com, and where do you want to be in five years?"** Reported at Housing.com, round 2.[^24] Check where the announced sale to Aurum PropTech stands before you go in, and tie your reasons to the work itself.
+6. **"Listings on a jobs marketplace are up 20% but employer response time to applicants fell 20%. What do you do?"** Reported on Aced at Meta (Facebook Jobs), last asked Oct 2024. [Aced](https://www.aced.io/questions/4367) Ask what "fell" means, since a shorter response time would be good news. Then compare job supply with how many applicants employers can reply to.
+7. **"Estimate how many people look for a job online each month in India."** Reported on Aced at Google, adapted, last asked Jan 2024. [Aced](https://www.aced.io/questions/3681) Go from working-age population to the share actively looking to the share online, and check the result against resume counts.
+8. **"Improve LinkedIn's job matching for fresh graduates."** Name the moment a fresher gets stuck, then pick one fix and its metric.[^25]
+9. **"Should Swiggy expand into home services?"** Compare build, buy and partner on how often people book, the margin and worker supply.[^26]
+10. **"Naukri raises recruiter plan prices 15% and renewals drop 4 points. Keep, roll back or split?"** Multiply price by customers kept, and do it separately for each customer size.
 
 ## Go deeper
 

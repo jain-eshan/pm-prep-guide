@@ -25,13 +25,13 @@ answer_status: none
 
 # Signups are up and renewals are down: is the CEO right?
 
-In 30 minutes you practise testing a boss's confident reading of a falling renewal rate before you agree or disagree. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+What do you say when your CEO has already decided what a falling number means? In this case you'll test her confident reading of a renewal rate before you agree or disagree. It takes 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Jeevansathi's paid signups are up 20% this year and its renewals are down. The CEO says that is good news: more people are finding a partner and leaving. How would you decide whether she is right?"
 
-**Setting.** Jeevansathi, the matchmaking app run by Info Edge. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services) covers Info Edge.
+**Setting.** Jeevansathi, the matchmaking app run by Info Edge. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. You can read about Info Edge in the [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services).
 
 ## Interviewer kit
 
@@ -58,19 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Fifteen minutes in: "Renewals take six months to show, and the board meets in two weeks. What do you bring?" A strong candidate brings evidence that exists today, split by plan group: renewal for the cohorts of the new plan that have already expired, and an early signal for the newest cohorts. They do not bring blended renewal.
+- Fifteen minutes in: "Renewals take six months to show, and the board meets in two weeks. What do you bring?" A strong candidate brings evidence that exists today, split by plan group: renewal for the cohorts of the new plan that have already expired, and an early signal for the newest cohorts. They leave blended renewal out.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you split a blended number before you judge it, and whether you can tell a change in the mix of members from a change in how each group behaves.
+A blended number can fall even when nothing got worse inside any group. The interviewer wants to see you split it before you judge it, and tell a change in the mix of members from a change in how each group behaves.
 
 ### 2. The shape of a good answer
 
@@ -78,7 +78,7 @@ Whether you split a blended number before you judge it, and whether you can tell
 |---|---|---|
 | Clarify | Who is counted in each number, and over what window? | About a tenth |
 | Two stories | What does the CEO's story predict in the data, and what would a rival story predict? | About a sixth |
-| Pick the cut | Which one split separates the stories, and why that one? | About a tenth |
+| Pick the split | Which one split separates the stories, and why that one? | About a tenth |
 | Do the sums | Does the split add back up to the headline number, on the right base? | About a sixth |
 | Verdict | What do I conclude, and what part of the other side is still true? | About a tenth |
 | Metric | What one number cannot rise while members get worse off? | About a fifth |
@@ -86,36 +86,36 @@ Whether you split a blended number before you judge it, and whether you can tell
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Agree or disagree early | Call it good or bad from a revenue view, or hold the verdict | No verdict until each story has a prediction and a result that would kill it |
-| Which cut first | Ask for ten cuts, or one with a reason | One cut that separates mix from rate, asked for with the reason said aloud |
-| Which base for "found a match" | Divide by renewers, or by leavers | Leavers are the base for leaving; say the unit before the number |
-| What to track | Renewal, signups, billings, or a member outcome | A number that cannot rise while members are worse off, with its definition guarded against nudges |
+| Agree or disagree early | Call it good or bad from a revenue view, or hold the verdict | You gave no verdict until each story had a prediction and a result that would rule it out |
+| Which split first | Ask for ten splits, or one with a reason | You asked for one split that separates mix from rate, and said why |
+| Which base for "found a match" | Divide by renewers, or by leavers | You used leavers as the base for leaving, and said the unit before the number |
+| What to track | Renewal, signups, billings, or a member outcome | The number can't rise while members are worse off, and its definition is guarded against nudges |
 
 ### 4. Numbers worth reaching for
 
-- Blended renewal: renewers in each plan group added up, divided by all signups. Check it lands on the headline.
+- Blended renewal: renewers in each plan group added up, divided by all signups. Check it matches the headline.
 - Leavers: signups x (1 minus renewal). Members who left happy: leavers x the found-match share.
 - Any outcome metric you propose: its numerator, its denominator (one signup month) and a window long enough to cover the longest plan term.
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to hold the verdict until each story has a result that would kill it. They ask what changed this year in who joins and what they buy, then pick one split that tells a change in the groups apart from a change inside them. They concede what is true in the CEO's view and say what would change their mind. They refuse to settle a question about members with a revenue number.
+Strong answers tend to hold the verdict until each story has a result that would rule it out. They ask what changed this year in who joins and what they buy, then pick one split that tells a change in the groups apart from a change inside them. They admit what is true in the CEO's view and say what would change their mind. They look for evidence about members to answer a question about members, because revenue can't settle it.
 
 ### 6. Traps
 
-- A verdict before the data: write each story's prediction and killing result first.
-- Fishing for data: ask for one cut and say what it will tell you.
-- The wrong base: found-match is a share of leavers, not of renewers. Say the unit.
+- A verdict before the data: first write down each story's prediction, and the result that would rule it out.
+- Fishing for data: ask for one split and say what it will tell you.
+- The wrong base: found-match is a share of leavers, so say the unit and don't apply it to renewers.
 - Checks the product cannot see: use what it records, such as survey answers, contact exchanges and profile pauses.
 - A metric that rewards churn: if your number rises when unhappy members leave quietly, pick another.
 
 ### 7. Check yourself after you try it
 
 - Did I define both numbers before I gave any view?
-- Did each story come with a prediction and a result that would kill it?
-- Did my cut add back up to the headline number?
+- Did each story come with a prediction and a result that would rule it out?
+- Did my split add back up to the headline number?
 - Did I use leavers as the base for "found a match"?
 - Could my metric rise while members get worse off, and did I say how I would catch that?
 - Under the two-week deadline, did I bring evidence that exists today, split by plan?
@@ -123,14 +123,14 @@ Strong answers tend to hold the verdict until each story has a result that would
 
 ## Score yourself
 
-This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Six clarifiers at once, then a guess that it is good news | Two stories with predictions, one cut asked for with a reason, and the direction changes when the data lands |
+| Investigation | Six clarifiers at once, then a guess that it is good news | Two stories with predictions, one split asked for with a reason, and a change of direction when the data comes in |
 | Metric judgment | "Track renewal and signups" | A metric tied to what members came for, with how it could be gamed and a guardrail so the old business cannot quietly slip |
 | Execution | "Run an A/B test and see" | One change for one group, one signup month, a success rule, and what a flat result would mean |
-| Communication | Says the CEO is wrong without the sum behind it | States the verdict, the sum that supports it and the part of her view that holds |
+| Communication | Says the CEO is wrong without the sum behind it | States the verdict, the sum that supports it and the part of her view that is right |
 | Curiosity | Accepts the found-match share without asking its base | Asks where this year's extra signups came from and whether they replaced existing buyers, and says how that changes the sum |
 
 ::: sources

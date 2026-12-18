@@ -19,13 +19,9 @@ tags: [industry-playbook, auto-ev-and-energy]
 
 Part of the [Auto, EV and energy](#i22-auto-ev-energy) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
-Seven views from the people and publications that shape talk on Indian EVs, used cars and the Tesla and Ola comparison, read on 20 Nov 2026. The rest are public pages, and a few of those were read through a page summary. Everything else is paraphrase. Mahindra, BYD, Tata Power, Statiq and Spinny founder items were not checked. No timestamps exist for article-based items.
+Seven views from the people and publications that shape talk on Indian EVs, used cars and the Tesla and Ola comparison. The rest are public pages, and a few of those were read through a page summary. Everything else is paraphrase. No timestamps exist for article-based items.
 
 1. **Elon Musk, CEO of Tesla, with CFO Vaibhav Taneja and Ashok Elluswamy. Q3 2026 earnings call, 21 Oct 2026.** Musk said the main driver of demand is Full Self-Driving, and Taneja said more than 75 percent of North American deliveries came with a paid FSD sign-up at delivery and FSD has over 1.7 million paid customers, half on subscriptions. Cybercab, Musk said, is mainly a transport-as-a-service product, not one for personal ownership, with the Austin fleet up about tenfold in a month and Dallas next. Energy is the quiet story: 13.7 GWh of storage deployed, energy gross margin up from 20.4 to 33.1 percent (partly tariff refunds and warranty adjustments, by Taneja's own caveat), and Megapacks almost sold out for 2027. The call did not mention India. Use for any Tesla strategy answer: the car is becoming the distribution channel for a software subscription and a robotaxi network, and the grid business funds it. Roughly, in their words: "The biggest driver for demand is Full Self-Driving." Affects: Tesla, Uber (AV partners), Google (Waymo), Tata Power (storage), Ola Electric (Mahashakti).[^1][^2]
 
@@ -46,7 +42,6 @@ Seven views from the people and publications that shape talk on Indian EVs, used
 - Entrackr via the same piece: Cars24 FY25 operating scale Rs 6,233 crore (down 10 percent), loss Rs 543 crore, against Cars24's own adjusted H1 FY26 numbers in item 4. The two bases differ (statutory against adjusted), so do not compare them directly.[^9]
 - The Ken, "Tesla is almost in India, but who cares for its cars?", 20 May 2025 (subscriber article): India cut the import duty on premium EVs from 110 to 15 percent "with riders", yet Musk sees an immature component base, so a factory is not coming; older than the 2026 India showroom news, so use only for the factory-versus-import argument.[^14]
 - The Ken morning email, 30 Apr 2024 (teaser only): Uber planned 5,000 EVs on the road but had about 1,800, and Tata Motors supplied over 70 percent of four-wheeler EVs sold the previous year. Dated, use for the fleet-EV hesitation theme (maintenance, charging, subsidy changes), not for current numbers.[^15]
-
 
 ::: sources
 Built on:

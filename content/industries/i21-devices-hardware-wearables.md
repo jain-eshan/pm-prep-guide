@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-20
-summary: "How phones, watches, rings and smart speakers make money, why memory chip costs reset 2026, who the players are, and the questions you will get."
+summary: "How phones, watches, rings and smart speakers make money, why memory chip costs changed 2026, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i21-devices-hardware-wearables
@@ -16,23 +16,20 @@ tags: [industry-playbook, devices]
 
 # Devices, hardware and wearables
 
-Read this before any interview at a phone, wearable or smart-home company, or any case about launch pricing, returns or a health feature on a watch. In 15 minutes you will know how the money moves, what PMs here worry about, and the questions you are likely to get. Five depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Once a phone or a watch has shipped, you can't change the parts in it. That's the biggest difference between a device interview and an app interview, whether you're asked to price a smart speaker, design a fridge for the blind or explain a jump in returns. In about 15 minutes this brief takes you through how the money moves, what PMs here worry about, and the questions you're likely to get at a phone, wearable or smart-home company. The five longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
 - **The job:** sell a box with sensors and a screen once, then keep the owner. The phone is the hub. The watch, ring and earbuds collect heart rate, sleep and movement. Speakers and e-readers are often sold close to cost to build a shopping or subscription habit.
 - **The money:** it depends on who owns the platform (the operating system, store and services). Apple's gross margin (the share of sales left after the cost of making and delivering) was 47.9% across the company in the September 2026 quarter, about 1 point of it from tariff refunds.[^1][^2] Xiaomi's smartphone gross margin was 8.5% in April to June 2026.[^3]
-- **The fight now:** memory chips. They became the biggest swing in the bill of materials (the cost of all the parts), so phones got dearer and fewer sold. India's shipments fell 20% to 26% in July to September 2026, depending on the research firm.[^4][^5]
-- **Say in an interview:** a hardware PM cannot change the parts after launch, so each feature has to survive a fixed parts cost and years of software updates. The box is the way in; what attaches to it often pays more.
-- **Anchors:** Apple, Samsung, Google Pixel, Amazon (Echo and Kindle), Garmin and Oura, with boAt in India. Related briefs: [payments and UPI](#i01-payments-upi), [e-commerce](#i03-ecommerce-marketplaces), [Google](#i07-google-ecosystem), [consumer AI](#i10-consumer-ai), [healthcare](#i19-healthcare-pharma), [retail](#i23-retail-fmcg-supply-chain) and [telecom](#i24-telecom-super-apps).
+- **What's changing:** the price of memory chips. They became the biggest swing in the bill of materials (the cost of all the parts), so phones got dearer and fewer sold. India's shipments fell 20% to 26% in July to September 2026, depending on the research firm.[^4][^5]
+- **Companies to know:** Apple, Samsung, Google Pixel, Amazon (Echo and Kindle), Garmin and Oura, with boAt in India. Related briefs: [payments and UPI](#i01-payments-upi), [e-commerce](#i03-ecommerce-marketplaces), [Google](#i07-google-ecosystem), [consumer AI](#i10-consumer-ai), [healthcare](#i19-healthcare-pharma), [retail](#i23-retail-fmcg-supply-chain) and [telecom](#i24-telecom-super-apps).
+
+In a one-minute answer, I'd explain that a hardware PM works with a fixed parts cost and years of software updates, so a feature has to make sense against both. I'd also say that the box is how you win the customer, and that what they attach to it often pays more.
 
 ## How the money flows
 
-An Indian phone purchase is a price and credit decision, often made with a shop and a shopping app open at once. EMI (equated monthly instalment, paying in monthly parts) sits in the middle.
+Buying a phone in India is a decision about price and credit, often made with a shop and a shopping app open at once. Look at where EMI (equated monthly instalment, paying in monthly parts) comes in:
 
 ```diagram
 type: flow
@@ -47,7 +44,7 @@ steps:
   - Later | Accessories, subscriptions, a repair or a trade-in
 ```
 
-| Revenue line | Who pays | What the figures show |
+| Revenue line | Who pays | Size, with date |
 |---|---|---|
 | Premium phones | Buyer, via EMI or exchange | Apple's iPhone revenue was US$ 57.58 billion, up 17%, in the September 2026 quarter[^1] |
 | Mass Android phones | Price-sensitive buyer | Xiaomi shipped 31.2 million phones in April to June 2026, down 26.5%[^3] |
@@ -57,9 +54,9 @@ steps:
 | Home devices | Buyer pays little; shopping and subscriptions earn later | Amazon reports no unit or profit line for Echo or Kindle[^9] |
 | Memory chips | Phone and server makers | Samsung's chip division earned KRW (Korean won) 106.5 trillion of operating profit in July to September 2026[^10] |
 
-The one sentence to remember: **the box gets you in, what attaches to it pays you back, and memory now decides what the box costs.**
+Three parts to remember: **the box gets you in, what attaches to it pays you back, and memory now decides what the box costs.**
 
-For any device case, write the profit per unit: price after discount, minus parts, channel margin, returns and warranty, plus what the owner buys later. No company discloses all of these for one phone or watch, so state your assumptions.
+In any device case, I'd write out the profit per unit: price after discount, minus parts, channel margin, returns and warranty, plus what the owner buys later. No company discloses all of these for one phone or watch, so say what you're assuming.
 
 ## The players
 
@@ -80,16 +77,16 @@ More on [OnePlus](#i21-devices-hardware-wearables-companies~oneplus), [Nothing](
 
 ## What PMs here worry about
 
-- **Parts cost after the plan is fixed.** Counterpoint, a research firm, found memory was 43% of the parts cost of a phone selling to retailers below US$ 200, early in 2026.[^20] Apple priced the iPhone 18 Pro US$ 100 higher.[^21] The levers are price, memory size and which features to cut.
+- **Parts cost after the plan is fixed.** Counterpoint, a research firm, found memory was 43% of the parts cost of a phone selling to retailers below US$ 200, early in 2026.[^20] Apple priced the iPhone 18 Pro US$ 100 higher.[^21] A PM can change the price, the memory size or which features get cut.
 - **Credit and waiting buyers.** Only 60% to 70% of logged EMI loan applications were approved around Diwali 2026, and offline phone volumes fell nearly 40% in the week before Dhanteras as buyers waited for offers.[^22]
 - **A fix that hurts.** In July 2025 Google pushed a mandatory over-the-air update (software sent to the phone) that cut battery capacity and charging speed on some Pixel 6a phones because of overheating risk. It offered a free battery replacement.[^23]
-- **Stock that looks like sales.** Shipments count phones sent to shops, not bought. Watch sell-through (bought by real people) and weeks of unsold stock.
-- **Health claims.** Apple's high blood pressure alert catches 41.2% of cases and correctly clears 92.3% of people without it, in a study of about 1,860 people.[^24] A wellness tip and a medical claim fall under different rules, so wording is a product decision.
+- **Stock that looks like sales.** Shipments count phones sent to shops, whether or not anyone bought them. Watch sell-through (bought by real people) and weeks of unsold stock.
+- **Health claims.** Apple's high blood pressure alert catches 41.2% of cases and correctly clears 92.3% of people without it, in a study of about 1,860 people.[^24] A wellness tip and a medical claim fall under different rules, so the PM has to care about the wording.
 - **Health data.** Under India's Digital Personal Data Protection (DPDP) Act, the main duties start on 13 May 2027.[^25]
 
 ## Metrics that matter
 
-The north star, the one number that shows users getting value, is **active devices**: devices switched on and still in use. Pair it with gross profit per active device, which shows whether that use pays.
+The north star, the one number that shows users getting value, is **active devices**, meaning devices switched on and still in use. Pair it with gross profit per active device, which shows whether that use pays.
 
 ```diagram
 type: tree
@@ -110,24 +107,24 @@ tree: |
       Accessories, services and subscriptions
 ```
 
-If activations rise after a sale but devices in use at day 90 do not, use the tree to check the first week (data move, battery, heat) and who bought on discount before you touch the launch price. For a ring or band with a membership, watch paid members and churn (the share who cancel).
+Sometimes activations rise after a sale but devices in use at day 90 don't. Before you touch the launch price, check the first week (data move, battery, heat) and who bought on discount. For a ring or band with a membership, watch paid members and churn (the share who cancel).
 
-Guardrails: crash and overheating reports per 1,000 units, returns by reason, weeks of unsold stock, and how many older devices still get updates.
+Your guardrails are crash and overheating reports per 1,000 units, returns by reason, weeks of unsold stock, and how many older devices still get updates.
 
 ## Questions you will get
 
-The [questions page](#i21-devices-hardware-wearables-questions) has 35, with sources and a way into each. APM means associate product manager.
+Six of these were reported by candidates, the next two are from a casebook, and the last two I've added for practice. The [questions page](#i21-devices-hardware-wearables-questions) has 35, with sources and a way into each. APM means associate product manager.
 
-1. **"Design Alexa for housewives."** Reported: APM round 2; the question list shows no company, and the detailed entry files it under BrowserStack.[^26] Way in: replace the label with one real person and one busy hour of the day, then offer a bold idea.
-2. **"Name your favourite physical product, an Apple Watch, and carry its features to the IRCTC app."** Reported: Games24x7, PM-2 round 1.[^27] Way in: carry over the job each feature does, such as a glanceable alert, not the hardware.
-3. **"Design a fridge for the blind."** Reported: Microsoft, PM round 1.[^28] Way in: walk through find, identify and check freshness, and say plainly what you do not know about hardware.
-4. **"Samsung wants to earn from pre-loaded apps on its phones. How do you approach it?"** Reported: Darwinbox, PM2 round 2.[^29] Way in: decide whether to do it at all, then which price bands, which apps and what revenue split, with user trust as the limit.
-5. **"A fitness app sends notifications to drive adoption. When would they fail or backfire?"** Reported: Darwinbox, PM2 round 2.[^30] Way in: split by time, place, activity and device, including a watch and phone buzzing together.
-6. **"Estimate how many iPhones there are in Chennai."** Reported: APM round 1; the question list shows no company, and the detailed entry files it under Media.net.[^31] Way in: ask whether they mean owned or sold in a year, then check against Apple's India total.
-7. **"How would you price Apple Home, a smart speaker?"** Casebook prompt.[^32] Way in: a speaker is a door to other products, so weigh parts cost, rival prices and what the household buys later.
-8. **"How would you improve Kindle?"** Casebook prompt.[^33] Way in: ask what "improve" means first: more reading, more users or more book sales.
-9. **"Returns on a new Indian smartwatch doubled in a quarter. Find the cause."** This guide's practice prompt. Way in: measure returns over units sold by the week they shipped, then sort by reason.
-10. **"Memory prices are up about 350%. Should a phone maker raise price, cut specs or absorb it?"** This guide's practice prompt, using IDC's year-on-year figure.[^34] Way in: answer per price band, since the cheapest buyers leave first.
+1. **"Design Alexa for housewives."** Reported in an APM round 2, which the handbook files under BrowserStack.[^26] "Housewives" is a label, so replace it with one real person and one busy hour of her day. Then offer a bold idea.
+2. **"Name your favourite physical product, an Apple Watch, and carry its features to the IRCTC app."** Reported at Games24x7, PM-2 round 1.[^27] You can't carry over the hardware. Take the job each feature does, such as a glanceable alert, and find where it would help on IRCTC.
+3. **"Design a fridge for the blind."** Reported at Microsoft, PM round 1.[^28] Go through finding food, identifying it and checking it's fresh. If you don't know something about the hardware, say so plainly.
+4. **"Samsung wants to earn from pre-loaded apps on its phones. How do you approach it?"** Reported at Darwinbox, PM2 round 2.[^29] I'd first decide whether to do it at all, with user trust as the limit. Then choose the price bands, the apps and the revenue split.
+5. **"A fitness app sends notifications to drive adoption. When would they fail or backfire?"** Reported at Darwinbox, PM2 round 2.[^30] Split by time, place, activity and device. Don't miss the case where a watch and a phone buzz together.
+6. **"Estimate how many iPhones there are in Chennai."** Reported in an APM round 1, which the handbook files under Media.net.[^31] Ask whether they mean owned or sold in a year, then check your number against Apple's India total.
+7. **"How would you price Apple Home, a smart speaker?"** A speaker is a way to sell the household other products, so weigh parts cost, rival prices and what the household buys later.[^32]
+8. **"How would you improve Kindle?"** "Improve" could mean more reading, more users or more book sales, so ask which one first.[^33]
+9. **"Returns on a new Indian smartwatch doubled in a quarter. Find the cause."** Measure returns over units sold by the week they shipped, then sort by reason.
+10. **"Memory prices are up about 350%. Should a phone maker raise price, cut specs or absorb it?"** The figure is IDC's, year on year.[^34] Answer separately for each price band, since the cheapest buyers leave first.
 
 ## Go deeper
 

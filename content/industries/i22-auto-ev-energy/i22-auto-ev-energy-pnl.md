@@ -19,10 +19,6 @@ tags: [industry-playbook, auto-ev-and-energy]
 
 Part of the [Auto, EV and energy](#i22-auto-ev-energy) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Model P&Ls
 
 **A scooter maker and a car maker both sell a vehicle, yet in Q2 FY27 almost all of Ather's reported 4.9% EBITDA margin was other income (operations gave about 1 point), and Tata's passenger arm made 4.0% only because incentive income added about 2.5 points, so read the cost lines before you call either one profitable.**
@@ -88,7 +84,7 @@ Each subtotal is the sum of the rounded lines above it (checked in pnl1-check.tx
 
 **A Rs 14 lakh SUV gives about Rs 2.46 lakh to the taxman and the dealer, leaves Rs 2.48 lakh of gross profit that Rs 2.31 lakh of employee, R&D, warranty, selling and plant cost nearly consume, and reaches a 4.0% EBITDA margin only with about Rs 29,000 of PLI, so the maker lives on volume and mix, not on price.**
 
-Unit and base: one blended compact SUV at Rs 14 lakh ex-showroom (assumption), carrying 15% blended GST assuming 77% ICE or CNG at 18% and 23% EV at 5%, with Tata's EV mix at 23% in Q2 FY27[^6][^2]. A larger ICE SUV (above 4 m, 1,500 cc or more) pays 40%, so its tax share is higher[^6]. Tata's actual revenue per vehicle is about Rs 10.1 lakh across all models (calculated), well below this SUV. Tata does not disclose gross margin, average price or cost lines in the sources checked, so only revenue, EBITDA, EBIT, PLI and R&D are sourced; the rest are assumptions sized to land on the reported EBITDA. Shares are of net revenue.
+Unit and base: one blended compact SUV at Rs 14 lakh ex-showroom (assumption), carrying 15% blended GST assuming 77% ICE or CNG at 18% and 23% EV at 5%, with Tata's EV mix at 23% in Q2 FY27[^6][^2]. A larger ICE SUV (above 4 m, 1,500 cc or more) pays 40%, so its tax share is higher[^6]. Tata's actual revenue per vehicle is about Rs 10.1 lakh across all models (calculated), well below this SUV. Tata does not disclose gross margin, average price or cost lines, so only revenue, EBITDA, EBIT, PLI and R&D are sourced; the rest are assumptions sized to match the reported EBITDA. Shares are of net revenue.
 
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -97,7 +93,7 @@ Unit and base: one blended compact SUV at Rs 14 lakh ex-showroom (assumption), c
 | Dealer margin | -Rs 63,000 | -5.5% | Dealer share of the sticker; funds showroom, stock and test drives | Assumption: 4.5% of ex-showroom. A 2021 table put the industry at 4% to 5% and Tata at 3.74%[^13] |
 | **Net revenue** | **Rs 11,54,400** | **100%** | What the maker books on wholesale to the dealer | Tata PV revenue Rs 20,400 crore on 201,600 wholesales[^2][^3] |
 | Materials and bought-out parts | -Rs 9,06,200 | -78.5% | Steel, aluminium, electronics, tyres and, for an EV, the battery pack; variable | Assumption: 78.5%. Maruti ran 74.1% of net sales in Q2 FY27, up from 63.1%[^14]; add 4.4 points for a battery-heavy mix |
-| **Gross profit** | **Rs 2,48,200** | **21.5%** | Net revenue x (1 - material share); one point is Rs 11,544 a SUV | Not disclosed by Tata in the sources checked; derived from the lines above |
+| **Gross profit** | **Rs 2,48,200** | **21.5%** | Net revenue x (1 - material share); one point is Rs 11,544 a SUV | Not disclosed by Tata; derived from the lines above |
 | Employees | -Rs 51,900 | -4.5% | Payroll / vehicles; fixed | Assumption: 4.5% of revenue |
 | Expensed R&D | -Rs 13,900 | -1.2% | R&D charged to the P&L; the rest is capitalised and amortised later | H1 FY27 expensed R&D Rs 454 crore on revenue Rs 38,400 crore is 1.2% (calculated)[^2] |
 | Warranty and freight | -Rs 43,900 | -3.8% | Warranty claims per vehicle plus freight to the dealer; variable | Assumption: 3.8% of revenue |
@@ -220,7 +216,7 @@ Utilisation is the lever. Contribution per kWh is Rs 18 less Rs 10 power less Rs
 | 15% | 216.0 | 3,03,808 | 8.2 years |
 | 20% | 288.0 | 4,66,744 | 5.4 years |
 
-EBITDA breaks even at about 5.7% utilisation and a five-year payback needs about 21% (calculated). EVgo's average stall sold 283 kWh a day in Q3 2026[^37], which is the 20% row; its stalls are larger and the US price is higher, so treat it as a ceiling, not a target.
+EBITDA breaks even at about 5.7% utilisation and a five-year payback needs about 21% (calculated). EVgo's average stall sold 283 kWh a day in Q3 2026[^37], which is the 20% row; its stalls are larger and the US price is higher, so it is a ceiling rather than a target.
 
 How the operators compare:
 

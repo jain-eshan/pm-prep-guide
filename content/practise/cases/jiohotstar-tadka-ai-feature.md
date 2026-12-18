@@ -25,18 +25,18 @@ answer_status: none
 
 # Design an AI feature for JioHotstar's micro-drama section
 
-In 45 minutes you practise narrowing a wide-open "design an AI feature" brief to one viewer and one feature you can defend, with a plan for when the AI gets it wrong. Read the prompt, close the page and answer out loud for 40 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+"Design an AI feature" is so open that it's tempting to name something clever in the first minute. You'll practise narrowing it to one viewer and one feature you can defend, with a plan for when the AI gets it wrong. It takes 45 minutes. Read the prompt, close the page and answer out loud for 40 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "The head of Tadka wants one AI idea for the planning meeting. You are a PM at JioHotstar. Design an AI feature for Tadka, our vertical micro-drama section."
 
-**Setting.** An original case written for this guide, set at JioHotstar and adapted from Aced question 3691.[^1] Tadka launched inside the JioHotstar app in April 2026.[^2] Give yourself 45 minutes, the length of a typical big-tech product case. The [Streaming, music and entertainment brief](#i09-streaming-music-entertainment) and the [AI module](#b14-ai) give you the background.
+**Setting.** This is an original case written for the guide, set at JioHotstar and adapted from Aced question 3691.[^1] Tadka launched inside the JioHotstar app in April 2026.[^2] Take 45 minutes, the length of a typical big-tech product case. The [Streaming, music and entertainment brief](#i09-streaming-music-entertainment) and the [AI module](#b14-ai) give you the background.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Everything in this table is invented for this case, including Tadka's format and its studio deals, except the news row. Viewer numbers are an index per 100 first-time viewers, not real Tadka figures, and they add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Everything in this table is invented for this case, including Tadka's format and its studio deals, except the news row. Viewer numbers are an index per 100 first-time viewers, not real Tadka figures, and they add up with each other.
 
 | If they ask about | Tell them |
 |---|---|
@@ -63,19 +63,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In solutions: "Legal says any AI change to an episode, audio or text, needs studio approval per title, and only 8 titles are approved at launch. What changes?" A strong candidate starts with those titles, keeps the test design, has a fallback for titles without approval and uses early results to win more approvals.
+- In solutions: "Legal says any AI change to an episode, audio or text, needs studio approval per title, and only 8 titles are approved at launch. What changes?" A strong candidate starts with those titles and keeps the test design. They have a fallback for titles without approval, and use early results to win more approvals.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you can turn a wide-open "design an AI feature" into one viewer, one measured gap and one feature, by asking for the funnel. Then whether you treat the AI as a system with a quality bar, a fallback and a human in charge.
+Asking for the funnel is what turns this brief into one viewer, one measured gap and one feature, and the interviewer is waiting to see if you ask. They also want you to treat the AI as a system that needs a quality bar, a fallback and a human in charge.
 
 ### 2. The shape of a good answer
 
@@ -91,12 +91,12 @@ Whether you can turn a wide-open "design an AI feature" into one viewer, one mea
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which viewer | The biggest group, all viewers, or a group named by why they watch | A group named by motivation, chosen because the funnel shows a gap for them that a product could close |
-| Which pain | Boredom, forgetting the story, not understanding the dialogue, distrust of the content | The pain backed by a gap in the funnel, asked for and sized, not assumed |
-| Which AI job | Generate new episodes, recap the story, translate or dub, give studios tools | A narrow job that fixes the picked pain and that studios can approve |
-| How to keep it honest | "The model is good", or a bar, a test, a fallback and a flag | A pass bar set before launch, a fallback when output is missing or flagged, and a label viewers can see |
+| Which viewer | The biggest group, all viewers, or a group named by why they watch | You grouped viewers by why they watch, and chose this group because the funnel shows a gap a product could close |
+| Which pain | Boredom, forgetting the story, not understanding the dialogue, distrust of the content | You asked for the funnel, and a gap of a known size backs the pain |
+| Which AI job | Generate new episodes, recap the story, translate or dub, give studios tools | The job is narrow, fixes the pain you picked, and studios can approve it |
+| How to keep it honest | "The model is good", or a bar, a test, a fallback and a flag | You set a pass bar before launch, a fallback when output is missing or flagged, and a label viewers can see |
 
 ### 4. Numbers worth reaching for
 
@@ -107,15 +107,15 @@ Whether you can turn a wide-open "design an AI feature" into one viewer, one mea
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask who drops off, and where, before choosing a feature, and they let the size of a gap pick the viewer. They give the AI one narrow job that studios can sign off title by title, with a plain fallback when the output fails. They tend to make the AI visible to the viewer and easy to switch off. They stay away from generating new content and from adding more notifications.
+Strong answers tend to ask who drops off, and where, before choosing a feature, and they let the size of a gap pick the viewer. They give the AI one narrow job that studios can approve title by title, with a plain fallback when the output fails. Viewers can see that AI was used and can switch it off easily. They stay away from generating new content and from adding more notifications.
 
 ### 6. Traps
 
 - Picking a feature before the funnel: ask where viewers drop and who drops, then pick.
-- Segments by age: a 22-year-old scroller and a 22-year-old story-seeker want different things. Cut by why they watch.
-- "The AI handles it": name the job, the bar, what a wrong output costs and what the viewer sees instead.
+- Segments by age: a 22-year-old scroller and a 22-year-old story-seeker want different things, so split by why they watch.
+- "The AI handles it": say what the job is, what the bar is, what a wrong output costs and what the viewer sees instead.
 - A metric that a worse product can raise: pair your finish metric with a guardrail on bad-output flags or on finishes in the original version.
-- Forgetting the studios: they approve every change. Say how you win them before the interviewer's changed constraint makes you.
+- Forgetting the studios: they approve every change, so say how you'll win them over before the interviewer's changed constraint makes you.
 
 ### 7. Check yourself after you try it
 
@@ -130,12 +130,12 @@ Strong answers tend to ask who drops off, and where, before choosing a feature, 
 
 ## Score yourself
 
-This is an AI product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), plus one row from the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an AI product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), plus one row from the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | User-centricity | "Young Indians who like short videos" | A viewer picked by motivation, a concrete moment where that viewer leaves, and the funnel gap that proves it |
-| Product taste | Three AI ideas that all fail on quality | Ideas on different levers, one pick tied to the measured gap, and a hard cut list for version one |
+| Product taste | Three AI ideas that all fail on quality | Ideas on different levers, one pick tied to the measured gap, and a firm list of what's dropped from version one |
 | Business acumen | Ignores studios, cost and the quarter | Gates the feature to the titles that matter most, handles studio approval and keeps cost in check |
 | Failure mode awareness | "We will use a good model" | A pass bar, a fallback, a viewer flag and a pre-launch test, raised before the interviewer asks |
 | Communication | Loses the goal when approvals shrink | Narrows the launch, keeps the metric and the stop number, and ends on what gets tested first |

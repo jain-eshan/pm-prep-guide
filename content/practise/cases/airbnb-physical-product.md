@@ -25,13 +25,13 @@ answer_status: none
 
 # Design a physical product for Airbnb
 
-After this case you can design a product that has to be built, shipped and repaired, not only coded, in 30 minutes plus about 10 to score. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+Most of us have only ever designed screens, and this prompt asks for an object that has to be built, shipped and repaired. You're practising how to think about all of that while still starting from a user. It takes 30 minutes, plus about 10 to score. Answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Design a physical product for Airbnb."
 
-**Setting.** Airbnb, the home-stay marketplace. Reported on Aced by candidates at Google.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Travel and hospitality brief](#i20-travel-hospitality) covers how stays are booked and run.
+**Setting.** Airbnb, the home-stay marketplace. Reported on Aced by candidates at Google.[^1] Take 30 minutes, the length of a typical campus case. For how stays are booked and run, see the [Travel and hospitality brief](#i20-travel-hospitality).
 
 ## Interviewer kit
 
@@ -58,19 +58,19 @@ Release a fact only when the candidate asks for it with a reason. The nights boo
 
 **Change one constraint.**
 
-- After the pick: "The chief financial officer says Airbnb will not subsidise any hardware. The host or the guest pays the full price, or it does not ship." A strong candidate changes the price or the build and keeps the user, rather than defending the same plan.
+- After the pick: "The chief financial officer says Airbnb will not subsidise any hardware. The host or the guest pays the full price, or it does not ship." A strong candidate keeps the user and changes the price or the build. They don't defend the same plan again.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you pick a user and a problem before you pick a gadget, and whether you treat hardware as hardware: made, certified, shipped, powered, returned.
+It's very easy to name a gadget in the first minute. The interviewer is checking whether you pick a user and a problem before that, and whether you remember that hardware has to be made, certified, shipped, powered and sometimes returned.
 
 ### 2. The shape of a good answer
 
@@ -86,12 +86,12 @@ Whether you pick a user and a problem before you pick a gadget, and whether you 
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Who it is for | Guests, hosts with many listings, or the host with one home | A user picked on a stated criterion, with a pain an object fixes better than the app |
-| Which moment | Arrival, the stay itself, or turnover after check-out | A moment that happens on every stay and that you can name the failure of |
-| How deep to go | Replace the door lock, add something beside it, or add a camera or sensor | A stated view on what the user must install or get permission for, and what a guest would accept |
-| Who pays | Airbnb subsidises it, the host buys it, or the guest pays | A price the user would accept, with the payback they would see |
+| Who it is for | Guests, hosts with many listings, or the host with one home | You picked on a stated criterion, and an object fixes their pain better than the app could |
+| Which moment | Arrival, the stay itself, or turnover after check-out | It happens on every stay, and you can say how it goes wrong |
+| How deep to go | Replace the door lock, add something beside it, or add a camera or sensor | You've said what the user must install or get permission for, and what a guest would accept |
+| Who pays | Airbnb subsidises it, the host buys it, or the guest pays | The user would accept the price, and you've shown how it pays them back |
 
 ### 4. Numbers worth reaching for
 
@@ -101,35 +101,35 @@ Whether you pick a user and a problem before you pick a gadget, and whether you 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to pick a user on a stated criterion rather than the biggest group, and they walk one stay from booking to check-out to find the handoff that fails often enough to matter. They test each idea against what hardware demands: setup, power, the internet dropping and returns. They refuse to put anything in a home that a guest would not want watching them, and they do not claim the object fixes problems it never touches.
+Strong answers tend to pick a user on a stated criterion, even when that isn't the biggest group. They follow one stay from booking to check-out until they find a handoff that fails often enough to matter. They test each idea against what hardware demands: setup, power, the internet dropping, returns. They don't put anything in a home that a guest would feel watched by, and they don't claim the object fixes problems it never touches.
 
 ### 6. Traps
 
-- Jumping to a smart lock: ask what exists and who it is for first.
+- Jumping to a smart lock: ask what already exists and who this is for first.
 - Designing for "travellers": pick one group with a stated reason.
 - Treating hardware like an app: cover certification, shipping, batteries, offline failure and returns.
-- A metric that does not match the goal: units sold is not "stays that end well".
-- Starting over when a constraint changes: say what survives and change only what must.
+- A metric that doesn't match the goal: units sold doesn't tell you whether stays ended well.
+- Starting over when a constraint changes: say what still holds and change only what must.
 
 ### 7. Check yourself after you try it
 
 - Did I ask what Airbnb has already shipped before ideas?
 - Did I pick one user on a criterion tied to the goal?
 - Did my problem sentence leave the fix out?
-- Did my ideas differ in how they work, not only in features?
+- Did my ideas differ in how they work, or only in features?
 - Did I answer how it is made, how it works offline and who pays when it breaks?
-- Did my main metric count stays that ended well rather than units sold?
+- Did my main metric count stays that ended well, or only units sold?
 :::
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "A branded gadget builds loyalty" | Ties the product to hosts staying on the platform and taking more bookings, and says who pays |
-| User-centricity | "Travellers who want convenience" | One user picked on a stated criterion, with the exact moment the problem bites |
-| Product taste | A smart lock, a smarter lock and a lock with a camera | Ideas that work in different ways, a pick defended on what the user must do to set it up, a short cut list |
+| User-centricity | "Travellers who want convenience" | One user picked on a stated criterion, with the exact moment things go wrong for them |
+| Product taste | A smart lock, a smarter lock and a lock with a camera | Ideas that work in different ways, a pick defended on what the user must do to set it up, and a short list of what got dropped |
 | Execution | "Engineering will figure out the hardware" | Factory, certification, offline behaviour, warranty and returns, in order |
 | Communication | Re-argues the pick when the constraint changes | Adjusts to the new constraint without starting over, and closes answer first |
 

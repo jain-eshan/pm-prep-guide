@@ -7,7 +7,7 @@ minutes: 30
 level: reference
 status: researched-unchecked
 as_of: 2026-10-11
-summary: Which framework card, answer structure and module to reach for per question type, an index of every card on the shelf, the weekly rhythm, and where each casebook keeps its practice cases, by page.
+summary: Find your question type, the cards and answer structure that go with it, and practice cases to try it on. It also lists every card in the guide, and the page where each casebook keeps its cases.
 prereqs: []
 group: shelf
 tags: [map, practice, drills, reference]
@@ -15,19 +15,19 @@ tags: [map, practice, drills, reference]
 
 # Question map and practice index
 
-This page is the front desk of the guide. Find your question type, jump to the cards, drill with the linked cases. Learning happens in the modules and cards. The casebooks are only for practice volume.
+If you have an interview coming up and you're not sure what to open, start here. Find your question type in the table, read the cards next to it, then go and do a case. I'd use the modules and cards to learn, and keep the casebooks for practice, because they're good for volume and much slower to learn from.
 
 ::: idea
-**The loop for every question type.** Cold try (5 minutes) in the module. Read the idea and the cards. Close the page and answer the check-yourself cards. Do one timed case from the practice ladder, out loud. Score yourself with the Coach's sheet rubric. Repeat the recall cards after 2, 7 and 21 days.
+**What to do for every question type.** Try the question in the module before you read anything (5 minutes). Read the idea and the cards. Then close the page and answer the check-yourself questions. Do one timed case from the practice ladder, out loud, and score yourself with the rubric on the Coach's sheet. Come back to the recall cards after 2, 7 and 21 days.
 :::
 
 ## How the references work
 
-A small number such as[^1] leads to a footnote that names the book and the page. Casebooks and handbooks are cited here, not hosted. If you need one, [ask for a copy through the contact section](/#contact). Cards link to each other in the text.
+A small number such as[^1] leads to a footnote that names the book and the page. Casebooks and handbooks aren't hosted here. If you need one, [ask for a copy through the contact section](/#contact). Cards link to each other in the text.
 
 ## Question type to cards
 
-Time boxes are suggestions from the modules' Coach's sheets, not book figures. Interviews run from about 20 to 90 minutes in the write-ups[^2][^3], so ask what you have.
+The timings are my suggestions from the modules' Coach's sheets, and they don't come from a book. In the write-ups, interviews run from about 20 to 90 minutes[^2][^3], so ask how long you have.
 
 | Question type | What it tests | Live answer | Cards to know | Answer structure | Module |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Time boxes are suggestions from the modules' Coach's sheets, not book figures. I
 
 ## Card index (every card on the shelf)
 
-Jump to any framework, metric or technical concept. The glossary [r5](#r5-glossary) holds the one-line terms.
+Jump to any framework, metric or technical concept. If you only need a one-line meaning, use the [glossary](#r5-glossary).
 
 **Discovery and design** (42)
 
@@ -78,7 +78,7 @@ Jump to any framework, metric or technical concept. The glossary [r5](#r5-glossa
 
 ## Practice index: where to find cases
 
-Do not read these to learn. Use them to practise, then score yourself with the module's rubric. Each book has its own style, so mix them.
+I wouldn't read these to learn. Use them to practise, then score yourself with the module's rubric. Each book has its own style, so it's worth mixing them.
 
 **IIMB Sigma casebook (transcript style, 60 cases)**
 - Product design, 20 cases:[^4]
@@ -99,7 +99,7 @@ Do not read these to learn. Use them to practise, then score yourself with the m
 
 **Others**
 - Decode and Conquer chapters: design[^46], estimation[^47], pricing[^48], metrics[^49], trade-offs[^50], market entry[^51], vision[^52], behavioural[^53]
-- Long Google-style answers, 12 questions:[^54] (YouTube conversion),[^55] (YouTube strategy),[^56] (ticketing). Use as a style reference, not a model answer.
+- Long Google-style answers, 12 questions:[^54] (YouTube conversion),[^55] (YouTube strategy),[^56] (ticketing). Read them for the style, and don't copy them as model answers.
 - ISB write-ups by company:[^57] onwards. Question list near the end:[^58]
 - FMS casebook index:[^59]
 - IIMB ConceptBook contents:[^60]
@@ -107,15 +107,15 @@ Do not read these to learn. Use them to practise, then score yourself with the m
 
 ## Weekly rhythm
 
-Your week-by-week plan is on the [Start page](#index): a two, six or twelve-week path, picked by a 15-minute self-test. Whatever the path, each week has the same shape: learn two or three question types, drill each one out loud on a timer, and end the week with a mock.
+Your week-by-week plan is on the [Start page](#index): a two, six or twelve-week path, picked by a 15-minute self-test. Whichever one you're on, the weeks look alike. You learn two or three question types, practise each one out loud on a timer, and end the week with a mock.
 
 ## The night before an interview
 
 1. Read the industry brief for the company, then its breakdown on that industry's Companies page. For payments, that is [Payments and UPI](#i01-payments-upi) and [its companies](#i01-payments-upi-companies).
-2. Skim the four cards that match the round: the question-type row above.
+2. Skim the four cards that match the round. They're in the table row for that question type, above.
 3. Say each card's "say it" lines aloud once.
 4. Open [Behavioural](#b15-behavioural) and rehearse your three best stories.
-5. Sleep. A rested candidate beats a candidate who read one more card.
+5. Sleep. I think it'll do more for you than one more card.
 
 ## Check yourself
 
@@ -123,13 +123,13 @@ Your week-by-week plan is on the [Start page](#index): a two, six or twelve-week
 Q: A prompt says "Improve Paytm". Which card do you open first and what do you decide before anything else?
 A: [Improve a product](#r1-discovery-and-design-frameworks~improve-a-product). Decide the goal (and say what you set aside), then walk the user journey to find the leak.
 Q: You are asked to pick three features out of eight in eight minutes. What do you say in the first minute?
-A: The goal, one clarifying question, and that criteria will come from the goal. See [Prioritisation](#b4-prioritisation).
+A: The goal, one clarifying question, and that your criteria will come from the goal. See [Prioritisation](#b4-prioritisation).
 Q: Which card gives you the order of operations for "orders fell 8 percent"?
 A: [Metric trees and RCA](#r4-metrics-and-formulas~metric-trees-and-rca), then the [RCA module](#b8-rca).
 Q: You have 30 minutes the night before a pricing round. What do you open?
 A: [Pricing strategies](#r3-strategy-growth-and-pricing-frameworks~pricing-strategies), [Unit economics](#r4-metrics-and-formulas~unit-economics), and one case from IIMB Sigma casebook p.60-64[^6].
 Q: Why use the casebooks for practice and not for learning?
-A: The guide already holds the frameworks, formulas and terms in plain words. The casebooks add case volume and different interviewer styles, which is what practice needs.
+A: The frameworks, formulas and terms are already here in plain words. What the casebooks add is a lot of cases and different interviewer styles, and that's what you need when you're practising.
 :::
 
 ::: sources
@@ -148,7 +148,6 @@ Cited: 0 web sources, 0 podcast moments, 0 subscriber articles (all in the footn
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
-
 
 [^1]: IIMB Sigma PM Casebook 2025-26, p.11
 [^2]: ISB BTC Handbook 2024, p.83-85

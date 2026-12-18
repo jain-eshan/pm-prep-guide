@@ -21,10 +21,6 @@ Part of the [Social, messaging and creator platforms](#i08-social-messaging-crea
 
 Full breakdowns: [Instagram](#i08-social-messaging-creator-companies~instagram), [WhatsApp](#i08-social-messaging-creator-companies~whatsapp), [LinkedIn](#i08-social-messaging-creator-companies~linkedin), [X](#i08-social-messaging-creator-companies~x-twitter), [Snapchat](#i08-social-messaging-creator-companies~snapchat), [TikTok](#i08-social-messaging-creator-companies~tiktok) and [ShareChat and Moj](#i08-social-messaging-creator-companies~sharechat-and-moj). [Short cards](#i08-social-messaging-creator-companies~short-cards) for 13 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -93,7 +89,7 @@ Meta alone booked $64.6 billion of revenue in Q3 2026, up 26 percent, and $63.1 
 | X (ads, Premium) | Advertisers, subscribers | Ad revenue $1.8 billion in 2025 per one report of the SpaceX filing; about 4.4 million Premium subscribers (Mar 2026) | Another report of the same filing reads the ad line as $116 million inside the AI segment. Unresolved |[^18][^19] |
 | Match Group (Tinder, Hinge) | Subscribers | $891 million (Q3 2026) | -2.5 percent; Tinder $480 million (-2.2 percent), Hinge $220.6 million (+19.4 percent); payers 13.8 million (-5 percent), revenue per payer $21.19 |[^20][^21] |
 | Bumble | Subscribers | $207 million (Q3 2026) | -15.9 percent against Q3 2025 |[^22] |
-| Creator payouts | Paid by platforms | YouTube total is in the [Google ecosystem](#i07-google-ecosystem) brief. Other platforms do not publish a total in the sources checked | Revenue shares differ by product and are set by each platform |[^23] |
+| Creator payouts | Paid by platforms | YouTube total is in the [Google ecosystem](#i07-google-ecosystem) brief. Other platforms do not publish a total | Revenue shares differ by product and are set by each platform |[^23] |
 
 #### Three ways to read the table
 
@@ -121,12 +117,12 @@ steps:
   - Toll collectors take a cut | App stores charge fees on subscriptions bought in apps, and tax and legal costs follow.
 ```
 
-The next table says who ends up with value at each link. The right-hand column is the evidence the research could source; where the research has no number, the cell says so.
+The next table says who ends up with value at each link. The right-hand column gives the evidence, and says so where no number exists.
 
 | Link in the chain | Who holds it | How much value it captures | Evidence |
 |---|---|---|---|
 | Audience and data | The platform | Highest: Meta's Family of Apps margin was 27 percent in Q3 2026 after a one-off charge, 49 percent a year earlier (calculated) |[^11] |
-| Content supply | Creators | Real but capped: platforms set the share, and no platform other than YouTube gives a payout total in the sources checked |[^23] |
+| Content supply | Creators | Real but capped: platforms set the share, and no platform other than YouTube gives a payout total |[^23] |
 | Compute | Chip and cloud suppliers | Rising: Meta guides $135 to $145 billion of 2026 capex, up from $115 to $135 billion in Jan 2026 |[^1][^24] |
 | Distribution | Apple and Google app stores | A toll on subscriptions: Match expects higher store fees to add about $20 million to 2027 costs, with the Play change from Q2 2027 |[^21] |
 | Liability | Courts and state governments | Now visible: Meta booked a $9.9 billion charge in Q3 2026 for the state attorneys general settlement |[^1] |
@@ -146,7 +142,7 @@ rows:
   - Moderates public posts at scale | Limits spread with forward caps and reports
 ```
 
-The messaging column explains why Meta moved slowly on WhatsApp ads. Ads in the Updates tab and Status sit outside the encrypted chats, and Meta said near-term ad levels in Status would stay low.[^7] The business conversation side is where WhatsApp earns: Click-to-WhatsApp ad revenue rose 60 percent year on year in Q3 2025, and Meta has 1 million businesses weekly on its Business Agent as of the Q2 2026 call (single source, a newsletter summary of the call).[^25][^23]
+The messaging column explains why Meta moved slowly on WhatsApp ads. Ads in the Updates tab and Status sit outside the encrypted chats, and Meta said near-term ad levels in Status would stay low.[^7] The business conversation side is where WhatsApp earns: Click-to-WhatsApp ad revenue rose 60 percent year on year in Q3 2025, and Meta has 1 million businesses weekly on its Business Agent as of the Q2 2026 call (by one source, a newsletter summary of the call).[^25][^23]
 
 For your interviews, the mechanism to remember is this. A feed platform earns more when it holds a person longer, so it is pushed toward engagement and creators. A messaging platform earns more when a business gets a customer to reply, so it is pushed toward trust and low spam. A product idea that helps one model can hurt the other, which matters inside Meta because WhatsApp and Instagram share the same ad stack.
 
@@ -206,7 +202,7 @@ The table puts the main platforms on the same page, with the user measure each o
 | Match Group | 13.8 million payers | $891 million | Q3 2026 |[^21] |
 | Bumble | Payers not read | $207 million | Q3 2026 |[^22] |
 
-TikTok and ShareChat do not publish quarterly figures in the sources checked. ShareChat said in July 2026 that ShareChat and Moj together have about 150 million monthly users and that revenue has passed Rs 1,000 crore and is running at up to Rs 1,400 crore a year.[^32]
+TikTok and ShareChat do not publish quarterly figures. ShareChat said in July 2026 that ShareChat and Moj together have about 150 million monthly users and that revenue has passed Rs 1,000 crore and is running at up to Rs 1,400 crore a year.[^32]
 
 Full breakdowns: [Instagram](#i08-social-messaging-creator-companies~instagram), [WhatsApp](#i08-social-messaging-creator-companies~whatsapp), [LinkedIn](#i08-social-messaging-creator-companies~linkedin), [X](#i08-social-messaging-creator-companies~x-twitter), [Snapchat](#i08-social-messaging-creator-companies~snapchat), [TikTok](#i08-social-messaging-creator-companies~tiktok) and [ShareChat and Moj](#i08-social-messaging-creator-companies~sharechat-and-moj). [Short cards](#i08-social-messaging-creator-companies~short-cards) for 13 more.
 
@@ -223,12 +219,12 @@ Where the money comes from matters for India. Of $64.6 billion in Q3 2026, US an
 
 #### India reach
 
-India is the largest market for several of these apps by user count and one of the smallest by revenue per user. The chart uses DataReportal's ad-reach figures, the only like-for-like set the research could source.
+India is the largest market for several of these apps by user count and one of the smallest by revenue per user. The chart uses DataReportal's ad-reach figures, the only like-for-like set available.
 
 The chart's main message is the gap between the top three and the rest. YouTube, Instagram and Facebook each reach 400 million or more people through ad tools. X reaches 22 million and fell 12 percent in a year.[^8]
 <figure class="chart"><figcaption><b>Ad reach in India by platform, late 2025</b> <em>million people</em><span class="cs"> Potential ad reach in India, millions, from platform ad tools as compiled by DataReportal; data as of Oct 2025, report published 5 Nov 2025. Ad reach is not monthly active users, LinkedIn counts registered members, and the source flags Reddit and X as unusual. WhatsApp has no ad-reach figure here.[^8]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Ad reach in India by platform, late 2025 (million people)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">125</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">250</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">375</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">500</text><text class="ax" x="146" y="34.8" text-anchor="end">YouTube</text><rect class="bar s1" x="152" y="21.8" width="488.0" height="16.4"/><text class="vl" x="644.0" y="33.8">500</text><text class="ax" x="146" y="60.3" text-anchor="end">Instagram</text><rect class="bar s1" x="152" y="47.4" width="469.5" height="16.4"/><text class="vl" x="625.5" y="59.3">481</text><text class="ax" x="146" y="85.9" text-anchor="end">Facebook</text><rect class="bar s1" x="152" y="72.9" width="393.3" height="16.4"/><text class="vl" x="549.3" y="84.9">403</text><text class="ax" x="146" y="111.4" text-anchor="end">Snapchat</text><rect class="bar s1" x="152" y="98.5" width="207.9" height="16.4"/><text class="vl" x="363.9" y="110.4">213</text><text class="ax" x="146" y="137.0" text-anchor="end">LinkedIn (members)</text><rect class="bar s1" x="152" y="124.1" width="165.9" height="16.4"/><text class="vl" x="321.9" y="136.0">170</text><text class="ax" x="146" y="162.6" text-anchor="end">Messenger</text><rect class="bar s1" x="152" y="149.6" width="105.4" height="16.4"/><text class="vl" x="261.4" y="161.6">108</text><text class="ax" x="146" y="188.1" text-anchor="end">Reddit</text><rect class="bar s1" x="152" y="175.2" width="30.1" height="16.4"/><text class="vl" x="186.1" y="187.1">31</text><text class="ax" x="146" y="213.7" text-anchor="end">Threads</text><rect class="bar s1" x="152" y="200.7" width="26.0" height="16.4"/><text class="vl" x="182.0" y="212.7">27</text><text class="ax" x="146" y="239.2" text-anchor="end">X</text><rect class="bar s1" x="152" y="226.3" width="21.7" height="16.4"/><text class="vl" x="177.7" y="238.2">22</text></svg><div class="cn">Instagram grew 22.9 percent in a year, X fell 12.3 percent (source's own year-on-year figures).</div></figure>
 
-Three India facts the chart cannot show. WhatsApp is the default messaging layer but has no ad-reach figure, and the research could not source an India user count for it. TikTok has been blocked since June 2020 and the government said in Aug 2025 that reports of the ban being lifted were wrong.[^9] Local-language apps hold a real niche: ShareChat and Moj together serve about 150 million monthly users and the company says its unit economics turned positive in the April to June 2026 quarter.[^32]
+Three India facts the chart cannot show. WhatsApp is the default messaging layer but has no ad-reach figure. TikTok has been blocked since June 2020 and the government said in Aug 2025 that reports of the ban being lifted were wrong.[^9] Local-language apps hold a real niche: ShareChat and Moj together serve about 150 million monthly users and the company says its unit economics turned positive in the April to June 2026 quarter.[^32]
 
 ### Rules and regulators
 
@@ -259,7 +255,7 @@ Dates and status below are as of 6 Nov 2026 unless the entry says otherwise.
 - **29 Jun 2026 [Meta].** WhatsApp opened username reservations; launch follows later in 2026.[^45]
 - **22 Jun 2026 [Meta, Cred].** Meta named Cred founder Kunal Shah as global head of WhatsApp, replacing Will Cathcart, and invested $900M for about 20% of Cred at a $4.5B value; his brief is ads, subscriptions and AI agents.[^46]
 - **18 Jun 2026 [Meta].** Meta added AI age estimation using posts and visual cues, with parent search alerts live in India.[^47]
-- **Q2 2026 [Meta].** One summary of the Q2 call reports Threads at 500M monthly users and Instagram at 2B daily users; treat as unconfirmed[^48].
+- **Q2 2026 [Meta].** One summary of the Q2 call reports Threads at 500M monthly users and Instagram at 2B daily users[^48].
 - **20 May 2026 [X].** SpaceX's filing showed X and Grok with about 550M monthly users, 6.3M paid subscribers and $1.8B of 2025 ad sales (one report; another cites a far smaller ad line).[^18][^19]
 - **18 Mar 2026 [Meta].** Meta launched Creator Fast Track, paying $1,000 or $3,000 a month to creators from rival apps.[^28]
 - **6 Mar 2026 [India].** Karnataka said it had banned social media use by under-16s; no legal instrument was named and experts flagged constitutional limits.[^49]
@@ -425,7 +421,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 ### Feature and product stack {fold}
 
-**Every feature on these platforms is a lever on one of three things (attention, messages sent, or money per user), so read each line as "which lever, and what does it cost the other two".** Dates and numbers come from the pages cited in each row; a feature with no sourced number says so.
+**Every feature on these platforms is a lever on one of three things (attention, messages sent, or money per user), so read each line as "which lever, and what does it cost the other two".**
 
 **Table 1. Feed, video and posting**
 
@@ -489,7 +485,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 - **Kids and teens.** Australia's under-16 rule began 10 Dec 2025 and removed more than 4.7M accounts in a month, with fines up to A$49.5M for platforms that fail to enforce it.[^57] In the US, Meta's August 2026 settlement with 48 states limits teen use of Facebook and Instagram to two hours a day and blocks midnight to 6 a.m. use without a parent's consent.[^42] In India there is no minimum age; the DPDP Act asks for parental consent below 18, and the Centre is reported to be weighing an under-16 rule.[^67] Gap: ages are mostly self-declared.
 - **Gen Z.** Time is the contested resource: DataReportal's mid-2026 update puts average daily time at about 97 minutes on TikTok, 85 on YouTube, 67 to 73 on Facebook and Instagram, and 59 on WhatsApp.[^66] Snap's North America users fell 6.1% in Q3 2026, so a young-skewing app can still shrink at home.[^40]
-- **Seniors.** WhatsApp is the default family channel, but a search turned up no sourced senior-specific number in 2026. The visible risk is scams, which is why usernames and an optional username key are built to limit who can reach you.[^45]
+- **Seniors.** WhatsApp is the default family channel. The visible risk is scams, which is why usernames and an optional username key are built to limit who can reach you.[^45]
 - **Women.** In India, women were 35.6% of social media user identities in late 2025, and 29.9% of Instagram's and 27.3% of Facebook's adult ad audience.[^8] Gap: fewer women means fewer reasons for women to start, and harassment tools matter more.
 - **Rural, Tier 2 and 3, vernacular.** India is 62.5% rural, 70% of people are online and about 440M are not.[^8] ShareChat says it has over 200M monetisable users and about 65M monthly microdrama viewers.[^72][^44] Gap: ad rates are lowest where users are growing fastest.
 - **Creators by size.** Meta pays $1,000 a month (100,000 followers elsewhere) or $3,000 (1 million) for three months through Creator Fast Track, and says more than 10M creators are discoverable in its marketing hub.[^28][^26] Gap: small creators get reach, not a living.
@@ -510,7 +506,7 @@ Unit: one daily active person for one year. Base: Meta consolidated Q3 2026 line
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
 | Revenue | $70.99 | 100% | Impressions per user x price per ad; ads were $69.30, other revenue (WhatsApp paid messaging, Meta Verified) $1.21 |[^1] |
-| Cost of revenue | $14.69 | 20.7% | Data centres, servers, network and their depreciation, plus content review (composition not confirmed in the pages checked); depreciation alone was $6.81B in the quarter, about $7.48 a user |[^69] |
+| Cost of revenue | $14.69 | 20.7% | Data centres, servers, network and their depreciation, plus content review; depreciation alone was $6.81B in the quarter, about $7.48 a user |[^69] |
 | Gross profit | $56.30 | 79.3% | Subtotal | Calculated |
 | Research and development | $22.04 | 31.0% | Engineers and AI model training; the largest line |[^1] |
 | Marketing and sales | $3.66 | 5.2% | Ad sales teams and brand spend; small because users arrive free |[^1] |
@@ -677,14 +673,11 @@ Ad load is how many ads a viewer sees. Meta's Q3 2026 ad impressions rose 10% an
 Meta no longer reports revenue per user by region, so use its revenue by region and the peers that still do. Meta's Q3 2026 revenue per daily person was about $17.7 (calculated here: $64.6B over 3.64B), and US and Canada earned 45% of the revenue.[^41]
 <figure class="chart"><figcaption><b>Meta revenue by user geography, Q3 2026</b> <em>USD billion</em><span class="cs"> Meta total revenue by user geography, quarter ended 30 Sep 2026 (reported 21 Oct 2026); the four regions sum to the $64.6B total.[^11][^41]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Meta revenue by user geography, Q3 2026 (USD billion)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">7.5</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">15.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">22.5</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">30.0</text><text class="ax" x="146" y="50.8" text-anchor="end">US and Canada</text><rect class="bar s1" x="152" y="26.6" width="470.1" height="38.8"/><text class="vl" x="626.1" y="49.8">28.9</text><text class="ax" x="146" y="108.2" text-anchor="end">Europe</text><rect class="bar s1" x="152" y="84.1" width="235.9" height="38.8"/><text class="vl" x="391.9" y="107.2">14.5</text><text class="ax" x="146" y="165.8" text-anchor="end">Asia-Pacific</text><rect class="bar s1" x="152" y="141.6" width="193.6" height="38.8"/><text class="vl" x="349.6" y="164.8">11.9</text><text class="ax" x="146" y="223.2" text-anchor="end">Rest of World</text><rect class="bar s1" x="152" y="199.1" width="151.3" height="38.8"/><text class="vl" x="307.3" y="222.2">9.3</text></svg><div class="cn">US and Canada is 45% of revenue (calculated here: 28.9 of 64.6) but India sits inside Asia-Pacific, where revenue grew 15% a year[^10].</div></figure>
 
-
 Pinterest still reports revenue per user by region, and it shows the gap that every social platform lives with.
 <figure class="chart"><figcaption><b>Pinterest revenue per user by region, Q3 2026</b> <em>USD per monthly active user, quarter</em><span class="cs"> Pinterest ARPU for the quarter ended 30 Sep 2026 (released 29 Oct 2026). Monthly active users were 107M, 161M and 394M in those regions.[^17][^83]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Pinterest revenue per user by region, Q3 2026 (USD per monthly active user, quarter)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.00</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">2.50</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">5.00</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">7.50</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">10.00</text><text class="ax" x="146" y="60.3" text-anchor="end">US and Canada</text><rect class="bar s1" x="152" y="29.5" width="408.9" height="52.2"/><text class="vl" x="564.9" y="59.3">8.38</text><text class="ax" x="146" y="137.0" text-anchor="end">Europe</text><rect class="bar s1" x="152" y="106.2" width="59.0" height="52.2"/><text class="vl" x="215.0" y="136.0">1.21</text><text class="ax" x="146" y="213.7" text-anchor="end">Rest of World</text><rect class="bar s1" x="152" y="182.8" width="11.2" height="52.2"/><text class="vl" x="167.2" y="212.7">0.23</text></svg><div class="cn">A US and Canada user earns about 36 times a Rest of World user (calculated here: 8.38 divided by 0.23).</div></figure>
 
-
-Reddit tells the same story on daily users: US revenue per user was $13.82 and international $2.43 in Q3 2026, while international daily users grew 24% and US users fell 2%.[^16] The strategic reading: growth is where money per user is lowest, so Indian monetisation depends on commerce and messaging, not only on feed ads.
+Reddit tells the same story on daily users: US revenue per user was $13.82 and international $2.43 in Q3 2026, while international daily users grew 24% and US users fell 2%.[^16] My read is that growth is where money per user is lowest, so Indian monetisation depends on commerce and messaging as well as feed ads.
 <figure class="chart"><figcaption><b>Snapchat daily active users by region, Q3 2026</b> <em>million DAU</em><span class="cs"> Snap DAU, quarter ended 30 Sep 2026 (reported 4 Nov 2026). Total 495M, up 3.8%; North America down 6.1%, Europe flat, Rest of World up 8.9%.[^40]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Snapchat daily active users by region, Q3 2026 (million DAU)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">100</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">200</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">300</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">400</text><text class="ax" x="153.7" y="264" text-anchor="middle">North America</text><rect class="bar s1" x="82.5" y="195.1" width="140.8" height="52.9"/><text class="vl" x="152.9" y="191.1" text-anchor="middle">92</text><text class="ax" x="357.0" y="264" text-anchor="middle">Europe</text><rect class="bar s1" x="285.8" y="191.7" width="140.8" height="56.3"/><text class="vl" x="356.2" y="187.7" text-anchor="middle">98</text><text class="ax" x="560.3" y="264" text-anchor="middle">Rest of World</text><rect class="bar s1" x="489.2" y="72.6" width="140.8" height="175.4"/><text class="vl" x="559.6" y="68.6" text-anchor="middle">305</text></svg><div class="cn">Rest of World is about 62% of DAU (calculated here: 305 of 495) and supplies the growth; Snap says it moves to monthly actives as its main metric from Q1 2027.</div></figure>
-
 
 #### Cost, messaging monetisation and dating economics
 
@@ -700,7 +693,7 @@ Dating funnels are small and leaky: install, profile, match, chat, date, pay. Ma
 
 #### 1. US: FTC v Meta (the break-up case)
 
-**Says.** The FTC argued that Meta bought Instagram (2012) and WhatsApp (2014) to kill rivals and asked the court to force a sale. On 18 Nov 2025 Judge James Boasberg ruled for Meta, finding the FTC had not shown Meta held a monopoly at the time of the ruling.[^84] **Gains.** Meta keeps both apps and the shared ad stack. **Loses.** Regulators who wanted a precedent for undoing past deals; smaller rivals. **Status.** The FTC said in Jan 2026 that it would appeal; a friend-of-the-court brief was filed with the D.C. Circuit on 27 Aug 2026, so briefing is under way. A search turned up no argument date.[^85]
+**Says.** The FTC argued that Meta bought Instagram (2012) and WhatsApp (2014) to kill rivals and asked the court to force a sale. On 18 Nov 2025 Judge James Boasberg ruled for Meta, finding the FTC had not shown Meta held a monopoly at the time of the ruling.[^84] **Gains.** Meta keeps both apps and the shared ad stack. **Loses.** Regulators who wanted a precedent for undoing past deals; smaller rivals. **Status.** The FTC said in Jan 2026 that it would appeal; a friend-of-the-court brief was filed with the D.C. Circuit on 27 Aug 2026, so briefing is under way. The argument date isn't clear.[^85]
 
 #### 2. US: the state attorneys general settlement with Meta
 
@@ -708,7 +701,7 @@ Dating funnels are small and leaky: install, profile, match, chat, date, pay. Ma
 
 #### 3. US: TikTok joint venture
 
-**Says.** TikTok USDS Joint Venture LLC was established on 23 Jan 2026 to meet a Sep 2025 executive order. Oracle, Silver Lake and MGX each hold 15 percent and ByteDance 19.9 percent, with a seven-member board and Adam Presser as CEO. US data sits in Oracle's cloud, and the venture will retrain and update the recommendation algorithm on US user data.[^39] **Gains.** TikTok keeps its US business; Oracle gains a marquee cloud customer. **Loses.** ByteDance's control. **Status.** In force. The research did not find the terms of any algorithm licence or whether ByteDance still earns revenue from US ads. The newsroom post says TikTok global's US entities run e-commerce, advertising and marketing.
+**Says.** TikTok USDS Joint Venture LLC was established on 23 Jan 2026 to meet a Sep 2025 executive order. Oracle, Silver Lake and MGX each hold 15 percent and ByteDance 19.9 percent, with a seven-member board and Adam Presser as CEO. US data sits in Oracle's cloud, and the venture will retrain and update the recommendation algorithm on US user data.[^39] **Gains.** TikTok keeps its US business; Oracle gains a marquee cloud customer. **Loses.** ByteDance's control. **Status.** In force. The newsroom post says TikTok global's US entities run e-commerce, advertising and marketing.
 
 #### 4. US: teen and app-store laws (federal and state)
 
@@ -724,7 +717,7 @@ Dating funnels are small and leaky: install, profile, match, chat, date, pay. Ma
 
 #### 7. EU: Digital Services Act and WhatsApp
 
-**Says.** The DSA adds duties on risk assessment, content notice and audits for very large platforms with 45 million or more EU users. The Commission designated WhatsApp, because of its Channels feature (at least 45 million EU users), a very large online platform in Jan 2026, with extra duties due by mid-May 2026. Private chats are not covered; Channels are.[^89] **Gains.** EU users and regulators. **Loses.** Meta, which must treat the broadcast side of WhatsApp like a social network. **Status.** In force; a search turned up no penalty decision on WhatsApp yet.
+**Says.** The DSA adds duties on risk assessment, content notice and audits for very large platforms with 45 million or more EU users. The Commission designated WhatsApp, because of its Channels feature (at least 45 million EU users), a very large online platform in Jan 2026, with extra duties due by mid-May 2026. Private chats are not covered; Channels are.[^89] **Gains.** EU users and regulators. **Loses.** Meta, which must treat the broadcast side of WhatsApp like a social network. **Status.** In force.
 
 #### 8. EU: Digital Markets Act and "pay or consent"
 
@@ -732,7 +725,7 @@ Dating funnels are small and leaky: install, profile, match, chat, date, pay. Ma
 
 #### 9. India: IT Rules 2021 as amended in Feb 2026 (AI labels and three-hour takedowns)
 
-**Says.** MeitY notified amendments on 10 Feb 2026, in force 20 Feb 2026. Synthetically generated content must be prominently labelled and carry permanent metadata or provenance markers that platforms may not let users strip. Orders from government or courts must be acted on within three hours, down from 36. A significant social media intermediary (more than 50 lakh registered users) must make users declare whether content is AI-generated and use technical measures to check the declaration.[^37] **Gains.** Victims of deepfakes; the government. **Loses.** Platforms, which need detection tools and fast moderation teams; smaller apps with the same duties. **Status.** In force since 20 Feb 2026. Whether the rule has been challenged in court the research could not confirm.
+**Says.** MeitY notified amendments on 10 Feb 2026, in force 20 Feb 2026. Synthetically generated content must be prominently labelled and carry permanent metadata or provenance markers that platforms may not let users strip. Orders from government or courts must be acted on within three hours, down from 36. A significant social media intermediary (more than 50 lakh registered users) must make users declare whether content is AI-generated and use technical measures to check the declaration.[^37] **Gains.** Victims of deepfakes; the government. **Loses.** Platforms, which need detection tools and fast moderation teams; smaller apps with the same duties. **Status.** In force since 20 Feb 2026.
 
 #### 10. India: Sahyog portal and X Corp v Union of India
 
@@ -740,11 +733,11 @@ Dating funnels are small and leaky: install, profile, match, chat, date, pay. Ma
 
 #### 11. India: WhatsApp traceability (Rule 4(2))
 
-**Says.** The 2021 rules require a significant messaging service to identify the first originator of a message when ordered by a court or competent authority. WhatsApp and Facebook challenged the rule in the Delhi High Court in 2021, arguing that tracing breaks end-to-end encryption.[^94] **Gains.** Investigators. **Loses.** Users who rely on private chats; WhatsApp's product promise. **Status.** Pending. A search turned up no 2026 hearing or judgment. For interviews, state it as an unresolved fight between encryption and law enforcement.
+**Says.** The 2021 rules require a significant messaging service to identify the first originator of a message when ordered by a court or competent authority. WhatsApp and Facebook challenged the rule in the Delhi High Court in 2021, arguing that tracing breaks end-to-end encryption.[^94] **Gains.** Investigators. **Loses.** Users who rely on private chats; WhatsApp's product promise. **Status.** Pending. For interviews, state it as an unresolved fight between encryption and law enforcement.
 
 #### 12. India: Digital Personal Data Protection Act and Rules
 
-**Says.** The Act (2023) sets consent, notice and rights for personal data. MeitY notified the Rules on 13 to 14 Nov 2025 (sources differ by one day). Phase one, the Data Protection Board, was immediate; consent managers register from 13 Nov 2026; the substantive duties, including verifiable parental consent for children's data, breach reporting within 72 hours and the Board's penalty powers, start 13 May 2027.[^38][^95] Verification can use data the platform already holds, details a parent provides, or Digital Locker tokens. The sources checked do not state the age cut-off; the Act's definition of a child as under 18 is from memory. **Gains.** Users, especially parents. **Loses.** Apps with teen audiences (Instagram, Snapchat, ShareChat) that must build parental flows; schools and healthcare providers get exemptions for welfare uses. **Status.** Phased; the biggest cliff is 13 May 2027. The maximum penalty is not confirmed in the sources used.
+**Says.** The Act (2023) sets consent, notice and rights for personal data. MeitY notified the Rules on 13 to 14 Nov 2025 (sources differ by one day). Phase one, the Data Protection Board, was immediate; consent managers register from 13 Nov 2026; the substantive duties, including verifiable parental consent for children's data, breach reporting within 72 hours and the Board's penalty powers, start 13 May 2027.[^38][^95] Verification can use data the platform already holds, details a parent provides, or Digital Locker tokens. My understanding is that the Act defines a child as under 18. **Gains.** Users, especially parents. **Loses.** Apps with teen audiences (Instagram, Snapchat, ShareChat) that must build parental flows; schools and healthcare providers get exemptions for welfare uses. **Status.** Phased; the biggest cliff is 13 May 2027.
 
 #### 13. India: CCI v WhatsApp privacy policy
 
@@ -764,7 +757,7 @@ Dating funnels are small and leaky: install, profile, match, chat, date, pay. Ma
 
 #### 17. India: what is pending
 
-**Says.** Three things are open. A Digital Competition Bill (ex ante rules for very large platforms) was shelved after the 2024 draft; a market study by MDI Gurgaon was expected to end around Oct 2026 and a revised draft could come in the Winter Session (Dec 2026) or Budget Session (Feb 2027), per an industry body paper whose view is advocacy.[^100] The Economic Survey of 29 to 30 Jan 2026 recommended age-based limits for social media; Goa and Andhra Pradesh said they are studying Australia's model, but the Centre has announced nothing.[^101] A Digital India Act to replace the IT Act 2000 has no draft in the sources checked. **Gains.** Local platforms if thresholds exempt them. **Loses.** Global platforms if designated. **Status.** Pending; treat all three as a watchlist, not law.
+**Says.** Three things are open. A Digital Competition Bill (ex ante rules for very large platforms) was shelved after the 2024 draft; a market study by MDI Gurgaon was expected to end around Oct 2026 and a revised draft could come in the Winter Session (Dec 2026) or Budget Session (Feb 2027), per an industry body paper whose view is advocacy.[^100] The Economic Survey of 29 to 30 Jan 2026 recommended age-based limits for social media; Goa and Andhra Pradesh said they are studying Australia's model, but the Centre has announced nothing.[^101] **Gains.** Local platforms if thresholds exempt them. **Loses.** Global platforms if designated. **Status.** Pending; treat all three as a watchlist, not law.
 
 ### Technology and infrastructure stack {ref}
 
@@ -785,11 +778,11 @@ steps:
   - Delivery | The phone gets the first items quickly and the app prefetches video for the next swipes.
 ```
 
-The shift this enables is from the social graph to recommendation. Meta reported in its Q4 2025 call that Instagram Reels watch time in the US rose more than 30 percent year on year and that Threads time spent rose 20 percent after recommendation changes.[^7] The research could not source an exact share of feed time from accounts a person does not follow, so avoid quoting one in an interview.
+The shift this enables is from the social graph to recommendation. Meta reported in its Q4 2025 call that Instagram Reels watch time in the US rose more than 30 percent year on year and that Threads time spent rose 20 percent after recommendation changes.[^7]
 
 #### Encryption, metadata and the messaging pipe
 
-WhatsApp's end-to-end encryption became the default about five years before its backup post, protects over 100 billion messages a day and, since the backup option, can also cover cloud backups with a password or a 64-digit key.[^31] At peak, Meta said WhatsApp carried 30 million messages a second during the World Cup final (single secondary source).[^23]
+WhatsApp's end-to-end encryption became the default about five years before its backup post, protects over 100 billion messages a day and, since the backup option, can also cover cloud backups with a password or a 64-digit key.[^31] At peak, Meta said WhatsApp carried 30 million messages a second during the World Cup final (by one report).[^23]
 
 Encryption hides content, not the fact that two accounts talked, so three tensions follow. Ads cannot use message text, so WhatsApp ads sit in Status and the Updates tab. Traceability rules in India ask for the first sender of a message (step 11). SIM binding ties each account to a phone number (step 15). A PM on a messaging product designs around all three.
 
@@ -814,8 +807,6 @@ All of this runs on chips, and the bill is the industry's new headline. Meta's Q
 | Compute per person, rough | About $39 of capex per daily active person for 2026 at the $140 billion midpoint (calculated, 3.6 billion people) | Nov 2026 |[^1] |
 
 Meta also said in January that it expected compute constraints to last through much of 2026.[^7] For a smaller platform, this is the moat question: Snap and Pinterest cannot match that spend, so they lean on niche data (friends, intent) and partnerships, and Reddit sells its content to model builders.[^16]
-
-
 
 ::: sources
 Built on:

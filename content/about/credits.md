@@ -18,13 +18,13 @@ related: [how-it-was-built]
 
 # Credits
 
-This guide stands on other people's work. Here is whose, and how each source is credited on the page.
+I built this guide on other people's work. This page says whose, and how each source is credited.
 
 ## How credit works
 
-- Every module ends with a **Built on** line naming the books, casebooks, handbooks and courses that shaped it.
-- Every web fact, podcast moment and subscriber article is a numbered footnote with a link.
-- Casebooks and handbooks are cited as plain text with the page. The books are not hosted here. One exception: the case interviewer skill carries the interview experiences chapter of the BTC Handbook 2026, credited to the club. Need a casebook or handbook cited here? Ask me through the [contact section](/#contact).
+- Every page ends with a **Built on** line naming the books, casebooks, handbooks and courses that shaped it.
+- Every web fact, podcast moment and newsletter post is a numbered footnote with a link.
+- Casebooks and handbooks are cited as plain text with the page number, and the books aren't hosted here. One exception is the case interviewer skill, which carries the interview experiences chapter of the BTC Handbook 2026, credited to the club. If you need a casebook or handbook cited here, ask me through the [contact section](/#contact).
 
 ## Campus prep books and casebooks
 
@@ -39,7 +39,7 @@ This guide stands on other people's work. Here is whose, and how each source is 
 ## ISB
 
 - **Business Technology Club (BTC).** The 2024, 2025 and 2026 handbooks, and the club's session on winning product case competitions. Many of the reported questions in this guide come from candidates' write-ups in these handbooks. Thank you to every senior who wrote one down.
-- **Software Product Management, ISB PGP course.** Notes appear in the "From ISB's Software Product Management course" sections.
+- **Software Product Management, ISB PGP course.** Cited by session number wherever a page uses it.
 
 ## Books
 
@@ -47,10 +47,22 @@ This guide stands on other people's work. Here is whose, and how each source is 
 
 ## Courses, question banks and newsletters
 
-- **Aced (formerly Exponent).** The PM interview questions in the question bank are as reported by candidates on Aced, each linked to its page there. Notes from [Exponent's PM course](https://www.aced.io/courses/pm) appear in the "From Exponent's PM course (notes)" sections and shaped the [interviewer rubrics](#r8-interviewer-rubrics).
-- **Lenny Rachitsky.** Lenny's Podcast is quoted briefly and linked at the timestamp. Lenny's Newsletter posts are linked from the guide's own notes; no text from a post is reproduced. Podcast timestamps were checked against the public transcript mirror at github.com/ChatPRD/lennys-podcast-transcripts.
+- **Aced (formerly Exponent).** The PM interview questions in the question bank are as reported by candidates on Aced, each linked to its page there. [Exponent's PM course](https://www.aced.io/courses/pm) also shaped several Learn pages and the [interviewer rubrics](#r8-interviewer-rubrics).
+- **Lenny Rachitsky.** Lenny's Podcast is quoted briefly and linked at the timestamp. Posts from Lenny's Newsletter are credited in the footnotes where I've used an idea from one, always in my own words. The ones behind the Learn pages are listed below. Podcast timestamps were checked against the public transcript mirror at github.com/ChatPRD/lennys-podcast-transcripts.
 - Aakash Gupta's newsletter, Product Growth, and Ben Erez's product sense guide on Lenny's Newsletter, each linked where cited.
 - **Subscriber publications**, paraphrased and linked, never copied: The Ken, The Economist, Business Standard, The Wall Street Journal, The Morning Context, Mint and The Arc.
+
+### Lenny's Newsletter posts used in Learn
+
+- Jules Walter: [How to develop product sense](https://www.lennysnewsletter.com/p/product-sense) and [A PM's guide to influence](https://www.lennysnewsletter.com/p/a-pms-guide-to-influence)
+- Erika Gemzer: [How to pass any first-round interview](https://www.lennysnewsletter.com/p/how-to-pass-any-first-round-interview)
+- Jorge Mazal: [How Duolingo reignited user growth](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth)
+- Darius Contractor and Alexey Komissarouk: [Introducing DRICE](https://www.lennysnewsletter.com/p/introducing-drice-a-modern-prioritization)
+- Lenny Rachitsky: [What is a good activation rate](https://www.lennysnewsletter.com/p/what-is-a-good-activation-rate)
+- Chandra Janakiraman: [Strategy Blocks](https://www.lennysnewsletter.com/p/strategy-blocks-an-operators-guide)
+- April Dunford: [A guide to advanced B2B positioning](https://www.lennysnewsletter.com/p/a-guide-to-advanced-b2b-positioning)
+- Palle Broe: [How should you monetize your AI features?](https://www.lennysnewsletter.com/p/how-should-you-monetize-your-ai-features)
+- Hamel Husain and Shreya Shankar: [Building eval systems that improve your AI product](https://www.lennysnewsletter.com/p/building-eval-systems-that-improve)
 
 ### Lenny's Podcast guests cited
 
@@ -58,7 +70,7 @@ This guide stands on other people's work. Here is whose, and how each source is 
 
 ## Frameworks and their originators
 
-Each is explained in the guide's own words on its card in Look up, with the source in the footnotes.
+Each has a card in Look up that explains it, with the source in the footnotes.
 
 | Framework | Originator |
 |---|---|
@@ -84,13 +96,13 @@ Each is explained in the guide's own words on its card in Look up, with the sour
 
 ## Data and news
 
-The modules cite about 1,800 websites. The most cited are Inc42, Business Today, Business Standard, SEC EDGAR, Outlook Business, TechCrunch, Entrackr, YourStory, Medianama and the Press Information Bureau, along with company investor pages and engineering blogs.
+The guide cites about 1,800 websites. The most cited are Inc42, Business Today, Business Standard, SEC EDGAR, Outlook Business, TechCrunch, Entrackr, YourStory, Medianama and the Press Information Bureau, along with company investor pages and engineering blogs.
 
 ## Built with
 
 - **Claude (Anthropic):** research, drafting, the coach and interviewer skills, and the build.
 
-Spotted a missing or wrong credit? Tell me through the [contact section](/#contact) and I will fix it.
+Spotted a missing or wrong credit? Tell me through the [contact section](/#contact) and I'll fix it.
 
 ::: sources
 Built on: the footnotes and Built on lines of every module, counted on 17 Dec 2026

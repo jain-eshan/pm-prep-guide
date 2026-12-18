@@ -19,19 +19,15 @@ tags: [industry-playbook, developer-tools-and-cloud]
 
 Part of the [Dev tools, cloud and security](#i12-dev-tools-cloud-security) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts candidates report and the books list for cloud, developer tools and security products, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where the page does not print the company, the row says so. "Handbook practice list" rows are the books' own drills. "Aced" rows come from the Aced bank, which holds questions only, so every answer here is this guide's own. Rows marked "module-derived" are built by this guide from this module and are not reported at any company.
+Rows marked "Reported" were asked in a real interview, going by the candidate's own account, and the row says where. The others come from practice lists in handbooks and casebooks, from Aced, or were added for practice, and each row says which.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
 | 1 | Strategy | Google Chrome ships a Jira plug-in like yours; should BrowserStack chase it or ignore it | Reported, BrowserStack, Associate Product Manager round 1 | ISB BTC Handbook 2026, p.122 |
 | 2 | RCA | Free-to-paid conversion is low for Okta's no-code workflow connector builder; find why, then fix it | Reported, Okta, Product Manager rounds 1 and 2 (two candidates) | ISB BTC Handbook 2026, p.96; ISB BTC Handbook 2026, p.99 |
-| 3 | Pricing | Agent sessions cost more than the seat; how should a coding assistant like GitHub Copilot price them | module-derived | Own seed |
+| 3 | Pricing | Agent sessions cost more than the seat; how should a coding assistant like GitHub Copilot price them | Practice | Practice |
 | 4 | Strategy | Microsoft mandates MFA across Office 365; how can an identity vendor use that as an opening | Reported, Okta, Product Manager round 1 | ISB BTC Handbook 2026, p.98 |
 | 5 | Improve | Usage of the Okta Integration Network is low because IT admins cannot discover integrations; fix it | Reported, Okta, Product Manager round 1 | ISB BTC Handbook 2026, p.90 |
 | 6 | Design | IT admins drown in suspicious-login notifications; design the fix, then say how you would verify and rank solutions | Reported, Okta, Product Manager round 3 (two candidates) | ISB BTC Handbook 2026, p.97; ISB BTC Handbook 2026, p.98 |
@@ -59,10 +55,10 @@ These are the prompts candidates report and the books list for cloud, developer 
 | 28 | Design | Design the SMS API for Twilio | Aced: Stripe | [Aced question](https://www.aced.io/questions/4497) |
 | 29 | GTM | You are a PM at a SaaS start-up; what does it take to list on the Google Cloud Marketplace | Aced: Google | [Aced question](https://www.aced.io/questions/5317) |
 | 30 | AI | As a financial security PM, how would you use AI to strengthen security across banking systems | Aced: Microsoft | [Aced question](https://www.aced.io/questions/4551) |
-| 31 | Estimation | Size the yearly revenue pool for paid AI coding seats in India | module-derived | Own seed |
-| 32 | Estimation | Estimate the peak simultaneous test sessions a device-cloud company like BrowserStack must support | module-derived | Own seed |
+| 31 | Estimation | Size the yearly revenue pool for paid AI coding seats in India | Practice | Practice |
+| 32 | Estimation | Estimate the peak simultaneous test sessions a device-cloud company like BrowserStack must support | Practice | Practice |
 | 33 | Behavioural | Tell me about a time you dealt with a conflict with engineers | Aced: Datadog, Google, IBM, Nvidia | [Aced question](https://www.aced.io/questions/924) |
-| 34 | AI | Half the pull requests in your product now come from AI agents and security flaws are slipping through; do you keep shipping | module-derived | Own seed |
+| 34 | AI | Half the pull requests in your product now come from AI agents and security flaws are slipping through; do you keep shipping | Practice | Practice |
 
 ### A way into each question
 
@@ -181,7 +177,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Developer journey: sign up, send, receive status, scale.
 
 **Q29. Listing on the Google Cloud Marketplace (GTM).**
-- *Way in.* The marketplace is a sales channel, not just a listing.
+- *Way in.* The marketplace is a sales channel as well as a listing.
 - *Breaks down with.* Wedge, supply, demand, expand.
 
 **Q30. AI for banking security (AI).**
@@ -441,7 +437,6 @@ A: CERT-In requires incident reports in 6 hours, DPDP Rules were notified 13 Nov
 Q: What is the India angle for developers and infrastructure?
 A: GitHub counts 21.9 million Indian developers (57.5 million projected by 2030), 56% of Indian respondents trust AI output against 28% in the US, and PhonePe reports about Rs 0.06 server cost per transaction on owned infrastructure.[^91][^92][^74]
 :::
-
 
 ::: sources
 Built on:

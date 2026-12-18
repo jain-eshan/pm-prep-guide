@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-10
-summary: "How workplace software earns from seats, usage and outcomes, why AI agents threaten the seat, who the players are, and the questions you will get."
+summary: "How workplace software earns from seats, usage and outcomes, why AI agents threaten the seat, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i11-b2b-saas-collaboration-crm
@@ -16,23 +16,20 @@ tags: [industry-playbook, b2b-saas]
 
 # B2B SaaS: collaboration, CRM and productivity
 
-Read this before any interview at a workplace software company such as Zoho, Freshworks, Microsoft, Salesforce or Atlassian, or any case about seats, renewals or pricing an AI agent. In 15 minutes you will know how the money moves, what the current fight is, what PMs here worry about and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Workplace software has mostly been sold by the seat, so if you're talking to Zoho, Freshworks, Microsoft, Salesforce or Atlassian, be ready for what happens to that price when an AI agent does the work of several people. You may also get a usage number that doesn't match the sales number, or a renewal at risk. This 15-minute brief covers how the money moves, what's changing, what PMs here worry about and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** B2B SaaS (software that businesses rent over the internet) gives teams a shared place to work and a record of every customer. The second is called CRM (customer relationship management). Since 2025 it also sells AI agents, software that does tasks on its own. There are three layers: suites that bundle mail, documents and chat (Microsoft 365, Google Workspace), systems of record that hold data that is painful to move (Salesforce, Zoho, Atlassian's Jira), and point tools that do one job well (Slack, Zoom, Figma).
+- **The job:** B2B SaaS (software that businesses rent over the internet) gives teams a shared place to work and a record of every customer. The second is called CRM (customer relationship management). Since 2025 it also sells AI agents, software that does tasks on its own. The products come in three layers: suites that bundle mail, documents and chat (Microsoft 365, Google Workspace), systems of record that hold data that is painful to move (Salesforce, Zoho, Atlassian's Jira), and point tools that do one job well (Slack, Zoom, Figma).
 - **The money:** mostly a fee per seat (one user's licence) per month, with AI add-ons and metered agents on top. Microsoft earned $92.3 billion in the July to September 2026 quarter, up 19%, while paid Microsoft 365 business seats grew only 5%.[^1][^2]
-- **The fight now:** seats against agents. If an agent does the work of several people, the customer may buy fewer seats, so vendors are testing usage and outcome prices without giving up seat revenue.
-- **Say in an interview:** name the layer the product sits in, who pays (IT, a team head or a user with a card) and whether it charges per seat, per use or per result. Then say that admins and security reviews gate every large rollout.
-- **Anchors:** Zoho, Freshworks, Microsoft 365, Salesforce, Atlassian and Figma. Google Workspace is in the [Google ecosystem](#i07-google-ecosystem) brief. Nearby: [consumer AI](#i10-consumer-ai), [developer tools](#i12-dev-tools-cloud-security) and [data and enterprise AI](#i13-data-analytics-enterprise-ai).
+- **What's changing:** if an agent does the work of several people, the customer may buy fewer seats. So vendors are testing usage and outcome prices while trying not to give up seat revenue.
+- **Companies to know:** Zoho, Freshworks, Microsoft 365, Salesforce, Atlassian and Figma. Google Workspace is in the [Google ecosystem](#i07-google-ecosystem) brief. Nearby: [consumer AI](#i10-consumer-ai), [developer tools](#i12-dev-tools-cloud-security) and [data and enterprise AI](#i13-data-analytics-enterprise-ai).
+
+For any product here, I'd first say which of the three layers it belongs to, who pays (IT, a team head or a user with a card) and whether it charges per seat, per use or per result. Then I'd bring up admins and security reviews, because every large rollout has to get past them.
 
 ## How the money flows
 
-A lot of this software enters a company from the bottom: one person signs up free, a team starts paying, and only then does the company buy.
+A lot of this software gets into a company from the bottom. One person signs up free, a team starts paying, and only then does the company buy.
 
 ```diagram
 type: flow
@@ -46,7 +43,7 @@ steps:
   - Expand | The account adds seats or AI add-ons at renewal
 ```
 
-The path usually breaks at the security review. A team plan without single sign-on (one company login for every app) stalls there, so many vendors build a business tier that adds it. One 2026 benchmark puts the median conversion from free to paid at 8%, and near 30% when a trial needs a card.[^3]
+Deals usually get stuck at the security review. A team plan without single sign-on (one company login for every app) stalls there, so many vendors build a business tier that adds it. One 2026 benchmark puts the median conversion from free to paid at 8%, and near 30% when a trial needs a card.[^3]
 
 | Revenue line | Who pays | Example, list price or size |
 |---|---|---|
@@ -59,9 +56,9 @@ The path usually breaks at the security review. A team plan without single sign-
 
 ARR (annual recurring revenue) is the yearly value of the subscriptions running now.
 
-The one sentence to remember: **a seat sells access, a credit sells activity, and an outcome sells a result.** Each step moves more risk from the buyer to the vendor. A seat is easy to budget and hard to link to value. An outcome price is the reverse, and it starts a fight over what "resolved" means.
+**With a seat the customer pays for access, with credits for what they use, and with outcome pricing only when it works.** Each step moves more risk from the buyer to the vendor. A seat is easy to budget and hard to link to value. An outcome price is the reverse, and it starts a fight over what "resolved" means.
 
-The cost side is different from a consumer app. Software is cheap to copy, so gross margin (revenue left after the direct cost of serving it) is high. AI pulls it down, because every answer costs computing power.
+The costs look different from a consumer app's. Software is cheap to copy, so gross margin (revenue left after the direct cost of serving it) is high, but AI pulls it down because every answer costs computing power.
 
 ## The players
 
@@ -75,20 +72,18 @@ The cost side is different from a consumer app. Software is cheap to copy, so gr
 | [Figma](#i11-b2b-saas-collaboration-crm-companies~figma) | Design canvas, seats plus AI credits | $391.4 million revenue, up 43%, Jul to Sep 2026[^16] | Teams design together in one shared file | 12% adjusted operating margin, heavy stock pay[^16] |
 | [Zoom](#i11-b2b-saas-collaboration-crm-companies~zoom) | Meetings and phone, seats and online plans | $1,277 million revenue, up 4.9%, quarter to Jul 2026[^17] | Reliable video, plenty of cash | Free Teams and Meet; online churn 2.9% a month[^17] |
 
-Full breakdowns: [Microsoft 365](#i11-b2b-saas-collaboration-crm-companies~microsoft-365-teams-outlook-excel-copilot), [Slack](#i11-b2b-saas-collaboration-crm-companies~slack), [Zoom](#i11-b2b-saas-collaboration-crm-companies~zoom), [Notion](#i11-b2b-saas-collaboration-crm-companies~notion), [Salesforce](#i11-b2b-saas-collaboration-crm-companies~salesforce), [Atlassian](#i11-b2b-saas-collaboration-crm-companies~atlassian), [Canva](#i11-b2b-saas-collaboration-crm-companies~canva), [Figma](#i11-b2b-saas-collaboration-crm-companies~figma) and [Adobe](#i11-b2b-saas-collaboration-crm-companies~adobe). [Short cards](#i11-b2b-saas-collaboration-crm-companies~short-cards) for 13 more.
+Full breakdowns: [Microsoft 365](#i11-b2b-saas-collaboration-crm-companies~microsoft-365-teams-outlook-excel-copilot), [Slack](#i11-b2b-saas-collaboration-crm-companies~slack), [Zoom](#i11-b2b-saas-collaboration-crm-companies~zoom), [Notion](#i11-b2b-saas-collaboration-crm-companies~notion), [Salesforce](#i11-b2b-saas-collaboration-crm-companies~salesforce), [Atlassian](#i11-b2b-saas-collaboration-crm-companies~atlassian), [Canva](#i11-b2b-saas-collaboration-crm-companies~canva), [Figma](#i11-b2b-saas-collaboration-crm-companies~figma) and [Adobe](#i11-b2b-saas-collaboration-crm-companies~adobe). [Short cards](#i11-b2b-saas-collaboration-crm-companies~short-cards) for 13 more, including Zoho, Freshworks, DevRev, HubSpot and Intercom.
 
-Full breakdowns also cover [Notion](#i11-b2b-saas-collaboration-crm-companies~notion), [Canva](#i11-b2b-saas-collaboration-crm-companies~canva) and [Adobe](#i11-b2b-saas-collaboration-crm-companies~adobe). [Short cards](#i11-b2b-saas-collaboration-crm-companies~short-cards) cover Zoho, Freshworks, DevRev, HubSpot, Intercom and others.
-
-For India, hold two facts. Indian SaaS earns most of its money abroad, and many tools used by India teams are chosen by a global parent company's contract (this guide's assumption). Small Indian firms churn more and pay less than large ones. A claimed benchmark puts micro-business retention at 75 to 85%, with no primary source found.[^18]
+Indian SaaS earns most of its money abroad, and many tools used by India teams are probably chosen in a global parent company's contract. Small Indian firms churn more and pay less than large ones. One benchmark claims micro-business retention of 75 to 85%, though it doesn't point to a primary source.[^18]
 
 ## What PMs here worry about
 
 - **Fewer seats.** If one agent does five people's work, five seats can become one. HubSpot, a CRM for smaller firms, reported in Nov 2026 that customers were staying but spending less on upgrades.[^19]
-- **Bought but unused.** Seats that nobody opens are called shelfware, and they get cut at renewal. Microsoft gave no new Copilot seat count in Oct 2026, so outside readers ask how many are used.[^20]
+- **Bought but unused.** Seats that nobody opens are called shelfware, and they get cut at renewal. Microsoft gave no new Copilot seat count in Oct 2026, so people outside the company are asking how many are used.[^20]
 - **AI cost and bills.** HubSpot customers asked for predictable AI costs, and the company cut agent prices.[^21] Zoom's adjusted gross margin slipped to 79.1% as AI use rose.[^22]
 - **Bundling.** A suite can add a good-enough copy of your tool at no extra charge. The EU made Microsoft sell its suites without Teams too, in a binding commitment from Sep 2025.[^23]
-- **Integrations that leak.** In Aug 2025 attackers used stolen access tokens from a connected app to read Salesforce customer data.[^24] If you ship an integration, you own what it is allowed to touch.
-- **Data rules.** India's Digital Personal Data Protection (DPDP) rules phase in up to May 2027.[^25] Europe has its own privacy and AI laws. Together they decide where data sits and what a regulated buyer can switch on.
+- **Integrations that leak.** In Aug 2025 attackers used stolen access tokens from a connected app to read Salesforce customer data.[^24] If you ship an integration, you're responsible for what it can touch.
+- **Data rules.** India's Digital Personal Data Protection (DPDP) rules phase in up to May 2027,[^25] and Europe has its own privacy and AI laws. These affect where data is stored and what a regulated buyer, such as a bank, can switch on.
 
 The [primer](#i11-b2b-saas-collaboration-crm-primer) goes through the rules and the last 24 months.
 
@@ -114,26 +109,26 @@ tree: |
     Margin after AI computing cost
 ```
 
-Use the tree like this: if seats sold are up but weekly use is flat, go to the first branch and check whether new accounts ever formed a habit, because the unused seats will show up as downgrades at renewal.
+Say seats sold are up but weekly use is flat. Go to the first branch and check whether new accounts ever formed a habit, because the unused seats will show up as downgrades at renewal.
 
-The money check is net revenue retention (NRR): this year's revenue from last year's customers divided by last year's. Below 100%, the base shrinks before new sales. Figma reported 131% for Jul to Sep 2026.[^26] Zoom's larger-company figure was 99% in the quarter to Jul 2026.[^17] HubSpot's 101% hides smaller upgrades, so ask also how much revenue is kept before upgrades.[^19]
+To check the money, use net revenue retention (NRR): this year's revenue from last year's customers divided by last year's. Below 100%, the base shrinks before new sales. Figma reported 131% for Jul to Sep 2026.[^26] Zoom's larger-company figure was 99% in the quarter to Jul 2026.[^17] HubSpot's 101% hides the fact that customers are buying smaller upgrades, so I'd also ask how much revenue is kept before upgrades.[^19]
 
 Guardrails: gross margin after AI cost, payback time on sales cost, satisfaction of IT admins, security incidents, support tickets per 1,000 seats and the share of unused seats.
 
 ## Questions you will get
 
-The [questions page](#i11-b2b-saas-collaboration-crm-questions) has them all, with sources and a way into each. Practice marks a prompt from a handbook's list or this guide, not a reported interview.
+Four of these were reported by candidates, and I've said where. I've added the last one for practice, and the other five come from a handbook's practice list. The [questions page](#i11-b2b-saas-collaboration-crm-questions) has them all, with sources and a way into each.
 
-1. **"You are the PM of Teams. Which one metric do you track every day, and how do you fix its blind spots?"** Reported: a PM2 round 3; the page lists it under Darwinbox, and the question names Teams.[^27] Way in: name the job first, then say where your metric can mislead.
-2. **"Your AI agent does the work a seat used to do. What replaces per-seat pricing?"** Practice.[^28] Way in: charge for a result the buyer already counts, and keep a platform fee so the bill stays predictable.
-3. **"Microsoft mandates multi-factor login across Office 365. How can an identity vendor use that?"** Reported: Okta, Product Manager, round 1.[^29] Way in: the mandate covers Microsoft's apps; ask who secures all the others.
-4. **"Should BrowserStack chase or ignore a Chrome-built Jira plug-in?"** Reported: BrowserStack, round 1.[^30] Way in: list compete, partner and ignore, then score each on cost and on what you do that a platform owner will not.
-5. **"Weekly active seats at your largest account fell 20% in two weeks with no release. Renewal is in 60 days."** Practice.[^31] Way in: check the drop is real, then split it into licensed, activated and weekly use.
-6. **"Seats sold are up 20% but weekly use is flat. Which number is lying?"** Practice.[^32] Way in: walk from seats sold to assigned to activated to active.
-7. **"You launch an AI feature to enterprise customers who fear sharing sensitive data. Build the go-to-market plan."** Practice.[^33] Way in: make the data boundary visible and prove it with one willing segment first.
-8. **"Freshworks self-serve signups are up 30%. What tells you these accounts will churn?"** Practice.[^34] Way in: compare this group with earlier ones at 30 and 90 days on real use.
-9. **"What is B2B SaaS, which metrics judge it, and why B2B over a consumer product?"** Reported: a B2B SaaS round 2, and Salesforce, round 1.[^35][^36] Way in: show buyer against user and the path from trial to renewal, each with one number.
-10. **"Size the yearly revenue pool for a CRM sold to Indian small businesses."** This guide's practice prompt. Way in: start from the number of businesses, narrow to those likely to pay, and label every input as an assumption.
+1. **"You are the PM of Teams. Which one metric do you track every day, and how do you fix its blind spots?"** Reported from a PM2 round 3; it's listed under Darwinbox, though the question names Teams.[^27] Say what job Teams does, pick the metric, then say where it can mislead you.
+2. **"Your AI agent does the work a seat used to do. What replaces per-seat pricing?"** From the practice list.[^28] I'd charge for a result the buyer already counts, and keep a platform fee so the bill stays predictable.
+3. **"Microsoft mandates multi-factor login across Office 365. How can an identity vendor use that?"** Reported at Okta, Product Manager, round 1.[^29] The mandate covers Microsoft's apps. Ask who secures all the others.
+4. **"Should BrowserStack chase or ignore a Chrome-built Jira plug-in?"** Reported at BrowserStack, round 1.[^30] Your options are to compete, partner or ignore it. Score each on cost and on what you do that a platform owner won't.
+5. **"Weekly active seats at your largest account fell 20% in two weeks with no release. Renewal is in 60 days."** From the practice list.[^31] Check that the drop is real, then split it into licensed, activated and weekly use.
+6. **"Seats sold are up 20% but weekly use is flat. Which number is lying?"** From the practice list.[^32] Go step by step from seats sold to assigned to activated to active.
+7. **"You launch an AI feature to enterprise customers who fear sharing sensitive data. Build the go-to-market plan."** From the practice list.[^33] Show customers exactly where their data stops, and prove it with one willing segment first.
+8. **"Freshworks self-serve signups are up 30%. What tells you these accounts will churn?"** From the practice list.[^34] Compare this group with earlier ones at 30 and 90 days on real use.
+9. **"What is B2B SaaS, which metrics judge it, and why B2B over a consumer product?"** Reported from a B2B SaaS round 2, and at Salesforce, round 1.[^35][^36] Explain that the buyer and the user are different people, then take the path from trial to renewal, with one number for each.
+10. **"Size the yearly revenue pool for a CRM sold to Indian small businesses."** Start from the number of businesses, narrow to those likely to pay, and say that each input is an assumption.
 
 ## Go deeper
 

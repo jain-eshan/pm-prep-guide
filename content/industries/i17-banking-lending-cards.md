@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: spot-checked
 as_of: 2026-11-16
-summary: "How banks, card issuers and lenders make money, why credit cost and rules decide it, who the players are, and the questions you will get."
+summary: "How banks, card issuers and lenders make money, why bad loans and rules matter so much, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i17-banking-lending-cards
@@ -16,23 +16,20 @@ tags: [industry-playbook, banking-and-lending]
 
 # Banking, lending and cards
 
-Read this before any interview at a bank, a card issuer or a lending app, or any case about loans, card spend or defaults. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+If you're interviewing at a bank, a card issuer or a lending app, I'd prepare for one question above the others: defaults are rising, so what do you look at first? You can't answer it without knowing how a loan earns and loses money, which is where this brief starts. It takes about 15 minutes and also covers who earns what, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** hold money people are not using, lend it to people who need it now, move payments, and carry the risk that some borrowers never repay. As a PM you work on four moments: opening an account (including KYC, the identity check), getting a limit or loan, paying, and getting help or a reminder when money is late.
+- **The job:** hold money people aren't using, lend it to people who need it now, move payments, and carry the risk that some borrowers never repay. As a PM you work on four moments: opening an account (including KYC, the identity check), getting a limit or loan, paying, and getting help or a reminder when money is late.
 - **The money:** interest, card fees and interchange (the merchant-paid fee on a card payment that goes to the card's bank). Banks in India held ₹232.54 lakh crore of loans against ₹284.37 lakh crore of deposits on 15 Oct 2026. Loans were growing 17.94% a year and deposits 16.60%.[^1] HDFC Bank earned ₹19,510 crore of profit in July to September 2026, while the lending app Navi lost ₹466 crore in FY26 (the year to March 2026).[^2][^3]
-- **The fight now:** gathering deposits. Banks are competing for money to lend, and the Reserve Bank of India (RBI, the regulator) raised its repo rate, the rate at which it lends to banks, to 5.50% on 7 Oct 2026, so money costs more.[^4]
-- **Say in an interview:** name who holds the licence and lends the money, what one bad loan costs, and which rule can switch the product off.
-- **Anchors:** HDFC Bank, ICICI Bank, State Bank of India (SBI), Bajaj Finance and Navi. Sister briefs: [payments and UPI](#i01-payments-upi), [wealth and insurance](#i18-wealth-insurance-crypto) and [public digital infrastructure](#i27-public-digital-infrastructure-agritech).
+- **What's changing:** banks are competing for deposits, because that's the money they lend. The Reserve Bank of India (RBI, the regulator) raised its repo rate, the rate at which it lends to banks, to 5.50% on 7 Oct 2026, so money costs more.[^4]
+- **Companies to know:** HDFC Bank, ICICI Bank, State Bank of India (SBI), Bajaj Finance and Navi. Related briefs: [payments and UPI](#i01-payments-upi), [wealth and insurance](#i18-wealth-insurance-crypto) and [public digital infrastructure](#i27-public-digital-infrastructure-agritech).
+
+For any lending product, I'd use my one minute to say who holds the licence and actually lends the money, what one bad loan costs, and which rule could switch the product off.
 
 ## How the money flows
 
-A digital loan is a chain of checks that can finish in minutes. An NBFC, a non-banking financial company, is a lender without a full bank licence. An EMI is the fixed monthly instalment.
+A digital loan is a chain of checks that can finish in minutes. Two terms come up in it. An NBFC, a non-banking financial company, is a lender without a full bank licence. An EMI is the fixed monthly instalment.
 
 ```diagram
 type: flow
@@ -47,7 +44,7 @@ steps:
   - Repay | EMIs go to the lender, and late dues move to reminders and recovery
 ```
 
-| Revenue line | Who pays | What the research shows |
+| Revenue line | Who pays | Example, with date |
 |---|---|---|
 | Net interest income (interest earned minus interest paid) | Borrowers, net of depositors | HDFC Bank: ₹34,619 crore, July to September 2026[^2] |
 | Card interest and fees | Cardholders who carry a balance or pay fees | SBI Card: an average card brings in ₹9,292 a year and leaves ₹1,362 after tax (calculated from one quarter, September 2026)[^5][^6] |
@@ -55,9 +52,9 @@ steps:
 | UPI and RuPay (India's card network) debit | No merchant fee | Zero since 1 Jan 2020[^8] |
 | Selling loans and other financial products for others | The lender pays the app | Paytm's financial services distribution revenue was ₹912 crore, up 49%, July to September 2026[^9] |
 
-The one sentence to remember: **the gap between what you charge for money and what you pay for it (the spread) brings the income, and credit cost decides whether you keep it.** Credit cost is what a lender sets aside for loans that will not come back. Profit on a loan book is roughly loans × (yield minus cost of funds, credit cost and running cost), where yield is the interest and fees you earn.
+**The gap between what you charge for money and what you pay for it (the spread) brings the income, and credit cost decides whether you keep it.** Credit cost is what a lender sets aside for loans that won't come back. Profit on a loan book is roughly loans × (yield minus cost of funds, credit cost and running cost), where yield is the interest and fees you earn. I'd learn that line well enough to write it down without thinking.
 
-An invented example shows why the yearly cost matters. Borrow ₹50,000 at 24% a year for 12 months and the EMI is about ₹4,728. Take off a 2% processing fee and its tax, and you receive ₹48,820. On the money received, the real rate is about 28.7% a year (calculated).
+A made-up example shows why the yearly cost matters. Borrow ₹50,000 at 24% a year for 12 months and the EMI is about ₹4,728. Take off a 2% processing fee and its tax, and you receive ₹48,820. On the money you actually received, the real rate is about 28.7% a year (calculated).
 
 ## The players
 
@@ -74,20 +71,20 @@ An invented example shows why the yearly cost matters. Borrow ₹50,000 at 24% a
 
 Full breakdowns: [HDFC Bank](#i17-banking-lending-cards-companies~hdfc-bank), [ICICI Bank](#i17-banking-lending-cards-companies~icici-bank), [SBI YONO](#i17-banking-lending-cards-companies~sbi-yono), [Kotak Mahindra Bank](#i17-banking-lending-cards-companies~kotak-mahindra-bank-kotak811), [Slice](#i17-banking-lending-cards-companies~slice), [Navi](#i17-banking-lending-cards-companies~navi), [KreditBee](#i17-banking-lending-cards-companies~kreditbee), [Bajaj Finserv](#i17-banking-lending-cards-companies~bajaj-finserv), [Jupiter](#i17-banking-lending-cards-companies~jupiter), [Chime](#i17-banking-lending-cards-companies~chime), [Revolut](#i17-banking-lending-cards-companies~revolut), [Nubank](#i17-banking-lending-cards-companies~nubank) and [Capital One](#i17-banking-lending-cards-companies~capital-one). [Short cards](#i17-banking-lending-cards-companies~short-cards) for 10 more.
 
-NIM, net interest margin, is net interest income as a share of the assets that earn it. Deposits are the shared pressure for Indian banks, because money in current and savings accounts is cheap and fixed deposits cost more.
+NIM, net interest margin, is net interest income as a share of the assets that earn it. Indian banks all feel pressure on it from deposits, because money in current and savings accounts is cheap and fixed deposits cost more.
 
 ## What PMs here worry about
 
-- **A stop order.** Kotak lost online sign-ups and new credit cards from April 2024 to February 2025. Navi Finserv, Navi's lending company, could not sanction loans from 21 Oct to 2 Dec 2024.[^20][^21] Pricing, consent screens and disclosures are product features.
+- **A stop order.** Kotak lost online sign-ups and new credit cards from April 2024 to February 2025. Navi Finserv, Navi's lending company, could not sanction loans from 21 Oct to 2 Dec 2024.[^20][^21] That's why I'd treat pricing, consent screens and disclosures as product features.
 - **The margin.** Kotak's NIM fell from 4.54% to 4.31% in the year to September 2026.[^22] The bank blamed foreign-currency deposits from Indians living abroad.
-- **Bad loans that show late.** Unsecured retail loans (no collateral) had 1.7% gross bad loans against 0.7% for secured ones in March 2026.[^23] Unsecured loans were 70.5% of fintech lenders' books.[^24]
-- **One product carrying the company.** Navi's personal loans are 92% of its assets under management (AUM, the loans it manages), and a rating agency flagged the risk.[^3]
+- **Bad loans that show up late.** Unsecured retail loans (no collateral) had 1.7% gross bad loans against 0.7% for secured ones in March 2026.[^23] Unsecured loans were 70.5% of fintech lenders' books.[^24]
+- **Depending on one product.** Navi's personal loans are 92% of its assets under management (AUM, the loans it manages), and a rating agency flagged the risk.[^3]
 - **Downtime.** RBI curbed HDFC Bank's digital launches and new cards after repeated outages in 2020, and lifted the last curbs in March 2022.[^25]
-- **The partner.** Fi, an app bank, had over 3.5 million customers when it stopped banking in March 2026 as its Federal Bank tie ended.[^26]
+- **Losing the partner bank.** Fi, an app bank, had over 3.5 million customers when it stopped banking in March 2026 as its Federal Bank tie ended.[^26]
 
 ## Metrics that matter
 
-The north star, the one number that shows users getting value, is **monthly active borrowers repaying on time**, paired with profit after credit cost. A loan paid out is not yet a success.
+The north star, the one number that shows users getting value, is **monthly active borrowers repaying on time**, paired with profit after credit cost. I wouldn't count a loan as a success on the day it's paid out, because you don't yet know if it will come back.
 
 ```diagram
 type: tree
@@ -109,24 +106,24 @@ tree: |
       Sourcing, support and technology
 ```
 
-If disbursals rise but profit after credit cost falls, check missed first payments and 30-day lateness for each month's new borrowers (a vintage) before you blame the cost of funds.
+When disbursals rise but profit after credit cost falls, check missed first payments and 30-day lateness for each month's new borrowers (a vintage) before you blame the cost of funds.
 
-Guardrails: complaint rate, recovery-agent conduct, Key Fact Statement and cancellation-window compliance, fraud losses and the share of one loan type in the book. A card issuer uses a similar tree with active cards, spend per card, the share who revolve (pay less than the full bill and pay interest) and lateness.
+For guardrails, use complaint rate, recovery-agent conduct, Key Fact Statement and cancellation-window compliance, fraud losses and the share of one loan type in the book. A card issuer uses a similar tree with active cards, spend per card, the share who revolve (pay less than the full bill and pay interest) and lateness.
 
 ## Questions you will get
 
-The [questions page](#i17-banking-lending-cards-questions) has them all, with sources. Practice marks a prompt from a handbook's list or this guide, not a reported interview.
+The first eight were reported by candidates. Number nine is from a handbook's practice list and I've added number ten. You'll find them all on the [questions page](#i17-banking-lending-cards-questions), with sources.
 
-1. **"The postpaid (buy now, pay later) conversion rate has gone down. What are the possible reasons?"** Reported: Paytm, Product Manager round 2.[^27] Way in: find the funnel step (offered, KYC, limit, first use), then check releases, lender rules and merchants.
-2. **"You are PM at Navi: launch the company's credit card."** Reported: Navi, Product Manager round 2.[^28] Way in: pick one existing user group and check whether card fees cover rewards and losses.
-3. **"Design an MVP for EMI payment on the Navi insurance app that must launch in 15 days."** Reported: Navi, Associate Product Manager round 2.[^28] Way in: an MVP is the smallest test; pick one way of paying and measure who takes it and repays.
-4. **"Design a personal loans product for a fintech company and differentiate it."** Reported: BCGx, Product Manager round 4.[^29] Way in: choose an under-served borrower, then compete on underwriting (deciding who to lend to) or experience rather than a lower rate.
-5. **"Defaults are rising in a banking app. What factors would you consider?"** Reported: Razorpay, Product Strategy round 3.[^30] Way in: define the lateness measure, cut by vintage, product and channel, then look at the economy.
-6. **"A bank wants lower service cost and better customer service. How do you approach it?"** Reported: BCGx, Product Manager rounds.[^31] Way in: find why people complain and fix it at source before you propose a chatbot.
-7. **"Design a product for ICICI Bank that serves NRIs, and launch it."** Reported: BCG-X, Product Manager round 1.[^32] Way in: NRIs (Indians living abroad) are several segments; pick one job, such as supporting parents.
-8. **"How would you judge a card applicant's credit worthiness, and set the limit?"** Reported: American Express, round 1.[^33] Way in: decide whether to lend first, then how much, using income and risk.
-9. **"Flipkart BNPL adoption grows 20% a month. What do you watch so you are not building a default problem?"** Practice.[^34] Way in: BNPL is buy now, pay later; track lateness by vintage, because losses show months after growth.
-10. **"Estimate India's monthly credit card spend and check it."** This guide's practice prompt. Way in: cards, times the share in use, times spend per card, then compare with about ₹2 lakh crore reported for September 2026.[^35]
+1. **"The postpaid (buy now, pay later) conversion rate has gone down. What are the possible reasons?"** Reported at Paytm, Product Manager round 2.[^27] Find the funnel step that fell (offered, KYC, limit, first use), then check releases, lender rules and merchants.
+2. **"You are PM at Navi: launch the company's credit card."** Reported at Navi, Product Manager round 2.[^28] Navi already has several groups of users, so I'd pick one and check whether card fees cover the rewards and the losses.
+3. **"Design an MVP for EMI payment on the Navi insurance app that must launch in 15 days."** Reported at Navi, Associate Product Manager round 2.[^28] An MVP is the smallest test of an idea. Pick one way of paying, then measure who takes it and who repays.
+4. **"Design a personal loans product for a fintech company and differentiate it."** Reported at BCGx, Product Manager round 4.[^29] A lower rate is the obvious answer and I'd avoid it. Choose an under-served borrower, then compete on underwriting (deciding who to lend to) or on the experience.
+5. **"Defaults are rising in a banking app. What factors would you consider?"** Reported at Razorpay, Product Strategy round 3.[^30] Say how you're measuring lateness. Cut it by vintage, product and channel, and only then look at the economy.
+6. **"A bank wants lower service cost and better customer service. How do you approach it?"** Reported at BCGx, Product Manager rounds.[^31] Find out why people complain and fix that at the source before you propose a chatbot.
+7. **"Design a product for ICICI Bank that serves NRIs, and launch it."** Reported at BCG-X, Product Manager round 1.[^32] NRIs (Indians living abroad) are several segments with different needs, so pick one job, such as supporting parents.
+8. **"How would you judge a card applicant's credit worthiness, and set the limit?"** Reported at American Express, round 1.[^33] These are two decisions. Decide whether to lend at all, then how much, using income and risk.
+9. **"Flipkart BNPL adoption grows 20% a month. What do you watch so you are not building a default problem?"** BNPL is buy now, pay later. Track lateness by vintage, because losses show up months after the growth does.[^34]
+10. **"Estimate India's monthly credit card spend and check it."** Multiply cards by the share in use and by spend per card, then compare with about ₹2 lakh crore reported for September 2026.[^35]
 
 ## Go deeper
 

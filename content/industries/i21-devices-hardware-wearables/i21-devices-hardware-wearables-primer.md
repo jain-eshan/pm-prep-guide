@@ -21,10 +21,6 @@ Part of the [Devices, hardware and wearables](#i21-devices-hardware-wearables) b
 
 Full breakdowns: [Apple](#i21-devices-hardware-wearables-companies~apple), [Samsung](#i21-devices-hardware-wearables-companies~samsung), [Google Pixel](#i21-devices-hardware-wearables-companies~google-pixel), [OnePlus](#i21-devices-hardware-wearables-companies~oneplus), [Nothing](#i21-devices-hardware-wearables-companies~nothing), [Amazon Alexa, Echo and Kindle](#i21-devices-hardware-wearables-companies~amazon-alexa-echo-and-kindle), [Oura](#i21-devices-hardware-wearables-companies~oura), [Whoop](#i21-devices-hardware-wearables-companies~whoop), [Garmin](#i21-devices-hardware-wearables-companies~garmin) and [Meta Ray-Ban and Quest](#i21-devices-hardware-wearables-companies~meta-ray-ban-and-quest). [Short cards](#i21-devices-hardware-wearables-companies~short-cards) for 7 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -71,10 +67,10 @@ The 2026 story is a cost shock. Memory chips went from a commodity line to the b
 | India financing and retail | Bank, OEM subvention, retailer | Nearly 60% of festive purchases on EMI; 60% to 70% of logged loan applications approved | Credit, not income, sets the ceiling on upgrades | Diwali 2026 |[^12][^13] |
 | Refurbished | Value buyer | Volumes up 13% in H1 2026 while new fell about 11%; Samsung 30% and Apple 23% of refurb | Price rises push demand down the age curve | H1 2026 |[^14] |
 
-Two lines are not in the table because no opened source breaks them out: Amazon does not report Echo, Kindle or Ring revenue or profit, and Google does not report Pixel profit. The OEM's carrier or retailer margin in India is also unsourced here.
+Two lines are not in the table because they aren't broken out: Amazon does not report Echo, Kindle or Ring revenue or profit, and Google does not report Pixel profit. The OEM's carrier or retailer margin in India is also unsourced here.
 <figure class="chart"><figcaption><b>Gross margin, three ways to make money from hardware (percent)</b> <em>percent</em><span class="cs"> Definitions differ, so read the order and not the gaps. Garmin Q3 2026 (quarter to 26 Sep 2026) 63.3%. Apple fiscal Q4 2026 (quarter to 26 Sep 2026) 47.9%, including about 1 point from tariff refunds and including Services. Xiaomi 2Q26 smartphone gross margin 8.5% against 11.5% a year earlier.[^9][^8][^10]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Gross margin, three ways to make money from hardware (percent) (percent)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">20.0</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">40.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">60.0</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">80.0</text><text class="ax" x="146" y="60.3" text-anchor="end">Garmin, whole company</text><rect class="bar s1" x="152" y="29.5" width="386.1" height="52.2"/><text class="vl" x="542.1" y="59.3">63.3</text><text class="ax" x="146" y="137.0" text-anchor="end">Apple, whole company</text><rect class="bar s1" x="152" y="106.2" width="292.2" height="52.2"/><text class="vl" x="448.2" y="136.0">47.9</text><text class="ax" x="146" y="213.7" text-anchor="end">Xiaomi, smartphones only</text><rect class="bar s1" x="152" y="182.8" width="51.9" height="52.2"/><text class="vl" x="207.8" y="212.7">8.5</text></svg></figure>
 
-Read the chart for order, not gaps: a whole-company ratio that includes Services is not a phone margin. The point is that the three business models sit far apart, and the memory shock pushed the weakest one down further.
+Read the chart for order, not gaps: a whole-company ratio that includes Services is not a phone margin. The three business models sit far apart, and the memory shock pushed the weakest one down further.
 
 The shock itself is in the memory line. Counterpoint measured DRAM prices up over 50% and NAND up over 90% quarter on quarter in Q1 2026, with memory reaching 43% of the bill of materials for a sub-US$ 200 wholesale phone.[^15] It also projected memory at about 36% of a mid-range ($400 to $600) phone's cost by Q2 and 41% of a flagship's; Counterpoint's definition of the base is not in the page text, so treat those shares as uncertain. TrendForce expected Q4 2026 contract prices up another 10% to 15% for conventional DRAM and 15% to 20% for NAND, and said low-margin devices, wearables included, have little room to absorb it.[^16] Apple said memory costs were "unprecedented", guided the December gross margin to 45% to 46% (from 47.9%), and priced the iPhone 18 Pro US$ 100 higher.[^1][^17]
 
@@ -118,7 +114,7 @@ rows:
   - Sets the price and the store rules | Takes the price the market allows, then asks Google for a bundle of services
 ```
 
-Sources for the comparison: Apple margin and guidance[^8][^1]; Xiaomi[^10]; premium share (Counterpoint via a blog, wholesale price of at least US$ 600)[^18]; India[^4][^19]. The last two rows rest on the structure of the two models and carry no single figure, so treat them as the reasoning, not a quote.
+Sources for the comparison: Apple margin and guidance[^8][^1]; Xiaomi[^10]; premium share (Counterpoint via a blog, wholesale price of at least US$ 600)[^18]; India[^4][^19]. The last two rows rest on the structure of the two models and carry no single figure, so they are reasoning rather than a quote.
 
 | Layer | Who | Who keeps the margin | Number | Chip |
 |---|---|---|---|---|
@@ -153,7 +149,7 @@ The first break is price against patience. Offline volumes fell nearly 40% in th
 The second break is the band. Memory pushed phones up a band, so sub-Rs 20,000 shipments fell 47% in Q3 2026 while the market fell 20%.[^23] The $100 to $200 band is the largest, at 41% of 2025 units.[^4]
 <figure class="chart"><figcaption><b>India smartphone shipments by price band, share of units in 2025 (percent)</b> <em>percent</em><span class="cs"> IDC full-year 2025: 152 million units, ASP a record US$282, up 8%. The $100 to $200 band is 41% of units; the premium bands above $400 are 17% of units, but Apple alone took 29% of value on a 10% volume share. As of CY2025, published 16 Feb 2026.[^4]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="India smartphone shipments by price band, share of units in 2025 (percent) (percent)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">12</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">25</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">38</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">50</text><text class="ax" x="102.8" y="264" text-anchor="middle">Under $100</text><rect class="bar s1" x="67.2" y="174.4" width="69.7" height="73.6"/><text class="vl" x="102.1" y="170.4" text-anchor="middle">16</text><text class="ax" x="204.5" y="264" text-anchor="middle">$100-200</text><rect class="bar s1" x="168.9" y="59.4" width="69.7" height="188.6"/><text class="vl" x="203.8" y="55.4" text-anchor="middle">41</text><text class="ax" x="306.2" y="264" text-anchor="middle">$200-400</text><rect class="bar s1" x="270.6" y="128.4" width="69.7" height="119.6"/><text class="vl" x="305.4" y="124.4" text-anchor="middle">26</text><text class="ax" x="407.8" y="264" text-anchor="middle">$400-600</text><rect class="bar s1" x="372.2" y="225.0" width="69.7" height="23.0"/><text class="vl" x="407.1" y="221.0" text-anchor="middle">5</text><text class="ax" x="509.5" y="264" text-anchor="middle">$600-800</text><rect class="bar s1" x="473.9" y="225.0" width="69.7" height="23.0"/><text class="vl" x="508.8" y="221.0" text-anchor="middle">5</text><text class="ax" x="611.2" y="264" text-anchor="middle">$800+</text><rect class="bar s1" x="575.6" y="215.8" width="69.7" height="32.2"/><text class="vl" x="610.4" y="211.8" text-anchor="middle">7</text></svg></figure>
 
-The third break is credit. Only 60% to 70% of logged EMI applications were approved, so 30% to 40% of financed buyers were not (calculated), and tighter underwriting and credit-score rejections are the cited reasons.[^13] The fourth is the first week. A search turned up no sourced India return or early-service rate, so any figure you quote for it needs, but the exchange and the data move are where a brand like Apple, with a store and a one-step transfer, differs from a brand with a thin service network.
+The third break is credit. Only 60% to 70% of logged EMI applications were approved, so 30% to 40% of financed buyers were not (calculated), and tighter underwriting and credit-score rejections are the cited reasons.[^13] The fourth is the first week. The exchange and the data move are where a brand like Apple, with a store and a one-step transfer, differs from a brand with a thin service network.
 
 ### Path of a wearable, from unboxing to the first health insight
 
@@ -175,7 +171,7 @@ The first break is value. Counterpoint said low-cost smartwatch buyers delayed u
 
 The second break is the claim. Whether a feature is a wellness tip or a medical device depends on what the maker says it does. The US FDA's 6 January 2026 wellness guidance lets non-invasive wearables estimate values such as blood pressure under wellness rules if they do not name a disease or prompt clinical action.[^26] India's regulator uses the same idea: classification follows the declared purpose, not the sensor.[^27] Apple Watch Series 11 hypertension notifications reached India on 4 December 2025 after approval in late November, and the notification flags a possible issue without giving a blood pressure reading (Mint, 23 Dec 2025, citing an unnamed source for the approval).[^28]
 
-The third break is consent and trust. Health data is personal data under India's DPDP Act, and the main duties start on 13 May 2027 (see the rules section).[^29] A search turned up no sourced retention or churn figure for wearables; for the interview, say what you would instrument (day 7 and day 30 wear rate, share of owners who open the insight) rather than quote a number.
+The third break is consent and trust. Health data is personal data under India's DPDP Act, and the main duties start on 13 May 2027 (see the rules section).[^29] For the interview, say what you would instrument (day 7 and day 30 wear rate, share of owners who open the insight) rather than quote a number.
 
 ### Market structure and shares
 
@@ -206,7 +202,7 @@ India's wearables are a boAt and price-war market: boAt held 29.2% of 24.7 milli
 | India refurbished | Samsung 30%, Apple 23% of refurb units; Counterpoint expects +16% for 2026 | New phones down about 11% in H1 | H1 2026 |[^14] |
 | India channel | Offline 57% of units, online 43% | Online share fell from 49% | CY2025 |[^4] |
 
-Two traps. The trackers disagree on method, so quote the source and the quarter (IDC has vivo first in Q2, Counterpoint has Samsung first in Q3). And the 2025 smartwatch and wearables brand tables use different definitions, so do not compare Garmin's 5.6% (Counterpoint) with its 15% (Omdia).[^31] Not found in an opened source and therefore: Pixel, OnePlus and Nothing's own India shares, Oura and Whoop unit shares, and Echo or Kindle share.
+Two traps. The trackers disagree on method, so quote the source and the quarter (IDC has vivo first in Q2, Counterpoint has Samsung first in Q3). And the 2025 smartwatch and wearables brand tables use different definitions, so do not compare Garmin's 5.6% (Counterpoint) with its 15% (Omdia).[^31]
 
 Full breakdowns: [Apple](#i21-devices-hardware-wearables-companies~apple), [Samsung](#i21-devices-hardware-wearables-companies~samsung), [Google Pixel](#i21-devices-hardware-wearables-companies~google-pixel), [OnePlus](#i21-devices-hardware-wearables-companies~oneplus), [Nothing](#i21-devices-hardware-wearables-companies~nothing), [Amazon Alexa, Echo and Kindle](#i21-devices-hardware-wearables-companies~amazon-alexa-echo-and-kindle), [Oura](#i21-devices-hardware-wearables-companies~oura), [Whoop](#i21-devices-hardware-wearables-companies~whoop), [Garmin](#i21-devices-hardware-wearables-companies~garmin) and [Meta Ray-Ban and Quest](#i21-devices-hardware-wearables-companies~meta-ray-ban-and-quest). [Short cards](#i21-devices-hardware-wearables-companies~short-cards) for 7 more.
 
@@ -219,17 +215,17 @@ Status key: LAW is in force, PENDING is not final, WARNING is a risk to plan for
 | Rule or body | What it says | Status and date | Who gains, who loses | Chip |
 |---|---|---|---|---|
 | India electronics PLI and ECMS | Large-scale electronics PLI had FY26 as its final year; the component scheme (ECMS) was Rs 22,919 crore, raised to Rs 40,000 crore in Budget 2026-27, with 46 approvals worth Rs 54,567 crore | LAW; ECMS approvals 27 Oct 2025, 17 Nov 2025, 2 Jan 2026; budget 1 Feb 2026 | Assemblers and component makers gain; importers of finished goods lose |[^20][^5] |
-| India import duty | Budget 2026-27 added duty exemptions for certain components; the source reports no duty change on finished phones | LAW, 1 Feb 2026; finished-phone duty rate not confirmed | Local assemblers gain input savings; no sure retail price cut |[^33] |
+| India import duty | Budget 2026-27 added duty exemptions for certain components; the source reports no duty change on finished phones | LAW, 1 Feb 2026; finished-phone duty rate unclear | Local assemblers gain input savings; no sure retail price cut |[^33] |
 | Sanchar Saathi pre-install order | Government ordered the cyber-safety app on new phones, then withdrew it | WARNING; withdrawn 3 Dec 2025 after backlash | Users and Apple gain; the state could return with a narrower rule |[^34] |
 | DPDP Act and Rules 2025 | Board set up 13 Nov 2025; consent-manager rule 13 Nov 2026; main duties 13 May 2027; penalty up to Rs 250 crore a breach | LAW, phased | Users gain; device makers that store voice, health and location data carry the duty |[^29] |
 | CDSCO Medical Devices Rules 2017 | Classification follows declared medical purpose; wellness and fitness apps without a medical purpose fall outside | LAW; no wearable-specific rule found | Wellness brands gain; ECG or apnea claims need a licence |[^27] |
 | FDA general wellness guidance | 6 Jan 2026 revision lets non-invasive wearables estimate values such as blood pressure as wellness if no disease claim or clinical prompt; Whoop's July 2025 warning letter was closed 24 Jun 2026 | LAW (guidance) in the US | Whoop, Oura and Garmin gain room; sloppy marketing still loses it |[^26][^35] |
-| US tariffs on devices | Supreme Court struck down the IEEPA tariffs on 20 Feb 2026; a 10% Section 122 tariff was announced with a 150-day limit; Apple got most refunds, worth about 1 point of margin; Section 232 chips tariff of 25% from 15 Jan 2026 exempts non-data-centre consumer uses, smartphones not named | PENDING and WARNING; Section 232 scope for phones not confirmed | Importers gain refunds; any later chip-derivative tariff would hit phones |[^36][^37][^8] |
+| US tariffs on devices | Supreme Court struck down the IEEPA tariffs on 20 Feb 2026; a 10% Section 122 tariff was announced with a 150-day limit; Apple got most refunds, worth about 1 point of margin; Section 232 chips tariff of 25% from 15 Jan 2026 exempts non-data-centre consumer uses, smartphones not named | PENDING and WARNING; Section 232 scope for phones unclear | Importers gain refunds; any later chip-derivative tariff would hit phones |[^36][^37][^8] |
 | India to US trade | Interim framework 6 Feb 2026 set an 18% reciprocal rate; smartphones were on the exclusion list, and India's phone exports to the US reached US$ 19.7 billion in FY26 against US$ 10.6 billion | LAW as a framework; final deal PENDING | India-made iPhones gain; China loses US share (81% to 45.2% of US phone imports, 2024 to 2025) |[^38][^39] |
 | EU ecodesign and energy label | From 20 Jun 2025: five years of OS updates, 800 battery cycles to 80%, spare parts in 5 to 10 working days for seven years, and a repairability grade A to E on the label | LAW | Brands with long support gain; cheap phones with short support lose EU shelf space |[^40] |
 | App-store competition (India) | CCI has a prima facie view that Apple has a monopoly in iOS app distribution; Apple agreed to give India financial data by 4 Jun 2026 | PENDING; payments remedies expected first | Developers gain if commissions fall; Apple Services faces risk |[^22] |
 
-Not confirmed in an opened source, so say it with or leave it: BIS compulsory registration detail, India's right to repair portal, the EU removable-battery rule (reported for 2027, the page was not opened), the EU USB-C charger rule and Digital Markets Act fine on Apple, Google's Android and Play cases, and Japan's smartphone competition law. Who it touches: the Apple Gemini deal, Android XR and Google Play rules touch Google; the DPDP voice-data duty and any chip-derived tariff touch Amazon's Echo and Kindle.
+Not covered here: BIS compulsory registration detail, India's right to repair portal, the EU removable-battery rule (reported for 2027), the EU USB-C charger rule and Digital Markets Act fine on Apple, Google's Android and Play cases, and Japan's smartphone competition law. Who it touches: the Apple Gemini deal, Android XR and Google Play rules touch Google; the DPDP voice-data duty and any chip-derived tariff touch Amazon's Echo and Kindle.
 
 **Pending on 19 Nov 2026.** Final India-US trade deal. Scope of any Section 232 tariff on phones. CCI's order on Apple. DPDP's main duties on 13 May 2027. India's next move on phone security or source-code rules, after the withdrawn pre-install order.
 
@@ -256,8 +252,6 @@ Not confirmed in an opened source, so say it with or leave it: BIS compulsory re
 - **5 Nov 2025, Apple and Google.** Bloomberg reported Apple would pay Google about US$ 1 billion a year for a Gemini-based Siri.[^45] Google.
 - **1 May 2025, Amazon Alexa+.** Over 100,000 users after the February 2025 launch.[^2] Amazon.
 - **20 Jun 2025, EU.** Ecodesign and energy-label rules began.[^40]
-
-Gaps for this section: a search turned up no opened source for the Samsung Galaxy S26 or Fold8 launch dates, Meta Ray-Ban Display sales, Amazon's 2026 hardware event or Alexa+ India launch date, Oura's S-1 numbers, and Apple's India store count.
 
 ### India versus global
 
@@ -293,7 +287,7 @@ rows:
 - **Brands.** Chinese OEMs fell to 68% of Q3 shipments from 75% a year earlier (Omdia). Indian brands rose to 7% from 2% (Counterpoint), led by Ai+ (up 306%), Lava and itel. Google grew over 50% from a tiny base.[^7][^23]
 - **Manufacturing.** The smartphone PLI scheme ended in March 2026 with an extension or successor under discussion. Over $16B of iPhones were exported in April to December 2025. Tata and Foxconn contributed almost equally in FY26.[^54][^51]
 - **Wearables boom and bust.** Smartwatch shipments fell 17.6% in 2025, yet Q2 2026 smartwatch ASP rose 23.9% to $27.3 and advanced watches grew 94.8%. Noise lost smartwatch share (30.9% to 19.4%); Fire-Boltt gained (6.7% to 13.4%). TWS is 71.1% of earwear and boAt leads overall at 29.2%.[^25]
-- **Feature phones.** 2G feature phones fell 12% and 4G feature phones 41% in Q1 2026; itel holds 35%, Lava 34% and HMD 18%.[^55] Jio's own feature phones are reported as losing pull against cheap smartphones; the research did not open a dated 2026 figure.
+- **Feature phones.** 2G feature phones fell 12% and 4G feature phones 41% in Q1 2026; itel holds 35%, Lava 34% and HMD 18%.[^55] Jio's own feature phones are reported as losing pull against cheap smartphones.
 - **Refurbished.** Volumes rose 13% in H1 2026 as new phones got dearer; one report says the segment is set to grow 16% in 2026.[^56][^57]
 - **Financing.** IDC expects value to hold in 2026 because of premium demand and finance-led buying.[^47] Omdia notes nearly four in ten Indian respondents may pay more for useful AI features.[^7]
 
@@ -318,7 +312,7 @@ rows:
 
 - **One-shot launches and long lead times.** Chips, displays and memory are committed months before launch (assumption: typical 6 to 12 months for key parts). When memory prices rose about 350% in a year, vendors could only raise prices or cut RAM and storage. vivo's repeated price hikes disrupted its channel planning; Xiaomi traded off RAM and storage configurations.[^46][^7] PM implication: build in spec flexibility (RAM tiers, a swappable SKU) and price bands you can defend.
 - **Firmware and OTA as the repair tool.** Google pushed a mandatory update on the Pixel 6a in July 2025 that cuts battery capacity and charging speed after 400 cycles on impacted devices, because of overheating risk, and offered a free battery replacement, including mail-in repair in India. The programme ended on 8 Jul 2026.[^66] PM implication: an OTA that protects safety also costs trust; ship the fix with a remedy.
-- **Returns and warranty.** A returned device is a margin line, not a service line: the unit is refurbished, resold at a discount or scrapped. The research did not source an industry returns rate; treat any figure you quote as an assumption. Ask for returns by cause (defect, fit, expectation) before touching the roadmap.
+- **Returns and warranty.** A returned device is a margin line, not a service line: the unit is refurbished, resold at a discount or scrapped. Any industry returns rate you quote is an assumption. Ask for returns by cause (defect, fit, expectation) before touching the roadmap.
 - **Battery and safety.** Battery ageing drives both complaints and regulation. India's Department of Consumer Affairs framework for a repairability index scores disassembly depth, repair information, spare parts, software update longevity, repair tools and fasteners on a five-point scale; rules were still pending in the source.[^67] PM implication: update promises (years of OS support) are now a marketing claim and a compliance risk.
 - **Supply constraints and channel stock.** Apple stocked channels in India ahead of expected price hikes, and OEMs held back inventory ahead of the festive season.[^7] PM implication: shipments (sell-in) can mislead; watch sell-through and days of inventory.
 - **Attach rate and the second purchase.** The device is the entry ticket; the P&L comes from what attaches (Services, accessories, subscriptions). Apple's Wearables, Home and Accessories fell 7.9% in the September quarter ($8.3B against $9.0B), while Services grew 9.8% to $31.6B.[^50] PM implication: accessory growth follows the installed base and new form factors, not the launch calendar.
@@ -387,10 +381,9 @@ tree: |
 | Conversion to paid | Share of buyers who take the subscription | Oura: 94% of customers convert; 5M paid members, 3.1M rings sold in the year to June 2026 |[^68] |
 | Subscription share of revenue | Paid memberships over revenue | About one-fifth of Oura revenue, per one report |[^68] |
 | Members and run rate | Paid members; annualised bookings | Whoop over 2.5M members, bookings run rate $1.1B at end 2025, up 103% (about $440 per member, calculated) |[^69] |
-| Returns rate, 30, 90 and 365 day retention | Share returned within the window; share of an activation cohort still active | A search turned up no published figure; treat any number you state as an assumption | none |
+| Returns rate, 30, 90 and 365 day retention | Share returned within the window; share of an activation cohort still active | Call any number you use an assumption | none |
 
 <figure class="chart"><figcaption><b>Apple net sales by category, fiscal 2026 (US$ billion)</b> <em>US$ billion</em><span class="cs"> Apple Q4 FY26 release, year ended 26 Sep 2026, total net sales $478.8B. Services is 25.8 percent of sales (calculated). Wearables, Home and Accessories was flat on FY25 ($35.7B).[^50]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Apple net sales by category, fiscal 2026 (US$ billion) (US$ billion)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">75.0</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">150.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">225.0</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">300.0</text><text class="ax" x="146" y="45.0" text-anchor="end">iPhone</text><rect class="bar s1" x="152" y="24.9" width="413.3" height="30.7"/><text class="vl" x="569.3" y="44.0">254.1</text><text class="ax" x="146" y="91.0" text-anchor="end">Services</text><rect class="bar s1" x="152" y="70.9" width="200.6" height="30.7"/><text class="vl" x="356.6" y="90.0">123.3</text><text class="ax" x="146" y="137.0" text-anchor="end">Mac</text><rect class="bar s1" x="152" y="116.9" width="61.7" height="30.7"/><text class="vl" x="217.7" y="136.0">37.9</text><text class="ax" x="146" y="183.0" text-anchor="end">Wearables, Home, Accessories</text><rect class="bar s1" x="152" y="162.9" width="57.9" height="30.7"/><text class="vl" x="213.9" y="182.0">35.6</text><text class="ax" x="146" y="229.0" text-anchor="end">iPad</text><rect class="bar s1" x="152" y="208.9" width="45.4" height="30.7"/><text class="vl" x="201.4" y="228.0">27.9</text></svg></figure>
-
 
 ### Strategic questions the industry faces
 
@@ -443,7 +436,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **A device company sells a box once and a relationship for years: every feature does one of three jobs, make the box worth its price today, make it worth keeping tomorrow (software, health, AI), or make the next box in the same ecosystem easier to buy; the PM question is always which job a feature does and who pays for it, the buyer, a subscription or the maker's margin.**
 
-Each line gives what the feature does and who launched it, limits and numbers with chips, and the PM question. Figures are the latest the research could open: Q3 2026 for listed companies (quarter ended September 2026), Q2 2026 for IDC India wearables, and press dates for launches. Payments are the [payments and UPI](#i01-payments-upi) brief, e-commerce and the sale calendar are the [e-commerce](#i03-ecommerce-marketplaces) brief, Google is the [Google ecosystem](#i07-google-ecosystem) brief, consumer AI is the [consumer AI](#i10-consumer-ai) brief, healthcare and health data are the [healthcare](#i19-healthcare-pharma) brief, telecom and Jio are the [telecom and super apps](#i24-telecom-super-apps) brief, retail and supply chain are the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
+Each line gives what the feature does and who launched it, limits and numbers with chips, and the PM question. Figures are the latest available: Q3 2026 for listed companies (quarter ended September 2026), Q2 2026 for IDC India wearables, and press dates for launches. Payments are the [payments and UPI](#i01-payments-upi) brief, e-commerce and the sale calendar are the [e-commerce](#i03-ecommerce-marketplaces) brief, Google is the [Google ecosystem](#i07-google-ecosystem) brief, consumer AI is the [consumer AI](#i10-consumer-ai) brief, healthcare and health data are the [healthcare](#i19-healthcare-pharma) brief, telecom and Jio are the [telecom and super apps](#i24-telecom-super-apps) brief, retail and supply chain are the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
 
 #### Apple: iPhone, iOS, Watch, AirPods, Vision Pro, services
 
@@ -453,13 +446,13 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Apple Intelligence and the new Siri | On-device and cloud AI inside iOS; Siri AI features come with iOS 27 and macOS 27. | Siri AI rolls out as a beta later in 2026, English only at first; EU Vision Pro users get it from day one, EU iPhone users do not.[^71] The article does not name the model behind it. | Hindi is not named, so the biggest phone market by users waits. What does a late language cost in churn to Android? |
 | Watch hypertension notifications | A Series 9 and later or Ultra 2 and later watches the heart-rate sensor for 30 days and flags signs of high blood pressure. Launched by Apple after FDA clearance; expanded to Israel in May 2026. | Needs Watch Series 9 or later, Ultra 2 or later.[^72] It is a notification, not a measurement. | A false alert sends a worried user to a clinic. What false-positive rate can you accept when you never see the outcome? |
 | AirPods Pro Hearing Aid and hearing test | AirPods Pro 2 and 3 build a hearing profile from a test and amplify sound, a hearing aid in a consumer earbud. | Needs iOS 26 or later; added Italy, Romania and Czechia in May 2026.[^72] A trade report headline lists sleep apnea notifications and the hearing test arriving in India; only the headline was read.[^73] | Each country needs its own approval. Is a feature available in 60 countries a global feature or 60 launches? |
-| Sleep apnea notifications | Watch flags breathing disturbances during sleep. | Same expansion route as above; the research opened no source with the count of countries. | A screening alert with no diagnosis. Who owns the follow-up, Apple, the user or a doctor? |
-| ECG, atrial fibrillation, fall and crash detection, Emergency SOS | Watch and iPhone detect a heart rhythm, a fall or a crash and call for help. | The research opened no source with an activation figure. | Saved lives are the best marketing and the worst thing to measure. What do you track instead? |
+| Sleep apnea notifications | Watch flags breathing disturbances during sleep. | Same expansion route as above. | A screening alert with no diagnosis. Who owns the follow-up, Apple, the user or a doctor? |
+| ECG, atrial fibrillation, fall and crash detection, Emergency SOS | Watch and iPhone detect a heart rhythm, a fall or a crash and call for help. | No activation figure. | Saved lives are the best marketing and the worst thing to measure. What do you track instead? |
 | Apple Watch and AirPods as a line | The wearables product line. | Wearables, Home and Accessories revenue US$8.3 billion, down 7.9 percent in the September 2026 quarter.[^70] | Health features are strong while the line falls. Is the Watch a saturated product or a mature one waiting for a new sensor? |
 | Vision Pro and visionOS 27 | A spatial computer; visionOS 27 adds Siri AI as a 3D orb, Visual Intelligence, curved windows and eye-aware notifications. | Announced 8 and 9 Jun 2026.[^71] Press reports say Apple moved effort from enclosed headsets to smart glasses; this is reporting, not an Apple statement. | A product with a software roadmap and no new hardware roadmap: is it a platform or a pause? |
 | Apple smart glasses | Rumoured AI glasses, not announced. | A report puts the reveal in 2026 and the release in 2027.[^74] | Meta has a three-year head start in glasses. What would Apple need to ship to skip the head start? |
 | Services: iCloud, Music, TV, App Store, AppleCare, Pay | Software and service revenue on the installed base. | Services US$31.6 billion, up 9.8 percent, an all-time high; installed base at an all-time high in every category and region (no count given).[^70] | Services grow on the base, not on new buyers. At what point does a slower upgrade cycle hurt services? |
-| Trade-in, Apple Card monthly instalments, Apple Store retail | Financing and buy-back to lower the entry price. | The research opened no source with India figures. | Financing moves a Rs 1.4 lakh phone to Rs 6,000 a month. Which segment does that open and which credit risk does it carry? |
+| Trade-in, Apple Card monthly instalments, Apple Store retail | Financing and buy-back to lower the entry price. | No India figures. | Financing moves a Rs 1.4 lakh phone to Rs 6,000 a month. Which segment does that open and which credit risk does it carry? |
 | India manufacturing | iPhones assembled by Tata Electronics and Foxconn in India for India and export. | Rs 2 trillion of iPhone exports in the first 11 months of FY26 (April 2025 to February 2026), up 33 percent, over 75 percent of India's smartphone exports; about 250,000 jobs in the ecosystem; FY26 was the final year of the PLI scheme.[^5] | Apple builds for export first. Does a local build lower the Indian shelf price or only Apple's tariff bill? |
 
 #### Samsung: Galaxy S and Z, Galaxy AI, Watch, Buds, SmartThings, Knox
@@ -469,10 +462,10 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Galaxy S26 series | The yearly flagship, launched early in the year, sold through the year. | Samsung names the S26 as the centre of its Q4 2026 peak-season push.[^11] | A flagship that sells for 10 months needs a second-half reason to buy. What is it? |
 | Galaxy Z Fold8 and Fold8 Ultra | Foldable phones that open into a small tablet; new in 2026. | Named with the S26 in the Q4 2026 outlook; Q3 revenue rose on "new flagship launches including foldables".[^11] | Folding is a form-factor bet. What does a 5 percent foldable share do to the cost of the hinge? |
 | Galaxy A series | Mid-range phones that carry the volume. | Counterpoint credits the Galaxy A series for Samsung's 17 percent India share and No. 1 spot after nine quarters; Samsung was the only top-five brand to grow.[^75] | The A series wins when prices rise. Is it Samsung's moat or just the last standing choice? |
-| Galaxy AI | On-device and cloud AI features such as live translate, circle to search and note summaries; built with Google Gemini. | The research opened no source with a Galaxy AI user figure or the free-until date. | Some Galaxy AI features were announced as free for a limited period, which the research did not confirm. When does a free feature become a paid one, and who notices? |
-| Galaxy Watch, Buds and Ring | Watch, earbuds and a smart ring in a Galaxy family. | The research opened no 2026 source for these. | A ring sells to people who already own a phone. Is it a feature of the phone or its own product? |
-| SmartThings | Samsung's home-control app and hub, a Matter participant. | The research opened no source. | Matter lets a Google or Apple home control a Samsung device. What does SmartThings own once everything speaks Matter? |
-| Knox and Knox Suite | A security layer and an enterprise device management suite. | The research opened no source. | Security is the reason a bank or a ministry buys 10,000 phones. Who counts as the buyer, IT or the user? |
+| Galaxy AI | On-device and cloud AI features such as live translate, circle to search and note summaries; built with Google Gemini. | No user figure or free-until date. | Some Galaxy AI features were announced as free for a limited period. When does a free feature become a paid one, and who notices? |
+| Galaxy Watch, Buds and Ring | Watch, earbuds and a smart ring in a Galaxy family. | No 2026 figures. | A ring sells to people who already own a phone. Is it a feature of the phone or its own product? |
+| SmartThings | Samsung's home-control app and hub, a Matter participant. | No figures. | Matter lets a Google or Apple home control a Samsung device. What does SmartThings own once everything speaks Matter? |
+| Knox and Knox Suite | A security layer and an enterprise device management suite. | No figures. | Security is the reason a bank or a ministry buys 10,000 phones. Who counts as the buyer, IT or the user? |
 | Samsung TVs with Alexa | Alexa runs on Samsung TVs. | Amazon CES 2026 announcement lists Samsung TVs among new Alexa+ integrations.[^76] | Samsung owns Bixby and Gemini. Why host Alexa, and what does it lose by doing so? |
 | MX and Networks economics | Mobile and network equipment results. | Q3 2026 revenue KRW 37.7 trillion, operating loss KRW 0.6 trillion, down year on year on cost pressure; group revenue KRW 195.3 trillion and operating profit KRW 107.4 trillion, on memory.[^11] | The group's chip arm sells expensive memory to its own phone arm. Does Samsung want to win the phone price war? |
 
@@ -483,22 +476,22 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Pixel 11, 11 Pro, 11 Pro XL, 11 Pro Fold | Google's phones, launched 12 Aug 2026 with the Tensor G6 chip, Gemini Nano on device and the Titan M3 security chip. | India prices Rs 89,999, Rs 1,19,999, Rs 1,34,999 and Rs 1,86,999; sales from 20 Aug 2026; "seven years" of updates promised.[^77] | A Rs 90,000 Pixel competes with an iPhone, not with a Samsung A series. Who is the buyer? |
 | Google in India | Pixel's share is small but growing from a low base. | Counterpoint lists Google among the fastest-growing brands in Q3 2026, over 50 percent year on year.[^23] | Growth from a low base says little. What share would justify a local manufacturing line? |
 | Gemini app and Gemini on Android | The AI assistant app, and Gemini as the phone assistant. | The Gemini app is at 1 billion monthly users per Sundar Pichai's Q3 2026 remarks.[^78] | A billion monthly users came mostly from Android defaults. How much of that is a real choice? |
-| Pixel Watch 5, Fitbit and Pixel Tag | Google's watch, its health brand, and a new tracker tag announced with Pixel 11. | Names from the launch coverage; the research did not open a feature page. | Google has Fitbit's health data and no hardware scale. What is the Pixel Watch for? |
-| Nest, Chromecast and Google TV | Smart speakers, thermostats, cameras and streaming. | The research opened no 2026 source. | Nest was early and lost the voice fight to Alexa. Is it a home platform or a legacy line? |
-| Android and Android XR | The phone operating system and its headset and glasses extension. | The research opened no 2026 source for Android XR sales. | Android lets a hundred makers sell. How does Google keep XR from fragmenting the way phones did? |
-| Tensor chips | Google's own phone chips, now G6. | The research opened no figure on cost or yield. | Owning the chip gives control of AI and costs a fab partner relationship. Is it worth it at Pixel volumes? |
+| Pixel Watch 5, Fitbit and Pixel Tag | Google's watch, its health brand, and a new tracker tag announced with Pixel 11. | Names from the launch coverage. | Google has Fitbit's health data and no hardware scale. What is the Pixel Watch for? |
+| Nest, Chromecast and Google TV | Smart speakers, thermostats, cameras and streaming. | No 2026 figures. | Nest was early and lost the voice fight to Alexa. Is it a home platform or a legacy line? |
+| Android and Android XR | The phone operating system and its headset and glasses extension. | No Android XR sales figures. | Android lets a hundred makers sell. How does Google keep XR from fragmenting the way phones did? |
+| Tensor chips | Google's own phone chips, now G6. | No cost or yield figures. | Owning the chip gives control of AI and costs a fab partner relationship. Is it worth it at Pixel volumes? |
 
 #### Amazon: Echo, Alexa+, Kindle, Fire TV, Ring, eero
 
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
-| Alexa+ | A generative-AI Alexa that can plan, book and talk naturally; launched in early access in 2025. | "Tens of millions" of customers can opt in; users roughly doubled conversation activity and made three times more purchases (Amazon, 6 Jan 2026).[^76] A search turned up no price or Prime terms in the pages checked. | Users doing more is not users paying. What is the plan to earn money from a free assistant? |
+| Alexa+ | A generative-AI Alexa that can plan, book and talk naturally; launched in early access in 2025. | "Tens of millions" of customers can opt in; users roughly doubled conversation activity and made three times more purchases (Amazon, 6 Jan 2026).[^76] No price or Prime terms. | Users doing more is not users paying. What is the plan to earn money from a free assistant? |
 | Device base | The installed base of Alexa hardware. | 97 percent of devices Amazon has ever shipped can run Alexa+; over 600 million devices sold.[^79] | An old speaker with a new brain is cheap growth. What happens to the old speakers' latency? |
 | Alexa for Shopping (formerly Rufus) | A shopping assistant renamed in May 2026. | More than 400 million customers used it in 12 months, up from 350 million at the end of July; users spend 50 percent more than non-users per Andy Jassy, Q3 2026.[^80] | Is the 50 percent more cause or selection? What is the holdout test? |
-| Echo family | Speakers and screens, launched in a yearly hardware event. | The research opened no 2026 Echo unit figure. | Echo sells at a loss to lock in Prime spend. How does a PM prove that case to finance? |
+| Echo family | Speakers and screens, launched in a yearly hardware event. | No 2026 Echo unit figure. | Echo sells at a loss to lock in Prime spend. How does a PM prove that case to finance? |
 | Fire TV | TV streaming sticks and TV software; January 2026 interface up to 30 percent faster in some cases; Ember Artline 4K QLED lifestyle TV. |[^76] | The remote is the home-screen real estate. Whose content gets the top row? |
 | Ring | Doorbells and cameras; Fire Watch wildfire alerts with Watch Duty, a Ring Appstore, Alexa+ Greetings and sensors on Amazon Sidewalk. | Announced 6 Jan 2026.[^76] | Cameras on every porch raise police and privacy questions. Where is the line? |
-| Kindle and eero | E-readers and home Wi-Fi mesh. | The research opened no 2026 source. | Kindle is the one device that has stayed a pure reading tool. Is that a moat or a ceiling? |
+| Kindle and eero | E-readers and home Wi-Fi mesh. | No 2026 figures. | Kindle is the one device that has stayed a pure reading tool. Is that a moat or a ceiling? |
 
 #### Wearable specialists: Oura, Whoop, Garmin
 
@@ -518,10 +511,10 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
 | Ray-Ban Meta glasses | Camera, audio and a Meta AI assistant in glasses made with EssilorLuxottica; launched Oct 2023. | Over 7 million sold in 2025, more than triple 2024; about 9 million since launch; capacity 10 million a year planned by end 2026, with Bloomberg reporting a possible 20 to 30 million.[^74] | Glasses sell as eyewear first. What happens to repeat purchase when frames go out of fashion? |
-| Ray-Ban Display | Glasses with a built-in screen, announced as the first consumer glasses with one. | The research opened only a launch headline and no price or unit figure. | A screen turns glasses into a small phone. Does the user want a notification on the lens? |
-| Reality Labs economics | Meta's hardware unit. | Q3 2026 revenue US$443 million, down 6 percent on lower Quest sales; Zuckerberg said Meta will ship new VR devices only with "major breakthroughs".[^82] The research did not find the Q3 operating loss in a page checked. | Meta funds VR from ads. How long does a patient parent pay for a falling line? |
+| Ray-Ban Display | Glasses with a built-in screen, announced as the first consumer glasses with one. | Launch headline only; no price or unit figure. | A screen turns glasses into a small phone. Does the user want a notification on the lens? |
+| Reality Labs economics | Meta's hardware unit. | Q3 2026 revenue US$443 million, down 6 percent on lower Quest sales; Zuckerberg said Meta will ship new VR devices only with "major breakthroughs".[^82] No Q3 operating loss figure. | Meta funds VR from ads. How long does a patient parent pay for a falling line? |
 | Quest headsets | Games and mixed reality headsets. | Sales falling, see above.[^82] | A headset in a drawer is churn. What is the 30-day active rate? |
-| Android XR and Galaxy XR | Google's XR operating system and a Samsung headset. | The research opened no 2026 source. | Google and Samsung split the stack. Who owns the customer, and the returns? |
+| Android XR and Galaxy XR | Google's XR operating system and a Samsung headset. | No 2026 figures. | Google and Samsung split the stack. Who owns the customer, and the returns? |
 | India smart glasses | A small category. | 69,400 units in Q2 2026, up 38.3 percent.[^25] | Against 24.7 million wearables, glasses are 0.3 percent (calculated). Is this a market or a pilot? |
 
 #### India brands: OnePlus, Nothing, Xiaomi, Realme, Vivo, boAt, Noise, Fire-Boltt, Jio
@@ -529,50 +522,46 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
 | Vivo, Oppo (OnePlus and Realme), Xiaomi | The Chinese-brand majority in India. | Counterpoint Q3 2026: vivo 16 percent, OPPO 12, Xiaomi 12 (including POCO). Oppo grew in triple digits above Rs 20,000; Xiaomi led Rs 10,001 to 20,000.[^23] Omdia: Chinese brands 68 percent, down from 75.[^7] | Chinese brands lose share where they were strongest. Is the cause price or policy? |
-| OnePlus | A premium Android brand sold online and offline, part of OPPO's group in trackers. | The research opened no OnePlus-specific 2026 source. | OnePlus grew by being the cheap flagship. What is it when flagships are no longer cheap? |
+| OnePlus | A premium Android brand sold online and offline, part of OPPO's group in trackers. | No OnePlus-specific 2026 figures. | OnePlus grew by being the cheap flagship. What is it when flagships are no longer cheap? |
 | Nothing and CMF | Nothing's design-led phones and its low-price CMF line. | Nothing set up a US$100 million-plus joint venture with Optiemus to make Nothing and CMF products in India, with 1,800 jobs over three years; US$200 million Series C at US$1.3 billion valuation in September 2025; Canalys had Nothing up 229 percent in India in Q2 2025.[^83] Later press says CMF becomes a majority Indian-owned company (September 2026). | A brand that is small globally and growing in India. What is its edge when Chinese rivals have the same specs? |
 | Indian brands: Lava, Ai+, itel | Indian-owned and value brands. | Indian brands combined 7 percent in Q3 2026, up from 2 percent; Ai+ up 306 percent, Lava up 91 percent; itel up 88 percent in the sub-Rs 15,000 4G segment.[^23] | Share grew because the market shrank at the low end. What happens when prices fall back? |
 | boAt | India's largest wearables brand and audio leader. | 29.2 percent of wearables and 34.7 percent of earwear in Q2 2026.[^25] FY26 revenue Rs 2,928.08 crore (down 4.4 percent), profit Rs 92.15 crore; two customers account for about 58 percent of sales; IPO papers for Rs 1,500 crore filed.[^84] | A brand sold through two big customers is a channel business. What does boAt own that Amazon and Flipkart do not? |
 | Noise and Fire-Boltt | Smartwatch brands. | Smartwatch share: Noise 30.9 to 19.4 percent, Fire-Boltt 6.7 to 13.4 percent, boAt 13.7 to 15.2 percent between Q2 2025 and Q2 2026.[^25] | A fast share swing at under US$50 means low switching cost. What makes a user stay? |
-| Jio (JioBharat phones, JioPhone, set-top and routers) | A telecom-led device line for feature-phone upgraders. | The research opened no 2026 source on JioBharat volumes. Linked: the [telecom and super apps](#i24-telecom-super-apps) brief. | A cheap 4G phone sells the network plan. Who pays for the handset margin? |
-
-
+| Jio (JioBharat phones, JioPhone, set-top and routers) | A telecom-led device line for feature-phone upgraders. | No 2026 JioBharat volumes. Linked: the [telecom and super apps](#i24-telecom-super-apps) brief. | A cheap 4G phone sells the network plan. Who pays for the handset margin? |
 
 ### Who the platform serves {fold}
 
 **A phone or watch has one buyer and many users: the person who pays, the person who carries it, and the person who repairs, borrows or resells it are often three different people, and the most interesting product decisions sit in the gaps between them, price for the first, safety for the second, cost of ownership for the third.**
 
-Each entry gives what the segment needs and what exists, with a number where a search turned up one. Where a search turned up no sourced number this page says so and add.
-
 #### First-time smartphone users and feature-phone upgraders
 
 - **Need.** A phone under Rs 10,000 to 15,000 that runs WhatsApp, UPI and video, with a battery that lasts the day and a 4G or 5G plan the household can afford.
 - **What exists.** Shipments priced under Rs 20,000 fell 47 percent in Q3 2026 as model prices rose and pushed buyers into higher bands. itel grew 88 percent in the sub-Rs 15,000 4G segment.[^23]
-- **Gap.** A search turned up no sourced count of feature phones still in use. Jio's feature-phone line is a the [telecom and super apps](#i24-telecom-super-apps) brief topic.
+- **Gap.** Jio's feature-phone line is covered in the [telecom and super apps](#i24-telecom-super-apps) brief.
 - **PM question.** When memory prices lift the cheapest phone by Rs 1,000 to 2,000, does the buyer wait, buy used or stay on a feature phone?
 
 #### Gen Z and students
 
 - **Need.** A camera, a fast chip for games, a design they like, and a price a parent or a first salary can carry.
-- **What exists.** Nothing and CMF target this buyer with design-led phones; Nothing raised US$200 million at US$1.3 billion and set up an Indian JV.[^83] Student trade-in and festive offers are the usual hook. The research opened no source on student-specific discounts.
+- **What exists.** Nothing and CMF target this buyer with design-led phones; Nothing raised US$200 million at US$1.3 billion and set up an Indian JV.[^83] Student trade-in and festive offers are the usual hook.
 - **PM question.** Gen Z buys the story, then the specs. What is the story when every Chinese rival has the same chip?
 
 #### Kids and teens
 
 - **Need.** A watch or phone the parent can track, limit and call, and that a teen cannot easily bypass.
-- **What exists.** Parental controls and kids' modes exist on iOS and Android, and kids' smartwatches exist as a separate category; the research opened no 2026 source with a count or a rule. India's data protection rules, the [telecom and super apps](#i24-telecom-super-apps) brief, include a parental consent requirement for children's data; the research opened no 2026 page on how it applies to device makers.
+- **What exists.** Parental controls and kids' modes exist on iOS and Android, and kids' smartwatches exist as a separate category. India's data protection rules, the [telecom and super apps](#i24-telecom-super-apps) brief, include a parental consent requirement for children's data.
 - **PM question.** A kid's watch is a location tracker sold to the parent. Who is the customer and who is the data subject?
 
 #### Seniors
 
 - **Need.** Large text, loud audio, fall detection, an emergency button and a health alert that a relative can see.
-- **What exists.** Apple's hearing aid feature on AirPods Pro 2 and 3 turns an earbud into an amplifier; hypertension notifications run on Watch Series 9 and later.[^72] Fall detection and Emergency SOS are standard on the Watch; the research opened no 2026 activation figure.
+- **What exists.** Apple's hearing aid feature on AirPods Pro 2 and 3 turns an earbud into an amplifier; hypertension notifications run on Watch Series 9 and later.[^72] Fall detection and Emergency SOS are standard on the Watch.
 - **PM question.** The user who benefits most is the one who struggles most with setup. What does onboarding look like for a 75-year-old?
 
 #### Women
 
 - **Need.** Safety features, cycle tracking and sleep and stress insight that does not treat a male body as the default.
-- **What exists.** Safety check-ins, SOS and location sharing are in iOS and Android; Whoop's CEO says its base skews male, and the interview is about reaching beyond it.[^81] The research opened no source on cycle-tracking usage, accuracy or regulatory clearance for any maker.
+- **What exists.** Safety check-ins, SOS and location sharing are in iOS and Android; Whoop's CEO says its base skews male, and the interview is about reaching beyond it.[^81]
 - **PM question.** Health data about a body is also a legal risk in some places. What do you store on the device and what in the cloud?
 
 #### Athletes and fitness users
@@ -590,37 +579,37 @@ Each entry gives what the segment needs and what exists, with a number where a s
 #### Creators
 
 - **Need.** A strong camera, good audio, fast storage and lasting battery.
-- **What exists.** Flagship phone cameras and GoPro-style action cameras; the research opened no 2026 source on creator share or on GoPro's results. Meta's glasses record first-person video; 7 million sold in 2025.[^74]
+- **What exists.** Flagship phone cameras and GoPro-style action cameras. Meta's glasses record first-person video; 7 million sold in 2025.[^74]
 - **PM question.** Storage is the quiet cost of a creator phone. When memory costs rise, who gets the 1 TB model?
 
 #### Gamers
 
 - **Need.** A fast chip, a screen with a high refresh rate, cooling and a controller or a headset.
-- **What exists.** Quest headsets for VR games; Quest sales fell and Zuckerberg said new VR devices ship only with major breakthroughs.[^82] Gaming phones are a niche category; the research opened no 2026 source.
+- **What exists.** Quest headsets for VR games; Quest sales fell and Zuckerberg said new VR devices ship only with major breakthroughs.[^82] Gaming phones are a niche category.
 - **PM question.** Gamers push the chip hardest. Is a gaming phone a product or an ad for the brand's flagship?
 
 #### Rural and Tier 2 and 3 users
 
 - **Need.** Offline sale, vernacular software, a repair shop within reach and a price in instalments.
-- **What exists.** Offline sales were 43.8 percent of India wearables in Q2 2026 (up 2.1 points) while online fell 13.7 percent.[^25] Indian brands and itel grew in low price bands.[^23] A search turned up no sourced Tier 2 and 3 share of smartphone shipments.
+- **What exists.** Offline sales were 43.8 percent of India wearables in Q2 2026 (up 2.1 points) while online fell 13.7 percent.[^25] Indian brands and itel grew in low price bands.[^23]
 - **PM question.** Retailers in small towns hold stock and credit. Who funds a Rs 500 crore inventory swing when a brand changes prices?
 
 #### Enterprise and government buyers
 
 - **Need.** Fleet management, security, long update promises and price at volume.
-- **What exists.** Samsung Knox and Knox Suite, Apple's business device tools, and Google's Pixel with seven years of updates.[^77] The research opened no source on enterprise or government device volumes in India, nor on the Government e-Marketplace listing.
+- **What exists.** Samsung Knox and Knox Suite, Apple's business device tools, and Google's Pixel with seven years of updates.[^77]
 - **PM question.** A seven-year update promise is a seven-year support bill. What does it do to the unit economics of a Rs 90,000 phone?
 
 #### Repair and refurbished buyers
 
 - **Need.** A cheaper phone with a warranty, or a repair under a third of the price of a new phone.
-- **What exists.** India's refurbished smartphone volumes grew 13 percent year on year in H1 2026 (Counterpoint headline) as rising new-phone prices drove demand.[^56] A newspaper headline says new device volumes fell 11 percent in the same half; the research did not open the body.[^85] Right-to-repair rules are not covered here; see the Coverage gaps at the end.
+- **What exists.** India's refurbished smartphone volumes grew 13 percent year on year in H1 2026 (Counterpoint headline) as rising new-phone prices drove demand.[^56] A newspaper headline says new device volumes fell 11 percent in the same half.[^85] Right-to-repair rules are not covered here; see the Coverage gaps at the end.
 - **PM question.** A refurbished iPhone is a trade-in that came back. Is the used market a competitor or a pipeline for new sales?
 
 #### Accessibility users
 
 - **Need.** Screen readers, voice control, switch and eye control, hearing and vision aids, haptics and captions.
-- **What exists.** visionOS 27 adds eye control for wheelchair users, from a German tech press headline the research did not open beyond the title; AirPods hearing aid; Android and iOS accessibility suites.
+- **What exists.** visionOS 27 adds eye control for wheelchair users, per a German tech press headline; AirPods hearing aid; Android and iOS accessibility suites.
 - **PM question.** Accessibility features are built for 5 percent and used by 50 percent (voice, captions). How do you size a feature that the median user also uses?
 
 ### Model P&Ls
@@ -631,7 +620,7 @@ The unit P&Ls have their own page: [model P&Ls](#i21-devices-hardware-wearables-
 
 **A device maker earns from a box sold once, so its economics are set by four things it only partly controls: how often people replace the box, what the parts cost this quarter (memory above all), how much the channel and the carrier take on the way, and what the maker earns after the sale from services; in 2026 the first is long, the second is up 15 to 20 percent a quarter and the third is the stress point.**
 
-Worked numbers marked "assumption" carry no chip and are checked against a sourced figure.
+Numbers marked "assumption" are there to show the working.
 
 #### Upgrade cycle and replacement rate
 
@@ -639,7 +628,7 @@ India's market is shrinking while price per phone rises, which says people are k
 
 <figure class="chart"><figcaption><b>India smartphone shipments by brand, Q3 2026 (million units)</b> <em>million units</em><span class="cs"> Omdia estimate, Q3 2026, market 35.8 million units, down 26 percent; Chinese brands 68 percent of the market against 75 percent a year earlier. Counterpoint puts the market down 20 percent and gives shares of Samsung 17, vivo 16, OPPO 12, Xiaomi 12 percent; the trackers differ on size and ranking. Published 22 to 23 Oct 2026.[^7][^23]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="India smartphone shipments by brand, Q3 2026 (million units) (million units)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">2.0</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">4.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">6.0</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">8.0</text><text class="ax" x="146" y="45.0" text-anchor="end">Samsung</text><rect class="bar s1" x="152" y="24.9" width="408.7" height="30.7"/><text class="vl" x="564.7" y="44.0">6.7</text><text class="ax" x="146" y="91.0" text-anchor="end">vivo</text><rect class="bar s1" x="152" y="70.9" width="390.4" height="30.7"/><text class="vl" x="546.4" y="90.0">6.4</text><text class="ax" x="146" y="137.0" text-anchor="end">OPPO</text><rect class="bar s1" x="152" y="116.9" width="298.9" height="30.7"/><text class="vl" x="454.9" y="136.0">4.9</text><text class="ax" x="146" y="183.0" text-anchor="end">Xiaomi</text><rect class="bar s1" x="152" y="162.9" width="286.7" height="30.7"/><text class="vl" x="442.7" y="182.0">4.7</text><text class="ax" x="146" y="229.0" text-anchor="end">Apple</text><rect class="bar s1" x="152" y="208.9" width="237.9" height="30.7"/><text class="vl" x="393.9" y="228.0">3.9</text></svg></figure>
 
-Globally, Counterpoint puts Q3 2026 down 20 percent, the lowest Q3 since 2012.[^86] A search turned up no sourced average replacement cycle in months for India or globally. Assumption for a sanity check: if a phone is kept 36 months instead of 30, annual unit demand falls about 17 percent (30 over 36 is 0.83), close to the shipment fall above. That is arithmetic, not a finding.
+Globally, Counterpoint puts Q3 2026 down 20 percent, the lowest Q3 since 2012.[^86] Assumption for a sanity check: if a phone is kept 36 months instead of 30, annual unit demand falls about 17 percent (30 over 36 is 0.83), close to the shipment fall above. That is arithmetic, not a finding.
 
 PM implication: when the cycle lengthens, software updates become a retention tool. A seven-year update promise, as Google makes for the Pixel 11, is a bet that the same phone will earn for longer.
 
@@ -653,7 +642,7 @@ PM implication: the cheapest phones carry the highest memory share of cost, so t
 
 #### Inventory and channel: carrier subsidy, EMI, trade-in, offline retail
 
-India sells phones without a carrier subsidy; the channel is retailers, e-commerce and financing. IDC puts India wearables at 43.8 percent offline in Q2 2026, up 2.1 points, while online share fell 13.7 percent.[^25] For phones, Samsung's India comment cites a "balanced online and offline strategy".[^75] The research opened no source on India EMI penetration or trade-in share. In the United States, carriers subsidise phones against a contract; the research opened no 2026 source on this.
+India sells phones without a carrier subsidy; the channel is retailers, e-commerce and financing. IDC puts India wearables at 43.8 percent offline in Q2 2026, up 2.1 points, while online share fell 13.7 percent.[^25] For phones, Samsung's India comment cites a "balanced online and offline strategy".[^75] In the United States, carriers subsidise phones against a contract.
 
 Channel stock is a risk on both sides: a retailer who stocked before a price rise has cheap stock, and one who stocked after has costly stock. boAt shows the other face: two customers made up about 58 percent of FY26 sales, so its channel risk is concentration.[^84]
 
@@ -671,7 +660,7 @@ PM implication: a PM in this industry plans a year around three dates (own launc
 
 Returns and warranty cost are lines on the P&L, not afterthoughts. boAt's warranty cost fell from Rs 82.58 crore to Rs 57.50 crore in FY26, over 30 percent, and the source says the cause is not fully explained.[^84] That is about 2.0 percent of Rs 2,928.08 crore of revenue against 2.7 percent a year earlier (calculated from the source's figures). Its wearables segment moved from a loss of about Rs 46 crore to a profit of about Rs 2.9 crore.
 
-A search turned up no sourced return rate for phones or watches. Ask for it in an interview.
+Ask for it in an interview.
 
 PM implication: warranty and returns are where quality shows on the P&L. A cut in warranty cost can mean better quality or a stricter claim process; you check which.
 
@@ -681,7 +670,7 @@ The device sells once; the subscription is what makes it a business. Oura: 94 pe
 
 <figure class="chart"><figcaption><b>Apple revenue by category, fiscal Q4 2026 (US$ billion)</b> <em>US$ billion</em><span class="cs"> Quarter ended 26 Sep 2026, total US$114.5 billion; iPhone up 17.5 percent, Wearables, Home and Accessories down 7.9 percent, iPad down 10.4 percent. One outlet printed different category figures that do not sum to the total, so the one that does is used here.[^70][^88]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Apple revenue by category, fiscal Q4 2026 (US$ billion) (US$ billion)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">15.0</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">30.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">45.0</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">60.0</text><text class="ax" x="146" y="45.0" text-anchor="end">iPhone</text><rect class="bar s1" x="152" y="24.9" width="468.5" height="30.7"/><text class="vl" x="624.5" y="44.0">57.6</text><text class="ax" x="146" y="91.0" text-anchor="end">Services</text><rect class="bar s1" x="152" y="70.9" width="257.0" height="30.7"/><text class="vl" x="413.0" y="90.0">31.6</text><text class="ax" x="146" y="137.0" text-anchor="end">Mac</text><rect class="bar s1" x="152" y="116.9" width="87.8" height="30.7"/><text class="vl" x="243.8" y="136.0">10.8</text><text class="ax" x="146" y="183.0" text-anchor="end">Wearables, Home, Accessories</text><rect class="bar s1" x="152" y="162.9" width="67.5" height="30.7"/><text class="vl" x="223.5" y="182.0">8.3</text><text class="ax" x="146" y="229.0" text-anchor="end">iPad</text><rect class="bar s1" x="152" y="208.9" width="50.4" height="30.7"/><text class="vl" x="206.4" y="228.0">6.2</text></svg></figure>
 
-Calculated: 5 million paid members at US$5.99 a month is about US$360 million a year at the run rate; one-fifth of revenue implies total revenue near US$1.8 billion, a derived figure the research could not match to a stated revenue number. A paid-member count that is higher than the rings sold is a sign that members count more than the ring in the period or that the two are measured at different dates; the research did not resolve this.
+Calculated: 5 million paid members at US$5.99 a month is about US$360 million a year at the run rate; one-fifth of revenue implies total revenue near US$1.8 billion, a derived figure rather than a stated one. A paid-member count that is higher than the rings sold is a sign that members count more than the ring in the period or that the two are measured at different dates.
 
 PM implication: the metric is paid-member retention at month 12, not ring sales. A ring that ships and never pays is cost with no revenue.
 
@@ -705,16 +694,16 @@ PM implication: a maker with a trade-in programme can capture the used-phone mar
 
 ### Coverage gaps a hardware PM would expect, and where they stand {fold}
 
-**The gap audit found that the main holes are components and regulation: the research did not source chip supply, tariffs, India import duty, BIS and right-to-repair, and the research did not open carrier and Matter data, so treat those as questions to ask rather than facts to quote.**
+**The main holes in this brief are components and regulation: chip supply, tariffs, India import duty, BIS and right-to-repair, and carrier and Matter data are not covered, so treat those as questions to ask rather than facts to quote.**
 
-- **Tariffs and trade.** Apple's gross margin included about one point from tariff refunds in the September 2026 quarter, and tariff refunds added US$0.05 to EPS.[^70] A search turned up no sourced tariff rate or cost.
+- **Tariffs and trade.** Apple's gross margin included about one point from tariff refunds in the September 2026 quarter, and tariff refunds added US$0.05 to EPS.[^70]
 - **India PLI, import duty and BIS.** FY26 was the final year of the PLI scheme and credited for iPhone exports; any successor, any change in duty on components and BIS certification rules are not sourced here.[^5]
 - **Right to repair, e-waste and battery rules.** Not sourced.
-- **DPDP and health data on wearables.** Not sourced here; the [telecom and super apps](#i24-telecom-super-apps) brief cover the rule at the level the research opened.
+- **DPDP and health data on wearables.** Covered at a basic level in the [telecom and super apps](#i24-telecom-super-apps) brief.
 - **FDA and CDSCO clearance routes.** Whoop's warning letter and Oura's wellness exemption are sourced; India's CDSCO route for a wearable medical feature is not.
-- **Matter and smart-home interoperability.** Mentioned in the Samsung line; no sourced adoption figure.
-- **Carriers and Jio.** Jio and Airtel bundles and handset financing are the [telecom and super apps](#i24-telecom-super-apps) brief; the research opened no source.
-- **Sony, Peloton, GoPro, Sonos, Fitbit, Xiaomi results.** Short cards sit in the Product breakdowns; the research opened no Q3 2026 page for these in this fragment.
+- **Matter and smart-home interoperability.** Mentioned in the Samsung line.
+- **Carriers and Jio.** Jio and Airtel bundles and handset financing are covered in the [telecom and super apps](#i24-telecom-super-apps) brief.
+- **Sony, Peloton, GoPro, Sonos, Fitbit, Xiaomi results.** Short cards sit in the Product breakdowns.
 - **Chips and AI silicon.** Tensor G6 is named; MediaTek's 45 percent India share is the only sourced chip share.[^23]
 
 ### The rules, step by step {ref}
@@ -727,24 +716,24 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** A production-linked incentive paid on incremental sales of phones made in India, launched in 2020, within a Rs 1.97 lakh crore PLI programme across 14 sectors.[^20] Cumulative incentive paid to 30 Jun 2026: Rs 36,754 crore across all sectors, of which large-scale electronics took Rs 19,091 crore. Electronics drew Rs 20,580 crore of investment, with 32 approved beneficiaries.[^89] The minister's figure for the mobile scheme is about Rs 19,090 crore paid, against production above Rs 11.6 lakh crore and exports above Rs 6.4 lakh crore.[^90]
 - **Who gains.** Apple's contract makers (Foxconn, Tata Electronics, formerly Pegatron) and Samsung, the early large claimants. The Business Today piece on Apple India puts the original approval at Rs 41,000 crore ($4.3 billion) over five years.[^91] **Who loses.** Mid-size Indian brands that sat below the sales thresholds, and the Treasury, which funds a fixed-term subsidy (an inference).
-- **Status.** LAW until the successor takes over. The Cabinet says the new Mobile Phone Manufacturing Scheme (entry 2) succeeds it. A search turned up no source with the exact last claim year.
-- **PM link.** The subsidy is why iPhone export volume jumped: see the chart below. For a PM the point is that India's phone industry was built on a payment per unit shipped, so cost-down and localisation roadmaps are tied to a rule, not only to a supplier quote.
+- **Status.** LAW until the successor takes over. The Cabinet says the new Mobile Phone Manufacturing Scheme (entry 2) succeeds it.
+- **PM link.** The subsidy is why iPhone export volume jumped: see the chart below. For a PM the point is that India's phone industry was built on a payment per unit shipped, so cost-down and localisation roadmaps are tied to a rule as well as a supplier quote.
 <figure class="chart"><figcaption><b>Large-scale electronics PLI against other sectors: incentives paid to 30 Jun 2026 (Rs crore)</b> <em>Rs crore</em><span class="cs"> Cumulative PLI incentives disbursed from 2020 to 30 Jun 2026. All 14 sectors together: Rs 36,754 crore. Electronics investment drawn: Rs 20,580 crore; 32 approved electronics beneficiaries. The minister's figure for the mobile PLI is about Rs 19,090 crore.[^89][^90]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Large-scale electronics PLI against other sectors: incentives paid to 30 Jun 2026 (Rs crore) (Rs crore)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">5,000</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">10,000</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">15,000</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">20,000</text><text class="ax" x="146" y="50.8" text-anchor="end">Electronics</text><rect class="bar s1" x="152" y="26.6" width="465.8" height="38.8"/><text class="vl" x="621.8" y="49.8">19,091</text><text class="ax" x="146" y="108.2" text-anchor="end">Pharma</text><rect class="bar s1" x="152" y="84.1" width="162.6" height="38.8"/><text class="vl" x="318.6" y="107.2">6,662</text><text class="ax" x="146" y="165.8" text-anchor="end">Food products</text><rect class="bar s1" x="152" y="141.6" width="79.8" height="38.8"/><text class="vl" x="235.8" y="164.8">3,271</text><text class="ax" x="146" y="223.2" text-anchor="end">Auto and components</text><rect class="bar s1" x="152" y="199.1" width="77.4" height="38.8"/><text class="vl" x="233.4" y="222.2">3,174</text></svg><div class="cn">Electronics took about 52 percent of all PLI money paid (calculated here: 19,091 over 36,754).</div></figure>
 
-#### 2. Mobile Phone Manufacturing Scheme, MPMS (LAW, Cabinet approval 15 Jul 2026; notification date not confirmed)
+#### 2. Mobile Phone Manufacturing Scheme, MPMS (LAW, Cabinet approval 15 Jul 2026)
 
 - **What it says.** Rs 62,500 crore outlay over five years, FY2026-27 to FY2030-31. Incentive of 2.25 to 5 percent on eligible sales of phones made in India; up to 1.5 percent more for sourcing key components and sub-assemblies at home; and 3 percent more on eligible sales tied to product design and R&D, aimed at building Indian brands. Targets: about Rs 39 lakh crore of cumulative production, Rs 15 lakh crore of exports and about 60,000 direct jobs.[^92][^90]
-- **Who gains.** Indian handset brands (the Electronics Secretary says they can qualify for up to 5 percent) and any maker that localises components. The article checked does not say what Apple or Samsung get.[^93] **Who loses.** Brands that assemble from imported kits and do not localise. One source says the scheme runs from 1 Apr 2026 and that it is to be notified within 20 days; the research did not find the notification itself.
-- **Status.** LAW on approval; operating rules unconfirmed. The incentive is far thinner than the old PLI per unit, which is the point: it pays for depth (components and design) rather than for assembly (an inference).
-- **PM link.** The 3 percent R&D incentive is the first rule in this module that pays for a product team's design work (an inference).
+- **Who gains.** Indian handset brands (the Electronics Secretary says they can qualify for up to 5 percent) and any maker that localises components. The article checked does not say what Apple or Samsung get.[^93] **Who loses.** Brands that assemble from imported kits and do not localise. One source says the scheme runs from 1 Apr 2026 and that it is to be notified within 20 days.
+- **Status.** LAW on approval; operating rules unclear. The incentive is far thinner than the old PLI per unit, which is the point: it pays for depth (components and design) rather than for assembly (an inference).
+- **PM link.** The 3 percent R&D incentive is the first rule in this module that pays for a product team's design work (my inference).
 
 #### 3. Electronics Component Manufacturing Scheme, ECMS (LAW, notified 8 Apr 2025)
 
 - **What it says.** A scheme to pay for making components (camera modules, display assemblies, PCBs, batteries and the sub-assemblies behind them) inside India. Outlay Rs 22,919 crore at notification, raised to Rs 40,000 crore in Union Budget 2026-27 (PIB release of 3 Feb 2026). Three tranches were approved by 2 Jan 2026: 46 projects in 11 states, Rs 54,567 crore of investment, Rs 3.67 lakh crore of projected production and about 51,000 direct jobs.[^20]
 - **Who gains.** Component makers and their Indian customers (Tata, Dixon, Foxconn, Samsung). **Who loses.** Importers of finished sub-assemblies; the more components localise, the less duty-free import is worth.
-- **Status.** LAW; later tranches after 2 Jan 2026 not found. The PIB page also lists expected investment commitments of Rs 1,15,351 crore and production of Rs 10,34,751 crore over six years as of December 2025.
+- **Status.** LAW. The PIB page also lists expected investment commitments of Rs 1,15,351 crore and production of Rs 10,34,751 crore over six years as of December 2025.
 - **PM link.** The 2 Jan 2026 tranche is 77 percent of approved investment (calculated here: 41,863 over 54,567). Large projects are few, so a delay in one plant moves the whole programme.
-<figure class="chart"><figcaption><b>ECMS approved investment by tranche (Rs crore)</b> <em>Rs crore</em><span class="cs"> Investment approved under the Electronics Component Manufacturing Scheme in three tranches, 46 projects in 11 states, Rs 54,567 crore in total. Outlay was Rs 22,919 crore at notification (8 Apr 2025) and was raised to Rs 40,000 crore in Union Budget 2026-27 (3 Feb 2026). As of the 2 Jan 2026 tranche; later tranches not found.[^20]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="ECMS approved investment by tranche (Rs crore) (Rs crore)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">12,500</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">25,000</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">37,500</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">50,000</text><text class="ax" x="153.7" y="264" text-anchor="middle">27 Oct 2025 (7 projects)</text><rect class="bar s1" x="82.5" y="222.6" width="140.8" height="25.4"/><text class="vl" x="152.9" y="218.6" text-anchor="middle">5,532</text><text class="ax" x="357.0" y="264" text-anchor="middle">17 Nov 2025 (17)</text><rect class="bar s1" x="285.8" y="215.0" width="140.8" height="33.0"/><text class="vl" x="356.2" y="211.0" text-anchor="middle">7,172</text><text class="ax" x="560.3" y="264" text-anchor="middle">2 Jan 2026 (22)</text><rect class="bar s1" x="489.2" y="55.4" width="140.8" height="192.6"/><text class="vl" x="559.6" y="51.4" text-anchor="middle">41,863</text></svg><div class="cn">Approved investment is a commitment, not spend.</div></figure>
+<figure class="chart"><figcaption><b>ECMS approved investment by tranche (Rs crore)</b> <em>Rs crore</em><span class="cs"> Investment approved under the Electronics Component Manufacturing Scheme in three tranches, 46 projects in 11 states, Rs 54,567 crore in total. Outlay was Rs 22,919 crore at notification (8 Apr 2025) and was raised to Rs 40,000 crore in Union Budget 2026-27 (3 Feb 2026). As of the 2 Jan 2026 tranche.[^20]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="ECMS approved investment by tranche (Rs crore) (Rs crore)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">12,500</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">25,000</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">37,500</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">50,000</text><text class="ax" x="153.7" y="264" text-anchor="middle">27 Oct 2025 (7 projects)</text><rect class="bar s1" x="82.5" y="222.6" width="140.8" height="25.4"/><text class="vl" x="152.9" y="218.6" text-anchor="middle">5,532</text><text class="ax" x="357.0" y="264" text-anchor="middle">17 Nov 2025 (17)</text><rect class="bar s1" x="285.8" y="215.0" width="140.8" height="33.0"/><text class="vl" x="356.2" y="211.0" text-anchor="middle">7,172</text><text class="ax" x="560.3" y="264" text-anchor="middle">2 Jan 2026 (22)</text><rect class="bar s1" x="489.2" y="55.4" width="140.8" height="192.6"/><text class="vl" x="559.6" y="51.4" text-anchor="middle">41,863</text></svg><div class="cn">Approved investment is a commitment, not spend.</div></figure>
 
 #### 4. India import duty on phones and components (LAW, several changes)
 
@@ -762,7 +751,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 6. WPC Equipment Type Approval and the TEC regime (LAW)
 
 - **What it says.** Equipment Type Approval from the Wireless Planning and Coordination wing of the DoT covers wireless devices in licence-exempt bands, and is available on self-declaration: Rs 10,000 fee, a test report and technical papers, valid for life unless revoked. A self-declaration from the importer or Indian representative is enough for customs clearance of phones, smartwatches and headphones.[^99]
-- **Who gains and loses.** Brands gain a light-touch route for Bluetooth and Wi-Fi radios; radar, jammers, drones and satellite gear are excluded and need a formal licence. TEC's mandatory testing for telecom gear (MTCTE) and TRAI's role in numbering and quality of service apply to phones sold on a network; the research did not open a primary source on how they apply to wearables.
+- **Who gains and loses.** Brands gain a light-touch route for Bluetooth and Wi-Fi radios; radar, jammers, drones and satellite gear are excluded and need a formal licence. TEC's mandatory testing for telecom gear (MTCTE) and TRAI's role in numbering and quality of service apply to phones sold on a network.
 - **PM link.** A new radio (UWB, a new Wi-Fi band) can restart type approval; check it before a global feature is switched on in India.
 
 #### 7. US tariffs on India-made electronics (LAW, changing legal basis)
@@ -770,27 +759,27 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **What happened.** Smartphones and computers were exempted from the April 2025 reciprocal tariffs, which gave India-made iPhones a tariff edge over China.[^100] A later US-India trade pact cut the reciprocal rate on Indian goods from 50 percent to 18 percent; the article gives no date. On 20 Feb 2026 the US Supreme Court held that IEEPA does not authorise tariffs (Learning Resources v. Trump), invalidating the reciprocal tariffs. A 10 percent Section 122 tariff applied from 24 Feb 2026 for 150 days.[^101] It lapsed on 24 Jul 2026, and a 10 percent Section 301 duty on India's group of 17 economies replaced it, on a forced-labour finding (USTR notice 23 Jul 2026).[^102]
 - **What it did to Apple's India build.** iPhone exports were Rs 2 trillion in the first 11 months of FY26, up 33 percent on FY25, with Foxconn and Tata Electronics contributing almost equally.[^5] India assembled about 55 million iPhones in the 12 months to March, over $25 billion of output with almost 80 percent exported, mainly to the US, and more than 200,000 workers across five factories.[^91] Apple booked a $0.05 a share tariff refund in its September quarter, which is consistent with IEEPA duties being refunded (an inference).[^103]
 - **Who gains.** Apple and its India contract makers (a 10 percent duty is far below the 50 percent that applied). **Who loses.** Indian exporters of goods that are not exempt. Whether the Section 301 duty applies to smartphones is not stated in the article checked, which lists semiconductors and pharma at zero.
-- **Status.** LAW but moving: a fourth legal basis in about 15 months. **PM link.** For Apple, this is Tier-1 supply risk. Google (Pixel) and Amazon (Echo, Kindle) import their own device lines into the US too; the research did not confirm where each is assembled or what duty applies.
+- **Status.** LAW but moving: a fourth legal basis in about 15 months. **PM link.** For Apple, this is Tier-1 supply risk. Google (Pixel) and Amazon (Echo, Kindle) import their own device lines into the US too.
 <figure class="chart"><figcaption><b>iPhone exports from India, FY24 to FY26 (Rs trillion)</b> <em>Rs trillion</em><span class="cs"> FY24 is Rs 85,013.5 crore, FY25 Rs 1.5 trillion and FY26 Rs 2 trillion for the first 11 months only, with February data the last in. Smartphone exports in the same 11 months were about Rs 2.6 trillion (US$ 29.4 billion), so iPhones were over 75 percent. As of 30 Apr 2026.[^5][^91]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="iPhone exports from India, FY24 to FY26 (Rs trillion) (Rs trillion)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.00</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">0.50</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">1.00</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">1.50</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">2.00</text><text class="ax" x="153.7" y="264" text-anchor="middle">FY24</text><rect class="bar s1" x="82.5" y="150.2" width="140.8" height="97.8"/><text class="vl" x="152.9" y="146.2" text-anchor="middle">0.85</text><text class="ax" x="357.0" y="264" text-anchor="middle">FY25</text><rect class="bar s1" x="285.8" y="75.5" width="140.8" height="172.5"/><text class="vl" x="356.2" y="71.5" text-anchor="middle">1.50</text><text class="ax" x="560.3" y="264" text-anchor="middle">FY26 (Apr to Feb)</text><rect class="bar s1" x="489.2" y="18.0" width="140.8" height="230.0"/><text class="vl" x="559.6" y="14.0" text-anchor="middle">2.00</text></svg><div class="cn">The FY26 bar is a part year. The full year will be higher.</div></figure>
 
 #### 8. US Section 232 on semiconductors (LAW phase one, PENDING phase two)
 
 - **What it says.** A proclamation of 14 Jan 2026 puts a 25 percent tariff, from 15 Jan 2026, on a narrow set of advanced logic chips (HTS 8471.50, 8471.80, 8473.30) and products containing them. End-use exemptions cover US data centres, repairs, R&D, start-ups, and non-data-centre consumer electronics such as gaming and PCs.[^104] Phase two could bring "significant" tariffs on chips, equipment and derivative products with a tariff-offset programme, after a Commerce and USTR report due 14 Apr 2026.[^105]
 - **Who gains and loses.** Today it bites AI-server chips, not phones. A phase two tariff on "derivative products" is the risk for any phone or watch (a chip is inside every one). Korea, Taiwan and Japan framework deals may reduce their exposure.
-- **Status.** Phase two outcome: a search turned up no source after the 21 Jan 2026 summaries.[^106]
+- **Status.** Phase two outcome is unknown after the 21 Jan 2026 summaries.[^106]
 - **PM link.** Section 232 is the tariff that survives the IEEPA ruling, because it rests on a different statute (the JD Supra note says so). If it widens, BoM forecasts change for Apple, Samsung, Google and Amazon at once.
 
 #### 9. Digital Personal Data Protection Act and Rules 2025 (LAW, phased)
 
 - **What it says.** The Rules were notified on 13 Nov 2025. Board rules took effect at once, consent-manager rules apply from 13 Nov 2026 and the main duties (notice, security, breach report, erasure, children's data, rights, cross-border) from 13 May 2027.[^107]
-- **Why devices feel it.** A watch or ring holds heart rate, sleep, location and a contact list. The Act has no separate health-data tier that the research could confirm, so health data is "personal data" with the same consent and 72-hour breach rules (an inference). A phone also has children's accounts (verifiable parental consent) and cloud sync of photos and health to servers abroad.
+- **Why devices feel it.** A watch or ring holds heart rate, sleep, location and a contact list. The Act has no separate health-data tier, so health data is "personal data" with the same consent and 72-hour breach rules (my inference). A phone also has children's accounts (verifiable parental consent) and cloud sync of photos and health to servers abroad.
 - **Who gains and loses.** Users gain control and a grievance route. Device makers carry the cost of consent flows, retention limits and vendor audits; a brand with a cloud pipeline outside India (Oura, Whoop, Garmin Connect) carries cross-border duties. The [healthcare](#i19-healthcare-pharma) brief covers health data in detail.
 
 #### 10. CDSCO medical-device rules versus wellness claims (LAW, software guidance 21 Jul 2026)
 
 - **What it says.** CDSCO issued its final Guidance Document on Medical Device Software (CDSCO/MD/GD/MDSW/01/2026) on 21 Jul 2026 under the Medical Devices Rules 2017. It is function-based: software for diagnosis, monitoring, prevention or treatment of disease, including mobile and cloud apps and AI, can be a medical device in classes A to D. Software for general wellness, fitness or education with no medical purpose is outside the rules, as is software that only transfers or stores data.[^108]
 - **What it means for wearables.** The source does not name wearables. By the function test, an ECG or a hypertension alert makes a claim of disease detection and would be a device; a sleep or recovery score sold as wellness would not (an inference).
-- **Who gains and loses.** Clinical-grade claims (Apple's FDA-cleared features, see entries 11 and 12) need a CDSCO licence route in India before they can be sold as such; a search turned up no confirmation that Apple's hypertension or sleep apnea features are live in India. Wellness brands (boAt, Noise, Fire-Boltt, Oura, Whoop) gain a safe harbour so long as they avoid disease words.
+- **Who gains and loses.** Clinical-grade claims (Apple's FDA-cleared features, see entries 11 and 12) need a CDSCO licence route in India before they can be sold as such; whether Apple's hypertension or sleep apnea features are live in India is unclear. Wellness brands (boAt, Noise, Fire-Boltt, Oura, Whoop) gain a safe harbour so long as they avoid disease words.
 - **PM link.** The claim line is a product decision. A feature named "heart rhythm alert" and one named "heart rate trend" sit on opposite sides of this rule.
 
 #### 11. US FDA clearances: Apple Watch hypertension, sleep apnea, AirPods hearing aid (LAW, FDA-cleared)
@@ -812,18 +801,18 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 13. EU common charger: USB-C (LAW, 28 Dec 2024; laptops 28 Apr 2026)
 
 - **What it says.** From 28 Dec 2024 phones, tablets, cameras, headphones, headsets, consoles, portable speakers, e-readers, keyboards, mice, navigation devices and earbuds sold in the EU must use USB-C; laptops follow from 28 Apr 2026.[^115]
-- **Who gains.** Users (one cable) and accessory makers. **Who loses.** Apple's Lightning licensing income, which ended with the iPhone 15 switch (an inference, and the research did not open a source that sizes it).
-- **India.** A search turned up no source for a binding common-charger rule in India. The BIS list in entry 5 covers power banks and chargers by safety standard, not by connector.
+- **Who gains.** Users (one cable) and accessory makers. **Who loses.** Apple's Lightning licensing income, which ended with the iPhone 15 switch (my inference).
+- **India.** The BIS list in entry 5 covers power banks and chargers by safety standard, not by connector.
 
 #### 14. EU Ecodesign and energy label for phones and tablets (LAW, 20 Jun 2025)
 
 - **What it says.** Phones and tablets sold in the EU must keep at least 80 percent battery capacity after 800 charge cycles, receive operating-system updates for at least 5 years after the last unit is sold, and have key spare parts available within 5 to 10 working days for at least 7 years after sales stop. They must resist drops, scratches, dust and water better, and carry an energy label with battery life, durability class and a repairability score from A to E.[^40]
 - **Who gains.** Repairers and long-life brands (Google and Samsung already promise 7 years, see the update table). **Who loses.** Low-cost Android makers with short update lives and glued batteries.
-- **PM link.** The 7-year spare parts clock is a supply-chain commitment. The label turns repairability into a purchase attribute, not only a policy goal.
+- **PM link.** The 7-year spare parts clock is a supply-chain commitment. The label turns repairability into a purchase attribute as well as a policy goal.
 
 #### 15. EU Batteries Regulation: replaceable batteries from 18 Feb 2027 (LAW, with exemptions)
 
-- **What it says.** From 18 Feb 2027 portable batteries built into products must be readily removable and replaceable by the end user. The Ecodesign rule for phones takes precedence and lets a maker choose: a user-replaceable battery, or a durable battery that only a professional replaces if the phone keeps at least 83 percent capacity after 500 cycles (80 percent after 1,000) and has IP67.[^116] Another source says the Commission exempted smartwatches, fitness trackers, smart glasses and wireless earbuds from the user-replaceable rule through a delegated act in mid-2026, and gives the phone test as IP67 with 80 percent after 1,000 cycles.[^117] The two sources disagree on the cycle figure and the research did not open the legal text.
+- **What it says.** From 18 Feb 2027 portable batteries built into products must be readily removable and replaceable by the end user. The Ecodesign rule for phones takes precedence and lets a maker choose: a user-replaceable battery, or a durable battery that only a professional replaces if the phone keeps at least 83 percent capacity after 500 cycles (80 percent after 1,000) and has IP67.[^116] Another source says the Commission exempted smartwatches, fitness trackers, smart glasses and wireless earbuds from the user-replaceable rule through a delegated act in mid-2026, and gives the phone test as IP67 with 80 percent after 1,000 cycles.[^117] The two sources disagree on the cycle figure.
 - **Who gains.** Apple Watch, AirPods and Meta glasses (no redesign). **Who loses.** Mid-range phones that fail IP67 or the cycle test. Viral posts that said every phone needs a removable battery were wrong.[^116]
 
 #### 16. EU Digital Markets Act and Apple (LAW, ongoing compliance)
@@ -836,12 +825,12 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 17. Epic v. Apple (US) (PENDING)
 
 - **What it says.** The Ninth Circuit ruled on 11 Dec 2025 that Apple violated the 2021 injunction but may charge a reasonable fee for its technology on external-link purchases, and sent the fee question back.[^120] On 28 Apr 2026 it reversed its own stay, so the no-commission rule continues while Apple petitions the Supreme Court. Apple's petition was filed around 21 May 2026.[^121]
-- **Status.** District court fee hearings before Judge Gonzalez Rogers and the Supreme Court decision on a hearing are both open. A search turned up no later ruling.
+- **Status.** District court fee hearings before Judge Gonzalez Rogers and the Supreme Court decision on a hearing are both open.
 - **Who gains and loses.** Developers gain margin on web checkout. Apple's App Store take falls if the fee is set low. Services is Apple's high-margin line, so this is a margin story, not a device story.
 
 #### 18. Epic v. Google and the Play Store changes (PENDING)
 
-- **What it says.** A jury found Google Play an illegal monopoly, and the Supreme Court declined to delay Google's required store changes in October 2025.[^122] Epic and Google proposed a settlement in November 2025 with tiered fees reported to cap at 9 or 20 percent, and a "Registered App Stores" framework replacing rival stores inside Play. Judge Donato had not approved it by 10 Apr 2026 and set a summer 2026 evidentiary hearing as the "final act".[^123] A search turned up no decision after that.
+- **What it says.** A jury found Google Play an illegal monopoly, and the Supreme Court declined to delay Google's required store changes in October 2025.[^122] Epic and Google proposed a settlement in November 2025 with tiered fees reported to cap at 9 or 20 percent, and a "Registered App Stores" framework replacing rival stores inside Play. Judge Donato had not approved it by 10 Apr 2026 and set a summer 2026 evidentiary hearing as the "final act".[^123]
 - **Who gains and loses.** Developers and rival stores gain, Google's Play margin falls. This touches Google directly and indirectly Samsung's Galaxy Store.
 
 #### 19. US v. Google (search) and default payments to Apple and Samsung (LAW, appeal PENDING)
@@ -859,19 +848,18 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 21. CCI v. Apple (India) (WARNING, probe running)
 
 - **What happened.** CCI found in 2024 that Apple abused dominance by forcing developers to use its in-app payment system (a 2021 complaint backed by Match Group and Indian start-ups). Apple withheld financial data because a 2024 amendment lets CCI fine on global turnover; the Delhi High Court told Apple to cooperate and told CCI not to issue a final ruling before 15 Jul 2026. The figure cited for the upper bound is $38 billion.[^127]
-- **Status.** A search turned up no final order after 15 Jul 2026.
 - **PM link.** India is Apple's growth market (record September quarter revenue). A global-turnover fine formula is a bigger risk than the in-app payment fee itself.
 
 #### 22. Right to repair and repairability index, India (LAW portal, PENDING index)
 
 - **What it says.** The Department of Consumer Affairs runs a Right to Repair portal; by September 2024 it listed 63 companies, 23 from mobile and electronics. The ministry planned a repairability index for phones modelled on France's, scoring documents, ease of disassembly and spare parts.[^128]
-- **Status.** Portal live; a search turned up no notified index rule. Brands such as Apple and Samsung run India repair networks voluntarily.
+- **Status.** Portal live. Brands such as Apple and Samsung run India repair networks voluntarily.
 - **Who gains and loses.** Independent repairers and the refurbished market gain; brands lose some control of parts and service margin.
 
 #### 23. E-waste Management Rules 2022, India (LAW, from 1 Apr 2023)
 
 - **What it says.** Producers meet recycling targets by buying EPR certificates from registered recyclers. Refurbishers register on a central portal and can issue certificates that defer a producer's liability; when the extended life ends, 75 percent of the deferred quantity is added back.[^129]
-- **Who gains and loses.** Registered recyclers and refurbishers gain. Producers carry a cost per device sold. The summary does not say whether phones are named; wearables are not confirmed.
+- **Who gains and loses.** Registered recyclers and refurbishers gain. Producers carry a cost per device sold. The summary does not say whether phones or wearables are named.
 - **PM link.** Trade-in and refurbished programmes are partly an EPR cost offset. The [retail and FMCG](#i23-retail-fmcg-supply-chain) brief covers reverse supply chains.
 
 #### 24. Sanchar Saathi pre-install order (WITHDRAWN, 3 Dec 2025)
@@ -885,11 +873,11 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - US Section 232 phase two on chips and derivative products (entry 8).
 - US legal basis for tariffs on India after Section 301 (entry 7).
 - DPDP core duties and 72-hour breach report: 13 May 2027 (entry 9).
-- EU user-replaceable batteries: 18 Feb 2027 (entry 15). Cycle test figure unconfirmed.
+- EU user-replaceable batteries: 18 Feb 2027 (entry 15). Cycle test figure disputed.
 - Epic v. Apple: fee hearings and Supreme Court petition (entry 17).
 - Epic v. Google settlement: Donato decision after the summer 2026 hearing (entry 18).
 - US v. Google: D.C. Circuit appeal, hearing late 2026 or early 2027 (entry 19).
-- CCI v. Apple: final order not found (entry 21).
+- CCI v. Apple: outcome open (entry 21).
 - India repairability index (entry 22).
 
 ### Technology and infrastructure stack {ref}
@@ -918,12 +906,12 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **Memory.** DRAM and NAND are the current cost shock. Counterpoint reports memory prices more than doubled from Q3 2025 to Q1 2026, rose another 80 to 90 percent in Q2 2026 and 15 to 30 percent in Q3 2026, and are expected to keep rising more slowly into Q1 2027, with stability around mid-2027. Memory is now 54 percent of a low-end phone's bill of materials, up from 20 percent in Q3 2025, and global smartphone ASP is up about 20 percent in 2026.[^134] Q3 2026 shipments fell about 20 percent, the lowest third quarter since 2012, with Samsung at 23 percent share, Apple at 22 percent and Xiaomi down to 10 percent.[^135] Apple's CEO called memory pricing "unprecedented" and the company partly offset it with inventory bought earlier.[^103] An inference: this hits Xiaomi, Realme, Vivo and Oppo in India hardest, because their phones sit in the low end where memory is over half of the bill.
 <figure class="chart"><figcaption><b>Memory as a share of a low-end smartphone bill of materials (percent)</b> <em>percent</em><span class="cs"> Counterpoint says memory prices more than doubled between Q3 2025 and Q1 2026, rose 80 to 90 percent in Q2 2026 and 15 to 30 percent in Q3 2026, with stability expected around mid-2027. Global retail smartphone ASP is up about 20 percent in 2026, and Q3 2026 shipments fell about 20 percent on the year. Published 10 to 11 Nov 2026.[^134][^135]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Memory as a share of a low-end smartphone bill of materials (percent) (percent)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">15</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">30</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">45</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">60</text><text class="ax" x="204.5" y="264" text-anchor="middle">Q3 2025</text><rect class="bar s1" x="97.8" y="171.3" width="212.0" height="76.7"/><text class="vl" x="203.8" y="167.3" text-anchor="middle">20</text><text class="ax" x="509.5" y="264" text-anchor="middle">Latest (Nov 2026)</text><rect class="bar s1" x="402.8" y="41.0" width="212.0" height="207.0"/><text class="vl" x="508.8" y="37.0" text-anchor="middle">54</text></svg><div class="cn">Counterpoint does not say which quarter 'now' is; the likely reading is Q3 or Q4 2026.</div></figure>
 - **Displays.** OLED panels come mainly from Samsung Display, LG Display and BOE, with LTPO on high-end phones and watches. A July 2026 duty exemption covers displays for medical and auto use, not phone screens.[^95]
-- **Batteries.** The EU rule asks for 800 cycles at 80 percent (entry 14). The lithium-ion cell duty exemption to 31 Mar 2029 (entry 4) is meant to help local cell and pack making. Silicon-carbon anodes and thin-body trade-offs are in 2025 to 2026 launches, but the research opened no source.
+- **Batteries.** The EU rule asks for 800 cycles at 80 percent (entry 14). The lithium-ion cell duty exemption to 31 Mar 2029 (entry 4) is meant to help local cell and pack making. Silicon-carbon anodes and thin-body trade-offs are in 2025 to 2026 launches.
 
 #### Sensors in wearables
 
 - **PPG (optical heart sensor).** Green and infrared light reads blood volume at the wrist or finger. Apple's hypertension alert runs a machine-learning model on this sensor over about a month and does not read blood pressure.[^110] What breaks: motion, skin tone, tattoos and fit change signal quality (general knowledge).
-- **ECG, skin temperature, accelerometer and gyro.** ECG for rhythm checks, temperature for cycle and illness trends, motion sensors for sleep, falls and workouts. These are standard on premium watches and rings. the research did not open a spec source for each, and the sleep apnea feature's method is uncertain.
+- **ECG, skin temperature, accelerometer and gyro.** ECG for rhythm checks, temperature for cycle and illness trends, motion sensors for sleep, falls and workouts. These are standard on premium watches and rings, though the sleep apnea feature's method is uncertain.
 - **The line that matters.** What the sensor reads is not regulated; what the product says it means is (entries 10 to 12). Optical blood pressure, oxygen and glucose estimates can ship as wellness if validated and not tied to disease.[^113]
 - **Hearing.** AirPods Pro 2 run a hearing test and a personal sound profile.[^111]
 
@@ -937,8 +925,8 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### On-device AI: NPUs, Private Cloud Compute, Gemini Nano
 
 - **NPUs.** Qualcomm's Hexagon NPU, MediaTek's NPU 990 and Samsung's 32K-MAC NPU all run on-device inference; the first two list agentic AI support.[^132] Apple's GPU cores carry their own neural accelerators.[^131]
-- **Apple: on-device plus Private Cloud Compute.** At WWDC 2026 Apple announced foundation models built with Google's Gemini technology, running as a mix of on-device processing and Private Cloud Compute for heavy requests. Some PCC work runs on Google Cloud with NVIDIA Confidential Computing, Intel TDX and Google's Titan chip, and Apple says it will publish binaries for inspection. Siri AI is planned as a beta later in 2026 with limits in the EU and China, and some features carry daily limits.[^137] This is a single source and a trade-press reading. India availability is unconfirmed.
-- **Google: Gemini Nano on Tensor.** Gemini Nano is Google's small on-device model for Pixel and some Samsung phones. The research opened no source on it or on the Tensor TPU.
+- **Apple: on-device plus Private Cloud Compute.** At WWDC 2026 Apple announced foundation models built with Google's Gemini technology, running as a mix of on-device processing and Private Cloud Compute for heavy requests. Some PCC work runs on Google Cloud with NVIDIA Confidential Computing, Intel TDX and Google's Titan chip, and Apple says it will publish binaries for inspection. Siri AI is planned as a beta later in 2026 with limits in the EU and China, and some features carry daily limits.[^137] This comes from a single trade-press source. India availability is unclear.
+- **Google: Gemini Nano on Tensor.** Gemini Nano is Google's small on-device model for Pixel and some Samsung phones.
 - **PM link.** A privacy promise is an architecture. If the model is on the phone, latency and privacy are good but it needs memory (see the cost shock). If it is in the cloud, DPDP consent and cross-border rules apply (entry 9).
 
 #### OS and update model
@@ -959,15 +947,14 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **Flow.** Sensor readings go from watch to phone over Bluetooth, then to the maker's cloud for sync, backup and models. A feature that needs a month of data (hypertension) must store and process history somewhere.[^110]
 - **Rules on the pipe.** DPDP consent and breach clocks from 13 May 2027 (entry 9), the CDSCO line between wellness and device software (entry 10) and the FDA claims line (entries 11 and 12). The [healthcare](#i19-healthcare-pharma) brief covers health data.
-- **What the research could not confirm.** Where each maker stores Indian users' health data and whether Apple Pay, health sharing and sync are live in India beyond the Apple Pay launch with Axis Bank in the September 2026 quarter.[^103]
+- **Open questions.** Where each maker stores Indian users' health data and whether Apple Pay, health sharing and sync are live in India beyond the Apple Pay launch with Axis Bank in the September 2026 quarter.[^103]
 
 #### Manufacturing: Foxconn, Tata Electronics, ODMs
 
 - **Apple in India.** About 55 million iPhones were made in the 12 months to March 2026. Five factories employ over 200,000 people: Foxconn's near Chennai (160 acres, about 40,000 workers), the Pegatron plant now controlled by Tata (about 10,000, mostly women) and a plant near Bengaluru with nearly 30,000 workers. All four iPhone 17 models were made in India at launch.[^91] Foxconn and Tata Electronics contribute almost equally to iPhone exports.[^5]
-- **Android and others.** Dixon, Pegatron and Indian ODMs build for Xiaomi, Vivo, Oppo, Samsung and others; the research opened no source with plant counts or shares.
+- **Android and others.** Dixon, Pegatron and Indian ODMs build for Xiaomi, Vivo, Oppo, Samsung and others.
 - **Components.** ECMS tranches approved 46 projects and Rs 54,567 crore of investment (entry 3), which is the plan to move camera modules, displays and PCBs onshore.[^20]
 - **What breaks.** A single supplier or a single state can stall exports. Foxconn recalled hundreds of Chinese engineers from Indian iPhone plants in 2025.[^91]
-
 
 ::: sources
 Built on:

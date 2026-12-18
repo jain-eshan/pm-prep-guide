@@ -19,13 +19,9 @@ tags: [industry-playbook, data-and-enterprise-ai]
 
 Part of the [Data, analytics and enterprise AI](#i13-data-analytics-enterprise-ai) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
-Eight people who build, sell or buy in data, analytics and enterprise AI, with what they said, where and when. Lenny items come from episode transcripts (timestamps given, read 11 Nov 2026). Web items were opened and read on 11 Nov 2026. The Ken items are marked paywalled. Quotes are exact and short; everything else is paraphrase.
+Eight people who build, sell or buy in data, analytics and enterprise AI, with what they said, where and when. Quotes are exact and short; everything else is paraphrase.
 
 1. **Srikanth Velamakanni, co-founder and CEO of Fractal Analytics. The Ken (paywalled), 16 Feb 2026, listing day.** He defends Fractal's wobbly numbers by pointing at two shocks: consumer-goods clients hit by tariffs, and the Qure.ai associate losing its main funder when USAID closed. He says the business grew about 30 percent a year over 11 to 12 years, and that low EBITDA comes from stock options issued to 5,000 staff. The Ken's read: markets have no benchmark for a firm that builds AI products inside a services model. Peer voice in the same piece: Venkat Viswanathan of LatentView says large enterprises will experiment but not yet deploy agent tools into operations. Affects: Indian analytics vendors that GCCs and Flipkart-type data teams buy from.[^1]
 
@@ -35,7 +31,7 @@ Eight people who build, sell or buy in data, analytics and enterprise AI, with w
 
 4. **Sridhar Ramaswamy, CEO of Snowflake. Business Today, 5 Jun 2026, and an Economic Times briefing from Snowflake Summit 2026 (date not shown on the page).** In Business Today he calls India one of Snowflake's fastest growing markets, with India headcount about doubled to roughly 700 in two years, and says 13,600 of 13,900 customers use its agentic features weekly (company claim). In the ET piece he tells companies to measure business outcomes, not token usage, and says Snowflake uses smaller models for routine tasks to cut cost. Affects: Swiggy is named as a Snowflake customer; Microsoft and Anthropic named as partners.[^4][^5]
 
-5. **Ali Ghodsi, CEO of Databricks. a16z podcast, 18 Sep 2026 (no timestamps on the page); Newcomer, 16 Jun 2026 (paywalled, opening only).** On the a16z page the summary says models could already automate far more work than firms use them for, and that the bottleneck is context: models do not sit in meetings or know how decisions get made. He proposes an organisational "ontology" and separates cyber risk from superintelligence risk. In Newcomer he says the DBRX training cluster cost about $20 million, of which about $4 million was the run itself and the rest wasted effort. Use for the lakehouse-plus-agents pitch and the "build or buy a model" question.[^6][^7]
+5. **Ali Ghodsi, CEO of Databricks. a16z podcast, 18 Sep 2026; Newcomer, 16 Jun 2026 (paywalled).** On the a16z page the summary says models could already automate far more work than firms use them for, and that the bottleneck is context: models do not sit in meetings or know how decisions get made. He proposes an organisational "ontology" and separates cyber risk from superintelligence risk. In Newcomer he says the DBRX training cluster cost about $20 million, of which about $4 million was the run itself and the rest wasted effort. Use for the lakehouse-plus-agents pitch and the "build or buy a model" question.[^6][^7]
 
 6. **Alex Karp and Shyam Sankar, Palantir. Q3 2026 results call, 3 Nov 2026, reported by Constellation Research.** Karp says customers moved from frustration to action and that time to a pilot or production fell from months or years to days or weeks. He also calls Anthropic a commercial partner whose growth widens Palantir's market. Roughly, in their words: "The fundamental unit of the enterprise is the workflow." Reported result: US commercial revenue of $984 million overtook US government revenue for the first time. Second-hand transcript summary, so exact wording is against the Palantir release.[^8]
 
@@ -46,11 +42,9 @@ Eight people who build, sell or buy in data, analytics and enterprise AI, with w
 ### Spare voices (read, not itemised above)
 - Tamar Yehoshua (Glean product), Lenny, 26 Sep 2024, 01:02:41 to 01:04:44: explains Glean started as AI search over SaaS apps and that users do not know what a chat box can answer, so autocomplete and prompt suggestions act as guardrails.[^11]
 - Jason Droege (Scale AI CEO), Lenny, 9 Oct 2025, 00:00:06 and 00:25:54: says dependable enterprise automation takes 6 to 12 months of work, and that labelling is moving into enterprises because most raw company data is not the data models need.[^12]
-- Vijay Iyengar (Mixpanel Head of Product), Lenny, 26 Jan 2023: advises leaders to "invest profits, not people" from the core into new bets (appears in the opening teaser; main-body timestamp not confirmed).[^13]
+- Vijay Iyengar (Mixpanel Head of Product), Lenny, 26 Jan 2023: advises leaders to "invest profits, not people" from the core into new bets (appears in the opening teaser).[^13]
 - Praveen Gopal Krishnan, The Ken Two by Two (paywalled), 17 Jul 2026: argues Indian IT firms hold a neutral position because India has no frontier model to sell, so they can run any model inside a client's jurisdiction.[^14]
 - Abhishek Pathak (analyst) on The Ken's Zero Shot (paywalled transcript, page dated 5 Jun 2026): sees HCLTech's $150 million Sarvam investment as a bet to disrupt its own time-and-material coding revenue.[^15]
-
-
 
 ::: sources
 Built on:

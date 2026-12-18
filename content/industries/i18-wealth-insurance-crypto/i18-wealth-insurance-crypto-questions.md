@@ -19,19 +19,15 @@ tags: [industry-playbook, wealth-insurance-and-crypto]
 
 Part of the [Wealth, insurance and crypto](#i18-wealth-insurance-crypto) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts candidates report and the books list for wealth, insurance and crypto, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book and page named (Games24x7, Ethos, OLX, HiLabs, Gemini Intergalactic, Navi, Nium, Incedo, InMobi and Acko); where a page prints no year, the row says so. Rows marked "Handbook practice list" are the book's own drills, and "Casebook prompt" rows come from a casebook that lists the topic. Rows marked "own seed question" are built by this guide from this module and are not reported at any company. No book holds answers, so every answer here is this guide's own. Page numbers are the PDF page numbers; BTC Handbook 2026 p.14[^1] lists Groww, Zerodha and Smallcase among the investment products to know[^1].
+Rows marked "Reported" were asked in a real interview, going by the candidate's own account, and the row says where. The others come from practice lists in handbooks and casebooks, from Aced, or were added for practice, and each row says which. Page numbers are the PDF page numbers. BTC Handbook 2026 p.14[^1] lists Groww, Zerodha and Smallcase among the investment products to know[^1].
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
 | 1 | Strategy | Your favourite product is Zerodha: if you had to destroy it, how would you do it | Reported, Games24x7, Product Manager round 1 (year not printed) | ISB BTC Handbook 2026, p.152; ISB BTC Handbook 2025, p.83 |
 | 2 | RCA | You run an auto-insurance marketplace (performance marketing, coverage inputs, insurer list, revenue on the click). Insurer prices rose 5 percent and your commission fell 10 percent: find the causes and protect the bottom line | Reported, Ethos, Product Manager round 2 (resume, fintech and insurtech) | ISB BTC Handbook 2026, p.78 |
-| 3 | Strategy | You are CEO of an insurer and claims surge suddenly: how do you decide whether to continue the business | Reported, OLX, Product Manager round 1 (the candidate was told to stay practical and not just follow a framework) | ISB BTC Handbook 2026, p.171; ISB BTC Handbook 2025, p.102 |
+| 3 | Strategy | You are CEO of an insurer and claims surge suddenly: how do you decide whether to continue the business | Reported, OLX, Product Manager round 1 (the candidate was told to stay practical rather than follow a framework) | ISB BTC Handbook 2026, p.171; ISB BTC Handbook 2025, p.102 |
 | 4 | Strategy | Strategise to double the daily active users of Zerodha | Casebook prompt, IIMC (list of strategy prompts) | IIMC PM Casebook 2023-24, p.98 |
 | 5 | GTM | Design a go-to-market strategy for a trading app similar to Zerodha | Casebook transcript, XLRI (worked GTM example) | XLRI Prometheus PM Casebook 2025, p.157 |
 | 6 | RCA | A metric has fallen at an auto-insurance company: what are the causes (the page gives no figures) | Reported, Games24x7, Product Manager round 2 (resume and RCA) | ISB BTC Handbook 2026, p.166; ISB BTC Handbook 2025, p.97 |
@@ -46,24 +42,24 @@ These are prompts candidates report and the books list for wealth, insurance and
 | 15 | Behavioural | Why insurance, why Acko; show a point of view on the company's strategy, not recited facts | Reported, Acko, round 3 (the book's own advice on company-specific answers also names an Acko candidate) | ISB BTC Handbook 2026, p.69; ISB BTC Handbook 2026, p.41 |
 | 16 | Design | Cross-sell insurance on Ola rides without hurting booking conversion: where in the flow, and what is the stop rule | Handbook practice list (revenue levers and expansion) | ISB BTC Handbook 2026, p.185; ISB BTC Handbook 2025, p.112 |
 | 17 | Design | What design changes raise the attach rate of add-on services such as warranty on a product purchase | Reported, OLX, Associate Product Manager round 2 | ISB BTC Handbook 2026, p.171; ISB BTC Handbook 2025, p.102 |
-| 18 | Design | Design the first-SIP flow for a first-time investor in a Tier 2 town on a broking app | Own seed question | own seed question |
-| 19 | Improve | Improve a broking app so fewer retail traders blow up in F&O without killing the revenue line | Own seed question | own seed question |
-| 20 | Improve | Improve the claims-status screen of a health insurance app | Own seed question | own seed question |
-| 21 | Metrics | Set the north star and guardrails for a discount broker | Own seed question | own seed question |
-| 22 | Metrics | Which metrics tell you a health insurer's cashless claims journey is working | Own seed question | own seed question |
-| 23 | RCA | A broker's active clients fell month on month while the market was flat | Own seed question | own seed question |
-| 24 | Pricing | Price a paid subscription tier for a broking app | Own seed question | own seed question |
-| 25 | Pricing | A marketplace wants to charge for claims help: should it, and how much | Own seed question | own seed question |
-| 26 | Strategy | A draft IRDAI rule would cut distributor commission: what does an insurance marketplace do | Own seed question | own seed question |
-| 27 | GTM | Launch accident and income-protection cover for gig workers in India | Own seed question | own seed question |
-| 28 | Estimation | Estimate the yearly brokerage Zerodha earns from F&O traders and check it | Own seed question | own seed question |
-| 29 | Estimation | Estimate trading volume on Indian onshore crypto exchanges and what they earn | Own seed question | own seed question |
-| 30 | AI | Use AI to speed up motor and health claims and catch fraud without wrongly rejecting honest claims | Own seed question | own seed question |
-| 31 | AI | Add an AI copilot for retail F&O traders that reduces losses but keeps them on the platform | Own seed question | own seed question |
-| 32 | Strategy | A broker or exchange is adding prediction markets: should it, and where | Own seed question | own seed question |
-| 33 | Strategy | An exchange has just lost customer funds in a hack: what do you do in the first week and the first quarter | Own seed question | own seed question |
-| 34 | Behavioural | Tell me about a time you chose the customer's interest over a revenue number | Own seed question | own seed question |
-| 35 | Strategy | Crypto trading revenue falls by a third in a year: how does an exchange diversify | Own seed question | own seed question |
+| 18 | Design | Design the first-SIP flow for a first-time investor in a Tier 2 town on a broking app | Practice | Practice |
+| 19 | Improve | Improve a broking app so fewer retail traders blow up in F&O without killing the revenue line | Practice | Practice |
+| 20 | Improve | Improve the claims-status screen of a health insurance app | Practice | Practice |
+| 21 | Metrics | Set the north star and guardrails for a discount broker | Practice | Practice |
+| 22 | Metrics | Which metrics tell you a health insurer's cashless claims journey is working | Practice | Practice |
+| 23 | RCA | A broker's active clients fell month on month while the market was flat | Practice | Practice |
+| 24 | Pricing | Price a paid subscription tier for a broking app | Practice | Practice |
+| 25 | Pricing | A marketplace wants to charge for claims help: should it, and how much | Practice | Practice |
+| 26 | Strategy | A draft IRDAI rule would cut distributor commission: what does an insurance marketplace do | Practice | Practice |
+| 27 | GTM | Launch accident and income-protection cover for gig workers in India | Practice | Practice |
+| 28 | Estimation | Estimate the yearly brokerage Zerodha earns from F&O traders and check it | Practice | Practice |
+| 29 | Estimation | Estimate trading volume on Indian onshore crypto exchanges and what they earn | Practice | Practice |
+| 30 | AI | Use AI to speed up motor and health claims and catch fraud without wrongly rejecting honest claims | Practice | Practice |
+| 31 | AI | Add an AI copilot for retail F&O traders that reduces losses but keeps them on the platform | Practice | Practice |
+| 32 | Strategy | A broker or exchange is adding prediction markets: should it, and where | Practice | Practice |
+| 33 | Strategy | An exchange has just lost customer funds in a hack: what do you do in the first week and the first quarter | Practice | Practice |
+| 34 | Behavioural | Tell me about a time you chose the customer's interest over a revenue number | Practice | Practice |
+| 35 | Strategy | Crypto trading revenue falls by a third in a year: how does an exchange diversify | Practice | Practice |
 
 ### A way into each question
 
@@ -107,7 +103,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Option value = attach rate x commission x volume less licence and compliance cost.
 
 **Q11. How should Nium venture into crypto (Strategy).**
-- *Way in.* Treat it as stablecoin settlement for its existing flows, not as a trading product.
+- *Way in.* Treat it as stablecoin settlement for its existing flows rather than a trading product.
 - *Breaks down with.* Cost of a payout = fees + FX spread + settlement time; stablecoins cut the last two.
 
 **Q12. Stage-based insurance portal with agentic AI (Design).**
@@ -390,7 +386,6 @@ A: STT on futures rose to 0.05% (from 0.02%) and on options premium to 0.15% (fr
 Q: What was the mutual fund industry's size and SIP flow in October 2026?
 A: AUM Rs 83.38 to 83.39 lakh crore, SIP inflow Rs 32,160 crore (down about 1% on September).[^47]
 :::
-
 
 ::: sources
 Built on:

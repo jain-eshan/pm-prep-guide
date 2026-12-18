@@ -25,18 +25,18 @@ answer_status: none
 
 # Should DeHaat make buying its farmers' harvest a big business?
 
-After this case you can size a "should we grow this business?" question in rupees and make a call you can defend to a board, in 30 minutes plus about 10 to score. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+"Should we grow this business?" sounds like a question about opinions until someone asks for the rupees. You'll practise sizing it and making a call you can defend to a board. Give it 30 minutes, plus about 10 to score, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "DeHaat sells seeds and fertiliser to small farmers through village agents, and buys a little of their harvest. Should it make harvest buying a big business?"
 
-**Setting.** DeHaat, in an original case written for this guide. Picture a farmer with two acres of wheat who buys seed from the village agent in November and sells the crop at the local mandi (wholesale market) in April. Give yourself 30 minutes, the length of a typical campus case. The [agritech brief](#i27-public-digital-infrastructure-agritech) explains how input sellers and harvest buyers make money.
+**Setting.** DeHaat, in an original case written for the guide. Picture a farmer with two acres of wheat who buys seed from the village agent in November and sells the crop at the local mandi (wholesale market) in April. Take 30 minutes, the length of a typical campus case. The [agritech brief](#i27-public-digital-infrastructure-agritech) explains how input sellers and harvest buyers make money.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers agree with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,20 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- After the pick: "The monsoon fails, prices spike, and farmers start selling to traders at the farm gate. Still your pick?" A strong candidate holds the pick if the buying price follows the market, says what it gives up (lower volume rather than overpaying), and uses what the farmer owes on credit to keep him.
+- After the pick: "The monsoon fails, prices spike, and farmers start selling to traders at the farm gate. Still your pick?" A strong candidate keeps the pick if the buying price follows the market, and says what that gives up (they buy less so they don't overpay). They use what the farmer owes on credit to keep him.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you size the profit gap in rupees and size every option against it before you pick. The interviewer also listens for whether you find where the farmer's loyalty and the company's money meet.
+The first thing the interviewer checks is whether you size the profit gap in rupees, and measure every option against it before you pick. They're also listening for whether you find where the farmer's loyalty and the company's money meet.
 
 ### 2. The shape of a good answer
 
@@ -87,12 +86,12 @@ Whether you size the profit gap in rupees and size every option against it befor
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which business to grow | Trading harvest, a marketplace for retail buyers, a consumer brand | The option that earns real rupees inside two years from farmers you already reach |
-| Margin or volume | The highest margin, or the largest rupee total | Rupees of gross profit by year two, not margin per rupee |
-| Who carries price risk | Buy and hold, or buy against signed demand at a market-linked price | A stated view on who carries the loss in a bad season, and what that costs |
-| How to keep the farmer | Pay him more, or tie his harvest to something only you give him | A tie a trader cannot copy, said with its benefit and its barrier |
+| Which business to grow | Trading harvest, a marketplace for retail buyers, a consumer brand | It earns real rupees inside two years from farmers you already reach |
+| Margin or volume | The highest margin, or the largest rupee total | You compared gross profit in rupees by year two, because margin per rupee can mislead |
+| Who carries price risk | Buy and hold, or buy against signed demand at a market-linked price | You've said who carries the loss in a bad season, and what that costs |
+| How to keep the farmer | Pay him more, or tie his harvest to something only you give him | A trader can't copy the tie, and you've said what it gives the farmer and what stops others |
 
 ### 4. Numbers worth reaching for
 
@@ -103,15 +102,15 @@ Whether you size the profit gap in rupees and size every option against it befor
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to put the profit gap in rupees first and test every option against it before they pick. They ask how money moves between the company and the farmer across a whole season, looking for the place where loyalty and cash meet. Their pick builds on supply and trust the company already has, with a stated view on who carries price risk. They say what they will not do, and they keep one number that stops the plan.
+Strong answers tend to put the profit gap in rupees first and test every option against it before they pick. They ask how money moves between the company and the farmer across a whole season, looking for the place where loyalty and cash meet. Their pick builds on supply and trust the company already has, and they've decided who carries price risk. They say what they won't do, and they keep one number that stops the plan.
 
 ### 6. Traps
 
-- Picking on margin: a high-margin business with small sales barely moves profit. Size each option in rupees by year two.
+- Picking on margin: a high-margin business with small sales barely moves profit, so size each option in rupees by year two.
 - Options with no size: rank them against the same gap, per farmer and in total.
 - Looking at the harvest on its own: ask how money moves between you and the farmer across the whole season.
 - Buying stock with nowhere to sell it: say who takes the harvest, and at what price, before you buy.
-- No stop number: name the purchase share, margin or days of stock that ends the pilot.
+- No stop number: which purchase share, margin or days of stock ends the pilot?
 
 ### 7. Check yourself after you try it
 
@@ -125,13 +124,13 @@ Strong answers tend to put the profit gap in rupees first and test every option 
 
 ## Score yourself
 
-This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business model fluency | "Brands have higher margins" | Finds where the farmer's loyalty and the company's money meet, and uses it to filter options |
 | Market picture accuracy | "Traders are the competition" | Says why a local trader and a big buyer each cannot copy the offer |
-| Decision quality | A pick with no criterion and no size | A pick on rupees by year two, the strongest counter raised first, and a stop number |
+| Decision quality | A pick with no criterion and no size | A pick on rupees by year two, the strongest objection raised first, and a stop number |
 | Structural clarity | Options before the gap | Gap, diagnosis, sized options, pick, policy and test, each feeding the next |
 | Genuine point of view | A list any candidate could give | A clear call on what to grow and what to leave, specific enough to be wrong |
 

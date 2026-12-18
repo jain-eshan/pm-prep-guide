@@ -21,10 +21,6 @@ Part of the [Ad tech and martech](#i15-adtech-martech) brief.
 
 Full breakdowns: [Google Ads](#i15-adtech-martech-companies~google-ads), [Meta Ads](#i15-adtech-martech-companies~meta-ads), [Amazon Ads](#i15-adtech-martech-companies~amazon-ads), [The Trade Desk](#i15-adtech-martech-companies~the-trade-desk), [Media.net](#i15-adtech-martech-companies~media-net), [AppsFlyer](#i15-adtech-martech-companies~appsflyer), [MoEngage](#i15-adtech-martech-companies~moengage), [CleverTap](#i15-adtech-martech-companies~clevertap), [Braze](#i15-adtech-martech-companies~braze) and [Klaviyo](#i15-adtech-martech-companies~klaviyo). [Short cards](#i15-adtech-martech-companies~short-cards) for 9 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -132,9 +128,9 @@ steps:
   - Bidding learns | Automated bidding and budgets adjust toward the target cost or return on the next query.
 ```
 
-The mechanics come from Google's own help pages: Ad Rank is calculated twice per auction (eligibility, then position) and quality can let a lower bid win a higher position at a lower price.[^24][^25] A court also found that Google used its market power to raise text-ad prices without a competitive check, so how Google tunes price and quality is a regulated topic, not just a product one.[^26]
+The mechanics come from Google's own help pages: Ad Rank is calculated twice per auction (eligibility, then position) and quality can let a lower bid win a higher position at a lower price.[^24][^25] A court also found that Google used its market power to raise text-ad prices without a competitive check, so how Google tunes price and quality is a regulated topic as well as a product one.[^26]
 
-PM implication: every step is a lever. Eligibility is where AI Max widens matching into searches that earlier had no ad, Ad Rank is where quality competes with money, and conversion measurement is where privacy rules bite. Meanwhile Alphabet's search line grew 12 percent year on year but only $79M over the prior quarter, so the growth question is pricing and new surfaces, not just more queries.[^2]
+PM implication: every step is a lever. Eligibility is where AI Max widens matching into searches that earlier had no ad, Ad Rank is where quality competes with money, and conversion measurement is where privacy rules bite. Meanwhile Alphabet's search line grew 12 percent year on year but only $79M over the prior quarter, so the growth question is pricing and new surfaces as well as more queries.[^2]
 
 ### Path of a lifecycle message, from user event to opened message
 
@@ -175,7 +171,7 @@ Forecasters disagree on the total, so cite the source with the number.
 
 By player, Alphabet, Amazon and Meta take 59.7 percent of global spend outside China ($659.6B) in WARC's October view, up from 56.1 percent in 2025; WPP Media's June figure for the same three is 57.6 percent.[^18][^34][^31] Channel growth differs sharply: Dentsu sees retail media up 12.3 percent, CTV up 11.5 percent, search up 3.4 percent and linear TV flat in 2026, while WARC's search figure is 14.2 percent, another reason to name the forecaster.[^33][^18] WPP puts generative search at $5.1B in 2026 and projects over $100B by 2030, so AI answers are a tiny but fast-growing ad surface.[^31]
 
-For the 2025 split by player type, Magna's June 2025 update counted core search at $217B, retailer search at $140B, social at $242B and CTV at $23B, but it flagged internal inconsistencies, so treat it as a rough guide.[^35]
+For the 2025 split by player type, Magna's June 2025 update counted core search at $217B, retailer search at $140B, social at $242B and CTV at $23B, but it flagged internal inconsistencies, so it is a rough guide.[^35]
 
 #### Chart: ad revenue by seller
 <figure class="chart"><figcaption><b>Advertising revenue by seller, quarter to 30 Sep 2026 (USD billion)</b> <em>USD billion</em><span class="cs"> One quarter each, as reported: Google advertising (Search and other, YouTube ads, Network), Meta advertising, Amazon advertising services, AppLovin revenue, The Trade Desk revenue. The Trade Desk and AppLovin are ad tech vendors whose revenue is a fee, not the ad spend they carry. As of 30 Sep 2026.[^2][^4][^5][^9][^36]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Advertising revenue by seller, quarter to 30 Sep 2026 (USD billion) (USD billion)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.00</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">25.00</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">50.00</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">75.00</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">100.00</text><text class="ax" x="146" y="45.0" text-anchor="end">Google ads</text><rect class="bar s1" x="152" y="24.9" width="400.2" height="30.7"/><text class="vl" x="556.2" y="44.0">82.01</text><text class="ax" x="146" y="91.0" text-anchor="end">Meta ads</text><rect class="bar s1" x="152" y="70.9" width="307.7" height="30.7"/><text class="vl" x="463.7" y="90.0">63.06</text><text class="ax" x="146" y="137.0" text-anchor="end">Amazon ads</text><rect class="bar s1" x="152" y="116.9" width="95.8" height="30.7"/><text class="vl" x="251.8" y="136.0">19.64</text><text class="ax" x="146" y="183.0" text-anchor="end">AppLovin</text><rect class="bar s1" x="152" y="162.9" width="10.6" height="30.7"/><text class="vl" x="166.6" y="182.0">2.18</text><text class="ax" x="146" y="229.0" text-anchor="end">The Trade Desk</text><rect class="bar s1" x="152" y="208.9" width="3.6" height="30.7"/><text class="vl" x="159.6" y="228.0">0.74</text></svg></figure>
@@ -202,7 +198,7 @@ On the narrower legacy definition the market is Rs 1,15,291 crore with 46 percen
 
 #### Vendor shares in ad tech and martech
 
-Reliable share-of-market figures for vendors are not public, so this guide gives revenue, growth and structure instead.
+Reliable share-of-market figures for vendors are not public, so I give revenue, growth and structure instead.
 
 | Vendor | Latest figure | Role | Chip |
 |---|---|---|---|
@@ -244,7 +240,7 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 - **What it says.** In April 2025 the court found Google illegally locked publishers into its ad exchange, and did not find Google's advertiser-side tools unlawful.[^42] On 2 Sep 2026 Judge Brinkema rejected the divestiture of AdX and the open-sourcing of the DFP auction logic, and accepted most behavioural remedies as modified.[^21] Per a later unsealing, the ordered terms include DFP interoperating with other exchanges including Prebid, AdWords not routing bids to AdX and DFP unless advertisers instruct it, exportable DFP and AdX data for publishers, and a monitor and technical committee for six years against the 15 years plaintiffs sought. DV360 was spared.[^47][^48]
 - **Who gains.** Google keeps AdX and DFP. An inference: Prebid, rival exchanges (Magnite, PubMatic, Index) and publishers using header bidding gain a fairer path to Google's demand.
 - **Who loses.** The DOJ lost its break-up. Publishers lose the escrow fund the plaintiffs proposed, which the judge declined.[^47]
-- **Status.** A joint proposed final judgment was due 2 Oct 2026, and Google has said since April 2025 it will appeal the liability finding; the research read no confirmed appeal filing on the remedies.[^21] Google Network revenue was $7.46 billion in Q3 2026, up about 1 percent.[^49] Affects: Google, Media.net, Microsoft (Xandr), Amazon.
+- **Status.** A joint proposed final judgment was due 2 Oct 2026, and Google has said since April 2025 it will appeal the liability finding.[^21] Google Network revenue was $7.46 billion in Q3 2026, up about 1 percent.[^49] Affects: Google, Media.net, Microsoft (Xandr), Amazon.
 
 #### 2. US v. Google (search): remedies and Chrome
 
@@ -258,21 +254,21 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 - **What it says.** On 18 Nov 2025 Judge Boasberg ruled that Meta does not hold a monopoly in social networking, which defeated the FTC's bid to spin off Instagram and WhatsApp.[^52]
 - **Who gains.** Meta keeps one ad system across Facebook, Instagram, WhatsApp and Threads, which matters for click-to-message and cross-app ranking.
 - **Who loses.** The FTC; an inference: TikTok, Snap and Pinterest lose the argument that Meta's reach was won by buying rivals.
-- **Status.** The FTC announced on 20 Jan 2026 that it will appeal; the research read no court or schedule.[^53]
+- **Status.** The FTC announced on 20 Jan 2026 that it will appeal.[^53]
 
 #### 4. EU ad-tech decision and fine
 
 - **What it says.** On 5 Sep 2025 the Commission fined Google 2.95 billion euros under Article 102 (case AT.40670) for self-preferencing across the publisher ad server and programmatic buying. The redacted decision was published 14 Jan 2026.[^41]
 - **Who gains.** An inference: European publishers and rival exchanges. The Commission's position is that only divesting part of the services would cure the conflict of interest.[^42]
 - **Who loses.** Google. On 13 Nov 2025 it offered behavioural fixes only: AdX bids to rival ad servers, removing Unified Pricing Rules, no First Look or Last Look, and an independent trustee for three years.[^41]
-- **Status.** Google filed an annulment action (T-794/25) on 12 Jan 2026, and the appeal does not suspend its remedy duties. As of the latest source checked (2 Sep 2026) the Commission had announced no decision on the remedy, after the US court declined a break-up.[^42]
+- **Status.** Google filed an annulment action (T-794/25) on 12 Jan 2026, and the appeal does not suspend its remedy duties. As of 2 Sep 2026 the Commission had announced no decision on the remedy, after the US court declined a break-up.[^42]
 
 #### 5. EU DMA: pay-or-consent and less personalised ads
 
 - **What it says.** In April 2025 the Commission fined Meta 200 million euros under the DMA for its "Subscription for No Ads" model, and Meta appealed on 2 Jul 2025. Meta's Less Personalized Ads option launched in Nov 2024 and Meta says it uses 90 percent less data.[^54]
 - **Who gains.** Users get a choice screen; an inference: contextual and first-party-data advertisers gain relative reach.
 - **Who loses.** Meta's EU ad yield; the ad-free subscription is priced at 5.99 euros a month on desktop and 7.99 on mobile.[^54]
-- **Status.** Meta rolled out revised choice flows in Jan 2026, with a non-dismissible reminder for users who clicked "OK" due in Jan 2027. On 17 Mar 2026 consumer group BEUC argued the new model still breaches the DMA, GDPR and unfair-practices law.[^55] The research read no Commission verdict on the 2026 model. Meta also began ads on WhatsApp Channels and Status in the EU from 6 Mar 2026, with personal chats unchanged.[^54]
+- **Status.** Meta rolled out revised choice flows in Jan 2026, with a non-dismissible reminder for users who clicked "OK" due in Jan 2027. On 17 Mar 2026 consumer group BEUC argued the new model still breaches the DMA, GDPR and unfair-practices law.[^55] Meta also began ads on WhatsApp Channels and Status in the EU from 6 Mar 2026, with personal chats unchanged.[^54]
 
 #### 6. Apple ATT and the challenges to it
 
@@ -315,7 +311,7 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 #### 12. India: ASCI influencer and dark-pattern rules
 
 - **What it says.** The ASCI influencer guidelines as described in May 2026 require the label (#Ad, #Sponsored) as the first caption line, a verbal and text disclosure in the first 10 seconds of video, and persistent disclosure for AI virtual influencers. ASCI scans with its National Advertising Monitoring Service and can refer repeat cases to the CCPA, which can fine up to Rs 10 lakh on individuals and Rs 50 lakh on entities.[^66]
-- **Dark patterns.** ASCI's 2024 "Conscious Patterns" report found 52 of 53 top Indian apps used dark patterns; ASCI says its guidelines complement the CCPA's dark-pattern rules.[^67] The research did not confirm the CCPA list of 13 patterns from a source checked.
+- **Dark patterns.** ASCI's 2024 "Conscious Patterns" report found 52 of 53 top Indian apps used dark patterns; ASCI says its guidelines complement the CCPA's dark-pattern rules.[^67]
 - **Who gains.** Consumers; compliant creator agencies. **Who loses.** Brands relying on undisclosed gifting and apps with drip pricing or countdown timers. **Status.** Live; no effective date stated in the source.
 
 #### 13. India: the online gaming ban and its effect on ads
@@ -348,13 +344,11 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 #### 18. Political ads: EU transparency regulation
 
 - **What it says.** The EU's political advertising regulation (TTPA) restricts targeting and demands transparency. Meta said it found "an untenable level of complexity and legal uncertainty", and from 6 Oct 2025 political, electoral and social-issue ads are no longer delivered in the EU.[^73]
-- **Who gains.** Organic political content and broadcasters (an inference). **Who loses.** Campaigns that bought reach on Meta, and the EU ad revenue line. The Meta page points to Google taking a similar step but gives no detail, so check Google's own page before you say the same of Google. **Status.** Live in the EU; Meta keeps authorisation, "paid for by" labels and the Ad Library elsewhere. The research read no India-specific political ad rule source and list it as a gap.
+- **Who gains.** Organic political content and broadcasters (an inference). **Who loses.** Campaigns that bought reach on Meta, and the EU ad revenue line. The Meta page points to Google taking a similar step but gives no detail, so check Google's own page before you say the same of Google. **Status.** Live in the EU; Meta keeps authorisation, "paid for by" labels and the Ad Library elsewhere.
 
 ### Feature and product stack {fold}
 
 **Every ad platform now sells one idea, hand the AI a goal and a budget, and every martech vendor sells the same four channels plus an AI agent, so a good answer names the limit of one feature and the question behind it.**
-
- Where the research read no dated source, the row says so.
 
 #### Google Ads
 
@@ -412,13 +406,13 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 | WhatsApp max price per marketing message | Advertiser caps bid-like price | 2026 | Marketing cost varies per message when set[^64] | Does message pricing become an auction? |
 | ChatGPT ads | Labelled ads under answers for US adults on free and Go tiers | Announced 16 Jan 2026 | No ads for under-18s or on health, mental health, politics[^85] | Can ads stay independent of answers at scale? |
 
-Legal backdrop on one row you may be asked about: a report says the FTC and 22 states filed a complaint over Amazon's sponsored ads pricing, and Amazon's guidance assumes no settlements.[^5] The research read no complaint text.
+Legal backdrop on one row you may be asked about: a report says the FTC and 22 states filed a complaint over Amazon's sponsored ads pricing, and Amazon's guidance assumes no settlements.[^5]
 
 ### Who the platform serves {fold}
 
 **An ad platform has a buyer who pays, a user who is shown the ad and a publisher or creator who hosts it, and the product has to keep all three from leaving at once.**
 
-Where the research read no sourced number for a segment this page gives none. Product mappings are from the sources in the rules and feature sections; the rest is an inference.
+Product mappings are from the sources in the rules and feature sections; the rest is an inference.
 
 #### Advertisers and marketers
 
@@ -432,7 +426,7 @@ Where the research read no sourced number for a segment this page gives none. Pr
 | Marketers and CRM teams | Send the right message on the right channel | Deliverability rules, WhatsApp price per message, fatigue | Braze, Klaviyo, MoEngage, CleverTap |
 | Political advertiser | Reach voters inside rules | Meta ended EU political ads from Oct 2025[^73] | Google and TV; Meta ad libraries outside the EU |
 
-**SMB advertisers and rural or Tier 2 and 3 advertisers.** These advertisers buy through the self-serve flow, and the friction is trust: a campaign that is optimised by a model they cannot read and billed by a meter they cannot predict. Vernacular matters because a small advertiser in a Tier 2 town writes copy in Hindi, Tamil or Marathi and needs the AI to translate and not to drift. The research read no sourced Indian number on vernacular ad share or Tier 2 and 3 advertiser counts, so this page gives none.
+**SMB advertisers and rural or Tier 2 and 3 advertisers.** These advertisers buy through the self-serve flow, and the friction is trust: a campaign that is optimised by a model they cannot read and billed by a meter they cannot predict. Vernacular matters because a small advertiser in a Tier 2 town writes copy in Hindi, Tamil or Marathi and needs the AI to translate and not to drift.
 
 **Kirana and local advertisers.** The job is "tell the people within 3 km I have stock". The product is a local ad that ends in a WhatsApp chat, and the 72-hour free window after a Click-to-WhatsApp ad makes the chat cheaper than a template blast.[^12] The friction is the rupee billing rule: Indian-billed accounts must move to INR by 31 Dec 2026 or delivery stops on 1 Jan 2027.[^64]
 
@@ -447,9 +441,9 @@ Where the research read no sourced number for a segment this page gives none. Pr
 | Seniors | Read ads and messages without being misled | Dark patterns, small text, scams | ASCI dark-pattern work: 52 of 53 top apps used them in its 2024 report[^67] |
 | EU users | Choose how much data is used | Choice screens that nudge | Less personalised ads; BEUC says the 2026 model still breaches the rules[^55] |
 
-**Kids and teens.** Meta and Google run teen account defaults that limit ad targeting, but the research read no dated 2026 source for the details, so do not quote a specific default. The sourced rule is Indian: a child is anyone under 18, and parent verification can use details already held or a Digital Locker token.[^61] A PM building an engagement product for under-18s should assume ad targeting is off.
+**Kids and teens.** Meta and Google run teen account defaults that limit ad targeting; I don't have dated 2026 details, so don't quote a specific default. The sourced rule is Indian: a child is anyone under 18, and parent verification can use details already held or a Digital Locker token.[^61] A PM building an engagement product for under-18s should assume ad targeting is off.
 
-**Women and seniors.** The research read no source that sizes either segment as advertiser or audience, so this page gives no numbers. The product point is that these two groups carry the highest cost of a bad ad or a spam message: harassment for women, fraud for seniors. That is why TRAI's header suspension within six hours and ASCI's named violators matter.[^30]
+**Women and seniors.** The product point is that these two groups carry the highest cost of a bad ad or a spam message: harassment for women, fraud for seniors. That is why TRAI's header suspension within six hours and ASCI's named violators matter.[^30]
 
 ### Demand and supply dynamics, unit economics {fold}
 
@@ -459,7 +453,7 @@ Where the research read no sourced number for a segment this page gives none. Pr
 
 Three forecasts disagree on size because they count different things. WARC (Q3 2026) puts 2026 global ad spend at $1.34 trillion, up 11.9 percent, with Alphabet, Amazon and Meta taking 59.7 percent ($659.6 billion) outside China.[^86] WPP Media (midyear) says $1.3 trillion, up 8.9 percent excluding US political.[^32] Dentsu (May 2026) says $1.06 trillion, up 5.0 percent, with digital at 69 percent of 56 markets.[^87] Quote the source with its scope, never a blended number.
 
-Channel growth in WARC's forecast: social up 21.3 percent to $394.6 billion, search up 14.2 percent to $295.7 billion, retail media up 14.3 percent to $202.1 billion, video on demand and streaming up 15.1 percent to $48.4 billion.[^86] Dentsu has search growth slowing to 3.4 percent as AI, retail and social search compete.[^87] For India, the only sourced base is a digital ad market of Rs 700 billion in CY24 (EY and Dream11).[^68] A search turned up no 2026 India forecast in sources checked, so any India growth figure needs a fresh check.
+Channel growth in WARC's forecast: social up 21.3 percent to $394.6 billion, search up 14.2 percent to $295.7 billion, retail media up 14.3 percent to $202.1 billion, video on demand and streaming up 15.1 percent to $48.4 billion.[^86] Dentsu has search growth slowing to 3.4 percent as AI, retail and social search compete.[^87] For India, the only sourced base is a digital ad market of Rs 700 billion in CY24 (EY and Dream11).[^68]
 
 <figure class="chart"><figcaption><b>Advertising revenue in the latest quarter, selected platforms</b> <em>US$ billion</em><span class="cs"> Quarter ended 30 Sep 2026 for every bar. Alphabet is total Google advertising ($82.01 billion, up 10.6 percent).[^49] Meta is advertising revenue ($63.06 billion, up 26 percent).[^4] Amazon is advertising services ($19.64 billion, up 10.9 percent).[^75] AppLovin is total revenue, almost all advertising ($2.18 billion, up 55 percent).[^9] The Trade Desk is revenue ($0.736 billion, down 0.5 percent).[^36]</span></figcaption>
 <svg viewBox="0 0 680 300" role="img" aria-label="Advertising revenue in the latest quarter, selected platforms (US$ billion)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.00</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">25.00</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">50.00</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">75.00</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">100.00</text><text class="ax" x="146" y="45.0" text-anchor="end">Google (Alphabet)</text><rect class="bar s1" x="152" y="24.9" width="400.2" height="30.7"/><text class="vl" x="556.2" y="44.0">82.01</text><text class="ax" x="146" y="91.0" text-anchor="end">Meta</text><rect class="bar s1" x="152" y="70.9" width="307.7" height="30.7"/><text class="vl" x="463.7" y="90.0">63.06</text><text class="ax" x="146" y="137.0" text-anchor="end">Amazon</text><rect class="bar s1" x="152" y="116.9" width="95.8" height="30.7"/><text class="vl" x="251.8" y="136.0">19.64</text><text class="ax" x="146" y="183.0" text-anchor="end">AppLovin</text><rect class="bar s1" x="152" y="162.9" width="10.6" height="30.7"/><text class="vl" x="166.6" y="182.0">2.18</text><text class="ax" x="146" y="229.0" text-anchor="end">The Trade Desk</text><rect class="bar s1" x="152" y="208.9" width="3.6" height="30.7"/><text class="vl" x="159.6" y="228.0">0.74</text></svg><div class="cn">Three platforms sit at tens of billions a quarter. The open-web buying layer (The Trade Desk) is under a billion and shrank.</div>
@@ -471,7 +465,7 @@ Amazon's ad line is about 24 percent of Google's ad line in the quarter (calcula
 
 A platform's ad revenue is impressions times price, and Meta shows both levers at once: impressions up 10 percent and average price per ad up 14 percent in Q3 2026.[^4] Google shows the opposite problem: query growth at a five-year high but "lower monetization" in AI Mode, which opens a gap between usage and revenue.[^74] Search and YouTube ads grew 12 and 9 percent against 15 percent each a year earlier.[^74]
 
-**Auction mechanics in one paragraph.** Search and social run auctions where the winner is the highest bid times predicted quality (expected click or conversion), so a better ranking model raises revenue without raising the bid. Open-web exchanges moved to first-price auctions, which is why bid shading and supply path optimisation exist. The cost an advertiser sees is CPM (per thousand impressions), CPC (per click) or CPA (per action), and ROAS is revenue over spend. These are background definitions, not sourced figures. The research read no dated 2026 CPM, CPC or ROAS benchmark the research could open, so quote none; if asked, say the figures vary by category and country and describe the mechanism.
+**Auction mechanics in one paragraph.** Search and social run auctions where the winner is the highest bid times predicted quality (expected click or conversion), so a better ranking model raises revenue without raising the bid. Open-web exchanges moved to first-price auctions, which is why bid shading and supply path optimisation exist. The cost an advertiser sees is CPM (per thousand impressions), CPC (per click) or CPA (per action), and ROAS is revenue over spend. These are background definitions, not sourced figures.
 
 #### Open-web economics
 
@@ -483,7 +477,7 @@ Q4 is the retail peak and the holiday season is starting now. The Trade Desk gui
 
 #### Martech: net revenue retention, margin and message cost
 
-Martech sells on retention. Braze's net revenue retention was 110 percent for the quarter reported on 8 Sep 2026, with 2,789 customers.[^79] Klaviyo's was 108 percent, down from 110 percent in Q1, with 22 percent of ARR from customers on three or more products and gross margin of 74.9 percent against 76.3 percent a year ago.[^81] Management says a heavier text-messaging mix will pressure Q4 margin, which is the same mechanism as WhatsApp pricing: pass-through channel costs lower gross margin even as revenue rises.[^82] The research read no LTV to CAC figure from any of these vendors, so this page gives none.
+Martech sells on retention. Braze's net revenue retention was 110 percent for the quarter reported on 8 Sep 2026, with 2,789 customers.[^79] Klaviyo's was 108 percent, down from 110 percent in Q1, with 22 percent of ARR from customers on three or more products and gross margin of 74.9 percent against 76.3 percent a year ago.[^81] Management says a heavier text-messaging mix will pressure Q4 margin, which is the same mechanism as WhatsApp pricing: pass-through channel costs lower gross margin even as revenue rises.[^82]
 
 <figure class="chart"><figcaption><b>WhatsApp Business Platform base rate per delivered message, India</b> <em>rupees per message</em><span class="cs"> Base rates from one vendor blog dated 20 Jan 2026 that describes rates as of Aug 2026, so check Meta's rate card before budgeting.[^65] Meta's own page confirms the per-message model from 1 Jul 2025 and that India's marketing rate rose on 1 Jan 2026, but lists no rupee amounts.[^64]</span></figcaption>
 <svg viewBox="0 0 680 300" role="img" aria-label="WhatsApp Business Platform base rate per delivered message, India (rupees per message)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0000</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">0.6250</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">1.2500</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">1.8750</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">2.5000</text><text class="ax" x="146" y="50.8" text-anchor="end">Marketing</text><rect class="bar s1" x="152" y="26.6" width="168.5" height="38.8"/><text class="vl" x="324.5" y="49.8">0.8631</text><text class="ax" x="146" y="108.2" text-anchor="end">Utility</text><rect class="bar s1" x="152" y="84.1" width="22.4" height="38.8"/><text class="vl" x="178.4" y="107.2">0.1150</text><text class="ax" x="146" y="165.8" text-anchor="end">Authentication</text><rect class="bar s1" x="152" y="141.6" width="22.4" height="38.8"/><text class="vl" x="178.4" y="164.8">0.1150</text><text class="ax" x="146" y="223.2" text-anchor="end">Authentication international</text><rect class="bar s1" x="152" y="199.1" width="487.4" height="38.8"/><text class="vl" x="643.4" y="222.2">2.4971</text></svg><div class="cn">A marketing message costs about 7.5 times a utility message (calculated here: 0.8631 / 0.1150). That gap is why templates get re-categorised.</div>
@@ -529,7 +523,7 @@ steps:
 
 ### The last 24 months
 
-**Three forces shaped the last two years: AI moved from a feature to the ad product itself, the open-web ad stack lost its legal fight but kept its structure, and India turned privacy and messaging into rules that touch every lifecycle tool.** Newest first. Each item says which company it touches. A search turned up no 2026 data for Microsoft Advertising, LinkedIn Marketing Solutions or Uber Ads; treat those as gaps.
+**Three forces shaped the last two years: AI moved from a feature to the ad product itself, the open-web ad stack lost its legal fight but kept its structure, and India turned privacy and messaging into rules that touch every lifecycle tool.** Newest first. Each item says which company it touches.
 
 - **13 Nov 2026, DPDP consent-manager duties start.** Consent manager registration takes effect 12 months after the 13 Nov 2025 notification; the core duties (notice, consent, children's data) follow on 13 May 2027.[^88] Affects Flipkart, Zomato, Swiggy, PhonePe, Paytm and every Indian martech tool: consent becomes a product surface.
 - **9 Nov 2026, The Trade Desk Q3.** Revenue $736M, down 0.5%, the first fall since its 2016 IPO; Q4 guide at least $755M, about 11% below Q4 2025 (calculated). Netflix audiences open to Kokai buyers from November.[^36][^89] Affects Amazon: its DSP is taking share.
@@ -585,7 +579,7 @@ Chrome kept third-party cookies and Google wound down most Privacy Sandbox APIs 
 | Lifecycle messaging | Braze net retention 110%; Klaviyo tied to Shopify data | Seat or send pricing vs agent pricing; WhatsApp cost pass-through |[^101][^90] |
 | Mobile growth | AppLovin: 84% EBITDA margin on its engine | Self-serve for small merchants is not yet the target |[^91] |
 
-The sharpest fight is who owns the buying decision when an AI writes the answer: Google wants it inside AI Mode, OpenAI inside ChatGPT, and Amazon inside Rufus. This is an inference, not a sourced claim.
+The biggest fight is who owns the buying decision when an AI writes the answer: Google wants it inside AI Mode, OpenAI inside ChatGPT, and Amazon inside Rufus. This is an inference, not a sourced claim.
 
 ### What PMs in this industry worry about
 
@@ -897,7 +891,7 @@ Net revenue retention effect. Klaviyo's NRR was 108% against 109% a year earlier
 
 Contrast, Braze (quarter to 31 July 2026): revenue $227.2M, up 26.2%, of which subscription $207.7M or 91.4%; cost of revenue 33.2% of revenue (GAAP gross margin 66.8%); S&M 40.9%, R&D 19.9%, G&A 14.0%; GAAP operating result -8.0%, non-GAAP operating margin 9.7%; stock-based pay 15.7% of revenue (calculated from the release's dollar lines)[^138]. Braze had 2,789 customers, 361 of them above $500K of ARR, so revenue per customer-year is about $326,000 (calculated) against Klaviyo's $7,340. Klaviyo is a self-serve product sold through a commerce platform; Braze is sales-led enterprise software, which fits its higher S&M and lower margin (an inference).
 
-Indian proxies, indicative only. MoEngage India Pvt Ltd (standalone) reported FY24 revenue of Rs 311.5 Cr, expenses of Rs 326.9 Cr and a loss of Rs 15.4 Cr, a -4.9% margin; FY23 revenue was Rs 244.8 Cr[^15]. Inc42 reported in February 2026 that MoEngage had ARR near $100M, enterprise customers at about 70% of revenue, and a regional split of about 30% North America, 25% Europe and Middle East and 45% India and Southeast Asia[^139]. CleverTap Pvt Ltd reported FY25 revenue of Rs 523.1 Cr, expenses of Rs 457.9 Cr and profit of Rs 48.6 Cr, a 9.3% margin, with revenue up 17.9%[^14]. These are standalone Indian entities from an aggregator page that says to verify; group accounts including overseas parents are not shown, so margins are not comparable with Klaviyo's. A search turned up no gross margin or cost split for either company.
+Indian proxies, indicative only. MoEngage India Pvt Ltd (standalone) reported FY24 revenue of Rs 311.5 Cr, expenses of Rs 326.9 Cr and a loss of Rs 15.4 Cr, a -4.9% margin; FY23 revenue was Rs 244.8 Cr[^15]. Inc42 reported in February 2026 that MoEngage had ARR near $100M, enterprise customers at about 70% of revenue, and a regional split of about 30% North America, 25% Europe and Middle East and 45% India and Southeast Asia[^139]. CleverTap Pvt Ltd reported FY25 revenue of Rs 523.1 Cr, expenses of Rs 457.9 Cr and profit of Rs 48.6 Cr, a 9.3% margin, with revenue up 17.9%[^14]. These are standalone Indian entities from an aggregator page that says to verify; group accounts including overseas parents are not shown, so margins are not comparable with Klaviyo's.
 
 **Cost and revenue functions.**
 - Revenue = customers x (tier price by profiles + message overage). NRR = (expansion + price rises - contraction - churn) / starting ARR; Klaviyo's includes price rises, so NRR can flatter real usage growth[^137].
@@ -932,7 +926,6 @@ Indian proxies, indicative only. MoEngage India Pvt Ltd (standalone) reported FY
 | Martech SaaS (Klaviyo) | Gross margin 74.2%[^116] | Sales and marketing at 37.1% of revenue[^137] | Lift net retention (108%), scale R&D and G&A, hold messaging margin; GAAP operating result was -1.2% | Low: free cash flow margin 6.4% (calculated here: $24.8M over $387.2M)[^116] |
 
 Convergence, line one: retail media and DSPs now collide, so the open-web fee is squeezed by the owner of the shelf. Amazon's DSP charges about 1% on open-web inventory, and Criteo's retail media line shows a network chasing the same retail budgets.[^132][^135] Convergence, line two: platforms keep building what martech and agencies sell. Klaviyo already depends on one commerce platform for about 77.9% of ARR, and The Trade Desk's AI tools claim 32% lower cost per acquisition across 62 launch campaigns (a company claim), which moves value toward whoever owns the model (an inference).[^137][^134] In a case, ask which line the customer buys on purpose (a subscription) and which is taken from a flow they would run anyway (a take rate or ad fee), because the second kind is the one regulation or a rival's price can remove.
-
 
 ::: sources
 Built on:

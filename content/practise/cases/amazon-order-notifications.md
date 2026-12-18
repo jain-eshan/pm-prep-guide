@@ -25,18 +25,18 @@ answer_status: none
 
 # Redesign Amazon's order notifications to bring customers back
 
-After this case you can turn a fuzzy aim like engagement into a behaviour you design and test for, in 45 minutes plus about 10 to score. Answer out loud for 35 to 40 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+"Engagement" is one of those goals everyone nods at and nobody defines. Here you'll turn it into a behaviour you can design for and test. The case takes 45 minutes, plus about 10 to score, so answer out loud for 35 to 40 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Amazon is redesigning its notifications for the order flow, from the moment you place an order to the moment it reaches your doorstep. The aim is engagement. How would you approach it?"
 
-**Setting.** Amazon, the online marketplace. An original case written for this guide. Give yourself 45 minutes, the length of a typical big-tech product case. The [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces) covers how orders move from seller to door.
+**Setting.** Amazon, the online marketplace. This is an original case written for the guide. Take 45 minutes, the length of a typical big-tech product case. For how orders move from seller to door, read the [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case; none is Amazon data. The candidate picks the market.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case; none is Amazon data. The candidate picks the market.
 
 | If they ask about | Tell them |
 |---|---|
@@ -56,19 +56,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- After the pick: "Third-party couriers give you only 2 scans per shipment." A strong candidate stops claiming confidence on those routes, keeps only the messages the data can back and moves courier integration into a later phase.
+- After the pick: "Third-party couriers give you only 2 scans per shipment." A strong candidate admits they can't be confident on those routes. They keep only the messages the data can back and move courier integration into a later phase.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you define engagement as customer behaviour, not message clicks, and design a notification that earns its place by removing doubt rather than adding pings.
+People can tap a message a lot and still not buy again. The interviewer wants to see whether you define engagement by what customers do, and whether your notification takes away a doubt instead of adding one more ping.
 
 ### 2. The shape of a good answer
 
@@ -85,29 +85,29 @@ Whether you define engagement as customer behaviour, not message clicks, and des
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| What engagement means | Opens and clicks, or customers ordering again | Customer behaviour, with clicks kept as a diagnostic only |
-| How to cut users | By spend or order frequency, or by what they need from the wait | Groups cut by what they need from the wait, with the pick made on a stated criterion |
-| Where on the tracking or the date | Show where the parcel is, or say whether the date still holds | A view on what question the customer is really asking, checked against what the data can promise |
-| More messages or fewer | Add updates at every step, or speak only when something changes | A rule for when a message earns its send, and a guardrail for the group you did not pick |
+| What engagement means | Opens and clicks, or customers ordering again | You picked something customers do, and kept clicks only as a diagnostic |
+| How to split users | By spend or order frequency, or by what they need from the wait | You grouped them by what they need from the wait, and picked one on a stated criterion |
+| Where on the tracking or the date | Show where the parcel is, or say whether the date still holds | You have a view on what the customer is really asking, and you checked it against what the data can promise |
+| More messages or fewer | Add updates at every step, or speak only when something changes | You have a rule for when a message is worth sending, and a guardrail for the group you didn't pick |
 
 ### 4. Numbers worth reaching for
 
 - The ceiling for any fix aimed at late orders: contacts per 100 orders x the share that come from late orders. The test tells you how much of it you win.
-- Test size per arm: from the baseline contact rate and the smallest drop worth acting on, then divide by eligible orders a day for the days needed.
+- Test size per arm: start from the baseline contact rate and the smallest drop worth acting on, then divide by eligible orders a day to get the days needed.
 - How long the test runs: enrolment, plus delivery time, plus the window in which contacts arrive.
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to pin engagement to a behaviour before designing anything, then group customers by what they need from the wait rather than by spend. They settle on a group whose worry today's messages leave open, and say why. They check every proposed message against whether the data can back it, and test any prediction on past orders before a customer sees it. They read a fast metric first and a slow one from a longer holdout, and refuse to count opens as success.
+Strong answers tend to tie engagement to a behaviour before designing anything, and then group customers by what they need from the wait, because spend won't tell you that. They settle on a group whose worry today's messages leave open, and say why. Every message they propose is checked against what the data can back, and any prediction is tested on past orders before a customer sees it. They read a fast metric first and a slower one from a longer holdout, and they don't count opens as success.
 
 ### 6. Traps
 
-- Clicks or open rate as success: a status message that needs no click may be the best one. Say clicks are a diagnostic.
-- Designing for the biggest group by default: ask whom today's messages fail, and protect the rest with a guardrail.
+- Clicks or open rate as success: the best status message may need no click at all, so treat clicks as a diagnostic.
+- Designing for the biggest group by default: ask whom today's messages fail, and protect everyone else with a guardrail.
 - Reaching for a live location feed first: ask what the customer is actually worried about before choosing what to show.
-- A warning that is wrong: false alarms spend trust. Say how you check the prediction before launch.
+- A warning that turns out wrong: people stop trusting false alarms, so say how you check the prediction before launch.
 - Content added to lift opens: it turns a status message into marketing and invites opt-outs.
 
 ### 7. Check yourself after you try it
@@ -123,15 +123,15 @@ Strong answers tend to pin engagement to a behaviour before designing anything, 
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "More notifications mean more engagement" | Repeat orders and a channel customers keep open, plus the cost of status contacts |
 | User-centricity | Segments by order value | Needs-based groups, and one customer described by the moment the wait goes wrong |
-| Product taste | A trivia line in each message to lift opens | A clear rule for when to send, the logic behind it, a cut list and a roadmap with gates |
+| Product taste | A trivia line in each message to lift opens | A clear rule for when to send, the logic behind it, a list of what was dropped and a roadmap with gates |
 | Metrics | A 20% lift with no working | A fast metric and a slow one, each with a reason, a target worked out from stated inputs and a sized test |
-| Communication | Long answers that defend the plan under every push | Short answers, and turns a pushback into something to test rather than defend |
+| Communication | Long answers that defend the plan under every push | Short answers, and a pushback becomes something to test |
 
 ::: sources
 Built on:

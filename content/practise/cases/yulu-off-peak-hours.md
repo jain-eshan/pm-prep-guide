@@ -25,13 +25,13 @@ answer_status: none
 
 # Design something that puts idle afternoon vehicles to use
 
-In 30 minutes, practise sizing idle scooter hours before you design for them, and growing afternoon revenue without starving the evening rush. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+Yulu's two-wheelers are mostly idle in the afternoon and busy again by evening, so it's easy to fix one and hurt the other. You'll practise sizing the idle hours before you design for them, and growing afternoon revenue without starving the evening rush. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a PM at Yulu. Our shared electric two-wheelers are busy in the morning and evening and mostly idle in the afternoon. Design something that puts the afternoon to use."
 
-**Setting.** Yulu, which rents shared electric two-wheelers from parking zones. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Mobility and ride-hailing brief](#i02-mobility) covers two-wheeler rentals.
+**Setting.** Yulu, which rents shared electric two-wheelers from parking zones. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For two-wheeler rentals, read the [Mobility and ride-hailing brief](#i02-mobility).
 
 ## Interviewer kit
 
@@ -62,20 +62,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About 20 minutes in: "A large home-services company offers to take 500 vehicles from 9 am to 9 pm every day for its workers, at ₹200 a vehicle a day. Do you take it?" A strong candidate sizes what those vehicles already earn, sees the deal adds almost nothing and empties the evening peak, and counters with an afternoon-only block priced above what an afternoon vehicle earns today.
+- About 20 minutes in: "A large home-services company offers to take 500 vehicles from 9 am to 9 pm every day for its workers, at ₹200 a vehicle a day. Do you take it?" A strong candidate sizes what those vehicles already earn, and sees that the deal adds almost nothing and empties the evening peak. They counter with an afternoon-only block priced above what an afternoon vehicle earns today.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you size the idle time before you design, and whether you notice that an afternoon ride costs Yulu very little extra, so the real risk is hurting peak, not spending money.
+The interviewer wants the idle time sized before you design anything. They're also watching for whether you notice that an afternoon ride costs Yulu very little extra, which makes hurting the evening peak a bigger risk than spending money.
 
 ### 2. The shape of a good answer
 
@@ -91,12 +90,12 @@ Whether you size the idle time before you design, and whether you notice that an
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Who to serve in the afternoon | Students, errand runners, delivery riders, field and home-service workers, businesses | A user whose work happens in the afternoon, not one you have to persuade to ride then |
-| How to price it | A discount for everyone, a time block, a business contract | A price that fills afternoon hours without pulling evening riders into them |
-| Consumer or business | Sell to riders directly, or to the companies that employ them | Who already feels the pain and who can commit to volume |
-| What to protect | Nothing, or the evening peak | Vehicles back in time for the peak, stated before anyone asks |
+| Who to serve in the afternoon | Students, errand runners, delivery riders, field and home-service workers, businesses | Their work happens in the afternoon, so you don't have to persuade them to ride then |
+| How to price it | A discount for everyone, a time block, a business contract | It fills afternoon hours without pulling evening riders into them |
+| Consumer or business | Sell to riders directly, or to the companies that employ them | You worked out who already feels the pain and who can commit to volume |
+| What to protect | Nothing, or the evening peak | Vehicles are back in time for the peak, and you said so before anyone asked |
 
 ### 4. Numbers worth reaching for
 
@@ -107,14 +106,14 @@ Whether you size the idle time before you design, and whether you notice that an
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to split afternoon riders by why they ride before choosing anyone, and they favour a group whose rides are already long and frequent over the largest group. They look for what cuts an afternoon ride short today, not for a lower price. They treat the evening peak as fixed, and they put a number on any deal before taking or refusing it. They stay away from cutting prices for everyone.
+Strong answers tend to split afternoon riders by why they ride before choosing anyone, and they favour a group whose rides are already long and frequent, even if another group is larger. They ask what cuts an afternoon ride short today, and a lower price usually isn't the answer. They treat the evening peak as fixed, and they put a number on any deal before taking or refusing it. They don't cut prices for everyone.
 
 ### 6. Traps
 
-- Designing before sizing: the idea may chase a small problem. Size the idle time first.
+- Designing before sizing: your idea may be chasing a small problem, so size the idle time first.
 - Picking students because they are many: ask how long they actually ride.
 - A blanket afternoon discount: check who moves from the evening.
-- Forgetting the evening peak: say how vehicles get back, unprompted.
+- Forgetting the evening peak: say how vehicles get back, before you're asked.
 - Accepting a big business deal on headline revenue: compare it with what those vehicles already earn.
 
 ### 7. Check yourself after you try it
@@ -129,14 +128,14 @@ Strong answers tend to split afternoon riders by why they ride before choosing a
 
 ## Score yourself
 
-This is a product design case with a business call inside it. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product design case with a business call inside it. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "More rides in the afternoon means more money" | Sizes idle hours and the margin on one afternoon hour, and judges the all-day deal against what those vehicles earn now |
 | User-centricity | "Students, because there are lots of them" | Segments afternoon riders by why they ride, and picks one on ride length and repeat use, said out loud |
-| Product taste | A blanket afternoon discount | Ideas that differ in what could sink them, and a mechanism walked through for one rider on one afternoon |
-| Communication | Never mentions the evening peak | States the 6 pm rule unprompted and ends on revenue per vehicle and the evening number that would stop the plan |
+| Product taste | A blanket afternoon discount | Ideas that could go wrong in different ways, and a mechanism explained for one rider on one afternoon |
+| Communication | Never mentions the evening peak | States the 6 pm rule without being asked, and ends on revenue per vehicle and the evening number that would stop the plan |
 
 ::: sources
 Built on:

@@ -25,18 +25,18 @@ answer_status: none
 
 # Design a marketplace that connects people in India with lawyers
 
-In 30 minutes you practise starting a two-sided marketplace from nothing: which side to win first, which client to serve, and how the platform earns money. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+An empty marketplace is no use to anyone, so the first question is who you bring in first. You'll practise starting one from nothing: which side to win, which client to serve, and how the platform earns money. It takes 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Design a marketplace where people in India with an everyday legal problem, like a landlord dispute or a cheating retailer, can find a lawyer and get advice at a price they can predict."
 
-**Setting.** A new legal-tech startup in India, and you are its PM. The prompt is adapted from case XL04 in the XLRI casebook.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services) covers how services marketplaces earn.
+**Setting.** A new legal-tech startup in India, and you are its PM. The prompt is adapted from case XL04 in the XLRI casebook.[^1] Take 30 minutes, the length of a typical campus case. For how services marketplaces earn, read the [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other. Only the two rules on lawyers are real, and they carry footnotes.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up. Only the two rules on lawyers are real, and they carry footnotes.
 
 | If they ask about | Tell them |
 |---|---|
@@ -60,19 +60,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Once they have a pick: "Outside counsel says three things. Lawyers cannot be ranked by anything they pay for, we cannot show ratings of individual lawyers, and we cannot take a share that depends on how a case ends. What changes?" A strong candidate drops lead fees and paid placement, moves revenue to flat fees the client pays, rebuilds trust on verification, a stated price and a response promise, and names leakage as the new risk.
+- Once they have a pick: "Outside counsel says three things. Lawyers cannot be ranked by anything they pay for, we cannot show ratings of individual lawyers, and we cannot take a share that depends on how a case ends. What changes?" A strong candidate drops lead fees and paid placement, and moves revenue to flat fees the client pays. They rebuild trust on verification, a stated price and a response promise, and say that leakage is the new risk.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you can start a two-sided marketplace from nothing and pick which side to win first. And whether you notice that India's rules on how lawyers find clients change the business model before you choose a single feature.
+The interviewer wants to see which side of the marketplace you win first, and why. They're also waiting to see if you notice that India's rules on how lawyers find clients change the business model before you choose a single feature.
 
 ### 2. The shape of a good answer
 
@@ -88,12 +88,12 @@ Whether you can start a two-sided marketplace from nothing and pick which side t
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which side first | Clients, because they are scarce, or lawyers, because an empty listing is worthless | A side picked on what breaks the first paid consult, with a plan for the other side said aloud |
-| Which client | Everyone with a legal problem, or one kind of dispute | An issue type that is common, has a clear process and can be sold at a fixed price |
-| How the platform earns | Lead fees or paid ranking from lawyers, a cut of the outcome, or fees the client pays | A model that survives the rules on lawyer advertising and outcome fees, raised before anyone asks |
-| Leakage | Ignore it, or try to block contact | A stated view on how much leakage the model can bear, and what keeps each side coming back |
+| Which side first | Clients, because they are scarce, or lawyers, because an empty listing is worthless | You picked on what breaks the first paid consult, and said your plan for the other side |
+| Which client | Everyone with a legal problem, or one kind of dispute | The issue is common, has a clear process and can be sold at a fixed price |
+| How the platform earns | Lead fees or paid ranking from lawyers, a cut of the outcome, or fees the client pays | The model works within the rules on lawyer advertising and outcome fees, and you raised them before anyone asked |
+| Leakage | Ignore it, or try to block contact | You've said how much leakage the model can bear, and what keeps each side coming back |
 
 ### 4. Numbers worth reaching for
 
@@ -104,12 +104,12 @@ Whether you can start a two-sided marketplace from nothing and pick which side t
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask what stopped people from getting help before they choose a side, and they size the people who did nothing as well as those who hired someone. They check which ways of earning the rules allow before they design a screen. They judge year one by what it can prove, worked out from the sums, rather than by revenue promised. They stay away from selling leads or placement to lawyers.
+Strong answers tend to ask what stopped people from getting help before they choose a side, and they size the people who did nothing as well as those who hired someone. They check which ways of earning the rules allow before they design a screen. They judge year one by what it can prove, worked out from the sums, and don't promise revenue they can't back. They stay away from selling leads or placement to lawyers.
 
 ### 6. Traps
 
-- A lawyer directory with ratings: it runs close to the advertising rule and does nothing for a client who cannot name the problem. Ask what the rules allow before you design.
-- Segments by age: a young tenant and an older tenant have the same problem. Cut by issue type and by whether the person has used a lawyer before.
+- A lawyer directory with ratings: it runs close to the advertising rule and does nothing for a client who can't name the problem, so ask what the rules allow before you design.
+- Segments by age: a young tenant and an older tenant have the same problem, so split by issue type and by whether the person has used a lawyer before.
 - "An algorithm matches them": say what goes in, what comes out and what decides who gets the request.
 - Dropping the people who did nothing: size them before you leave them out.
 - A revenue goal with no sum behind it: work out year-one revenue against the budget before you promise it.
@@ -119,22 +119,22 @@ Strong answers tend to ask what stopped people from getting help before they cho
 - Did I ask what the company wants in year one before I picked a user?
 - Did I pick one client type and one lawyer type, each with a criterion?
 - Did I say the problem in one sentence with no feature inside it?
-- Could I walk through how a request becomes a booked consult, step by step?
-- Did my business model survive the rules on lawyer advertising and fees?
+- Could I explain how a request becomes a booked consult, step by step?
+- Did my business model work within the rules on lawyer advertising and fees?
 - Did my metric measure clients who paid and came back, and did I say where its baseline comes from when the kit has none?
 - Did I say what happens when client and lawyer take the matter offline?
 :::
 
 ## Score yourself
 
-This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "We take a commission from lawyers on every lead" | A revenue model checked against the rules before it is proposed, and a year-one view built from the sums |
 | User-centricity | Four personas by age, no pick | One client type and one lawyer type, each picked on a criterion said aloud and checked against the issue mix |
-| Product taste | A directory, a chat and a review system: three versions of one idea | Ideas that differ in kind, one pick, a clear cut list and a matching rule you can explain |
-| Communication | Rebuilds the whole product after counsel's three rules | Keeps the diagnosis, changes the revenue and trust design, and says what got cut |
+| Product taste | A directory, a chat and a review system: three versions of one idea | Ideas that differ in kind, one pick, a clear list of what's dropped and a matching rule you can explain |
+| Communication | Rebuilds the whole product after counsel's three rules | Keeps the diagnosis, changes the revenue and trust design, and says what got dropped |
 
 ::: sources
 Built on:

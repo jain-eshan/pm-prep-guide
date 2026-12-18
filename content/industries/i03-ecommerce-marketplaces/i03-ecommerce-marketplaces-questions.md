@@ -19,13 +19,9 @@ tags: [industry-playbook, e-commerce-and-marketplaces]
 
 Part of the [E-commerce and marketplaces](#i03-ecommerce-marketplaces) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books report for this industry, in this guide's wording. "Asked at" says what the book states; most reports give a round but no year. Casebook rows are practice cases, not reported interviews.
+The "Asked at" column names the company where a candidate reported the question. Rows from casebooks and practice lists say so.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -295,7 +291,6 @@ A: Subscriptions plus payments (68% of GMV in Q2 2026); it does not own demand, 
 Q: Why does Walmart matter to e-commerce beyond its own stores?
 A: It owns Flipkart (and PhonePe), and Flipkart Ads led International ad growth of 20%.[^12]
 :::
-
 
 ::: sources
 Built on:

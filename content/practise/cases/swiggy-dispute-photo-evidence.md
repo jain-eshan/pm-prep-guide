@@ -25,18 +25,18 @@ answer_status: none
 
 # Measure and launch photo evidence for food order complaints
 
-In 30 minutes, practise choosing one number for a refund feature that touches customers, restaurants and support, guarding it on every side, and launching it as a test you could stop. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+A refund feature touches the customer, the restaurant and the support agent, and any of them can lose while your number improves. You'll practise choosing that one number, guarding it on every side, and launching it as a test you could stop. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Swiggy is about to launch a feature. When a customer complains about a food order, say a missing or wrong item, they upload a photo as evidence. If Swiggy refunds them, the photo goes to the restaurant as proof when Swiggy charges the refund back. How would you measure whether this works, and how would you launch it?"
 
-**Setting.** Company: Swiggy. Reported as a PM interview question at Uber, set at Swiggy.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Food delivery brief](#i05-food-delivery-restaurants) covers how refunds and restaurant payouts work.
+**Setting.** Company: Swiggy. This was reported as a PM interview question at Uber, and here it's set at Swiggy.[^1] Take 30 minutes, the length of a typical campus case. For how refunds and restaurant payouts work, read the [Food delivery brief](#i05-food-delivery-restaurants).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case except the news row, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case except the news row, and the numbers add up with each other.
 
 | If they ask about | Tell them |
 |---|---|
@@ -60,20 +60,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- During the launch plan: "The restaurant operations head says the top 500 restaurants will fight any chargeback based on a customer's photo. What changes?" A strong candidate keeps the test, starts those restaurants on evidence without chargebacks for a short spell, agrees with them what a good photo shows, and says what that costs in recovery and in reading the early weeks.
+- During the launch plan: "The restaurant operations head says the top 500 restaurants will fight any chargeback based on a customer's photo. What changes?" A strong candidate keeps the test, and starts those restaurants on evidence without chargebacks for a short spell. They agree with the restaurants what a good photo shows, and say what this costs in recovery and in reading the early weeks.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you pick a North Star that can fall for a bad reason and then guard against it on every side of the marketplace. Then whether your launch is a test with a holdout and a rule to stop.
+Any good North Star here can also fall for a bad reason, so the interviewer wants to see you pick one and then guard against that on every side of the marketplace. They also want the launch to be a test, with a holdout and a rule to stop.
 
 ### 2. The shape of a good answer
 
@@ -89,28 +88,28 @@ Whether you pick a North Star that can fall for a bad reason and then guard agai
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| The North Star | Photo uploads, recovery rate, complaints, net refund cost | A number tied to the goal, paired with guardrails because it can fall for bad reasons |
-| Pressure on recovery | Make recovery the goal, or keep it an input | Saying how a recovery target could be hit by charging restaurants unfairly |
-| Launch scope | All complaint types at once, or where a photo proves most | Starting where the evidence is strongest, holding back cases that may be the delivery leg's fault |
-| An early drop in complaints | Celebrate it, or test it | Two hypotheses, deterrence and friction, each with a check that splits them |
+| The North Star | Photo uploads, recovery rate, complaints, net refund cost | The number is tied to the goal, and you paired it with guardrails because it can fall for bad reasons |
+| Pressure on recovery | Make recovery the goal, or keep it an input | You said how a recovery target could be hit by charging restaurants unfairly |
+| Launch scope | All complaint types at once, or where a photo proves most | You start where the evidence is strongest, and hold back cases that may be the delivery leg's fault |
+| An early drop in complaints | Celebrate it, or test it | You had two hypotheses, deterrence and friction, each with a check that tells them apart |
 
 ### 4. Numbers worth reaching for
 
 - Refund cost a day: orders x complaint rate x refund rate x average refund.
 - What Swiggy absorbs: refund cost x (1 minus recovery rate), turned into a rate per thousand orders.
 - The levers: the gain from higher recovery, plus claims not genuine x the share a photo deters x average refund.
-- Test length: set by the slowest guardrail's window, not by volume.
+- Test length: set it by the slowest guardrail's window, because volume won't be what holds you back.
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to size what Swiggy absorbs before choosing a metric, then pick a cost number and at once say how it could improve while customers or restaurants lose. They usually guard each side of the marketplace separately and are wary of making any one input the goal. Their launch tends to start where a photo proves most and to run as a customer-level test against a holdout. Faced with an early drop, they name more than one reading and the check that tells them apart before claiming anything.
+Strong answers tend to size what Swiggy absorbs before choosing a metric, then pick a cost number and say straight away how it could improve while customers or restaurants lose. They guard each side of the marketplace separately, and are wary of making any one input the goal. Their launch starts where a photo proves most and runs as a customer-level test against a holdout. Faced with an early drop, they offer more than one reading, and the check that tells them apart, before claiming anything.
 
 ### 6. Traps
 
 - A metric that improves for bad reasons: pair it with guardrails for customers and restaurants.
-- One-sided thinking: name the restaurant, the delivery partner and the support agent as well as the customer.
+- Thinking about one side only: cover the restaurant, the delivery partner and the support agent as well as the customer.
 - Launching everywhere: start with the complaint types where a photo is strong proof, against a holdout.
 - Trusting an early lift: check the split and the photo-step drop-off before you scale.
 - Target and stop as one number: success and reversal need different thresholds.
@@ -127,7 +126,7 @@ Strong answers tend to size what Swiggy absorbs before choosing a metric, then p
 
 ## Score yourself
 
-This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
@@ -135,7 +134,7 @@ This is an analytical and execution case. Score each row from 1 to 5 using the [
 | Metric judgment | "Photo uploads per complaint" | One number tied to the goal with a clear denominator and window, a guardrail per side, and how it can mislead |
 | Execution | "Roll out city by city and monitor" | A customer-level test with a holdout, a length tied to the slowest metric, and a stop rule |
 | Communication | Asks the interviewer which part to cover next | States the plan once and owns each step |
-| Curiosity | Takes the early drop as success | Treats the early drop as more than one hypothesis and names the cut that separates them |
+| Curiosity | Takes the early drop as success | Treats the early drop as more than one hypothesis and says which split would tell them apart |
 
 ::: sources
 Built on:

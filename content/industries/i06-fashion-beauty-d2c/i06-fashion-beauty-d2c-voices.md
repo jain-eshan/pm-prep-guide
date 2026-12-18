@@ -19,10 +19,6 @@ tags: [industry-playbook, fashion-beauty-and-d2c]
 
 Part of the [Fashion, beauty and D2C](#i06-fashion-beauty-d2c) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 - **Varun Alagh, CEO of Honasa, to analysts on the Q1 FY27 call, 13 Aug 2026.** He expects face wash and sunscreens to turn many of the younger brands into ₹100 crore franchises within two to three years, which is the plan to cut dependence on Mamaearth. Paraphrased.[^1]
@@ -33,7 +29,6 @@ Researched Oct to Nov 2026 from public sources.
 - **Ramesh Johari, Stanford, on Lenny's Podcast, 9 Nov 2023, about 00:26:52.** When a marketplace has a quality problem, the fix can be tightly controlled supply instead of an open market, and he uses Stitch Fix stylists as the example. Useful for the fashion question "marketplace or curated?". Paraphrased.[^5]
 - **Tobi Lutke, CEO of Shopify, on Lenny's Podcast, 2 Feb 2025, about 00:33:09.** He says Shopify exists because older e-commerce software carried the baggage of existing retailers, and he wanted starting an online business to be easier than starting a physical one. Frames the Shopify D2C stack card. Paraphrased.[^6]
 - **Kunal Shah, founder of CRED, on Lenny's Podcast, 24 Mar 2024, about 00:37:24.** He argues India may be the one market where women's fashion spend is lower than men's, which he ties to low female labour participation. A demand-side caveat for any women's fashion TAM. Paraphrased, his reasoning, not a verified statistic.[^7]
-
 
 ::: sources
 Built on:

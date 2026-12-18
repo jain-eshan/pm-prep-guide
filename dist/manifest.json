@@ -8,7 +8,7 @@
    "url": "/pm-prep/start",
    "file": "pages/start.html",
    "title": "Start here",
-   "description": "Who the guide is for, how a week with it works, a 15-minute self-test scored on paper, and the 2, 6 or 12-week path your score points to.",
+   "description": "How I used Claude to prepare, how to work through the guide, a 15-minute self-test, and the 2, 6 or 12-week path your score points to.",
    "section": "start",
    "page_type": "start",
    "parent": "",
@@ -35,9 +35,15 @@
    "terms": [
     "upi"
    ],
-   "words": 1143,
-   "bytes": 10434,
+   "words": 1637,
+   "bytes": 13175,
    "headings": [
+    {
+     "level": 2,
+     "id": "how-i-used-claude-to-prepare",
+     "text": "How I used Claude to prepare",
+     "tier": ""
+    },
     {
      "level": 2,
      "id": "how-a-week-with-the-guide-works",
@@ -65,6 +71,7 @@
    ],
    "anchors": [
     "how-a-week-with-the-guide-works",
+    "how-i-used-claude-to-prepare",
     "pick-your-path",
     "the-15-minute-self-test",
     "top",
@@ -77,7 +84,7 @@
    "url": "/pm-prep/learn/a1-pm-role-and-interviews",
    "file": "pages/learn/a1-pm-role-and-interviews.html",
    "title": "The PM role and how PM interviews work",
-   "description": "Know what a product manager does, what Indian MBA campuses hire for, how product rounds run and get scored, and how to practise for them.",
+   "description": "What a product manager does, what Indian MBA campuses hire for, how product rounds run and get scored, and how to practise for them without collecting frameworks.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -138,8 +145,8 @@
     "product-sense",
     "success-metrics"
    ],
-   "words": 3826,
-   "bytes": 49159,
+   "words": 4159,
+   "bytes": 51373,
    "headings": [
     {
      "level": 2,
@@ -270,7 +277,7 @@
    "url": "/pm-prep/learn/a2-toolkit",
    "file": "pages/learn/a2-toolkit.html",
    "title": "The thinking and communication toolkit",
-   "description": "The twelve habits behind a strong product manager answer, from clarifying and structuring to handling pushback and the clock.",
+   "description": "Twelve habits that help with any product manager question, from asking the right things first to handling pushback and closing on time.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -329,8 +336,8 @@
     "mece",
     "structure"
    ],
-   "words": 3529,
-   "bytes": 37443,
+   "words": 3781,
+   "bytes": 38484,
    "headings": [
     {
      "level": 2,
@@ -497,7 +504,7 @@
    "url": "/pm-prep/learn/b1-product-sense",
    "file": "pages/learn/b1-product-sense.html",
    "title": "Product sense and app critique",
-   "description": "Answer \"which product do you love\" and \"critique this app\" with a point of view, one flaw and one change you can defend.",
+   "description": "Answer \"which product do you love\" and \"critique this app\" with a view of your own, one flaw and one change you can defend when they push.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -557,8 +564,8 @@
     "prompt",
     "upi"
    ],
-   "words": 3970,
-   "bytes": 38922,
+   "words": 4188,
+   "bytes": 40154,
    "headings": [
     {
      "level": 2,
@@ -677,7 +684,7 @@
    "url": "/pm-prep/learn/b2-product-design",
    "file": "pages/learn/b2-product-design.html",
    "title": "Designing a new product",
-   "description": "Take any \"Design X for Y\" prompt, pick one user with a reason, find their real problem, offer options that differ in kind, and close in 20 seconds, while bending the approach when the interviewer pulls you off it.",
+   "description": "Take any \"Design X for Y\" prompt, pick one user with a reason, find a real problem in their day, compare options that differ in kind, and close in 20 seconds, even when the interviewer pulls you off your plan.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -739,8 +746,8 @@
     "packaging",
     "prompt"
    ],
-   "words": 4268,
-   "bytes": 44301,
+   "words": 4573,
+   "bytes": 45405,
    "headings": [
     {
      "level": 2,
@@ -873,7 +880,7 @@
    "url": "/pm-prep/learn/b3-product-improvement",
    "file": "pages/learn/b3-product-improvement.html",
    "title": "Improving an existing product",
-   "description": "Take any \"improve X\" prompt, fix the goal first, find the biggest fixable leak in the journey, offer bets that differ in kind, and say what they break.",
+   "description": "Take any \"improve X\" prompt, settle the goal first, find where the product loses people, offer fixes that differ in kind, and say what each one could break.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -944,8 +951,8 @@
     "prompt",
     "retention"
    ],
-   "words": 3490,
-   "bytes": 36756,
+   "words": 3734,
+   "bytes": 38308,
    "headings": [
     {
      "level": 2,
@@ -1078,7 +1085,7 @@
    "url": "/pm-prep/learn/b4-prioritisation",
    "file": "pages/learn/b4-prioritisation.html",
    "title": "Prioritisation",
-   "description": "Fix the goal, score or sort with the data you have, say what you will cut, and re-plan when the interviewer changes a constraint.",
+   "description": "Set the goal first, score or sort with the data you have, say what you'd cut, and re-plan when the interviewer changes a constraint.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -1135,17 +1142,17 @@
     "b4-prioritisation~r6"
    ],
    "terms": [
-    "capacity",
     "framework",
     "ice",
     "moscow",
+    "opportunity-cost",
     "prompt",
     "rice",
     "trade-off",
     "upi"
    ],
-   "words": 4014,
-   "bytes": 40751,
+   "words": 4236,
+   "bytes": 42360,
    "headings": [
     {
      "level": 2,
@@ -1284,7 +1291,7 @@
    "url": "/pm-prep/learn/b5-execution-toolkit",
    "file": "pages/learn/b5-execution-toolkit.html",
    "title": "Execution toolkit",
-   "description": "Answer \"engineering says three months\" with options, write a one-page spec, use Agile words correctly and launch in stages with stop rules.",
+   "description": "Answer \"engineering says three months\" with options, write a one-page spec, use Agile words correctly, and launch in stages with numbers that make you stop.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -1351,8 +1358,8 @@
     "sprint",
     "story-points"
    ],
-   "words": 3926,
-   "bytes": 40544,
+   "words": 4135,
+   "bytes": 41402,
    "headings": [
     {
      "level": 2,
@@ -1492,7 +1499,7 @@
    "url": "/pm-prep/learn/b6-metrics",
    "file": "pages/learn/b6-metrics.html",
    "title": "Product metrics and success metrics",
-   "description": "Pick a north star, break it into a metric tree, add guardrails, read a funnel or retention curve, and defend the set when the interviewer pushes back.",
+   "description": "Pick a north star, break it into the numbers that drive it, add guardrails, read a funnel or retention curve, and defend your choices when the interviewer pushes back.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -1568,8 +1575,8 @@
     "stickiness",
     "upi"
    ],
-   "words": 3444,
-   "bytes": 36480,
+   "words": 3649,
+   "bytes": 37845,
    "headings": [
     {
      "level": 2,
@@ -1694,7 +1701,7 @@
    "url": "/pm-prep/learn/b7-experimentation",
    "file": "pages/learn/b7-experimentation.html",
    "title": "Experimentation and A/B testing",
-   "description": "Design an A/B test from hypothesis to rollout, judge a mixed result, and say when a test is the wrong tool.",
+   "description": "Design an A/B test from hypothesis to rollout, decide what to do with a mixed result, and say when you wouldn't run a test at all.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -1753,14 +1760,15 @@
     "hypothesis",
     "lift",
     "p-value",
+    "peeking",
     "power",
     "primary-metric",
     "sample-ratio-mismatch-srm",
     "statistical-significance",
     "trade-off"
    ],
-   "words": 3600,
-   "bytes": 36139,
+   "words": 3776,
+   "bytes": 36918,
    "headings": [
     {
      "level": 2,
@@ -1899,7 +1907,7 @@
    "url": "/pm-prep/learn/b8-rca",
    "file": "pages/learn/b8-rca.html",
    "title": "Root cause analysis",
-   "description": "Take \"metric X dropped by Y%\", check the number, find where the drop sits, test a few causes and finish with a fix and a metric to watch.",
+   "description": "Take \"metric X dropped by Y%\", check the number is real, find where the drop is, test a few causes, and finish with a fix and a metric to watch.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -1968,8 +1976,8 @@
     "subscription",
     "twyman-s-law"
    ],
-   "words": 4011,
-   "bytes": 42474,
+   "words": 4243,
+   "bytes": 43437,
    "headings": [
     {
      "level": 2,
@@ -2137,7 +2145,7 @@
    "url": "/pm-prep/learn/b9-strategy",
    "file": "pages/learn/b9-strategy.html",
    "title": "Product strategy questions",
-   "description": "Answer \"should we, how do we respond, what next\" with a few chosen lenses, a clear recommendation and the fact that would change your mind.",
+   "description": "Answer \"should we, how do we respond, what next\" by picking a few lenses, giving one clear recommendation and saying which fact would change your mind.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -2203,8 +2211,8 @@
     "switching-costs",
     "trade-off"
    ],
-   "words": 3332,
-   "bytes": 35723,
+   "words": 3556,
+   "bytes": 37263,
    "headings": [
     {
      "level": 2,
@@ -2330,7 +2338,7 @@
    "url": "/pm-prep/learn/b10-gtm",
    "file": "pages/learn/b10-gtm.html",
    "title": "Go-to-market and launch",
-   "description": "Answer \"how would you launch X\" with one first customer, a reason to switch, operations that can keep the promise, a staged rollout and a number that would make you stop.",
+   "description": "Answer \"how would you launch X\" by picking one first customer, a reason they'd switch, operations that can keep the promise, a staged rollout and a number that would make you stop.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -2396,8 +2404,8 @@
     "marketplace",
     "positioning"
    ],
-   "words": 3725,
-   "bytes": 35621,
+   "words": 3918,
+   "bytes": 36958,
    "headings": [
     {
      "level": 2,
@@ -2536,7 +2544,7 @@
    "url": "/pm-prep/learn/b11-pricing",
    "file": "pages/learn/b11-pricing.html",
    "title": "Pricing and monetisation",
-   "description": "Price a product or test a price change by fixing the goal, building a range from two or more anchors, checking break-even and naming the test that would settle it.",
+   "description": "Price a product or judge a price change by fixing the goal, building a range from two or more anchors, checking break-even and naming the test that would settle it.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -2601,8 +2609,8 @@
     "upi",
     "willingness-to-pay-wtp"
    ],
-   "words": 3676,
-   "bytes": 36014,
+   "words": 3882,
+   "bytes": 37348,
    "headings": [
     {
      "level": 2,
@@ -2734,7 +2742,7 @@
    "url": "/pm-prep/learn/b12-estimation",
    "file": "pages/learn/b12-estimation.html",
    "title": "Estimation and guesstimates",
-   "description": "Size almost anything aloud, with a tree the interviewer has approved, friendly Indian numbers, groups that behave differently and a sanity check at the end.",
+   "description": "Size almost anything aloud, with a tree the interviewer has agreed to, easy Indian numbers, groups that behave differently and a sanity check at the end.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -2792,8 +2800,8 @@
     "clarify",
     "structure"
    ],
-   "words": 3343,
-   "bytes": 33019,
+   "words": 3459,
+   "bytes": 33548,
    "headings": [
     {
      "level": 2,
@@ -2919,7 +2927,7 @@
    "url": "/pm-prep/learn/b13-tech",
    "file": "pages/learn/b13-tech.html",
    "title": "Technical fluency and system design for PMs",
-   "description": "Explain how a product works in plain words, sketch a system with its trade-offs and failures, and ask engineers questions that move the work forward.",
+   "description": "Explain how a product works in plain words, sketch a system with its trade-offs and failures, and ask engineers useful questions.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -2993,8 +3001,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 3642,
-   "bytes": 36581,
+   "words": 3871,
+   "bytes": 37547,
    "headings": [
     {
      "level": 2,
@@ -3119,7 +3127,7 @@
    "url": "/pm-prep/learn/b14-ai",
    "file": "pages/learn/b14-ai.html",
    "title": "AI product management",
-   "description": "Design or improve a product with AI by choosing the simplest technique that works, deciding how wrong it may be, measuring that, and making a wrong answer cheap.",
+   "description": "Design or improve a product with AI by choosing the simplest technique that works, deciding how often it may be wrong, measuring that, and making a wrong answer cheap.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -3189,8 +3197,8 @@
     "latency",
     "prompt"
    ],
-   "words": 3657,
-   "bytes": 38561,
+   "words": 3839,
+   "bytes": 39928,
    "headings": [
     {
      "level": 2,
@@ -3322,7 +3330,7 @@
    "url": "/pm-prep/learn/b15-behavioural",
    "file": "pages/learn/b15-behavioural.html",
    "title": "Behavioural and leadership rounds",
-   "description": "Build a bank of real stories, tell any of them in about three and a half minutes, and hold up under follow-up questions on failure, conflict and influence.",
+   "description": "Build a bank of real stories, tell any of them in about three and a half minutes, and hold up when the interviewer asks more about a failure, a conflict or how you won people over.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -3388,8 +3396,8 @@
     "star",
     "structure"
    ],
-   "words": 3812,
-   "bytes": 43064,
+   "words": 4047,
+   "bytes": 44573,
    "headings": [
     {
      "level": 2,
@@ -3536,7 +3544,7 @@
    "url": "/pm-prep/learn/t1-lab-integrations",
    "file": "pages/learn/t1-lab-integrations.html",
    "title": "Tech lab 1: APIs, webhooks and integration platforms",
-   "description": "Explain how two systems talk reliably, design a platform that takes a new partner live in days, and defend an uptime claim without bluffing.",
+   "description": "How two systems talk to each other, what to do when a call fails halfway, how to take a new partner live in days, and how to answer an uptime question without bluffing.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -3604,8 +3612,8 @@
     "sdk",
     "upi"
    ],
-   "words": 3706,
-   "bytes": 33157,
+   "words": 3985,
+   "bytes": 34375,
    "headings": [
     {
      "level": 2,
@@ -3751,7 +3759,7 @@
    "url": "/pm-prep/learn/t2-lab-llm-rag",
    "file": "pages/learn/t2-lab-llm-rag.html",
    "title": "Tech lab 2: LLMs, tokens, embeddings and RAG",
-   "description": "Design a feature that reads documents and answers questions, say what the model does and what code does, and quote cost and accuracy without bluffing.",
+   "description": "How to design a feature that reads documents and answers questions, which parts the model should do and which parts code should do, and how to talk about cost and accuracy without bluffing.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -3820,8 +3828,8 @@
     "recall",
     "temperature"
    ],
-   "words": 3721,
-   "bytes": 34371,
+   "words": 3977,
+   "bytes": 35377,
    "headings": [
     {
      "level": 2,
@@ -3967,7 +3975,7 @@
    "url": "/pm-prep/learn/t3-lab-evals",
    "file": "pages/learn/t3-lab-evals.html",
    "title": "Tech lab 3: AI evals",
-   "description": "Say how you would know an AI feature is good enough to ship, design its test set, graders and launch bar, and size the sample honestly.",
+   "description": "How to answer \"how do you know this AI feature is good enough to ship?\", with a test set, a way to grade it, a launch bar and a sample size you can defend.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -4029,8 +4037,8 @@
     "model",
     "precision"
    ],
-   "words": 3304,
-   "bytes": 30920,
+   "words": 3561,
+   "bytes": 32064,
    "headings": [
     {
      "level": 2,
@@ -4170,7 +4178,7 @@
    "url": "/pm-prep/learn/t4-lab-agents",
    "file": "pages/learn/t4-lab-agents.html",
    "title": "Tech lab 4: Agents, tool use and MCP",
-   "description": "Say when a feature should be an agent and when fixed steps are better, then set its tools, permissions, caps and logs, and estimate how often it gets the whole task right.",
+   "description": "When a feature should be an AI agent and when fixed steps are better, what to let it do alone, how to stop it, and how to estimate how often it gets the whole task right.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -4232,8 +4240,8 @@
     "model",
     "prompt"
    ],
-   "words": 3232,
-   "bytes": 29880,
+   "words": 3468,
+   "bytes": 30786,
    "headings": [
     {
      "level": 2,
@@ -4373,7 +4381,7 @@
    "url": "/pm-prep/learn/t5-lab-models",
    "file": "pages/learn/t5-lab-models.html",
    "title": "Tech lab 5: Building and adapting models",
-   "description": "Choose between prompting, retrieval, fine-tuning, a small model and buying one, and defend the choice with data, cost per task and a cut-off.",
+   "description": "How to choose between prompting, retrieval, fine-tuning, a small model and buying one, and how to back the choice with data, cost per task and a cut-off.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -4441,8 +4449,8 @@
     "prompt",
     "recall"
    ],
-   "words": 3135,
-   "bytes": 28482,
+   "words": 3349,
+   "bytes": 29348,
    "headings": [
     {
      "level": 2,
@@ -4575,7 +4583,7 @@
    "url": "/pm-prep/learn/r7-interview-answer-structures",
    "file": "pages/learn/r7-interview-answer-structures.html",
    "title": "Interview answer structures",
-   "description": "One shelf of twenty-three cards that turns frameworks into spoken answers, with the structure, time boxes, scoring and common mistakes for each interview and case-competition round.",
+   "description": "Twenty-three cards for turning a framework into an answer you can say out loud. Each covers one kind of question or round, with a structure, rough timings, what gets scored and the usual mistakes.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -4642,7 +4650,6 @@
     "mece",
     "moscow",
     "platform",
-    "precision",
     "product-sense",
     "prompt",
     "raci",
@@ -4659,11 +4666,10 @@
     "structure",
     "think-aloud",
     "upi",
-    "waypointing",
-    "wireframe"
+    "waypointing"
    ],
-   "words": 14099,
-   "bytes": 171887,
+   "words": 14553,
+   "bytes": 173541,
    "headings": [
     {
      "level": 2,
@@ -4854,7 +4860,7 @@
    "url": "/pm-prep/learn/t6-lab-data-ml",
    "file": "pages/learn/t6-lab-data-ml.html",
    "title": "Tech lab 6: Data, recommenders, fraud, queues and privacy",
-   "description": "Answer a fraud, recommender or capacity question the way a PM does, by finding where the truth comes from, setting the cut-off from what each mistake costs, sizing the people the system needs, and keeping personal data inside what users agreed to.",
+   "description": "How to answer a fraud, recommender or capacity question as a PM. Find out where the truth comes from, set the cut-off from what each mistake costs, work out how many people the system needs, and use only the data users agreed to.",
    "section": "learn",
    "page_type": "learn",
    "parent": "learn",
@@ -4919,14 +4925,13 @@
     "clarify",
     "d2c",
     "friction",
-    "hypothesis",
     "launch",
     "model",
     "precision",
     "recall"
    ],
-   "words": 3694,
-   "bytes": 27872,
+   "words": 3930,
+   "bytes": 28793,
    "headings": [
     {
      "level": 2,
@@ -5011,7 +5016,7 @@
    "url": "/pm-prep/look-up/r0-question-map",
    "file": "pages/look-up/r0-question-map.html",
    "title": "Question map and practice index",
-   "description": "Which framework card, answer structure and module to reach for per question type, an index of every card on the shelf, the weekly rhythm, and where each casebook keeps its practice cases, by page.",
+   "description": "Find your question type, the cards and answer structure that go with it, and practice cases to try it on. It also lists every card in the guide, and the page where each casebook keeps its cases.",
    "section": "look-up",
    "page_type": "reference",
    "parent": "look-up",
@@ -5049,8 +5054,8 @@
     "rca",
     "structure"
    ],
-   "words": 2038,
-   "bytes": 61271,
+   "words": 2111,
+   "bytes": 61552,
    "headings": [
     {
      "level": 2,
@@ -5197,8 +5202,8 @@
     "wireframe",
     "working-backwards"
    ],
-   "words": 23857,
-   "bytes": 292695,
+   "words": 23914,
+   "bytes": 293431,
    "headings": [
     {
      "level": 2,
@@ -5627,8 +5632,8 @@
     "waterfall",
     "weighted-scoring"
    ],
-   "words": 26974,
-   "bytes": 335229,
+   "words": 27002,
+   "bytes": 335778,
    "headings": [
     {
      "level": 2,
@@ -6080,8 +6085,8 @@
     "upi",
     "viral-coefficient"
    ],
-   "words": 44470,
-   "bytes": 552565,
+   "words": 44404,
+   "bytes": 552438,
    "headings": [
     {
      "level": 2,
@@ -6755,8 +6760,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 33483,
-   "bytes": 416894,
+   "words": 33532,
+   "bytes": 417742,
    "headings": [
     {
      "level": 2,
@@ -7134,8 +7139,8 @@
     "r5-glossary~r10"
    ],
    "terms": [],
-   "words": 24218,
-   "bytes": 336664,
+   "words": 24221,
+   "bytes": 336684,
    "headings": [
     {
      "level": 2,
@@ -7306,8 +7311,8 @@
     "upi",
     "websockets"
    ],
-   "words": 13465,
-   "bytes": 149629,
+   "words": 13471,
+   "bytes": 149710,
    "headings": [
     {
      "level": 2,
@@ -7512,8 +7517,8 @@
     "prompt",
     "stakeholder"
    ],
-   "words": 1795,
-   "bytes": 13502,
+   "words": 1792,
+   "bytes": 13519,
    "headings": [
     {
      "level": 2,
@@ -7606,8 +7611,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 465,
-   "bytes": 3856,
+   "words": 516,
+   "bytes": 4115,
    "headings": [
     {
      "level": 2,
@@ -7672,8 +7677,8 @@
    "terms": [
     "recall"
    ],
-   "words": 453,
-   "bytes": 3873,
+   "words": 480,
+   "bytes": 3996,
    "headings": [
     {
      "level": 2,
@@ -7707,7 +7712,7 @@
    "url": "/pm-prep/industries/i00-playbook-system",
    "file": "pages/industries/i00-playbook-system.html",
    "title": "How to use an industry brief",
-   "description": "Pick which industry page to read, read a company card, and prepare one industry in two hours, a day or a week.",
+   "description": "Which industry brief to read first, how to read a company card, and how to prepare an industry in two hours, a day or a week.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -7736,8 +7741,8 @@
     "structure",
     "upi"
    ],
-   "words": 890,
-   "bytes": 7285,
+   "words": 970,
+   "bytes": 7624,
    "headings": [
     {
      "level": 2,
@@ -7806,7 +7811,7 @@
    "url": "/pm-prep/industries/i01-payments-upi",
    "file": "pages/industries/i01-payments-upi.html",
    "title": "Payments and UPI",
-   "description": "How India's payment network, apps and gateways make money, what the UPI merchant fee and the 30 percent cap do to the fight, who the players are, and the questions you will get.",
+   "description": "How India's payment network, apps and gateways make money, why the UPI merchant fee and the 30 percent cap matter, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -7848,8 +7853,8 @@
     "npci",
     "upi"
    ],
-   "words": 2133,
-   "bytes": 28075,
+   "words": 2220,
+   "bytes": 28350,
    "headings": [
     {
      "level": 2,
@@ -7911,7 +7916,7 @@
    "url": "/pm-prep/industries/i02-mobility",
    "file": "pages/industries/i02-mobility.html",
    "title": "Mobility and ride-hailing",
-   "description": "Why wait time and driver supply decide ride-hailing, how Uber, Ola, Rapido, Namma Yatri and Waymo compete, and the questions you will get.",
+   "description": "Why wait time and driver supply decide ride-hailing, how Uber, Ola, Rapido, Namma Yatri and Waymo compete, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -7945,8 +7950,8 @@
     "subscription",
     "upi"
    ],
-   "words": 1805,
-   "bytes": 26155,
+   "words": 1905,
+   "bytes": 26491,
    "headings": [
     {
      "level": 2,
@@ -8008,7 +8013,7 @@
    "url": "/pm-prep/industries/i03-ecommerce-marketplaces",
    "file": "pages/industries/i03-ecommerce-marketplaces.html",
    "title": "E-commerce and marketplaces",
-   "description": "How online marketplaces make money, why returns and cash on delivery decide the unit economics, who the players are, and the questions you will get.",
+   "description": "How online marketplaces make money, why returns and cash on delivery decide the unit economics, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8039,8 +8044,8 @@
     "model",
     "upi"
    ],
-   "words": 1911,
-   "bytes": 25753,
+   "words": 2020,
+   "bytes": 26185,
    "headings": [
     {
      "level": 2,
@@ -8102,7 +8107,7 @@
    "url": "/pm-prep/industries/i04-quick-commerce-grocery",
    "file": "pages/industries/i04-quick-commerce-grocery.html",
    "title": "Quick commerce and grocery",
-   "description": "How 10-minute delivery makes money, why orders per store decide it, who the players are, and the questions you will get.",
+   "description": "How 10-minute delivery makes money, why orders per store decide it, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8135,8 +8140,8 @@
     "platform",
     "upi"
    ],
-   "words": 1694,
-   "bytes": 22573,
+   "words": 1804,
+   "bytes": 23004,
    "headings": [
     {
      "level": 2,
@@ -8198,7 +8203,7 @@
    "url": "/pm-prep/industries/i05-food-delivery-restaurants",
    "file": "pages/industries/i05-food-delivery-restaurants.html",
    "title": "Food delivery and restaurants",
-   "description": "How food delivery makes money from commission, fees and ads, what restaurants and riders are pushing back on, who the players are, and the questions you will get.",
+   "description": "How food delivery makes money from commission, fees and ads, what restaurants and riders are pushing back on, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8231,8 +8236,8 @@
     "ondc",
     "platform"
    ],
-   "words": 1632,
-   "bytes": 21961,
+   "words": 1726,
+   "bytes": 22330,
    "headings": [
     {
      "level": 2,
@@ -8294,7 +8299,7 @@
    "url": "/pm-prep/industries/i06-fashion-beauty-d2c",
    "file": "pages/industries/i06-fashion-beauty-d2c.html",
    "title": "Fashion, beauty and D2C",
-   "description": "How fashion, beauty, eyewear and consumer brands make money, why returns decide it, who the players are, and the questions you will get.",
+   "description": "How fashion, beauty, eyewear and consumer brands make money, why returns decide it, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8328,8 +8333,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 1834,
-   "bytes": 26996,
+   "words": 1938,
+   "bytes": 27346,
    "headings": [
     {
      "level": 2,
@@ -8391,7 +8396,7 @@
    "url": "/pm-prep/industries/i07-google-ecosystem",
    "file": "pages/industries/i07-google-ecosystem.html",
    "title": "Google ecosystem",
-   "description": "How Google's products fit together, where the money comes from, what AI answers put at risk, and the questions you will get.",
+   "description": "How Google's products fit together, where the money comes from, what AI answers put at risk, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8421,8 +8426,8 @@
     "model",
     "upi"
    ],
-   "words": 1556,
-   "bytes": 23866,
+   "words": 1679,
+   "bytes": 24403,
    "headings": [
     {
      "level": 2,
@@ -8484,7 +8489,7 @@
    "url": "/pm-prep/industries/i08-social-messaging-creator",
    "file": "pages/industries/i08-social-messaging-creator.html",
    "title": "Social, messaging and creator platforms",
-   "description": "How social, messaging and creator platforms make money, why price per ad and revenue per user matter, what rules now bind them, and the questions you will get.",
+   "description": "How social, messaging and creator platforms make money, why price per ad and revenue per user matter, what rules now bind them, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8515,8 +8520,8 @@
     "retention",
     "success-metrics"
    ],
-   "words": 1455,
-   "bytes": 23040,
+   "words": 1568,
+   "bytes": 23501,
    "headings": [
     {
      "level": 2,
@@ -8578,7 +8583,7 @@
    "url": "/pm-prep/industries/i09-streaming-music-entertainment",
    "file": "pages/industries/i09-streaming-music-entertainment.html",
    "title": "Streaming, music and entertainment",
-   "description": "How streaming, music and ticketing earn from subscriptions, ads and seats, why content cost and churn decide the money, who the players are, and the questions you will get.",
+   "description": "How streaming, music and ticketing earn from subscriptions, ads and seats, why content cost and churn decide the money, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8609,8 +8614,8 @@
     "platform",
     "upi"
    ],
-   "words": 1792,
-   "bytes": 25724,
+   "words": 1855,
+   "bytes": 25972,
    "headings": [
     {
      "level": 2,
@@ -8672,7 +8677,7 @@
    "url": "/pm-prep/industries/i10-consumer-ai",
    "file": "pages/industries/i10-consumer-ai.html",
    "title": "Consumer AI",
-   "description": "How chatbots earn from subscriptions, ads and bundles, why compute decides the margin, who the players are, and the questions you will get.",
+   "description": "How chatbots earn from subscriptions, ads and bundles, why compute decides the margin, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8704,8 +8709,8 @@
     "model",
     "upi"
    ],
-   "words": 1864,
-   "bytes": 27410,
+   "words": 1988,
+   "bytes": 27827,
    "headings": [
     {
      "level": 2,
@@ -8767,7 +8772,7 @@
    "url": "/pm-prep/industries/i11-b2b-saas-collaboration-crm",
    "file": "pages/industries/i11-b2b-saas-collaboration-crm.html",
    "title": "B2B SaaS: collaboration, CRM and productivity",
-   "description": "How workplace software earns from seats, usage and outcomes, why AI agents threaten the seat, who the players are, and the questions you will get.",
+   "description": "How workplace software earns from seats, usage and outcomes, why AI agents threaten the seat, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8797,8 +8802,8 @@
     "model",
     "saas"
    ],
-   "words": 2081,
-   "bytes": 28713,
+   "words": 2149,
+   "bytes": 28557,
    "headings": [
     {
      "level": 2,
@@ -8860,7 +8865,7 @@
    "url": "/pm-prep/industries/i12-dev-tools-cloud-security",
    "file": "pages/industries/i12-dev-tools-cloud-security.html",
    "title": "Dev tools, cloud and security",
-   "description": "How cloud, developer tools and security make money, why AI is moving prices from seats to usage, who the players are, and the questions you will get.",
+   "description": "How cloud, developer tools and security make money, why AI is moving prices from seats to usage, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8893,8 +8898,8 @@
     "model",
     "observability"
    ],
-   "words": 2055,
-   "bytes": 30245,
+   "words": 2150,
+   "bytes": 30577,
    "headings": [
     {
      "level": 2,
@@ -8956,7 +8961,7 @@
    "url": "/pm-prep/industries/i13-data-analytics-enterprise-ai",
    "file": "pages/industries/i13-data-analytics-enterprise-ai.html",
    "title": "Data, analytics and enterprise AI",
-   "description": "How data and AI companies charge by usage, why trust in answers and bill shock decide deals, who the players are, and the questions you will get.",
+   "description": "How data and AI companies charge by usage, why trust in answers and bill shock decide deals, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -8988,8 +8993,8 @@
     "platform",
     "power"
    ],
-   "words": 2062,
-   "bytes": 26959,
+   "words": 2155,
+   "bytes": 27319,
    "headings": [
     {
      "level": 2,
@@ -9051,7 +9056,7 @@
    "url": "/pm-prep/industries/i14-hr-tech-vertical-saas",
    "file": "pages/industries/i14-hr-tech-vertical-saas.html",
    "title": "HR tech and vertical SaaS",
-   "description": "How HR and industry software earns from the record and the money flowing through it, who the players are, what PMs worry about, and the questions you will get.",
+   "description": "How HR and industry software earns from the record and the money flowing through it, who the players are, what PMs worry about, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9082,8 +9087,8 @@
     "saas",
     "upi"
    ],
-   "words": 1985,
-   "bytes": 26175,
+   "words": 2080,
+   "bytes": 26485,
    "headings": [
     {
      "level": 2,
@@ -9145,7 +9150,7 @@
    "url": "/pm-prep/industries/i15-adtech-martech",
    "file": "pages/industries/i15-adtech-martech.html",
    "title": "Ad tech and martech",
-   "description": "How ads and customer messaging make money, who keeps it, what advertiser trust and consent rules change, and the questions you will get.",
+   "description": "How ads and customer messaging make money, who keeps it, why advertiser trust and consent rules matter, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9171,14 +9176,13 @@
    "cards": [],
    "terms": [
     "conversion-rate",
-    "guardrails",
     "model",
     "platform",
     "retail-media",
     "retention"
    ],
-   "words": 1919,
-   "bytes": 29544,
+   "words": 2081,
+   "bytes": 30071,
    "headings": [
     {
      "level": 2,
@@ -9240,7 +9244,7 @@
    "url": "/pm-prep/industries/i16-gaming",
    "file": "pages/industries/i16-gaming.html",
    "title": "Gaming",
-   "description": "How games make money, what India's real-money ban and store fees changed, who the players are, and the questions you will get.",
+   "description": "How games make money, what India's real-money ban and lower store fees changed, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9266,12 +9270,11 @@
    "cards": [],
    "terms": [
     "epic",
-    "guardrails",
     "model",
     "upi"
    ],
-   "words": 1932,
-   "bytes": 27085,
+   "words": 2054,
+   "bytes": 27455,
    "headings": [
     {
      "level": 2,
@@ -9333,7 +9336,7 @@
    "url": "/pm-prep/industries/i17-banking-lending-cards",
    "file": "pages/industries/i17-banking-lending-cards.html",
    "title": "Banking, lending and cards",
-   "description": "How banks, card issuers and lenders make money, why credit cost and rules decide it, who the players are, and the questions you will get.",
+   "description": "How banks, card issuers and lenders make money, why bad loans and rules matter so much, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9360,14 +9363,13 @@
    "terms": [
     "bnpl",
     "emi",
-    "guardrails",
     "kyc",
     "model",
     "nbfc",
     "upi"
    ],
-   "words": 1973,
-   "bytes": 28369,
+   "words": 2085,
+   "bytes": 28667,
    "headings": [
     {
      "level": 2,
@@ -9429,7 +9431,7 @@
    "url": "/pm-prep/industries/i18-wealth-insurance-crypto",
    "file": "pages/industries/i18-wealth-insurance-crypto.html",
    "title": "Wealth, insurance and crypto",
-   "description": "How brokers, insurers and crypto exchanges make money, why one rule change can move all of it, who the players are, and the questions you will get.",
+   "description": "How brokers, insurers and crypto exchanges make money, why one rule change can move all of it, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9455,14 +9457,13 @@
    "cards": [],
    "terms": [
     "emi",
-    "guardrails",
     "irdai",
     "model",
     "underwriting",
     "upi"
    ],
-   "words": 2086,
-   "bytes": 28613,
+   "words": 2194,
+   "bytes": 28871,
    "headings": [
     {
      "level": 2,
@@ -9524,7 +9525,7 @@
    "url": "/pm-prep/industries/i19-healthcare-pharma",
    "file": "pages/industries/i19-healthcare-pharma.html",
    "title": "Healthcare and pharma",
-   "description": "How health care money moves in India, why prescriptions and repeat orders decide pharmacy apps, who the players are, and the questions you will get.",
+   "description": "How health care money moves in India, why prescriptions and repeat orders matter so much to pharmacy apps, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9551,12 +9552,11 @@
    "terms": [
     "delivery",
     "ebitda",
-    "guardrails",
     "guesstimate",
     "model"
    ],
-   "words": 1790,
-   "bytes": 28402,
+   "words": 1899,
+   "bytes": 28765,
    "headings": [
     {
      "level": 2,
@@ -9618,7 +9618,7 @@
    "url": "/pm-prep/industries/i20-travel-hospitality",
    "file": "pages/industries/i20-travel-hospitality.html",
    "title": "Travel and hospitality",
-   "description": "How travel apps, airlines, IRCTC and hotels make money, why air is thin and hotels pay, who the players are, and the questions you will get.",
+   "description": "How travel apps, airlines, IRCTC and hotels make money, why flights earn little and hotels earn more, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9643,13 +9643,12 @@
    "in_paths": [],
    "cards": [],
    "terms": [
-    "guardrails",
     "marketplace",
     "model",
     "upi"
    ],
-   "words": 2059,
-   "bytes": 30433,
+   "words": 2177,
+   "bytes": 30559,
    "headings": [
     {
      "level": 2,
@@ -9711,7 +9710,7 @@
    "url": "/pm-prep/industries/i21-devices-hardware-wearables",
    "file": "pages/industries/i21-devices-hardware-wearables.html",
    "title": "Devices, hardware and wearables",
-   "description": "How phones, watches, rings and smart speakers make money, why memory chip costs reset 2026, who the players are, and the questions you will get.",
+   "description": "How phones, watches, rings and smart speakers make money, why memory chip costs changed 2026, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9737,12 +9736,11 @@
    "cards": [],
    "terms": [
     "emi",
-    "guardrails",
     "model",
     "shortlist"
    ],
-   "words": 1957,
-   "bytes": 28343,
+   "words": 2040,
+   "bytes": 28499,
    "headings": [
     {
      "level": 2,
@@ -9804,7 +9802,7 @@
    "url": "/pm-prep/industries/i22-auto-ev-energy",
    "file": "pages/industries/i22-auto-ev-energy.html",
    "title": "Auto, EV and energy",
-   "description": "How cars, scooters, used cars and charging make money in India, who the players are, and the questions you will get.",
+   "description": "How cars, scooters, used cars and charging make money in India, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9830,15 +9828,14 @@
    "cards": [],
    "terms": [
     "ebitda",
-    "guardrails",
     "lift",
     "model",
     "nbfc",
     "power",
     "subsidy"
    ],
-   "words": 1863,
-   "bytes": 26516,
+   "words": 1998,
+   "bytes": 26915,
    "headings": [
     {
      "level": 2,
@@ -9900,7 +9897,7 @@
    "url": "/pm-prep/industries/i23-retail-fmcg-supply-chain",
    "file": "pages/industries/i23-retail-fmcg-supply-chain.html",
    "title": "Retail, FMCG and supply chain",
-   "description": "How goods move from factory to shelf to door, where the margin sits, why stock and failed deliveries decide profit, and the questions you will get.",
+   "description": "How goods move from factory to shelf to door, who earns the margin, why stock and failed deliveries decide profit, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -9925,15 +9922,13 @@
    "in_paths": [],
    "cards": [],
    "terms": [
-    "channel",
     "ebitda",
-    "guardrails",
     "marketplace",
     "model",
     "upi"
    ],
-   "words": 2023,
-   "bytes": 28613,
+   "words": 2102,
+   "bytes": 28643,
    "headings": [
     {
      "level": 2,
@@ -9995,7 +9990,7 @@
    "url": "/pm-prep/industries/i24-telecom-super-apps",
    "file": "pages/industries/i24-telecom-super-apps.html",
    "title": "Telecom and super apps",
-   "description": "How telecom and super apps make money, why revenue per user and churn decide it, who the players are, and the questions you will get.",
+   "description": "How telecom and super apps make money, why revenue per user and churn matter most, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -10024,7 +10019,6 @@
     "arpu",
     "churn",
     "ebitda",
-    "guardrails",
     "kyc",
     "launch",
     "model",
@@ -10032,8 +10026,8 @@
     "super-app",
     "upi"
    ],
-   "words": 2032,
-   "bytes": 29482,
+   "words": 2102,
+   "bytes": 29593,
    "headings": [
     {
      "level": 2,
@@ -10095,7 +10089,7 @@
    "url": "/pm-prep/industries/i25-jobs-realestate-home-services",
    "file": "pages/industries/i25-jobs-realestate-home-services.html",
    "title": "Jobs, real estate and home services",
-   "description": "How job boards, property portals and home-services apps make money, who the players are, and the questions you will get.",
+   "description": "How job boards, property portals and home-services apps make money, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -10121,13 +10115,12 @@
    "cards": [],
    "terms": [
     "ebitda",
-    "guardrails",
     "model",
     "property",
     "rca"
    ],
-   "words": 2015,
-   "bytes": 26598,
+   "words": 2092,
+   "bytes": 26754,
    "headings": [
     {
      "level": 2,
@@ -10189,7 +10182,7 @@
    "url": "/pm-prep/industries/i26-edtech",
    "file": "pages/industries/i26-edtech.html",
    "title": "Edtech",
-   "description": "How edtech gets paid, why trust, refunds and exam dates decide it, who the players are after the 2026 mergers, and the questions you will get.",
+   "description": "How edtech gets paid, why trust, refunds and exam dates matter so much, who the players are after the 2026 mergers, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -10218,13 +10211,12 @@
     "ebitda",
     "emi",
     "freemium",
-    "guardrails",
     "model",
     "saas",
     "upi"
    ],
-   "words": 1959,
-   "bytes": 29133,
+   "words": 2072,
+   "bytes": 29445,
    "headings": [
     {
      "level": 2,
@@ -10286,7 +10278,7 @@
    "url": "/pm-prep/industries/i27-public-digital-infrastructure-agritech",
    "file": "pages/industries/i27-public-digital-infrastructure-agritech.html",
    "title": "Public digital infrastructure and agritech",
-   "description": "How India's public digital rails and farm platforms make money, why signing up is not the same as use, who the players are, and the questions you will get.",
+   "description": "How India's public digital rails and farm platforms make money, why sign-ups don't always turn into use, who the players are, and the questions you're likely to get.",
    "section": "industries",
    "page_type": "industry-brief",
    "parent": "industries",
@@ -10315,7 +10307,6 @@
     "api",
     "capacity",
     "dpdp-act",
-    "guardrails",
     "kyc",
     "launch",
     "marketplace",
@@ -10325,8 +10316,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 2016,
-   "bytes": 30660,
+   "words": 2109,
+   "bytes": 30903,
    "headings": [
     {
      "level": 2,
@@ -10438,8 +10429,8 @@
     "upi",
     "value-based-pricing"
    ],
-   "words": 9359,
-   "bytes": 129099,
+   "words": 9234,
+   "bytes": 128299,
    "headings": [
     {
      "level": 2,
@@ -10643,8 +10634,8 @@
     "upi",
     "valuation"
    ],
-   "words": 8748,
-   "bytes": 105931,
+   "words": 8660,
+   "bytes": 105372,
    "headings": [
     {
      "level": 2,
@@ -10818,8 +10809,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 4080,
-   "bytes": 36335,
+   "words": 4071,
+   "bytes": 36215,
    "headings": [
     {
      "level": 2,
@@ -10918,8 +10909,8 @@
     "ondc",
     "upi"
    ],
-   "words": 1526,
-   "bytes": 18657,
+   "words": 1523,
+   "bytes": 18569,
    "headings": [
     {
      "level": 2,
@@ -10989,8 +10980,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 6176,
-   "bytes": 72424,
+   "words": 6103,
+   "bytes": 71951,
    "headings": [
     {
      "level": 2,
@@ -11187,8 +11178,8 @@
     "subscription",
     "valuation"
    ],
-   "words": 3898,
-   "bytes": 46502,
+   "words": 3895,
+   "bytes": 46404,
    "headings": [
     {
      "level": 2,
@@ -11318,8 +11309,8 @@
     "triangulate",
     "upi"
    ],
-   "words": 3260,
-   "bytes": 29524,
+   "words": 3254,
+   "bytes": 29418,
    "headings": [
     {
      "level": 2,
@@ -11408,8 +11399,8 @@
    "terms": [
     "referral"
    ],
-   "words": 350,
-   "bytes": 5892,
+   "words": 342,
+   "bytes": 5788,
    "headings": [
     {
      "level": 2,
@@ -11483,8 +11474,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 8456,
-   "bytes": 115573,
+   "words": 8412,
+   "bytes": 115271,
    "headings": [
     {
      "level": 2,
@@ -11699,11 +11690,10 @@
     "model",
     "persona",
     "subscription",
-    "trade-off",
-    "upi"
+    "trade-off"
    ],
-   "words": 5377,
-   "bytes": 67227,
+   "words": 5347,
+   "bytes": 66931,
    "headings": [
     {
      "level": 2,
@@ -11827,8 +11817,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 3704,
-   "bytes": 34892,
+   "words": 3679,
+   "bytes": 34696,
    "headings": [
     {
      "level": 2,
@@ -11914,8 +11904,8 @@
    "terms": [
     "marketplace"
    ],
-   "words": 502,
-   "bytes": 7134,
+   "words": 494,
+   "bytes": 7026,
    "headings": [
     {
      "level": 2,
@@ -11976,8 +11966,8 @@
     "platform",
     "upi"
    ],
-   "words": 9106,
-   "bytes": 114004,
+   "words": 8925,
+   "bytes": 112971,
    "headings": [
     {
      "level": 2,
@@ -12194,8 +12184,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 3696,
-   "bytes": 50873,
+   "words": 3650,
+   "bytes": 50548,
    "headings": [
     {
      "level": 2,
@@ -12317,8 +12307,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 3714,
-   "bytes": 40945,
+   "words": 3687,
+   "bytes": 40723,
    "headings": [
     {
      "level": 2,
@@ -12409,8 +12399,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 332,
-   "bytes": 4537,
+   "words": 324,
+   "bytes": 4433,
    "headings": [
     {
      "level": 2,
@@ -12477,8 +12467,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 7906,
-   "bytes": 115696,
+   "words": 7804,
+   "bytes": 115029,
    "headings": [
     {
      "level": 2,
@@ -12615,7 +12605,7 @@
     "5-competition-law-parity-exclusivity-and-fees",
     "6-dark-patterns-and-fee-transparency",
     "7-the-10-minute-promise",
-    "8-still-pending-or-unconfirmed",
+    "8-still-pending",
     "cloud-kitchen-multi-brand-rebel-foods",
     "delivery-aggregator-zomato-and-swiggy",
     "demand-and-supply-dynamics-unit-economics",
@@ -12695,8 +12685,8 @@
     "take-rate",
     "trade-off"
    ],
-   "words": 3050,
-   "bytes": 48865,
+   "words": 3029,
+   "bytes": 48674,
    "headings": [
     {
      "level": 2,
@@ -12828,8 +12818,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 7158,
-   "bytes": 83600,
+   "words": 7113,
+   "bytes": 83281,
    "headings": [
     {
      "level": 2,
@@ -12920,8 +12910,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 256,
-   "bytes": 4310,
+   "words": 248,
+   "bytes": 4206,
    "headings": [
     {
      "level": 2,
@@ -12990,8 +12980,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 10390,
-   "bytes": 142517,
+   "words": 10164,
+   "bytes": 141160,
    "headings": [
     {
      "level": 2,
@@ -13124,7 +13114,7 @@
     "1-gst-slabs-on-apparel-footwear-beauty-and-eyewear-22-september-2025",
     "10-influencer-and-claims-disclosure-asci",
     "11-data-protection-dpdp-rules-2025",
-    "12-still-pending-or-unconfirmed",
+    "12-still-pending",
     "2-bis-quality-control-orders-for-footwear-and-other-goods",
     "3-cosmetics-law-drugs-and-cosmetics-act-cosmetics-rules-2020",
     "4-legal-metrology-country-of-origin-online-in-force-1-july-2026",
@@ -13216,8 +13206,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 6351,
-   "bytes": 80322,
+   "words": 6300,
+   "bytes": 79958,
    "headings": [
     {
      "level": 2,
@@ -13346,8 +13336,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 6664,
-   "bytes": 82106,
+   "words": 6632,
+   "bytes": 81846,
    "headings": [
     {
      "level": 2,
@@ -13440,8 +13430,8 @@
    "terms": [
     "d2c"
    ],
-   "words": 472,
-   "bytes": 6169,
+   "words": 464,
+   "bytes": 6065,
    "headings": [
     {
      "level": 2,
@@ -13510,8 +13500,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 12608,
-   "bytes": 177418,
+   "words": 12484,
+   "bytes": 176590,
    "headings": [
     {
      "level": 2,
@@ -13652,7 +13642,7 @@
     "11-children-and-teens-age-estimation-family-link-australia",
     "12-news-publishers-and-ai-overviews",
     "13-privacy-settlements",
-    "14-still-pending-or-unconfirmed",
+    "14-still-pending",
     "2-us-ad-tech-case-judge-brinkema",
     "3-epic-v-google-and-play-changes-in-the-us",
     "4-eu-dma-fine-and-ad-tech-decision",
@@ -13742,8 +13732,8 @@
     "sandbox",
     "upi"
    ],
-   "words": 8811,
-   "bytes": 124365,
+   "words": 8753,
+   "bytes": 123957,
    "headings": [
     {
      "level": 2,
@@ -13910,8 +13900,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 8833,
-   "bytes": 105960,
+   "words": 8785,
+   "bytes": 105620,
    "headings": [
     {
      "level": 2,
@@ -14006,8 +13996,8 @@
     "d2c",
     "model"
    ],
-   "words": 557,
-   "bytes": 6665,
+   "words": 546,
+   "bytes": 6535,
    "headings": [
     {
      "level": 2,
@@ -14078,8 +14068,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 14656,
-   "bytes": 194565,
+   "words": 14459,
+   "bytes": 193391,
    "headings": [
     {
      "level": 2,
@@ -14328,8 +14318,8 @@
     "upi",
     "valuation"
    ],
-   "words": 7921,
-   "bytes": 99153,
+   "words": 7886,
+   "bytes": 98839,
    "headings": [
     {
      "level": 2,
@@ -14481,8 +14471,8 @@
     "success-metrics",
     "upi"
    ],
-   "words": 7963,
-   "bytes": 97350,
+   "words": 7916,
+   "bytes": 96958,
    "headings": [
     {
      "level": 2,
@@ -14574,8 +14564,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 713,
-   "bytes": 8063,
+   "words": 692,
+   "bytes": 7878,
    "headings": [
     {
      "level": 2,
@@ -14644,8 +14634,8 @@
     "subscription",
     "upi"
    ],
-   "words": 18854,
-   "bytes": 235338,
+   "words": 18671,
+   "bytes": 234267,
    "headings": [
     {
      "level": 2,
@@ -14789,7 +14779,7 @@
     "14-united-states-music-royalties-mlc-v-spotify-and-crb-phonorecords-v-pending",
     "15-united-states-epic-v-apple-and-spotify-s-external-links-live-pending-at-the-supreme-court",
     "16-european-union-dma-apple-and-spotify-live-appeals-open",
-    "17-canada-and-eu-streaming-levies-and-quotas-live-in-canada-eu-unconfirmed",
+    "17-canada-and-eu-streaming-levies-and-quotas-live-in-canada-eu-status-unclear",
     "2-india-broadcasting-services-regulation-bill-pending-stalled-for-ott",
     "3-india-cinematograph-amendment-act-2023-piracy-and-age-ratings-live",
     "4-india-cbfc-and-online-content-out-of-scope-in-law-live-through-item-1",
@@ -14898,8 +14888,8 @@
     "subscription",
     "upi"
    ],
-   "words": 8662,
-   "bytes": 104812,
+   "words": 8578,
+   "bytes": 104298,
    "headings": [
     {
      "level": 2,
@@ -15044,8 +15034,8 @@
     "success-metrics",
     "upi"
    ],
-   "words": 7160,
-   "bytes": 81254,
+   "words": 7072,
+   "bytes": 80601,
    "headings": [
     {
      "level": 2,
@@ -15136,8 +15126,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 925,
-   "bytes": 9591,
+   "words": 904,
+   "bytes": 9403,
    "headings": [
     {
      "level": 2,
@@ -15213,8 +15203,8 @@
     "upi",
     "valuation"
    ],
-   "words": 15384,
-   "bytes": 209913,
+   "words": 15265,
+   "bytes": 209187,
    "headings": [
     {
      "level": 2,
@@ -15450,8 +15440,8 @@
     "upi",
     "valuation"
    ],
-   "words": 8045,
-   "bytes": 106008,
+   "words": 8029,
+   "bytes": 105817,
    "headings": [
     {
      "level": 2,
@@ -15586,8 +15576,8 @@
     "upi",
     "value-metric"
    ],
-   "words": 6711,
-   "bytes": 77725,
+   "words": 6631,
+   "bytes": 77276,
    "headings": [
     {
      "level": 2,
@@ -15678,8 +15668,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 1010,
-   "bytes": 10238,
+   "words": 1002,
+   "bytes": 10134,
    "headings": [
     {
      "level": 2,
@@ -15753,8 +15743,8 @@
     "soc-2",
     "upi"
    ],
-   "words": 18277,
-   "bytes": 236768,
+   "words": 18089,
+   "bytes": 235630,
    "headings": [
     {
      "level": 2,
@@ -16000,8 +15990,8 @@
     "subscription",
     "valuation"
    ],
-   "words": 9895,
-   "bytes": 129781,
+   "words": 9830,
+   "bytes": 129355,
    "headings": [
     {
      "level": 2,
@@ -16170,8 +16160,8 @@
     "subscription",
     "token"
    ],
-   "words": 8245,
-   "bytes": 99011,
+   "words": 8166,
+   "bytes": 98542,
    "headings": [
     {
      "level": 2,
@@ -16265,8 +16255,8 @@
     "copilot",
     "saas"
    ],
-   "words": 720,
-   "bytes": 7362,
+   "words": 708,
+   "bytes": 7246,
    "headings": [
     {
      "level": 2,
@@ -16350,8 +16340,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 21523,
-   "bytes": 280703,
+   "words": 21305,
+   "bytes": 279373,
    "headings": [
     {
      "level": 2,
@@ -16609,8 +16599,8 @@
     "token",
     "valuation"
    ],
-   "words": 9046,
-   "bytes": 124522,
+   "words": 9023,
+   "bytes": 124311,
    "headings": [
     {
      "level": 2,
@@ -16780,8 +16770,8 @@
     "success-metrics",
     "token"
    ],
-   "words": 7430,
-   "bytes": 92317,
+   "words": 7364,
+   "bytes": 91898,
    "headings": [
     {
      "level": 2,
@@ -16874,8 +16864,8 @@
    "terms": [
     "copilot"
    ],
-   "words": 1023,
-   "bytes": 11242,
+   "words": 987,
+   "bytes": 10967,
    "headings": [
     {
      "level": 2,
@@ -16934,7 +16924,6 @@
     "accuracy",
     "agent",
     "api",
-    "cac",
     "cac-payback",
     "channel",
     "copilot",
@@ -16962,8 +16951,8 @@
     "subscription",
     "token"
    ],
-   "words": 16062,
-   "bytes": 202585,
+   "words": 15941,
+   "bytes": 201697,
    "headings": [
     {
      "level": 2,
@@ -17200,8 +17189,8 @@
     "token",
     "valuation"
    ],
-   "words": 7032,
-   "bytes": 92969,
+   "words": 6944,
+   "bytes": 92402,
    "headings": [
     {
      "level": 2,
@@ -17358,8 +17347,8 @@
     "token",
     "value-metric"
    ],
-   "words": 9623,
-   "bytes": 116265,
+   "words": 9539,
+   "bytes": 115725,
    "headings": [
     {
      "level": 2,
@@ -17455,8 +17444,8 @@
     "ebitda",
     "saas"
    ],
-   "words": 1114,
-   "bytes": 12521,
+   "words": 1066,
+   "bytes": 12177,
    "headings": [
     {
      "level": 2,
@@ -17536,8 +17525,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 16876,
-   "bytes": 223886,
+   "words": 16727,
+   "bytes": 222945,
    "headings": [
     {
      "level": 2,
@@ -17782,8 +17771,8 @@
     "upi",
     "valuation"
    ],
-   "words": 9739,
-   "bytes": 120269,
+   "words": 9705,
+   "bytes": 119988,
    "headings": [
     {
      "level": 2,
@@ -17956,8 +17945,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 7224,
-   "bytes": 84114,
+   "words": 7172,
+   "bytes": 83772,
    "headings": [
     {
      "level": 2,
@@ -18054,8 +18043,8 @@
     "launch",
     "saas"
    ],
-   "words": 1362,
-   "bytes": 14465,
+   "words": 1306,
+   "bytes": 14077,
    "headings": [
     {
      "level": 2,
@@ -18143,8 +18132,8 @@
     "success-metrics",
     "take-rate"
    ],
-   "words": 19366,
-   "bytes": 247869,
+   "words": 19116,
+   "bytes": 246378,
    "headings": [
     {
      "level": 2,
@@ -18401,8 +18390,8 @@
     "upi",
     "valuation"
    ],
-   "words": 12402,
-   "bytes": 152547,
+   "words": 12313,
+   "bytes": 151941,
    "headings": [
     {
      "level": 2,
@@ -18589,8 +18578,8 @@
     "structure",
     "success-metrics"
    ],
-   "words": 7434,
-   "bytes": 91751,
+   "words": 7348,
+   "bytes": 91212,
    "headings": [
     {
      "level": 2,
@@ -18684,8 +18673,8 @@
     "a-b-test",
     "d2c"
    ],
-   "words": 1290,
-   "bytes": 11694,
+   "words": 1226,
+   "bytes": 11234,
    "headings": [
     {
      "level": 2,
@@ -18756,8 +18745,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 19374,
-   "bytes": 258759,
+   "words": 19051,
+   "bytes": 256961,
    "headings": [
     {
      "level": 2,
@@ -19002,8 +18991,8 @@
     "upi",
     "valuation"
    ],
-   "words": 10459,
-   "bytes": 135289,
+   "words": 10376,
+   "bytes": 134732,
    "headings": [
     {
      "level": 2,
@@ -19191,8 +19180,8 @@
     "structure",
     "upi"
    ],
-   "words": 7549,
-   "bytes": 82698,
+   "words": 7447,
+   "bytes": 81985,
    "headings": [
     {
      "level": 2,
@@ -19287,8 +19276,8 @@
     "kyc",
     "monetisation"
    ],
-   "words": 1328,
-   "bytes": 13603,
+   "words": 1284,
+   "bytes": 13262,
    "headings": [
     {
      "level": 2,
@@ -19363,8 +19352,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 20627,
-   "bytes": 274668,
+   "words": 20285,
+   "bytes": 272636,
    "headings": [
     {
      "level": 2,
@@ -19626,8 +19615,8 @@
     "upi",
     "valuation"
    ],
-   "words": 15648,
-   "bytes": 185794,
+   "words": 15328,
+   "bytes": 183960,
    "headings": [
     {
      "level": 2,
@@ -19859,8 +19848,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 7217,
-   "bytes": 80728,
+   "words": 7079,
+   "bytes": 79826,
    "headings": [
     {
      "level": 2,
@@ -19959,8 +19948,8 @@
     "npci",
     "upi"
    ],
-   "words": 1563,
-   "bytes": 14499,
+   "words": 1552,
+   "bytes": 14376,
    "headings": [
     {
      "level": 2,
@@ -20041,8 +20030,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 21354,
-   "bytes": 293209,
+   "words": 21024,
+   "bytes": 291278,
    "headings": [
     {
      "level": 2,
@@ -20189,7 +20178,7 @@
     "17-irdai-health-claims-master-circular-law-29-may-2024",
     "18-insurance-amendment-act-100-percent-fdi-law-effective-5-feb-2026",
     "19-bima-sugam-partly-live-draft-for-the-zero-commission-model",
-    "2-sebi-f-o-later-changes-october-2025-to-august-2026-law-some-details-unverified",
+    "2-sebi-f-o-later-changes-october-2025-to-august-2026-law-some-details-uncertain",
     "20-gst-exemption-on-individual-life-and-health-premiums-law-22-sep-2025",
     "21-india-crypto-tax-and-tds-law",
     "22-india-crypto-fiu-ind-registration-and-pmla-law",
@@ -20309,8 +20298,8 @@
     "upi",
     "valuation"
    ],
-   "words": 9838,
-   "bytes": 130668,
+   "words": 9741,
+   "bytes": 130034,
    "headings": [
     {
      "level": 2,
@@ -20505,8 +20494,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 5936,
-   "bytes": 63713,
+   "words": 5787,
+   "bytes": 62892,
    "headings": [
     {
      "level": 2,
@@ -20606,8 +20595,8 @@
     "kyc",
     "rca"
    ],
-   "words": 1592,
-   "bytes": 15829,
+   "words": 1578,
+   "bytes": 15692,
    "headings": [
     {
      "level": 2,
@@ -20687,8 +20676,8 @@
     "saas",
     "telemedicine"
    ],
-   "words": 21719,
-   "bytes": 292298,
+   "words": 21234,
+   "bytes": 289506,
    "headings": [
     {
      "level": 2,
@@ -20968,8 +20957,8 @@
     "retention",
     "subscription"
    ],
-   "words": 13716,
-   "bytes": 172256,
+   "words": 13580,
+   "bytes": 171426,
    "headings": [
     {
      "level": 2,
@@ -21216,8 +21205,8 @@
     "subscription",
     "upi"
    ],
-   "words": 6566,
-   "bytes": 77007,
+   "words": 6460,
+   "bytes": 76402,
    "headings": [
     {
      "level": 2,
@@ -21314,8 +21303,8 @@
     "ebitda",
     "epic"
    ],
-   "words": 1856,
-   "bytes": 17667,
+   "words": 1846,
+   "bytes": 17548,
    "headings": [
     {
      "level": 2,
@@ -21390,8 +21379,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 20166,
-   "bytes": 257343,
+   "words": 19668,
+   "bytes": 254360,
    "headings": [
     {
      "level": 2,
@@ -21538,7 +21527,7 @@
     "3-airfare-transparency-and-the-supreme-court-pil-pending",
     "4-gst-on-hotels-air-and-rail-law-from-22-sep-2025",
     "5-irctc-tatkal-aadhaar-authentication-and-otp-law-1-and-15-jul-2025",
-    "6-agent-booking-limits-law-for-the-opening-window-account-caps-unconfirmed",
+    "6-agent-booking-limits-law-for-the-opening-window-account-caps-unclear",
     "7-irctc-convenience-fee-law-as-railway-tariff",
     "8-cci-orders-on-makemytrip-goibibo-and-oyo-warning-appeals-pending",
     "9-digital-personal-data-protection-act-and-rules-2025-law-phased",
@@ -21636,8 +21625,8 @@
     "throughput",
     "upi"
    ],
-   "words": 11396,
-   "bytes": 136286,
+   "words": 11355,
+   "bytes": 135986,
    "headings": [
     {
      "level": 2,
@@ -21794,8 +21783,8 @@
     "upi",
     "value-proposition"
    ],
-   "words": 6645,
-   "bytes": 74698,
+   "words": 6519,
+   "bytes": 73971,
    "headings": [
     {
      "level": 2,
@@ -21890,8 +21879,8 @@
     "ebitda",
     "upi"
    ],
-   "words": 1567,
-   "bytes": 16866,
+   "words": 1537,
+   "bytes": 16639,
    "headings": [
     {
      "level": 2,
@@ -21963,6 +21952,7 @@
     "epic",
     "gross-margin",
     "guardrails",
+    "launch",
     "moat",
     "rca",
     "reseller",
@@ -21971,8 +21961,8 @@
     "subscription",
     "upi"
    ],
-   "words": 20728,
-   "bytes": 247847,
+   "words": 19987,
+   "bytes": 243674,
    "headings": [
     {
      "level": 2,
@@ -22125,7 +22115,7 @@
     "17-epic-v-apple-us-pending",
     "18-epic-v-google-and-the-play-store-changes-pending",
     "19-us-v-google-search-and-default-payments-to-apple-and-samsung-law-appeal-pending",
-    "2-mobile-phone-manufacturing-scheme-mpms-law-cabinet-approval-15-jul-2026-notification-date-not-confirmed",
+    "2-mobile-phone-manufacturing-scheme-mpms-law-cabinet-approval-15-jul-2026",
     "20-japan-mobile-software-competition-act-law-in-full-from-18-dec-2025",
     "21-cci-v-apple-india-warning-probe-running",
     "22-right-to-repair-and-repairability-index-india-law-portal-pending-index",
@@ -22253,8 +22243,8 @@
     "upi",
     "valuation"
    ],
-   "words": 14042,
-   "bytes": 155116,
+   "words": 13940,
+   "bytes": 154471,
    "headings": [
     {
      "level": 2,
@@ -22421,8 +22411,8 @@
     "structure",
     "upi"
    ],
-   "words": 6195,
-   "bytes": 69981,
+   "words": 6060,
+   "bytes": 69248,
    "headings": [
     {
      "level": 2,
@@ -22515,8 +22505,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 1462,
-   "bytes": 13646,
+   "words": 1428,
+   "bytes": 13402,
    "headings": [
     {
      "level": 2,
@@ -22582,8 +22572,8 @@
     "retention",
     "subscription"
    ],
-   "words": 4652,
-   "bytes": 60061,
+   "words": 4637,
+   "bytes": 59903,
    "headings": [
     {
      "level": 2,
@@ -22658,8 +22648,8 @@
     "utilisation",
     "variant"
    ],
-   "words": 22968,
-   "bytes": 264341,
+   "words": 22289,
+   "bytes": 260525,
    "headings": [
     {
      "level": 2,
@@ -22821,7 +22811,7 @@
     "30-us-auto-tariffs-and-the-end-of-the-ev-tax-credit-law",
     "31-eu-2035-and-china-export-and-price-rules-eu-draft-china-law",
     "4-maharashtra-ev-policy-2025-law-five-years",
-    "5-karnataka-lifetime-tax-on-evs-draft-as-a-bill-passed-by-the-state-not-confirmed-as-notified",
+    "5-karnataka-lifetime-tax-on-evs-draft-as-a-bill-passed-by-the-state-notification-unclear",
     "6-tamil-nadu-100-percent-road-tax-waiver-law-to-31-dec-2027",
     "7-telangana-road-tax-and-registration-waiver-law-ends-31-dec-2026-unless-extended",
     "8-pli-for-auto-and-components-law-extended-to-fy28",
@@ -22939,8 +22929,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 12267,
-   "bytes": 143798,
+   "words": 12049,
+   "bytes": 142536,
    "headings": [
     {
      "level": 2,
@@ -23148,8 +23138,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 6115,
-   "bytes": 67595,
+   "words": 5928,
+   "bytes": 66636,
    "headings": [
     {
      "level": 2,
@@ -23246,8 +23236,8 @@
     "power",
     "rca"
    ],
-   "words": 1690,
-   "bytes": 16125,
+   "words": 1665,
+   "bytes": 15923,
    "headings": [
     {
      "level": 2,
@@ -23312,8 +23302,8 @@
     "power",
     "utilisation"
    ],
-   "words": 7024,
-   "bytes": 89864,
+   "words": 7007,
+   "bytes": 89713,
    "headings": [
     {
      "level": 2,
@@ -23393,8 +23383,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 20756,
-   "bytes": 260513,
+   "words": 20225,
+   "bytes": 257516,
    "headings": [
     {
      "level": 2,
@@ -23669,8 +23659,8 @@
     "utilisation",
     "valuation"
    ],
-   "words": 16602,
-   "bytes": 197526,
+   "words": 16403,
+   "bytes": 196319,
    "headings": [
     {
      "level": 2,
@@ -23898,8 +23888,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 8406,
-   "bytes": 104088,
+   "words": 8249,
+   "bytes": 103267,
    "headings": [
     {
      "level": 2,
@@ -23994,8 +23984,8 @@
    "terms": [
     "ebitda"
    ],
-   "words": 1249,
-   "bytes": 11784,
+   "words": 1236,
+   "bytes": 11659,
    "headings": [
     {
      "level": 2,
@@ -24054,8 +24044,8 @@
     "utilisation",
     "working-capital"
    ],
-   "words": 9062,
-   "bytes": 118780,
+   "words": 9048,
+   "bytes": 118644,
    "headings": [
     {
      "level": 2,
@@ -24130,8 +24120,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 20028,
-   "bytes": 231030,
+   "words": 19490,
+   "bytes": 227790,
    "headings": [
     {
      "level": 2,
@@ -24273,15 +24263,15 @@
     "12-cnap-caller-name-display-law-as-a-direction-rollout-in-progress",
     "13-telecom-cyber-security-rules-sanchar-saathi-chakshu-and-the-mobile-number-validation-platform-law",
     "14-sim-binding-direction-for-messaging-apps-law-as-a-direction-deadline-31-dec-2026",
-    "15-digital-kyc-and-aadhaar-authentication-for-sims-law-the-research-did-not-open-a-current-source",
+    "15-digital-kyc-and-aadhaar-authentication-for-sims-law",
     "16-dpdp-act-and-rules-2025-for-telcos-law-phased",
     "17-ott-regulation-and-the-network-usage-fee-debate-warning",
     "18-trusted-sources-and-chinese-vendor-limits-law-as-policy-rip-and-replace-is-a-report",
     "19-right-of-way-bharatnet-and-digital-bharat-nidhi-law-programme-live",
     "2-authorisation-regime-replacing-the-unified-licence-law-rules-notified-june-2026",
-    "20-pli-for-telecom-and-networking-equipment-law-as-scheme-the-research-did-not-open-a-current-source",
-    "21-fdi-in-telecom-law-the-research-did-not-open-a-current-source",
-    "22-gst-on-telecom-law-the-research-did-not-open-a-current-source",
+    "20-pli-for-telecom-and-networking-equipment-law-as-scheme",
+    "21-fdi-in-telecom-law",
+    "22-gst-on-telecom-law",
     "23-us-fcc-auction-authority-upper-c-band-and-echostar-spectrum-sales-law",
     "24-us-bead-broadband-subsidy-law-being-executed",
     "25-us-net-neutrality-law-no-federal-rule",
@@ -24418,8 +24408,8 @@
     "rca",
     "upi"
    ],
-   "words": 13658,
-   "bytes": 169360,
+   "words": 13555,
+   "bytes": 168717,
    "headings": [
     {
      "level": 2,
@@ -24625,8 +24615,8 @@
     "structure",
     "upi"
    ],
-   "words": 7267,
-   "bytes": 83535,
+   "words": 7129,
+   "bytes": 82948,
    "headings": [
     {
      "level": 2,
@@ -24718,8 +24708,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 420,
-   "bytes": 4817,
+   "words": 407,
+   "bytes": 4693,
    "headings": [
     {
      "level": 2,
@@ -24778,8 +24768,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 7942,
-   "bytes": 96162,
+   "words": 7935,
+   "bytes": 96066,
    "headings": [
     {
      "level": 2,
@@ -24846,8 +24836,8 @@
     "seasonality",
     "unit-economics"
    ],
-   "words": 6196,
-   "bytes": 94888,
+   "words": 6147,
+   "bytes": 94520,
    "headings": [
     {
      "level": 2,
@@ -25064,8 +25054,8 @@
     "monetisation",
     "rca"
    ],
-   "words": 5031,
-   "bytes": 67004,
+   "words": 4983,
+   "bytes": 66627,
    "headings": [
     {
      "level": 2,
@@ -25247,8 +25237,8 @@
     "structure",
     "upi"
    ],
-   "words": 2599,
-   "bytes": 32394,
+   "words": 2555,
+   "bytes": 32257,
    "headings": [
     {
      "level": 2,
@@ -25340,8 +25330,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 362,
-   "bytes": 5403,
+   "words": 349,
+   "bytes": 5279,
    "headings": [
     {
      "level": 2,
@@ -25416,8 +25406,8 @@
     "subscription",
     "upi"
    ],
-   "words": 18934,
-   "bytes": 220233,
+   "words": 18487,
+   "bytes": 217723,
    "headings": [
     {
      "level": 2,
@@ -25661,8 +25651,8 @@
     "subscription",
     "valuation"
    ],
-   "words": 10878,
-   "bytes": 135689,
+   "words": 10763,
+   "bytes": 134996,
    "headings": [
     {
      "level": 2,
@@ -25833,8 +25823,8 @@
     "structure",
     "upi"
    ],
-   "words": 4561,
-   "bytes": 47328,
+   "words": 4415,
+   "bytes": 46694,
    "headings": [
     {
      "level": 2,
@@ -25928,8 +25918,8 @@
    "terms": [
     "ebitda"
    ],
-   "words": 937,
-   "bytes": 9508,
+   "words": 919,
+   "bytes": 9344,
    "headings": [
     {
      "level": 2,
@@ -26004,8 +25994,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 14952,
-   "bytes": 170341,
+   "words": 14558,
+   "bytes": 167969,
    "headings": [
     {
      "level": 2,
@@ -26251,8 +26241,8 @@
     "upi",
     "valuation"
    ],
-   "words": 11786,
-   "bytes": 139278,
+   "words": 11656,
+   "bytes": 138444,
    "headings": [
     {
      "level": 2,
@@ -26468,8 +26458,8 @@
     "structure",
     "upi"
    ],
-   "words": 3693,
-   "bytes": 44210,
+   "words": 3686,
+   "bytes": 44108,
    "headings": [
     {
      "level": 2,
@@ -26565,8 +26555,8 @@
     "ondc",
     "upi"
    ],
-   "words": 576,
-   "bytes": 6879,
+   "words": 568,
+   "bytes": 6775,
    "headings": [
     {
      "level": 2,
@@ -26586,7 +26576,7 @@
    "url": "/pm-prep/practise/mock-partner",
    "file": "pages/practise/mock-partner.html",
    "title": "Run a mock for a friend",
-   "description": "Run a 30-minute product case for a friend with an interviewer kit, release facts the way a real interviewer does, score it, and give a 5-minute debrief.",
+   "description": "For the friend who has agreed to play the interviewer. How to run a 30-minute product case from a kit, when to give out facts, how to score it, and what to say in a 5-minute debrief.",
    "section": "practise",
    "page_type": "practise",
    "parent": "practise",
@@ -26624,8 +26614,8 @@
     "prompt",
     "structure"
    ],
-   "words": 1953,
-   "bytes": 13264,
+   "words": 2119,
+   "bytes": 13965,
    "headings": [
     {
      "level": 2,
@@ -26744,8 +26734,8 @@
     "dimension",
     "star"
    ],
-   "words": 1348,
-   "bytes": 10278,
+   "words": 1409,
+   "bytes": 10529,
    "headings": [
     {
      "level": 2,
@@ -26875,8 +26865,8 @@
     "dimension",
     "evals"
    ],
-   "words": 1366,
-   "bytes": 10772,
+   "words": 1414,
+   "bytes": 10992,
    "headings": [
     {
      "level": 2,
@@ -27006,8 +26996,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1489,
-   "bytes": 11831,
+   "words": 1536,
+   "bytes": 12049,
    "headings": [
     {
      "level": 2,
@@ -27135,8 +27125,8 @@
     "dimension",
     "launch"
    ],
-   "words": 1306,
-   "bytes": 10379,
+   "words": 1351,
+   "bytes": 10606,
    "headings": [
     {
      "level": 2,
@@ -27263,8 +27253,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1740,
-   "bytes": 13403,
+   "words": 1777,
+   "bytes": 13564,
    "headings": [
     {
      "level": 2,
@@ -27391,8 +27381,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1487,
-   "bytes": 11181,
+   "words": 1542,
+   "bytes": 11419,
    "headings": [
     {
      "level": 2,
@@ -27519,8 +27509,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1334,
-   "bytes": 10918,
+   "words": 1388,
+   "bytes": 11185,
    "headings": [
     {
      "level": 2,
@@ -27647,8 +27637,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1354,
-   "bytes": 10161,
+   "words": 1393,
+   "bytes": 10340,
    "headings": [
     {
      "level": 2,
@@ -27777,8 +27767,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1560,
-   "bytes": 11970,
+   "words": 1606,
+   "bytes": 12206,
    "headings": [
     {
      "level": 2,
@@ -27905,8 +27895,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1262,
-   "bytes": 9716,
+   "words": 1307,
+   "bytes": 9952,
    "headings": [
     {
      "level": 2,
@@ -28032,8 +28022,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1469,
-   "bytes": 11701,
+   "words": 1503,
+   "bytes": 11896,
    "headings": [
     {
      "level": 2,
@@ -28161,8 +28151,8 @@
     "dimension",
     "underwriting"
    ],
-   "words": 1427,
-   "bytes": 10865,
+   "words": 1477,
+   "bytes": 11097,
    "headings": [
     {
      "level": 2,
@@ -28289,8 +28279,8 @@
     "dimension",
     "lift"
    ],
-   "words": 1233,
-   "bytes": 9720,
+   "words": 1273,
+   "bytes": 9957,
    "headings": [
     {
      "level": 2,
@@ -28422,8 +28412,8 @@
     "dimension",
     "model"
    ],
-   "words": 1383,
-   "bytes": 10539,
+   "words": 1433,
+   "bytes": 10796,
    "headings": [
     {
      "level": 2,
@@ -28553,8 +28543,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1468,
-   "bytes": 11111,
+   "words": 1553,
+   "bytes": 11524,
    "headings": [
     {
      "level": 2,
@@ -28684,8 +28674,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1598,
-   "bytes": 12281,
+   "words": 1647,
+   "bytes": 12493,
    "headings": [
     {
      "level": 2,
@@ -28814,8 +28804,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1734,
-   "bytes": 13524,
+   "words": 1779,
+   "bytes": 13739,
    "headings": [
     {
      "level": 2,
@@ -28944,10 +28934,11 @@
     "accuracy",
     "clarify",
     "dimension",
-    "model"
+    "model",
+    "so-what"
    ],
-   "words": 1520,
-   "bytes": 12341,
+   "words": 1553,
+   "bytes": 12554,
    "headings": [
     {
      "level": 2,
@@ -29077,8 +29068,8 @@
     "guardrails",
     "upi"
    ],
-   "words": 1382,
-   "bytes": 10559,
+   "words": 1445,
+   "bytes": 10837,
    "headings": [
     {
      "level": 2,
@@ -29206,8 +29197,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1424,
-   "bytes": 11807,
+   "words": 1458,
+   "bytes": 11954,
    "headings": [
     {
      "level": 2,
@@ -29335,8 +29326,8 @@
     "dimension",
     "utilisation"
    ],
-   "words": 1533,
-   "bytes": 11908,
+   "words": 1593,
+   "bytes": 12200,
    "headings": [
     {
      "level": 2,
@@ -29463,8 +29454,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1546,
-   "bytes": 11273,
+   "words": 1598,
+   "bytes": 11551,
    "headings": [
     {
      "level": 2,
@@ -29595,8 +29586,8 @@
     "underwriting",
     "upi"
    ],
-   "words": 1348,
-   "bytes": 10375,
+   "words": 1384,
+   "bytes": 10566,
    "headings": [
     {
      "level": 2,
@@ -29724,8 +29715,8 @@
     "cost-to-serve",
     "dimension"
    ],
-   "words": 1314,
-   "bytes": 10146,
+   "words": 1346,
+   "bytes": 10330,
    "headings": [
     {
      "level": 2,
@@ -29852,8 +29843,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1415,
-   "bytes": 11130,
+   "words": 1472,
+   "bytes": 11413,
    "headings": [
     {
      "level": 2,
@@ -29983,8 +29974,8 @@
     "launch",
     "upi"
    ],
-   "words": 1349,
-   "bytes": 10510,
+   "words": 1389,
+   "bytes": 10693,
    "headings": [
     {
      "level": 2,
@@ -30115,8 +30106,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1437,
-   "bytes": 11734,
+   "words": 1494,
+   "bytes": 12018,
    "headings": [
     {
      "level": 2,
@@ -30246,8 +30237,8 @@
     "dimension",
     "model"
    ],
-   "words": 1436,
-   "bytes": 10779,
+   "words": 1483,
+   "bytes": 11004,
    "headings": [
     {
      "level": 2,
@@ -30374,8 +30365,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1550,
-   "bytes": 12172,
+   "words": 1597,
+   "bytes": 12410,
    "headings": [
     {
      "level": 2,
@@ -30505,8 +30496,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1362,
-   "bytes": 10770,
+   "words": 1404,
+   "bytes": 10982,
    "headings": [
     {
      "level": 2,
@@ -30633,8 +30624,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1474,
-   "bytes": 11739,
+   "words": 1535,
+   "bytes": 12025,
    "headings": [
     {
      "level": 2,
@@ -30761,8 +30752,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1281,
-   "bytes": 9776,
+   "words": 1317,
+   "bytes": 9930,
    "headings": [
     {
      "level": 2,
@@ -30889,8 +30880,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1675,
-   "bytes": 13112,
+   "words": 1711,
+   "bytes": 13334,
    "headings": [
     {
      "level": 2,
@@ -31017,8 +31008,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1674,
-   "bytes": 12934,
+   "words": 1712,
+   "bytes": 13125,
    "headings": [
     {
      "level": 2,
@@ -31148,8 +31139,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1307,
-   "bytes": 10488,
+   "words": 1343,
+   "bytes": 10628,
    "headings": [
     {
      "level": 2,
@@ -31279,8 +31270,8 @@
     "dimension",
     "roadmap"
    ],
-   "words": 1428,
-   "bytes": 10844,
+   "words": 1488,
+   "bytes": 11115,
    "headings": [
     {
      "level": 2,
@@ -31409,8 +31400,8 @@
     "delivery",
     "dimension"
    ],
-   "words": 1261,
-   "bytes": 9861,
+   "words": 1301,
+   "bytes": 10049,
    "headings": [
     {
      "level": 2,
@@ -31540,8 +31531,8 @@
     "dimension",
     "launch"
    ],
-   "words": 1421,
-   "bytes": 12013,
+   "words": 1485,
+   "bytes": 12318,
    "headings": [
     {
      "level": 2,
@@ -31669,8 +31660,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1421,
-   "bytes": 11163,
+   "words": 1483,
+   "bytes": 11460,
    "headings": [
     {
      "level": 2,
@@ -31799,8 +31790,8 @@
     "dimension",
     "retention"
    ],
-   "words": 1436,
-   "bytes": 11109,
+   "words": 1467,
+   "bytes": 11255,
    "headings": [
     {
      "level": 2,
@@ -31928,8 +31919,8 @@
     "dimension",
     "subscription"
    ],
-   "words": 1577,
-   "bytes": 12558,
+   "words": 1627,
+   "bytes": 12821,
    "headings": [
     {
      "level": 2,
@@ -32062,8 +32053,8 @@
     "platform",
     "upi"
    ],
-   "words": 1680,
-   "bytes": 12775,
+   "words": 1747,
+   "bytes": 13107,
    "headings": [
     {
      "level": 2,
@@ -32191,8 +32182,8 @@
     "dimension",
     "funnel"
    ],
-   "words": 1474,
-   "bytes": 11399,
+   "words": 1546,
+   "bytes": 11745,
    "headings": [
     {
      "level": 2,
@@ -32320,8 +32311,8 @@
     "dimension",
     "platform"
    ],
-   "words": 1502,
-   "bytes": 11215,
+   "words": 1540,
+   "bytes": 11433,
    "headings": [
     {
      "level": 2,
@@ -32448,8 +32439,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1395,
-   "bytes": 10616,
+   "words": 1463,
+   "bytes": 10944,
    "headings": [
     {
      "level": 2,
@@ -32578,8 +32569,8 @@
     "dimension",
     "marketplace"
    ],
-   "words": 1416,
-   "bytes": 11552,
+   "words": 1462,
+   "bytes": 11752,
    "headings": [
     {
      "level": 2,
@@ -32708,8 +32699,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1471,
-   "bytes": 11119,
+   "words": 1518,
+   "bytes": 11346,
    "headings": [
     {
      "level": 2,
@@ -32843,8 +32834,8 @@
     "onboarding",
     "regression"
    ],
-   "words": 1549,
-   "bytes": 12223,
+   "words": 1611,
+   "bytes": 12507,
    "headings": [
     {
      "level": 2,
@@ -32972,8 +32963,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1337,
-   "bytes": 10609,
+   "words": 1374,
+   "bytes": 10797,
    "headings": [
     {
      "level": 2,
@@ -33100,8 +33091,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1404,
-   "bytes": 11232,
+   "words": 1456,
+   "bytes": 11448,
    "headings": [
     {
      "level": 2,
@@ -33230,8 +33221,8 @@
     "npci",
     "upi"
    ],
-   "words": 1412,
-   "bytes": 10467,
+   "words": 1466,
+   "bytes": 10762,
    "headings": [
     {
      "level": 2,
@@ -33361,8 +33352,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1371,
-   "bytes": 10436,
+   "words": 1395,
+   "bytes": 10554,
    "headings": [
     {
      "level": 2,
@@ -33489,8 +33480,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1352,
-   "bytes": 10243,
+   "words": 1387,
+   "bytes": 10418,
    "headings": [
     {
      "level": 2,
@@ -33619,8 +33610,8 @@
     "delivery",
     "dimension"
    ],
-   "words": 1371,
-   "bytes": 10899,
+   "words": 1416,
+   "bytes": 11121,
    "headings": [
     {
      "level": 2,
@@ -33750,8 +33741,8 @@
     "dimension",
     "model"
    ],
-   "words": 1376,
-   "bytes": 10243,
+   "words": 1411,
+   "bytes": 10414,
    "headings": [
     {
      "level": 2,
@@ -33878,8 +33869,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1297,
-   "bytes": 10407,
+   "words": 1344,
+   "bytes": 10630,
    "headings": [
     {
      "level": 2,
@@ -34008,8 +33999,8 @@
     "launch",
     "structure"
    ],
-   "words": 1454,
-   "bytes": 11370,
+   "words": 1496,
+   "bytes": 11556,
    "headings": [
     {
      "level": 2,
@@ -34138,8 +34129,8 @@
     "dimension",
     "retention"
    ],
-   "words": 1504,
-   "bytes": 11661,
+   "words": 1541,
+   "bytes": 11812,
    "headings": [
     {
      "level": 2,
@@ -34267,8 +34258,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1377,
-   "bytes": 10195,
+   "words": 1421,
+   "bytes": 10411,
    "headings": [
     {
      "level": 2,
@@ -34389,8 +34380,8 @@
    "terms": [
     "agent"
    ],
-   "words": 1334,
-   "bytes": 10393,
+   "words": 1463,
+   "bytes": 11031,
    "headings": [
     {
      "level": 2,
@@ -34605,8 +34596,8 @@
     "positioning",
     "rice"
    ],
-   "words": 904,
-   "bytes": 9427,
+   "words": 992,
+   "bytes": 11185,
    "headings": [
     {
      "level": 2,
@@ -34636,6 +34627,12 @@
      "level": 2,
      "id": "courses-question-banks-and-newsletters",
      "text": "Courses, question banks and newsletters",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "lenny-s-newsletter-posts-used-in-learn",
+     "text": "Lenny's Newsletter posts used in Learn",
      "tier": ""
     },
     {
@@ -34679,6 +34676,7 @@
     "how-credit-works",
     "isb",
     "knowledge-graph",
+    "lenny-s-newsletter-posts-used-in-learn",
     "lenny-s-podcast-guests-cited",
     "top"
    ]

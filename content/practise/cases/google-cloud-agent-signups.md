@@ -25,18 +25,18 @@ answer_status: none
 
 # Signups for an AI agent platform are growing but production usage is flat: diagnose it
 
-After this case you can tell a change in who signs up from a change in what users do, and then find where an AI platform's committed builders get stuck. It takes 45 minutes: read the prompt, close the page and answer out loud for 40, then work through the guide. A friend playing the interviewer opens the kit; you do not.
+One line on the chart goes up, the other stays flat, and somebody wants to know why. You'll practise telling a change in who signs up from a change in what users do, and then finding where an AI platform's committed builders get stuck. It takes 45 minutes: read the prompt, close the page and answer out loud for 40, then work through the guide. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Signups for your AI platform are growing but production usage is flat. How do you diagnose it?"
 
-**Setting.** Reported on Aced as a PM interview question at Google, Netflix and Stripe.[^1] This version sets it at a Google Cloud platform where developers and companies build and run AI agents. Give yourself 45 minutes, the length of a typical big-tech product case. The [Data, analytics and enterprise AI brief](#i13-data-analytics-enterprise-ai) gives you enough background.
+**Setting.** Reported on Aced as a PM interview question at Google, Netflix and Stripe.[^1] This version sets it at a Google Cloud platform where developers and companies build and run AI agents. Take 45 minutes, the length of a typical big-tech product case. The [Data, analytics and enterprise AI brief](#i13-data-analytics-enterprise-ai) gives you enough background.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -63,19 +63,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- When they plan to speed up the review: "The review gate belongs to the customer's security team, and you have 2 engineers and 8 weeks. What do you ship?" A strong candidate stops trying to change the customer's process, ships what shortens what the reviewers need to ask, names the cut list, and hands the credits change to the people who own pricing.
+- When they plan to speed up the review: "The review gate belongs to the customer's security team, and you have 2 engineers and 8 weeks. What do you ship?" A strong candidate stops trying to change the customer's process and ships something that leaves the reviewers with less to ask. They say what they dropped, and hand the credits change to the people who own pricing.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you turn two diverging lines into one ratio and ask if the users changed or their behaviour did. Then whether you find the lever that actually gets agents live, which is often a different place from the cause of the flat line.
+Two lines are moving apart, and the interviewer wants to see you turn them into one ratio and ask whether the users changed or their behaviour did. After that comes the harder part, which is finding what actually gets agents live. It's often somewhere other than the cause of the flat line.
 
 ### 2. The shape of a good answer
 
@@ -84,19 +84,19 @@ Whether you turn two diverging lines into one ratio and ask if the users changed
 | Clarify | What counts as a signup and as production, and is the gap sudden or gradual? | About a tenth |
 | Frame the gap | What is signup to production as a ratio, then and now, and is this mix or rate? | About a tenth |
 | Sweep | Did anything change outside, in the product, or in how we acquire users? | About a tenth |
-| Cut | Which source and cohort holds the growth, and does the sum tie to the headline? | About a fifth |
+| Split | Which source and group of users does the growth come from, and does the sum tie to the headline? | About a fifth |
 | Find the lever | Where in the funnel do serious builders stall, and why? | About a sixth |
 | Fix and mechanism | What do I ship, what does it actually do, and who sees the output? | About a sixth |
 | Test, metric, close | What proves it worked, what number makes me undo it, and what stops a repeat? | About a sixth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Regression or mix | Hunt for a broken onboarding step, or check who is signing up | Ruling out product changes with direct questions, then cutting by source before guessing |
-| What to do about the growth source | Cut it, ignore it, or change what it rewards | Keeping the top of the funnel while tying any incentive to progress towards going live |
-| Where the growth lever sits | Push more new users through, or unblock users who stall late in the funnel | Sizing the stalled work at each stage before choosing where to push |
-| North Star | Signups, tokens, or live organisations | One number where up means good, with tokens as a health check and a way to catch one account skewing it |
+| Regression or mix | Hunt for a broken onboarding step, or check who is signing up | You ruled out product changes with direct questions, then split by source before guessing |
+| What to do about the growth source | Cut it, ignore it, or change what it rewards | You kept the top of the funnel and tied any incentive to progress towards going live |
+| Where to push for growth | Push more new users through, or unblock users who stall late in the funnel | You sized the stalled work at each stage before choosing where to push |
+| North Star | Signups, tokens, or live organisations | It's one number where up means good, with tokens as a health check and a way to catch one account skewing it |
 
 ### 4. Numbers worth reaching for
 
@@ -107,21 +107,21 @@ Whether you turn two diverging lines into one ratio and ask if the users changed
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to turn the two lines into one ratio and test mix before rate, cutting by how users arrived before guessing at a broken step. Once they know why the line is flat, they keep going and ask where the users who have done the most work stall. Their fix says what it produces and who reads it. They avoid treating a headline about the wider business as evidence about this one funnel.
+Strong answers tend to turn the two lines into one ratio and test mix before rate, splitting by how users arrived before guessing at a broken step. Knowing why the line is flat doesn't end the case for them. They go on to ask where the users who have done the most work stall, and they say what their fix produces and who reads it. If a headline is about the wider business, they don't use it as evidence about this one funnel.
 
 ### 6. Traps
 
-- Stopping at the first cause: what explains the flat line may not be how production grows. Look next at where committed users stall.
+- Stopping at the first cause: what explains the flat line may not be how production grows, so look next at where committed users stall.
 - Forgetting the cohort is young: ask whether its conversion is still climbing before calling it low quality.
 - "We'll add evals" with no detail: say what is tested, what pass bar, what the report shows and who reads it.
-- Tokens as the only success number: one looping agent can raise tokens. Pair it with live organisations and cost per task.
+- Tokens as the only success number: one looping agent can raise tokens, so pair it with live organisations and cost per task.
 - Promising to speed up a step you do not own: ask who owns each gate before you plan to change it.
 
 ### 7. Check yourself after you try it
 
 - Did I turn the two numbers into one ratio and name mix versus rate?
 - Did my cohort sum tie back to the headline?
-- Did each cause come with a result that would kill it?
+- Did each cause come with a result that would rule it out?
 - Did I check whether the campaign cohort was simply too new?
 - Could I explain what my fix produces and who reads it?
 - Did I check that my North Star cannot rise while the platform gets worse, and name an alert that would catch this gap sooner next time?
@@ -129,14 +129,14 @@ Strong answers tend to turn the two lines into one ratio and test mix before rat
 
 ## Score yourself
 
-This is an analytical and execution case with an AI product, so it adds one row from the technical rubric. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) and the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case with an AI product, so it adds one row from the technical rubric. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) and the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | "Onboarding must be broken" before any cut | A ratio, a sweep, a source cut that ties to the headline, and a parked caveat brought back |
+| Investigation | "Onboarding must be broken" before splitting anything | A ratio, a sweep, a split by source that ties to the headline, and a parked caveat brought back |
 | Metric judgment | "Grow tokens" | A North Star that cannot rise while the platform gets worse, with a named health check and guardrails |
 | Execution | "Run more hackathons and monitor" | A holdout test on the group the fix targets, a target built from the funnel and a stated undo number |
-| Communication | Walks through every cut before giving a view | Gives the diagnosis in one line, then the lever and the plan |
+| Communication | Goes through every split before giving a view | Gives the diagnosis in one line, then the lever and the plan |
 | Failure mode awareness | No mention of how an agent fails in production | Names wrong answers, unsafe actions and a grader that needs human spot checks before being asked |
 
 ::: sources

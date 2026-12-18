@@ -19,13 +19,9 @@ tags: [industry-playbook, gaming]
 
 Part of the [Gaming](#i16-gaming) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts candidates report and the books list for gaming, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named (Zynga, WinZo, GSN Games, Games24x7, Dream11, Head Digital Works and others); where a page does not print a year, the row says so. "Handbook practice list" rows are the book's own drills, and "Casebook prompt" rows come from a casebook that lists the topic. Rows marked "practice question" are built by this guide from this research and are not reported at any company. No book holds answers, so every answer here is this guide's own.
+If a row says "Reported", a candidate says they were asked it, and you can see where. The rest are practice questions from handbooks, casebooks and Aced, plus some added here, and each row is labelled.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -42,7 +38,7 @@ These are prompts candidates report and the books list for gaming, in this guide
 | 11 | Improve | Pick a game you play (Ludo King): pain points, fixes, success metrics, then double revenue in a year | Reported, Zynga, Product Manager 1 round 2 (a second Zynga entry); another Zynga candidate also prepared Ludo King | ISB BTC Handbook 2026, p.116; ISB BTC Handbook 2026, p.146; ISB BTC Handbook 2025, p.47 |
 | 12 | Improve | Improve PUBG to increase retention | Reported, Zynga, Associate Product Manager round 2 | ISB BTC Handbook 2026, p.161; ISB BTC Handbook 2026, p.176; ISB BTC Handbook 2025, p.92 |
 | 13 | Improve | Boost daily active users on a gaming app like WinZo; and what you saw wrong in the WinZo app (external apk download, app size) | Handbook practice list; Reported, WinZo round 1 | ISB BTC Handbook 2025, p.109; ISB BTC Handbook 2026, p.116 |
-| 14 | Improve | Improve a Zynga-style casual game (Words With Friends, Toon Blast) for D7 retention and spend | practice question | practice question |
+| 14 | Improve | Improve a Zynga-style casual game (Words With Friends, Toon Blast) for D7 retention and spend | Practice | Practice |
 | 15 | Design | Design an app for badminton, an offline game you play | Reported, Zynga, Product Manager 1 round 2 | ISB BTC Handbook 2026, p.147 |
 | 16 | Design | Design a gaming app for chess | Reported, Games24x7, Product Manager round 2 (listed as technical) | ISB BTC Handbook 2026, p.166; ISB BTC Handbook 2025, p.97 |
 | 17 | Design | Design a game for women of your mother's generation | Reported, GSN Games, Product Manager round 2 | ISB BTC Handbook 2026, p.167; ISB BTC Handbook 2025, p.98 |
@@ -54,18 +50,18 @@ These are prompts candidates report and the books list for gaming, in this guide
 | 23 | Pricing | How would you monetise Fantasy Premier League | Reported, Dream11, Senior Product Manager round 1 | ISB BTC Handbook 2026, p.164; ISB BTC Handbook 2025, p.95 |
 | 24 | Pricing | A feature you did not prioritise must now be monetised; how, and at what price | Reported, Zynga, Product Manager 1 round 3 | ISB BTC Handbook 2026, p.115; ISB BTC Handbook 2025, p.46 |
 | 25 | Pricing | Create a subscription plan for a game: the benefits and the price | Reported, Zynga, Associate Product Manager round 3 | ISB BTC Handbook 2026, p.161; ISB BTC Handbook 2026, p.175; ISB BTC Handbook 2025, p.106 |
-| 26 | Pricing | Where does money come from in a free-to-play game, and which lever do you pull first | practice question | practice question |
-| 27 | Pricing | Price a premium PC game on Steam for Indian buyers | practice question | practice question |
+| 26 | Pricing | Where does money come from in a free-to-play game, and which lever do you pull first | Practice | Practice |
+| 27 | Pricing | Price a premium PC game on Steam for Indian buyers | Practice | Practice |
 | 28 | Strategy | A game you launched earns less profit than planned; list the revenue and cost levers and pick | Reported, WinZo, Product Strategy round 2 | ISB BTC Handbook 2026, p.116; ISB BTC Handbook 2025, p.47 |
 | 29 | Strategy | A streaming service's games see about 1 percent subscriber engagement and no direct revenue; pick one direction and defend it | Reported, handbook case brief from a payments company (2025 to 26 season; round not printed) | ISB BTC Handbook 2026, p.23 |
-| 30 | Strategy | After the 2025 Act, how do you rebuild a real-money gaming company | practice question | practice question |
-| 31 | Strategy | How should a publisher approach esports in India now | practice question | practice question |
+| 30 | Strategy | After the 2025 Act, how do you rebuild a real-money gaming company | Practice | Practice |
+| 31 | Strategy | How should a publisher approach esports in India now | Practice | Practice |
 | 32 | Strategy | A founder asks what you make of the new GST and rules for online gaming | Reported, WinZo, round 3 (founder round) | ISB BTC Handbook 2026, p.145; ISB BTC Handbook 2025, p.76 |
 | 33 | GTM | How should WinZo enter Germany (and, in the IIMA book, Brazil) | Reported, WinZo, round 2; Casebook prompt, IIMA | ISB BTC Handbook 2026, p.116; ISB BTC Handbook 2025, p.47; IIMA ProdMan PrepBook 2025-26, p.269 |
 | 34 | GTM | Envision a partnership between Airtel and a real-money game and say how you would launch it | Reported, Airtel, Product Manager round 1 (two entries) | ISB BTC Handbook 2026, p.126; ISB BTC Handbook 2026, p.149; ISB BTC Handbook 2025, p.57 |
-| 35 | Metrics | How would you grow BGMI revenue in India, and what would you watch | practice question | practice question |
-| 36 | Improve | Ludo King nears a billion downloads in India; how do you keep it growing | practice question | practice question |
-| 37 | Design | Roblox is under child-safety pressure; design the age and chat rules without losing the platform | practice question | practice question |
+| 35 | Metrics | How would you grow BGMI revenue in India, and what would you watch | Practice | Practice |
+| 36 | Improve | Ludo King nears a billion downloads in India; how do you keep it growing | Practice | Practice |
+| 37 | Design | Roblox is under child-safety pressure; design the age and chat rules without losing the platform | Practice | Practice |
 | 38 | Estimation | Estimate the users of a fantasy football platform in a European country of 200 million people | Casebook prompt, IIMA (sizing walk-through) | IIMA ProdMan PrepBook 2025-26, p.224 |
 | 39 | Behavioural | Why Zynga, why gaming, why product management; what is your favourite game | Reported, Zynga and GSN Games, final rounds | ISB BTC Handbook 2026, p.146; ISB BTC Handbook 2026, p.167; ISB BTC Handbook 2025, p.77 |
 
@@ -85,7 +81,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Sales = visitors x conversion x price, with a stock check.
 
 **Q4. Ludo retention fell 10 percent after a feature (RCA).**
-- *Way in.* The feature is the prime suspect, but the interviewer wants user motives, so test a mechanism, not just the date.
+- *Way in.* The feature is the prime suspect, but the interviewer wants user motives, so test a mechanism as well as the date.
 - *Breaks down with.* Exposed versus holdout cohorts, then the funnel from lobby to match end.
 
 **Q5. Ludo users dip, or chips bought fall (RCA).**
@@ -211,7 +207,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Revenue = paying users x spend per payer.
 
 **Q36. Keep Ludo King growing (improve).**
-- *Way in.* The base is huge, so growth comes from depth per player, not just installs.
+- *Way in.* The base is huge, so growth comes from depth per player as well as installs.
 - *Breaks down with.* Users x sessions x revenue per session.
 
 **Q37. Roblox safety rules (design).**
@@ -404,7 +400,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **Cross-apply B, with [payments and UPI](#i01-payments-upi), 10 minutes.** You are the PM for in-app purchases at a mobile game sold in India. Deepa, 31, in Nagpur wants to buy a Rs 99 pass using UPI. Google Play takes a cut and now lets developers use their own payments. Should you route her to your own UPI checkout?
 
 - *Think.* A lower fee helps only if the payment succeeds as often and the player trusts it.
-- *Facts to use.* Epic says Google's games rate fell from 30% to 20% with a 5% fee if you use Play billing, and developers can use their own payments, but the change started in the US.[^47] India terms are not confirmed.
+- *Facts to use.* Epic says Google's games rate fell from 30% to 20% with a 5% fee if you use Play billing, and developers can use their own payments, but the change started in the US.[^47] The India terms are unclear.
 - *Breakdown.* Net revenue per Rs 100 = payment success rate x (100 minus platform fee minus gateway fee).
 
 More reps on these players: see the Question bank.
@@ -418,7 +414,7 @@ More reps on these players: see the Question bank.
 - **[Consumer AI](#i10-consumer-ai).** Dream Sports moved about 500 engineers to AI and sports products, Krafton plans AI to fill India's developer gap, and Roblox Build users have published over 70,000 games, so AI is both a cost lever and a creator tool.[^49][^45][^43]
 - **[Ad tech](#i15-adtech-martech).** Free-to-play economics run on ads and user acquisition: Dream11 relaunched as an ad-funded app, and Nazara owns an ad-tech unit, Datawrkz. Rewarded video and attribution questions on the [ad tech](#i15-adtech-martech) brief apply directly.[^42][^46]
 - **[Devices and wearables](#i21-devices-hardware-wearables).** A BGMI player on a Rs 10,000 phone sets the size and graphics budget; Sweeney argues Android is becoming open like Windows, which matters for store fees on phones.[^47]
-- **[Telecom and super apps](#i24-telecom-super-apps).** Data cost and low-end Android decide who can play a live-service game; bundles with a telecom operator are a distribution route, though the research did not find a sourced Indian gaming bundle number (assumption).
+- **[Telecom and super apps](#i24-telecom-super-apps).** Data cost and low-end Android decide who can play a live-service game; bundles with a telecom operator are a distribution route (my assumption).
 - **[Edtech](#i26-edtech).** Kids' safety rules shape both: Roblox now age-checks over 80% of its 13 to 17 daily users and has a separate kids system, and Nazara's Kiddopia is a children's app.[^40][^46]
 
 ::: recall
@@ -451,7 +447,6 @@ A: Zynga (a revenue-drop RCA on a Harry Potter app, an improve-Ludo-King questio
 Q: Which child-safety and loot-box rules are live or pending?
 A: The European Commission proposed on 10 Nov 2026 to ban paid loot boxes for minors, and Roblox settled with three states for $35.8M on 22 Apr 2026 while suits continue.[^65]
 :::
-
 
 ::: sources
 Built on:

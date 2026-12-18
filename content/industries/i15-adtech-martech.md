@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-14
-summary: "How ads and customer messaging make money, who keeps it, what advertiser trust and consent rules change, and the questions you will get."
+summary: "How ads and customer messaging make money, who keeps it, why advertiser trust and consent rules matter, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i15-adtech-martech
@@ -16,23 +16,20 @@ tags: [industry-playbook, ad-tech-and-martech]
 
 # Ad tech and martech
 
-Read this before any interview at an ad platform, an ad tech firm or a marketing software company, or any case about ad revenue, click rates or push notifications. In 15 minutes you will know how the money moves, who keeps it, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+At an ad platform, an ad tech firm or a marketing software company, you may be asked to rank search ads, explain a drop in clicks or redesign YouTube's Skip button. Each time you have to weigh the person seeing the ad against the advertiser and the platform, and that's much easier once you know how the money moves. This brief takes about 15 minutes and covers who pays, who keeps it, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** turn a person's attention or intent into a sale you can measure. Ad tech is the machinery that sells and buys attention to reach strangers. Martech (marketing technology) messages people a brand already knows, by push, email, SMS and WhatsApp. The buyer is a marketer or a founder. The person who sees the ad never chose it, so the industry runs on measurement and consent.
-- **The money:** Alphabet, Meta and Amazon take about 59.7% of global ad spend outside China, $659.6 billion, in the October 2026 view of WARC, an ad forecaster.[^1][^2] WPP Media, another forecaster, put the same three at 57.6% in June, so name your source.[^3] India's ad market was ₹1,55,105 crore in 2025, 60% of it digital.[^4]
-- **The fight now:** who owns the buying decision when an AI writes the answer. Google is moving ads into AI Mode (its chat-style search), and ChatGPT now shows ads in India.[^5][^6] Software suites are also buying message tools: Salesforce agreed in October 2026 to buy Braze for about $5.66 billion.[^7]
-- **Say in an interview:** the strongest position is owning intent (Google Search) or the whole path to purchase (Amazon). Automation only sells if the advertiser can see what it did. Consent and message cost are product decisions.
-- **Anchors:** Google Ads, Meta Ads, Amazon Ads, The Trade Desk, Media.net, AppsFlyer, MoEngage and CleverTap. Sister briefs: [e-commerce](#i03-ecommerce-marketplaces), [Google ecosystem](#i07-google-ecosystem), [social and messaging](#i08-social-messaging-creator) and [B2B SaaS](#i11-b2b-saas-collaboration-crm).
+- **The job:** turn a person's attention or intent into a sale you can measure. Ad tech is the machinery that buys and sells attention so a brand can reach strangers. Martech (marketing technology) messages people a brand already knows, by push, email, SMS and WhatsApp. The buyer is a marketer or a founder. The person who sees the ad never chose it, which is why measurement and consent matter so much here.
+- **The money:** Alphabet, Meta and Amazon take about 59.7% of global ad spend outside China, $659.6 billion, in the October 2026 view of WARC, an ad forecaster.[^1][^2] WPP Media, another forecaster, put the same three at 57.6% in June, so say whose number you're using.[^3] India's ad market was ₹1,55,105 crore in 2025, 60% of it digital.[^4]
+- **What's changing:** when an AI writes the answer, it's no longer clear who owns the buying decision. Google is moving ads into AI Mode (its chat-style search), and ChatGPT now shows ads in India.[^5][^6] Software suites are also buying message tools: Salesforce agreed in October 2026 to buy Braze for about $5.66 billion.[^7]
+- **Companies to know:** Google Ads, Meta Ads, Amazon Ads, The Trade Desk, Media.net, AppsFlyer, MoEngage and CleverTap. Related briefs: [e-commerce](#i03-ecommerce-marketplaces), [Google ecosystem](#i07-google-ecosystem), [social and messaging](#i08-social-messaging-creator) and [B2B SaaS](#i11-b2b-saas-collaboration-crm).
+
+If I had one minute on this industry, I'd say the strongest companies either own intent, like Google Search, or the whole path to purchase, like Amazon. Then I'd say that automation only sells if the advertiser can see what it did, and that I'd treat consent and the cost of a message as product decisions.
 
 ## How the money flows
 
-Inside Google, Meta or Amazon, the advertiser pays one seller. On the open web (news sites and apps outside those three) the money passes through several hands. A DSP (demand-side platform) buys for advertisers. An exchange or SSP (supply-side platform) sells for publishers.
+If you advertise on Google, Meta or Amazon, you pay one seller. On the open web (news sites and apps outside those three) the money passes through several hands. A DSP (demand-side platform) buys for advertisers, and an exchange or SSP (supply-side platform) sells for publishers.
 
 ```diagram
 type: flow
@@ -56,9 +53,9 @@ steps:
 | Marketing software subscription | Brands | Braze: $227.2 million, quarter to July 2026[^13] |
 | WhatsApp messages in India, per message | Brands | Marketing ₹0.8631, utility (order updates and the like) about ₹0.115, from January 2026[^14] |
 
-The one sentence to remember: **whoever owns the auction or the message channel keeps most of the money.**
+**Whoever owns the auction or the message channel keeps most of the money.** That's the line I'd carry into the interview.
 
-For a platform, ad revenue is the number of impressions times the price of each. In the September 2026 quarter Meta's impressions rose 10% and its price per ad 14%, which multiplies to about 25% (calculated), close to the 26% growth it reported.[^15] Ask which of the two moved before you explain any revenue change.
+For a platform, ad revenue is the number of impressions times the price of each, so ask which of the two moved before you explain any change in revenue. In the September 2026 quarter Meta's impressions rose 10% and its price per ad 14%, which multiplies to about 25% (calculated), close to the 26% growth it reported.[^15]
 
 ## The players
 
@@ -75,20 +72,20 @@ For a platform, ad revenue is the number of impressions times the price of each.
 
 Full breakdowns: [Google Ads](#i15-adtech-martech-companies~google-ads), [Meta Ads](#i15-adtech-martech-companies~meta-ads), [Amazon Ads](#i15-adtech-martech-companies~amazon-ads), [The Trade Desk](#i15-adtech-martech-companies~the-trade-desk), [Media.net](#i15-adtech-martech-companies~media-net), [AppsFlyer](#i15-adtech-martech-companies~appsflyer), [MoEngage](#i15-adtech-martech-companies~moengage), [CleverTap](#i15-adtech-martech-companies~clevertap), [Braze](#i15-adtech-martech-companies~braze) and [Klaviyo](#i15-adtech-martech-companies~klaviyo). [Short cards](#i15-adtech-martech-companies~short-cards) for 9 more.
 
-Media.net, an Indian-founded network that matches ads to page content, shows up often in reported interviews. Its current revenue is only a database estimate.[^28] See its [card](#i15-adtech-martech-companies~media-net) and the [short cards](#i15-adtech-martech-companies~short-cards).
+Media.net, an Indian-founded network that matches ads to page content, shows up often in reported interviews. The current revenue figure you'll see for it is a database estimate.[^28] See its [card](#i15-adtech-martech-companies~media-net) and the [short cards](#i15-adtech-martech-companies~short-cards).
 
 ## What PMs here worry about
 
-- **Trust in the auction.** The US Federal Trade Commission (FTC) alleges that Amazon charged advertisers their full bid on 79.1% of clicks in 2024, up from 4% in late 2020. Amazon denies it.[^19] Advertisers need price explanations they can read.
-- **Automation they cannot see.** Google's AI Max widens which searches an ad shows on, and advertisers report specific queries landing on generic pages.[^5] Reports, exclusions and an off switch are features.
-- **Ads inside AI answers.** ChatGPT ads went live in India in August 2026 for free and lower-priced users, labelled, and kept away from health topics and under-18s.[^6] The risk is that people trust the answer less.
-- **Consent and children.** India's DPDP Rules (Digital Personal Data Protection) bar tracking and targeted ads for under-18s. The core duties start on 13 May 2027.[^29][^30] Old audience lists without proof of consent are a risk now.
-- **The message bill.** Each extra WhatsApp marketing message costs about ₹0.86 and risks an opt-out.[^14] More sends can cost more than they earn.
+- **Trust in the auction.** The US Federal Trade Commission (FTC) alleges that Amazon charged advertisers their full bid on 79.1% of clicks in 2024, up from 4% in late 2020. Amazon denies it.[^19] If I ran an ad product, I'd want every advertiser to be able to read why they paid what they paid.
+- **Automation advertisers can't see into.** Google's AI Max widens which searches an ad shows on, and advertisers report specific queries landing on generic pages.[^5] So reports, exclusions and an off switch belong on the roadmap as features.
+- **Ads inside AI answers.** ChatGPT ads went live in India in August 2026 for free and lower-priced users. They're labelled, and kept away from health topics and under-18s.[^6] The risk is that people trust the answer less.
+- **Consent and children.** India's DPDP Rules (Digital Personal Data Protection) bar tracking and targeted ads for under-18s, and the core duties start on 13 May 2027.[^29][^30] Old audience lists without proof of consent are already a risk.
+- **The message bill.** Each extra WhatsApp marketing message costs about ₹0.86 and may make someone opt out,[^14] so sending more can cost more than it earns.
 - **Waste on the open web.** In the ANA (a US advertiser body) benchmark for early 2026, only 43.3% of programmatic (machine-bought) spend met its bar of fraud-free, viewable, measurable ads on real sites.[^31]
 
 ## Metrics that matter
 
-For an ad platform the north star, the one number that shows users getting value (here the user is the advertiser), is **extra conversions per rupee of ad spend**. A conversion is the action the advertiser wanted, such as a sale. "Extra" means it would not have happened without the ad, which you learn by testing against a group that saw none.
+For an ad platform the user is the advertiser, so the north star, the one number that shows users getting value, is **extra conversions per rupee of ad spend**. A conversion is the action the advertiser wanted, such as a sale. "Extra" means it wouldn't have happened without the ad, which you learn by testing against a group that saw none.
 
 ```diagram
 type: tree
@@ -107,24 +104,24 @@ tree: |
       Share of spend on automated campaigns
 ```
 
-Using the tree: if revenue rises while extra conversions per rupee fall, look at price per ad and at signal quality first, because advertisers are paying more for the same result and will cut budgets later.
+Say revenue rises while extra conversions per rupee fall. I'd look at price per ad and at signal quality first, because advertisers are paying more for the same result and will cut budgets later.
 
-Guardrails: ad hide rate, fake traffic and fraud, complaints about pricing and suspensions, and how long users stay. For messaging software the north star changes to net revenue retention (what last year's customers pay now against then). Braze reported 110% for the quarter to July 2026.[^13] There, guard opt-outs, spam complaints and rejected WhatsApp templates.
+The guardrails are ad hide rate, fake traffic and fraud, complaints about pricing and suspensions, and how long users stay. For messaging software the north star changes to net revenue retention (what last year's customers pay now against then). Braze reported 110% for the quarter to July 2026.[^13] There you'd guard opt-outs, spam complaints and rejected WhatsApp templates.
 
 ## Questions you will get
 
-The [questions page](#i15-adtech-martech-questions) has them all, with sources and a way into each. Practice marks a prompt from a handbook's list or this guide, not a reported interview.
+Candidates reported the first seven, the eighth is from a casebook, and the last two are from a handbook's practice list. The [questions page](#i15-adtech-martech-questions) has them all, with sources and a way into each.
 
-1. **"How would you rank search ads for Google Search?"** Reported: Media.net, Product Manager round 2.[^32] Way in: balance the searcher, the advertiser and Google; a bid alone does not set the order.
-2. **"What is the biggest threat to ads now that AI is in the picture?"** Reported: Media.net, Product Manager round 1.[^33] Way in: list the threats, pick by size, speed and who is exposed, then say what would change your mind.
-3. **"Redesign the Skip Ad button on YouTube."** Reported: Media.net, Associate Product Manager round 3.[^34] Way in: there are three parties, the viewer, the advertiser and YouTube.
-4. **"A fintech plans an ads platform. Pick the first brand segment and give a two-year scale-up plan."** Reported: Navi, GTM (go-to-market) round 1.[^35] Way in: start with a wedge, then supply, demand and measurement; say you assume app traffic.
-5. **"Estimate the ad revenue of Facebook in India."** Reported: Epifi, Product Manager round 1.[^36] Way in: size it from users upward and from the ad market downward, then compare.
-6. **"How much should a travel site bid per click for Delhi to Mumbai flights on Google Ads?"** Reported in an interview, company not printed.[^37] Way in: a bid is capped by what a click is worth.
-7. **"Segment Nykaa's audience and lift engagement for a sale day such as Pink Friday."** Reported: Nykaa, Retention Marketing rounds 1 and 2.[^38] Way in: segment, trigger, channel and offer, checked against a group you hold back.
-8. **"The open rate of a shopping app's push notifications fell. Find the cause."** Casebook prompt.[^39] Way in: check the sends were delivered before you blame behaviour.
-9. **"Google Ads click-through rate rose 25% in one category. Quality or a bug?"** Practice.[^40] Way in: treat a sudden jump as a bug until conversions say otherwise; check clicks and impressions separately.
-10. **"Search relevance and ad revenue pull against each other on one results page. Set the metrics."** Practice.[^41] Way in: one shared scoreboard, with a floor on quality.
+1. **"How would you rank search ads for Google Search?"** Reported at Media.net, Product Manager round 2.[^32] The bid alone can't set the order. You have to balance the searcher, the advertiser and Google.
+2. **"What is the biggest threat to ads now that AI is in the picture?"** Reported at Media.net, Product Manager round 1.[^33] List the threats, then pick one by its size, its speed and who is exposed. Finish with what would change your mind.
+3. **"Redesign the Skip Ad button on YouTube."** Reported at Media.net, Associate Product Manager round 3.[^34] The viewer, the advertiser and YouTube all want something different from that button, so I'd say what each one wants before drawing anything.
+4. **"A fintech plans an ads platform. Pick the first brand segment and give a two-year scale-up plan."** Reported at Navi, GTM (go-to-market) round 1.[^35] Start with one narrow segment, then build out supply, demand and measurement. Say out loud that you're assuming the app has the traffic.
+5. **"Estimate the ad revenue of Facebook in India."** Reported at Epifi, Product Manager round 1.[^36] I'd size it twice, from users upward and from the ad market downward, and compare the two.
+6. **"How much should a travel site bid per click for Delhi to Mumbai flights on Google Ads?"** Reported by a candidate, though the casebook doesn't name the company.[^37] Work out what a click is worth to the site, because that caps the bid.
+7. **"Segment Nykaa's audience and lift engagement for a sale day such as Pink Friday."** Reported at Nykaa, Retention Marketing rounds 1 and 2.[^38] Go through segment, trigger, channel and offer, and hold back a group so you can tell whether it worked.
+8. **"The open rate of a shopping app's push notifications fell. Find the cause."** From the IIM Bangalore casebook.[^39] Check that the notifications were delivered before you blame behaviour.
+9. **"Google Ads click-through rate rose 25% in one category. Quality or a bug?"** A jump that sudden is a bug until conversions say otherwise, so look at clicks and impressions separately.[^40]
+10. **"Search relevance and ad revenue pull against each other on one results page. Set the metrics."** Put both on one shared scoreboard, with a floor that quality can't drop below.[^41]
 
 ## Go deeper
 

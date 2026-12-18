@@ -19,10 +19,6 @@ tags: [industry-playbook, payments-and-fintech, upi, npci, payment-aggregators]
 
 Part of the [Payments and UPI](#i01-payments-upi) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
 First, the "Test yourself first" answers in one line each, so you can check yourself.
@@ -315,7 +311,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 Do these aloud, timed. Record yourself if you can.
 
-1. **Fee arithmetic, 3 minutes.** On a ₹10,000 UPI merchant payment above ₹2,000 the fee is 0.4%, so ₹40. Split it with the reported (unconfirmed) 40/30/20/10 rule: ₹16 issuer bank, ₹12 acquirer bank, ₹8 app, ₹4 the app's supporting bank. Then say who gains from the fee and who loses, and why the cap at ₹300 starts to bind only at ₹75,000.[^4]
+1. **Fee arithmetic, 3 minutes.** On a ₹10,000 UPI merchant payment above ₹2,000 the fee is 0.4%, so ₹40. Split it with the reported 40/30/20/10 rule: ₹16 issuer bank, ₹12 acquirer bank, ₹8 app, ₹4 the app's supporting bank. Then say who gains from the fee and who loses, and why the cap at ₹300 starts to bind only at ₹75,000.[^4]
 2. **Improve drill, 8 minutes.** Improve PhonePe for students. Segment first, pick the pain that costs the most trust, then the fix. Finish with one metric and one risk.
 3. **RCA drill, 10 minutes.** Completion fell 10% for one bank. Say your first five questions and the first three cuts of data, in order, before any hypothesis.
 4. **Stance drill, 6 minutes.** Two minutes each: argue that the 30% cap helps India, argue that it hurts users, then pick a side and say what evidence would change your mind.
@@ -341,7 +337,7 @@ A: 24,068.38 million payments worth ₹29,37,396.67 crore, with 756 banks live (
 Q: What is the status of the UPI merchant fee as of 30 Oct 2026?
 A: Announced 15 Sep (0.4% above ₹2,000, capped at ₹300), start deferred on 13 Oct to immediately after Diwali (8 Nov), date not notified.
 Q: Split ₹40 of fee on a ₹10,000 payment.
-A: Reported split (ET BFSI, not confirmed by an official source): ₹16 issuer bank, ₹12 acquirer bank, ₹8 app, ₹4 the app's supporting bank (40/30/20/10).
+A: Split as reported by ET BFSI, with no official confirmation: ₹16 issuer bank, ₹12 acquirer bank, ₹8 app, ₹4 the app's supporting bank (40/30/20/10).
 Q: Who is exempt from the fee?
 A: P2P payments and small merchants up to ₹1 lakh a month on QR stay at zero; credit-linked UPI is not covered.
 Q: What is the 30% cap and its deadline?
@@ -363,7 +359,6 @@ A: $1.9 trillion in volume, up 34%, and a $159 billion tender valuation on 24 Fe
 Q: Where does the UPI merchant fee stand?
 A: A 0.4% fee on merchant payments above ₹2,000 was announced on 15 Sep 2026 and deferred on 13 Oct; no new date had been notified by the end of November.
 :::
-
 
 ::: sources
 Built on:

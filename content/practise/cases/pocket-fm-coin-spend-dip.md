@@ -25,18 +25,18 @@ answer_status: none
 
 # Find why coins spent per paying listener fell a tenth
 
-In 30 minutes you practise questioning a spend metric before chasing its cause, then judging whether a dip in coins is a loss for Pocket FM at all. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+Coin spend has dipped, and your first instinct will be to find out why. Before that, you'll practise questioning the metric itself, and asking whether a dip in coins is a loss for Pocket FM at all. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are the PM at Pocket FM. Coins spent per paying listener are down about a tenth over the last three weeks. What is going on?"
 
-**Setting.** Pocket FM, the audio series app where listeners buy coins to open episodes. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Streaming, music and entertainment brief](#i09-streaming-music-entertainment) covers how audio apps earn.
+**Setting.** Pocket FM, the audio series app where listeners buy coins to open episodes. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For how audio apps earn, read the [Streaming, music and entertainment brief](#i09-streaming-music-entertainment).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it, and give a gated fact only when they say why they want it. Every number is invented for this case, and the numbers add up with each other.
+Release a fact only when the candidate asks for it, or for something close to it, and give a gated fact only when they say why they want it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -64,20 +64,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About 22 minutes in: "The chief financial officer (CFO) says only total revenue per payer matters. The growth lead wants the pass pushed even harder. You get one change before Friday. Which, and why?" A strong candidate picks one change with a stated criterion, usually settling which number both sides are arguing from, and says what data would move them next.
+- About 22 minutes in: "The chief financial officer (CFO) says only total revenue per payer matters. The growth lead wants the pass pushed even harder. You get one change before Friday. Which, and why?" A strong candidate picks one change with a stated criterion, usually settling which number both sides are arguing from. Then they say what data would change their mind.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you question the metric before you hunt for a cause, and whether you check what a fall in one metric means for the business before you act on it.
+A metric can fall without the business losing anything. The interviewer is checking whether you question the number before you hunt for a cause, and whether you find out what the fall means for Pocket FM before you act on it.
 
 ### 2. The shape of a good answer
 
@@ -85,20 +84,20 @@ Whether you question the metric before you hunt for a cause, and whether you che
 |---|---|---|
 | Clarify and measure | What exactly is counted, is anything left out, and was it a step or a drift? | About a tenth |
 | Split and bucket | Which parts multiply into the metric, and which buckets of cause come first, given the shape? | About a sixth |
-| Narrow | Which tier, language or platform holds the dip, and what changed for them? | About a quarter |
-| Land and size | Does my cause, in round figures, explain the whole headline? | About a sixth |
+| Narrow | Which tier, language or platform does the dip come from, and what changed for them? | About a quarter |
+| Conclude and size | Does my cause, in round figures, explain the whole headline? | About a sixth |
 | Is it a loss | What happened to total revenue per payer? | About a tenth |
 | Act | What do I do tomorrow and this quarter, with a target and a stop number? | About a sixth |
 | Close | Do I say whether the business lost money, how sure I am, and what I change first? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which cut first | Language, platform, new users, or spend tier | A cut you can justify before you see it, saying what each result would tell you |
-| What kind of cause | A bug, churn, a price change, content, or a change in how people pay | One that fits a one-week step, flat payers and flat listening together |
-| Loss or shift | Treat the drop as lost money, or check total revenue first | Checking revenue including every way of paying before calling it a problem |
-| What to do about the change | Roll it back, push it harder, or measure and test | A decision on the net number, with a test of price or exposure and a trigger to pull back |
+| Which split first | Language, platform, new users, or spend tier | You can justify it before you see it, and say what each result would tell you |
+| What kind of cause | A bug, churn, a price change, content, or a change in how people pay | It fits a one-week step, flat payers and flat listening together |
+| Loss or shift | Treat the drop as lost money, or check total revenue first | You checked revenue, including every way of paying, before calling it a problem |
+| What to do about the change | Roll it back, push it harder, or measure and test | You decided on the net number, with a test of price or exposure and a trigger to pull back |
 
 ### 4. Numbers worth reaching for
 
@@ -109,13 +108,13 @@ Whether you question the metric before you hunt for a cause, and whether you che
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to read the shape of the dip first: a one-week step with flat payers and flat listening rules out whole families of cause before any cut. They ask for each cut with a reason, and they check the newest changes before older ones. Before calling it a problem, they ask what the business earned in total, across every way of paying. They decide on the net number and test any change rather than reverse it on the strength of one metric.
+Strong answers tend to read the shape of the dip first, because a one-week step with flat payers and flat listening rules out whole families of cause before you split anything. They ask for each split with a reason, and they check the newest changes before older ones. Before calling it a problem, they ask what the business earned in total, across every way of paying. They decide on the net number, and they test a change before reversing it on the strength of one metric.
 
 ### 6. Traps
 
 - Treating the metric as the business: ask whether any revenue sits outside it.
-- Asking for cuts with no reason: say what each cut would tell you.
-- A cause with no killing check: name the result that would make you drop it.
+- Asking for data with no reason: say what each split would tell you.
+- A cause you can't rule out: say which result would make you drop it.
 - Reversing a change on the coin number alone: size the net effect first.
 - A target with no unit or window: say how much, measured how, by when.
 
@@ -123,7 +122,7 @@ Strong answers tend to read the shape of the dip first: a one-week step with fla
 
 - Did I ask how the metric is defined and what it leaves out?
 - Did I split the metric before listing causes?
-- Did I give a reason for every cut I asked for?
+- Did I give a reason for every split I asked for?
 - Did my sizing explain the whole headline in round figures?
 - Did I check total revenue before calling it a loss?
 - Did my target and stop number use a number the CFO would accept, with units and a window?
@@ -131,15 +130,15 @@ Strong answers tend to read the shape of the dip first: a one-week step with fla
 
 ## Score yourself
 
-This is a root cause case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a root cause case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Asks for four cuts at once with no reason | Splits the metric, asks for each cut with a reason, and lets each answer change direction |
+| Investigation | Asks for four splits at once with no reason | Splits the metric, asks for each split with a reason, and lets each answer change direction |
 | Metric judgment | Takes coins per payer as the business number | Asks what the metric leaves out and moves to the number the business actually banks |
-| Execution | Reverses the latest change on one metric | Tests the change on price or reach against a holdout, and names the drop that triggers a pull-back |
+| Execution | Reverses the latest change on one metric | Tests the change on price or reach against a holdout, and says which drop triggers a pull-back |
 | Communication | Lists every bucket with no order | Says the plan once, then the cause in one line and how sure they are |
-| Curiosity | Stops at the group where the dip sits | Asks why those listeners changed behaviour, and how to tell a move from a loss |
+| Curiosity | Stops at the group where the dip shows up | Asks why those listeners changed behaviour, and how to tell a move from a loss |
 
 ::: sources
 Built on:

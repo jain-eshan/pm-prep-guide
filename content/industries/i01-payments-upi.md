@@ -8,7 +8,7 @@ level: playbook
 status: spot-checked
 as_of: 2026-12-02
 edited: 2026-12-17
-summary: "How India's payment network, apps and gateways make money, what the UPI merchant fee and the 30 percent cap do to the fight, who the players are, and the questions you will get."
+summary: "How India's payment network, apps and gateways make money, why the UPI merchant fee and the 30 percent cap matter, who the players are, and the questions you're likely to get."
 prereqs: []
 group: industries
 industry: i01-payments-upi
@@ -18,24 +18,21 @@ tags: [industry-playbook, payments-and-fintech, upi, npci, payment-aggregators]
 
 # Payments and UPI
 
-Read this before any interview at a payments company, or any case that touches UPI (Unified Payments Interface), India's instant bank-to-bank payment system. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources, updated 2 Dec.
-:::
+If you're interviewing at a payments company, or you get a case that touches UPI (Unified Payments Interface), India's instant bank-to-bank payment system, expect to be asked how these apps make money when UPI is free. This brief takes about 15 minutes and covers how the money moves, who earns what, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** move money between two people or businesses, safely and in seconds. In India that mostly means UPI, a payment network run by NPCI (the National Payments Corporation of India) that costs the payer nothing. Apps such as PhonePe, Google Pay and Paytm sit on top for consumers; gateways such as Razorpay, Juspay, Cashfree and Pine Labs serve merchants.
+- **The job:** move money between two people or businesses, safely and in seconds. In India that mostly means UPI, a payment network run by NPCI (the National Payments Corporation of India) that costs the payer nothing. Consumers use it through apps such as PhonePe, Google Pay and Paytm. Merchants use gateways such as Razorpay, Juspay, Cashfree and Pine Labs.
 - **The scale:** 24.72 billion UPI payments worth ₹31.13 lakh crore in November 2026,[^1] a record 824 million a day.[^2]
-- **The money:** the law has barred fees on UPI payments since 2020,[^3] so apps earn from what they sell around the payment: loans, insurance, devices and ads. Gateways earn fees on cards and online checkout.
-- **The fight now:** a 0.4% fee on merchant payments above ₹2,000 was announced on 15 Sep 2026, deferred on 13 Oct, and had no new date at the end of November.[^4] A cap of 30% on any one app's share is due on 31 Dec 2026; a third deferral is reported but not confirmed.[^5]
-- **Say in an interview:** apps earn nothing per UPI payment, so they compete on trust, success rate and what they sell on top. The fee would change which merchants are worth serving. A gateway wins when merchants never have to think about payments.
-- **Anchors:** PhonePe, Google Pay, Paytm, Razorpay, CRED and NPCI itself.
+- **The money:** the law has barred fees on UPI payments since 2020,[^3] so apps earn from what they sell around the payment, which is loans, insurance, devices and ads. Gateways earn fees on cards and online checkout.
+- **What's changing:** a 0.4% fee on merchant payments above ₹2,000 was announced on 15 Sep 2026, deferred on 13 Oct, and had no new date at the end of November.[^4] A cap of 30% on any one app's share is due on 31 Dec 2026, and there are reports it may be deferred a third time.[^5]
+- **Companies to know:** PhonePe, Google Pay, Paytm, Razorpay, CRED and NPCI itself.
+
+If I had one minute on this industry in an interview, I'd say that apps earn nothing per UPI payment, so they compete on trust, success rate and what they can sell on top. I'd add that the fee would change which merchants are worth serving, and that a gateway does well when its merchants never have to think about payments.
 
 ## How the money flows
 
-A ₹150 chai payment passes through four parties and ends with a confirmation. Today none of them charges the shop:
+Take a ₹150 chai payment. It passes through four parties and ends with a confirmation, and today none of them charges the shop:
 
 ```diagram
 type: flow
@@ -48,7 +45,7 @@ steps:
   - Confirmation | The shop's speaker box says "received" and the payer sees success
 ```
 
-Nobody earns on the payment itself. Since 1 Jan 2020 the law has barred charges on UPI,[^3] and the government pays banks and apps an incentive instead: ₹3,631 crore in FY24 (the financial year to March 2024),[^6] and ₹2,000 crore budgeted for FY27.[^7] The money comes from what sits around the payment:
+Nobody earns on the payment itself. Since 1 Jan 2020 the law has barred charges on UPI,[^3] and the government pays banks and apps an incentive instead: ₹3,631 crore in FY24 (the financial year to March 2024),[^6] and ₹2,000 crore budgeted for FY27.[^7] Companies make their money on the things around it:
 
 | Revenue line | Who pays | Example |
 |---|---|---|
@@ -57,9 +54,9 @@ Nobody earns on the payment itself. Since 1 Jan 2020 the law has barred charges 
 | Gateway fees on cards and online checkout | Merchants | Gateway commissions were ₹481 crore of Cashfree's ₹640 crore FY25 revenue[^9] |
 | The new UPI fee, called the MDR (merchant discount rate): a charge the shop pays on each payment | Merchants paid above ₹2,000 | 0.4%, capped at ₹300; a flat ₹5 for railways, telecom, insurance, fuel and farm inputs. Not yet in force[^10] |
 
-The one sentence to remember: **the payment brings in the users, and the money comes from selling them other things.** PhonePe earned ₹7,920 crore of operating revenue in FY26 while spending ₹1,907 crore on payment processing and ₹956 crore on advertising and promotion.[^11]
+**The payment brings in the users, and the money comes from selling them other things.** If you remember one line from this brief, I'd pick that one. PhonePe earned ₹7,920 crore of operating revenue in FY26 while spending ₹1,907 crore on payment processing and ₹956 crore on advertising and promotion.[^11]
 
-If the fee starts, ET BFSI, the Economic Times' banking and finance desk, reports the split as 40% to the customer's bank, 30% to the shop's bank, 20% to the UPI app and 10% to the bank behind the app; NPCI has not confirmed it. On a ₹10,000 payment that is ₹40: ₹16, ₹12, ₹8 and ₹4. Gateways have no fixed share and are negotiating for part of the shop's bank's slice.[^12]
+You may be asked who gets the new fee if it starts. ET BFSI, the Economic Times' banking and finance desk, reports 40% to the customer's bank, 30% to the shop's bank, 20% to the UPI app and 10% to the bank behind the app, though NPCI hasn't confirmed it. On a ₹10,000 payment that is ₹40, split ₹16, ₹12, ₹8 and ₹4. Gateways have no fixed share and are negotiating for part of the shop's bank's slice.[^12]
 
 ## The players
 
@@ -79,16 +76,16 @@ UPI shares are for October 2026, from NPCI data.[^13]
 
 Full breakdowns: [PhonePe](#i01-payments-upi-companies~phonepe), [Google Pay](#i01-payments-upi-companies~google-pay), [Paytm](#i01-payments-upi-companies~paytm), [Razorpay](#i01-payments-upi-companies~razorpay), [CRED](#i01-payments-upi-companies~cred), [UPI and the NPCI rails](#i01-payments-upi-companies~upi-and-the-npci-rails), [UPI Circle](#i01-payments-upi-companies~upi-circle), [Stripe](#i01-payments-upi-companies~stripe), [Navi](#i01-payments-upi-companies~navi) and [Amazon Pay India](#i01-payments-upi-companies~amazon-pay-india). [Short cards](#i01-payments-upi-companies~short-cards) for 24 more.
 
-The top two apps hold about 77% of UPI payments, against 85% two years ago.[^5] The cap is meant to spread that further, and Reuters reports the fee income may help the leaders instead.[^23] Any app is one tap from being replaced, so trust and habit protect the leaders more than features do.
+The top two apps hold about 77% of UPI payments, against 85% two years ago.[^5] The cap is meant to spread that further, though Reuters reports the fee income may help the leaders instead.[^23] Any of these apps can be replaced in one tap, so I'd put the leaders' hold down to trust and habit more than features.
 
 ## What PMs here worry about
 
-- **Failed payments.** The IIM Ahmedabad (IIMA) prep book puts a healthy success rate above 95%.[^24] At about 25 billion payments a month, each point of success rate is some 250 million payments, so PMs watch failures by bank and by app version every day.
-- **"Debited, not credited".** The window when money has left one account and not reached the other is where trust breaks. The product question is what to show in the first ten seconds and what refund time to promise.
-- **Fraud and scams.** Fake payment requests (a scammer sends a request to pay, and the victim approves it thinking they will receive money), screen-sharing scams, and mule accounts (bank accounts rented out to move stolen money). Every new feature, such as UPI Lite or credit on UPI, is also a new place to scam.
-- **Merchants.** Paytm alone has 1.64 crore merchants on paid device subscriptions,[^8] and each needs onboarding that works, a speaker box that stays online, and settlement a small shop can follow.
-- **Rules that move.** The fee came with a month's notice and was deferred two days before it started.[^25] The cap, first announced in Nov 2020, has been pushed back twice.[^5] Products here are built to switch on and off when rules change.
-- **Clutter.** A payments app that also sells loans, gold and insurance gets crowded fast, and the IIMA prep book's advice is to design the failure flow before the success flow.[^26]
+- **Failed payments.** The IIM Ahmedabad (IIMA) prep book puts a healthy success rate above 95%.[^24] At about 25 billion payments a month, one point of success rate is some 250 million payments. That's why PMs watch failures by bank and by app version every day.
+- **"Debited, not credited".** The money has left one account and hasn't reached the other, and the user has no idea where it went. This is where people stop trusting an app. The PM has to decide what to show in the first ten seconds and what refund time to promise.
+- **Fraud and scams.** The common ones are fake payment requests (a scammer sends a request to pay, and the victim approves it thinking they will receive money), screen-sharing scams, and mule accounts (bank accounts rented out to move stolen money). Every new feature, such as UPI Lite or credit on UPI, also gives scammers something new to try.
+- **Merchants.** Paytm alone has 1.64 crore merchants on paid device subscriptions.[^8] Each one needs onboarding that works, a speaker box that stays online, and settlement a small shop can follow.
+- **Rules that keep changing.** The fee came with a month's notice and was deferred two days before it started.[^25] The cap, first announced in Nov 2020, has been pushed back twice.[^5] So teams build features they can switch on and off when the rules change.
+- **Clutter.** A payments app that also sells loans, gold and insurance gets crowded fast. The IIMA prep book's advice is to design the failure flow before the success flow.[^26]
 
 ## Metrics that matter
 
@@ -97,7 +94,9 @@ The top two apps hold about 77% of UPI payments, against 85% two years ago.[^5] 
 | A UPI app | Monthly paying users, or payments per active user | New users who make a first payment, success rate, repeat rate, share of users who also take a loan or insurance | Fraud losses, complaints, time stuck in pending |
 | A gateway | Value of successful payments | Success rate by bank and by method, merchants who go live, uptime | Cost per payment, chargebacks (payments reversed after a customer dispute) |
 
-The IIMA prep book gives anchors you can use in an interview: a success rate above 95%, uptime of 99.95%, and lifetime value above three times the cost of acquiring a user.[^24] They are one prep book's rules of thumb, so say them that way. When a payments number falls, walk this tree from the top:
+If you need a number to compare against in an interview, the IIMA prep book gives three: a success rate above 95%, uptime of 99.95%, and lifetime value above three times the cost of acquiring a user.[^24] They're one book's rules of thumb, so say that when you use them.
+
+When you're asked why a payments number fell, I'd walk down this tree from the top:
 
 ```diagram
 type: tree
@@ -118,25 +117,25 @@ tree: |
 
 ## Questions you will get
 
-Reported questions name the company where a candidate was asked. The [questions page](#i01-payments-upi-questions) has all 53, with sources and a way into each.
+The first five were reported by candidates, the next two come from casebooks, and I've added the last three for practice. The [questions page](#i01-payments-upi-questions) has all 53, with sources and a way into each.
 
-1. **"As the WhatsApp PM, how would you grow WhatsApp Pay's share?"** Reported at Acko.[^27] Way in: reach is solved, habit and a merchant use case are not. Start with sellers who already take orders in chat.
-2. **"Raise a checkout's conversion rate from 25%."** Reported at Razorpay.[^28] Way in: size the drop before the Pay button and the drop after it before you fix anything. [Run it as a case](#razorpay-checkout-conversion).
-3. **"Write a concept note on cross-border payments."** Reported at Razorpay, as a take-home task before the interview.[^28] Way in: pick one corridor and one user, such as freelancers paid from abroad, and say how the money moves and who earns.
-4. **"With $1 million and 12 months, launch an offline payment device for small merchants."** Reported at Pine Labs.[^29] Way in: sell a subscription and let the device ride on it; field agents decide whether it spreads.
-5. **"Postpaid payments conversion has fallen. Diagnose it."** Reported at Paytm.[^30] Way in: split by step (eligibility, approval, first use) and look for a recent change at the lending partner.
-6. **"PhonePe transactions fell 12%, with third-party apps involved."** From the IIM Calcutta casebook.[^31] Way in: first ask what "third-party apps" means here, since it could be apps that use PhonePe's payment service or rival UPI apps. Then walk the tree above: attempts or success rate first, then measurement.
-7. **"30% of PhonePe users churn after three months."** From the XLRI casebook.[^32] Way in: define churn first, then cut by how users arrived and what they first paid for.
-8. **"The 0.4% fee starts next week and you run Google Pay. What do you do in the first 60 days?"** This guide's practice prompt. Way in: find the merchants whose typical payment is above ₹2,000, then watch for payments split to dodge the fee.
-9. **"Reported UPI fraud losses rose 20% in a quarter while volume was flat."** This guide's practice prompt. Way in: split by fraud type (fake requests, mule accounts, account takeover) before you suggest any fix.
-10. **"Should a UPI app lend from its own balance sheet or distribute bank credit?"** This guide's practice prompt. Way in: distribution is quick and needs little capital; lending earns more but carries the losses. Pick one and say what would change your mind.
+1. **"As the WhatsApp PM, how would you grow WhatsApp Pay's share?"** Reported at Acko.[^27] WhatsApp already has the reach. What it lacks is the habit and a reason for merchants to use it, so I'd start with sellers who already take orders in chat.
+2. **"Raise a checkout's conversion rate from 25%."** Reported at Razorpay.[^28] Before you fix anything, find out how many people drop off before the Pay button and how many after it. [Run it as a case](#razorpay-checkout-conversion).
+3. **"Write a concept note on cross-border payments."** Reported at Razorpay, as a take-home task before the interview.[^28] Pick one corridor and one user, such as freelancers paid from abroad, and say how the money moves and who earns.
+4. **"With $1 million and 12 months, launch an offline payment device for small merchants."** Reported at Pine Labs.[^29] I'd sell a subscription and let the device come with it. Spend time on the field agents too, because they decide whether it spreads.
+5. **"Postpaid payments conversion has fallen. Diagnose it."** Reported at Paytm.[^30] Split it by step (eligibility, approval, first use) and look for a recent change at the lending partner.
+6. **"PhonePe transactions fell 12%, with third-party apps involved."** From the IIM Calcutta casebook.[^31] Ask what "third-party apps" means here, since it could be apps that use PhonePe's payment service or rival UPI apps. Then use the tree above: attempts or success rate first, then measurement.
+7. **"30% of PhonePe users churn after three months."** From the XLRI casebook.[^32] Define churn first. Then cut by how users arrived and what they first paid for.
+8. **"The 0.4% fee starts next week and you run Google Pay. What do you do in the first 60 days?"** Find the merchants whose typical payment is above ₹2,000, then watch for payments being split to dodge the fee.
+9. **"Reported UPI fraud losses rose 20% in a quarter while volume was flat."** Split by fraud type (fake requests, mule accounts, account takeover) before you suggest any fix.
+10. **"Should a UPI app lend from its own balance sheet or distribute bank credit?"** Distribution is quick and needs little capital. Lending earns more, but you carry the losses. Pick one and say what would change your mind.
 
 ## Go deeper
 
-- [Industry primer](#i01-payments-upi-primer): the full money flow, the MDR debate step by step, credit on UPI, the technology stack, teen and family payments, the last 24 months in dated bullets, and a way into the big strategic questions.
+- [Industry primer](#i01-payments-upi-primer): the full money flow, the MDR debate step by step, credit on UPI, the technology stack, teen and family payments, the last 24 months in dated bullets, and how to approach the big strategy questions.
 - [Companies](#i01-payments-upi-companies): 21 players in one table, then full breakdowns of PhonePe, Google Pay, Paytm, Razorpay, CRED, the NPCI rails, UPI Circle, Stripe, Navi and Amazon Pay.
 - [Questions and drills](#i01-payments-upi-questions): all 53 questions with sources, a way into each, and timed drills.
-- [Voices and operators](#i01-payments-upi-voices): what founders and operators have said in public, with links, and notes from subscriber articles.
+- [Voices and operators](#i01-payments-upi-voices): what founders and operators have said in public, with links.
 
 ::: sources
 Built on:

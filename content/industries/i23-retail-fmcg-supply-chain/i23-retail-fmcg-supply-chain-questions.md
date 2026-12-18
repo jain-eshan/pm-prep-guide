@@ -19,13 +19,9 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 
 Part of the [Retail, FMCG and supply chain](#i23-retail-fmcg-supply-chain) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts that candidates report in the BTC Handbook 2026 (BTC-HB26), its 2025 edition (BTC-HB25) and the casebooks, plus Aced-bank questions that fit this industry and a set written for this guide on HUL, DMart, Flipkart Minutes, Delhivery, Porter, Shiprocket, Ninjacart, Costco and the kirana chain, all reworded. Rows marked "Reported" come from candidate write-ups on the page named, and the company shows only where the page names it. "Handbook practice list" rows are the book's own drills, "Casebook" rows come from a casebook transcript or concept page, "Aced bank" rows are questions that candidates reported on Aced (last-asked dates as the bank shows them, questions only, no Aced answers used), and "Own seed" rows are the guide's and not reported anywhere. No book holds answers, so every way in here is this guide's own. Page numbers are the PDF page numbers.
+Start with the rows marked "Reported", because candidates say they were asked those in interviews. The others are for practice. They come from handbooks, casebooks and Aced, or were added here, and the row tells you which. Page numbers are the PDF page numbers.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -47,7 +43,7 @@ These are prompts that candidates report in the BTC Handbook 2026 (BTC-HB26), it
 | 16 | Design | Design billing machine software for retail stores and supermarkets such as Reliance and DMart | Casebook example, IIMB Sigma (Sprinklr) | IIMB Sigma PM Casebook 2025-26, p.10 |
 | 17 | Metrics | You are the digital PM of BigBasket: which metrics do you track | Casebook example, IIMA ProdMan | IIMA ProdMan PrepBook 2025-26, p.275 |
 | 18 | Strategy | Design a loyalty programme across Tata group brands (Titan, Taj, Tanishq, autos) and comment on technical feasibility | Casebook worked example, IIMA ProdMan | IIMA ProdMan PrepBook 2025-26, p.267 |
-| 19 | Pricing | A new value grocery chain opens in a Tier 2 city: promise everyday low prices like DMart, or run discounts | Own seed, built from the economy-pricing page | XLRI Prometheus PM Casebook 2025, p.68 |
+| 19 | Pricing | A new value grocery chain opens in a Tier 2 city: promise everyday low prices like DMart, or run discounts | Practice, built from the economy-pricing page | XLRI Prometheus PM Casebook 2025, p.68 |
 | 20 | Strategy | You are a PM at Walmart building a new fulfilment centre: what products do you stock | Aced bank, Walmart Labs, last asked 2023-11 | [Aced question](https://www.aced.io/questions/3379) |
 | 21 | Strategy | You are a PM at Trader Joe's and sales are falling in cities where Instacart and Blue Apron are active: what do you do | Aced bank, last asked 2024-01 | [Aced question](https://www.aced.io/questions/3654) |
 | 22 | Strategy | You are a PM at Amazon and Walmart is entering your country: how do you respond (answer it for India, where Walmart owns Flipkart) | Aced bank, PayPal, last asked 2025-12 | [Aced question](https://www.aced.io/questions/5800) |
@@ -55,18 +51,18 @@ These are prompts that candidates report in the BTC Handbook 2026 (BTC-HB26), it
 | 24 | Execution | Merchants list products on a marketplace but do not deliver: how do you solve it | Aced bank, India tag, Paytm, last asked 2022-01 | [Aced question](https://www.aced.io/questions/1875) |
 | 25 | Estimation | A grocery chain opens its first store in a new city: what ratio of self-checkout kiosks to cashier counters | Aced bank, Google, last asked 2024-10 | [Aced question](https://www.aced.io/questions/4435) |
 | 26 | Design | Design a product for retailers that raises advertiser ROI (retail media; the [ad tech](#i15-adtech-martech) brief holds ads) | Aced bank, Flipkart, last asked 2025-02 | [Aced question](https://www.aced.io/questions/4921) |
-| 27 | Estimation | How many e-commerce parcels does India ship in a month | Own seed (the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief holds parcels) | own seed, not reported |
-| 28 | Estimation | What does a typical FMCG distributor serving 500 kirana outlets earn a month, and how much capital does it tie up | Own seed (AICPDF margin dispute) | own seed, not reported |
-| 29 | Estimation | How many trips a day does an intra-city truck marketplace do in Bengaluru | Own seed | own seed, not reported |
-| 30 | RCA | A D2C seller on a shipping aggregator sees its return-to-origin rate jump from 12 to 18 percent in a month | Own seed (Shiprocket, COD and RTO; the [payments and UPI](#i01-payments-upi) brief holds COD) | own seed, not reported |
-| 31 | Metrics | Set the north star and guardrails for an express parcel network such as Delhivery | Own seed | own seed, not reported |
-| 32 | Strategy | Quick commerce is doubling every quarter for HUL while distributors protest: how should HUL respond | Own seed (the [quick commerce](#i04-quick-commerce-grocery) brief holds quick commerce) | own seed, not reported |
-| 33 | Pricing | GST on soap fell from 18 to 5 percent: cut the price, add grams, or hold the pack price | Own seed | own seed, not reported |
-| 34 | GTM | Costco wants to enter India: where, with what, and how do you know it works | Own seed | own seed, not reported |
-| 35 | Improve | Improve Flipkart Minutes for a Tier 2 city customer | Own seed (the [quick commerce](#i04-quick-commerce-grocery) brief holds quick commerce) | own seed, not reported |
-| 36 | Strategy | Ninjacart loses about 16 paise on every rupee of revenue: how does it reach profit | Own seed (the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief holds agritech) | own seed, not reported |
-| 37 | Pricing | Diesel rose Rs 7.5 a litre: how should a truck marketplace like Porter change fares and driver payouts | Own seed | own seed, not reported |
-| 38 | AI | Where would you use AI in an express parcel network, and how do you prove it pays | Own seed | own seed, not reported |
+| 27 | Estimation | How many e-commerce parcels does India ship in a month | Practice (the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief holds parcels) | Practice, not reported |
+| 28 | Estimation | What does a typical FMCG distributor serving 500 kirana outlets earn a month, and how much capital does it tie up | Practice (AICPDF margin dispute) | Practice, not reported |
+| 29 | Estimation | How many trips a day does an intra-city truck marketplace do in Bengaluru | Practice | Practice, not reported |
+| 30 | RCA | A D2C seller on a shipping aggregator sees its return-to-origin rate jump from 12 to 18 percent in a month | Practice (Shiprocket, COD and RTO; the [payments and UPI](#i01-payments-upi) brief holds COD) | Practice, not reported |
+| 31 | Metrics | Set the north star and guardrails for an express parcel network such as Delhivery | Practice | Practice, not reported |
+| 32 | Strategy | Quick commerce is doubling every quarter for HUL while distributors protest: how should HUL respond | Practice (the [quick commerce](#i04-quick-commerce-grocery) brief holds quick commerce) | Practice, not reported |
+| 33 | Pricing | GST on soap fell from 18 to 5 percent: cut the price, add grams, or hold the pack price | Practice | Practice, not reported |
+| 34 | GTM | Costco wants to enter India: where, with what, and how do you know it works | Practice | Practice, not reported |
+| 35 | Improve | Improve Flipkart Minutes for a Tier 2 city customer | Practice (the [quick commerce](#i04-quick-commerce-grocery) brief holds quick commerce) | Practice, not reported |
+| 36 | Strategy | Ninjacart loses about 16 paise on every rupee of revenue: how does it reach profit | Practice (the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief holds agritech) | Practice, not reported |
+| 37 | Pricing | Diesel rose Rs 7.5 a litre: how should a truck marketplace like Porter change fares and driver payouts | Practice | Practice, not reported |
+| 38 | AI | Where would you use AI in an express parcel network, and how do you prove it pays | Practice | Practice, not reported |
 
 ### A way into each question
 
@@ -252,7 +248,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B5. Myntra sales fell, stock not in trend (RCA).** BTC Handbook 2026 p.88[^16], Myntra, PM, R1, as reported.[^16]
 - *Asked.* Myntra sales fell. The page records the cause as inventory that is not in trend right now.
 - *Structure.* Sales = traffic x conversion x order value. Cut by category, brand, price band, city. Test assortment: share of in-trend styles, zero-result searches, size gaps. Rule out release and tracking, then external causes, then fix the buy plan.
-- *Bring.* Rotation is the lever: DMart holds 36 days of stock and pays vendors in 11, so about 25 days are self-funded (calculated)[^6][^17]. A search turned up no sourced Myntra assortment figure.
+- *Bring.* Rotation is the lever: DMart holds 36 days of stock and pays vendors in 11, so about 25 days are self-funded (calculated)[^6][^17].
 - *Strong looks like.* The page gives no feedback. Trap: a funnel only, with no assortment cut.
 
 **B6. Four big dark stores or sixteen small ones (Metrics, strategy).** BTC Handbook 2026 p.88[^16], Myntra, PM and PM 2, as reported.[^16]
@@ -378,7 +374,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B26. Swiggy delivery partners in Bangalore (Guesstimate).** BTC Handbook 2026 pp.159, 173[^56], Rupeek, PM, R1, as reported.[^57][^58]
 - *Asked.* How many Swiggy delivery partners are present in Bangalore. The same round asked how to launch Zomato in a tier-2 city; food launch is left to the [quick commerce](#i04-quick-commerce-grocery) brief.
 - *Structure.* Top-down: city households x orders per household per day = daily orders, divided by orders per partner per day. Split active from registered, and peak from off-peak. Bottom-up cross-check by zone.
-- *Bring.* Scale anchor: Shadowfax averaged 2.05 lakh transacting partners nationally in H1 FY26[^59], so one platform in one city is a small share. A search turned up no Swiggy city count.
+- *Bring.* Scale anchor: Shadowfax averaged 2.05 lakh transacting partners nationally in H1 FY26[^59], so one platform in one city is a small share.
 - *Strong looks like.* The page says the panel gave time to think and listened. Trap: counting registered partners.
 
 **B27. Discount perception on Instamart (Design, metrics).** BTC Handbook 2026 pp.159, 174[^60], Swiggy, APM, R1, as reported.[^57][^61]
@@ -496,7 +492,6 @@ A: Maersk Q3 2026 revenue $18.1 billion (+27%), EBITDA $4.7 billion on flat volu
 Q: What are Ninjacart's numbers, and who owns it?
 A: FY25 revenue Rs 1,634 crore (down from Rs 2,007 crore) and loss Rs 256 crore, about 16% of revenue (calculated); Walmart and Flipkart are investors, not owners.[^76]
 :::
-
 
 ::: sources
 Built on:

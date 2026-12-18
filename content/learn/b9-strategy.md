@@ -9,7 +9,7 @@ status: researched-unchecked
 as_of: 2026-10-29
 edited: 2026-12-18
 answer_status: draft
-summary: Answer "should we, how do we respond, what next" with a few chosen lenses, a clear recommendation and the fact that would change your mind.
+summary: Answer "should we, how do we respond, what next" by picking a few lenses, giving one clear recommendation and saying which fact would change your mind.
 prereqs: [a2-toolkit, b4-prioritisation]
 group: question-types
 question_type: strategy
@@ -19,24 +19,24 @@ tags: [strategy, market-entry, trade-offs, competitive-response, vision, build-v
 
 # Product strategy questions
 
-After this page you can take "should we enter X", "how do you respond to Y" or "what next for Z", pick a few lenses, argue one answer and say what would change it. Reading takes about 20 minutes; the practice prompts at the end fill a week.
+"Should Spotify enter audiobooks?" sounds like something you'd need a consulting team and three months to answer, and you'll have a few minutes and almost no data. The interviewer knows that. They want to see you pick the few things that decide it, argue one answer and say what would change your mind. This page covers that for "should we enter X", "how do you respond to Y" and "what next for Z". It takes about 20 minutes to read.
 
 ::: try
 **Test yourself first.** The interviewer says, "Should Spotify enter the audiobook market?" Take 60 seconds, no notes. Write the first three things you would want to know, then your gut answer, yes or no.
 
-The worked answer below returns to this question. Check whether you started with the company's goal or with the market, and whether you committed.
+The worked answer below uses this question. When you get there, check whether you started with the company's goal or with the market, and whether you committed to an answer.
 :::
 
 ## What the interviewer is testing
 
-A strategy question asks you to make a business decision in front of someone with incomplete facts. No single framework covers them all, and one ISB handbook says so plainly. It also differs from a design question, where the interviewer may follow your structure for forty minutes. Here they listen to your opening, jump to the point they find interesting and push there.[^1] So give a clear map in the first minute, then be good wherever they point.
+You're being asked to make a business decision in front of someone, without all the facts. No single framework covers these questions, and one ISB handbook says so plainly. They also run differently from a design question, where the interviewer may follow your structure for forty minutes. Here they listen to your opening, jump to the point they find interesting and push there.[^1] So I'd give a clear map in the first minute, and then be ready to go deep wherever they point.
 
 What gets scored:
-- **Judgement.** You narrow a huge question to the few things that matter.
-- **Commitment.** You land on an answer and defend it.
+- **What you leave out.** You narrow a huge question to the few things that matter.
+- **Commitment.** You give an answer and defend it.
 - **Business sense.** You start from how the company makes money.
-- **Steerability.** You give your plan first, then stay organised when they redirect you.
-- **Updating.** A good argument moves you and a weak one does not.
+- **Whether you can be steered.** You give your plan first, then stay organised when they redirect you.
+- **When you change your mind.** A good argument moves you and a weak one doesn't.
 
 ## The approach
 
@@ -53,7 +53,7 @@ steps:
 
 ### 1. Clarify the goal and the decision
 
-Ask two or three things: what the company wants from this (revenue, retention, defending share or a new line), what the decision is in one sentence, and over how long. The goal changes the answer. "Enter audiobooks" is one question if you want fewer cancellations and another if you want new revenue.[^2][^1] If nobody answers, state your assumption.
+Ask what the company wants from this (revenue, retention, defending share or a new line), what the decision is in one sentence, and over how long. The goal changes the answer: "enter audiobooks" is one question if you want fewer cancellations and another if you want new revenue.[^2][^1] If nobody answers, say what you're assuming.
 
 ::: say
 "Before I answer, what is the goal here? If it's open, I'll assume retention over three years. Tell me if that's off."
@@ -61,9 +61,9 @@ Ask two or three things: what the company wants from this (revenue, retention, d
 
 ### 2. Lay out the options
 
-Most "should we" questions have four: do it fully, do not do it, do a smaller version (one group of users or one city), or get there through a partner or a purchase. Name "do nothing" aloud, because every other option has to beat it. It shows you are choosing among paths.
+Most "should we" questions have four: do it fully, do not do it, do a smaller version (one group of users or one city), or get there through a partner or a purchase. Say "do nothing" aloud, because every other option has to beat it and it shows you're choosing between paths.
 
-On an open question such as "what next?", an Exponent course suggests writing rules that cut options before you list any: one from the business model, one from the market and one that settles the biggest tension. A rule that eliminates nothing is not one. Then brainstorm for a minute or so and cut to three.[^3]
+On an open question such as "what next?", an Exponent course suggests writing rules that cut options before you list any: one from the business model, one from the market and one that settles the biggest tension. If a rule doesn't eliminate anything, it isn't doing its job. Then brainstorm for a minute or so and cut to three.[^3]
 
 ::: say
 "I see four paths, including staying out. I'll compare them and pick one."
@@ -71,7 +71,7 @@ On an open question such as "what next?", an Exponent course suggests writing ru
 
 ### 3. Judge with a few lenses
 
-A lens is one angle you look through. Choose three or four and say why. "This is mostly about capability and money, so I'll spend my time there" sounds like someone who has run something. Twelve headings sound like a template.[^1][^2]
+A lens is one angle you look at the question from. Choose three or four and say why you chose them. "This is mostly about capability and money, so I'll spend my time there" sounds like someone who has run something, while twelve headings sound like a template.[^1][^2]
 
 | Lens | The question underneath | Typical checks |
 |---|---|---|
@@ -82,7 +82,7 @@ A lens is one angle you look through. Choose three or four and say why. "This is
 | Economics | Does the money work at scale? | Revenue per user, cost to serve, payback time |
 | Risks | What kills this? | Law, regulation, operations, execution |
 
-**If the question says "enter",** check three things: the market (size, growth, margins, regulation), the competition (how many, how strong) and your company's fit (expertise, scale, distribution, suppliers, brand promise).[^2] Another book splits it into whether to enter (is it attractive, can we win) and how (build, partner or buy; which segment first; what pace).[^4] A two-by-two makes the call visible.
+**If the question says "enter",** check the market (size, growth, margins, regulation), the competition (how many, how strong) and your company's fit (expertise, scale, distribution, suppliers, brand promise).[^2] Another book splits it into whether to enter (is it attractive, can we win) and how (build, partner or buy; which segment first; what pace).[^4] I'd draw a two-by-two as well, so the interviewer can see why you made the call.
 
 ```diagram
 type: matrix
@@ -98,15 +98,15 @@ items:
   - Online courses | 0.35 | 0.62
 ```
 
-The dots are judgement, so give the reason for each: "ticketing is low on ability because we have no venue relationships." Then the interviewer can challenge the reason.
+Where you put each dot is a judgement call, so give the reason for it: "ticketing is low on ability because we have no venue relationships." Then the interviewer can challenge the reason.
 
-Three older tools are worth knowing by name.
+There are also three older tools you should know by name.
 
-- **Porter's five forces** (rivals, new entrants, substitutes, buyer power, supplier power) asks who holds bargaining power over whom.[^5] Find the force that dominates. In ticketing it is likely suppliers, since venues and artists decide who gets seats.
+- **Porter's five forces** (rivals, new entrants, substitutes, buyer power, supplier power) asks who holds bargaining power over whom.[^5] You don't need to go through all five. Find the one that dominates. In ticketing it is likely suppliers, since venues and artists decide who gets seats.
 - **The Ansoff matrix** sorts growth by whether the product and the customers are new or existing. Risk is highest when both are new.[^5][^6]
-- **Hamilton Helmer's 7 Powers** says lasting advantage needs a benefit (lower cost or higher price than rivals) and a barrier that stops them copying it.[^7] A young company mostly cannot lean on brand yet; the realistic early ones include scale, switching costs, network effects (more users make it more useful) and counter-positioning, a model an incumbent would hurt itself by copying.[^8][^9] Running things well is no barrier, since rivals can imitate it.[^10]
+- **Hamilton Helmer's 7 Powers** says lasting advantage needs a benefit (lower cost or higher price than rivals) and a barrier that stops them copying it.[^7] A young company mostly can't lean on brand yet. The ones it can realistically get early include scale, switching costs, network effects (more users make it more useful) and counter-positioning, which is a model an incumbent would hurt itself by copying.[^8][^9] Running things well doesn't count as a barrier, since rivals can imitate it.[^10]
 
-When you claim an advantage, finish both halves: the benefit is X and the barrier is Y. Gibson Biddle's test from Netflix is close: delight customers in ways that are hard to copy and improve margin.[^11] To compare your product with rivals, one ISB course teaches April Dunford's order: what customers would use instead, what you have that it lacks, the value of that, who cares most, then the market category. The real alternative is often Excel, WhatsApp or living with the problem.[^12]
+So when you claim an advantage, say what the benefit is and what the barrier is. Gibson Biddle's test from Netflix is close: delight customers in ways that are hard to copy and improve margin.[^11] If you need to compare your product with rivals, one ISB course teaches April Dunford's order: what customers would use instead, what you have that it lacks, the value of that, who cares most, then the market category. The real alternative is often Excel, WhatsApp or living with the problem.[^12]
 
 ::: say
 "I'll use three lenses: is the prize real, do we have an edge, and does the money work."
@@ -114,9 +114,9 @@ When you claim an advantage, finish both halves: the benefit is X and the barrie
 
 ### 4. Recommend
 
-Give one sentence with your two strongest reasons, then the first concrete step. Interviewers notice candidates who will not commit.[^13] The first step should be the smallest test that teaches you something; Groupon began as a blog and emailed PDFs.[^14]
+Say your answer in one sentence with your two strongest reasons, then give the first concrete step. Interviewers notice candidates who won't commit.[^13] For the first step, I'd pick the smallest test that teaches you something. Groupon began as a blog and emailed PDFs.[^14]
 
-Richard Rumelt, who wrote a well-known book on strategy, separates it from a wish list. A strategy names the problem (the diagnosis), sets a rule for what you will and will not do (the policy) and follows with actions that fit together.[^15] His warning case is a client with seventeen priorities.[^16]
+Richard Rumelt, who wrote a well-known book on strategy, separates it from a wish list. A strategy names the problem (the diagnosis), sets a rule for what you will and won't do (the policy) and follows with actions that fit together.[^15] His warning is a client with seventeen priorities.[^16] Chandra Janakiraman, who wrote the first strategy document at Headspace, keeps his to 3 to 5 areas to focus on, a list of areas to leave alone, and the reasons for both.[^30]
 
 ::: say
 "I recommend the smaller version in one segment, for fit and economics. First step is a four-week test."
@@ -124,7 +124,7 @@ Richard Rumelt, who wrote a well-known book on strategy, separates it from a wis
 
 ### 5. Stress test
 
-Give the top two or three risks, an early warning number for each and the single fact that would flip your answer. This shows you know the answer is a bet. Then invite the strongest counter-argument, or raise it yourself.[^3]
+Give the top two or three risks, an early warning number for each, and the one fact that would flip your answer. It shows you know you're making a bet. Then ask for the strongest counter-argument, or raise it yourself.[^3]
 
 ::: say
 "If cancellations haven't moved by month six, I stop. If a partner offers exclusive content, I'd go bigger."
@@ -132,17 +132,17 @@ Give the top two or three risks, an early warning number for each and the single
 
 ### When not to use this
 
-Skip it when the question is about one feature or a screen, which is [design](#b2-product-design), or when a number has already fallen, which is [root cause analysis](#b8-rca). Never open with "I'll use Porter". Open with the goal.
+Skip it when the question is about one feature or a screen, which is [design](#b2-product-design), or when a number has already fallen, which is [root cause analysis](#b8-rca). And don't open with "I'll use Porter". Open with the goal.
 
 ## Worked answer
 
-The prompt is the one you tried, which a candidate reported from a Media.net interview.[^17] The wording and reasoning here are the guide's.
+The prompt is the one you tried, which a candidate reported from a Media.net interview.[^17] The wording and reasoning here are mine.
 
 ::: example title="Worked answer: Should Spotify enter the audiobook market?"
 **Clarify.** "Is the goal more revenue per user, fewer cancellations or a new line? One market or global, and over how long?" The interviewer says: grow revenue and defend against rivals, global, you choose the period. "I'll take three years."
 
 ::: why
-A subscription business wants more revenue per paying user and fewer cancellations, so every later point can aim at those.
+A subscription business wants more revenue per paying user and fewer cancellations, so every later point can be tied to those.
 :::
 
 **Options.** "Four: stay out, a separate audiobook store, audiobooks inside the paid plan with a monthly hours cap, or buy an existing player."
@@ -152,7 +152,7 @@ A subscription business wants more revenue per paying user and fewer cancellatio
 **Market.** "I don't know the size, so I'll use a stand-in: the leading audiobook company's yearly revenue. I'd put Audible at about $1.6 billion and would check that."[^17]
 
 ::: why
-If you cannot recall a number, call it a stand-in and say how you would check it.
+If you can't recall a number, call it a stand-in and say how you'd check it.
 :::
 
 **Fit.** "Spotify has a daily listening habit, a subscription relationship, recommendations and payment details on file. It lacks publisher relationships."
@@ -166,13 +166,13 @@ If you cannot recall a number, call it a stand-in and say how you would check it
 **The correction.** "That risk is real, so I'll narrow my claim. We don't need to win audiobooks. We need our plan to be harder to leave. I'd stop counting on extra revenue for now, and replace the launch in all markets with a pilot in two and a stop rule."
 
 ::: why
-The argument changed the plan and the promise, while the goal of keeping subscribers stayed. A bundle may also be awkward for a pay-per-book seller to copy, which would be counter-positioning. Treat that as a hypothesis.[^9]
+The argument changed the plan and the promise, but the goal of keeping subscribers stayed. A bundle may also be awkward for a pay-per-book seller to copy, which would be counter-positioning. I'd offer that as a hypothesis.[^9]
 :::
 
 **Risks.** "Content cost eats margin, audiobook hours replace music hours, or publishers refuse good terms. I'd watch the share of paid users who use the allowance, their cancellations against similar users who don't have it, and content cost per listener. I stop if cancellations haven't improved after two quarters, or a listener costs more than the subscription money we keep. An exclusive publisher catalogue would make me go bigger."
 :::
 
-Compare with your 60 seconds. Did you name the goal, a pilot and a stop rule?
+Now go back to what you wrote in 60 seconds. Did you name the goal, a pilot and a stop rule?
 
 ## Weak vs strong
 
@@ -190,19 +190,19 @@ The question is "should Google enter ticketing?"[^2][^18]
 ## Mistakes to avoid
 
 ::: trap
-**Answering before you know the goal.** Five minutes of market size, when the interviewer wanted to defend share. **Fix:** spend the first minute on goal and decision.
+**Answering before you know the goal.** You spend five minutes on market size and it turns out the interviewer wanted to defend share. **Fix:** spend the first minute on the goal and the decision.
 :::
 
 ::: trap
-**Reciting frameworks.** "Porter, then SWOT (strengths, weaknesses, opportunities, threats), then Ansoff." **Fix:** pick three lenses and say why.
+**Reciting frameworks.** "Porter, then SWOT (strengths, weaknesses, opportunities, threats), then Ansoff." **Fix:** pick three lenses and say why you picked them.
 :::
 
 ::: trap
-**Drawing screens.** The scope is the business. **Fix:** stay with segments, business model and fit, and mention features only as evidence.[^1]
+**Drawing screens.** You were asked about the business, and you're designing an app. **Fix:** stay with segments, business model and fit, and mention features only as evidence.[^1]
 :::
 
 ::: trap
-**Never committing.** "There are pros and cons" ends the answer. **Fix:** say "my recommendation is X" early, then defend it.[^13]
+**Never committing.** If you stop at "there are pros and cons", you haven't answered. **Fix:** say "my recommendation is X" early, then defend it.[^13]
 :::
 
 ::: trap
@@ -210,41 +210,41 @@ The question is "should Google enter ticketing?"[^2][^18]
 :::
 
 ::: trap
-**Decorative risks.** "Risk: competition." **Fix:** give each risk a signal you could watch and what you would do.
+**Risks with nothing behind them.** "Risk: competition." **Fix:** for each risk, give a signal you could watch and what you would do.
 :::
 
 ## When the question changes
 
-The question shape changes where you spend time.
+Most of the approach carries over. What changes is where you spend your time.
 
-- **Trade-off** ("pick a side on display ads at Amazon"). Choose fast, give two reasons, then expect "now argue the opposite" and switch cleanly. For: ads can redirect a shopper facing an out-of-stock item, and add revenue. Against: clutter can hurt conversion and the brand.[^13]
-- **Market entry.** Spend time on fit and supply. If you cannot get the inventory, the rest does not matter.[^2][^18]
-- **Competitive response** ("you are Yellow Cab"). Find what the entrant does better for the customer (reliability, in one book's walkthrough), then what you can match and where you are stronger.[^19] On Uber against BluSmart, a candidate at Razorpay wrote revenue as revenue per ride times rides and looked for each side's leak.[^20] The course advises against fighting on the incumbent's strengths: "your local kirana online" is compared with the walk to the shop, while "a cheaper delivery app" is compared on price and range.[^12]
+- **Trade-off** ("pick a side on display ads at Amazon"). Choose fast and give two reasons. Then expect "now argue the opposite", and switch cleanly. For: ads can redirect a shopper facing an out-of-stock item, and add revenue. Against: clutter can hurt conversion and the brand.[^13]
+- **Market entry.** Spend your time on fit and supply, because if you can't get the inventory, the rest doesn't matter.[^2][^18]
+- **Competitive response** ("you are Yellow Cab"). Find what the entrant does better for the customer (reliability, in one book's walkthrough), then what you can match and where you are stronger.[^19] On Uber against BluSmart, a candidate at Razorpay wrote revenue as revenue per ride times rides and looked for each side's leak.[^20] The course advises against fighting on the incumbent's strengths. Call yourself "your local kirana online" and people compare you with the walk to the shop. Call yourself "a cheaper delivery app" and they compare you on price and range.[^12]
 - **Chief executive level** ("should Google bid for Quora?"). Start from how the company makes money, then ask how the deal or the rival moves it.[^19]
-- **What next, or moving into a new category.** Start from which part of the money is threatened.[^19][^21] Frequency of use is a useful lens: the course gives it as why Flipkart and Amazon chase quick commerce.[^22]
-- **Vision** ("education in ten years"). Pick a real, big problem, be distinctive and give the "how" equal time, or it sounds like a dream.[^23]
+- **What next, or moving into a new category.** Start from which part of the money is threatened.[^19][^21] It also helps to look at how often people use the thing. The course gives that as why Flipkart and Amazon chase quick commerce.[^22]
+- **Vision** ("education in ten years"). Pick a real, big problem and have a view of your own on it. Give the "how" equal time, or it'll sound like a dream.[^23]
 - **Build or not** ("should Airtel build a support chatbot?").[^24] Ask what job it does, who uses it, what the alternative costs and which number it moves.
-- **Talk a leader out of building something.** Pick one metric, such as customer lifetime value (roughly revenue per user per period divided by churn, the share who leave), and run the talk through it: does it raise revenue per user or cut churn, and faster than a cheaper option?[^25][^26] Agree on the goal first. "I'm not saying the idea is bad, only that it isn't the best use of this quarter."
+- **Talk a leader out of building something.** Agree on the goal first. Then pick one metric, such as customer lifetime value (roughly revenue per user per period divided by churn, the share who leave), and keep coming back to it: does this raise revenue per user or cut churn, and faster than a cheaper option?[^25][^26] You could say "I'm not saying the idea is bad, only that it isn't the best use of this quarter."
 - **B2B (business to business).** Segments are industries and company sizes, and buyer and user differ. Switching costs and integrations matter. Elena Verna notes that in product-led sales the product finds and activates customers and creates leads for sales.[^27]
 - **Marketplace.** Ask who supplies and why they would show up. Casey Winters notes that products start with one network effect and need others later.[^28]
 - **Hardware.** Add cost of goods, manufacturing, distribution and long lead times.
 - **AI feature.** Ask whether the model or the data protects you. Helmer said at the time of his interview that he did not see generative AI changing the seven powers, so test benefit and barrier as usual.[^29]
-- **Healthcare and Tier 2 and 3 India.** Regulation and trust move near the top. For a diagnostics service in a small town, ask who the trusted local provider is and whether home sample collection reaches enough homes per route to pay for itself.
+- **Healthcare and Tier 2 and 3 India.** Regulation and trust matter much more here. For a diagnostics service in a small town, ask who the trusted local provider is and whether home sample collection reaches enough homes per route to pay for itself.
 
 ## Practise
 
-**Time box.** Two minutes aloud for the short form: goal, four options, three lenses, one recommendation, two risks and the flip fact. A full live answer takes six to eight.
+**Time box.** Give yourself two minutes aloud for the short form: goal, four options, three lenses, one recommendation, two risks and the fact that would flip it. A full live answer takes six to eight.
 
-**Score yourself.** Score each row from 1 to 5. Any row below 3 is your next drill.
+**Score yourself.** Score each row from 1 to 5. If a row is below 3, practise that next.
 
 | Criterion | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Clarify | Starts listing features. | Goal, decision and horizon, or a stated assumption. |
 | Lenses | Twelve headings. | Three, chosen for this question, with the reason. |
 | Commitment | "It depends." | One recommendation early, two reasons and a first step. |
-| Risks and point of view | A list anyone could give. | A number to watch per risk, the flip fact, and something you noticed using the product. |
+| Risks and point of view | A list anyone could give. | A number to watch per risk, the fact that would flip it, and something you noticed using the product. |
 
-Before practising on a company, use its product for ten minutes and write down one specific thing you saw.
+Before you practise on a company, I'd use its product for ten minutes and write down one specific thing you noticed.
 
 **Prompts, easy to hard.**
 1. **Should Amazon show display ads? Pick a side, then argue the other.** Trains reversal. (Decode and Conquer, Lewis C. Lin, ch.11)
@@ -274,13 +274,13 @@ A: No. It is a goal, with no diagnosis, policy or actions.
 Q: What is your best single move when arguing against a feature?
 A: Pick one metric, such as lifetime value, and keep the talk on how the feature moves it.
 Q: A giant rival will crush you, says the interviewer. What do you do?
-A: Accept the risk, narrow your claim, shrink to a pilot with a stop rule and keep the goal.
+A: Accept the risk, narrow your claim, shrink it to a pilot with a stop rule, and keep the goal.
 :::
 
 ## Go deeper
 
 - Decode and Conquer, Lewis C. Lin, ch.11-14: the strategy chapters, for the habit of committing and the reversal drill.
-- ISB BTC Handbook 2024, p.26-27: how ISB frames strategy questions and why no single framework covers them.
+- ISB BTC Handbook 2024, p.26-27: how ISB frames strategy questions, and why no single framework covers them.
 - Google PM Strategy Q&A Series, Ashish Gayakwar, q.8-12: Google-style prompts; read for style and check the facts.
 - IIMC PM Casebook 2023-24, p.82-84: two launch cases that end in a go or no-go.
 - [Lenny's Podcast, Hamilton Helmer](https://www.youtube.com/watch?v=hKq1_KPSqy0&t=2384s), from 00:39:44: whether generative AI changes the seven powers.
@@ -298,7 +298,7 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
-Cited: 0 web sources, 10 podcast moments, 0 subscriber articles (all in the footnotes)
+Cited: 0 web sources, 10 podcast moments, 1 subscriber article (all in the footnotes)
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
@@ -332,3 +332,4 @@ Casebooks and handbooks are not hosted here. [Ask for a copy through the contact
 [^27]: [Lenny's Podcast, Elena Verna, 00:00:00](https://www.youtube.com/watch?v=IHwS2By9UKM&t=0s)
 [^28]: [Lenny's Podcast, Casey Winters, 00:41:55](https://www.youtube.com/watch?v=QMFvz8utx-Q&t=2515s)
 [^29]: [Lenny's Podcast, Hamilton Helmer, 00:39:44](https://www.youtube.com/watch?v=hKq1_KPSqy0&t=2384s)
+[^30]: [Strategy Blocks: An operator's guide to product strategy, by Chandra Janakiraman, Lenny's Newsletter, 2025](https://www.lennysnewsletter.com/p/strategy-blocks-an-operators-guide) (subscriber article)

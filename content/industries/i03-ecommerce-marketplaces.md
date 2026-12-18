@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: spot-checked
 as_of: 2026-11-02
-summary: "How online marketplaces make money, why returns and cash on delivery decide the unit economics, who the players are, and the questions you will get."
+summary: "How online marketplaces make money, why returns and cash on delivery decide the unit economics, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i03-ecommerce-marketplaces
@@ -16,24 +16,21 @@ tags: [industry-playbook, e-commerce-and-marketplaces]
 
 # E-commerce and marketplaces
 
-Read this before any interview at an e-commerce or marketplace company, or any case about an online order that went wrong. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+"Flipkart electronics sales fell 30% in a month. What do you do?" An associate PM candidate was asked that, and it's typical of e-commerce interviews, where something has gone wrong between the search box and the doorstep and you have to find it. This brief takes about 15 minutes and covers how the money moves, who earns what, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** sell trust across distance. The buyer wants the right item, at the right price, delivered when promised, with an easy way out. The seller wants demand without building a shopfront. The platform sells reach and takes a fee, an ad budget or a margin.[^1]
+- **The job:** let people who have never met trade with each other. The buyer wants the right item, at the right price, delivered when promised, with an easy way out. The seller wants demand without building a shopfront. The platform sells reach and takes a fee, an ad budget or a margin.[^1]
 - **Three business types:** a marketplace lists other people's goods and takes a cut (Meesho, Amazon's third-party business), an inventory model buys and sells its own stock (Amazon's own store, Croma), and an enabler gives merchants tools and leaves them the customer (Shopify). Most large players mix at least two.[^1]
-- **The money:** profit sits in seller fees, ads and memberships. In the September 2026 quarter Amazon's own online stores grew 2%, seller services 9% and ads 11%.[^2]
-- **The fight now:** price (Meesho, Shopsy) against speed (Amazon Now, Flipkart Minutes) against trust, with new Indian consumer rules from 1 January 2027[^3] and AI shopping assistants as a new front door.
-- **Say in an interview:** returns and cash on delivery decide unit economics more than discounts do. Ads are the profit engine, and ad load fights trust. Meesho charges sellers no commission, so any "copy Meesho" idea must say what replaces it.
-- **Anchors:** Amazon, Flipkart, Meesho, Shopify and Walmart. Fashion and beauty marketplaces are in the [fashion and beauty](#i06-fashion-beauty-d2c) brief.
+- **The money:** the profit is in seller fees, ads and memberships. In the September 2026 quarter Amazon's own online stores grew 2%, seller services 9% and ads 11%.[^2]
+- **What's changing:** companies are competing on price (Meesho, Shopsy), on speed (Amazon Now, Flipkart Minutes) and on trust. New Indian consumer rules start on 1 January 2027,[^3] and AI shopping assistants are a new front door.
+- **Companies to know:** Amazon, Flipkart, Meesho, Shopify and Walmart. Fashion and beauty marketplaces are in the [fashion and beauty](#i06-fashion-beauty-d2c) brief.
+
+Asked to sum this industry up, I'd say returns and cash on delivery decide unit economics more than discounts do. Ads bring in the profit, but every extra sponsored slot costs some trust. And since Meesho charges sellers no commission, anyone who suggests copying it has to say what replaces that money.
 
 ## How the money flows
 
-An order is six hand-offs. Returns and cash on delivery turn the last two into the largest cost.
+An order goes through six steps, and returns and cash on delivery make the last two the most expensive.
 
 ```diagram
 type: flow
@@ -55,11 +52,11 @@ steps:
 | Product margin on own stock | Buyer | Amazon online stores $68.5B, the slowest line[^2] |
 | Payments and merchant software | Merchant | Shopify Payments handled $78.1B, 68% of the goods sold on Shopify, in Q2 2026[^5] |
 
-The one sentence to remember: **goods bring the buyers, and fees and ads make the money.**
+**Goods bring the buyers, and fees and ads make the money.** Look at the table again with that in mind: Amazon's own stores are the biggest line and also the slowest.
 
-Two ways to charge a seller matter in India. A commission marketplace takes a referral fee plus fulfilment, shipping and ad fees, so it earns more when prices rise. Meesho and Shopsy take no commission and earn from logistics and ads, so they want volume and cheap parcels. Meesho's marketplace revenue was about 32% of its net merchandise value (the value of orders after returns and cancellations) in the quarter from July to September 2026. That is a ratio worked out from its reported figures, not a commission rate.[^6] Amazon India answered by removing referral fees on eligible items under ₹1,000 from 16 March 2026.[^7]
+In India there are two ways to charge a seller. A commission marketplace takes a referral fee plus fulfilment, shipping and ad fees, so it earns more when prices rise. Meesho and Shopsy take no commission and earn from logistics and ads, so they want volume and cheap parcels. Meesho's marketplace revenue was about 32% of its net merchandise value (the value of orders after returns and cancellations) in the quarter from July to September 2026. That's a ratio worked out from its reported figures, so don't quote it as a commission rate.[^6] Amazon India answered by removing referral fees on eligible items under ₹1,000 from 16 March 2026.[^7]
 
-As an invented example of a cash-on-delivery fashion order, the platform earns ₹200 per ₹1,000 and spends ₹135 on shipping, payment handling, packing, discount and support. At a 30% return rate and ₹120 per round trip, returns cost ₹36 and leave ₹29. At 40% they leave ₹17. These numbers are not company data, but the shape explains why platforms pay to push buyers to prepaid.
+Here's an invented example of a cash-on-delivery fashion order. The platform earns ₹200 per ₹1,000 and spends ₹135 on shipping, payment handling, packing, discount and support. At a 30% return rate and ₹120 per round trip, returns cost ₹36 and leave ₹29. At 40% they leave ₹17. These aren't any company's numbers, but they show why platforms pay to push buyers to prepaid.
 
 ## The players
 
@@ -75,15 +72,15 @@ As an invented example of a cash-on-delivery fashion order, the platform earns �
 
 Full breakdowns: [Amazon](#i03-ecommerce-marketplaces-companies~amazon), [Flipkart](#i03-ecommerce-marketplaces-companies~flipkart), [Meesho](#i03-ecommerce-marketplaces-companies~meesho), [Shopify](#i03-ecommerce-marketplaces-companies~shopify) and [Walmart](#i03-ecommerce-marketplaces-companies~walmart). [Short cards](#i03-ecommerce-marketplaces-companies~short-cards) for 11 more.
 
-Who leads in India depends on what you count. Bernstein put Flipkart at 48% of Indian e-commerce for FY23,[^15] and no 2026 share figure was found. Say Flipkart leads on overall volume, Meesho on orders and users, and Amazon on premium buyers and Prime.
+Who leads in India depends on what you count. Bernstein put Flipkart at 48% of Indian e-commerce for FY23,[^15] which is old enough that you should say the year. In an interview I'd say Flipkart leads on overall volume, Meesho on orders and users, and Amazon on premium buyers and Prime.
 
 ## What PMs here worry about
 
-- **Returns and fraud.** Reverse logistics eats the margin on fashion. One vendor report puts return rates at 25 to 40% on cash on delivery against 12 to 18% prepaid, without stating its method.[^16] Candidates report being asked how to cut fake products and fake reviews.[^17][^18]
+- **Returns and fraud.** Bringing parcels back eats the margin on fashion. One vendor report, which doesn't explain its method, puts return rates at 25 to 40% on cash on delivery against 12 to 18% prepaid.[^16] Candidates also report being asked how to cut fake products and fake reviews.[^17][^18]
 - **Search and catalogue quality.** Wrong categories and broken variants cut conversion without showing up in any one dashboard.[^19]
-- **Delivery promise and cost.** A date shown at checkout is a contract: a late parcel costs more in trust than a slow date shown honestly. Cost is the other half. Meesho reportedly cut its cost per delivery from ₹66 to ₹52 over three years.[^20] Its contribution margin was 6.0% of net merchandise value in the September 2026 quarter, so a rupee per parcel matters.[^6]
-- **Seller health and ad load.** More sponsored slots lift revenue and can lower purchase intent.[^19] A practice prompt has Meesho supplier retention falling while sign-ups grow.[^21]
-- **The 2027 rules.** From 1 January 2027 platforms must show the lowest price of the past 30 days, label sponsored results, disclose the main ranking parameters and show who the seller is.[^3] This is product work, and the [primer](#i03-ecommerce-marketplaces-primer) goes through each rule.
+- **Delivery promise and cost.** Buyers hold you to the date shown at checkout, and a late parcel costs more trust than a slow date shown honestly. Then there's cost. Meesho reportedly cut its cost per delivery from ₹66 to ₹52 over three years.[^20] Its contribution margin was 6.0% of net merchandise value in the September 2026 quarter, so a rupee per parcel matters.[^6]
+- **Seller health and ad load.** More sponsored slots lift revenue and can lower purchase intent.[^19] Sellers can also leave quietly: one of the practice questions below has Meesho's supplier retention falling while sign-ups grow.[^21]
+- **The 2027 rules.** From 1 January 2027 platforms must show the lowest price of the past 30 days, label sponsored results, disclose the main ranking parameters and show who the seller is.[^3] A product team has to build all of that. The [primer](#i03-ecommerce-marketplaces-primer) goes through each rule.
 
 ## Metrics that matter
 
@@ -108,22 +105,24 @@ tree: |
       Minus return and fraud cost
 ```
 
-Watch these guardrails: return rate, cancellation rate, how often the delivery date is met, seller retention at six months, share of sponsored results, and complaints per 1,000 orders. Pair goods value with repeat buyers, because not all of it is equally good.[^23] When orders fall, check the calendar first. A festival sale that moves between quarters can fake a drop. Then walk the tree: fewer active buyers, fewer orders each, or more orders failing.
+For guardrails, I'd watch return rate, cancellation rate, how often the delivery date is met, seller retention at six months, share of sponsored results, and complaints per 1,000 orders. Pair goods value with repeat buyers, because not all of it is equally good.[^23]
+
+When orders fall, check the calendar first, since a festival sale that moves between quarters can look like a drop. Then walk the tree: fewer active buyers, fewer orders each, or more orders failing.
 
 ## Questions you will get
 
-The [questions page](#i03-ecommerce-marketplaces-questions) has all 41, with sources and a way into each. Questions marked as practice are prompts from a handbook's question bank, not reported interviews.
+Candidates reported seven of these. The supplier retention and referral fee questions come from a handbook's practice bank, and I've added the last one for practice. The [questions page](#i03-ecommerce-marketplaces-questions) has all 41, with sources and a way into each.
 
-1. **"Orders on an e-commerce app have fallen sharply. Find the cause."** Reported in a round 1, and also the handbook's own Flipkart sample.[^24] Way in: fix the definition and the dates, check the sale calendar and tracking, then split the funnel by city tier and new against returning buyers.
-2. **"Flipkart electronics sales fell 30% in a month. What do you do?"** Reported in an associate PM round 1.[^25] Way in: phones are a large share of the category, so check launches and EMI changes before the app.
-3. **"Users add to cart but do not check out. Fix it."** Reported in a round 4 on metrics and root cause.[^26] Way in: split by payment method and by the point they leave, such as a late delivery date or a fee shown only at the end.
-4. **"Cut fake products on an e-commerce platform."** Reported; company and round not stated.[^17] Way in: follow one item from supplier to delivery partner to customer and put a check where the swap can happen.
-5. **"Flipkart launches an app for Tier 2 and 3 towns and first-time buyers. Map the journey."** Reported in a round 1, listed under Meesho.[^27] Way in: the first order is about trust, so design the return and the payment choice before the home page.
-6. **"Should Amazon enter the goods-delivery business?"** Reported in a round 2 on strategy.[^28] Way in: ask whether outside parcels make Amazon's own network cheaper per delivery, and who it would then compete with.
-7. **"Meesho supplier retention has fallen for three quarters while sign-ups grow."** Practice.[^21] Way in: cut by sign-up cohort, then see whether sellers stop getting orders or stop making money.
-8. **"Raise seller referral fees by two points in a large category without losing listings."** Practice.[^29] Way in: find which sellers can list elsewhere cheaply, and give something measurable back.
-9. **"Should Amazon Ring launch in India?"** Reported in a round 1 on go-to-market.[^30] Way in: pick the buyer and the problem first, then size home security spend before talking about channels.
-10. **"Should a value marketplace add quick commerce?"** This guide's practice prompt. Way in: ask what the buyer hires you for. Protect price unless one city shows that speed lifts baskets enough to pay for a dark store.
+1. **"Orders on an e-commerce app have fallen sharply. Find the cause."** Reported in a round 1, and also the handbook's own Flipkart sample.[^24] Settle the definition and the dates, check the sale calendar and tracking, then split the funnel by city tier and new against returning buyers.
+2. **"Flipkart electronics sales fell 30% in a month. What do you do?"** Reported in an associate PM round 1.[^25] Phones are a large share of the category, so I'd look at launches and EMI changes before the app.
+3. **"Users add to cart but do not check out. Fix it."** Reported in a round 4 on metrics and root cause.[^26] Split by payment method and by the point where they leave, such as a late delivery date or a fee shown only at the end.
+4. **"Cut fake products on an e-commerce platform."** Reported; company and round not stated.[^17] Follow one item from supplier to delivery partner to customer, and put a check where the swap can happen.
+5. **"Flipkart launches an app for Tier 2 and 3 towns and first-time buyers. Map the journey."** Reported in a round 1, listed under Meesho.[^27] A first order is about trust, so I'd design the return and the payment choice before the home page.
+6. **"Should Amazon enter the goods-delivery business?"** Reported in a round 2 on strategy.[^28] Would outside parcels make Amazon's own network cheaper per delivery, and who would it then compete with? Answer those two and you have most of the case.
+7. **"Meesho supplier retention has fallen for three quarters while sign-ups grow."** From the practice bank.[^21] Cut by sign-up cohort, then see whether sellers stop getting orders or stop making money.
+8. **"Raise seller referral fees by two points in a large category without losing listings."** Also from the practice bank.[^29] Find which sellers can list elsewhere cheaply, and give them something measurable back.
+9. **"Should Amazon Ring launch in India?"** Reported in a round 1 on go-to-market.[^30] Pick the buyer and the problem, then size home security spend before you talk about channels.
+10. **"Should a value marketplace add quick commerce?"** Ask what the buyer comes to you for. I'd protect price unless one city shows that speed lifts baskets enough to pay for a dark store.
 
 ## Go deeper
 

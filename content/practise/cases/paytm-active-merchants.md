@@ -25,18 +25,18 @@ answer_status: none
 
 # Paytm's active QR and soundbox merchants fell from 70% to 66%: find out why and fix it
 
-In 30 minutes you practise splitting a falling merchant rate into the groups behind it, then pricing a fix against what Paytm earns on each payment. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+An average can fall because one group moved and everyone else stayed still. You'll practise splitting a falling merchant rate into the groups behind it, then pricing a fix against what Paytm earns on each payment. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Paytm's share of QR and soundbox merchants who are active in a month fell from 70% to 66% since the start of October. The CEO wants to know why and what we should do. Where would you start?"
 
-**Setting.** Paytm, merchant payments: shopkeepers who take payments on a printed QR (quick response) code or a soundbox that reads each payment aloud. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. You need no payments background beyond the [Payments and UPI brief](#i01-payments-upi).
+**Setting.** Paytm, merchant payments: shopkeepers who take payments on a printed QR (quick response) code or a soundbox that reads each payment aloud. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. The only payments background you need is in the [Payments and UPI brief](#i01-payments-upi).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number, date and rule here is invented for this case, the fee included, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number, date and rule here is invented for this case, the fee included, and the numbers add up with each other.
 
 | If they ask about | Tell them |
 |---|---|
@@ -61,19 +61,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Once they have a fix with an incentive: "Finance says there is no incentive budget this quarter." A strong candidate drops the money lever, keeps what costs nothing (faster settlement, showing merchants what each payment nets), starts slower levers for next quarter, and states the smaller effect that still makes the pilot worth running.
+- Once they have a fix with an incentive: "Finance says there is no incentive budget this quarter." A strong candidate drops the money lever and keeps what costs nothing (faster settlement, showing merchants what each payment nets). They start slower levers for next quarter, and state the smaller effect that still makes the pilot worth running.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you split an average rate into groups and find the one that moved, then test a tempting outside cause with timing and a kill check. Then whether your fix costs less than Paytm earns from the payments it saves.
+There's a tempting outside cause in this case, and the interviewer wants to see how you treat it. Do you split the rate into groups and find the one that moved, and check the timing before you blame anything? They also want a fix that costs less than Paytm earns from the payments it saves.
 
 ### 2. The shape of a good answer
 
@@ -89,12 +89,12 @@ Whether you split an average rate into groups and find the one that moved, then 
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Season or not | Blame the festival, or check whether a festival can lower this ratio | Asking whether a festival could lower this ratio at all, given what active means, before blaming it |
-| How to cut merchants | City, category, device, or bill size | A cut chosen because a suspected cause predicts which merchants it would hit, not one picked from habit |
-| How to win merchants back | Pay merchants back in cash, add rewards, or make each payment worth more to them | A fix whose cost per payment is checked against what Paytm earns on that payment |
-| How to test | One city launch, or matched areas with a holdout | Groups far enough apart that merchants who talk to each other do not spoil the test |
+| Season or not | Blame the festival, or check whether a festival can lower this ratio | Before blaming it, you asked whether a festival could lower this ratio at all, given what active means |
+| How to split merchants | City, category, device, or bill size | You chose the split because a suspected cause predicts which merchants it would hit |
+| How to win merchants back | Pay merchants back in cash, add rewards, or make each payment worth more to them | You checked its cost per payment against what Paytm earns on that payment |
+| How to test | One city launch, or matched areas with a holdout | The groups are far enough apart that merchants who talk to each other don't spoil the test |
 
 ### 4. Numbers worth reaching for
 
@@ -105,11 +105,11 @@ Whether you split an average rate into groups and find the one that moved, then 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to split the rate into merchant groups before naming any cause, and they choose the cut that a suspected cause would predict. They line up the date of every recent change against the start of the slide, and name one result that would rule their cause out. Before designing a fix they ask who keeps the money involved, and they size the fix per payment. They refuse to hand back more than a payment earns, and they guard against merchants gaming any reward.
+Strong answers tend to split the rate into merchant groups before settling on any cause, and they choose the split that a suspected cause would predict. They line up the date of every recent change against the start of the slide, and say which result would rule their cause out. Before designing a fix they ask who keeps the money involved, and they size the fix per payment, so it never hands back more than a payment earns. They also guard against merchants gaming any reward.
 
 ### 6. Traps
 
-- Listing causes before splitting the rate: name the group split in your plan, before any hypothesis.
+- Listing causes before splitting the rate: put the group split in your plan, before any hypothesis.
 - Calling a fall in active rate a fall in volume: say the unit every time.
 - Assuming any money in the chain is Paytm's revenue: ask who keeps it before you design a fix around it.
 - A reward a merchant can farm by paying themselves: check who paid, and cap it per merchant.
@@ -127,11 +127,11 @@ Strong answers tend to split the rate into merchant groups before naming any cau
 
 ## Score yourself
 
-This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Starts with competitors and festivals and never splits the base | Splits the rate into groups that sum back to the headline, and kills rival causes with one result each |
+| Investigation | Starts with competitors and festivals and never splits the base | Splits the rate into groups that sum back to the headline, and rules out rival causes with one result each |
 | Metric judgment | "Payment volume will recover" | Targets the rate of the group that moved, shows how it lifts the overall rate, and guards both cost and gaming |
 | Execution | "Refund the fee to everyone" | Runs a capped pilot against a holdout and states the results that would stop it |
 | Communication | Mixes up rates, volumes and points | Says the unit with every number and opens the close with the fix |

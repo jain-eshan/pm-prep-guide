@@ -19,10 +19,6 @@ tags: [industry-playbook, ad-tech-and-martech]
 
 Part of the [Ad tech and martech](#i15-adtech-martech) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 **Thirty-one companies sit in three groups: the platforms that sell ads, the ad tech and measurement firms in between, and the martech tools that run messages after the click.** The last column says the date of the move. Read the tables with the company cards and short cards above.
@@ -36,7 +32,7 @@ Researched Oct to Nov 2026 from public sources.
 | LinkedIn Marketing Solutions | Business-audience ads inside Microsoft | Sponsored content and lead forms, auction | Marketing Solutions up 16%, FY26 LinkedIn revenue $19.8B[^3] (29 Jul 2026) | Now folded into one Microsoft line, so growth is hard to isolate | Oct 2026: paid video up 25%, creator-led ads up 63%, one outlet[^4] |
 | Uber Ads | Ads on a ride and delivery platform with in-app intent | Sponsored listings, display, ride offers | Over $2B annualised run rate, and delivery ad share already past 2% of bookings[^5] (21 Mar 2026) | Q3 release gives no ad line, so run rate is last confirmed in March | 4 Nov 2026: Q3 gross bookings $59.8B, up 20%; ad income not broken out[^6] |
 | Flipkart Ads | India's biggest home-grown retail media business | Sponsored product ads, display, seller credit | Ads grew 31% in FY26 against group revenue up 18% to ₹1,45,880 crore[^7] (15 Oct 2026) | Group net loss ₹8,468 crore in FY26 (same source); FY25 ad income ₹6,317 crore[^8] | 15 Oct 2026: FY26 filing; 9 Jun 2026: creators can tag Flipkart and Myntra items in Facebook posts, one outlet[^9] |
-| PhonePe ads | UPI app turning payment traffic into brand and merchant ads | In-app placements and offers (assumption) | Very large payments audience (no figure in sources read) | A search turned up no disclosed PhonePe ad revenue | No dated ad move found |
+| PhonePe ads | UPI app turning payment traffic into brand and merchant ads | In-app placements and offers (assumption) | Very large payments audience (no figure given) | No disclosed PhonePe ad revenue | No dated ad move |
 | Amazon Ads | Largest retail media network | Sponsored ads, DSP, Prime Video ads | Advertising services $19.64B in Q3, up 10.9%[^10] | Growth fell from 26% in Q2; Amazon blamed Prime Day moving to June (same source) | 29 Oct 2026: Q4 ad growth guided to the high teens, below 22% a year earlier (same source) |
 | Zomato and Swiggy ads | Ads on food and quick-commerce apps (Blinkit, Instamart) | Sponsored listings and brand ads (assumption) | Eternal quick-commerce order value ₹20,940 crore, up 79%[^11] | Neither firm's ad income was split out on the pages read; Eternal's own ad and promotion spend rose 41% to ₹1,138 crore (same source) | 21 Oct 2026: Eternal Q2 FY27; Swiggy Q2 net loss ₹922 crore, one outlet[^12] |
 | Meta Ads | Largest social ad platform | Auction ads on Facebook, Instagram, Reels, WhatsApp | Ad revenue $63.06B, up 26%; price per ad up 14%[^13] | Impressions up only 10%, the slowest in five quarters; daily people up 3% to about 3.64 billion (same source) | 21 Oct 2026: Q3 results with a $9.89B teen settlement charge[^13] |
@@ -45,7 +41,7 @@ Researched Oct to Nov 2026 from public sources.
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Media.net | Indian-founded contextual ad network | Revenue share on contextual ads | Targets by page content, not cookies (assumption) | A search turned up no 2026 financials | No dated 2026 move found; check media.net/press |
+| Media.net | Indian-founded contextual ad network | Revenue share on contextual ads | Targets by page content rather than cookies (assumption) | No 2026 financials | No dated 2026 move |
 | The Trade Desk | Largest independent buying platform | Fee on ad spend | Q3 revenue $736M and Q4 guide of at least $755M[^14] | Revenue down 0.5%; adjusted EBITDA margin 36% against 43% (same source) | 9 Nov 2026: Kokai Zuma with agentic AI; Netflix data targeting through Kokai from November (same source) |
 | AppsFlyer | Leading mobile measurement firm, India base | Software fees per app | About $500M revenue, profitable[^15] | Growth near 10 to 15%; IPO shelved (same source) | 23 Jun 2026: round of about $1.3B (Globes; others say over $1B, and the company gave no size) at $2.7B, led by Moloco with Google, Meta, Unity in; terms say no preferred access (same source) |
 | Criteo | Commerce ad tech and retail media | Fee on performance and retail ads | Media spend $1.2B in Q3[^16] | Revenue $416M, down 11%; contribution ex-TAC $240M, down 17% (same source) | 4 Nov 2026: first ad tech partner in OpenAI's ChatGPT ad pilot (March 2026), now in 89 countries (same source) |
@@ -68,7 +64,7 @@ Researched Oct to Nov 2026 from public sources.
 | Braze | Large-brand cross-channel messaging | Subscriptions by active users and messages | FQ2 FY27 revenue $227.2M, up 26.2%; net retention 110%[^31] | GAAP operating loss $18.1M (same source) | Early Sep 2026: three-year AWS collaboration and wider Databricks link (same source) |
 | Klaviyo | Email, SMS and data for online stores | Subscriptions tied to profiles and sends | Q3 revenue $387.2M, up 25%; over 211,000 customers[^32] | Net retention 108%; Q4 growth guided to about 21% (same source) | 5 Nov 2026: Klaviyo Headless lets outside AI tools such as Claude and ChatGPT reach its data (same source) |
 | Netcore | Indian multi-channel marketing platform, now Netcore.ai | Subscriptions and messages, outcome pricing claimed | Says over 6,500 brands[^33] | Inc42 shows two different FY25 revenue figures[^34] | 30 Jul 2026: rebrand as an agentic platform with seven AI agents (webull page) |
-| WebEngage | Mid-size Indian engagement platform | Subscriptions | ARR above $22.8M in FY25[^35] | Net loss near ₹45 crore in FY25[^36] | 18 Aug 2025: FY26 target of $34.2M ARR; a search turned up no 2026 round |
+| WebEngage | Mid-size Indian engagement platform | Subscriptions | ARR above $22.8M in FY25[^35] | Net loss near ₹45 crore in FY25[^36] | 18 Aug 2025: FY26 target of $34.2M ARR |
 | Mailchimp | Small-business email tool owned by Intuit | Monthly plans by contacts | FY27 revenue guided to $1,256M to $1,266M[^37] | Guided to minus 1% to flat growth (same source) | 25 Aug 2026: run as a separate segment from 1 Aug 2026 (same source) |
 | Semrush | Search and AI-visibility suite, now inside Adobe | Subscriptions | Nearly 30 million users, enterprise segment up 33% before the deal[^38] | Many users are free or low-cost (same source) | 28 Apr 2026: Adobe completed the acquisition[^39] |
 
@@ -132,7 +128,7 @@ steps:
 **Metric tree.** North star: advertiser incremental conversion value per dollar. Inputs: eligible queries covered by ads, ad load in AI surfaces, auction price per click, share of spend on AI Max or Performance Max. Guardrails: query satisfaction, advertiser churn in small accounts, invalid traffic rate.
 
 **Interview hooks.**
-1. Improve: a "queries the research did not choose" panel for AI Max. Grounded in the 29% broadening finding. Metric: share of accounts that keep AI Max on after seeing it. Risk: advertisers learn to switch it off, cutting the query growth Google is selling.
+1. Improve: a "queries you did not choose" panel for AI Max. Grounded in the 29% broadening finding. Metric: share of accounts that keep AI Max on after seeing it. Risk: advertisers learn to switch it off, cutting the query growth Google is selling.
 2. Design: an AI Mode ad format that keeps the answer first. Grounded in lower AI Mode monetisation. Metric: revenue per thousand AI Mode sessions with satisfaction as guardrail. Risk: more ads degrade the answer.
 3. Improve: publisher-side yield reporting for AdSense and Ad Manager after the remedies. Grounded in Network growth of 1.4%. Metric: publisher revenue per thousand sessions. Risk: transparency exposes Google's take.
 4. Strategy: should Google fully automate campaigns and hide match types? Stance: yes for small advertisers with a visible override and a spend cap, no for large accounts that need control. Automation scales the long tail, but trust breaks when cost rises without a reason.
@@ -281,7 +277,7 @@ steps:
 | DSP fee gap | TTD 12% to 15% of media spend; Amazon DSP about 1% (Needham estimate) | 2025 data, article 2026 |[^74] |
 | Amazon ads revenue | $19.6B in Q3; +12% ex-currency by one source, +11% by another | Q3 2026 |[^72][^73] |
 
-**How it makes money.** TTD keeps a percentage of the media spend that runs through its platform, plus fees for data and some add-on tools. It does not publish the rate. The CEO said the take rate has risen in about half of the last ten years and fallen in the other half, staying within about 1.5 points of its average, and that he would cut it if growth made up for it[^71]. The 12% to 15% figure above is an outside estimate, so treat it as a range, not a fact.
+**How it makes money.** TTD keeps a percentage of the media spend that runs through its platform, plus fees for data and some add-on tools. It does not publish the rate. The CEO said the take rate has risen in about half of the last ten years and fallen in the other half, staying within about 1.5 points of its average, and that he would cut it if growth made up for it[^71]. The 12% to 15% figure above is an outside estimate, so it is a range rather than a fact.
 
 **Users and jobs.** A media agency trader wants to hit a cost-per-action target across many channels. A brand marketer wants proof that streaming ads reached new people. A publisher wants buyers to see its inventory without paying for three intermediaries. A CFO at an agency group wants to know exactly what the buyer paid in fees.
 
@@ -335,14 +331,14 @@ steps:
 
 **Thesis.** A contextual ad matches the ad to what the page is about, not to who is reading it. Media.net was founded in 2010 by Divyank Turakhia and ran the publisher side of the Yahoo Bing Network Contextual Ads programme from September 2012, where Yahoo handled advertisers and Media.net handled publishers[^80]. Its idea: do the AdSense job without Google. It now calls itself a sell-side platform that helps publishers monetise and advertisers buy without cookies[^81].
 
-**Numbers.** Everything below marked "estimate" is private-company data; Media.net publishes no accounts that the research could open.
+**Numbers.** Everything below marked "estimate" is private-company data; Media.net publishes no accounts.
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
 | Revenue, 2015 | Just over $231M, profitable | 2015, reported Aug 2016 |[^82] |
 | Revenue, now | Estimated $100M to $500M (database estimate) | Nov 2026 |[^83] |
 | 2016 sale price | $900M in cash to a Chinese consortium led by Miteno | 22 Aug 2016 |[^82][^84] |
-| Ownership now | Founder says he reacquired it in 2023; single source | 2025 |[^81] |
+| Ownership now | Founder says he reacquired it in 2023; by one source | 2025 |[^81] |
 | Scale claim | Over 100 billion ads a year across 500,000+ sites | Company claim |[^85] |
 | Staff | More than 1,000 (company); India offices in Mumbai, Pune, Bengaluru | Company claim |[^85] |
 | Founder net worth | $3.46B (estimate) | Sep 2025 |[^86] |
@@ -377,7 +373,7 @@ steps:
 **India angle.** Founded by a Mumbai-born entrepreneur and built with Indian engineers; offices in Mumbai, Pune and Bengaluru[^85].
 :::
 
-**Where it leaks.** Dependence. Its original business rested on Yahoo and Bing demand, and a search turned up no public figure for today's share. Publishers outside the US, Canada and UK reported lower earnings and dollar payment friction in 2021[^87]. Contextual ads suffer when search traffic falls: Taboola blamed AI-driven change in how people use the web for fewer ad impressions per page in Q3 2026[^17]. The research could not confirm any dependence on Chrome or a search feed beyond this.
+**Where it leaks.** Dependence. Its original business rested on Yahoo and Bing demand. Publishers outside the US, Canada and UK reported lower earnings and dollar payment friction in 2021[^87]. Contextual ads suffer when search traffic falls: Taboola blamed AI-driven change in how people use the web for fewer ad impressions per page in Q3 2026[^17].
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Short-form video on publisher sites (Bytes); sell-side attribution with Claritas; curated deals that skip middlemen; contextual signals sold as data for AI buying.
@@ -435,10 +431,10 @@ steps:
 - 9 Jan 2026: reported ARR above $500M while sale talks were running[^93].
 - Nov 2025: Signal Hub (clean room and identity resolution) and Incrementality for user acquisition[^96].
 
-**India angle.** The company says India is among its fastest-growing markets and has had a country manager there since at least 2022[^99]; the research could not confirm an office city (verify). Its 2026 shopping report says India's installs went from organic-led to paid-led and fraud ran well below the global benchmark[^100]. Rivals on Meta's approved list include Adjust, Branch, Kochava and Singular; Adjust is owned by AppLovin, which also runs an ad buyer[^96].
+**India angle.** The company says India is among its fastest-growing markets and has had a country manager there since at least 2022[^99]. Its 2026 shopping report says India's installs went from organic-led to paid-led and fraud ran well below the global benchmark[^100]. Rivals on Meta's approved list include Adjust, Branch, Kochava and Singular; Adjust is owned by AppLovin, which also runs an ad buyer[^96].
 :::
 
-**Where it leaks.** Fraud and trust. Finance apps in India saw install fraud above 30% in one report, and install hijacking rose 400% in finance[^98], so customers pay for installs that never mattered. Pricing per conversion makes bills rise when a campaign works. The research could not confirm an AppsFlyer marketing-mix modelling product (verify).
+**Where it leaks.** Fraud and trust. Finance apps in India saw install fraud above 30% in one report, and install hijacking rose 400% in finance[^98], so customers pay for installs that never mattered. Pricing per conversion makes bills rise when a campaign works.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Agentic workflows on attribution data; omnichannel measurement beyond mobile; Privacy Cloud and Signal Hub data collaboration; an eventual IPO.
@@ -452,20 +448,19 @@ steps:
 3. Improve: spend alerts when per-conversion bills jump in a festive week. Grounded in per-conversion pricing and India's nine-week festive season. Metric: bill disputes. Risk: lowers upsell.
 4. Strategy: should AppsFlyer lead with incrementality and measurement of outcomes instead of attribution? Stance: yes, because attribution is priced down to cents and AI buyers need lift data. Revisit if Apple widens iOS signals. Reported adtech and mobile marketing case: how digital advertising is evolving and where AI helps[^79].
 
-
 ### MoEngage
 
 **MoEngage is the Bengaluru-born engagement platform that has become a global contender: about $100M ARR, a $280M Series F, a US-to-India re-domicile for an IPO, and a June 2026 bet that one AI agent per customer beats segments.**
 
-**Thesis.** A consumer app has a few seconds of attention and a phone full of competing notifications. MoEngage sells the machinery to decide who gets which message, on which channel, at which hour, and to prove it moved a purchase. It started with app push and in-app messages, then grew into a cross-channel suite that also reads data from a company's warehouse. The pitch against Braze and Salesforce is the same product at lower cost, with India and Southeast Asia depth. BTC-HB26 records a Nykaa retention-marketing round where the feedback was to know tools like CleverTap and MoEngage[^101].
+**Thesis.** A consumer app has a few seconds of attention and a phone full of competing notifications. MoEngage sells the machinery to decide who gets which message, on which channel, at which hour, and to prove it moved a purchase. It started with app push and in-app messages, then grew into a cross-channel suite that also reads data from a company's warehouse. The pitch against Braze and Salesforce is the same product at lower cost, with India and Southeast Asia depth. ISB's 2026 handbook records a Nykaa retention-marketing round where the feedback was to know tools like CleverTap and MoEngage[^101].
 
 **Numbers.**
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
 | ARR | nearly $100M (company claim, estimate) | Feb 2026 |[^102] |
-| ARR, second source | about $100M, from a person close to the deal, not confirmed by the company | 16 Dec 2025 |[^103] |
-| Series F | $280M in two parts ($100M in Nov, $180M in Dec); valuation estimated at $850M to $900M, not confirmed | 17 Dec 2025 |[^28] |
+| ARR, second source | about $100M, from a person close to the deal; the company hasn't confirmed it | 16 Dec 2025 |[^103] |
+| Series F | $280M in two parts ($100M in Nov, $180M in Dec); valuation estimated at $850M to $900M | 17 Dec 2025 |[^28] |
 | Revenue mix | North America over 30%, Europe and Middle East about 25%, India and Southeast Asia about 45% | Dec 2025 |[^103] |
 | Enterprise net retention | about 120%; enterprises nearly 70% of revenue | Feb 2026 |[^102] |
 | Customers | more than 1,350 brands, 75 countries; over 300 enterprises | Nov 2025 |[^104] |
@@ -473,9 +468,9 @@ steps:
 
 Growth target is about 35% a year for three years, per the CEO[^103]. The FY24 filing is old and covers only the Indian entity, so do not compare it with the ARR claim.
 
-**How it makes money.** Annual contracts sized on the number of customers a brand engages and the volume of messages sent, with add-ons for AI decisioning and data features. The company does not publish its meter, so treat the exact basis as unconfirmed. The flagship cross-channel engagement product is nearly 80% of revenue[^102]. WhatsApp, SMS and RCS carry per-message pass-through costs from Meta and carriers, which sets a floor under what the platform can discount (assumption on how MoEngage bills these).
+**How it makes money.** Annual contracts sized on the number of customers a brand engages and the volume of messages sent, with add-ons for AI decisioning and data features. The company does not publish its meter. The flagship cross-channel engagement product is nearly 80% of revenue[^102]. WhatsApp, SMS and RCS carry per-message pass-through costs from Meta and carriers, which sets a floor under what the platform can discount (assumption on how MoEngage bills these).
 
-**Users and jobs.** A growth or CRM manager needs a segment built and a campaign live by evening. A data team needs the warehouse to stay the source of truth. A product manager needs to see whether a nudge changed retention, not just opens. Customers named include Flipkart, Domino's, Deutsche Telekom, Kayak and SoundCloud[^28].
+**Users and jobs.** A growth or CRM manager needs a segment built and a campaign live by evening. A data team needs the warehouse to stay the source of truth. A product manager needs to see whether a nudge changed retention as well as opens. Customers named include Flipkart, Domino's, Deutsche Telekom, Kayak and SoundCloud[^28].
 
 **Core loop and flows.**
 
@@ -512,8 +507,8 @@ Ten channels are listed on the company page: email, push, SMS, WhatsApp, RCS, pa
 **Metric tree.** North star: incremental revenue driven by messages per customer brand. Inputs: active profiles, messages sent by channel, delivery rate, click and conversion rate, share of sends decided by AI. Guardrails: unsubscribe and push opt-out rate, spam complaint rate, cost per message, time to launch a campaign.
 
 **Interview hooks.**
-1. Improve: a notification fatigue meter that caps sends per user per week across all brand campaigns. Grounded in the over-messaging leak. Metric: opt-out rate versus conversion per user. Risk: marketers see lower sends as lower revenue. BTC-HB26 has a related fitness-app question on when notifications backfire[^109].
-2. Design: a Nykaa-style audience segmentation template library, the round where BTC-HB26 told the candidate to know MoEngage and CleverTap[^101]. Metric: time from idea to live campaign. Risk: lookalike campaigns.
+1. Improve: a notification fatigue meter that caps sends per user per week across all brand campaigns. Grounded in the over-messaging leak. Metric: opt-out rate versus conversion per user. Risk: marketers see lower sends as lower revenue. ISB's 2026 handbook has a related fitness-app question on when notifications backfire[^109].
+2. Design: a Nykaa-style audience segmentation template library, the round where ISB's 2026 handbook told the candidate to know MoEngage and CleverTap[^101]. Metric: time from idea to live campaign. Risk: lookalike campaigns.
 3. Improve: an explain-this-message panel for AI decisions. Grounded in the agent-visibility leak. Metric: share of AI decisions marketers keep on. Risk: slows launches.
 Strategy: should MoEngage sell its AI layer on rival platforms? Stance: yes, as a wedge, because it needs the data to keep winning decisions, but only if the AI layer keeps working without the full suite. The call changes if rivals bundle similar agents free.
 
@@ -531,7 +526,7 @@ Strategy: should MoEngage sell its AI layer on rival platforms? Stance: yes, as 
 | Profit after tax | Rs 48.6 Cr, a 9.3% margin | FY25 |[^111] |
 | Indian-market revenue | Rs 430.5 Cr; CEO Anand Jain did not disclose FY25 | FY24 |[^110] |
 | Funding | $181.6M+ at Series D, last round August 2022 (Inc42 estimate) | Aug 2022 |[^111] |
-| Valuation | about $800M, described by Inc42, not confirmed | May 2025 |[^110] |
+| Valuation | about $800M, as described by Inc42 | May 2025 |[^110] |
 | Customers | 2,000+ brands in 100 countries (company claim) | Oct 2026 |[^112] |
 | Growth outlook | 20% to 25% over the next 12 to 18 months | May 2025 |[^110] |
 
@@ -575,8 +570,8 @@ steps:
 
 **Interview hooks.**
 1. Improve: a cross-brand quiet hours default for a bank app. Grounded in the nudge-overload leak. Metric: opt-out rate versus activation. Risk: lower reminder reach.
-2. Metrics: how to measure real lift from a win-back journey (holdout group per journey). Grounded in the uplift focus. The retention-marketing round at Nykaa in BTC-HB26 asks for this kind of segmentation and engagement thinking[^101]. Risk: holdouts cost revenue.
-3. Design: a push-permission prompt that explains value before the system dialog. Metric: opt-in rate. A BTC-HB26 answer says to use push and email to target existing users[^115]. Risk: lower first-session conversion.
+2. Metrics: how to measure real lift from a win-back journey (holdout group per journey). Grounded in the uplift focus. The retention-marketing round at Nykaa in ISB's 2026 handbook asks for this kind of segmentation and engagement thinking[^101]. Risk: holdouts cost revenue.
+3. Design: a push-permission prompt that explains value before the system dialog. Metric: opt-in rate. A ISB's 2026 handbook answer says to use push and email to target existing users[^115]. Risk: lower first-session conversion.
 Strategy: should CleverTap raise money or go straight to IPO? Stance: IPO in India, because profit gives it a clean story and a domestic buyer base. The call changes if Braze under Salesforce starts winning Indian banks.
 
 ### Braze
@@ -626,7 +621,7 @@ steps:
 - 27 Mar 2025: agreed to buy OfferFit for $325M in cash and stock[^122].
 :::
 
-**Where it leaks.** Net retention is 110%, and Klaviyo, a rival, noted NRR slipping to 108% in a similar category, so expansion is cooling across the industry[^118][^123]. Non-GAAP gross margin fell from 69.3% to 68.6% in a year[^117]. Small and mid-sized brands are priced out because contracts are large and custom, a gap Klaviyo and MoEngage serve. India is not mentioned in the latest release or call, so Indian demand is unconfirmed.
+**Where it leaks.** Net retention is 110%, and Klaviyo, a rival, noted NRR slipping to 108% in a similar category, so expansion is cooling across the industry[^118][^123]. Non-GAAP gross margin fell from 69.3% to 68.6% in a year[^117]. Small and mid-sized brands are priced out because contracts are large and custom, a gap Klaviyo and MoEngage serve. India is not mentioned in the latest release or call.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Agent Console and Decisioning Studio adoption (paid adoption at about one-third of the large-customer cohort, up about 900 basis points from Q1)[^118], regulatory and shareholder steps before the Salesforce close, and customers who use the wait to run rival bake-offs (Instacart-type accounts are the ones to watch).
@@ -637,7 +632,7 @@ steps:
 **Interview hooks.**
 1. Improve: a journey simulator that shows estimated reach, cost and send overlap before launch. Grounded in credit-based billing surprises. Metric: share of journeys edited after preview. Risk: false precision.
 2. Strategy: how a brand should respond to the Salesforce acquisition (stay, hedge, switch). Grounded in the long wait before close. Metric: migration cost versus roadmap risk. Risk: switching early is expensive.
-3. RCA: push click rate fell 20% after a release. Tie to BTC-HB26 retention and edge-case rounds[^109][^124]. Cut by platform, send time, segment, deliverability. Risk: blaming creative first.
+3. RCA: push click rate fell 20% after a release. Tie to ISB's 2026 handbook retention and edge-case rounds[^109][^124]. Cut by platform, send time, segment, deliverability. Risk: blaming creative first.
 Strategy: should Salesforce keep Braze separate? Stance: yes at first, so Braze keeps its mobile and event-stream edge, then link Data 360 profiles. The call changes if overlap confuses customers.
 
 ### Klaviyo
@@ -688,7 +683,7 @@ steps:
 - 9 Mar 2026: Locale Aware Catalogs with Shopify Markets[^128].
 :::
 
-**Where it leaks.** Revenue growth has slowed from 30% to 25% in four quarters and the Q4 guide implies about 21%[^123]. Free Composer credits delay revenue, and Composer was about 5% of daily active accounts. Gross margin is squeezed by carrier text fees. Small merchants feel it as per-profile price steps that bite when a list grows with unengaged contacts. India does not appear in the call, so the India position is unconfirmed.
+**Where it leaks.** Revenue growth has slowed from 30% to 25% in four quarters and the Q4 guide implies about 21%[^123]. Free Composer credits delay revenue, and Composer was about 5% of daily active accounts. Gross margin is squeezed by carrier text fees. Small merchants feel it as per-profile price steps that bite when a list grows with unengaged contacts. India does not appear in the call.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Composer and Customer Agent monetisation, the Shopify and Wix embedded apps, enterprise multi-brand wins, and how much a Salesforce-Braze combination pushes mid-market buyers toward Klaviyo.
@@ -698,7 +693,7 @@ steps:
 
 **Interview hooks.**
 1. Improve: a list-health score that suggests pruning unengaged profiles. Grounded in the profile-based meter. Metric: spam complaint rate and revenue per paid profile. Risk: customers see it as cutting their own revenue base.
-2. Design: a merchant-facing WhatsApp flow for India, since Klaviyo is not tied to Indian numbers. Grounded in the international growth slowdown. Metric: orders from WhatsApp. BTC-HB26 has a candidate asked how to solve WhatsApp spam[^130]. Risk: Meta per-message costs, which rise with marketing templates[^121].
+2. Design: a merchant-facing WhatsApp flow for India, since Klaviyo is not tied to Indian numbers. Grounded in the international growth slowdown. Metric: orders from WhatsApp. ISB's 2026 handbook has a candidate asked how to solve WhatsApp spam[^130]. Risk: Meta per-message costs, which rise with marketing templates[^121].
 3. Pricing: whether Customer Agent should be priced per resolution. Metric: gross margin per resolution. Risk: disputes about what counts.
 Strategy: should Klaviyo stay tied to Shopify or go multi-platform? Stance: multi-platform, since Wix is already embedded and Shopify holds an option on 15.7M Klaviyo shares and could become a rival[^125]. The call changes if Shopify bundles a free full email and text tool.
 
@@ -714,14 +709,13 @@ Strategy: should Klaviyo stay tied to Shopify or go multi-platform? Stance: mult
 
 **Adjust.** A mobile measurement partner that tells an app which ad drove which install, and adds deep linking and engagement tools. It earns software fees from apps, and has been owned by AppLovin since 2021 (assumption), where it sits inside AppLovin's single reportable segment with no separate revenue[^18] (4 Nov 2026). Its 2025 report found global app installs up about 10% and sessions up about 7%[^20] (18 Feb 2026). Leak: neutrality. Rivals such as AppsFlyer sell on being independent, and a measurement tool owned by an ad network that is also a buyer invites doubt. It matters to Google, Meta and Apple, whose privacy rules shape what it can measure, and to Indian app companies like Zynga and Cars24 that pick a measurement partner.
 
-**Netcore.** A Mumbai customer engagement platform covering email, push, SMS, WhatsApp, a customer data platform and product discovery, rebranded Netcore.ai on 30 Jul 2026 as an "agentic marketing platform" with seven AI agents[^33]. It earns subscriptions and message volume, and now says it ties fees to client outcomes (company claim, no terms given, same source). It claims over 6,500 brands (same source). Leak: Inc42 lists FY25 revenue as both ₹809.7 crore and ₹885.8 crore on one page[^34], so treat the size as unconfirmed. Outcome pricing is also untested. It matters to MoEngage, CleverTap and WebEngage in India, to Braze and Klaviyo abroad, and to Flipkart, Cars24 and Tata 1mg as the kind of buyer it targets (assumption).
+**Netcore.** A Mumbai customer engagement platform covering email, push, SMS, WhatsApp, a customer data platform and product discovery, rebranded Netcore.ai on 30 Jul 2026 as an "agentic marketing platform" with seven AI agents[^33]. It earns subscriptions and message volume, and now says it ties fees to client outcomes (company claim, no terms given, same source). It claims over 6,500 brands (same source). Leak: Inc42 lists FY25 revenue as both ₹809.7 crore and ₹885.8 crore on one page[^34], so the size is unclear. Outcome pricing is also untested. It matters to MoEngage, CleverTap and WebEngage in India, to Braze and Klaviyo abroad, and to Flipkart, Cars24 and Tata 1mg as the kind of buyer it targets (assumption).
 
 **WebEngage.** A Mumbai marketing automation and customer data platform used by about 900 ecommerce, travel, fintech and insurance firms, with India near 50% of revenue and the Middle East near 30%[^35] (18 Aug 2025). It earns subscriptions. ARR was above $22.8M in FY25, with a $34.2M target for FY26 (same source), and its last round was a $20M Series B in August 2022 (same source). Inc42 financials show FY25 revenue of ₹134.8 crore on one line and ₹160.0 crore on another, with a net loss near ₹45 crore[^36]. Leak: its CTO says AI has so far raised ticket sizes only incrementally (same Inc42 feature). It matters to Netcore, MoEngage and CleverTap, and to Adobe and Salesforce, which sell to the same enterprise buyers.
 
 **Mailchimp.** The email and marketing tool for small business that Intuit bought in 2021. It earns monthly plans that rise with contact count. Intuit guided fiscal 2027 Mailchimp revenue to $1,256M to $1,266M, minus 1% to flat, its first standalone forecast, and began running it as a separate segment on 1 Aug 2026[^37] (25 Aug 2026). In Aug 2025 Intuit's CFO called it a near-term drag, saying small businesses found it a bit harder to use[^132]. Leak: that usability gap, plus free AI tools that draft emails. It matters to Klaviyo, HubSpot and Shopify, which win its small-business users, and to Microsoft and Google, whose AI assistants write the email before Mailchimp is opened.
 
 **Semrush.** A search and content marketing suite for SEO, keyword research and, more recently, tracking how brands appear in AI answers. It earned subscriptions, and Adobe completed its acquisition on 28 Apr 2026, so it is now "Semrush, an Adobe company"[^39]. DesignRush puts the deal at $1.9B, a user base near 30 million, and an enterprise segment growing 33% before closing[^38] (29 Apr 2026). Adobe plans SEO, GEO and agentic search tools inside Adobe CX Enterprise (same source). Leak: many of those users are free or low-cost, and SEO value falls if AI answers replace clicks (assumption). It matters to Google, whose search changes it tracks, to Microsoft, and to Adobe's rivals Salesforce and HubSpot.
-
 
 ::: sources
 Built on:

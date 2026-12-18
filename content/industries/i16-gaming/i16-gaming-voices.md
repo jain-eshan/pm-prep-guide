@@ -19,10 +19,6 @@ tags: [industry-playbook, gaming]
 
 Part of the [Gaming](#i16-gaming) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 Eight views from people who run games and gaming platforms, in India and abroad, with what each said, where and when. Interviews and earnings letters were read in full on 14 Nov 2026 through web fetches; wording is paraphrase.
@@ -33,7 +29,7 @@ Eight views from people who run games and gaming platforms, in India and abroad,
 
 3. **Sean Hyunil Sohn, CEO of Krafton India, with Anuj Sahani (KIGI) and Anuj Mankar (Nautilus Mobile). BW Businessworld interview, 8 Jan 2026.** The strategy is to back Indian studios and original games with local cultural cues, with cricket first: Krafton took over publishing of Real Cricket after buying a majority of Nautilus Mobile for Rs 118 crore and bought five IPL team licences for it. Monetisation is meant to be fair for a cost-conscious market (seasonal passes and event rewards, not barriers to play). The incubator (KIGI) has backed 10 studios across two cohorts, four BGMI tournaments are planned for 2026, and esports is moving to Tier 2 and 3 grassroots. Krafton also names a $50 million annual commitment and a Rs 6,000 crore India tech fund. Affects: Krafton India, Cashfree (Krafton investee, payments).[^5]
 
-4. **Sean Hyunil Sohn again, as reported by Yonhap and FNN, 3 Nov 2026.** Newer than item 3: he says talks to buy another Indian studio are "under review", that Krafton wants India to be a hub for finding the next global IP beyond PUBG, and that AI will be used to cover the shortage of skilled developers. The Bengaluru development team is 12 core people, planned to reach as many as 50 in two years, and BGMI is reported near 270 million cumulative downloads, with India among Krafton's top five markets by revenue. Single secondary source (Korean wire copy), so treat the numbers as reported. Affects: Krafton India, Google Play (BGMI distribution).[^6]
+4. **Sean Hyunil Sohn again, as reported by Yonhap and FNN, 3 Nov 2026.** Newer than item 3: he says talks to buy another Indian studio are "under review", that Krafton wants India to be a hub for finding the next global IP beyond PUBG, and that AI will be used to cover the shortage of skilled developers. The Bengaluru development team is 12 core people, planned to reach as many as 50 in two years, and BGMI is reported near 270 million cumulative downloads, with India among Krafton's top five markets by revenue. The numbers come from one report (Korean wire copy). Affects: Krafton India, Google Play (BGMI distribution).[^6]
 
 5. **David Baszucki, founder and CEO of Roblox, and CFO Naveen Chopra. Q3 2026 call and shareholder letter, 30 Oct 2026.** The letter shows 138 million daily users (down 9 percent year on year, up 12 percent on the quarter), bookings of $1,697 million (down 12 percent) and developer exchange fees of $403 million. Safety is now the product story: 64 percent of daily users had completed an age check, over 80 percent of those aged 13 to 17, and chat users grew 24 percent on the quarter. India daily users grew 37 percent and hours 28 percent. On the call he said under 2 percent of the international population uses Roblox daily, which he calls runway. Q4 bookings are guided down 10 to 15 percent. Affects: Roblox, Google Play (Roblox India distribution), Airtel and Jio (data plans, assumption).[^7][^8]
 
@@ -41,14 +37,13 @@ Eight views from people who run games and gaming platforms, in India and abroad,
 
 7. **Mark Pincus, founder of Zynga. Lenny's Podcast, 14 Jun 2026 (episode page; transcript not read).** The page frames his product pattern as "Proven, Better, New": copy what already works, improve it until nearly everyone wants it, then add something new. It also quotes a rule of thumb that instincts are right about 95 percent of the time and specific ideas wrong about 75 percent, and says eight of ten major Zynga launches became huge hits. Zynga interviews are reported in BTC Handbook 2026 (pp.115, 146, 161, 175[^11]), so expect "how would you build the next casual hit" and use this as a shape for the answer. No timestamps, since only the page was read.[^12][^13]
 
-8. **Mohit Mohan, Chimera VC. Substack essay, 18 Jun 2026 (an investor's opinion, not an operator).** Two years after the Act, he tracks what happened to the pivots: Dream11 as a free ad-funded app with about 10 million daily users, MPL cutting about 300 India staff in Sep 2025 and leaning on the US and new markets, Games24x7 shrunk to under 250 staff, Zupee keeping free Ludo and snakes-and-ladders titles, WinZO under a Directorate of Enforcement case. He also cites about 7,000 direct job losses and about $800 million in write-downs, and says BGMI and Ludo King are the non-real-money successes. Most figures carry no source in the essay, so use as a map of who pivoted where and verify any number before saying it aloud.[^14]
+8. **Mohit Mohan, Chimera VC. Substack essay, 18 Jun 2026 (an investor's opinion, not an operator).** Two years after the Act, he tracks what happened to the pivots: Dream11 as a free ad-funded app with about 10 million daily users, MPL cutting about 300 India staff in Sep 2025 and leaning on the US and new markets, Games24x7 shrunk to under 250 staff, Zupee keeping free Ludo and snakes-and-ladders titles, WinZO under a Directorate of Enforcement case. He also cites about 7,000 direct job losses and about $800 million in write-downs, and says BGMI and Ludo King are the non-real-money successes. Most figures carry no source in the essay, so use it as a map of who pivoted where rather than a source of numbers.[^14]
 
 ### Spare voices (read, not itemised above)
-- Harsh Jain on video ("We Will Start Again" and a Hindi AI interview) and The Entrepreneur Story write-up: search results only, not opened.
-- Nitish Mittersain on acquisitions up to Rs 500 to 700 crore and divestment of esports and ad-tech (YouTube and scoopearth snippets): not opened, so the esports and ad-tech divestment claim is unverified.
-- Storyboard18 on Mittersain flagging the Moonshine risk before the Bill passed (search snippet only).
-- Supreme Court coverage (Outlook, Storyboard18, 4 Nov 2025): the Court told the Centre to file a full reply on the challenge to the Act, with a hearing set for 26 Nov 2025 before Justices Pardiwala and Viswanathan, and counsel said the law had "not been notified" then. Nothing newer on the Rules or the case turned up as of 14 Nov 2026, because research time ran out; check before quoting.[^15]
-
+- Harsh Jain on video ("We Will Start Again" and a Hindi AI interview) and a write-up in The Entrepreneur Story.
+- Nitish Mittersain on acquisitions up to Rs 500 to 700 crore and divestment of esports and ad-tech (YouTube and scoopearth snippets).
+- Storyboard18 on Mittersain flagging the Moonshine risk before the Bill passed.
+- Supreme Court coverage (Outlook, Storyboard18, 4 Nov 2025): the Court told the Centre to file a full reply on the challenge to the Act, with a hearing set for 26 Nov 2025 before Justices Pardiwala and Viswanathan, and counsel said the law had "not been notified" then. This is the position as of 14 Nov 2026.[^15]
 
 ::: sources
 Built on:

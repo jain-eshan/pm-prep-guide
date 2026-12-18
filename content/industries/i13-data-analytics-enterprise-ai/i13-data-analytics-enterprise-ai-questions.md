@@ -19,13 +19,9 @@ tags: [industry-playbook, data-and-enterprise-ai]
 
 Part of the [Data, analytics and enterprise AI](#i13-data-analytics-enterprise-ai) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts candidates report and the books list for data platforms, analytics tools and enterprise AI, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where the page does not print the company, the row says so. "Handbook practice list" rows are the book's own drills. "Aced" rows come from the Aced bank, which holds questions only, so every answer here is this guide's own. Rows marked "practice" are built by this guide from this module and are not reported at any company.
+If a row says "Reported", a candidate says they were asked it, and you can see where. The rest are practice questions from handbooks, casebooks and Aced, plus some added here, and each row is labelled.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -107,7 +103,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* User, moment, decision, then the AI fit test[^5].
 
 **Q10. Dashboard for sales leaders (design).**
-- *Way in.* Tests whether leaders see the future, not only the past. Stance: forecast risk first.
+- *Way in.* Tests whether leaders see the future as well as the past. Stance: forecast risk first.
 - *Breaks down with.* Leading metrics, lagging metrics, counter-metrics.
 
 **Q11. Is Flipkart a data product (concept).**
@@ -317,7 +313,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B17. Tata Nexon EV sales in 2023 (Guesstimate).** BTC Handbook 2026 p.110[^38], ThoughtSpot, Product Manager, round 1, as reported.[^38]
 - *Asked.* Estimate Tata Nexon EVs sold in 2023, after clarifying questions.
 - *Structure.* Clarify scope. Top-down: passenger car sales, SUV share, EV share, Nexon share. Cross-check bottom-up by dealers or cities. Sanity check against known sales.
-- *Bring.* All inputs here are assumptions to label; no sourced figure is in this module, so state them and the sanity check aloud.
+- *Bring.* All inputs here are assumptions to label, so state them and the sanity check aloud.
 - *Strong looks like.* Clear structure and spoken logic; the candidate missed weak rural charging infrastructure, which would have simplified the sum. The trap is false precision.
 
 **B18. Alarm clock for the deaf, then proving a market (Design).** BTC Handbook 2026 p.110, p.111[^41], ThoughtSpot, Product Manager, round 2 (Principal PM), as reported.[^38][^39]
@@ -329,13 +325,13 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B19. EV sales in Bangalore (Guesstimate).** BTC Handbook 2026 p.111[^39], ThoughtSpot, Product Manager, round 1, as reported.[^39]
 - *Asked.* How many EVs were sold in Bangalore in the past year.
 - *Structure.* Clarify personal against commercial. Split urban and rural, then age brackets, and keep breaking down. Add vehicle type, adoption rate and replacement cycle. Cross-check with registrations.
-- *Bring.* No sourced Bangalore figure is held in this module; use labelled assumptions and name where you would check them.
+- *Bring.* There's no Bangalore figure here; use labelled assumptions and name where you would check them.
 - *Strong looks like.* Asking the clarifying question the candidate did; the trap is breaking down without ever sanity checking.
 
 **B20. Washing machine design and market size (Design, Guesstimate).** BTC Handbook 2026 p.111[^39], ThoughtSpot, Product Manager, round 1, as reported.[^39]
 - *Asked.* Design a washing machine for a leading Indian electronics company, then estimate washing machines sold in India in a year.
 - *Structure.* Segment users by home type and water supply. Pick one segment, pain points, three ideas, one pick, metric. For the estimate: households, penetration, replacement cycle.
-- *Bring.* All sums are assumptions to label; no sourced appliance figure is in this module.
+- *Bring.* All sums are assumptions to label.
 - *Strong looks like.* Careful segments; the candidate's own feedback said to be more careful with segments and to stay sharp on design. The trap is a generic feature list.
 
 **B21. Why B2B, tech and design (Behavioural, Company).** BTC Handbook 2026 p.111[^39], ThoughtSpot, Product Manager, round 3 (Head of Product), 15 minutes, as reported.[^39]
@@ -530,7 +526,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 ## Cross-industry hooks {fold}
 
-- **[Payments and UPI](#i01-payments-upi).** Payment companies are the sharpest DPDP test: consent-manager rules start 13 Nov 2026 and most duties 13 May 2027, so event analytics and data stacks need consent flags and residency choices now.[^67]
+- **[Payments and UPI](#i01-payments-upi).** Payment companies are the hardest DPDP test: consent-manager rules start 13 Nov 2026 and most duties 13 May 2027, so event analytics and data stacks need consent flags and residency choices now.[^67]
 - **[Quick commerce](#i04-quick-commerce-grocery).** Databricks lists Swiggy and Zepto as Indian users, and Snowflake's CEO names Swiggy as a customer, so dark-store demand data and rider analytics run on these platforms.[^68][^69]
 - **[Google ecosystem](#i07-google-ecosystem).** Google Cloud grew 103% to $30.7B in Q3 2026 while its enterprise API share fell to 9% from 21% in Menlo's data, so BigQuery, Looker and Gemini sell volume while labs win premium spend.[^70][^64]
 - **[Consumer AI](#i10-consumer-ai).** Flat consumer prices against metered cost shows up here as bill shock: enterprise spend ran 4.7 times 2025 against a 1.9 times plan, so caps, previews and cheaper-model routing are the common tools.[^64]
@@ -571,7 +567,6 @@ A: DPDP Rules were notified on 13 Nov 2025, consent-manager rules apply from 13 
 Q: What do the EU AI Act omnibus, the copyright settlement and the connected-app breaches change?
 A: The omnibus moved stand-alone high-risk duties from 2 Aug 2026 to 2 Dec 2027, in force 27 Jul 2026. A court approved a $1.5B settlement in Bartz v Anthropic on 20 Jul 2026, and the 2025 Salesloft Drift breach used stolen OAuth tokens to pull Salesforce data, so every agent connector is a token to guard.[^75][^93][^94]
 :::
-
 
 ::: sources
 Built on:

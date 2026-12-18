@@ -25,18 +25,18 @@ answer_status: none
 
 # Find why train bookings grew slower than IRCTC's this festive season
 
-After this case you can split a growth gap into demand and conversion, find the one step that opened it, and size it against the headline. IRCTC (Indian Railway Catering and Tourism Corporation) runs India's rail ticketing; ixigo sells through it. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. A friend playing the interviewer opens the kit; you do not.
+IRCTC's own volumes grew much faster than ixigo's bookings did. Why? You'll practise splitting a growth gap into demand and conversion, finding the one step that opened it, and sizing it against the headline. IRCTC (Indian Railway Catering and Tourism Corporation) runs India's rail ticketing; ixigo sells through it. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Train bookings on ixigo grew far slower than IRCTC's own volumes this festive season. Find out why."
 
-**Setting.** ixigo, the travel app that books train tickets through IRCTC. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Travel and hospitality brief](#i20-travel-hospitality) explains how online agents sell rail tickets.
+**Setting.** ixigo, the travel app that books train tickets through IRCTC. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. The [Travel and hospitality brief](#i20-travel-hospitality) explains how online agents sell rail tickets.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number and rule here is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number and rule here is invented for this case, and the numbers add up with each other.
 
 | If they ask about | Tell them |
 |---|---|
@@ -59,19 +59,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About 20 minutes in: "The festival season is over. The next peak is year-end, in five weeks. Engineering has two weeks and no app release." A strong candidate cuts everything that needs a release, keeps what works from the server, moves the effort to before the next opening dates and changes the metric to match.
+- About 20 minutes in: "The festival season is over. The next peak is year-end, in five weeks. Engineering has two weeks and no app release." A strong candidate drops everything that needs a release and keeps what works from the server. They move the effort to before the next opening dates and change the metric to match.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you split one gap into demand and conversion before you guess, and whether every cause you name comes with a check that could prove it wrong.
+Before you guess anything, do you split the gap into demand and conversion? The interviewer is looking for that first, and then for a check next to each cause that could prove it wrong.
 
 ### 2. The shape of a good answer
 
@@ -79,20 +79,20 @@ Whether you split one gap into demand and conversion before you guess, and wheth
 |---|---|---|
 | Clarify | Are both numbers measured the same way, and did the gap open on a date or drift? | About a tenth |
 | Split the metric | Did fewer people arrive, or did fewer of them book? | About a tenth |
-| Cut | Which slice of bookings holds the gap: when booked, which users, which platform? | About a fifth |
-| Hypotheses | What changed in that slice, and what would confirm or kill each cause? | About a fifth |
+| Find the slice | Which slice of bookings explains the gap: when booked, which users, which platform? | About a fifth |
+| Hypotheses | What changed in that slice, and what would confirm each cause or rule it out? | About a fifth |
 | Land and size | Does my cause explain the whole gap in round figures? | About a tenth |
 | Act | What do I fix now inside ixigo's control, and how do I prove it worked? | About a fifth |
 | Close | Could I tell ixigo's head of trains the cause, how much of the gap it explains, and what ships before the next peak? | About a tenth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Where to start | The market, a competitor or a regulation first, or a split of the metric | Splitting bookings into visits and conversion, so one answer closes the demand question |
-| What to blame for an outside change | The change itself, or how ixigo's own flow handles it | Comparing how ixigo and IRCTC each fared under the same change before blaming it |
-| How many causes to carry | One favourite, or a ranked few | Two or three, each with a confirming and a killing check said out loud |
-| When the fix happens | After users drop off, or before the moment that matters | A fix timed before the next opening date, because seats go fast once booking opens |
+| Where to start | The market, a competitor or a regulation first, or a split of the metric | You split bookings into visits and conversion, so one answer closes the demand question |
+| What to blame for an outside change | The change itself, or how ixigo's own flow handles it | You compared how ixigo and IRCTC each did under the same change before blaming it |
+| How many causes to carry | One favourite, or a ranked few | You carried two or three, and for each you said what would confirm it and what would rule it out |
+| When the fix happens | After users drop off, or before the moment that matters | It's timed before the next opening date, because seats go fast once booking opens |
 
 ### 4. Numbers worth reaching for
 
@@ -103,13 +103,13 @@ Whether you split one gap into demand and conversion before you guess, and wheth
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to settle the demand question with one split before listing causes, then cut bookings along whatever matches the date the gap opened. When an outside change turns up, they compare ixigo with IRCTC under it rather than blaming it. Once a cause is sized against the whole gap, they fix what ixigo controls, timed before the next peak rather than after users have left. They avoid work, such as tracking or attribution, that does not touch the step where people drop.
+Strong answers tend to settle the demand question with one split before listing causes, and then split bookings along whatever matches the date the gap opened. When an outside change turns up, they compare how ixigo and IRCTC did under it before blaming it. Once a cause is sized against the whole gap, they fix what ixigo controls, and time it before the next peak, because users who have already left won't see it. They leave out work, such as tracking or attribution, that doesn't touch the step where people drop.
 
 ### 6. Traps
 
 - Listing outside causes first: split the metric and let the numbers close the outside branch.
-- One hypothesis carried to the end: name two or three, and what would kill each.
-- Blaming an outside change: check whether IRCTC grew under it before you do.
+- One hypothesis carried to the end: have two or three, and say what would rule each one out.
+- Blaming an outside change: first check whether IRCTC grew under it.
 - Help that arrives after people give up: on high-demand days, ask how fast seats go and time the help to match.
 - A stop number that only says it failed: make it a rollback trigger with a unit and a window.
 
@@ -117,20 +117,20 @@ Strong answers tend to settle the demand question with one split before listing 
 
 - Did I check the definition and ask whether the gap was a step or a drift?
 - Did I split bookings into visits and conversion before listing causes?
-- Did each hypothesis have a confirming and a killing check?
+- Did each hypothesis have a check that would confirm it and one that would rule it out?
 - Did I name the table and the split I would pull tomorrow?
 - Did my sized cause add up to the headline gap?
 - Did my fix touch the step that loses users, and did I name the fall in bookings that would roll it back?
-- Under the flip, did I keep only what ships without a release?
+- When the constraint changed, did I keep only what ships without a release?
 :::
 
 ## Score yourself
 
-This is a root cause case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a root cause case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Asks about regulation, rivals and flights in turn, with no split | Splits visits and conversion, cuts along the date the gap opened, and each ask changes direction |
+| Investigation | Asks about regulation, rivals and flights in turn, with no split | Separates visits from conversion, splits along the date the gap opened, and each answer decides the next question |
 | Metric judgment | "Bookings should go back up" | A metric on the step that broke, with a baseline, a target and an error-rate guardrail |
 | Execution | "Fix the login and monitor" | What ships now and what ships next release, a holdout, and the number that triggers a rollback |
 | Communication | Carries a hunch for ten minutes without saying how sure | States the cause in one line, a confidence level and what would change it |

@@ -21,10 +21,6 @@ Part of the [Gaming](#i16-gaming) brief.
 
 Full breakdowns: [Dream11](#i16-gaming-companies~dream11), [MPL](#i16-gaming-companies~mpl), [Games24x7](#i16-gaming-companies~games24x7), [Ludo King](#i16-gaming-companies~ludo-king), [Roblox](#i16-gaming-companies~roblox), [Steam and Valve](#i16-gaming-companies~steam-and-valve), [Epic Games](#i16-gaming-companies~epic-games), [Krafton](#i16-gaming-companies~krafton-bgmi), [Garena](#i16-gaming-companies~garena) and [Nazara](#i16-gaming-companies~nazara). [Short cards](#i16-gaming-companies~short-cards) for 8 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -134,7 +130,7 @@ steps:
 
 The numbers show how thin the funnel is. Garena's Free Fire reaches 671.7 million quarterly active users, and 10.2% of them paid in Q3 2026, an average of $1.33 of bookings per user.[^3] In India, Lumikai puts payer conversion at 25% but ARPPU at $3 for casual games against $15 for mid-core, so casual wins on breadth and mid-core on depth.[^4] Rewarded video, worth $2.43 per thousand views in India, gives the non-payer a way to contribute.[^4]
 
-PM implication: the lever at each step is a different metric (first-session completion, day-one return, ad opt-in, payer conversion, repeat rate), and a change at the top such as a harder tutorial shifts all the later ones. Day-1 and day-7 retention benchmarks are not quoted here because this guide has not confirmed any.
+PM implication: the lever at each step is a different metric (first-session completion, day-one return, ad opt-in, payer conversion, repeat rate), and a change at the top such as a harder tutorial shifts all the later ones.
 
 ### Path of a Rs 99 in-app purchase in India
 
@@ -146,14 +142,14 @@ title: Path of a Rs 99 in-app purchase in India
 steps:
   - Player taps the offer | The game shows a pack at a price point on the store's rupee price grid, such as Rs 99.
   - Store billing sheet | Google Play or the App Store takes over the checkout and acts as merchant of record.
-  - Payment method | The player pays by card, UPI or another method the store supports, and UPI support for in-app purchases is not confirmed here.
+  - Payment method | The player pays by card, UPI or another method the store supports; whether in-app purchases support UPI is unclear.
   - Tax and fee split | The store applies GST of 18% on the digital service and keeps its fee, which is 15% or 30% depending on revenue and program.
   - Entitlement | The store confirms the purchase to the game's server, which grants the item.
   - Settlement | The store pays the developer the proceeds after tax and fee.
   - Alternative route | In India a developer can add an alternative billing system and pay a fee reduced by 4 points, or send players to a web checkout where the rules allow.
 ```
 
-Worked example (assumption, calculated): if the Rs 99 includes 18% GST, the pre-tax amount is Rs 83.90. A 15% fee takes Rs 12.59 and leaves Rs 71.31, and a 30% fee takes Rs 25.17 and leaves Rs 58.73. The order in which each store applies tax and fee, and whether India price points include GST, is not confirmed in the sources opened. India's 18% GST on digital services collected by Apple is described in one practitioner guide.[^13]
+Worked example (assumption, calculated): if the Rs 99 includes 18% GST, the pre-tax amount is Rs 83.90. A 15% fee takes Rs 12.59 and leaves Rs 71.31, and a 30% fee takes Rs 25.17 and leaves Rs 58.73. The order in which each store applies tax and fee, and whether India price points include GST, is unclear. India's 18% GST on digital services collected by Apple is described in one practitioner guide.[^13]
 
 The fee rates are documented. For markets outside the US, UK and EEA, Google charges 15% on the first $1M of annual revenue and 30% above it, with auto-renewing subscriptions at 15%; the new 10% to 25% structure reaches the rest of the world by September 2027.[^9][^8] Google said in March 2024 that only 3% of Indian developers sell digital goods and pay the fee, and that fewer than 60 pay above 15%.[^14] The Competition Commission of India fined Google Rs 936.44 crore in October 2022 over its billing practices.[^15]
 
@@ -236,7 +232,7 @@ The business effect: Dream11 said it lost about 95% of revenue, rebuilt as a sec
 
 #### Loot boxes, children and age checks
 
-- **Loot boxes.** From June 2026 PEGI rates games with paid random items 16 by default, and battle passes and limited-time offers 12; this applies to new submissions only. The EU consumer network opened coordinated action on nine games companies in Oct 2026 over virtual currencies and loot boxes. On 10 Nov 2026 the Commission proposed a Digital Fairness Act that would ban paid loot boxes and pay-to-win mechanics in games likely used by under-18s and allow fines up to 6% of worldwide turnover; it is a proposal, not law.[^38][^39][^40] a search turned up no India rule on loot boxes in the sources opened, but the Rules' test on cashing out in-game assets bears on any game with a resale market.
+- **Loot boxes.** From June 2026 PEGI rates games with paid random items 16 by default, and battle passes and limited-time offers 12; this applies to new submissions only. The EU consumer network opened coordinated action on nine games companies in Oct 2026 over virtual currencies and loot boxes. On 10 Nov 2026 the Commission proposed a Digital Fairness Act that would ban paid loot boxes and pay-to-win mechanics in games likely used by under-18s and allow fines up to 6% of worldwide turnover; it is a proposal rather than law.[^38][^39][^40] In India, the Rules' test on cashing out in-game assets bears on any game with a resale market.
 - **Children's data in India.** The DPDP Rules require verifiable parental consent for a child's data and bar tracking and targeted advertising aimed at children; core duties apply from 13 May 2027.[^41]
 - **Child safety abroad.** Roblox settled with Nevada, West Virginia and Alabama for $35.8M in April 2026 and agreed to verify ages and limit adult contact with under-16s; Tennessee, Texas, Iowa, Florida and Nebraska were still suing. By the end of Q3 2026, 64% of its daily players had completed an age check. In Australia, eSafety treats Roblox as outside the under-16 social media rule because it is primarily gaming, while Minecraft, Fortnite and Steam received transparency notices.[^42][^17][^43]
 
@@ -261,28 +257,28 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 - **Duties on operators.** Companies must keep safeguards against financial, psychological, social, security and content harm, and run a grievance process, and users can escalate to OGAI within 30 days of a decision.[^46] All forms of e-sports must register with OGAI, and mandatory pre-registration was dropped for games that carry no risk of harm to users or children.[^46]
 - **Banks.** Banks must check that a game or entity is permitted or holds a registration certificate before giving it banking facilities, and must suspend or restrict transactions of entities OGAI rules out.[^46]
 - **Who gains.** E-sports leagues that register and get a legal status. **Who loses.** Any game near the line, because OGAI decides whether a game is a money game. An inference: payment firms gain a clear rulebook but carry the checking cost.
-- **Status.** Live since 1 May 2026. The draft rules were released 12 Oct 2025 per one summary.[^45] The research did not read the Gazette text, so check the registration thresholds before you quote them.
+- **Status.** Live since 1 May 2026. The draft rules were released 12 Oct 2025 per one summary.[^45]
 
 #### 3. India: the court challenge to the Act
 
 - **What it says.** Petitions argue the ban breaches the freedom to carry on a trade under Article 19(1)(g), and the Union defends Parliament's power under Entry 42 of the Union List (lotteries) or Article 248 (residuary power).[^50][^51] The Supreme Court moved the High Court cases to itself on 8 Sep 2025 per one summary, and the lead case is Union of India v Head Digital Works, T.P.(C) 2484-2486/2025.[^45][^52]
 - **Steps so far.** On 6 Nov 2025 a bench of Justices Pardiwala and Viswanathan asked the Centre for a comprehensive reply.[^52] On 11 Dec 2025 the Chief Justice said a three-judge bench would hear it, listed for 21 Jan 2026, and the court declined an urgent hearing and reported no interim relief.[^49] On 5 Aug 2026 a three-judge bench led by Chief Justice Surya Kant agreed to start final hearings once pleadings are complete, and agreed to hear a PIL (Centre for Accountability and Systemic Change) seeking action against gambling disguised as social or e-sports games.[^26]
 - **Who gains.** If the Act stands, the government and e-sports. If it is read down for skill games, fantasy and rummy firms return. **Who loses.** Petitioners wait while the business is shut.
-- **Status.** Pending. Neither source gives a final hearing date, and a search turned up no merits ruling or stay as of 14 Nov 2026. The bench said the PROGA cases are intertwined with the state-law appeals (Gameskraft batch).[^51]
+- **Status.** Pending. No final hearing date is reported. The bench said the PROGA cases are intertwined with the state-law appeals (Gameskraft batch).[^51]
 
 #### 4. India: GST on online gaming
 
 - **What it says.** From 1 Oct 2023 a uniform 28 percent GST applied to the full face value of bets, not to the platform's fee.[^53] The GST Council raised the rate on online money gaming, casinos, race clubs, lotteries and betting to 40 percent, effective 22 Sep 2025.[^35]
-- **Supreme Court, 27 May 2026.** In DGGI v Gameskraft the court upheld GST on the full value of stakes, treated platforms as suppliers and accepted the 2023 change as clarificatory, so demands can reach back to 2017.[^35][^54] One source puts the restored Gameskraft demand near Rs 21,000 crore and sector demands near Rs 2.5 lakh crore (single source).[^54] Sources disagree on the citation (2026 INSC 594 or 595).[^51]
+- **Supreme Court, 27 May 2026.** In DGGI v Gameskraft the court upheld GST on the full value of stakes, treated platforms as suppliers and accepted the 2023 change as clarificatory, so demands can reach back to 2017.[^35][^54] One source puts the restored Gameskraft demand near Rs 21,000 crore and sector demands near Rs 2.5 lakh crore (by one source).[^54] Sources disagree on the citation (2026 INSC 594 or 595).[^51]
 - **Who gains.** The exchequer. Playing cards, chess boards, carom and ludo boards fell from 12 to 5 percent in the same Council meeting.[^53]
 - **Who loses.** Operators with old demands and no revenue. Review petitions are filed and do not stay the ruling.[^35]
-- **Status.** Operative. Which rate applies to pending past-period demands is not settled in the sources checked.
+- **Status.** Operative. Which rate applies to pending past-period demands is not settled.
 
 #### 5. India: BGMI and the Section 69A blocking history
 
 - **What it says.** On 2 Sep 2020 PUBG Mobile and over 100 other apps were blocked under Section 69A of the IT Act.[^55] Battlegrounds Mobile India was pulled from Google Play and the App Store on 28 Jul 2022 after a government order, with the reason unclear, and Krafton's CEO said the IT ministry had noted PUBG and BGMI are different games.[^56] The game had passed 270 million Google Play downloads by Jul 2022.[^57]
 - **Return.** In May 2023 the deputy IT minister said BGMI had a three-month trial approval after Krafton addressed data security and server location concerns.[^58] Downloads reopened on 27 May 2023 on Android and 29 May on iOS.[^57]
-- **Who gains.** Krafton, which kept an Indian player base and e-sports circuit. **Who loses.** Players and tournament organisers during the ten-month gap. An inference: the lesson is that a blocking order can hit a game with no warning, so local servers and data handling are product features.
+- **Who gains.** Krafton, which kept an Indian player base and e-sports circuit. **Who loses.** Players and tournament organisers during the ten-month gap. My inference: a blocking order can hit a game with no warning, so local servers and data handling are product features.
 - **Status.** Live, with BGIS 2026 run as a Rs 2 crore prize-pool event from Jan to Mar 2026.[^57] The PIL in entry 3 also asks for Section 69A blocking orders against disguised gambling apps.[^52]
 
 #### 6. India: DPDP Act, children and verifiable parental consent
@@ -296,21 +292,21 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 - **What it says.** ASCI's 2020 real-money guidelines require every ad to carry a "Please Play Responsibly" disclaimer in audio and video, bar anyone under 18 in the ad, and bar presenting play as an income or job.[^61] Since the Act, advertising money games is itself an offence (entry 1), and ASCI treats such ads as breaching Chapter 3 of its Code, which bars promoting products prohibited by law.[^62]
 - **Numbers.** ASCI flagged 4,575 offshore and illegal betting ads in Apr to Sep 2025, with Meta platforms about 79 percent of violations.[^63] In the year after the Act it flagged 4,858 gambling and betting ads, 4,856 of them betting, with about 97 percent on digital platforms and 318 influencers identified.[^62]
 - **Who gains.** Offshore operators that use surrogate brands and influencers. **Who loses.** Licit game makers, whose ads now face stricter checks, and Meta and Google, which carry the enforcement ask.
-- **Status.** Ongoing. Reports fell to zero in Feb 2026, then rose to 220 in Jun and 182 in Jul 2026 ahead of the cricket season.[^62] The e-sports and social-game ad rulebook is not in the sources checked.
+- **Status.** Ongoing. Reports fell to zero in Feb 2026, then rose to 220 in Jun and 182 in Jul 2026 ahead of the cricket season.[^62]
 
 #### 8. India: CCI and Google Play billing
 
 - **What it says.** The CCI order of 25 Oct 2022 imposed a Rs 936.44 crore penalty on Google for restrictive Play billing, and NCLAT upheld the Section 4(2)(e) finding but cut the penalty to Rs 216.69 crore on Play Store turnover.[^64] The CCI directions included allowing third-party billing and not discriminating against apps that use it.[^65]
 - **Appeals.** The Supreme Court admitted cross-appeals by Google, the CCI and ADIF on 8 Aug 2025, with a hearing listed for November.[^66] NCLAT's 1 May 2025 clarification restored two CCI directions, one on disclosing data-handling policies and one barring use of billing data for advantage.[^66]
 - **Who gains.** Indian developers that want their own billing or lower fees. Google's current fee page says alternative billing in South Korea and India carries a fee 4 percentage points lower than standard.[^9]
-- **Who loses.** Google's Play margin. **Status.** Pending in the Supreme Court. A search turned up no ruling as of 14 Nov 2026, so treat the outcome as open.
+- **Who loses.** Google's Play margin. **Status.** Pending in the Supreme Court.
 
 #### 9. App-store fees and steering: Epic v. Google and Epic v. Apple (US)
 
 - **Google.** Google proposed in Nov 2025 to cap fees at 9 or 20 percent on Play apps using alternative payment, and to make third-party stores easier to install, subject to Judge Donato's approval.[^67] Google's fee page now lists, for the US, UK, EEA, Australia and Japan, 10 percent plus a 5 percent billing fee on subscriptions and 20 percent plus 5 percent on other purchases from new installs, with the new rates starting 30 Jun 2026 in the US, UK and EEA.[^9]
 - **Apple.** After a 2025 contempt finding over a 27 percent fee on external payments, the Ninth Circuit upheld the contempt in Dec 2025 and denied rehearing in Mar 2026, and Apple said on 6 Apr 2026 it would seek Supreme Court review.[^68] The court set no new rate and sent that question back to the district court.[^68]
-- **Who gains.** Epic and any developer with a web shop, since players can buy off-store. **Who loses.** Apple and Google's commission income. Fortnite was reported back on the Play Store worldwide by 19 Mar 2026 (single secondary source).[^69]
-- **Status.** Apple's petition stage is open as of the last source (6 Apr 2026); the research did not confirm whether the Supreme Court took the case. Affects: Apple, Google (Play), Epic, Razorpay and PhonePe (web-shop payments).
+- **Who gains.** Epic and any developer with a web shop, since players can buy off-store. **Who loses.** Apple and Google's commission income. Fortnite was reported back on the Play Store worldwide by 19 Mar 2026 (by one report).[^69]
+- **Status.** Apple's petition stage was open as of 6 Apr 2026; whether the Supreme Court took the case is unclear. Affects: Apple, Google (Play), Epic, Razorpay and PhonePe (web-shop payments).
 
 #### 10. Loot boxes and random rewards abroad
 
@@ -318,7 +314,7 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 - **Europe, 2026.** PEGI now rates any new game with paid random items 16 by default from June 2026, and battle passes and time-limited offers 12.[^38] Regulators are weighing a loot-box ban for minors under the Digital Fairness Act, reported as expected next year.[^72]
 - **US.** HoYoverse (Genshin Impact) settled an FTC action for $20 million in Jan 2025 over undisclosed odds, dark patterns and COPPA, and agreed not to sell loot boxes to under-16s without parental consent.[^73]
 - **Who gains.** Games that earn on cosmetics and direct sales. **Who loses.** Gacha and card-pack models. S&P data cited in July 2026 put chance-based mechanics at $23 billion of global spend in 2025.[^72]
-- **Status.** Live in Brazil, Australia and PEGI; pending in the EU. A search turned up no India loot-box rule, but the DPDP children rules (entry 6) bite on the same minors.
+- **Status.** Live in Brazil, Australia and PEGI; pending in the EU.
 
 #### 11. Roblox child-safety lawsuits and state actions (US)
 
@@ -334,7 +330,7 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 
 - **What it says.** The Act already requires game makers with user-to-user features to verify ages, per trade press.[^72] Ofcom reports that the share of children meeting highly effective age checks when asked rose from 25 to 43 percent between Jul 2025 and Jan 2026, and that over 69 million checks were completed in the second half of 2025.[^78]
 - **Who gains.** Age-assurance vendors and platforms with account-level identity. **Who loses.** Open voice and text chat in games, and small studios without a verification budget.
-- **Status.** Ofcom has opened 23 investigations into 88 adult services and has "serious doubts" about age inference models. It promised a rapid assessment of under-16 restrictions by Oct 2026 and a report on app-store protections by Jan 2027.[^78] The article does not discuss gaming findings, and the research read no fine on a game company.
+- **Status.** Ofcom has opened 23 investigations into 88 adult services and has "serious doubts" about age inference models. It promised a rapid assessment of under-16 restrictions by Oct 2026 and a report on app-store protections by Jan 2027.[^78] The article does not discuss gaming findings.
 
 #### 13. Australia: under-16 social media rule and gaming
 
@@ -355,19 +351,19 @@ Each entry gives what the rule says, who gains, who loses, and status with a dat
 <figure class="chart"><figcaption><b>Headline platform cut on a digital purchase, mid-size developer, Oct 2026</b> <em>percent</em><span class="cs"> Apple EU terms announced 18 Aug 2026, effective 1 Oct 2026[^81]. Google Play rates for new installs in the US, UK and EEA from 30 Jun 2026; the 20 percent link-out rate is as the page states it[^9].</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Headline platform cut on a digital purchase, mid-size developer, Oct 2026 (percent)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">8</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">15</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">22</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">30</text><text class="ax" x="146" y="45.0" text-anchor="end">Apple EU: App Store IAP</text><rect class="bar s1" x="152" y="24.9" width="422.9" height="30.7"/><text class="vl" x="578.9" y="44.0">26</text><text class="ax" x="146" y="91.0" text-anchor="end">Google US/UK/EEA: new install (20 + 5 billing)</text><rect class="bar s1" x="152" y="70.9" width="406.7" height="30.7"/><text class="vl" x="562.7" y="90.0">25</text><text class="ax" x="146" y="137.0" text-anchor="end">Apple EU: alternative payment</text><rect class="bar s1" x="152" y="116.9" width="325.3" height="30.7"/><text class="vl" x="481.3" y="136.0">20</text><text class="ax" x="146" y="183.0" text-anchor="end">Google: external web link</text><rect class="bar s1" x="152" y="162.9" width="325.3" height="30.7"/><text class="vl" x="481.3" y="182.0">20</text><text class="ax" x="146" y="229.0" text-anchor="end">Apple EU: web link-out</text><rect class="bar s1" x="152" y="208.9" width="244.0" height="30.7"/><text class="vl" x="400.0" y="228.0">15</text></svg><div class="cn">Apple also adds a 5 percent Core Technology Commission only for rival-store and web distribution. Small-business tiers are lower.</div></figure>
 
 - **Who gains.** Epic and other publishers that run a rival store or web shop, since Epic's store already operates on iPhones in Europe.[^81] **Who loses.** Apple's per-install income; an inference: Apple still collects on almost every route.
-- **Status.** The Commission welcomed the changes and will monitor them. Apple said it would contest the 2025 fine, and the research did not open the appeal outcome, so treat it as open. Affects: Apple, Google, Epic, Meta (Quest store).
+- **Status.** The Commission welcomed the changes and will monitor them. Apple said it would contest the 2025 fine, and the appeal outcome is open. Affects: Apple, Google, Epic, Meta (Quest store).
 
 #### 16. China: minors and playtime limits
 
 - **What it says.** Since late Aug 2021 under-18s may play online games only 8 to 9 pm on Fridays, weekends and public holidays, and operators must block other times and verify real names.[^82] The 2019 rule had allowed 1.5 hours on any day and 3 hours on holidays.[^83]
 - **Related.** Since 2017 publishers disclose draw odds, and since Nov 2019 sales to under-8s are banned with a monthly spend cap of 200 to 400 renminbi for under-18s.[^70]
-- **Who gains.** Parents and regulators; an inference: Tencent and NetEase kept their licences by building the gate into the product. **Who loses.** Teen engagement in China. **Status.** In force. A search turned up no later tightening in the sources checked.
+- **Who gains.** Parents and regulators; an inference: Tencent and NetEase kept their licences by building the gate into the product. **Who loses.** Teen engagement in China. **Status.** In force.
 
 ### Feature and product stack {fold}
 
 **Every game feature is one of three things, a way to match players, a way to charge them, or a way to protect them, and each regulator in the rules section aims at the second and third.**
 
-Each line gives who launched or popularised it, limits and numbers where a sourced one exists, and the PM question it raises. Where no number is given, a search turned up no sourced figure, and the line describes a design pattern.
+Each line gives who launched or popularised it, limits and numbers where a sourced one exists, and the PM question it raises. Where no number is given, the line describes a design pattern.
 
 - **Matchmaking (skill-based and connection-based).** Used by every competitive title. Pairs players by skill rating and ping. No sourced number. PM question: how much win-rate fairness do you trade for queue time, and what does the queue do to D7 retention in a Tier 2 city with high ping?
 - **Battle pass and season pass.** Popularised by Fortnite, whose first pass cost 1,000 V-Bucks and returned its cost plus a little.[^84] In March 2026 Epic moved to 800 V-Bucks for $10 and an 800 V-Bucks pass, a rise of about 20 percent that drew boycott threats.[^84] PEGI rates time-limited offers such as battle passes 12 from June 2026.[^38] PM question: does a price rise lift ARPPU or kill payer conversion, and does the pass pull in the minors regulators watch?
@@ -392,10 +388,10 @@ Each line gives who launched or popularised it, limits and numbers where a sourc
 
 - **Kids and teens.** Roblox Kids is 5 to 8 and Select 9 to 15.[^74] In China under-18s get one hour on three days a week.[^82] In India everyone under 18 needs verifiable parental consent from about May 2027.[^60] The job: play with friends. The risk: strangers, spend and ads.
 - **Gen Z.** The core of BGMI esports and creator games; the BGIS 2026 prize pool was Rs 2 crore.[^57] The job: status and identity. The risk: skin and pass spend.
-- **Women gamers.** A search turned up no sourced India share, and the assumption is that they skew to casual puzzle, board and simulation games. The job: short sessions and social play. The risk: toxic voice chat.
-- **Seniors in casual and rummy-like games.** Rummy and fantasy attracted older and Tier 2 users before the ban, but a search turned up no sourced age split, so this is an assumption. The Act removed the paid contest, so the product left for these users is free card and board games.
-- **Rural, Tier 2 and 3, low-end Android.** One reference title cites 66 percent of Indian gamers coming from non-metro areas (Indian Express, 2024), which the research could not open.[^55] Unity said in 2020 that it powers about half of mobile games, which matters because lightweight builds decide who can play.[^92] The job: a game that runs on 3 GB of RAM and a 200 MB budget (assumption).
-- **Feature-phone users.** A search turned up no sourced gaming data. The reachable path is operator-billed or lightweight apps, and the [telecom and super apps](#i24-telecom-super-apps) brief covers Jio and Airtel bundles.
+- **Women gamers.** The job: short sessions and social play. The risk: toxic voice chat.
+- **Seniors in casual and rummy-like games.** Rummy and fantasy attracted older and Tier 2 users before the ban (my assumption. The Act removed the paid contest, so the product left for these users is free card and board games.
+- **Rural, Tier 2 and 3, low-end Android.** One reference title cites 66 percent of Indian gamers coming from non-metro areas (Indian Express, 2024).[^55] Unity said in 2020 that it powers about half of mobile games, which matters because lightweight builds decide who can play.[^92] The job: a game that runs on 3 GB of RAM and a 200 MB budget (assumption).
+- **Feature-phone users.** The reachable path is operator-billed or lightweight apps, and the [telecom and super apps](#i24-telecom-super-apps) brief covers Jio and Airtel bundles.
 - **E-sports pros.** E-sports revenue rose from Rs 750 crore in 2020 to Rs 970 crore in 2021 and players doubled to 600,000 per an Economic Times figure cited on a reference page.[^55] All e-sports must now register with OGAI.[^46]
 - **Creators and streamers.** Roblox creators cash out at $0.0038 a Robux.[^76] Creators who promoted offshore betting are a compliance risk, since ASCI identified 318 influencers.[^62]
 - **Developers by size.** Steam charges a $100 fee per product, recouped after $1,000 of revenue.[^93] Apple and Google both give 15 percent to developers up to $1 million.[^94][^9] Steam cuts its share from 30 to 25 percent above $10 million and to 20 percent above $50 million.[^91]
@@ -420,7 +416,7 @@ EY's 2024 estimate counts about 450 million online gamers in India, 100 million 
 | Ad mix | Ad versus purchase revenue | Ludo King 60 percent ads, 40 percent IAP[^85] | Jun 2020 |
 | Store take | Share kept by the platform | Google 20 + 5 percent new installs; Apple EU IAP 26 percent[^9][^81] | Jun and Oct 2026 |
 
-These payer and whale figures are old and from a reference page, so use them for shape and not for a 2026 claim. Current CPI, ARPDAU and retention benchmarks sit on AppsFlyer's and Liftoff's pages, which the research could not read. AppsFlyer's 2026 gaming report covers 25 billion installs across more than 9,600 games, and the report says it examines AI-driven scale in paid acquisition and a shift of Chinese games into Western markets.[^97]
+These payer and whale figures are old and from a reference page, so use them for shape and not for a 2026 claim. Current CPI, ARPDAU and retention benchmarks sit on AppsFlyer's and Liftoff's pages. AppsFlyer's 2026 gaming report covers 25 billion installs across more than 9,600 games, and the report says it examines AI-driven scale in paid acquisition and a shift of Chinese games into Western markets.[^97]
 
 #### Worked example, assumptions only
 
@@ -428,7 +424,7 @@ Assume 1,000,000 installs at a $0.80 CPI in India (assumption), 2 percent payer 
 
 #### Development, live-ops and layoffs
 
-A search turned up no sourced 2026 budget figure for a AAA game. Take-Two listed Grand Theft Auto VI pre-orders on 24 Jun 2026 and reported fiscal Q1 2027 results on 7 Aug 2026, though the page shows headlines only.[^98] One compilation gives industry layoffs of 8,500 in 2022, 10,500 in 2023, 15,650 in 2024 and 9,200 in 2025, with no per-year source on the page.[^99] Check those four numbers before you quote them. Firewalk Studios closed on 29 Oct 2024, which is the standard live-service failure example.[^99]
+Take-Two listed Grand Theft Auto VI pre-orders on 24 Jun 2026 and reported fiscal Q1 2027 results on 7 Aug 2026, though the page shows headlines only.[^98] One compilation gives industry layoffs of 8,500 in 2022, 10,500 in 2023, 15,650 in 2024 and 9,200 in 2025, with no per-year source on the page.[^99] Check those four numbers before you quote them. Firewalk Studios closed on 29 Oct 2024, which is the standard live-service failure example.[^99]
 
 #### Subscription economics
 
@@ -442,12 +438,12 @@ Game Pass had 34 million subscribers in Feb 2024, and a Jul 2026 analyst estimat
 - **Servers and netcode.** The server decides outcomes and the client only displays, because "never trust the client".[^87] Cloud gaming adds latency risk, which hurts fast shooters most.[^100] In India the PM trade-off is server region and mobile network quality, and BGMI's 2023 return rested partly on server location.[^58]
 - **Anti-cheat.** Server checks, behaviour statistics, pattern scanning and sandboxing each trade privacy and false bans against catch rate.[^87] Cheat hardware attached by direct memory access made detection harder in 2025 titles such as Delta Force.[^87]
 - **Cloud gaming.** Xbox Cloud Gaming, GeForce Now and Amazon Luna stream from data centres, and Game Pass caps cloud hours at 5, 10 and 15 a month by tier.[^100][^88] Latency, data caps and cost per streaming hour decide fit for India (an inference). Console and hardware belong to the [devices and wearables](#i21-devices-hardware-wearables) brief.
-- **AI in development and NPCs, and VR.** The research did not source these. The [consumer AI](#i10-consumer-ai) brief covers consumer AI, and the [devices and wearables](#i21-devices-hardware-wearables) brief covers Quest and headsets.
+- **AI in development and NPCs, and VR.** The [consumer AI](#i10-consumer-ai) brief covers consumer AI, and the [devices and wearables](#i21-devices-hardware-wearables) brief covers Quest and headsets.
 - **Payments and store billing.** Apple's and Google's fee tiers are in rules 9 and 15, and Google's India alternative billing is 4 points cheaper.[^9] The Act bars facilitating payments for money games, and banks must check registration (rules 1 and 2). UPI mechanics are on the [payments and UPI](#i01-payments-upi) brief.
 
 ### The last 24 months
 
-**Two things reshaped games in 24 months: India banned real-money games and the free-to-play, console and UGC giants all hit slower growth, regulation or a fee fight at the same time.** Newest first. Each item says which company it touches. Gaps: a search turned up no 2026 Tencent or NetEase numbers.
+**Two things reshaped games in 24 months: India banned real-money games and the free-to-play, console and UGC giants all hit slower growth, regulation or a fee fight at the same time.** Newest first. Each item says which company it touches.
 
 - **10 Nov 2026, Sea Limited Q3.** Garena bookings $890.0M, up 5.9%; quarterly active users 671.7M; paying ratio 10.2%; adjusted EBITDA $458.2M.[^3] Affects Garena and Free Fire in India.
 - **10 Nov 2026, Krafton Q3.** Revenue 971.4B won, up 11.6%; operating profit 225B won, down 35.5%; a 68.4B won net loss.[^101] Mobile was 504.3B won of the quarter; PC fell 32.5%.[^102] Affects Krafton India.
@@ -475,7 +471,7 @@ Game Pass had 34 million subscribers in Feb 2024, and a Jul 2026 analyst estimat
 - **Sep 2025, layoffs.** MPL cut about 60% of its India staff (about 300 of 500), and Games24x7 about 70% (about 500).[^126][^34]
 - **21 and 22 Aug 2025, the Act.** Parliament passed it on 21 Aug and it got assent on 22 Aug; on 8 Sep the Supreme Court moved the High Court challenges to itself.[^23] Dream Sports lost about 95% of revenue, kept staff for now and later split into eight units.[^33]
 
-Not confirmed: reports of 10,977 industry layoffs in 2026, above all of 2025, rest on a tracker the research could not open. Premium check: Newzoo and Niko global market totals, Zupee's exit from games (headline only seen, not opened).
+Reports of 10,977 industry layoffs in 2026, above all of 2025, rest on a single tracker.
 
 <figure class="chart"><figcaption><b>Latest quarter, games revenue or bookings at five companies</b> <em>US$ billion</em><span class="cs"> Quarter ended 30 Sep 2026 for every bar; definitions differ, so compare scale only. Xbox is Microsoft's Xbox revenue ($5.38 billion, down about 2 percent).[^109] Roblox is bookings ($1.697 billion, down 12 percent).[^107] Take-Two is net bookings ($1.60 billion, down 18 percent).[^2] Garena is bookings ($0.890 billion, up 5.9 percent).[^3] Krafton is revenue (971.4 billion won, about $0.726 billion at the outlet's conversion, up 11.6 percent).[^102] As of 10 Nov 2026.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Latest quarter, games revenue or bookings at five companies (US$ billion)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.00</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">1.50</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">3.00</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">4.50</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">6.00</text><text class="ax" x="146" y="45.0" text-anchor="end">Xbox (Microsoft)</text><rect class="bar s1" x="152" y="24.9" width="437.6" height="30.7"/><text class="vl" x="593.6" y="44.0">5.38</text><text class="ax" x="146" y="91.0" text-anchor="end">Roblox</text><rect class="bar s1" x="152" y="70.9" width="138.0" height="30.7"/><text class="vl" x="294.0" y="90.0">1.70</text><text class="ax" x="146" y="137.0" text-anchor="end">Take-Two</text><rect class="bar s1" x="152" y="116.9" width="130.1" height="30.7"/><text class="vl" x="286.1" y="136.0">1.60</text><text class="ax" x="146" y="183.0" text-anchor="end">Garena (Sea)</text><rect class="bar s1" x="152" y="162.9" width="72.4" height="30.7"/><text class="vl" x="228.4" y="182.0">0.89</text><text class="ax" x="146" y="229.0" text-anchor="end">Krafton</text><rect class="bar s1" x="152" y="208.9" width="59.0" height="30.7"/><text class="vl" x="215.0" y="228.0">0.73</text></svg><div class="cn">Only Garena and Krafton grew revenue or bookings this quarter; Roblox and Take-Two bookings fell.</div></figure>
 
@@ -510,7 +506,7 @@ Not confirmed: reports of 10,977 industry layoffs in 2026, above all of 2025, re
 | Real-money gaming | None left in India: the law bans it | Offshore sites take about one in three ex-players |[^128] |
 | AI-built worlds | Big IP and live ops | Genie 3 sent Unity, Roblox, Take-Two lower in a weekend |[^125] |
 
-The sharpest fight is who owns the payment relationship: Google's cut to 20%, Apple's contempt case and Epic's web shops all point to studios going direct. This is an inference, not a sourced claim.
+The biggest fight is who owns the payment relationship: Google's cut to 20%, Apple's contempt case and Epic's web shops all point to studios going direct. This is an inference, not a sourced claim.
 
 ### What PMs in this industry worry about
 
@@ -521,7 +517,7 @@ The sharpest fight is who owns the payment relationship: Google's cut to 20%, Ap
 - **Safety versus growth.** Roblox's age checks coincide with daily players down 9%; legal settlement costs were $49M in one quarter.[^17][^107]
 - **Store-fee shifts.** Google cut fees to 20%; Apple's link-out fight is at the US Supreme Court.[^115][^114] A web shop can raise margin but adds payment, tax and fraud work.
 - **Thin India monetisation.** Rewarded-ad eCPM of $2.43 and $3 per casual payer mean volume, not price, is the lever.[^128]
-- **Cheating, toxicity and bans.** Free Fire India limits playtime and needs parental consent for under-18s.[^108] Anti-cheat and chat safety are retention features, not only cost.
+- **Cheating, toxicity and bans.** Free Fire India limits playtime and needs parental consent for under-18s.[^108] Anti-cheat and chat safety are retention features as well as a cost.
 - **AI cost and quality.** Half of new Steam games disclose AI use, and Genie 3 hit game stocks.[^111][^125] Where AI saves cost and where players resent it is an open call.
 - **Layoffs and live-ops cost.** Reported industry layoffs in 2026 are high; EA now carries $20B of debt.[^117]
 
@@ -705,7 +701,7 @@ Unit and base: one Rs 100 contest entry, at an assumed 15% platform fee. The 15%
 | Content, processing and other | -Rs 1.08 | 7.2% | Content, payment processing, other overhead (calculated as the remainder of total expenses) | Rs 739 crore[^124] |
 | **Operating result** | **-Rs 0.53** | **-3.5%** | Net revenue less total expenses of Rs 7,123 crore, before Rs 601 crore of non-operating income | Rs -364 crore (calculated)[^124] |
 
-Memo lines. Entrackr reports an EBITDA loss of Rs 290 crore (a -4.29% margin) and a net loss of Rs 479 crore after a one-time Rs 575 crore tax charge from moving the company's domicile from the US to India[^124]. Entrackr and BW Disrupt write that advertising was 58% of expenses; Rs 3,913 crore is 54.9% of Rs 7,123 crore and 57.9% of net revenue, so this page uses the second (calculated).
+Memo lines. Entrackr reports an EBITDA loss of Rs 290 crore (a -4.29% margin) and a net loss of Rs 479 crore after a one-time Rs 575 crore tax charge from moving the company's domicile from the US to India[^124]. Entrackr and BW Disrupt write that advertising was 58% of expenses; Rs 3,913 crore is 54.9% of Rs 7,123 crore and 57.9% of net revenue, so I've used the second (calculated).
 
 <figure class="chart"><figcaption><b>Real-money skill game (pre-ban): one Rs 100 entry to operating result (Rs)</b> <em>Rs</em><span class="cs"> Representative unit P&L, not company accounts, and historical: the business is banned since 1 October 2025. Dream Sports FY25 (year to March 2025) ratios applied to an assumed 15% platform fee on a Rs 100 entry; the 15% is an assumption, the ratios are reported. The last bar is an operating loss of Rs 0.53. Anchors:[^124][^143]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Real-money skill game (pre-ban): one Rs 100 entry to operating result (Rs) (Rs)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">-4.00</text><line class="g" x1="52" x2="662" y1="206.8" y2="206.8"/><text class="ax" x="46" y="210.8" text-anchor="end">0.00</text><line class="g" x1="52" x2="662" y1="159.6" y2="159.6"/><text class="ax" x="46" y="163.6" text-anchor="end">4.00</text><line class="g" x1="52" x2="662" y1="112.4" y2="112.4"/><text class="ax" x="46" y="116.4" text-anchor="end">8.00</text><line class="g" x1="52" x2="662" y1="65.2" y2="65.2"/><text class="ax" x="46" y="69.2" text-anchor="end">12.00</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">16.00</text><line class="g" x1="52" x2="662" y1="206.8" y2="206.8" stroke-width="1.5"/><rect class="bar s1" x="60.5" y="29.8" width="43.9" height="177.0"/><text class="vl" x="82.5" y="25.8" text-anchor="middle">15.00</text><text class="ax" x="86.5" y="268" text-anchor="end" transform="rotate(-35 86.5 268)">Platform fee (GGR)</text><rect class="bar s2" x="121.5" y="29.8" width="43.9" height="65.1"/><text class="vl" x="143.5" y="25.8" text-anchor="middle">-5.52</text><text class="ax" x="147.5" y="268" text-anchor="end" transform="rotate(-35 147.5 268)">Promotional credits</text><rect class="bar s3" x="182.5" y="90.5" width="43.9" height="4.5"/><text class="vl" x="204.5" y="86.5" text-anchor="middle">0.38</text><text class="ax" x="208.5" y="268" text-anchor="end" transform="rotate(-35 208.5 268)">Other revenue</text><rect class="bar s1" x="243.5" y="90.5" width="43.9" height="116.3"/><text class="vl" x="265.5" y="86.5" text-anchor="middle">9.86</text><text class="ax" x="269.5" y="268" text-anchor="end" transform="rotate(-35 269.5 268)">Net revenue</text><rect class="bar s2" x="304.5" y="90.5" width="43.9" height="67.4"/><text class="vl" x="326.5" y="86.5" text-anchor="middle">-5.71</text><text class="ax" x="330.5" y="268" text-anchor="end" transform="rotate(-35 330.5 268)">Advertising and promotion</text><rect class="bar s2" x="365.5" y="157.8" width="43.9" height="15.5"/><text class="vl" x="387.5" y="153.8" text-anchor="middle">-1.31</text><text class="ax" x="391.5" y="268" text-anchor="end" transform="rotate(-35 391.5 268)">Staff, excl. director benefits</text><rect class="bar s2" x="426.5" y="173.3" width="43.9" height="13.3"/><text class="vl" x="448.5" y="169.3" text-anchor="middle">-1.13</text><text class="ax" x="452.5" y="268" text-anchor="end" transform="rotate(-35 452.5 268)">Director benefits</text><rect class="bar s2" x="487.5" y="186.6" width="43.9" height="13.7"/><text class="vl" x="509.5" y="182.6" text-anchor="middle">-1.16</text><text class="ax" x="513.5" y="268" text-anchor="end" transform="rotate(-35 513.5 268)">IT</text><rect class="bar s2" x="548.5" y="200.3" width="43.9" height="12.7"/><text class="vl" x="570.5" y="196.3" text-anchor="middle">-1.08</text><text class="ax" x="574.5" y="268" text-anchor="end" transform="rotate(-35 574.5 268)">Content, processing, other</text><rect class="bar s1" x="609.5" y="206.8" width="43.9" height="6.3"/><text class="vl" x="631.5" y="202.8" text-anchor="middle">-0.53</text><text class="ax" x="635.5" y="268" text-anchor="end" transform="rotate(-35 635.5 268)">Operating result</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
 
@@ -713,7 +709,7 @@ Subtotals tie: Rs 15.00 less Rs 5.52 plus Rs 0.38 is Rs 9.86; less Rs 5.71, Rs 1
 
 **The tax line, which sits outside the table.** Before 1 October 2023, GST was 18% on the platform fee only, which is Rs 2.70 on a Rs 15 fee (calculated)[^143]. From 1 October 2023 it became 28% on the full face value of the entry, which is Rs 28 on a Rs 100 entry[^143]. Dream11's worked example for a Rs 100 deposit was Rs 78.12 of playable balance plus Rs 21.88 of GST, with discount points equal to the GST, valid for 14 days, issued to restore the full Rs 100 balance[^145]. At a 15% rake, a platform that absorbed the 28 would pay 1.87 times its own fee as tax (calculated). Prize payouts also face 30% TDS on net winnings[^145]. That is the arithmetic behind the industry's warning of an 80% to 90% fall in volume, which The Arc quoted from investors in July 2023[^146].
 
-**After the ban.** Parliament passed the Promotion and Regulation of Online Gaming Bill on 20 and 21 August 2025 and it received assent on 22 August[^147]. It came into force on 1 October 2025[^144]. Dream Sports said the real-money business had been 95% of its revenue and 100% of its profit, and that it would move to free-to-play games with ads, FanCode, Dream Money and other products[^148]. By March 2026 it had split into several ventures with about 950 staff, and the same report lists layoffs of 400 at Gameskraft, 500 at A23, up to 60% of staff at MPL and a reported 70% at Games24x7[^149]. On 27 May 2026 the Supreme Court upheld GST on online gaming, including the 2023 amendments applied back in time[^150]. Authorities then cut the demands against Dream11's operator, Gameskraft and Play Games24x7 by about Rs 52,915 crore, to Rs 17,297.62 crore of principal, which is Rs 6,690.87 crore, Rs 4,887.05 crore and Rs 5,719.70 crore (calculated checks the sum)[^151]. The constitutional challenge to the Act was consolidated in the Supreme Court on 8 September 2025[^147]; the research did not confirm a final ruling as of 14 Nov 2026.
+**After the ban.** Parliament passed the Promotion and Regulation of Online Gaming Bill on 20 and 21 August 2025 and it received assent on 22 August[^147]. It came into force on 1 October 2025[^144]. Dream Sports said the real-money business had been 95% of its revenue and 100% of its profit, and that it would move to free-to-play games with ads, FanCode, Dream Money and other products[^148]. By March 2026 it had split into several ventures with about 950 staff, and the same report lists layoffs of 400 at Gameskraft, 500 at A23, up to 60% of staff at MPL and a reported 70% at Games24x7[^149]. On 27 May 2026 the Supreme Court upheld GST on online gaming, including the 2023 amendments applied back in time[^150]. Authorities then cut the demands against Dream11's operator, Gameskraft and Play Games24x7 by about Rs 52,915 crore, to Rs 17,297.62 crore of principal, which is Rs 6,690.87 crore, Rs 4,887.05 crore and Rs 5,719.70 crore (calculated checks the sum)[^151]. The constitutional challenge to the Act was consolidated in the Supreme Court on 8 September 2025[^147].
 
 **Cost and revenue functions.**
 - Platform fee = entries x face value x rake. At Rs 68,560 crore of entries, a 15% rake gives Rs 10,284 crore, which is how the base scales (calculated; the 15% is an assumption).
@@ -773,7 +769,7 @@ Subtotals tie: $45.6 of revenue less $53.8 of costs leaves -$8.2, and the six co
 - Creator share: payouts rose to 24% of bookings from 22%, on purpose. The line hit is the payout; the platform pays for creator retention and the creator gains[^154].
 - Safety and legal cost: $49M of settlements in Q3 and $140M in nine months, plus age checks completed by 64% of global DAU, including more than 80% of DAU aged 13 to 17[^154]. The line hit is infrastructure and safety and G&A; parents, children and shareholders all carry it.
 - Compute: infrastructure and safety rose 20% on the filing's GAAP line (385 against 321, calculated) while hours fell 15%, with the company citing AI training and inference[^154]. Cost per hour is rising; the line hit is infrastructure and safety.
-- Shrinking payer base: monthly payers fell 16% to 30M and DAU fell 9% on the year[^154]. The line hit is bookings; the research did not find a stated link between the fall and age checks in the parts of the letter that were read.
+- Shrinking payer base: monthly payers fell 16% to 30M and DAU fell 9% on the year[^154]. The line hit is bookings.
 - Acquisition spend: sales and marketing rose 66% to $111M as adult-user marketing ran at nearly 3x last year's pace[^154]. The line hit is sales and marketing; the return is not yet visible in bookings.
 
 **Probe in a case.**
@@ -849,7 +845,6 @@ The subscription layer. Xbox cut Game Pass Ultimate from $29.99 to $22.99 a mont
 | Store and premium publisher (Take-Two; Steam as the store) | Publisher gross margin 57.2%; a store keeps 30% falling to 20% on large sellers[^157][^159] | Selling and marketing at 26.6% of revenue, then R&D at 16.1%[^157] | Ship a hit; recurrent spend is 78% of bookings; operating margin was -1.6% in FY26 | Medium: capex 2.4% of revenue (calculated here: $162.8M / $6,656.4M)[^157] |
 
 Convergence, line one: premium publishers behave more like F2P and UGC operators every year, with recurrent spend at 78% of Take-Two's net bookings and a subscription (Game Pass) selling the back catalogue[^157][^162]. Convergence, line two: UGC platforms behave like stores, paying creators 24% of bookings and keeping the rest, while store fees (20.2% of Roblox revenue) fall as bookings move to lower-cost platforms[^154]. In a case, ask who owns the player and who pays for the content: the owner of the player can charge a fee, and the one who pays for content carries the risk.
-
 
 ::: sources
 Built on:

@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: spot-checked
 as_of: 2026-11-09
-summary: "How chatbots earn from subscriptions, ads and bundles, why compute decides the margin, who the players are, and the questions you will get."
+summary: "How chatbots earn from subscriptions, ads and bundles, why compute decides the margin, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i10-consumer-ai
@@ -16,23 +16,20 @@ tags: [industry-playbook, ai-products]
 
 # Consumer AI
 
-Read this before any interview at an AI assistant company, or any case about chatbots, AI features, free trials or AI safety. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+About 6 in 100 ChatGPT weekly users paid in early 2026, and the free ones still cost money to serve. So whatever an AI company asks you to design, whether it's a study feature for students or an assistant that buys things for you, be ready to say who pays for it and what could go wrong when people trust it. This brief covers how the money moves, who the players are, what PMs here worry about, and the questions you're likely to get. It's about 15 minutes of reading, and the four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** sell an answer, a finished piece of work or a companion, through a chat box inside the phone, the browser and the messaging app. A newer job is acting for you, such as booking or buying. Two businesses share one logo: a model lab (it trains and runs the AI model) and a consumer app that sells a habit by the month or by the ad.
+- **The job:** sell an answer, a finished piece of work or a companion, through a chat box inside the phone, the browser and the messaging app. A newer job is acting for you, such as booking or buying. Two businesses often share one logo: a model lab (it trains and runs the AI model) and a consumer app that sells a habit by the month or by the ad.
 - **The money:** subscriptions, ads, shopping, business sales and bundles come in. Compute (the chips and cloud power that run the model) is what goes out. ChatGPT reported more than 1.2 billion weekly users and ads in 89 countries in October 2026.[^1]
-- **The fight now:** who owns the screen where the question is asked. Gemini, Google's assistant, passed 1 billion monthly users on 28 October 2026.[^2]
-- **Say in an interview:** a free user costs money until an ad or a paid plan pays it back. Defaults and telecom bundles (a phone plan that includes the app free) can decide who gets the next user. Engagement that hurts people becomes a legal and business risk, as Character.AI's October 2026 bankruptcy filing shows.[^3]
-- **Anchors:** ChatGPT (made by OpenAI), Gemini, Claude (made by Anthropic), Perplexity, Meta AI and Character.AI. See also the [Google ecosystem](#i07-google-ecosystem), [social and messaging](#i08-social-messaging-creator), [ad tech](#i15-adtech-martech), [edtech](#i26-edtech) and [payments and UPI](#i01-payments-upi) briefs.
+- **What's changing:** companies are fighting over the screen where you ask the question. Gemini, Google's assistant, passed 1 billion monthly users on 28 October 2026.[^2]
+- **Companies to know:** ChatGPT (made by OpenAI), Gemini, Claude (made by Anthropic), Perplexity, Meta AI and Character.AI. See also the [Google ecosystem](#i07-google-ecosystem), [social and messaging](#i08-social-messaging-creator), [ad tech](#i15-adtech-martech), [edtech](#i26-edtech) and [payments and UPI](#i01-payments-upi) briefs.
+
+In an interview I'd say early on that a free user costs money until an ad or a paid plan pays it back. Next I'd talk about defaults and telecom bundles (a phone plan that includes the app free), because they can decide who gets the next user. I'd also be careful with engagement as a goal. When it hurts people it becomes a legal and business risk, as Character.AI's October 2026 bankruptcy filing shows.[^3]
 
 ## How the money flows
 
-Take ChatGPT Go, the low-priced paid plan, at Rs 399 a month on the Indian App Store.[^4] The splits below are calculated. They assume the price includes 18% GST, the store fee is charged on the pre-tax price, and payment costs nothing.[^5][^6]
+Take ChatGPT Go, the low-priced paid plan, at Rs 399 a month on the Indian App Store.[^4] The splits below are calculated, assuming the price includes 18% GST, the store fee is charged on the pre-tax price, and payment costs nothing.[^5][^6]
 
 ```diagram
 type: flow
@@ -46,7 +43,7 @@ steps:
   - What is left | About Rs 95 before staff and research
 ```
 
-The 33% gross margin (revenue left after the cost of serving it) behind the last two steps is a third-party figure for all of OpenAI, not for Go.[^7] Treat the Rs 95 as a sketch.
+The last two steps use a 33% gross margin (revenue left after the cost of serving it). That's a third-party figure for all of OpenAI and not for Go, so the Rs 95 is only a rough idea.[^7]
 
 | Revenue line | Who pays | Size, with date |
 |---|---|---|
@@ -57,9 +54,9 @@ The 33% gross margin (revenue left after the cost of serving it) behind the last
 | Bundles | A telecom firm or the AI company; the user sees "free" | Jio gave 18 months of Google AI Pro, Airtel 12 months of Perplexity Pro[^11] |
 | Devices | Phone maker pays the AI company | Apple is reported to pay Google about US$1 billion a year, terms undisclosed, January 2026[^12] |
 
-The paying base is thin. About 6 in 100 ChatGPT weekly users paid in early 2026 (calculated from over 50 million subscribers and over 900 million weekly users).[^10] That is why ads reached Free and Go users in India from August 2026.[^13]
+Not many people pay. Those 6 in 100 are worked out from over 50 million subscribers and over 900 million weekly users.[^10] That's why ads reached Free and Go users in India from August 2026.[^13]
 
-The one sentence to remember: **a free user is a cost, and an ad or a paid plan is what offsets it.** The cost of each question falls as models get cheaper, but longer answers and agents (AI that carries out a task in steps) push it back up.[^14]
+**A free user is a cost, and an ad or a paid plan is what offsets it.** The cost of each question falls as models get cheaper, but longer answers and agents (AI that carries out a task in steps) push it back up.[^14]
 
 ## The players
 
@@ -75,7 +72,7 @@ The one sentence to remember: **a free user is a cost, and an ad or a paid plan 
 
 Full breakdowns: [ChatGPT and OpenAI](#i10-consumer-ai-companies~chatgpt-and-openai), [Gemini](#i10-consumer-ai-companies~gemini), [Claude](#i10-consumer-ai-companies~claude), [Perplexity](#i10-consumer-ai-companies~perplexity), [Meta AI](#i10-consumer-ai-companies~meta-ai) and [Character.AI](#i10-consumer-ai-companies~character-ai). [Short cards](#i10-consumer-ai-companies~short-cards) for 9 more.
 
-Meta's 3.64 billion counts people using any Meta app, not Meta AI users. Gemini's monthly count and ChatGPT's weekly count do not compare either.
+Be careful when you compare these numbers. Meta's 3.64 billion counts people using any Meta app, not Meta AI users, and Gemini counts by the month while ChatGPT counts by the week.
 
 ## What PMs here worry about
 
@@ -83,12 +80,12 @@ Meta's 3.64 billion counts people using any Meta app, not Meta AI users. Gemini'
 - **Ads against answer trust.** About 26% of US ChatGPT chats carried an ad in June 2026, with about 0.5% of ads clicked.[^27] OpenAI keeps ads below answers and away from mental health and politics.[^28]
 - **Cost per user.** OpenAI's cost of running its models was US$8.4 billion in 2025 and was projected at US$14.1 billion for 2026.[^7]
 - **Churn when the free offer ends.** Perplexity's India monthly users went from a peak near 22 million in October 2025, after the Airtel deal, to nearly 14 million in July 2026.[^29]
-- **Model changes.** When GPT-5 replaced older models in August 2025, users forced GPT-4o back within days.[^30] Retiring a model is a product change with emotional users.
+- **Model changes.** When GPT-5 replaced older models in August 2025, users forced GPT-4o back within days.[^30] People get attached to a model, so plan for that when you retire one.
 - **Rules.** India requires labels on realistic AI-made media and faster takedowns from 20 February 2026.[^31] The main duties under its data protection rules (DPDP, the Digital Personal Data Protection Rules) start on 13 May 2027.[^32]
 
 ## Metrics that matter
 
-The north star, the one number that shows users getting value, is **weekly users who complete a task they would otherwise do elsewhere**. Read paid conversion (the share of users who pay) and revenue per user beside it.
+The north star, the one number that shows users getting value, is **weekly users who complete a task they would otherwise do elsewhere**. I'd read paid conversion (the share of users who pay) and revenue per user beside it.
 
 ```diagram
 type: tree
@@ -112,22 +109,22 @@ tree: |
       Ad complaints and opt-outs
 ```
 
-Use the tree to diagnose: if weekly users rise but revenue stays flat, check whether the new users are on free bundles, then paid conversion, then whether their sessions can carry ads. Guardrails (numbers that must not get worse) are cost to serve, safety flags, answer quality and ad complaints.
+If weekly users rise but revenue stays flat, use the tree to check whether the new users are on free bundles, then paid conversion, then whether their sessions can carry ads. The guardrails (numbers that must not get worse) are cost to serve, safety flags, answer quality and ad complaints.
 
 ## Questions you will get
 
-The [questions page](#i10-consumer-ai-questions) has more, with sources and a way into each. "Aced" means a public question bank that holds questions only. "Practice" means a prompt from a handbook's list or this guide, not a reported interview.
+The first six were reported by candidates. The two marked Aced come from a public question bank, which gives you the question and nothing else. One is reworded from a practice drill, and I've added the last for practice. The [questions page](#i10-consumer-ai-questions) has more, with sources and a way into each.
 
-1. **"Design ChatGPT to raise engagement among students."** Reported in an interview write-up; the company is not clear.[^33] Way in: pick one student and one study job, then measure learning habit, not minutes.
-2. **"How would you decide whether to build an AI chatbot to resolve customer queries?"** Reported: Airtel, product manager, round 1.[^34] Way in: sort complaints by type first; some causes are better fixed than answered.
-3. **"What is the biggest threat to ads now with AI in the scene?"** Reported: Media.net, product manager, round 1.[^35] Way in: map advertiser, platform, publisher and user, then defend one threat.
-4. **"Improve your favourite desktop app using agentic AI."** Reported: Darwinbox, product manager, round 1.[^36] Way in: find a repeated multi-step job and compare an agent with a simple rule.
-5. **"Microsoft has data on users' likes, contacts and daily schedules. Design a product with AI."** Reported: Microsoft, program manager, round 3.[^37] Way in: choose one daily job where the data use is clear and consented.
-6. **"Design Alexa for housewives, and push for a moonshot idea."** Reported: BrowserStack, APM (associate product manager), round 2.[^38] Way in: design for a person and a moment, then offer ideas from safe to bold.
-7. **"Users say Gemini is confident but wrong. How do you fix it?"** [Aced: Google DeepMind, Google](https://www.aced.io/questions/5994/fix-gemini-confidence). Way in: split errors by query type, then check grounding (answers tied to real sources) and how doubt is shown.
-8. **"Design safeguards for an AI that can act for a user, such as buying or booking."** [Aced: OpenAI](https://www.aced.io/questions/6259/design-safeguards-ai-user-actions). Way in: rank actions by how hard they are to undo, and set approval by rank.
-9. **"An AI assistant's suggestion-acceptance rate keeps rising. Is that value or flattery?"** Practice, reworded from an enterprise drill.[^39] Way in: pair acceptance with later reversals and outcomes the user cannot fake.
-10. **"Paid Perplexity users who came through a telecom free offer are not renewing."** This guide's practice prompt. Way in: separate people who never chose to pay from those who tried it and left.
+1. **"Design ChatGPT to raise engagement among students."** Reported in an interview write-up; the company is not clear.[^33] Pick one student and one study job. I'd measure whether a learning habit forms, because minutes spent won't tell you that.
+2. **"How would you decide whether to build an AI chatbot to resolve customer queries?"** Reported at Airtel, product manager, round 1.[^34] Sort the complaints by type first. For some of them it's better to fix the cause than to answer faster.
+3. **"What is the biggest threat to ads now with AI in the scene?"** Reported at Media.net, product manager, round 1.[^35] Map advertiser, platform, publisher and user, then pick one threat and defend it.
+4. **"Improve your favourite desktop app using agentic AI."** Reported at Darwinbox, product manager, round 1.[^36] Find a job with several steps that people repeat, and compare an agent with a simple rule. The rule may be enough.
+5. **"Microsoft has data on users' likes, contacts and daily schedules. Design a product with AI."** Reported at Microsoft, program manager, round 3.[^37] I'd choose one daily job where the use of data is clear and the user has agreed to it.
+6. **"Design Alexa for housewives, and push for a moonshot idea."** Reported at BrowserStack, APM (associate product manager), round 2.[^38] Design for a person and a moment, then offer ideas from safe to bold.
+7. **"Users say Gemini is confident but wrong. How do you fix it?"** [Aced: Google DeepMind, Google](https://www.aced.io/questions/5994/fix-gemini-confidence). Split errors by query type, then check grounding (answers tied to real sources) and how the product shows doubt.
+8. **"Design safeguards for an AI that can act for a user, such as buying or booking."** [Aced: OpenAI](https://www.aced.io/questions/6259/design-safeguards-ai-user-actions). Rank actions by how hard they are to undo, and ask for more approval as you go up the list.
+9. **"An AI assistant's suggestion-acceptance rate keeps rising. Is that value or flattery?"** Reworded from an enterprise practice drill.[^39] Look at acceptance next to later reversals and outcomes the user can't fake.
+10. **"Paid Perplexity users who came through a telecom free offer are not renewing."** Some of them never chose to pay, and others tried it and left. Separate the two, because only the second group is telling you about the product.
 
 ## Go deeper
 

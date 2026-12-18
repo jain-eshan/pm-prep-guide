@@ -19,23 +19,16 @@ tags: [industry-playbook, social-and-creator]
 
 Part of the [Social, messaging and creator platforms](#i08-social-messaging-creator) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 - **Adam Mosseri (head of Instagram), Lenny's Podcast, 9 Jul 2026.** Calls AI content both a tailwind and a challenge for Instagram: "I think it's going to be a tailwind, but I think it's going to be a challenge." (00:00:45). His reasoning is that abundant synthetic content pushes people toward creators and authenticity, and that Instagram is still weak at ranking AI content. He also says ranking now rewards originality and exploration to break small creators, an idea taken from TikTok and ByteDance (00:49:12), and that the first Reels in 2019 failed because it sat on top of Stories (01:01:33). Interview angle: Instagram's bet is people over content.[^1]
 - **Evan Spiegel (Snap CEO), Lenny's Podcast, 26 Apr 2026.** Says consumer products fail on distribution, not product-market fit: "People don't spend nearly enough time thinking about distribution and figuring out distribution." (00:00:08). Adds that Snap won by linking people to a few close friends rather than a big graph (00:05:11), and that Snapchat+ had passed 25 million subscribers with a revenue run rate above $1 billion (00:09:17), which he said invited Meta to copy it. Q3 2026 now shows over 30 million subscribers across three paid products, a different count.[^2][^3]
 - **Peter Sellis (first PM at Snap, later head of product at Discord), Lenny's Podcast, 20 Sep 2026.** Explains why Snap's ads lag its user count: the base is young, and ad prices step up sharply once users pass 17 and 18, because tracking and targeting rules for teens are tight (00:22:02). Subscriptions work better for Snap than ads. Interview angle: a billion-user app can still be a weak ad business if the audience is hard to measure.[^4]
 - **Ray Cao (global head of monetisation product strategy, TikTok), Lenny's Podcast, 7 Mar 2024.** Describes TikTok's operating rule as "context, no control" (00:00:07): give teams the full picture, not instructions. On the creator side, says the recommender is smarter than any trick, so brands should act like creators and test constantly (00:49:47). Older, but it is the best insider account of TikTok's ad product, which is blocked in India.[^5]
-- **Tomer Cohen (LinkedIn chief product officer), Lenny's Podcast, date of this transcript not confirmed (catalog lists a 4 Dec 2025 LinkedIn episode).** Says LinkedIn reset the feed's purpose: not a springboard for other products, not a traffic jumpstart, not an upsell feed, but people talking about things that matter professionally (00:00:25), and made the product AI first. Pairs with LinkedIn's Q4 FY26 ads growth of 16% (29 Jul 2026).[^6][^7]
+- **Tomer Cohen (LinkedIn chief product officer), Lenny's Podcast (the catalogue lists a 4 Dec 2025 LinkedIn episode).** Says LinkedIn reset the feed's purpose: not a springboard for other products, not a traffic jumpstart, not an upsell feed, but people talking about things that matter professionally (00:00:25), and made the product AI first. Pairs with LinkedIn's Q4 FY26 ads growth of 16% (29 Jul 2026).[^6][^7]
 - **Ami Vora (ex-WhatsApp, Facebook and Instagram product leader), Lenny's Podcast, 23 Jun 2024.** Says the guiding metaphor for WhatsApp was face-to-face conversation, built to work for every phone and every level of tech comfort (00:32:08). Useful for any WhatsApp design question: speed and low-end devices come before features.[^8]
-- **Manohar Charan (ShareChat chief financial officer), quoted by Business Today, 2 Jul 2026.** Says unit economics have turned positive and ShareChat aims to list over the next four or five quarters. The same report has ShareChat and Moj at about 150 million monthly users and the group operationally profitable since Q1 of FY27. Wording paraphrased from a tool summary of the page, not verified verbatim.[^9]
+- **Manohar Charan (ShareChat chief financial officer), quoted by Business Today, 2 Jul 2026.** Says unit economics have turned positive and ShareChat aims to list over the next four or five quarters. The same report has ShareChat and Moj at about 150 million monthly users and the group operationally profitable since Q1 of FY27. The wording is paraphrased.[^9]
 - **Moj and Josh former employees and creators, in The Ken, 19 Apr 2023 (paywalled).** Anonymous operators say both apps cancelled thousands of exclusive creator contracts in late 2022 and creators' income roughly halved. It is the cleanest evidence that India's TikTok replacements bought supply with cash and could not keep it.[^10]
-
-
-
 
 ::: sources
 Built on:

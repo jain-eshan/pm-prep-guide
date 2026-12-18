@@ -19,13 +19,9 @@ tags: [industry-playbook, devices]
 
 Part of the [Devices, hardware and wearables](#i21-devices-hardware-wearables) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts that candidates report in the BTC Handbook 2026 and 2025 and in the Aced bank, plus casebook prompts and a few written for this guide, all reworded. Rows marked "Reported" come from candidate write-ups on the page named; the handbook groups them by interview year (2026 section from page 69, 2025 from 95, 2024 from 123, 2023 from 147, 2022 from 161), and where an excerpt does not show the company, the row says so. "Aced" rows come from the Aced question bank (`ACED #id`), which lists the companies that reported the question and the month it was last asked. "Casebook prompt" and "Handbook practice list" rows come from a list in a book. "Practice prompt" rows are the guide's, with "none reported" in the Asked at column. Hardware is thin in the reported data: candidates tend to get one device-design prompt per process, so the design rows lead the table. No book holds answers, so every way in here is this guide's own. Page numbers are the PDF page numbers.
+Rows marked "Reported" were asked in a real interview, going by the candidate's own account, and the row says where. The others come from practice lists in handbooks and casebooks, from Aced, or were added for practice, and each row says which. Few reported questions are about hardware. Candidates tend to get one device-design prompt per process, and the design rows come first. Page numbers are the PDF page numbers.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -53,17 +49,17 @@ These are prompts that candidates report in the BTC Handbook 2026 and 2025 and i
 | 22 | Pricing | How would you price the Kindle Fire HD | Casebook prompt, IIMC casebook | IIMC PM Casebook 2023-24, p.87 |
 | 23 | Estimation | Estimate how many iPhones there are in Chennai (asked as a guesstimate in a resume and metrics round) | Reported, APM round 1 (2024 section, company not shown) | ISB BTC Handbook 2026, p.135; ISB BTC Handbook 2025, p.66 |
 | 24 | Estimation | Estimate the daily active users of the app for fitness-tracking wearables in India | Casebook prompt, XLRI casebook (guesstimate example 1) | XLRI Prometheus PM Casebook 2025, p.55 |
-| 25 | Pricing | Memory prices are up about 350 percent: should a phone maker raise price, cut specs or absorb it | Practice prompt, none reported | own seed, not reported |
-| 26 | RCA | Returns on a new Indian smartwatch doubled in a quarter: find the cause | Practice prompt, none reported | own seed, not reported |
-| 27 | Strategy | Is Alexa a business, or a cost centre that sells Echo speakers | Practice prompt, none reported | own seed, not reported |
-| 28 | Strategy | Can Oura survive when Apple and Samsung sell watches that already come with the phone | Practice prompt, none reported | own seed, not reported |
-| 29 | Metrics | Set the north star and guardrails for a smart ring with a paid membership | Practice prompt, none reported | own seed, not reported |
-| 30 | GTM | Meta wants to launch its AI glasses in India: what is the go-to-market | Practice prompt, none reported | own seed, not reported |
-| 31 | AI | Which parts of a phone's AI assistant should run on the device and which in the cloud, and why | Practice prompt, none reported | own seed, not reported |
-| 32 | Pricing | Price the membership for a health ring or band sold in India | Practice prompt, none reported | own seed, not reported |
-| 33 | Behavioural | Tell me about a time you had to ship with a constraint you could not change after launch | Practice prompt, none reported | own seed, not reported |
-| 34 | Estimation | How many smartwatches are sold in India in a year | Practice prompt, none reported | own seed, not reported |
-| 35 | Improve | Improve the Apple Watch for a 70-year-old in an Indian city | Practice prompt, none reported | own seed, not reported |
+| 25 | Pricing | Memory prices are up about 350 percent: should a phone maker raise price, cut specs or absorb it | Practice prompt, none reported | Practice, not reported |
+| 26 | RCA | Returns on a new Indian smartwatch doubled in a quarter: find the cause | Practice prompt, none reported | Practice, not reported |
+| 27 | Strategy | Is Alexa a business, or a cost centre that sells Echo speakers | Practice prompt, none reported | Practice, not reported |
+| 28 | Strategy | Can Oura survive when Apple and Samsung sell watches that already come with the phone | Practice prompt, none reported | Practice, not reported |
+| 29 | Metrics | Set the north star and guardrails for a smart ring with a paid membership | Practice prompt, none reported | Practice, not reported |
+| 30 | GTM | Meta wants to launch its AI glasses in India: what is the go-to-market | Practice prompt, none reported | Practice, not reported |
+| 31 | AI | Which parts of a phone's AI assistant should run on the device and which in the cloud, and why | Practice prompt, none reported | Practice, not reported |
+| 32 | Pricing | Price the membership for a health ring or band sold in India | Practice prompt, none reported | Practice, not reported |
+| 33 | Behavioural | Tell me about a time you had to ship with a constraint you could not change after launch | Practice prompt, none reported | Practice, not reported |
+| 34 | Estimation | How many smartwatches are sold in India in a year | Practice prompt, none reported | Practice, not reported |
+| 35 | Improve | Improve the Apple Watch for a 70-year-old in an Indian city | Practice prompt, none reported | Practice, not reported |
 
 ### A way into each question
 
@@ -332,7 +328,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **E-commerce marketplaces ([e-commerce](#i03-ecommerce-marketplaces)).** Amazon wants Alexa for Shopping to be the main shopping agent, and its users spend 50% more, which pressures Flipkart; online was 43% of India phone units in 2025.[^47][^27]
 - **Consumer AI ([consumer AI](#i10-consumer-ai)).** Evans's view that the model is a commodity under the feature fits Apple renting Gemini and Alexa+ built on Amazon's own models.[^48]
 - **Google ([Google ecosystem](#i07-google-ecosystem)).** Pixel is a Gemini and Android channel inside a reporting line that does not name it; Pichai framed agents as a layer across products.[^49]
-- **Telecom ([telecom and super apps](#i24-telecom-super-apps)).** 5G was 88% of 2025 India smartphone shipments, so operators' upgrade pool is mostly 5G handsets; a dated 2026 Jio feature-phone figure was not opened.[^50]
+- **Telecom ([telecom and super apps](#i24-telecom-super-apps)).** 5G was 88% of 2025 India smartphone shipments, so operators' upgrade pool is mostly 5G handsets.[^50]
 - **Retail and supply chain ([retail and FMCG](#i23-retail-fmcg-supply-chain)).** Memory is the shared shock: Garmin stockpiles and prepays, Kalinowski advises pre-buying, and Counterpoint puts memory at 43% of a sub-US$ 200 phone's bill of materials.[^51][^52]
 - **Refurbished and resale ([retail and FMCG](#i23-retail-fmcg-supply-chain)).** Refurbished volumes rose 13% in H1 2026 while new phones fell about 11%, a trade-in and certified-pre-owned lever for any premium brand.[^35]
 
@@ -368,7 +364,6 @@ A: Q3 2026 revenue was US$ 1.99 billion with a 30.8 percent operating margin; it
 Q: Which Meta hardware bet is working (card)?
 A: Glasses: EssilorLuxottica sold over 7 million in 2025, triple 2024, while Reality Labs made US$ 443 million and lost US$ 4.13 billion in Q3 2026, with Quest shrinking.[^60][^61]
 :::
-
 
 ::: sources
 Built on:

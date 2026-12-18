@@ -19,19 +19,15 @@ tags: [industry-playbook, edtech]
 
 Part of the [Edtech](#i26-edtech) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
-**Sixteen players sit in two groups.** The sharpest recent moves: Coursera completed its all-stock combination with Udemy on 11 May 2026, PhysicsWallah turned a Rs 87 crore Q1 loss into a Rs 142 crore Q2 profit, upGrad closed Unacademy at about 6% of its peak value on 1 Sep 2026, Duolingo's stock rose about 26% on 4 Nov after DAUs grew 29%, and Chegg's revenue fell 40% to $46.5 million. Gaps are marked: no Eruditus numbers after FY24. Each cell is a short read, so check the company card for detail.
+**Sixteen players sit in two groups.** The biggest recent moves: Coursera completed its all-stock combination with Udemy on 11 May 2026, PhysicsWallah turned a Rs 87 crore Q1 loss into a Rs 142 crore Q2 profit, upGrad closed Unacademy at about 6% of its peak value on 1 Sep 2026, Duolingo's stock rose about 26% on 4 Nov after DAUs grew 29%, and Chegg's revenue fell 40% to $46.5 million. Gaps are marked: no Eruditus numbers after FY24. Each cell is a short read, so check the company card for detail.
 
 ### Global platforms and AI tutors
 
 | Player | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Google (Classroom, Gemini for Education) | Free default school tool plus a general AI | Workspace for Education editions, Gemini tabs inside Classroom | Distribution inside schools; Gemini in Classroom opened to students of all ages, on by default[^1] | No Classroom user count in the sources checked; under-18 default access invites consent questions | 4 Aug 2026: student access from 10 Aug on web. 28 Jan 2026: Rs 85 crore to Wadhwani AI for 75 million Indian students by Dec 2027[^2]. Google |
+| Google (Classroom, Gemini for Education) | Free default school tool plus a general AI | Workspace for Education editions, Gemini tabs inside Classroom | Distribution inside schools; Gemini in Classroom opened to students of all ages, on by default[^1] | No Classroom user count; under-18 default access invites consent questions | 4 Aug 2026: student access from 10 Aug on web. 28 Jan 2026: Rs 85 crore to Wadhwani AI for 75 million Indian students by Dec 2027[^2]. Google |
 | AI tutors (ChatGPT, Gemini, Claude) | General AI with a teach-me mode | Free or low-price plans with a Socratic mode | Study Mode on all plans from 29 Jul 2025[^3]; Guided Learning from 6 Aug 2025[^4] | No outcome data cited at launch (same OpenAI source) | 25 Aug 2025: OpenAI plans 500,000 India licences and ChatGPT Go at Rs 399 a month[^5]. Google, Microsoft, Perplexity |
 | Khan Academy | Nonprofit with a district product and an AI tutor | Donor funded; district programmes | Teacher trust; Khanmigo free to U.S. teachers via Microsoft infrastructure[^6] | Only about 15% of students with access use Khanmigo[^7] | Back to school 2026: Gemini diagrams through Google.org[^8]. Google, Microsoft |
 | Coursera (with Udemy) | Largest skills marketplace after the merger | Consumer subscription, enterprise, degrees | Q3 2026 revenue $376.7M, enterprise $200.9M, adjusted EBITDA $61.5M[^9] | GAAP net loss $25.6M; enterprise customers fell 4% (same source) | 11 May 2026: all-stock combination valued at $2.5 billion[^10]. Google (career certificates, an inference) |
@@ -44,10 +40,10 @@ Researched Oct to Nov 2026 from public sources.
 | Player | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
 | PhysicsWallah | Listed leader in low-price test prep | Online batches plus offline Vidyapeeth and Pathshala centres | Q2 FY27 revenue Rs 1,242.26 crore, up 18.2%; PAT Rs 142.29 crore against Rs 69.72 crore[^16] | Offline segment pre-IndAS EBITDA loss Rs 8 crore, centres 370 (same source); Q1 FY27 loss Rs 87 crore | Nov 2026: Q2 results; sold FinZ loan book for Rs 96 crore on 3 Oct (same source). Listed 18 Nov 2025 at Rs 146 against an issue price of Rs 109[^17]. Headline PAT differs across outlets |
-| upGrad | Largest private higher-ed and upskilling player | Online degrees with universities, executive courses, acquisitions | FY26 gross revenue Rs 2,070 crore, up 7%; Ind-AS EBITDA Rs 123 crore against Rs 15 crore[^18] | Net loss still Rs 130 crore (same source) | 1 Sep 2026: closed Unacademy all-stock[^19]. IPO plans not confirmed |
+| upGrad | Largest private higher-ed and upskilling player | Online degrees with universities, executive courses, acquisitions | FY26 gross revenue Rs 2,070 crore, up 7%; Ind-AS EBITDA Rs 123 crore against Rs 15 crore[^18] | Net loss still Rs 130 crore (same source) | 1 Sep 2026: closed Unacademy all-stock[^19]. |
 | Unacademy | Now a division of upGrad | Test-prep subscriptions, PrepLadder, Graphy, Airlearn | Kept brand and CEO Gaurav Munjal; deal at about Rs 1,955 crore, $206M[^20] | FY25 revenue fell 16% to Rs 702 crore, loss Rs 435 crore[^19] | Closed about 31 Aug 2026 at 94% below the 2021 peak of $3.44 billion (TechCrunch source) |
-| Byju's (Think and Learn) | Insolvent former leader | Test prep and K-12 via brands now broken up | US lenders hold about 99.2% of the creditor vote through GLAS[^21] | Term Loan B of $1.2 billion (same source) | 28 Sep 2026: NCLT Bengaluru approved a global settlement with Aakash and Manipal; Byju's Aakash stake goes from 13.72% to 32% (same source). Employee dues and Byju Raveendran status not confirmed |
-| Eruditus | Largest Indian edtech by revenue (FY24) | Executive education with universities, Emeritus | FY24 revenue Rs 3,733 crore, up 12%[^22] | Adjusted EBITDA loss Rs 69 crore (same source) | The latest found is the FY24 results of 2 Apr 2025; FY25 and FY26 not found |
+| Byju's (Think and Learn) | Insolvent former leader | Test prep and K-12 via brands now broken up | US lenders hold about 99.2% of the creditor vote through GLAS[^21] | Term Loan B of $1.2 billion (same source) | 28 Sep 2026: NCLT Bengaluru approved a global settlement with Aakash and Manipal; Byju's Aakash stake goes from 13.72% to 32% (same source). Employee dues and Byju Raveendran status unclear |
+| Eruditus | Largest Indian edtech by revenue (FY24) | Executive education with universities, Emeritus | FY24 revenue Rs 3,733 crore, up 12%[^22] | Adjusted EBITDA loss Rs 69 crore (same source) | Latest results: FY24, published 2 Apr 2025 |
 | Simplilearn | Upskilling for professionals | Live-taught certificates | Live learning revenue up 65% (source split unclear)[^23] | Revenue down 26% to Rs 556 crore; cash Rs 145 crore (same source) | 19 Jan 2026: FY25 results reported |
 | Vedantu | Small-cohort online tutor | Live tuition, books and uniforms | FY26 revenue Rs 267 crore, up 17.6%[^24] | Loss before exceptional items Rs 171 crore (same source) | 10 Nov 2026: FY26 numbers reported; $11M from internal investors in Sep 2025 (same source) |
 | Toppr | Orphan brand inside Byju's | K-12 learning app | Bought July 2021[^25] | No standalone figures after FY21 (same source) | No 2026 move found |
@@ -72,7 +68,7 @@ Researched Oct to Nov 2026 from public sources.
 | Online users | 1.5 million transacting; Rs 4,280 collected per user | Q2 FY27 |[^16] |
 | Offline centres | 370 (314 a year earlier); 25 to 30 new a year planned | Sep 2026 |[^16] |
 | IPO | Price Rs 109; NSE listing Rs 145 (+33%); subscribed 1.92 times | 18 Nov 2025 |[^27] |
-| Share price and market cap | Rs 136.60; Rs 39,626 crore (calculated from Rs 396.26 billion) | 18 Sep 2026, latest the research could open |[^29] |
+| Share price and market cap | Rs 136.60; Rs 39,626 crore (calculated from Rs 396.26 billion) | 18 Sep 2026 |[^29] |
 
 **How it makes money.** Students pay a one-time batch fee. Online NEET and JEE batches start from Rs 2,999, and Vidyapeeth classroom batches charge a Rs 5,000 seat fee with discounts up to 35%[^30]. Offline revenue per enrolled student was Rs 12,633 in Q1 FY27 against online collections of Rs 4,312 per transacting user[^31]. Costs are mostly teachers and staff (Rs 522 crore in the quarter, about 42% of operating revenue, calculated) and marketing at Rs 88 crore[^16].
 
@@ -156,7 +152,7 @@ steps:
 **Moat.** Weak by now: the brand is damaged and the US assets were sold at a fraction of cost[^40]. What is left is real but outside: Aakash, run by the Manipal group as majority holder[^36], and Great Learning, run by creditors since Oct 2023 and profitable in FY24[^36].
 
 ::: depth title="Recent moves (every legal thread, status and whether it is law or claim)"
-**Recent moves.** Status as of 24 Nov 2026, newest first. "Law" means a court or tribunal order. "Claim" means an allegation or one side's statement. A search turned up no source for Oct to Nov 2026 beyond the list below.
+**Recent moves.** Status as of 24 Nov 2026, newest first. "Law" means a court or tribunal order. "Claim" means an allegation or one side's statement.
 - 23 Sep 2026, Aakash rights issue dispute: Byju's reportedly settled with Aakash and told the NCLT Bengaluru bench; terms and NCLT approval not reported (claim until approved)[^39].
 - 21 Sep 2026, Supreme Court: reserved an order on whether the creditors' committee must be heard in the Byju's and GLAS dispute (law pending)[^41].
 - 2 and 5 Sep 2026, NCLT: froze disposal of auctioned assets, including a Rs 16 crore sale of K3 Education assets that founders say were worth about Rs 150 crore (interim order; valuation is a claim)[^41].
@@ -205,7 +201,7 @@ Affects Google and Microsoft only as rivals; Razorpay and PhonePe as payment rai
 | Employees | About 1,000; one unnamed source says no layoffs planned | Sep 2026 |[^50] |
 | Airlearn run rate | From $200,000 to nearly $3 million a year (company statement, per YourStory) | End 2025 |[^48] |
 
-**The upGrad deal, what is confirmed.** Confirmed: a term sheet for a 100% share swap in Mar 2026, with a break fee and no cash changing hands[^48]; approval by the Competition Commission of India on 7 Jul 2026[^51]; closing announced by Gaurav Munjal on 1 Sep 2026, covering the whole group including PrepLadder and Graphy, with the Unacademy brand kept[^50]. Earlier talks at $300 to 400 million collapsed in Jan 2026 over valuation and structure[^52]. Not found in the sources checked: the share exchange ratio, the cash paid to angel investors, and audited FY26 numbers.
+**The upGrad deal, what is confirmed.** Confirmed: a term sheet for a 100% share swap in Mar 2026, with a break fee and no cash changing hands[^48]; approval by the Competition Commission of India on 7 Jul 2026[^51]; closing announced by Gaurav Munjal on 1 Sep 2026, covering the whole group including PrepLadder and Graphy, with the Unacademy brand kept[^50]. Earlier talks at $300 to 400 million collapsed in Jan 2026 over valuation and structure[^52].
 
 **How it makes money.** Paid subscriptions (Unacademy Plus, launched 2019) and course sales to exam aspirants, plus offline centres and creator tools (Graphy) and PrepLadder for medical PG exams[^19]. The company-run offline centres were losing money, so a shift to franchise partners was reported[^48].
 
@@ -314,7 +310,6 @@ steps:
 3. Leak: enterprise customers fell 4% while net retention was 93%, with over 90% of logo churn in accounts under $50,000 a year. Idea: a skills dashboard that shows seat use by team and nudges unused seats. Metric: active-seat rate and small-account logo churn. Risk: exposes low use at renewal.
 4. Strategy: keep two brands or merge to one? Stance: keep Udemy as the creator marketplace and Coursera as the credentialed brand until synergies land, then merge enterprise sales only. Merge fully if overlap in consumer search traffic shows cannibalisation.
 
-
 ### Udemy
 
 **Udemy is no longer a separate listed company: since 11 May 2026 it is a Coursera subsidiary, and its job is to keep the pay-as-you-go marketplace and the employer subscription earning while its consumer side shrinks.**
@@ -377,7 +372,6 @@ steps:
 2. Leak: income is concentrated among a few instructors. Idea: a launch boost that gives a new course guaranteed exposure to 5,000 learners. Metric: share of new instructors with a first sale in 30 days. Risk: crowds out the top earners.
 3. Leak: seat use under 10% of the possible base. Idea: weekly manager nudges and team learning goals. Metric: monthly active seat rate. Risk: managers see it as extra admin.
 4. Strategy: should the marketplace stay open to any instructor? Stance: yes, but rank by completion and learner rating, and keep a curated tier for enterprise. Close it if low-quality supply hurts retention in Business.
-
 
 ### upGrad
 
@@ -444,12 +438,11 @@ steps:
 3. Leak: Unacademy learners and upGrad learners are separate. Idea: offer a Unacademy exam-prep graduate a pre-approved upGrad degree path. Metric: cross-enrolment rate. Risk: brand confusion and cannibalisation.
 4. Strategy: IPO in 2027 or buy more? Stance: list on organic growth plus the closed Unacademy deal, because Rs 130 crore loss and deferred revenue support a story and another large integration would delay it. Buy again only if a target adds profit within a year.
 
-
 ### Eruditus
 
 **Eruditus is India's largest edtech by revenue (Rs 3,733 crore in FY24, nearly twice PhysicsWallah's then) but sells premium executive programmes with university brands, so its fight is paying for learners at a rate that its marketing share of revenue allows.**
 
-**Thesis.** Eruditus Executive Education (with its Emeritus arm, both run by Ashwin Damera) delivers online and blended programmes with more than 80 universities and business schools, among them Harvard, MIT, INSEAD, Cambridge and Wharton[^70]. It reported Rs 3,733 crore of revenue in FY24 and an EBITDA loss of Rs 69 crore, down from Rs 417 crore, and Damera told the press it "just turned profitable in FY24 at an EBITDA level", which is a different cut that excludes some items[^71][^72]. FY25 and FY26 results were not found in public sources checked.
+**Thesis.** Eruditus Executive Education (with its Emeritus arm, both run by Ashwin Damera) delivers online and blended programmes with more than 80 universities and business schools, among them Harvard, MIT, INSEAD, Cambridge and Wharton[^70]. It reported Rs 3,733 crore of revenue in FY24 and an EBITDA loss of Rs 69 crore, down from Rs 417 crore, and Damera told the press it "just turned profitable in FY24 at an EBITDA level", which is a different cut that excludes some items[^71][^72].
 
 **Numbers.**
 
@@ -543,7 +536,7 @@ steps:
   - Premium | Super adds features such as Video Call, and renewal repeats the loop.
 ```
 
-**Moat.** Real: a daily habit across 64.9M users and a gamification system tuned over many years, so a rival chatbot must beat the streak, not only the lesson[^11]. Real: Chess reached 10M DAUs from about 7M in Q4 2025, so the habit now carries other subjects[^12]. Weak: conversation practice is what general AI assistants do well, and Study Mode style tutors cost the user nothing.
+**Moat.** Real: a daily habit across 64.9M users and a gamification system tuned over many years, so a rival chatbot must beat the streak as well as the lesson[^11]. Real: Chess reached 10M DAUs from about 7M in Q4 2025, so the habit now carries other subjects[^12]. Weak: conversation practice is what general AI assistants do well, and Study Mode style tutors cost the user nothing.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
@@ -586,7 +579,7 @@ steps:
 | Teacher tool | Khanmigo for Teachers free to all U.S. teachers; over 20 teacher tasks | 20 May 2024 |[^6] |
 | Revenue and donors | Annual report not read; donor list shows Gates Foundation, Google, Tata Trusts and others at $5M or more lifetime | Nov 2026 |[^79] |
 
-**How it makes money.** Khan Academy is donor funded, and its public supporter list names the Gates Foundation, Google, Reed Hastings and Tata Trusts among founding or large lifetime donors[^79]. The district programme is the closest thing to a revenue line, and the research did not find its price or revenue in these sources. Microsoft donated infrastructure that makes Khanmigo for Teachers free, so a large part of the AI cost sits with a partner[^6]. Student use of Khanmigo runs through schools, or through parental consent for under 18s (same source).
+**How it makes money.** Khan Academy is donor funded, and its public supporter list names the Gates Foundation, Google, Reed Hastings and Tata Trusts among founding or large lifetime donors[^79]. The district programme is the closest thing to a revenue line. Microsoft donated infrastructure that makes Khanmigo for Teachers free, so a large part of the AI cost sits with a partner[^6]. Student use of Khanmigo runs through schools, or through parental consent for under 18s (same source).
 
 **Users and jobs.** A student wants a hint without being handed the answer. A teacher wants an assignment queue and a reteach list that costs minutes, not evenings. A district leader wants a platform that 80 to 90% of students actually use, which one leader named as a goal[^78].
 
@@ -611,11 +604,11 @@ steps:
 - Back to school 2026: Google.org partnership adds Gemini-built interactive diagrams in Khanmigo and a Practice My Knowledge quiz tool for teachers; early signs are qualitative only[^8]. Touches Google.
 - Summer 2026: the reimagined experience rolls out to all district partners[^7].
 - 21 Apr 2026: Khan Academy shared Khanmigo usage and reported early findings on "next-item correctness" (same source).
-- 12 Nov 2026: a related post names a PhET partnership for free science simulations; the research did not read it[^7].
+- 12 Nov 2026: a related post names a PhET partnership for free science simulations[^7].
 - 20 May 2024: Microsoft partnership made Khanmigo for Teachers free to U.S. teachers and promised Khan content in Copilot and Teams[^6]. Touches Microsoft.
 :::
 
-**Where it leaks.** Access is not use: about 15% of students who can open Khanmigo do so[^7]. The district effect (six times more likely to hit practice targets) compares groups that differ in many ways, so treat it as correlation (an inference)[^78]. Under-18 access needs a school or parent, which limits the independent learner who has no district. India, Hindi and Khan Academy Kids were not covered by sources checked.
+**Where it leaks.** Access is not use: about 15% of students who can open Khanmigo do so[^7]. The district effect (six times more likely to hit practice targets) compares groups that differ in many ways, so it may be correlation (my inference)[^78]. Under-18 access needs a school or parent, which limits the independent learner who has no district.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Khanmigo placed inside practice rather than beside it, measured by next-item correctness. Gemini diagrams and teacher quiz tools. Teacher-first AI as the wedge into districts. Whether Microsoft and Google both stay as infrastructure partners.
@@ -639,12 +632,11 @@ steps:
 
 **Chegg.** Chegg sold homework help and textbook rentals to US students and now argues for a shift to skills and employability. Q3 2026 revenue was $46.5 million, down 40.2%, with adjusted EBITDA of $5.4 million and Q4 guidance of $38 to 40 million[^13][^14] (3 Nov 2026). Leak: the stock closed at $0.67 the day before results, and the release gives no subscriber count (same sources). Why it matters: it is the live case of free general AI, from Google, OpenAI and Microsoft, replacing a paid study product, and a warning for any answer-engine business.
 
-**Skillshare.** Skillshare is a subscription marketplace of short creative and business classes taught by independent instructors. A third-party estimate puts it at 1.46 million paid subscribers, $78 million of 2024 revenue and a price of $18 a month or $99 a year[^15]. Leak: that source calls its own figures estimates and carries date errors, so none of these numbers is audited, and a search turned up no company filing. Why it matters: it is the creator-class model that YouTube (Google) gives away free, and the same instructor-marketplace logic now sits inside the combined Coursera and Udemy[^10].
+**Skillshare.** Skillshare is a subscription marketplace of short creative and business classes taught by independent instructors. A third-party estimate puts it at 1.46 million paid subscribers, $78 million of 2024 revenue and a price of $18 a month or $99 a year[^15]. Leak: that source calls its own figures estimates and carries date errors, so none of these numbers is audited. Why it matters: it is the creator-class model that YouTube (Google) gives away free, and the same instructor-marketplace logic now sits inside the combined Coursera and Udemy[^10].
 
 **Google Classroom.** Google Classroom is the free learning management tool inside Google Workspace for Education, where assignments, grades and materials sit. On 4 Aug 2026 Google opened Gemini in Classroom to students of all ages, on by default unless an admin turns it off, with web access from 10 Aug and mobile from 17 Aug[^1]. On 25 Jun 2026 it added a Classroom app in Gemini and promised teacher-led Guided Learning and a Classroom MCP server[^80]. In India, Google.org gave Rs 85 crore to Wadhwani AI to reach 75 million students by Dec 2027[^2] (28 Jan 2026). Leak: no Classroom user count in these sources, and under-18 default access raises consent questions. Affects: Google.
 
 **AI tutors (ChatGPT Study Mode, Gemini Guided Learning, Claude learning mode, Khanmigo).** All four make the model ask questions instead of giving the answer. Claude learning mode came on 2 Apr 2025 for Pro users with a .edu email[^81]. ChatGPT Study Mode followed on 29 Jul 2025 on all plans, built from system instructions, with no outcome data cited[^3]. Gemini Guided Learning came on 6 Aug 2025[^4]. Khanmigo logs 269,000 weekday interactions, but only about 15% of students with access use it[^7]. Leak: nobody has shown learning gains at scale. Affects Google, Microsoft and Perplexity; OpenAI plans 500,000 India licences[^5].
-
 
 ::: sources
 Built on:

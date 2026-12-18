@@ -21,10 +21,6 @@ Part of the [Streaming, music and entertainment](#i09-streaming-music-entertainm
 
 Full breakdowns: [Netflix](#i09-streaming-music-entertainment-companies~netflix), [JioHotstar](#i09-streaming-music-entertainment-companies~jiohotstar), [Spotify](#i09-streaming-music-entertainment-companies~spotify), [Prime Video](#i09-streaming-music-entertainment-companies~prime-video), [BookMyShow](#i09-streaming-music-entertainment-companies~bookmyshow), [Kuku FM and Pocket FM](#i09-streaming-music-entertainment-companies~kuku-fm-and-pocket-fm) and [Audible](#i09-streaming-music-entertainment-companies~audible). [Short cards](#i09-streaming-music-entertainment-companies~short-cards) for 11 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -129,7 +125,7 @@ steps:
   - Resale takes the spread | Touts and resale sites list the same seat at many times the price, and the organiser and platform see none of it.
 ```
 
-For a Rs 500 ticket the convenience fee alleged in the CCI case was Rs 25, which is 5 percent of the ticket (calculated).[^13] The CCI found that BookMyShow shared up to 55 percent of the fee with single-screen cinemas and up to 77 percent with multiplexes other than PVR, so the platform kept at least 23 percent of the fee on a multiplex ticket (calculated).[^13] The concert fee split is private and a search turned up no filing for it.
+For a Rs 500 ticket the convenience fee alleged in the CCI case was Rs 25, which is 5 percent of the ticket (calculated).[^13] The CCI found that BookMyShow shared up to 55 percent of the fee with single-screen cinemas and up to 77 percent with multiplexes other than PVR, so the platform kept at least 23 percent of the fee on a multiplex ticket (calculated).[^13] The concert fee split is private.
 
 | Link in the chain | Who holds it | How much it captures | Evidence |
 |---|---|---|---|
@@ -179,7 +175,7 @@ Facts behind the steps:
 - Reach and scale: IPL 2026 reached over 1.2 billion viewers; over 400M viewed the final; connected TV grew 22%.[^21]
 - Peak load: 72.5M concurrent digital users at the T20 World Cup final.[^22] Ads at each break can send millions of requests a second.[^23]
 - Latest quarter: JioStar revenue Rs 7,944 crore, up 9.8%, profit after tax Rs 1,147 crore, down 13.2%; monthly users 440M, up 10% (Sep 2026 quarter).[^11]
-- UPI autopay is the likely payment route for renewals under the RBI mandate rules, but the research did not find a JioHotstar-specific source.
+- UPI autopay is the likely payment route for renewals under the RBI mandate rules (my assumption for JioHotstar).
 
 ### Path of a concert ticket from announcement to entry gate
 
@@ -229,7 +225,7 @@ Full breakdowns: [Netflix](#i09-streaming-music-entertainment-companies~netflix)
 
 JioHotstar's estimated paid base dwarfs Prime Video and Netflix, but the three figures are not like for like. The JioHotstar number came after a sports season and includes people who joined for cricket. Prime Video's includes Prime members who may never open the video app.
 
-<figure class="chart"><figcaption><b>Paid subscribers in India by service, early 2026</b> <em>million</em><span class="cs"> HSBC estimates cited on one page, last updated 23 Jan 2026; JioHotstar is shown as 300 million though the page also says nearly 300 million. Counts include bundles, so they are not like for like. Ormax counted 172.6 million active paid subscriptions across all services in Jul 2026.[^2][^3]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Paid subscribers in India by service, early 2026 (million)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">75</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">150</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">225</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">300</text><text class="ax" x="146" y="60.3" text-anchor="end">JioHotstar</text><rect class="bar s1" x="152" y="29.5" width="488.0" height="52.2"/><text class="vl" x="644.0" y="59.3">300</text><text class="ax" x="146" y="137.0" text-anchor="end">Prime Video</text><rect class="bar s1" x="152" y="106.2" width="105.7" height="52.2"/><text class="vl" x="261.7" y="136.0">65</text><text class="ax" x="146" y="213.7" text-anchor="end">Netflix</text><rect class="bar s1" x="152" y="182.8" width="32.5" height="52.2"/><text class="vl" x="188.5" y="212.7">20</text></svg><div class="cn">Single source for the three platform figures. Treat as an order of magnitude.</div></figure>
+<figure class="chart"><figcaption><b>Paid subscribers in India by service, early 2026</b> <em>million</em><span class="cs"> HSBC estimates cited on one page, last updated 23 Jan 2026; JioHotstar is shown as 300 million though the page also says nearly 300 million. Counts include bundles, so they are not like for like. Ormax counted 172.6 million active paid subscriptions across all services in Jul 2026.[^2][^3]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Paid subscribers in India by service, early 2026 (million)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">75</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">150</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">225</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">300</text><text class="ax" x="146" y="60.3" text-anchor="end">JioHotstar</text><rect class="bar s1" x="152" y="29.5" width="488.0" height="52.2"/><text class="vl" x="644.0" y="59.3">300</text><text class="ax" x="146" y="137.0" text-anchor="end">Prime Video</text><rect class="bar s1" x="152" y="106.2" width="105.7" height="52.2"/><text class="vl" x="261.7" y="136.0">65</text><text class="ax" x="146" y="213.7" text-anchor="end">Netflix</text><rect class="bar s1" x="152" y="182.8" width="32.5" height="52.2"/><text class="vl" x="188.5" y="212.7">20</text></svg><div class="cn">The three platform figures come from a single source. Treat as an order of magnitude.</div></figure>
 
 The count of paid video subscriptions depends on who counts. Ormax puts active paid subscriptions at 172.6 million in Jul 2026, up 16 percent from 148.2 million a year earlier, including telecom bundles and aggregators. FICCI-EY counts 216 million paid video subscriptions across 143 million households for 2025.[^3][^4] HSBC's 300 million for one app is above both totals, so the HSBC figure is most likely a count of plan activations and not unique payers. Use "tens of millions of households" in an interview, and say where each figure comes from.
 
@@ -288,8 +284,8 @@ Read the table in three groups. The first is **content control**, where India ha
 - **22 Oct 2026 (Google, Amazon, Netflix).** Nielsen's Gauge for August 2026 put YouTube at a record 15.8% of US TV time and Netflix at 7.7%.[^28]
 - **22 Oct 2026 (Apple, Google).** Spotify reported 788M monthly users, 306M Premium subscribers and operating income of EUR 672M, and guided to 316M subscribers for Q4.[^9]
 - **20 Oct 2026 (Netflix).** Q3 revenue was $12.9B (up 12%) at a 34.6% operating margin. Netflix cut its 2026 ad revenue outlook to about $2.7B from about $3B and said India view hours grew 24% with a record quarter of paid net adds there.[^1]
-- **6 Oct 2026 (Netflix, Amazon, Google as rivals).** Paramount's $81B Warner Bros. Discovery deal was reported set to close after a federal judge approved a settlement with 12 states; the plan is to merge Paramount+ with HBO Max. The research did not see a closing notice.[^43]
-- **10 Sep 2026 (Reliance Jio, Amazon).** Pocket FM was reported at about $500M annualised revenue, with AI making 93% of its catalog, and in unconfirmed talks to raise $100M to $120M at about $2B.[^44]
+- **6 Oct 2026 (Netflix, Amazon, Google as rivals).** Paramount's $81B Warner Bros. Discovery deal was reported set to close after a federal judge approved a settlement with 12 states; the plan is to merge Paramount+ with HBO Max. It isn't clear whether this has closed.[^43]
+- **10 Sep 2026 (Reliance Jio, Amazon).** Pocket FM was reported at about $500M annualised revenue, with AI making 93% of its catalog, and reportedly in talks to raise $100M to $120M at about $2B.[^44]
 - **8 Sep 2026 (all).** Ormax counted 664.9M OTT viewers in India and 172.6M paid subscriptions (up 16%), including telecom bundles.[^45]
 - **5 Aug 2026 (Disney as Jio partner).** Disney's streaming operating income was $712M against $329M a year earlier, with Hulu folding further into Disney+.[^46]
 - **28 Jun 2026 (Reliance Jio, Amazon).** Pocket FM closed its Pocket TV micro-drama app to focus on audio and overseas markets.[^47]
@@ -311,9 +307,9 @@ Read the table in three groups. The first is **content control**, where India ha
 - **17 Jun 2025 (Amazon).** Prime Video India began showing ads to all members; the ad-free add-on costs Rs 129 a month or Rs 699 a year.[^62]
 - **1 May 2025 (Apple).** After a US ruling that Apple breached an anti-steering order, Spotify submitted an iOS update with an external purchase link.[^63]
 - **Feb 2025 (Reliance Jio).** JioCinema and Disney+ Hotstar were merged into JioHotstar.[^61]
-- **18 to 21 Jan 2025 (BookMyShow).** Coldplay played India. The sale on 22 Sep 2024 drew 13M logins, sold two shows out by 1:30 pm and a third within about an hour, and led to Mumbai EOW summons for BookMyShow's CEO. The source checked does not report an outcome.[^64]
+- **18 to 21 Jan 2025 (BookMyShow).** Coldplay played India. The sale on 22 Sep 2024 drew 13M logins, sold two shows out by 1:30 pm and a third within about an hour, and led to Mumbai EOW summons for BookMyShow's CEO. No outcome is reported.[^64]
 - **14 Nov 2024 (Reliance Jio, Disney).** The Reliance-Disney merger closed in a deal worth $8.5B; Viacom18 holds 46.82% and Disney 36.84%.[^65]
-- **Aug 2024, just before the window (Apple, Airtel).** Airtel announced it would shut Wynk Music and move Premium users to Apple Music. The research did not confirm the final shutdown date.[^66]
+- **Aug 2024, just before the window (Apple, Airtel).** Airtel announced it would shut Wynk Music and move Premium users to Apple Music. The final shutdown date isn't clear.[^66]
 
 ### India versus global
 
@@ -487,8 +483,8 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 | Feature | What it does | Who, when, limits, numbers | PM question |
 |---|---|---|---|
-| Profiles and kids profiles | Separate taste history and a maturity filter inside one account | Netflix, Disney+, Prime and JioHotstar all offer them; no sourced adoption number | A shared household is the unit of churn, so does a profile help retention or only recommendations? |
-| Parental controls | PIN and rating locks on profiles and titles | Standard on the large services; no sourced usage number | Who sets the PIN, and does a child bypass it with a parent's phone? |
+| Profiles and kids profiles | Separate taste history and a maturity filter inside one account | Netflix, Disney+, Prime and JioHotstar all offer them; no public adoption number | A shared household is the unit of churn, so does a profile help retention or only recommendations? |
+| Parental controls | PIN and rating locks on profiles and titles | Standard on the large services; no public usage number | Who sets the PIN, and does a child bypass it with a parent's phone? |
 | Downloads | Saves a title for offline play, with a licence expiry | Spotify's cheaper Lite tier in India launched without offline downloads and was scrapped within six months[^49] | In a low-data market, is download a feature or the reason people pay? |
 | Ad-supported tier | Lower price, ads shown | Netflix's ad tier had 190M monthly active viewers on 5 Nov 2025, counting a viewer after one minute of ads, a new definition[^68]; Netflix's 2025 ad revenue was over $1.5B[^69]; Netflix cut its 2026 ad forecast to about $2.7B from about $3B and plans 15 more ad countries in 2027[^5] | Does the ad tier add members or move existing ones down? |
 | Mobile-only plan | Cheapest plan, one phone or tablet | JioHotstar Mobile Rs 79 a month or Rs 499 a year from 28 Jan 2026[^19]; Netflix Mobile Rs 149 at 480p[^70] | Does a mobile plan grow the base or cap ARPU for good? |
@@ -506,7 +502,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 | Lossless | CD-quality FLAC | Spotify announced 11 Sep 2025, 24-bit/44.1 kHz, no extra fee in the first wave of markets[^73] | A feature rivals sold for years arrives free: whom does it retain? |
 | Platinum tier | Lossless, AI DJ, AI playlists and DJ-software links at a higher price | India price Rs 299 a month, three seats, announced 13 Nov 2025[^74] | What is the right step up from Rs 139 for a Tier 2 student? |
 | DJ and AI playlists | A voice host and prompt-built playlists | Prompted Playlists explain each song; one report had it only in New Zealand[^75] | Does explanation build trust or just slow the first song? |
-| Lyrics, Wrapped, Blend and Jam | Lyrics view, the yearly recap, a shared taste playlist, a live shared queue | A secondary blog credits Wrapped with 80M shares in 2024; a search turned up no primary number[^76] | Which social feature pulls in a friend and not just a share? |
+| Lyrics, Wrapped, Blend and Jam | Lyrics view, the yearly recap, a shared taste playlist, a live shared queue | A secondary blog credits Wrapped with 80M shares in 2024, with no primary number[^76] | Which social feature pulls in a friend and not just a share? |
 | Coin-unlock audio series | Free first episodes, then pay per episode with coins | Pocket FM coin packs started at Rs 49; microtransactions were Rs 934.73 crore of FY24 revenue[^77] | When does a coin price feel like gambling, and who is the heavy spender? |
 | Subscription audio series | Pay a flat fee for all stories | Kuku's FY26 subscriptions were Rs 1,475.4 crore, over 99% of operating revenue[^78] | Coins versus subscription: which has the lower churn? |
 | Creator and writer tools | Upload, script, voice and publish | Pocket FM counted over 250,000 writers in FY24[^77] | If AI makes titles, who is the creator and who is paid? |
@@ -523,12 +519,12 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 ### Who the platform serves {fold}
 
-**These services serve many groups at once, so for each one ask who pays, who is only watched or listened to, and who gets the worst product.** Each line gives a sourced number where a search turned up one, then the gap.
+**These services serve many groups at once, so for each one ask who pays, who is only watched or listened to, and who gets the worst product.**
 
-- **Kids and teens.** A search turned up no sourced 2026 figure for under-18 viewing on Indian OTT. Services answer with kids profiles and PIN locks. Gap: the paying adult controls the account, so a child's taste is hard to measure and a child's safety is hard to prove.
+- **Kids and teens.** Services answer with kids profiles and PIN locks. Gap: the paying adult controls the account, so a child's taste is hard to measure and a child's safety is hard to prove.
 - **Gen Z.** Micro-dramas grew 50%, K-dramas 48% and anime 32% in Ormax's 2026 audience study (fieldwork Jun and Jul 2026, 15,000 respondents).[^8] Served by: Pocket FM, Kuku, short-drama apps, Spotify. Gap: young users have phones, not cards, so UPI autopay and Rs 79 plans decide who converts.
 - **Seniors.** No sourced senior-specific number. Served by TV channels and Jio set-top boxes with long viewing hours. Gap: app-first onboarding assumes a phone number and an OTP that a parent may not manage.
-- **Women.** Ormax breaks its audience down by gender, but the public summary gives no split, so the research has no sourced women's share.[^3] Gap: without a published split, nobody outside the platforms can say whether women are served or only counted.
+- **Women.** Ormax breaks its audience down by gender, but the public summary gives no split.[^3] Gap: without a published split, nobody outside the platforms can say whether women are served or only counted.
 - **Rural and Tier 2 and 3.** Connected-TV viewing rose 110% in rural India and 55% in small towns in a year, though the source warns its 207M base may be generous.[^80] Ormax counts 44 cities with 1M or more OTT viewers.[^3] Gap: ad rates are lowest exactly where the base grows fastest.
 - **Feature-phone and low-data users.** No sourced streaming number for feature phones. Served by: Mobile plans at 480p and Spotify's Rs 139 tier. Gap: a 480p Netflix Mobile plan at Rs 149 still costs more than a month of cheap data for many users.[^70]
 - **Regional language.** Regional-language share of IPL 2026 digital watch time rose 33%.[^21] Gap: each language needs its own commentary, subtitles, ads and rights.
@@ -539,7 +535,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **Advertisers.** India's connected-TV ad spend is an estimated Rs 6,800 to 8,000 crore, about 4% of the ad market, growing about 22% a year.[^80] Gap: advertisers want reach plus proof of delivery, and an impression is not a person.
 - **Rights holders.** Spotify says about two thirds of its revenue goes to rightsholders.[^82] Gap: the platform sets price, the labels set cost, and neither controls the other's share.
 - **Theatres and venues.** Karnataka's 2025 rules sought a Rs 200 cap on tickets. A single judge stayed them on 23 Sep 2025, and on 3 Nov 2025 the Supreme Court stayed a record-keeping order while saying "We are with the division bench that it should be Rs 200."[^83] Gap: the cap case is still open, so the final rule is unknown.
-- **Merchants of each size.** Small: a corner cinema or local concert pays a convenience fee and depends on one app. Mid: an event promoter relies on the ticketing platform for sales and data. Large: BookMyShow earned Rs 828 crore from online ticketing and Rs 756 crore from live events in FY25.[^26] Gap: no sourced fee split by merchant size.
+- **Merchants of each size.** Small: a corner cinema or local concert pays a convenience fee and depends on one app. Mid: an event promoter relies on the ticketing platform for sales and data. Large: BookMyShow earned Rs 828 crore from online ticketing and Rs 756 crore from live events in FY25.[^26] Gap: no fee split by merchant size.
 
 ### Model P&Ls {fold}
 
@@ -654,7 +650,7 @@ Unit: one average monthly active user (MAU) for one year, so the free and the pa
 | Operating income | 3.44 | 13.5% | Subtotal; €672M in the quarter |[^95] |
 <figure class="chart"><figcaption><b>Music streaming: Spotify, per average MAU per year</b> <em>EUR</em><span class="cs"> Representative unit P&L, not company accounts. Spotify Q3 2026 (quarter ended 30 Sep 2026, reported 22 Oct 2026) times four, over average MAUs of 782.5 million. Segment costs split from segment gross margins (calculated). Anchors:[^95][^96]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Music streaming: Spotify, per average MAU per year (EUR)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">0.00</text><line class="g" x1="52" x2="662" y1="195.0" y2="195.0"/><text class="ax" x="46" y="199.0" text-anchor="end">8.00</text><line class="g" x1="52" x2="662" y1="136.0" y2="136.0"/><text class="ax" x="46" y="140.0" text-anchor="end">16.00</text><line class="g" x1="52" x2="662" y1="77.0" y2="77.0"/><text class="ax" x="46" y="81.0" text-anchor="end">24.00</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">32.00</text><rect class="bar s3" x="60.5" y="84.8" width="43.9" height="169.2"/><text class="vl" x="82.5" y="80.8" text-anchor="middle">22.94</text><text class="ax" x="86.5" y="268" text-anchor="end" transform="rotate(-35 86.5 268)">Premium revenue</text><rect class="bar s3" x="121.5" y="66.7" width="43.9" height="18.1"/><text class="vl" x="143.5" y="62.7" text-anchor="middle">2.46</text><text class="ax" x="147.5" y="268" text-anchor="end" transform="rotate(-35 147.5 268)">Ad-supported revenue</text><rect class="bar s1" x="182.5" y="66.7" width="43.9" height="187.3"/><text class="vl" x="204.5" y="62.7" text-anchor="middle">25.40</text><text class="ax" x="208.5" y="268" text-anchor="end" transform="rotate(-35 208.5 268)">Revenue</text><rect class="bar s2" x="243.5" y="66.7" width="43.9" height="110.8"/><text class="vl" x="265.5" y="62.7" text-anchor="middle">-15.02</text><text class="ax" x="269.5" y="268" text-anchor="end" transform="rotate(-35 269.5 268)">Premium cost (royalties)</text><rect class="bar s2" x="304.5" y="177.4" width="43.9" height="14.8"/><text class="vl" x="326.5" y="173.4" text-anchor="middle">-2.00</text><text class="ax" x="330.5" y="268" text-anchor="end" transform="rotate(-35 330.5 268)">Ad-supported cost</text><rect class="bar s1" x="365.5" y="192.2" width="43.9" height="61.8"/><text class="vl" x="387.5" y="188.2" text-anchor="middle">8.38</text><text class="ax" x="391.5" y="268" text-anchor="end" transform="rotate(-35 391.5 268)">Gross profit</text><rect class="bar s2" x="426.5" y="192.2" width="43.9" height="15.7"/><text class="vl" x="448.5" y="188.2" text-anchor="middle">-2.13</text><text class="ax" x="452.5" y="268" text-anchor="end" transform="rotate(-35 452.5 268)">R&amp;D</text><rect class="bar s2" x="487.5" y="207.9" width="43.9" height="15.3"/><text class="vl" x="509.5" y="203.9" text-anchor="middle">-2.08</text><text class="ax" x="513.5" y="268" text-anchor="end" transform="rotate(-35 513.5 268)">Sales and marketing</text><rect class="bar s2" x="548.5" y="223.2" width="43.9" height="5.4"/><text class="vl" x="570.5" y="219.2" text-anchor="middle">-0.73</text><text class="ax" x="574.5" y="268" text-anchor="end" transform="rotate(-35 574.5 268)">G&amp;A</text><rect class="bar s1" x="609.5" y="228.6" width="43.9" height="25.4"/><text class="vl" x="631.5" y="224.6" text-anchor="middle">3.44</text><text class="ax" x="635.5" y="268" text-anchor="end" transform="rotate(-35 635.5 268)">Operating income</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div><div class="cn">About 59 cents of each euro of revenue goes to Premium royalties and distribution (calculated); operating income is 13.5%.</div></figure>
 
-The segment cost split is calculated here: Spotify reports segment gross margins, not segment cost, so it is each segment's revenue times one minus its margin, with total cost kept at the reported €3,330M. The royalty claim comes from Spotify's own artist guide: roughly two-thirds of music revenue (Premium fees and advertising) goes to recording and publishing royalties, about four-fifths to recording and one-fifth to publishing.[^96] The 65.5% Premium figure agrees with that. The 2025 annual report excerpt the research saw in search says Premium cost of revenue fell from 67% to 66% of Premium revenue; the research did not read that page in full.
+The segment cost split is calculated here: Spotify reports segment gross margins, not segment cost, so it is each segment's revenue times one minus its margin, with total cost kept at the reported €3,330M. The royalty claim comes from Spotify's own artist guide: roughly two-thirds of music revenue (Premium fees and advertising) goes to recording and publishing royalties, about four-fifths to recording and one-fifth to publishing.[^96] The 65.5% Premium figure agrees with that. An excerpt of the 2025 annual report says Premium cost of revenue fell from 67% to 66% of Premium revenue.
 
 **Same business, per Premium subscriber a month.** Revenue €4.95 (ARPU), cost of revenue about €3.24 (65.5%), gross profit about €1.71 (calculated from the figures above).[^95] Spotify does not report operating profit by segment, so stop there.
 
@@ -680,7 +676,6 @@ The segment cost split is calculated here: Spotify reports segment gross margins
 - "Should free users get fewer skips to push Premium conversion?" (Ad cost and Ad revenue). The free tier makes 18.7% gross margin, so any conversion lift is worth more than the ads lost.
 - "What happens to margin if the MLC wins on bundling?" (Premium cost). Convert €538M into points of gross margin: against roughly €35 billion of Premium revenue over those 31 months it is about 1.5% (calculated, rough, from LTM Premium revenue of about €12 to €17 billion), a small annual hit but a precedent risk for the Phonorecords V rates.[^7]
 - "Is the marketing step-up a promotion burst or a new base?" (Sales and marketing). Spotify blamed temporarily elevated marketing and cloud and AI spend.[^95]
-
 
 #### Audio-series micro-payments (Pocket FM, Kuku FM)
 
@@ -708,7 +703,7 @@ Writer and voice royalties, AI voice cost and a separate G&A line are not report
 
 **Pocket FM, the other structure.** Pocket FM sells by the episode. Its annualised revenue is about $500M (September 2026, a monthly figure times twelve), of which about $415M (83%) is users paying to unlock episodes and about $85M (17%) is advertising; about 70% of it comes from the US, and it says it is profitable on an adjusted basis with no profit figures disclosed.[^103] Kuku is the mirror image: 99.4% subscription and 0.5% coins. Revenue for FY25 was Rs 1,768 crore, up 68%; the CEO claims free cash flow positive at nearly 5% EBITDA (self-reported, period not stated).[^98] Pocket FM says AI powers 93% of its catalogue and 99% of new content, and that production is about 80 times cheaper (company claim).[^103] Dividing $500M by 250 million listeners gives about $2 a listener a year, which is run rate over all listeners and not ARPPU (the article says the same; calculated). Pratilipi is smaller and nearer breakeven on an Indian base: revenue about Rs 185 crore in FY26, net loss Rs 45 crore, 17% of users paying.[^101] Storytel, an audiobook subscription with licensed books, shows the mature end: Q3 2026 net sales of SEK 1,179.5M and an adjusted EBITDA margin of 22.7%.[^104]
 
-**Funding and capital.** Kuku reports cash and bank balances of Rs 293 crore and a proposed Rs 3,500 crore IPO; Entrackr's earlier piece cites about $157M raised to date.[^100][^102] Pocket FM has raised about $196M, last valued at $750M in a 2024 Series D, and a report says it is seeking $100M to $120M at about $2B (reported talks, not confirmed).[^98][^103]
+**Funding and capital.** Kuku reports cash and bank balances of Rs 293 crore and a proposed Rs 3,500 crore IPO; Entrackr's earlier piece cites about $157M raised to date.[^100][^102] Pocket FM has raised about $196M, last valued at $750M in a 2024 Series D, and a report says it is seeking $100M to $120M at about $2B.[^98][^103]
 
 **Cost and revenue functions.**
 - Revenue per paying listener = price x months retained. Pocket FM reports 12-month revenue retention of 76%, up from 44% two years earlier; that is the number that makes marketing pay back.[^103]
@@ -778,7 +773,7 @@ Customer acquisition cost is highest where there is no free reach: Kuku's market
 
 #### India ARPU against the US
 
-India pays a fraction of Western prices. Spotify's global Premium ARPU was EUR 4.95 a month in Q3 2026.[^72] Its India Standard plan was cut 30% to Rs 139 on 18 May 2026, and Platinum at Rs 299 is about $3.37, so Rs 139 is about $1.57 (calculated).[^49][^74] The currencies differ (euro against dollar), so read this as roughly a third, not an exact ratio.
+India pays a fraction of Western prices. Spotify's global Premium ARPU was EUR 4.95 a month in Q3 2026.[^72] Its India Standard plan was cut 30% to Rs 139 on 18 May 2026, and Platinum at Rs 299 is about $3.37, so Rs 139 is about $1.57 (calculated).[^49][^74] The currencies differ (euro against dollar), so it is roughly a third rather than an exact ratio.
 
 Conversion is the other half. About 178M Indians streamed music online in 2025 and about 8% paid, or 14.4M, up 37%.[^49] Ormax counts 227.3M monthly audio users, 15M of whom pay.[^8]
 
@@ -800,7 +795,7 @@ Netflix shows the same gap at the top line: Asia-Pacific, which includes India, 
 
 #### 3. India: Cinematograph (Amendment) Act 2023, piracy and age ratings (live)
 
-**Says.** Passed by the Rajya Sabha on 27 Jul 2023 and the Lok Sabha on 31 Jul 2023. It makes unauthorised recording or transmission of a film a crime (new sections 6AA and 6AB), with a jail term from three months to three years and a fine up to 5 percent of the film's gross production cost, with a floor of Rs 3 lakh. It adds U/A 7+, 13+ and 16+ categories and makes certificates valid for life.[^112] **Gains.** Producers and theatres. **Loses.** Pirate sites and camcording rings. **Status.** Live; the research did not confirm the date it came into force.
+**Says.** Passed by the Rajya Sabha on 27 Jul 2023 and the Lok Sabha on 31 Jul 2023. It makes unauthorised recording or transmission of a film a crime (new sections 6AA and 6AB), with a jail term from three months to three years and a fine up to 5 percent of the film's gross production cost, with a floor of Rs 3 lakh. It adds U/A 7+, 13+ and 16+ categories and makes certificates valid for life.[^112] **Gains.** Producers and theatres. **Loses.** Pirate sites and camcording rings. **Status.** Live.
 
 #### 4. India: CBFC and online content (out of scope in law, live through item 1)
 
@@ -808,7 +803,7 @@ Netflix shows the same gap at the top line: Asia-Pacific, which includes India, 
 
 #### 5. India: music licensing, section 31D and the Delhi High Court (live, mixed)
 
-**Says.** Music in India is licensed through several bodies (PPL for recordings, IPRS for lyrics and composition, Novex as a rival licensor). Two recent orders show the direction. In *Al-Hamd Tradenation v PPL* the Delhi High Court held that an unreasonable licence fee can count as a refusal under section 31 and so support a compulsory licence; PPL's tariff was Rs 55,440 and the organiser offered Rs 16,500.[^113] In *Bignet v Novex*, on 21 Nov 2025, Novex said it claims nothing over pre-1965 recordings.[^114] **Gains.** Event organisers and, indirectly, anyone who licenses for a venue. **Loses.** Licensing bodies with fixed tariffs. **Status.** Live for venues and events. The research did not open a source on IPRS or on whether the section 31D statutory licence applies to internet streaming, so treat streaming as open.
+**Says.** Music in India is licensed through several bodies (PPL for recordings, IPRS for lyrics and composition, Novex as a rival licensor). Two recent orders show the direction. In *Al-Hamd Tradenation v PPL* the Delhi High Court held that an unreasonable licence fee can count as a refusal under section 31 and so support a compulsory licence; PPL's tariff was Rs 55,440 and the organiser offered Rs 16,500.[^113] In *Bignet v Novex*, on 21 Nov 2025, Novex said it claims nothing over pre-1965 recordings.[^114] **Gains.** Event organisers and, indirectly, anyone who licenses for a venue. **Loses.** Licensing bodies with fixed tariffs. **Status.** Live for venues and events.
 
 #### 6. India: RBI e-mandate framework and UPI autopay (live)
 
@@ -816,7 +811,7 @@ Netflix shows the same gap at the top line: Asia-Pacific, which includes India, 
 
 #### 7. India: GST on tickets and entertainment tax (live)
 
-**Says.** From the Sep 2025 changes, cinema tickets up to Rs 100 pay 5 percent GST (down from 12 percent) and tickets above Rs 100 stay at 18 percent. IPL admission rose to 40 percent from 28 percent. Tickets to recognised sporting events up to Rs 500 are exempt and above Rs 500 pay 18 percent.[^35] **Gains.** Single screens with cheap tickets. **Loses.** IPL fans and franchises. **Status.** Live; the research did not confirm the effective date or the concert rate, and state entertainment tax is out of scope for this module.
+**Says.** From the Sep 2025 changes, cinema tickets up to Rs 100 pay 5 percent GST (down from 12 percent) and tickets above Rs 100 stay at 18 percent. IPL admission rose to 40 percent from 28 percent. Tickets to recognised sporting events up to Rs 500 are exempt and above Rs 500 pay 18 percent.[^35] **Gains.** Single screens with cheap tickets. **Loses.** IPL fans and franchises. **Status.** Live; state entertainment tax is out of scope for this module.
 
 #### 8. India: state caps on movie tickets, Karnataka (stayed)
 
@@ -828,7 +823,7 @@ Netflix shows the same gap at the top line: Asia-Pacific, which includes India, 
 
 #### 10. India: CCI matters (closed for BookMyShow, nothing found elsewhere)
 
-**Says.** The CCI ordered a DG probe in 2022 after a rival's complaint about exclusive deals with cinemas.[^118] In Mar 2026 it held BookMyShow dominant in online movie ticket booking but not abusive, said the market is not foreclosed and added that it cannot act as a price regulator.[^36] **Gains.** BookMyShow. **Loses.** The complainant, Showtyme. **Status.** Closed; a search turned up no CCI case on Spotify, Netflix or JioHotstar in this research.
+**Says.** The CCI ordered a DG probe in 2022 after a rival's complaint about exclusive deals with cinemas.[^118] In Mar 2026 it held BookMyShow dominant in online movie ticket booking but not abusive, said the market is not foreclosed and added that it cannot act as a price regulator.[^36] **Gains.** BookMyShow. **Loses.** The complainant, Showtyme. **Status.** Closed.
 
 #### 11. India: DPDP Rules 2025 and children (phased)
 
@@ -852,11 +847,11 @@ Netflix shows the same gap at the top line: Asia-Pacific, which includes India, 
 
 #### 16. European Union: DMA, Apple and Spotify (live, appeals open)
 
-**Says.** The Commission fined Apple 1.8 billion euros in Mar 2024 for stopping apps from telling iOS users about cheaper music plans, after a complaint by Spotify.[^39] A further 500 million euro fine followed under the DMA in Apr 2025, as one summary puts it.[^16] **Gains.** Spotify and other apps. **Loses.** Apple. **Status.** Apple said it would appeal the 2024 fine; a search turned up no appeal result.
+**Says.** The Commission fined Apple 1.8 billion euros in Mar 2024 for stopping apps from telling iOS users about cheaper music plans, after a complaint by Spotify.[^39] A further 500 million euro fine followed under the DMA in Apr 2025, as one summary puts it.[^16] **Gains.** Spotify and other apps. **Loses.** Apple. **Status.** Apple said it would appeal the 2024 fine.
 
-#### 17. Canada and EU: streaming levies and quotas (live in Canada, EU unconfirmed)
+#### 17. Canada and EU: streaming levies and quotas (live in Canada, EU status unclear)
 
-**Says.** On 21 May 2026 the CRTC set a 15 percent contribution for streamers with at least C$25 million of Canadian revenue: the 5 percent levy from 2024 plus a new 10 percent spending rule. Services with C$100 million or more must put 30 percent of spend into partnerships with Canadian-held copyright, and 30 percent into French-language programming.[^17] The EU's quota for European works on catalogues and its levy options were not read in this research. **Gains.** Canadian producers. **Loses.** Foreign streamers, who are already challenging the 2024 levy in court. **Status.** Live; the Motion Picture Association called the decision discriminatory and a trade fight with the US is expected. India has no levy on streamers, which is the first question to ask if a case sets a "digital contribution" in India.
+**Says.** On 21 May 2026 the CRTC set a 15 percent contribution for streamers with at least C$25 million of Canadian revenue: the 5 percent levy from 2024 plus a new 10 percent spending rule. Services with C$100 million or more must put 30 percent of spend into partnerships with Canadian-held copyright, and 30 percent into French-language programming.[^17] This brief doesn't cover the EU's quota for European works on catalogues or its levy options. **Gains.** Canadian producers. **Loses.** Foreign streamers, who are already challenging the 2024 levy in court. **Status.** Live; the Motion Picture Association called the decision discriminatory and a trade fight with the US is expected. India has no levy on streamers, which is the first question to ask if a case sets a "digital contribution" in India.
 
 Two items were left out on purpose. The Online Gaming Act 2025 belongs to the [gaming](#i16-gaming) brief, and telecom tariff and bundle rules belong to the [telecom and super apps](#i24-telecom-super-apps) brief.
 
@@ -892,7 +887,7 @@ Device limits are also a pricing lever. JioHotstar sells Mobile (1 device), Supe
 
 #### Recommendation and personalisation
 
-Netflix does not show one poster per title: it picks the image it expects you to click. A January 2026 Netflix research paper fine-tunes a Llama 3.1 8B model on a user's recent history and text captions of candidate artwork. It reports 3 to 5% better offline accuracy than the production model and no live engagement result.[^124] Spotify's Discover Weekly (2015) blends collaborative filtering, language analysis of text about songs, and audio analysis, and one secondary source says it drives about 30% of listening time, which the research could not confirm in a primary source.[^76]
+Netflix does not show one poster per title: it picks the image it expects you to click. A January 2026 Netflix research paper fine-tunes a Llama 3.1 8B model on a user's recent history and text captions of candidate artwork. It reports 3 to 5% better offline accuracy than the production model and no live engagement result.[^124] Spotify's Discover Weekly (2015) blends collaborative filtering, language analysis of text about songs, and audio analysis, and one report says it drives about 30% of listening time.[^76]
 
 The shared design is a two-stage funnel (retrieve hundreds, then rank) with a bias risk: ranking on what you already watched narrows taste, so each service reserves slots for exploration.
 
@@ -910,10 +905,9 @@ The open question for you to raise is supply quality: when cost per title falls 
 
 #### Device layer and cost to serve
 
-India is a phone-first, now TV-second market. About 207M people watch TV over the internet, an estimated 62 to 65 million households, and rural connected-TV viewing grew 110% in a year (a platform-reported figure the source itself calls generous).[^80] Reliance's annual report claims over five hours a day of usage in homes with a Jio set-top box.[^126] A search turned up no sourced Fire TV or Android TV share for India.
+India is a phone-first, now TV-second market. About 207M people watch TV over the internet, an estimated 62 to 65 million households, and rural connected-TV viewing grew 110% in a year (a platform-reported figure the source itself calls generous).[^80] Reliance's annual report claims over five hours a day of usage in homes with a Jio set-top box.[^126]
 
 Cost to serve is simple arithmetic. Netflix lists 15 Mbps for 4K, which is 6.75 GB an hour (calculated here: 15 Mbps x 3,600 s / 8).[^121] At an assumed delivery cost of $0.005 per GB (assumption), an hour of 4K costs about 3.4 cents and an hour at the 480p Mobile tier a fraction of that. The cost that dominates is not bandwidth but content, covered below.
-
 
 ::: sources
 Built on:

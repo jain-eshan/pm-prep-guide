@@ -9,7 +9,7 @@ status: researched-unchecked
 as_of: 2026-10-29
 edited: 2026-12-18
 answer_status: draft
-summary: Size almost anything aloud, with a tree the interviewer has approved, friendly Indian numbers, groups that behave differently and a sanity check at the end.
+summary: Size almost anything aloud, with a tree the interviewer has agreed to, easy Indian numbers, groups that behave differently and a sanity check at the end.
 prereqs: [a2-toolkit]
 group: question-types
 question_type: estimation
@@ -19,26 +19,26 @@ tags: [estimation, guesstimate, top-down, bottom-up, india-numbers, sanity-check
 
 # Estimation and guesstimates
 
-After this page you can take a "how many" or "how much" question, break it into a few numbers you can guess, multiply them aloud and check the result. Reading takes about 20 minutes; the practice prompts at the end fill a week.
+"How many Uber rides happen in Hyderabad on an ordinary day?" Nobody in the room knows, and you're not expected to either. You're expected to break the question into a few numbers you can guess, multiply them aloud and check whether the result makes sense. If mental maths in front of someone is what worries you, there's a set of round Indian numbers further down that makes it easier. Allow about 20 minutes, and come back for the practice prompts during the week.
 
 ::: try
 **Test yourself first.** How many Uber rides happen in Hyderabad on an ordinary day? Cars only, both ends inside the city. Take 60 seconds with no calculator. Write down your tree of numbers (more than the total), the two you trust least, and one way to check the total.
 
-The worked answer below returns to this question.
+The worked answer below uses this question.
 :::
 
 ## What the interviewer is testing
 
-An estimation question, often called a guesstimate, tests whether you can turn a vague question into a small tree of numbers you can guess, multiply them without losing your place, and notice when the result is silly. Almost any reasonable number is accepted. A number with no structure, no stated assumptions and no check is not. Product managers do this for real when they size a market, plan servers or judge whether a feature is worth building.[^1][^2] The interviewer also sees how you behave when told you are wrong.[^1][^3]
+An estimation question, often called a guesstimate, tests whether you can turn a vague question into a small tree of numbers you can guess, multiply them without losing your place, and notice when the result is silly. Almost any reasonable number is accepted, as long as it comes with some structure, stated assumptions and a check. Product managers do this for real when they size a market, plan servers or judge whether a feature is worth building.[^1][^2] The interviewer also wants to see how you behave when you're told you're wrong.[^1][^3]
 
 What gets scored:
 - **Scope.** You pin down what is counted before you touch a number.
 - **Structure.** Your tree is logical, and each end of it is something you can guess.
-- **Numbers.** You use round figures, split people where behaviour differs and say each assumption.
+- **Numbers.** You use round figures, split people where they behave differently, and say each assumption.
 - **A check.** You test the answer and give a range.
-- **Under challenge.** You can change one input and show how the total moves.
+- **What you do when challenged.** You can change one input and show how the total moves.
 
-[Exponent's PM course](https://www.aced.io/courses/pm) reports that big global companies have largely dropped these questions, while campus reports in this guide still include them (Amazon, Microsoft, Uber). Check whether estimation is in your interviews before you spend a week on it.
+[Exponent's PM course](https://www.aced.io/courses/pm) reports that big global companies have largely dropped these questions, while campus reports in this guide still include them (Amazon, Microsoft, Uber). I'd check whether the companies you're interviewing with ask them before you spend a week on it.
 
 ## The approach
 
@@ -56,7 +56,7 @@ steps:
 
 ### 1. Clarify
 
-Pin down what is being counted, per what period, and where. "Uber rides" can mean cars only or also autos and bikes, and "per day" can mean an average day or the busiest one. Most silly answers come from answering a slightly different question.[^4][^5]
+Pin down what is being counted, over what period, and where. "Uber rides" can mean cars only or also autos and bikes, and "per day" can mean an average day or the busiest one. Most silly answers come from answering a slightly different question.[^4][^5]
 
 ::: say
 "Do you want rides on an average day, cars only, inside city limits?"
@@ -64,12 +64,12 @@ Pin down what is being counted, per what period, and where. "Uber rides" can mea
 
 ### 2. Pick the shape and say it
 
-Choose the route where your guesses are most reliable.[^1][^4][^6]
+Choose the route where you trust your guesses most.[^1][^4][^6]
 
 | Shape | How it works | Use it when | Where it goes wrong |
 |---|---|---|---|
-| Top-down | Start from a whole population and filter it | You know the splits (households, devices, users) | Each filter looks fine and the product is far too big |
-| Bottom-up | Take one unit (a shop, a rider, a toll plaza) and multiply by the number of units | You know one unit's behaviour but not the market | The unit is not typical, or the count is a guess |
+| Top-down | Start from a whole population and filter it | You know the splits (households, devices, users) | Each filter looks fine and the total is still far too big |
+| Bottom-up | Take one unit (a shop, a rider, a toll plaza) and multiply by the number of units | You know how one unit behaves but not the market | The unit is not typical, or the count is a guess |
 | Supply-limited | Ask what the scarce thing (lifts, lanes, drivers) can physically handle | Capacity caps the answer | Demand may never reach capacity |
 
 ::: say
@@ -78,7 +78,7 @@ Choose the route where your guesses are most reliable.[^1][^4][^6]
 
 ### 3. Draw the tree and get a nod
 
-Write three to five branches that multiply to the answer, each ending in a number you can guess, with no gaps or overlap. Then ask whether the structure works before you compute. A wrong tree wastes the whole five minutes, and the interviewer can usually fix it in ten seconds.[^4][^5]
+Write three to five branches that multiply to the answer, each ending in a number you can guess, with no gaps or overlap. Then ask whether the structure works before you compute anything. If the tree is wrong you'll waste the whole five minutes, and the interviewer can usually fix it in ten seconds.[^4][^5]
 
 ::: say
 "Rides equal riders times rides each, with riders split into heavy, regular and occasional. Does that work?"
@@ -86,13 +86,13 @@ Write three to five branches that multiply to the answer, each ending in a numbe
 
 ### 4. Fill in the numbers, group by group
 
-Round hard. 17 becomes 20, and it helps to round one number up and the next down so the errors cancel. Then split people into segments (groups that behave differently), because an average hides them. If 10 people ride 20 times a month and 90 ride 0.5 times, the average is 2.45, though nine in ten ride far less than that. Ask also how often each person buys or uses, since frequency drives the size of a category.[^7]
+Round as much as you can. 17 becomes 20, and it helps to round one number up and the next down so the errors cancel. Then split people into segments (groups that behave differently), because an average hides them. If 10 people ride 20 times a month and 90 ride 0.5 times, the average is 2.45, though nine in ten ride far less than that. Ask how often each person buys or uses the thing too, since frequency drives the size of a category.[^7]
 
 ::: say
 "Most adults rarely take a cab, so I'll split riders into heavy, regular and occasional."
 :::
 
-Start from these rounded figures. The books disagree, so pick one, call it an assumption and move on. The year is 2026 unless stated.
+You can start from these rounded figures. The books disagree on some of them, so pick one, call it an assumption and move on. The year is 2026 unless stated.
 
 | Quantity | Use this | Where it comes from |
 |---|---|---|
@@ -108,7 +108,7 @@ Start from these rounded figures. The books disagree, so pick one, call it an as
 
 ### 5. Compute aloud, with units
 
-Silent arithmetic hides slips, and spoken units let the interviewer catch them. Work in lakh and crore, and keep the digits apart from the zeros.
+If you do the arithmetic silently, the interviewer can't catch a slip. Say it aloud, with the units. Work in lakh and crore, and keep the digits apart from the zeros.
 
 - 1 lakh is 10^5 and 1 crore is 10^7. 1 million is 10 lakh and 1 billion is 100 crore, so 1.4 billion is 140 crore.
 - Multiply digits, then count zeros. 4 lakh x 3 crore is 12, and lakh times crore is a lakh crore, so 12 lakh crore.
@@ -122,13 +122,13 @@ Silent arithmetic hides slips, and spoken units let the interviewer catch them. 
 
 ### 6. Check and give a range
 
-Test the answer against a known figure, a second route or a per-person sense check. Name your weakest input and which way it errs.[^4][^1] Then name the assumption that will drift over time. Annie Duke tells of a game founder whose estimate of 31 weeks to break even was far too kind, because the cost of winning users rose as the market filled.[^16] Itamar Gilad places this kind of rough sum among the early, cheap checks on an idea, so say what data would replace it.[^17]
+Test the answer against a known figure, a second route or a per-person sense check. Name your weakest input and say whether it's likely too high or too low.[^4][^1] Then name the assumption that will drift over time. Annie Duke tells of a game founder whose estimate of 31 weeks to break even was far too kind, because the cost of winning users rose as the market filled.[^16] Itamar Gilad places this kind of rough sum among the early, cheap checks on an idea, so say what data you'd replace it with.[^17]
 
 ::: say
 "That is about one ride per 360 residents a day, which feels low but possible. My weakest input is the rider share, so I'd quote 20,000 to 40,000."
 :::
 
-**When not to use this.** If the number is a fact you could look up in ten seconds, say what you think it is and move on. If the question is really about entering a market or making a profit, the estimate is one step inside a bigger answer.
+**When not to use this.** If the number is a fact you could look up in ten seconds, say what you think it is and move on. If the question is really about entering a market or making a profit, the estimate is only one step in a bigger answer.
 
 ## Worked answer
 
@@ -154,7 +154,7 @@ tree: |
 **Clarify.** "Rides on an average day, cars only, both ends inside the city, Uber and no other app?" The interviewer says yes.
 
 ::: why
-Each question removes a branch: autos and bikes, airport trips, rival apps.
+Each question takes a branch off the tree: autos and bikes, airport trips, rival apps.
 :::
 
 **Shape and tree.** "I'll start from the city's adults, filter to people who use app cabs, multiply by rides each, then take Uber's share. Is that fine?" The interviewer says to go ahead.
@@ -166,7 +166,7 @@ Each question removes a branch: autos and bikes, airport trips, rival apps.
 **The correction.** "Fair, that was one blunt percentage. Regular cab use needs a certain income, so I'll filter in two steps: the top 20% of adults by income, and 40% of those use an app cab in a month. That is 8% of adults, 5.6 lakh riders. Now the mix: 10% heavy at 20 rides a month, 30% regular at 4 and 60% occasional at 1. That averages 3.8, so 5.6 lakh x 3.8 is about 21 lakh rides a month, or 71,000 a day across apps. I also gave Uber half too quickly. With Rapido, Ola and others, I'd call it 40%, which is about 28,000 rides a day."
 
 ::: why
-The filter changes and the total is rebuilt. Riders nearly halve, rides per rider rise a little and Uber's share falls, so 50,000 becomes 28,000. The rider filter is what matters most.
+The filter changes, so the total is rebuilt. Riders nearly halve, rides per rider rise a little and Uber's share falls, which takes 50,000 down to 28,000. The rider filter matters most.
 :::
 
 **Check.** "28,000 is one ride per 360 residents a day. If a car does about 8 trips a day, that needs about 3,500 active Uber cars, plausible for a city of a crore. My weakest inputs are the rider filter and Uber's share, and I rounded the city and adult figures down, so I may be low. I'd say 20,000 to 40,000. Does 3,500 cars sound right to you? With real data, I'd replace the rider filter first, and I'd watch Uber's share, which can shift as rivals push."
@@ -190,7 +190,7 @@ The filter changes and the total is rebuilt. Riders nearly halve, rides per ride
 :::
 
 ::: trap
-**Using an average user.** It hides that most people never use the product. **Fix:** add a "who uses it at all" filter, then split by how often.
+**Using an average user.** Most people never use the product, and an average hides that. **Fix:** add a "who uses it at all" filter, then split by how often.
 :::
 
 ::: trap
@@ -198,7 +198,7 @@ The filter changes and the total is rebuilt. Riders nearly halve, rides per ride
 :::
 
 ::: trap
-**Stacking filters that each look fine.** Seven filters of 70% leave only 8%. **Fix:** after the last one, turn the total into a per-person figure and ask if you believe it.
+**Stacking filters that each look fine.** Seven filters of 70% leave you with only 8%. **Fix:** after the last one, turn the total into a per-person figure and ask if you believe it.
 :::
 
 ::: trap
@@ -207,21 +207,21 @@ The filter changes and the total is rebuilt. Riders nearly halve, rides per ride
 
 ## When the question changes
 
-Treat the inputs in these examples as assumptions to correct.
+The inputs in these examples are assumptions, so correct them if you know better.
 
 - **Capacity questions.** For lifts in a 50-storey office, take 50 floors of 100 people, with 12% arriving in the worst 5 minutes: 600 people, or 120 a minute. A lift carrying 15 on a 4-minute round trip moves about 4 a minute, so you need 30, in practice three banks of ten.[^1]
 - **Revenue.** For a toll plaza between Delhi and Chandigarh, 8 lanes x 360 vehicles an hour x 24 hours at 40% busy is about 28,000 vehicles a day. At an average toll of ₹160 that is ₹45 lakh a day, about ₹165 crore a year. Check it: India's FY26 toll of US$8.7 bn is roughly ₹74,000 crore, or about ₹130 crore for each of an assumed 560 plazas. So ₹165 crore for a busy plaza fits. A casebook's own all-India build gives ₹30,000 crore, under half of ₹74,000 crore, so say which you trust and why.[^19][^20]
 - **Cost.** For what a Swiggy delivery partner needs per delivery to break even: ₹5,000 a month of fixed cost over 650 deliveries is ₹7.7, and petrol and upkeep add ₹21, so about ₹29. Count the rider's time at ₹100 an hour and about three deliveries an hour, and it is about ₹60. Say both and ask which is meant.[^21]
-- **Things people own.** For iPhones in Chennai, take 90 lakh adults by income: 35% of the top fifth, 5% of the next 30% and 0.5% of the rest (mostly refurbished), about 8 lakh. A candidate was praised for counting refurbished phones.[^22] For yearly sales, divide the number in use by the replacement cycle; one casebook puts two-wheelers sold in India at about 24 million a year from renewal plus new demand.[^13][^6]
-- **A place you do not know.** For healthcare providers in Louisiana, borrow a ratio you do know: 13.6 clinicians per 1,000 people across 4.6 million is about 63,000, and one facility per 3,000 people is about 1,500. Ask whether "provider" means people or buildings.[^23]
-- **Product usage and servers.** Go from population to internet users to app users to activity, and size servers for the peak, which can be several times the average. Judge changes at scale too: a 2 to 3 percent shift on 10 million users is 200,000 to 300,000 people, while on 5,000 users it is noise.[^7]
-- **Health and smaller cities (Tier 2 and 3).** Use ratios such as staff per 1,000 people or beds per lakh. National urban averages overstate small towns, and internet and smartphone use drop outside big cities, so filter harder.
+- **Things people own.** For iPhones in Chennai, take 90 lakh adults by income: 35% of the top fifth, 5% of the next 30% and 0.5% of the rest (mostly refurbished), about 8 lakh. A candidate was praised for counting refurbished phones.[^22] If you're asked for yearly sales, divide the number in use by the replacement cycle. One casebook puts two-wheelers sold in India at about 24 million a year from renewal plus new demand.[^13][^6]
+- **A place you don't know.** For healthcare providers in Louisiana, borrow a ratio you do know: 13.6 clinicians per 1,000 people across 4.6 million is about 63,000, and one facility per 3,000 people is about 1,500. Ask whether "provider" means people or buildings.[^23]
+- **Product usage and servers.** Go from population to internet users to app users to activity, and size servers for the peak, which can be several times the average. Think about scale when you judge a change, too. A 2 to 3 percent shift on 10 million users is 200,000 to 300,000 people, while on 5,000 users it is noise.[^7]
+- **Health and smaller cities (Tier 2 and 3).** Use ratios such as staff per 1,000 people or beds per lakh. National urban averages overstate small towns, and internet and smartphone use drop outside big cities, so cut harder at each filter.
 
 ## Practise
 
-**Time box.** Five minutes aloud: clarify, name the shape, draw the tree, get a nod, compute and check. Then spend one minute changing an input and saying how the total moves.
+**Time box.** Take five minutes aloud to clarify, name the shape, draw the tree, get a nod, compute and check. Then spend one minute changing an input and saying how the total moves.
 
-**Score yourself.** Score each row from 1 to 5. Any row at 2 is your next drill.
+**Score yourself.** Score each row from 1 to 5. If a row is at 2, practise that next.
 
 | Criterion | A 2 sounds like | A 5 sounds like |
 |---|---|---|
@@ -248,7 +248,7 @@ Treat the inputs in these examples as assumptions to correct.
 Q: When do you choose bottom-up over top-down?
 A: When you know one unit's behaviour better than the size of the market, such as a store or a rider.
 Q: Why get a nod on the tree before computing?
-A: A wrong structure makes the arithmetic worthless, and it is cheap to fix early.[^4]
+A: If the structure is wrong the arithmetic is worthless, and it's cheap to fix early.[^4]
 Q: Convert 1.4 billion to crore, and 25 crore to millions.
 A: 140 crore and 250 million.
 Q: 3 lakh rides a day at ₹200 each. What is the daily revenue?

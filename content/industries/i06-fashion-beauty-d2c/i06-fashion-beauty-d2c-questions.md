@@ -19,13 +19,9 @@ tags: [industry-playbook, fashion-beauty-and-d2c]
 
 Part of the [Fashion, beauty and D2C](#i06-fashion-beauty-d2c) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books report for this industry, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where the handbook does not name the company clearly, the row says so. "Handbook practice list" and "Practice case" rows are the books' own drills, and "practice (not reported)" rows are the guide's, with no source chip.
+Rows marked "Reported" were asked in a real interview, going by the candidate's own account, and the row says where. The others come from practice lists in handbooks and casebooks, from Aced, or were added for practice, and each row says which.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -142,11 +138,11 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Feature, user, pain, fix.
 
 **Q19. Improve Nykaa for Tier 2 cities (Improve).**
-- *Way in.* Tier 2 shoppers differ on trust, payment and delivery. Do not just translate the app.
+- *Way in.* Tier 2 shoppers differ on trust, payment and delivery. Translating the app is not enough.
 - *Breaks down with.* Tier 2 funnel: discover, trust, pay, receive.
 
 **Q20. Apparel returns flow at a 40% return rate (Improve).**
-- *Way in.* Cut the cost of returns, not only the rate: prevent, price, process.
+- *Way in.* Cut the cost of returns as well as the rate: prevent, price, process.
 - *Breaks down with.* Returns cost = return rate x cost per return; attack each factor.
 
 **Q21. Myntra's return fee and return abuse (Strategy).**
@@ -181,7 +177,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Portfolio: core, adjacencies, new; return per rupee.
 
 **Q29. Scaling M-Now across India (GTM).**
-- *Way in.* Treat it as a density problem, not a map problem.
+- *Way in.* It is a density problem more than a map problem.
 
 **Q30. Myntra into premium categories (GTM).**
 - *Way in.* Premium needs trust and curation, and Myntra's base is mass to mid.
@@ -430,7 +426,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **[Retail and FMCG](#i23-retail-fmcg-supply-chain).** Honasa removed the super-stockist layer under Project Neev and now reaches over 3 lakh retail outlets; offline leads its growth. Trent's Zudio crossed 999 stores at 30 Sep 2026 with Tier 2 and 3 expansion.[^43][^44]
 - **[Devices and wearables](#i21-devices-hardware-wearables).** boAt's wearables turned to about ₹7 crore profit in FY26 from a ₹54 crore loss, and its charging, cables and gaming line made ₹46 crore.[^45]
 - **[Healthcare](#i19-healthcare-pharma).** Lenskart is an optical retailer with 3,459 stores at 30 Jun 2026, and Honasa's Derma Co plus Nykaa's Aminu deal show derma-led beauty moving toward clinical positioning.[^46][^47]
-- **[Payments and UPI](#i01-payments-upi).** Returns and refunds in fashion are a payments-flow problem (refund timing, cash on delivery), and checkout fees are a design choice; The Ken mentions a ₹29 flat platform charge at Nykaa Fashion (partial read, unconfirmed).[^48]
+- **[Payments and UPI](#i01-payments-upi).** Returns and refunds in fashion are a payments-flow problem (refund timing, cash on delivery), and checkout fees are a design choice; by one report, Nykaa Fashion charges a flat ₹29 platform fee.[^48]
 - **the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief again, supply chain and trade.** US tariff on Indian apparel is set to fall to 18% from 50% under the Feb 2026 framework, and Tiruppur reached a record ₹46,000 crore of exports in FY26; this is supply-side context for Zudio, Snitch and every private label.[^49][^50]
 
 ::: recall
@@ -463,7 +459,6 @@ A: The marketplace earns fees and ads on other people's stock and carries the re
 Q: Where is growth coming from beyond the metros?
 A: Redseer H1 2026 shows Tier 2+ growing faster than metros, fashion 19% against 16%; see "Who the platform serves".[^58]
 :::
-
 
 ::: sources
 Built on:

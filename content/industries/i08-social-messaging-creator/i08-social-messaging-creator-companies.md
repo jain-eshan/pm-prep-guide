@@ -19,10 +19,6 @@ tags: [industry-playbook, social-and-creator]
 
 Part of the [Social, messaging and creator platforms](#i08-social-messaging-creator) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 Each row names the company it affects. YouTube belongs to the [Google ecosystem](#i07-google-ecosystem) brief: use it as the benchmark for short and long video.
@@ -192,7 +188,6 @@ steps:
 
 **LinkedIn is Microsoft's 1.4-billion-member professional network and a roughly 20 billion dollar business, and from FY27 Microsoft no longer reports its revenue on its own line, so AI hiring tools and ads are the story to track.**
 
-
 **Numbers**
 
 | Metric | Figure | As of | Source |
@@ -249,7 +244,7 @@ steps:
 **Interview hooks.**
 - *D7 retention fell from 60 to 40 percent.* Reported.[^60] Stance: cut by entry cohort (job seeker, learner, student), then check feed or notification changes; fix with a first-week job-match digest; metric: D7 by cohort; risk: notification fatigue.
 - *Job-seeker reply rate.* Grounded in application noise. Stance: show a "likely to hear back" score and a verified skills badge; metric: replies per application; risk: bias and gaming.
-- *Improve People Recommendations.* Reported.[^61] Stance: recommend by shared goal (same target role), not just shared employer; metric: accepted invites that lead to a reply; risk: privacy.
+- *Improve People Recommendations.* Reported.[^61] Stance: recommend by shared goal (same target role) as well as shared employer; metric: accepted invites that lead to a reply; risk: privacy.
 - *Strategy: launch creator monetisation in Asia.* Reported.[^62] Stance: start in India with B2B educators and subscriptions, not ad share, since advertisers already pay LinkedIn for targeting. Widen once creators earn above Rs 25,000 a month (assumption).
 
 ### X (Twitter)
@@ -270,7 +265,7 @@ steps:
 | Community Notes written by AI | 50.3% of visible notes, by eight AI contributors | First three weeks of May 2026 |[^66] |
 | Grok | About 64 million monthly users and about $500 million AI run rate (secondary reporting) | Jul 2026 |[^64] |
 
-X publishes no audited numbers, so treat these as ranges.
+X publishes no audited numbers, so these are ranges.
 
 **How it makes money.** Ads (promoted posts, video, sponsorships) and Premium subscriptions, plus data and API access. Premium sells blue ticks, reply boosts and creator payouts. The Grok subscription (SuperGrok at $30 a month) sits in the xAI business, not the platform.[^64]
 
@@ -306,7 +301,7 @@ steps:
 - **Legal exposure.** Grok misuse put India safe harbour at risk.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Grok inside the feed; AI-written Community Notes; creator payouts; X Money is unconfirmed.
+**Bets to watch.** Grok inside the feed; AI-written Community Notes; creator payouts; and X Money, if it ships.
 :::
 
 **Metric tree.** North star: daily active users who read or post on live topics. Inputs: new and returning users, posts per user, time on feed, Premium subscribers, ad load. Guardrails: notes shown per false-viral post, reports per million views, advertiser churn.
@@ -428,7 +423,7 @@ steps:
 - 23 Jan 2026: US joint venture closed; the algorithm is retrained on US data under Oracle as security partner. Affects Meta and YouTube, who compete for the same US time.[^76]
 - 22 Aug 2025: TikTok's website loaded briefly in India; the government said the ban stood.[^80]
 
-**India since the ban.** On 29 June 2020 India blocked 59 Chinese apps including TikTok, citing national security, two weeks after the Galwan clash.[^80] Moj launched 1 July 2020, Instagram began testing Reels in July 2020 and YouTube Shorts started in beta in September 2020.[^81] By April 2021 RedSeer said Indian apps (Josh, Moj, MX TakaTak, Roposo) had won back 97 percent of the user base, mostly in smaller cities.[^82] Moj and Josh later logged about 360 million and 308 million downloads by Jan 2025 (Sensor Tower, via Reuters), against 160 and 150 million monthly users in early 2022.[^81] A search turned up no share split for Reels and Shorts, so treat their capture as unquantified.
+**India since the ban.** On 29 June 2020 India blocked 59 Chinese apps including TikTok, citing national security, two weeks after the Galwan clash.[^80] Moj launched 1 July 2020, Instagram began testing Reels in July 2020 and YouTube Shorts started in beta in September 2020.[^81] By April 2021 RedSeer said Indian apps (Josh, Moj, MX TakaTak, Roposo) had won back 97 percent of the user base, mostly in smaller cities.[^82] Moj and Josh later logged about 360 million and 308 million downloads by Jan 2025 (Sensor Tower, via Reuters), against 160 and 150 million monthly users in early 2022.[^81]
 :::
 
 **Where it leaks.**
@@ -502,7 +497,6 @@ steps:
 - **Hard-to-sell subscriptions.** Only 3 million paid on QuickTV against 65 million viewers (calculated here: about 5 percent). Hurts revenue growth.
 - **Ad concentration.** Gaming advertisers left in FY25. Hurts the ad line.
 - **Big losses below EBITDA.** Pretax loss Rs 1,978 crore. Hurts listing story.
-- **Quality and safety.** A search turned up no data on content moderation.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Micro-drama pricing; Moj live; the IPO; AI-made episodes.
@@ -524,7 +518,7 @@ steps:
 
 **Telegram.** A cloud messaging app with channels, bots, mini apps and a crypto link through TON. It earns from ads in channels, Premium subscriptions and crypto deals. Telegram reported H1 2025 revenue of $870 million, up 65%, with a net loss of $222 million after a Toncoin write-down[^95] (FT report, 6 Jan 2026). Leak: founder risk. France is investigating Pavel Durov, and on 29 Jul 2026 Russia charged him with facilitating terrorist activity and issued an arrest warrant[^14]. It matters to WhatsApp, because Telegram shows how far channels, bots and payments can go inside a chat app, and how moderation duty follows.
 
-**Discord.** A chat and voice platform built around invite-only servers, first for gamers, now for general communities. It earns from Nitro subscriptions and, since 29 Sep 2026, an Ads Manager and video Quests[^15]. Discord filed confidentially for a US IPO in Jan 2026 and had no public S-1 on EDGAR as of 15 Oct 2026 (single secondary source)[^15]. Revenue of about $561 million for 2025 is a third-party estimate. Leak: ads and Quests risk the trust of users who chose Discord to avoid feeds. It matters to Meta (WhatsApp communities), Microsoft (Teams and Xbox) and Roblox, since group chat is where young users now spend time.
+**Discord.** A chat and voice platform built around invite-only servers, first for gamers, now for general communities. It earns from Nitro subscriptions and, since 29 Sep 2026, an Ads Manager and video Quests[^15]. Discord filed confidentially for a US IPO in Jan 2026 and had no public S-1 on EDGAR as of 15 Oct 2026 (by one report)[^15]. Revenue of about $561 million for 2025 is a third-party estimate. Leak: ads and Quests risk the trust of users who chose Discord to avoid feeds. It matters to Meta (WhatsApp communities), Microsoft (Teams and Xbox) and Roblox, since group chat is where young users now spend time.
 
 **Reddit.** A network of topic communities, now also a data source for AI search. It earns about 95% of revenue from ads, and the rest from data licensing and other deals. Q3 2026 revenue was $895 million, up 53%, with 130.3 million daily active uniques (US down 2% to 50.7 million)[^16] (29 Oct 2026). Leak: US logged-in growth is flat at 23.4 million, and logged-out visitors, who arrive from search, grew faster at 17%, so Reddit depends on Google and AI answers sending traffic. It matters to Google and OpenAI, both Reddit data customers and rivals for the same answer.
 
@@ -534,7 +528,7 @@ steps:
 
 **Substack.** A newsletter and podcast platform where writers own their email lists. It earns a 10% cut of paid subscriptions (company fee, check its pricing page). It passed 5 million paid subscriptions, with more than 50 creators earning over $1 million a year, per a 9 May 2026 report[^19]. Leak: discovery depends on writers' own lists and a few recommendation features, so small writers rarely grow. It matters to LinkedIn and X, which want creator attention without sharing the subscription cut, and to YouTube, which pays creators differently.
 
-**Truecaller.** A caller ID and spam-blocking app, with India as its biggest market. It earns from ads, Premium subscriptions and Truecaller for Business. Preliminary Q3 2026 total revenue was SEK 469.3 million (SEK 476.7 million a year earlier), with ads down 12% and Premium up 32%[^20] (19 Oct 2026). It had 500 million monthly users in Apr 2026, about 70% in India (one secondary source)[^96]. Leak: telecom operators' network caller name display (CNAP) and phone makers' built-in spam filters remove the reason to install. It matters to Google (Phone app) and Apple.
+**Truecaller.** A caller ID and spam-blocking app, with India as its biggest market. It earns from ads, Premium subscriptions and Truecaller for Business. Preliminary Q3 2026 total revenue was SEK 469.3 million (SEK 476.7 million a year earlier), with ads down 12% and Premium up 32%[^20] (19 Oct 2026). It had 500 million monthly users in Apr 2026, about 70% in India (by one report)[^96]. Leak: telecom operators' network caller name display (CNAP) and phone makers' built-in spam filters remove the reason to install. It matters to Google (Phone app) and Apple.
 
 **Tinder.** The largest dating app, owned by Match Group. It earns from subscriptions and paid add-ons. Q3 2026 Tinder revenue was $480 million, down 2%, and daily active users returned to year-on-year growth in September for the first time in about three and a half years[^21] (3 Nov 2026). Leak: match quality, which is why Match says it is rebuilding recommendations and pushing group features such as Double Date. It matters to Meta and Snap as the rival for young people's social time, and to Google and Apple, whose store fees take a cut of every subscription.
 
@@ -543,7 +537,6 @@ steps:
 **Hinge.** Match Group's dating app for people who want a relationship, the growth engine of the group. It earns from subscriptions and paid boosts. Q3 2026 Hinge revenue was $220.6 million, up 19%, with paying users up 23%[^21] (3 Nov 2026). Match says Hinge is on track to reach $1 billion of annual revenue by 2027[^98] (6 Aug 2026). Leak: much of the growth comes from new markets (six European and four Latin American launches in 2026), so it must repeat the playbook country by country[^98]. It matters to Meta and Snap as proof that a small set of intent-first users can monetise better than a big social feed.
 
 **Koo (shut down).** An Indian microblogging app built in 2020 as a local rival to Twitter. It earned little: advertising and some promotions. At peak it had about 10 million monthly users and 2.1 million daily users, and raised about $67 million[^23] (announced 3 Jul 2024). Lessons: a funding winter, failed partnership talks, and the high cost of running user-generated content at scale. Leak: it needed ongoing funding to carry content costs, and partners balked at user-generated content. It matters to ShareChat, X and Threads: a local label alone did not give users a reason to stay.
-
 
 ::: sources
 Built on:

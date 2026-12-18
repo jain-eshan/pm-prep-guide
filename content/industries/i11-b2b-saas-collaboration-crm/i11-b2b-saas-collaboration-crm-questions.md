@@ -19,13 +19,9 @@ tags: [industry-playbook, b2b-saas]
 
 Part of the [B2B SaaS: collaboration, CRM and productivity](#i11-b2b-saas-collaboration-crm) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books and the Aced bank report for B2B SaaS, collaboration, CRM and productivity, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where the page does not print the company, the row says so. "Handbook practice list" rows are the books' own drills. "Aced" rows come from the Aced bank, which holds questions only, so every answer here is this guide's own. "Practice seed" rows are built by this guide from this research and are not reported at any company.
+Start with the rows marked "Reported", because candidates say they were asked those in interviews. The others are for practice. They come from handbooks, casebooks and Aced, or were added here, and the row tells you which.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -51,19 +47,19 @@ These are the prompts your books and the Aced bank report for B2B SaaS, collabor
 | 20 | Behavioural | Atlassian lists values; pick one, and tell a story of a failure as a team | Reported, Atlassian, Product Manager round 3 | ISB BTC Handbook 2026, p.163 |
 | 21 | Strategy | Should BrowserStack chase or ignore a Chrome-built Jira plug-in | Reported, BrowserStack, round 1 | ISB BTC Handbook 2026, p.122 |
 | 22 | Improve | How would you improve retention for the Adobe Mobile Scan app | Aced: Adobe | [Aced question](https://www.aced.io/questions/5622) |
-| 23 | Strategy | Adobe's stock is under pressure from AI rivals; do you push AI-first products or defend Creative Cloud seats | Practice seed | Own seed |
+| 23 | Strategy | Adobe's stock is under pressure from AI rivals; do you push AI-first products or defend Creative Cloud seats | Practice | Practice |
 | 24 | Pricing | Canva premium templates: a la carte, bundle or a new tier; plus your Canva monetisation and key metrics | Reported, product role with co-founder interview (company not clear on the page); Handbook practice list | ISB BTC Handbook 2026, p.142; ISB BTC Handbook 2026, p.185 |
-| 25 | Growth | Figma has designers hooked; how do you raise paid seats among non-designers without hurting designers | Practice seed | Own seed |
+| 25 | Growth | Figma has designers hooked; how do you raise paid seats among non-designers without hurting designers | Practice | Practice |
 | 26 | Growth | How would you grow seat expansion at Notion | Aced: Notion | [Aced question](https://www.aced.io/questions/7341) |
 | 27 | Strategy | You are Zoom's chief product officer, facing Teams and others; what do you do | Aced: Google | [Aced question](https://www.aced.io/questions/6361) |
 | 28 | Metrics | What metrics measure the success of Zoom for Business | Aced: Meta | [Aced question](https://www.aced.io/questions/4102) |
 | 29 | Design | Design Slack | Aced: Databricks, Amazon, Reddit, OpenAI | [Aced question](https://www.aced.io/questions/5438) |
 | 30 | Metrics | Metrics for Slack in year one of a 10,000-seat rollout: seats activated or depth of use; pick one | Handbook practice list | ISB BTC Handbook 2026, p.182 |
 | 31 | Estimation | Estimate Zoom's daily server usage | Casebook drill | IIMA ProdMan PrepBook 2025-26, p.221 |
-| 32 | Estimation | Size the yearly revenue pool for a CRM sold to Indian small businesses | Practice seed | Own seed |
+| 32 | Estimation | Size the yearly revenue pool for a CRM sold to Indian small businesses | Practice | Practice |
 | 33 | Metrics | Freshworks self-serve signups are up 30 percent; what tells you the funnel is filling with accounts that will churn | Handbook practice list | ISB BTC Handbook 2026, p.182 |
 | 34 | Pricing | A B2B SaaS moves from per-seat to usage-based pricing; migrate 5,000 existing accounts | Handbook practice list | ISB BTC Handbook 2026, p.185 |
-| 35 | AI | An AI assistant writes a wrong call summary into the CRM and a rep acts on it; do you keep shipping | Practice seed | Own seed |
+| 35 | AI | An AI assistant writes a wrong call summary into the CRM and a rep acts on it; do you keep shipping | Practice | Practice |
 | 36 | Behavioural | What do you understand by B2B SaaS, which metrics judge it, and why B2B or why Salesforce over a consumer product | Reported, B2B SaaS round 2 (company not clear on the page); Reported, Salesforce round 1 | ISB BTC Handbook 2026, p.73; ISB BTC Handbook 2026, p.113 |
 
 ### A way into each question
@@ -80,7 +76,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Way in.* Value, cost, competitor, test. Charge for the outcome the buyer already counts, keep a platform fee for predictability.
 
 **Q4. Grow Copilot 10x (Strategy).**
-- *Way in.* Ten times needs a base to multiply. Stance: grow paid seats and usage together, not only seats.
+- *Way in.* Ten times needs a base to multiply. Stance: grow paid seats and usage together.
 - *Breaks down with.* Seats times attach rate times price, plus usage revenue.
 
 **Q5. Acceptance rate rising (Metrics).**
@@ -140,7 +136,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Seats sold, seats activated, seats active weekly.
 
 **Q19. Favourite product and improvement scale (Improve).**
-- *Way in.* The scale of your estimated lift is tested, not only the idea. Stance: give a range with a basis.
+- *Way in.* They test the scale of your estimated lift as well as the idea. Stance: give a range with a basis.
 - *Breaks down with.* Funnel baseline, change, expected lift range.
 
 **Q20. Atlassian value and team failure (Behavioural).**
@@ -225,7 +221,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Asked.* A 2 to 3 sentence pitch to a CHRO, then the same as an internal pitch, then a 5 to 6 word ad line.
 - *Structure.* Buyer, pain, outcome, proof; then re-cut for a different audience (sales team) and compress to one promise. Positioning statement: for X who need Y, we give Z, unlike W.
 - *Bring.* The buyer is not the user: IT or HR signs, staff use it, and security review precedes seats (see the path from free trial to a 500-seat deal in the primer). Pick one number as proof, such as active seats, not seats sold. Label any HR figure as an assumption.
-- *Strong looks like.* Each version changes audience and shrinks, not just shortens; the trap is repeating features in all three.
+- *Strong looks like.* Each version changes audience and shrinks as well as shortens; the trap is repeating features in all three.
 
 **B3. Justify a 50 percent price rise for 7 new modules (Pricing).** BTC Handbook 2026 p.75[^6], Darwinbox, PMM, round 3, as reported.[^6]
 - *Asked.* An upgraded version adds 7 modules and costs 50 percent more; how do you justify it to existing clients and take it to market.
@@ -254,7 +250,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B7. How auto-suggest works in Gmail or Outlook (AI, technical).** BTC Handbook 2026 p.94[^16], company not clear on the page, PM round 3, as reported. Also Q11 in the bank.[^16]
 - *Asked.* Explain auto-suggestion in Gmail or Outlook; the round tested collaboration with engineering.
 - *Structure.* Input context, model, ranker, feedback loop; then trade-offs: latency, cost per suggestion, privacy, opt-out; then the questions you would ask engineers.
-- *Bring.* Enterprise data stays inside the tenant; small models first, larger on demand (this guide's assumption). Microsoft sells Copilot into Outlook for the same job[^17].
+- *Bring.* Enterprise data stays inside the tenant; small models first, larger on demand (my assumption). Microsoft sells Copilot into Outlook for the same job[^17].
 - *Strong looks like.* Fluency without code; the trap is claiming algorithm detail you do not know.
 
 **B8. Low free-to-paid or upgrade conversion (RCA, design).** BTC Handbook 2026 p.96, p.97 and p.99[^18], Okta, PM rounds 1 and 2, as reported.[^15]
@@ -290,7 +286,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B13. Help customers see the value of single sign-on (Design).** BTC Handbook 2026 p.99[^15], Okta, PM round 3, as reported.[^15]
 - *Asked.* How will you make customers realise the value of SSO; the round used FigJam.
 - *Structure.* Vision, personas (admin, employee, security lead), pain points, solutions, prioritise, metric.
-- *Bring.* IT buys on identity and control; SSO and SCIM are what clear security review[^13]. The SSO tax is a pricing choice, not a technical limit (this guide's reading). Metric: share of apps behind SSO per account.
+- *Bring.* IT buys on identity and control; SSO and SCIM are what clear security review[^13]. The SSO tax is a pricing choice rather than a technical limit (my reading). Metric: share of apps behind SSO per account.
 - *Strong looks like.* Value stated as time saved and risk cut; the trap is a feature tour.
 
 **B14. Improve Microsoft Authenticator market share (Design, strategy).** BTC Handbook 2026 p.100[^26], Microsoft, PM, live case round 1, as reported.[^26]
@@ -326,7 +322,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B19. How can Wix beat Shopify in India (Strategy).** BTC Handbook 2026 p.109[^37], Razorpay, PM, round 3, as reported.[^37]
 - *Asked.* How can Wix beat Shopify in India; time ran short on promotion and place.
 - *Structure.* Market, segment (SMB sellers), competitor gaps, 4Ps, pick the wedge, metric, risk.
-- *Bring.* Rupee pricing and local invoicing are how Zoho and Freshworks sell in India (this guide's assumption). SMB churn runs higher[^10].
+- *Bring.* Rupee pricing and local invoicing are how Zoho and Freshworks sell in India (my assumption). SMB churn runs higher[^10].
 - *Strong looks like.* Balance across all four Ps; the trap is spending all time on solutions.
 
 **B20. Why B2B and B2B versus B2C PM (Behavioural).** BTC Handbook 2026 p.111, p.126, p.127 and p.143[^38], ThoughtSpot, Arcesium and others, as reported. Also Q36 in the bank.[^39]
@@ -596,7 +592,6 @@ A: Google says it has sold over 100 million AI seats for knowledge work (28 Oct 
 Q: What is the Indian angle?
 A: Zoho and Freshworks sell globally from India, DevRev and BrowserStack are product-led builders, and the SaaSBoomi market-size figures are disputed (see India versus global).
 :::
-
 
 ::: sources
 Built on:

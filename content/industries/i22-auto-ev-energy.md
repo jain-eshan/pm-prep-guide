@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-21
-summary: "How cars, scooters, used cars and charging make money in India, who the players are, and the questions you will get."
+summary: "How cars, scooters, used cars and charging make money in India, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i22-auto-ev-energy
@@ -16,23 +16,20 @@ tags: [industry-playbook, auto-ev-and-energy]
 
 # Auto, EV and energy
 
-Read this before any interview at an electric vehicle (EV) maker, a used-car marketplace or a charging company, or any case about cars, scooters or chargers. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about and the questions you are likely to get. Five depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Candidates have been asked to estimate Tata Nexon EV sales, the number of EVs sold in Bangalore and how many petrol pumps Delhi will need. So if you're interviewing at an electric vehicle (EV) maker, a used-car marketplace or a charging company, I'd go in with a few market numbers in my head and a clear idea of who earns what. You'll find both here, along with what PMs in this industry worry about and the other questions you're likely to get. The brief takes about 15 minutes, and the five longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
 - **The job:** a vehicle is a household's second-biggest purchase, so the industry sells a product (car or scooter), a loan to pay for it, and a fuel or charging habit to run it. India sold a record 2.83 crore vehicles wholesale (factory to dealer) in FY26, the year to March 2026, and 2.17 crore of them were two-wheelers.[^1]
-- **The money:** volume carmakers earn thin margins. Maruti's operating margin was about 5.3% in the July to September 2026 quarter (calculated).[^2] Look also at finance, service, software and the used-car spread (sale price less buy price).
-- **The fight now:** electric two-wheelers hit a record 2.23 lakh registrations in October 2026. TVS, Bajaj and Ather took share while Ola Electric fell 26% on a year earlier.[^3] A fuel price rise, subsidy changes and idle chargers sit behind it.
-- **Say in an interview:** ask who pays, what asset sits behind the loan, what breaks on the worst day and which rule can move the price.
-- **Anchors:** Tata Motors, Mahindra, TVS, Ather, Ola Electric, Cars24, Spinny, CarDekho and Tata Power. Ride-hailing is in the [mobility](#i02-mobility) brief, driverless software in the [Google ecosystem](#i07-google-ecosystem) brief, vehicle loans in [banking and lending](#i17-banking-lending-cards) and motor cover in [wealth and insurance](#i18-wealth-insurance-crypto).
+- **The money:** volume carmakers earn thin margins. Maruti's operating margin was about 5.3% in the July to September 2026 quarter (calculated).[^2] That's why you should also look at finance, service, software and the used-car spread (sale price less buy price).
+- **What's changing:** electric two-wheelers hit a record 2.23 lakh registrations in October 2026. TVS, Bajaj and Ather took share while Ola Electric fell 26% on a year earlier.[^3] Behind that are a fuel price rise, subsidy changes and chargers that stand idle.
+- **Companies to know:** Tata Motors, Mahindra, TVS, Ather, Ola Electric, Cars24, Spinny, CarDekho and Tata Power. Ride-hailing is in the [mobility](#i02-mobility) brief, driverless software in the [Google ecosystem](#i07-google-ecosystem) brief, vehicle loans in [banking and lending](#i17-banking-lending-cards) and motor cover in [wealth and insurance](#i18-wealth-insurance-crypto).
+
+Given a minute on any vehicle business, I'd talk about who pays, what asset backs the loan, what breaks on the worst day and which rule can move the price. Those four fit a scooter maker as well as they fit a used-car app.
 
 ## How the money flows
 
-Follow one electric car. Money changes hands long after the first sale.
+Follow one electric car and you'll see money changing hands long after the first sale:
 
 ```diagram
 type: flow
@@ -46,7 +43,7 @@ steps:
   - Recycling | Battery rules make the producer responsible for collection and recycling
 ```
 
-| Revenue line | Who pays | What public figures show |
+| Revenue line | Who pays | Example, with date |
 |---|---|---|
 | Vehicle sale | Buyer | Tata Motors' passenger vehicle arm made a 4.0% EBITDA margin (operating profit before interest, tax, depreciation and amortisation) in July to September 2026[^4] |
 | Dealer margin and add-ons | Buyer, lender, insurer | No published margin; the dealers' federation (FADA) says Indian EV dealer margins are among the lowest anywhere[^5] |
@@ -56,9 +53,9 @@ steps:
 | Charging | Driver, per kWh | Public chargers are in use only 1 to 5% of the time[^9] |
 | Battery rental | Owner, per km | Maruti's e Vitara starts at Rs 10.99 lakh without the battery, which rents at Rs 3.99 a km (February 2026)[^10] |
 
-The one sentence to remember: **the sale is thin, so look for profit in what happens around the car and after it.**
+**The sale is thin, so look for profit in what happens around the car and after it.** I'd use that as my starting point for almost any question about a vehicle company.
 
-Try the rental arithmetic. Assume 1,000 km a month, an invented figure: the battery bill is Rs 3,990. The product question is whether the lower sticker price survives the first bill. Subsidy changes the sum too. Under PM E-DRIVE, the central EV subsidy scheme, an electric two-wheeler gets Rs 2,500 per kWh, capped at Rs 5,000.[^11] One report says the two-wheeler incentive now runs to March 2028, and sources differ on the end date.[^12]
+Battery rental is a good example to work through. Assume 1,000 km a month, which is a figure I've made up, and the battery bill is Rs 3,990. Will the buyer still be happy with the lower sticker price when the first bill arrives? Subsidy changes the sum too. Under PM E-DRIVE, the central EV subsidy scheme, an electric two-wheeler gets Rs 2,500 per kWh, capped at Rs 5,000.[^11] By one report the two-wheeler incentive now runs to March 2028, though sources differ on the end date.[^12]
 
 ## The players
 
@@ -74,20 +71,20 @@ Try the rental arithmetic. Assume 1,000 km a month, an invented figure: the batt
 
 Full breakdowns: [Ola Electric](#i22-auto-ev-energy-companies~ola-electric), [Ather](#i22-auto-ev-energy-companies~ather), [Tesla](#i22-auto-ev-energy-companies~tesla), [BYD](#i22-auto-ev-energy-companies~byd), [Tata Motors EV](#i22-auto-ev-energy-companies~tata-motors-ev), [Mahindra](#i22-auto-ev-energy-companies~mahindra), [Cars24](#i22-auto-ev-energy-companies~cars24), [Spinny](#i22-auto-ev-energy-companies~spinny), [CarDekho](#i22-auto-ev-energy-companies~cardekho), [Tata Power EV charging](#i22-auto-ev-energy-companies~tata-power-ev-charging) and [Statiq](#i22-auto-ev-energy-companies~statiq). [Short cards](#i22-auto-ev-energy-companies~short-cards) for 8 more.
 
-Also know Mahindra, second in electric cars with 8,538 retail sales in October 2026.[^13] Tesla is small here: 1,017 Model Y deliveries from September 2025 to 2 October 2026.[^18] CarDekho earns from listings, loans and insurance.[^19] Full cards and short cards are on the [companies page](#i22-auto-ev-energy-companies).
+I'd also know Mahindra, second in electric cars with 8,538 retail sales in October 2026.[^13] Tesla is small here, with 1,017 Model Y deliveries from September 2025 to 2 October 2026.[^18] CarDekho earns from listings, loans and insurance.[^19] Full cards and short cards are on the [companies page](#i22-auto-ev-energy-companies).
 
 ## What PMs here worry about
 
 - **Service.** A national consumer helpline logged 10,644 complaints about Ola between September 2023 and August 2024. The consumer regulator sent a show-cause notice (a demand to explain) in October 2024, which is not a finding.[^20]
-- **Supply.** FADA said supply was the main limit on electric car sales in October 2026.[^21] When cars are short, waitlists and allocation matter more than new leads.
+- **Supply.** FADA said supply was the main limit on electric car sales in October 2026.[^21] When cars are short, I'd work on waitlists and allocation before new leads.
 - **Rules that move prices.** The electric two-wheeler subsidy cap halved from Rs 10,000 to Rs 5,000.[^11] In September 2025, goods and services tax (GST) on small petrol cars fell to 18%, while EVs stayed at 5%, so the EV tax advantage shrank.[^22]
-- **Used-car trust.** Cars24 says three in four of its retail buyers are buying their first car.[^23] A seller stays the owner on record until the registration certificate (RC) is transferred, so fines and accident liability can still reach them.[^24]
+- **Used-car trust.** Cars24 says three in four of its retail buyers are buying their first car.[^23] Sellers have a worry of their own. They stay the owner on record until the registration certificate (RC) is transferred, so fines and accident liability can still reach them.[^24]
 - **Monthly instalments.** Dealers flagged the first repo rate (the central bank's lending rate) rise in over three years in October 2026, which makes car loans costlier.[^21]
-- **Idle chargers.** At 1 to 5% use, the worry is what makes a site pay, before how many sites to add.[^9]
+- **Idle chargers.** At 1 to 5% use, a PM has to work out what makes one site pay before asking how many to add.[^9]
 
 ## Metrics that matter
 
-Each business has its own north star, the one number that shows users getting value. For a used-car marketplace, use **cars sold each month with the RC transferred**: the seller has been paid and the buyer legally owns the car.
+Each business has its own north star, the one number that shows users getting value. For a used-car marketplace, I'd use **cars sold each month with the RC transferred**, because by then the seller has been paid and the buyer legally owns the car.
 
 ```diagram
 type: tree
@@ -106,24 +103,24 @@ tree: |
       Days from payment to new RC
 ```
 
-In the tree, if seller leads rise but cars bought stay flat, walk down the supply branch: first check bookings for inspection, then whether the price is cut at the visit and sellers walk away.
+If seller leads rise but cars bought stay flat, go down the supply branch. Check bookings for inspection first, then whether the price is cut at the visit and sellers walk away.
 
-Guardrails: how often the quote is revised, disputes per 100 cars sold, dealer complaints and margin per car. An EV maker would instead track contribution (what a sale leaves after its own costs) per vehicle after warranty. A charging company would track contribution per charger per day.
+Set guardrails on how often the quote is revised, disputes per 100 cars sold, dealer complaints and margin per car. An EV maker would instead track contribution (what a sale leaves after its own costs) per vehicle after warranty. A charging company would track contribution per charger per day.
 
 ## Questions you will get
 
-The [questions page](#i22-auto-ev-energy-questions) has them all, with sources and a way into each.
+Eight of the ten were reported by candidates, and I've added the last two for practice. All of them are on the [questions page](#i22-auto-ev-energy-questions), with sources and a way into each.
 
-1. **"Estimate how many Tata Nexon EVs were sold in 2023."** Reported: ThoughtSpot, PM round 1.[^25] Way in: electric cars, then Tata's share, then the Nexon's; think about thin rural charging.
-2. **"How many EVs were sold in Bangalore in the past year?"** Reported: PM round 1, on a page that lists ThoughtSpot.[^26] Way in: ask personal or commercial, and count two- and three-wheelers too.
-3. **"A carmaker with its own used-car garages wants to go digital and differ from Cars24. What do you advise?"** Reported: BCG X, PM round 2.[^27] Way in: list what the carmaker has that Cars24 lacks, such as service records and trade-ins.
-4. **"Design a driverless electric vehicle and its safety system for India."** Reported: PM round 1 with a VP; the company is not certain.[^28] Way in: narrow who rides and where, then say what must never fail.
-5. **"It is 2050 and driverless cars are perfect. What problems does Uber face?"** Reported: Airtel, PM round 1.[^29] Way in: ask who owns the vehicle and who keeps the rider.
-6. **"Size the market for an EV battery maker entering India."** Reported: Swiggy, Associate PM round 1.[^30] Way in: vehicles by type, times battery size, times price per kWh.
-7. **"How could Gen AI help on the floor of a lithium-ion battery factory?"** Reported: BCG X, Product Associate round 2.[^31] Way in: pick a floor problem that has data, such as scrap, before picking a tool.
-8. **"How many petrol pumps will Delhi need over the next two years?"** Reported: Media.net, Associate PM round 2.[^32] Way in: fuel demand by vehicle type against what one pump serves, then the shift to electric.
-9. **"Cars24 seller leads are up 15% but cars bought are flat."** This guide's practice prompt. Way in: rule out a change in how leads are counted, then walk the funnel by city and car age.
-10. **"A public fast charger sits idle 95% of the day. Lift its use."** This guide's practice prompt. Way in: separate a broken charger, a hard-to-find one and a badly placed one.
+1. **"Estimate how many Tata Nexon EVs were sold in 2023."** Reported at ThoughtSpot, PM round 1.[^25] Go from electric cars to Tata's share to the Nexon's, and allow for thin rural charging.
+2. **"How many EVs were sold in Bangalore in the past year?"** Reported in a PM round 1, on a handbook page that lists ThoughtSpot.[^26] Ask whether they mean personal or commercial, and remember that two- and three-wheelers count too.
+3. **"A carmaker with its own used-car garages wants to go digital and differ from Cars24. What do you advise?"** Reported at BCG X, PM round 2.[^27] List what the carmaker has that Cars24 lacks, such as service records and trade-ins.
+4. **"Design a driverless electric vehicle and its safety system for India."** Reported in a PM round 1 with a VP, though it isn't clear at which company.[^28] I'd narrow down who rides and where, then say what must never fail.
+5. **"It is 2050 and driverless cars are perfect. What problems does Uber face?"** Reported at Airtel, PM round 1.[^29] Think about who owns the vehicle by then, and who keeps the rider.
+6. **"Size the market for an EV battery maker entering India."** Reported at Swiggy, Associate PM round 1.[^30] Multiply vehicles by type, battery size and price per kWh.
+7. **"How could Gen AI help on the floor of a lithium-ion battery factory?"** Reported at BCG X, Product Associate round 2.[^31] Find a problem on the floor that already has data, such as scrap, before you pick a tool.
+8. **"How many petrol pumps will Delhi need over the next two years?"** Reported at Media.net, Associate PM round 2.[^32] Set fuel demand by vehicle type against what one pump serves, then adjust for the shift to electric.
+9. **"Cars24 seller leads are up 15% but cars bought are flat."** Rule out a change in how leads are counted, then walk the funnel by city and car age.
+10. **"A public fast charger sits idle 95% of the day. Lift its use."** It could be broken, hard to find or in the wrong place, and each needs a different fix.
 
 ## Go deeper
 

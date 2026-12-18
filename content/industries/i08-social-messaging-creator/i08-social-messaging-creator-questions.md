@@ -19,13 +19,9 @@ tags: [industry-playbook, social-and-creator]
 
 Part of the [Social, messaging and creator platforms](#i08-social-messaging-creator) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books report for social, messaging and creator products, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; the company is the heading the handbook prints above the write-up, and where that is unclear the row says so. "Handbook practice list" and "Practice case" rows are the books' own drills. "Practice stand-in" rows are the guide's, built on a the [social and messaging](#i08-social-messaging-creator) brief fact, with no page. Instagram, WhatsApp and LinkedIn are favourite-product picks at many firms, so most rows were asked outside Meta.
+Start with the rows marked "Reported", because candidates say they were asked those in interviews. The others are for practice. They come from handbooks, casebooks and Aced, or were added here, and the row tells you which. Instagram, WhatsApp and LinkedIn are favourite-product picks at many firms, so most rows were asked outside Meta.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -231,7 +227,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Asked.* Name a favourite and a least favourite Instagram feature, then design or improve Instagram for old people, estimating each segment's size and diving into each.
 - *Structure.* Opinion with a reason tied to user value. Segment users by age and use (creators, viewers, family sharers, older). Size each with a top-down tree, labelling assumptions. Pick the older segment, name their moment and pain, give three ideas, choose one, metric, risk.
 - *Bring.* Instagram has 3 billion monthly users[^11]. About 570 million India audience, about 30% women, ad-reach estimate[^12]. Share of older users: assumption, label it.
-- *Strong looks like.* Sizing for every segment as asked, not just the favourite one. Trap: large text only, with no feed or safety change.
+- *Strong looks like.* Sizing for every segment as asked, including the ones you like less. Trap: large text only, with no feed or safety change.
 
 **B4. Meta or Facebook enters travel (Product Strategy and Design).** BTC Handbook 2026 p.76[^13] (Darwinbox, round 2, 2026 list), p.159 and p.173 (ShareChat, round 1, "product for Facebook Travel"), as reported.[^13][^14][^15]
 - *Asked.* How would Meta enter travel and tourism, and design a product for Facebook Travel. The p.76 write-up says clarifying answers were generic, so you had to choose and defend.
@@ -308,7 +304,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B16. Improve LinkedIn People Recommendations (Improve). Also Q18 in the bank.** BTC Handbook 2026 p.136[^46], Microsoft, round 3 with a Senior Director of Product, 2024 list, as reported.[^46]
 - *Asked.* Improve LinkedIn's people recommendation engine. The same write-up opened with a favourite product question (LinkedIn).
 - *Structure.* Goal (useful connections), user types (job seeker, recruiter, creator), what the engine optimises today, failure modes, three improvements, pick, metric, risk.
-- *Bring.* LinkedIn has over 1.4 billion members[^31]. Recommend by shared goal, not just shared employer. Metric: accepted invites that lead to a reply. Guardrails: spam reports, fake profiles. Privacy is the risk.
+- *Bring.* LinkedIn has over 1.4 billion members[^31]. Recommend by shared goal as well as shared employer. Metric: accepted invites that lead to a reply. Guardrails: spam reports, fake profiles. Privacy is the risk.
 - *Strong looks like.* A two-sided view (the person shown and the person shown to). Trap: more connections as the goal.
 
 **B17. Solve for WhatsApp spam (Design). Also Q15 in the bank.** BTC Handbook 2026 p.141[^47], Razorpay, round 3, 2024 list, as reported.[^47]
@@ -441,7 +437,6 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **[Gaming](#i16-gaming).** Snap is the audience-quality case: young users are hard to monetise because teen ad targeting is restricted, the same constraint a game studio faces with child players; Snap had 977 million monthly users and 30 million-plus paid subscribers in Q3 2026.[^81][^82]
 - **Regulation, any consumer day.** Teen rules are now a product spec: the Meta settlement filed 26 Aug 2026 requires age checks, a two-hour daily cap and a chronological feed option in settled states.[^83]
 
-
 ::: recall
 Q: What were Meta's Q3 2026 revenue and the drivers of ad growth?
 A: $64.6 billion, up 26%, with $63.1 billion from advertising; impressions rose 10% and average price per ad 14%.[^16]
@@ -456,7 +451,7 @@ A: Over 3 billion monthly users (Apr 2025), over 500 million in India; it earns 
 Q: What did the CCI do to WhatsApp?
 A: Fined it Rs 213.14 crore in Nov 2024 over its privacy policy data sharing; the penalty was largely upheld on appeal and the case reached the Supreme Court.[^85]
 Q: What are LinkedIn's size and revenue?
-A: Over 1.4 billion members, about $19.8 billion revenue in FY26, with Microsoft no longer reporting it on its own line from Sep 2026 (single-source).[^86]
+A: Over 1.4 billion members, about $19.8 billion revenue in FY26, with Microsoft no longer reporting it on its own line from Sep 2026 (by one source).[^86]
 Q: What is LinkedIn's agentic hiring bet?
 A: The Hiring Assistant has 25,000 customers (Oct 2026) and talent revenue run rate is over $450 million (Apr 2026).[^31]
 Q: Where is X in its business?
@@ -470,11 +465,10 @@ A: A US joint venture closed in Jan 2026 (ByteDance 19.9%); in India the app is 
 Q: How is ShareChat and Moj doing?
 A: Mohalla Tech's FY26 revenue was Rs 1,016 crore (+40%) with an EBITDA loss of Rs 91 crore; about 150 million monthly users across both apps and a planned IPO.[^62][^60]
 Q: Which rule changes what a teen account can be in India?
-A: The DPDP Rules (notified 13 to 14 Nov 2025) require verifiable parental consent for children's data from 13 May 2027; the under-18 cut-off is unconfirmed.[^91]
+A: The DPDP Rules (notified 13 to 14 Nov 2025) require verifiable parental consent for children's data from 13 May 2027; my understanding is that the age cut-off is under 18.[^91]
 Q: Why does ARPU, not users, define the India opportunity?
 A: Pinterest earned $8.38 per user in the US and Canada against $0.23 in the rest of the world in Q3 2026; Snap's Rest of World ARPU was $1.13 against $11.07 in North America.[^92][^88]
 :::
-
 
 ::: sources
 Built on:

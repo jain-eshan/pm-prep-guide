@@ -19,18 +19,14 @@ tags: [industry-playbook, ai-products]
 
 Part of the [Consumer AI](#i10-consumer-ai) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books and the Aced bank report for consumer AI, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where the page does not print the company, the row says so. "Handbook practice list" rows are the books' own drills. "Aced" rows come from the Aced bank, which holds questions only, so every answer here is this guide's own. "Practice seed" rows are built by this guide from this module and are not reported at any company.
+If a row says "Reported", a candidate says they were asked it, and you can see where. The rest are practice questions from handbooks, casebooks and Aced, plus some added here, and each row is labelled.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
 | 1 | Design | Design ChatGPT to raise engagement among students | Reported, interview write-up (company not clear on the page) | FMS ProdSoc Product Casebook 2025-26, p.163 |
-| 2 | Pricing | Price a paid AI-assistant plan for India, where the mid tier sits near Rs 1,999 and most users expect free | Practice seed | Own seed |
+| 2 | Pricing | Price a paid AI-assistant plan for India, where the mid tier sits near Rs 1,999 and most users expect free | Practice | Practice |
 | 3 | AI | How do you approach GenAI safety in a consumer product used by teens | Aced: Google, Anthropic, OpenAI | [Aced question](https://www.aced.io/questions/5983/how-do-you-approach-genai-safety-in-consumer-products) |
 | 4 | Design | Design Alexa for housewives, and push for a moonshot idea | Reported, BrowserStack, APM round 2 | ISB BTC Handbook 2026, p.129 |
 | 5 | Design | Microsoft holds data on users' likes, contacts and daily schedules; use it with AI to design a product | Reported, Microsoft, Program Manager round 3 | ISB BTC Handbook 2026, p.168 |
@@ -39,30 +35,30 @@ These are the prompts your books and the Aced bank report for consumer AI, in th
 | 8 | Metrics | Define success metrics for a new AI-led feature | Aced: Perplexity AI | [Aced question](https://www.aced.io/questions/5848/success-metrics-for-ai-oriented-feature) |
 | 9 | Metrics | OpenAI adds a shared workspace for groups inside ChatGPT; define success metrics | Aced: OpenAI | [Aced question](https://www.aced.io/questions/5835/collaborative-workspace-within-chatgpt) |
 | 10 | Metrics | An AI assistant's suggestion-acceptance rate keeps rising; how do you tell value from compliance or flattery (drill is about an enterprise copilot, reworded for a consumer assistant) | Handbook practice list | ISB BTC Handbook 2026, p.182 |
-| 11 | RCA | Week-4 retention of new ChatGPT users slips 3 points after a model is retired | Practice seed | Own seed |
-| 12 | RCA | Paid Perplexity users who came through a telecom free offer are not renewing | Practice seed | Own seed |
-| 13 | RCA | Character.AI daily minutes per user drop sharply after teen limits | Practice seed | Own seed |
+| 11 | RCA | Week-4 retention of new ChatGPT users slips 3 points after a model is retired | Practice | Practice |
+| 12 | RCA | Paid Perplexity users who came through a telecom free offer are not renewing | Practice | Practice |
+| 13 | RCA | Character.AI daily minutes per user drop sharply after teen limits | Practice | Practice |
 | 14 | AI | Users say Gemini is confident but wrong; how do you fix it | Aced: Google DeepMind, Google | [Aced question](https://www.aced.io/questions/5994/fix-gemini-confidence) |
-| 15 | Strategy | Should Google show ads inside Gemini answers or keep them to Search | Practice seed | Own seed |
+| 15 | Strategy | Should Google show ads inside Gemini answers or keep them to Search | Practice | Practice |
 | 16 | Strategy | A GenAI product has had a year and no traction; keep investing or kill it | Aced: Google, Stripe, Netflix | [Aced question](https://www.aced.io/questions/6614/invest-or-kill-ai-product) |
 | 17 | Strategy | How would you decide whether to build an AI chatbot to resolve customer queries | Reported, Airtel, product manager round 1 | ISB BTC Handbook 2026, p.124 |
-| 18 | Strategy | Meta says it will monetise its Muse agent sooner than its usual one-billion-user playbook; is that right | Practice seed | Own seed |
+| 18 | Strategy | Meta says it will monetise its Muse agent sooner than its usual one-billion-user playbook; is that right | Practice | Practice |
 | 19 | GTM | Launch a product in the proactivity space in Gemini | Aced: Google DeepMind | [Aced question](https://www.aced.io/questions/5860/launch-product-in-proactivity-space-gemini) |
 | 20 | GTM | Roll out a new feature for Perplexity | Aced: Perplexity AI | [Aced question](https://www.aced.io/questions/5846/rollout-new-feature-perplexity) |
-| 21 | GTM | Meta launched Muse in the US only; take it to India | Practice seed | Own seed |
+| 21 | GTM | Meta launched Muse in the US only; take it to India | Practice | Practice |
 | 22 | Design | You have text-to-music capability; how would you productise it | Aced: OpenAI | [Aced question](https://www.aced.io/questions/5834/design-text-to-music-product) |
 | 23 | Pricing | Your AI agent does the work a seat used to do, so per-seat pricing punishes your own success; what replaces it | Handbook practice list | ISB BTC Handbook 2026, p.186 |
-| 24 | Pricing | A rival gives India a free year of its assistant; do you copy it | Practice seed | Own seed |
-| 25 | Estimation | Estimate how many messages Indians send to ChatGPT in a day | Practice seed | Own seed |
-| 26 | Estimation | Estimate annual revenue if a share of Indian ChatGPT users paid Rs 399 a month | Practice seed | Own seed |
+| 24 | Pricing | A rival gives India a free year of its assistant; do you copy it | Practice | Practice |
+| 25 | Estimation | Estimate how many messages Indians send to ChatGPT in a day | Practice | Practice |
+| 26 | Estimation | Estimate annual revenue if a share of Indian ChatGPT users paid Rs 399 a month | Practice | Practice |
 | 27 | AI | How would you handle hallucinations in a consumer assistant | Aced: Anthropic, OpenAI | [Aced question](https://www.aced.io/questions/5611/handle-hallucinations-deployed-ai-model) |
 | 28 | AI | Design safeguards for an AI that can act for a user, such as buying or booking | Aced: OpenAI | [Aced question](https://www.aced.io/questions/6259/design-safeguards-ai-user-actions) |
 | 29 | AI | How do AI evals work, and how would you evaluate a GenAI feature before launch | Aced: Visa, LinkedIn | [Aced question](https://www.aced.io/questions/5692/evaluate-gen-ai-system); ISB BTC Handbook 2026, p.52 |
 | 30 | AI | Should an Indian startup build on an open or Indian model or on a frontier API | Aced: Snap; book lens | [Aced question](https://www.aced.io/questions/5673/in-house-vs-commercial-gen-ai); IIMA ProdMan PrepBook 2025-26, p.180 |
-| 31 | AI | An image-generation app must follow India's synthetic-media labelling rules; what do you ship | Practice seed | Own seed |
+| 31 | AI | An image-generation app must follow India's synthetic-media labelling rules; what do you ship | Practice | Practice |
 | 32 | Behavioural | How do you use AI in your own work; do you use ChatGPT | Aced: many; reported, interview write-up | [Aced question](https://www.aced.io/questions/6396/describe-ai-adoption-workflow-examples); FMS ProdSoc Product Casebook 2025-26, p.163 |
 | 33 | Behavioural | Why do you want to join an AI-first company | Aced: Anthropic, Perplexity AI, xAI | [Aced question](https://www.aced.io/questions/5844/why-ai-first-company) |
-| 34 | Improve | Improve ChatGPT for a first-time user in a Tier 3 town who speaks Hindi and prefers voice | Practice seed | Own seed |
+| 34 | Improve | Improve ChatGPT for a first-time user in a Tier 3 town who speaks Hindi and prefers voice | Practice | Practice |
 
 ### A way into each question
 
@@ -118,7 +114,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Total minutes = users x sessions x minutes, split by age band.
 
 **Q14. Gemini is confident but wrong (AI).**
-- *Way in.* Wrong answers are a trust problem, not only a model problem. Stance: fix grounding and show uncertainty.
+- *Way in.* Wrong answers are a trust problem as well as a model problem. Stance: fix grounding and show uncertainty.
 - *Breaks down with.* Error rate by query type, grounding, confidence display, feedback loop.
 
 **Q15. Ads inside Gemini answers (Strategy).**
@@ -303,7 +299,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B17. Cut cost and lift service quality for an Indian bank (strategy).** BTC Handbook 2026 p.103[^2], BCGx, Product Manager, R1, as reported.[^2]
 - *Asked.* A mid-size Indian bank wants lower cost and better customer service. Thirty minutes.
 - *Structure.* Find why complaints arise first. Build a journey and a complaint Pareto. Fix top causes at source (process, product). Then automate the residual with a bot or agent assist. Cost model, pilot, metrics.
-- *Bring.* The write-up says solve at source, not just build chatbots; consulting frameworks do not fit, first principles do. See Q17. Support copilot bar: retrieval, freshness, human escalation.[^4] Cost includes retries, review and refunds.[^11]
+- *Bring.* The write-up says solve at source instead of building chatbots; consulting frameworks do not fit, first principles do. See Q17. Support copilot bar: retrieval, freshness, human escalation.[^4] Cost includes retries, review and refunds.[^11]
 - *Strong looks like.* Journey thinking. The trap is a chatbot as the first answer.
 
 **B18. Integrating AI into MMT, a pre-interview case (AI strategy).** BTC Handbook 2026 pp.110 to 112[^40], ThoughtSpot, Product Manager, four write-ups, as reported.[^41][^42][^43]
@@ -327,7 +323,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B21. Design Alexa for housewives (design).** Also Q4 in the bank. BTC Handbook 2026 p.129[^51], BrowserStack, APM, R2, as reported.[^51]
 - *Asked.* Design Alexa for housewives. The interviewer pushed for something crazy, a moonshot.
 - *Structure.* Pick one person and moment, not the label. Three ideas from safe to moonshot. Choose one, define a metric, name the risk.
-- *Bring.* Alexa+ is free for US Prime members and $19.99 for others (unverified), and Amazon says people talk to it two to three times more.[^52] Alexa+ began early access in India on 16 Sep 2026, in Hindi and English.[^14]
+- *Bring.* Alexa+ is free for US Prime members and $19.99 for others (by one report), and Amazon says people talk to it two to three times more.[^52] Alexa+ began early access in India on 16 Sep 2026, in Hindi and English.[^14]
 - *Strong looks like.* The write-up advises using the product and focusing on metrics. The trap is a safe feature list.
 
 **B22. GPT, LLMs and Gen AI discussion (AI knowledge).** BTC Handbook 2026 pp.141 to 142[^53], Sirion Labs, APM R1 and Product Manager R1, as reported.[^54][^55]
@@ -375,7 +371,6 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **[Telecom and super apps](#i24-telecom-super-apps).** Maheshwari calls AI-telco bundles a prisoner's dilemma: once one operator adds an AI service, the rest follow.[^61]
 - **the [B2B SaaS](#i11-b2b-saas-collaboration-crm) brief and 13, enterprise AI.** Anthropic's Krieger says consumer adoption is "lightning in a bottle", and the Economist notes OpenAI is leaning on enterprise because it is stickier; both labs hedge consumer with work products.[^65][^60]
 
-
 ::: recall
 Q: What are the five doors money comes in through in consumer AI, and which cost line leaves most of it?
 A: Subscriptions, ads and commerce, API and enterprise, bundles with telecoms and devices, and devices; compute is the biggest cost line (see How the money works and the Model P&Ls).
@@ -384,7 +379,7 @@ A: A model lab that buys chips and sells intelligence by the token, and a consum
 Q: How big is ChatGPT and how far have its ads spread?
 A: More than 1.2 billion people use it each week, ChatGPT Ads reached 89 countries and over 100,000 advertisers have run campaigns (21 Oct 2026).[^66]
 Q: What did Alphabet say about the Gemini app in Q3 2026?
-A: It passed 1 billion monthly users, up from 650 million a year earlier, while Search and other revenue rose 12 percent to $63.35 billion (28 Oct 2026, single source).[^31]
+A: It passed 1 billion monthly users, up from 650 million a year earlier, while Search and other revenue rose 12 percent to $63.35 billion (28 Oct 2026, by one source).[^31]
 Q: What did Zuckerberg say about Meta's Muse agent?
 A: Over 10 million people in the US and Canada set one up since 8 Sep, shopping is the top use with an average purchase above $200, and Meta plans a fee on completed sales (22 Oct 2026).[^67]
 Q: What are Meta's Q3 2026 revenue and capex guidance?
@@ -398,15 +393,14 @@ A: It went live on 13 Oct 2026 for paid Gemini users and in AI Mode, with no dat
 Q: What happened to Character.AI and what does its P&L show?
 A: It filed Chapter 11 on 12 Oct 2026 with a Disney stalking-horse bid; August 2026 revenue was $5.3 million a month (subscriptions $2.8 million, ads $2.5 million) and compute sat above revenue per user (see Model 3).[^70]
 Q: What does the leaked FY2025 OpenAI P&L imply per weekly user?
-A: About $20.9 revenue and a $33.5 operating loss per weekly user, with inference at about $13.4; press-leaked accounts, treat as unconfirmed.[^71]
+A: About $20.9 revenue and a $33.5 operating loss per weekly user, with inference at about $13.4; these come from press-leaked accounts.[^71]
 Q: What do we know about Perplexity's scale?
-A: Reuters, citing The Information, reported annual recurring revenue above $750 million and Nvidia talks at a $30 billion-plus valuation (24 Aug 2026), unconfirmed by the company.[^72]
+A: Reuters, citing The Information, reported annual recurring revenue above $750 million and Nvidia talks at a $30 billion-plus valuation (24 Aug 2026); the company has not confirmed it.[^72]
 Q: Why is a companion app harder to make profitable than a chatbot with ads?
 A: Hours of use drive GPU compute while revenue per hour is low and age rules cap the user base; Model 3 shows compute above revenue per user.
 Q: Name three rules a consumer AI PM must design for.
 A: The EU AI Act timeline, California SB 243 and FTC scrutiny of companion chatbots for minors, and India's IT Rules amendment on synthetic content plus DPDP Rules 2025 (see The rules, step by step).
 :::
-
 
 ::: sources
 Built on:

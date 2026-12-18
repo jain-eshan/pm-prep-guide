@@ -52,7 +52,7 @@ All example numbers are invented for practice, in Indian app settings. Where two
 
 ## Value vs effort grid
 
-**What it is.** A two-by-two with value on one axis and effort on the other. You place each option in a box and read the box as a verdict. Also called the impact-effort matrix, and "EI matrix" in XLRI. IIMB-CB calls it a simplified RICE, and IIMA recommends it for early-stage or small-team decisions where there are no numbers.[^1][^2][^3]
+**What it is.** A two-by-two with value on one axis and effort on the other. You place each option in a box and read the box as a verdict. Also called the impact-effort matrix, and "EI matrix" in XLRI. The IIMB ConceptBook calls it a simplified RICE, and IIMA recommends it for early-stage or small-team decisions where there are no numbers.[^1][^2][^3]
 
 **Use it when.** You have 6 to 12 items and no data. **Skip it when.** A legal or contractual date decides the order.
 
@@ -85,13 +85,13 @@ Build the first two this month, phase pay-later, skip chat. Effort came from eng
 
 **What each source adds.**
 - **IIMC.** A high-value, high-effort item is decided by ROI and long-term strategic fit, not by default. Low-low items are downtime work. Use the grid as a sanity check against team enthusiasm.[^6][^7]
-- **D&C.** Add a "reasonable alternatives" check to the value axis: a need people already meet well ranks lower. Lin also turns the grid into one number, revenue per point of effort.[^14][^15]
-- **BTC-HB.** High, medium, low is enough in an ISB room; a candidate ranked three hardware ideas that way. An interviewer at a payments company wanted reward against effort, with RICE named.[^16][^17]
-- **IIMB-S.** Value versus effort on a 1 to 10 scale, with RICE or ICE as substitutes when you have more data.[^18][^19]
+- **Decode and Conquer.** Add a "reasonable alternatives" check to the value axis: a need people already meet well ranks lower. Lin also turns the grid into one number, revenue per point of effort.[^14][^15]
+- **ISB handbook.** High, medium, low is enough in an ISB room; a candidate ranked three hardware ideas that way. An interviewer at a payments company wanted reward against effort, with RICE named.[^16][^17]
+- **IIMB casebook.** Value versus effort on a 1 to 10 scale, with RICE or ICE as substitutes when you have more data.[^18][^19]
 - **Shreyas Doshi.** A real strategy removes most of the debate. After he built one for Stripe Connect, planning took three days while peers took four to six weeks.[^20]
 - **Aakash Gupta.** A sibling grid plots impact against confidence (big bets, research and experiment, quick wins, discard). He also checks the mix above the line: about 70 percent low-risk work, 20 percent risky bets, 10 percent polish, his heuristic.[^13][^21]
 
-**Where sources disagree.** Box names and scale (D&C grades A to C, IIMB-S uses 1 to 10, BTC-HB candidates use H/M/L). All are accepted. Say your scale aloud.
+**Where sources disagree.** Box names and scale (Decode and Conquer grades A to C, the IIMB casebook uses 1 to 10, ISB's handbook candidates use H/M/L). All are accepted. Say your scale aloud.
 
 **In the interview.** The interviewer is checking that you pick a goal before a method. Place it right after you list solutions, 60 to 90 seconds. Expect: "Your effort estimates are guesses." Answer: say who sized them, give a range, and test the cheapest big assumption first.[^22]
 
@@ -134,11 +134,11 @@ Build the first two this month, phase pay-later, skip chat. Effort came from eng
 | Intercom (web) | people or events per period | 3 massive, 2 high, 1 medium, 0.5 low, 0.25 minimal | 100, 80, 50 percent; under 50 is a moonshot | person-months, whole numbers, 0.5 for under a month |
 | IIMA[^28] | per period | 3, 2, 1, 0.5; elsewhere H/M/L or 1 to 5 per letter[^29][^30] | 100, 80, 50 percent | person-months |
 | IIMC[^25][^31] | per period | Intercom tiers | 100 down to 50 percent | person-months; one case rescales R, C, E to 1 to 5 |
-| IIMB-CB[^32] | head count | 1 to 5 dots | 75 or 50 percent | 1 to 5 dots |
+| IIMB ConceptBook[^32] | head count | 1 to 5 dots | 75 or 50 percent | 1 to 5 dots |
 | FMS[^10][^33] | formula only, no scale | case tables score all four on raw 1 to 10 | 1 to 10 score | 1 to 10 score |
-| IIMB-S[^34][^35] | H/M/L in answers | user need or delight | feasibility and deadlines (a different meaning) | man-hours or person-months |
+| IIMB casebook[^34][^35] | H/M/L in answers | user need or delight | feasibility and deadlines (a different meaning) | man-hours or person-months |
 | XLRI[^36][^37] | per period | H/M/L or 1 to 10; cheat sheet 1 to 3 | 0 to 100 percent | person-days or weeks |
-| SWPM S7 | gut buckets | gut buckets | gut percent | person-hours |
+| ISB product management course S7 | gut buckets | gut buckets | gut percent | person-hours |
 
 **Mini example (illustrative).** A quick-commerce app. Reach is users per month, effort is person-months.
 
@@ -153,12 +153,12 @@ Build the first two this month, phase pay-later, skip chat. Effort came from eng
 **What each source adds.**
 - **IIMA.** Run RICE after the use cases are cut to P1, not on every idea. In interviews, tabulate H/M/L under each letter with a priority column and read off an ordered MVP list. One worked line: reach 50,000, impact 2, confidence 80 percent, effort 3 gives about 26,700.[^38][^29][^39]
 - **XLRI.** Ideate with CIRCLES and a persona-pain table first, then score. Pick RICE when ranking about three roadmap features on a mature product.[^27][^36][^40]
-- **IIMB-S.** Sample answers score RICE with t-shirt sizes and say so, so a full numeric table is not required.[^35][^41]
+- **IIMB casebook.** Sample answers score RICE with t-shirt sizes and say so, so a full numeric table is not required.[^35][^41]
 - **Vijay (Mixpanel).** RICE pushed high-reach, high-impact bets to the bottom because their confidence and effort were murky. Their fix: ignore C and E for a while, put engineers and designers on the idea for about a week, then re-add them.[^42][^43]
 - **Jiaona Zhang.** A filled-in RICE sheet is not a roadmap. Bring themes and a story about why these levers matter.[^44]
 - **Aakash Gupta.** Add a strategic-fit multiplier column, and ask an AI assistant to play a sceptical senior PM against your inputs. In a Now-Next-Later roadmap he uses RICE only to rank the 3 to 5 vetted items in Next.[^45][^46]
 
-**Where sources disagree.** Reach as its own term (Intercom, Vijay, LeMay) versus folded into Impact (Sean Ellis, Itamar Gilad).[^47][^48] Confidence means certainty about your numbers in Intercom and feasibility in IIMB-S. Two printed answers do not reproduce: FMS casebook p.109[^49] shows 81 for inputs 6, 6, 9, 2 where the formula gives 162 (81 needs effort 4), and the fourth ConceptBook row (46, 2, 50 percent, 3) works out to about 15, not the printed 23, as read from the image.[^49][^1] Recompute before you copy a printed table.
+**Where sources disagree.** Reach as its own term (Intercom, Vijay, LeMay) versus folded into Impact (Sean Ellis, Itamar Gilad).[^47][^48] Confidence means certainty about your numbers in Intercom and feasibility in the IIMB casebook. Two printed answers do not reproduce: FMS casebook p.109[^49] shows 81 for inputs 6, 6, 9, 2 where the formula gives 162 (81 needs effort 4), and the fourth ConceptBook row (46, 2, 50 percent, 3) works out to about 15, not the printed 23, as read from the image.[^49][^1] Recompute before you copy a printed table.
 
 **In the interview.** The interviewer checks that you define the goal, state a scale and notice dependencies. Place it after you list 4 to 6 solutions, 2 minutes. Expect: "Would you always follow the score?" Answer: no, I re-check outliers and move an item for a dependency or a promise, and say why.[^17][^22]
 
@@ -182,7 +182,7 @@ Build the first two this month, phase pay-later, skip chat. Effort came from eng
 
 ## DRICE
 
-**What it is.** "Detailed RICE", a second pass for the shortlist. Darius Contractor and Alexey Komissarouk published it in Lenny's Newsletter on 7 Nov 2023. Use rough T-shirt RICE to shortlist, then spend about 30 minutes per idea on a written hypothesis, an annualised revenue impact and an engineering estimate. Their version of the formula uses percentages and weeks of effort. The post is paywalled after the impact-estimate heading, so only this outline is safe to use.[^50]
+**What it is.** "Detailed RICE", a second pass for the shortlist. Darius Contractor and Alexey Komissarouk published it in Lenny's Newsletter on 7 Nov 2023. Use rough T-shirt RICE to shortlist, then spend about 30 minutes per idea on a written hypothesis, an annualised revenue impact and an engineering estimate. Their version of the formula uses percentages and weeks of effort. The post is paywalled after the impact-estimate heading, so this is only an outline.[^50]
 
 **Use it when.** Three to five ideas survive the first pass and the choice is expensive. **Skip it when.** You are still sorting 30 ideas, or the call is cheap to reverse.
 
@@ -232,7 +232,7 @@ Build the first two this month, phase pay-later, skip chat. Effort came from eng
 | IIMC[^53][^57] | 1 to 10 | multiply |
 | XLRI[^58] | 1 to 10 | multiply |
 | FMS[^10] | not stated | multiply, "good enough" quick estimate |
-| IIMB-CB[^59][^60] | 1 to 10 | text says average, its own example multiplies (7 x 1 x 5 = 35; 7 x 2 x 8 = 112; 5 x 5 x 3 = 75, as read from the image) |
+| IIMB ConceptBook[^59][^60] | 1 to 10 | text says average, its own example multiplies (7 x 1 x 5 = 35; 7 x 2 x 8 = 112; 5 x 5 x 3 = 75, as read from the image) |
 | Web guides[^61][^54] | 1 to 10 | one multiplies (maximum 1,000), one averages |
 
 The choice changes rankings. An idea scoring 10, 10, 1 gets 100 multiplied and 7.0 averaged. An idea scoring 5, 5, 5 gets 125 and 5.0. Multiplying punishes one weak input, averaging lets a strong one cover it. Ellis's own talk does not say which he used. Pick multiplication and say so.
@@ -318,7 +318,6 @@ The ICE row for this idea changes from "C = 8, felt" to "C = 3, on anecdote" to 
 - [Lenny's Podcast, Itamar Gilad, 00:21:36](https://www.youtube.com/watch?v=aJWSn-tz3jQ&t=1296s): GIST: goals, ideas, steps, tasks; podcast.
 - [Lenny's Podcast, Itamar Gilad, 00:58:48](https://www.youtube.com/watch?v=aJWSn-tz3jQ&t=3528s): OKRs plugged into an evidence-based board; podcast.
 
-
 ## MoSCoW
 
 **What it is.** Four buckets for what goes into a release: Must, Should, Could and Won't (this time). IIMA frames it as a scope tool for a release or MVP, not a backlog sorter. Dai Clegg, working at Oracle, is credited with it, and the DSDM handbook carries the full account.[^76][^53][^77]
@@ -349,7 +348,7 @@ Musts total 7 of 12 (58 percent), inside the 60 percent line. Could is 2 of 12 (
 
 **What each source adds.**
 - **IIMA.** A conference-app MVP: agenda and speaker info Must, in-app Q&A Should, AR navigation Could, a VR tour Won't this year. It works well in Agile release planning and manages stakeholder expectations.[^80][^76]
-- **IIMB-CB.** Login is a Must, reset password a Should, single sign-on a Could. The scope view draws in-scope and out-of-scope lines for the timeframe.[^60][^59]
+- **IIMB ConceptBook.** Login is a Must, reset password a Should, single sign-on a Could. The scope view draws in-scope and out-of-scope lines for the timeframe.[^60][^59]
 - **IIMC.** Limits: uncertainty about whether Won't items ever get built, and subjectivity in assigning buckets.[^53]
 - **ProductPlan.** No objective way to rank inside a bucket. Pair it with a scoring method and agree resource shares per bucket before scoring.[^77]
 - **DSDM owners.** If everything looks like a Must, decompose the requirements. Padding estimates to guarantee all three buckets creates false certainty.[^78]
@@ -382,11 +381,11 @@ Musts total 7 of 12 (58 percent), inside the 60 percent line. Could is 2 of 12 (
 
 **Categories.** The books name the same ideas differently.
 
-| Idea | IIMA, FMS, IIMB-CB | IIMC | XLRI | Survey tools |
+| Idea | IIMA, FMS, the IIMB ConceptBook | IIMC | XLRI | Survey tools |
 |---|---|---|---|---|
-| Missing causes anger, present earns no praise | Basic or Must-be; IIMB-CB: Expected | Basic or Threshold | Must-have | Must-be |
-| More is better, in proportion | Performance; IIMB-CB: Normal | Performance | Performance | One-dimensional |
-| Unexpected, absence hurts nobody | Delighter; FMS: Attractive; IIMB-CB: Exciting | Excitement | Delighter | Attractive |
+| Missing causes anger, present earns no praise | Basic or Must-be; the IIMB ConceptBook: Expected | Basic or Threshold | Must-have | Must-be |
+| More is better, in proportion | Performance; the IIMB ConceptBook: Normal | Performance | Performance | One-dimensional |
+| Unexpected, absence hurts nobody | Delighter; FMS: Attractive; the IIMB ConceptBook: Exciting | Excitement | Delighter | Attractive |
 | No effect | Indifferent | Indifferent | Indifferent | Indifferent |
 | Fifth and sixth | none | Dissatisfaction | Reverse (more annoys, such as too many push notifications) | Reverse, Questionable |
 
@@ -412,8 +411,8 @@ IIMA ProdMan PrepBook 2025-26, p.32; FMS ProdSoc Product Casebook 2025-26, p.62-
 Hindi is a must-be: Better = (10 + 20) / 100 = 0.30, Worse = -(20 + 55) / 100 = -0.75. Fix it before polishing anything. Prescription on WhatsApp is the delighter: Better 0.75, Worse -0.25. Ratings are indifferent for these users, so skip them.
 
 **What each source adds.**
-- **IIMA.** Hotel examples: a clean bed is a must-have, faster Wi-Fi is performance, a free welcome gift is a delighter. It keeps satisfaction, not only business metrics, in view.[^85][^88]
-- **IIMB-CB.** The chart runs from Frustrated to Delighted against implementation from None to Best. Its PRD guide warns against force-fitting Kano or MoSCoW.[^89][^90]
+- **IIMA.** Hotel examples: a clean bed is a must-have, faster Wi-Fi is performance, a free welcome gift is a delighter. It keeps satisfaction in view as well as business metrics.[^85][^88]
+- **IIMB ConceptBook.** The chart runs from Frustrated to Delighted against implementation from None to Best. Its PRD guide warns against force-fitting Kano or MoSCoW.[^89][^90]
 - **Paul Adams (Intercom).** A plain two-force version: differentiation attracts, table stakes are the entry ticket. Use it to audit a roadmap. Intercom over-invested in differentiation until customers could not buy for lack of a basic report.[^91][^92]
 - **Jared Spool and the University of Edinburgh web team.** Delight decays: yesterday's delighter becomes tomorrow's must-have.[^93][^94]
 - **Gibson Biddle.** His DHM strategy (delight customers in hard-to-copy, margin-enhancing ways) asks you to pick how to delight, then whether rivals can copy it. The link to Kano delighters is my reading, not his.[^95]
@@ -469,7 +468,7 @@ Hindi is a must-be: Better = (10 + 20) / 100 = 0.30, Worse = -(20 + 55) / 100 = 
 Shift weights to revenue 60, retention 10, ease 30 and the lab add-on wins with 3.8, ahead of loyalty (3.6) and reminders (3.5).
 
 **What each source adds.**
-- **D&C.** Lin's table has stories as rows and revenue, customer satisfaction and ease as columns, each graded. The grades are subjective and still better than none, because they force you to say what matters. The real arbiter is an A/B test.[^102]
+- **Decode and Conquer.** Lin's table has stories as rows and revenue, customer satisfaction and ease as columns, each graded. The grades are subjective and still better than none, because they force you to say what matters. The real arbiter is an A/B test.[^102]
 - **GPM.** The Google acquisition answer weights six criteria at 30, 25, 15, 10, 10 and 10 percent (they sum to 100, top weight strategic fit). Totals came out close (8.3, 8.3, 8.25, 7.75) and the tie was broken by judgment, not more decimals.[^100]
 - **IIMA.** A light variant: rate each option High, Medium or Low on revenue impact, cost impact and business risk with a one-line evaluation. See [Option evaluation on revenue cost risk](#r2-prioritisation-and-delivery-frameworks~option-evaluation-on-revenue-cost-risk).[^103][^104]
 - **XLRI.** Two alternatives that need no weights: add each option's ranks across criteria (every criterion counts equally), or tier features into P1, P2, P3.[^105][^106]
@@ -534,7 +533,7 @@ Rewards: importance minus satisfaction is negative, so the floor of zero applies
 
 **What each source adds.**
 - **IIMC.** Outside product the same idea is called gap analysis. Ordinary gap analysis weights importance and satisfaction equally.[^110]
-- **IIMB-CB and IIMA.** Neither teaches it. The nearest idea is ranking pain points by depth and frequency, or by impact, build resources and complexity.[^116][^117]
+- **IIMB ConceptBook and IIMA.** Neither teaches it. The nearest idea is ranking pain points by depth and frequency, or by impact, build resources and complexity.[^116][^117]
 - **Vijay (Mixpanel).** A data-first cousin: customer-reported gaps ranked by revenue at risk (churn reasons grouped and sorted by ARR), then the top ten built into the roadmap.[^118]
 - **ProdPad.** Pitfalls: bias and thin data, a pull toward incremental changes, and the time cost of surveys.[^113]
 
@@ -560,7 +559,7 @@ Rewards: importance minus satisfaction is negative, so the floor of zero applies
 
 ## Cost of delay and WSJF
 
-**What it is.** Cost of delay is what you lose for every week a piece of work ships later. WSJF, weighted shortest job first, divides that by how long the job takes, so valuable short jobs go first. SAFe defines WSJF as relative cost of delay over relative job duration and credits Don Reinertsen with the line that if you quantify only one thing, quantify cost of delay.[^119] IIMB-CB's only hook is that a Must is the most time-sensitive item.[^60]
+**What it is.** Cost of delay is what you lose for every week a piece of work ships later. WSJF, weighted shortest job first, divides that by how long the job takes, so valuable short jobs go first. SAFe defines WSJF as relative cost of delay over relative job duration and credits Don Reinertsen with the line that if you quantify only one thing, quantify cost of delay.[^119] The IIMB ConceptBook's only hook is that a Must is the most time-sensitive item.[^60]
 
 **Use it when.** Time itself matters: a festival, a regulation, a competitor launch. **Skip it when.** You cannot estimate loss in money or a stand-in for it.
 
@@ -606,14 +605,14 @@ The small refund fix goes first even though the festival engine loses more per w
 :::
 
 **Go deeper.**
-- [framework.scaledagile.com](https://framework.scaledagile.com/wsjf): SAFe's definition and the Reinertsen principle (preview only); article.
+- [framework.scaledagile.com](https://framework.scaledagile.com/wsjf): SAFe's definition and the Reinertsen principle; article.
 - [blackswanfarming.com](https://blackswanfarming.com/urgency-profiles): four urgency profiles with worked numbers; article.
 - [thelaterallens.substack.com](https://thelaterallens.substack.com/p/what-is-cost-of-delay): cost of delay in plain language, with a sequencing example; article.
 - [blackswanfarming.com](https://blackswanfarming.com/workshop-quantifying-the-cost-of-delay): how to estimate it in a pair exercise; workshop page.
 
 ## Eisenhower matrix
 
-**What it is.** A two-by-two on urgency and importance for your own time: do now, schedule, delegate, drop. In a 1954 speech Dwight Eisenhower quoted a university president on urgent things not being important and important things never urgent. Stephen Covey turned it into the four-quadrant tool. The source for this is a secondary retelling, not the speech.[^123] IIMB-CB lists it with the prioritisation frameworks, and FMS mentions an urgency-versus-importance matrix for ranking customer needs.[^124][^125]
+**What it is.** A two-by-two on urgency and importance for your own time: do now, schedule, delegate, drop. In a 1954 speech Dwight Eisenhower quoted a university president on urgent things not being important and important things never urgent. Stephen Covey turned it into the four-quadrant tool. The source for this is a secondary retelling, not the speech.[^123] The IIMB ConceptBook lists it with the prioritisation frameworks, and FMS mentions an urgency-versus-importance matrix for ranking customer needs.[^124][^125]
 
 **Use it when.** Your week is overfull and you need to protect deep work. **Skip it when.** You are ranking features for a roadmap, where value and effort fit better.
 
@@ -679,7 +678,7 @@ Three causes explain 78 percent. Weight by cost: if a refund ticket costs Rs 40 
 
 **What each source adds.**
 - **IIMA.** Before hunting a cause, isolate the blast radius by time, geography and user segment (new versus existing, Android versus iOS). The cut that concentrates the problem is the Pareto step.[^131]
-- **IIMB-CB and XLRI.** The nearest ideas: an RCA drill with 5 Whys or a fishbone, and cutting pain points to the few High-impact ones.[^132][^133]
+- **IIMB ConceptBook and XLRI.** The nearest ideas: an RCA drill with 5 Whys or a fishbone, and cutting pain points to the few High-impact ones.[^132][^133]
 - **Melissa Tan.** Acquisition channels follow a Pareto pattern: usually one or two bring about 80 percent of sign-ups.[^134]
 - **Vijay (Mixpanel).** Churn reasons sorted by ARR gave a short list that explained most lost revenue.[^118]
 
@@ -808,10 +807,9 @@ Three causes explain 78 percent. Weight by cost: if a refund ticket costs Rs 40 
 - [Lenny's Podcast, Shreyas Doshi, 00:46:12](https://www.lennysnewsletter.com/p/episode-3-shreyas-doshi): the three levels explained with examples; podcast.
 - [yourtechdiary.substack.com](https://yourtechdiary.substack.com/p/what-product-leaders-eventually-learn): summary of a Doshi session (8 May 2025; secondary); article.
 
-
 ## OKRs
 
-**What it is.** Objectives and Key Results: a goal in words (the objective) paired with a few measurable results that show you got there. Andy Grove built it at Intel from Peter Drucker's Management by Objectives, moved it to quarterly cycles and separated it from pay. John Doerr presented it to Google's founders in 1999.[^155] IIMA explains it with a drive from Mumbai to Goa: arrive before 8 PM, keep fuel under Rs 5,000, earn a 5-star passenger rating. So a key result can be experience quality, not only time or cost.[^156]
+**What it is.** Objectives and Key Results: a goal in words (the objective) paired with a few measurable results that show you got there. Andy Grove built it at Intel from Peter Drucker's Management by Objectives, moved it to quarterly cycles and separated it from pay. John Doerr presented it to Google's founders in 1999.[^155] IIMA explains it with a drive from Mumbai to Goa: arrive before 8 PM, keep fuel under Rs 5,000, earn a 5-star passenger rating. So a key result can be experience quality as well as time or cost.[^156]
 
 **Use it when.** A team needs a shared quarterly direction. FMS lists OKRs among the tools a company adds as it scales.[^157] **Skip it when.** The team is three people with one clear goal, or there is no strategy yet (see Wodtke below).
 
@@ -847,12 +845,12 @@ Average grade 0.78.
 
 **What each source adds.**
 - **IIMA.** OKRs are the ambitious goals, KPIs are the few critical dials you must watch, metrics are the wider set that gives context. The PM sets OKRs, tracks KPIs and monitors metrics.[^156]
-- **IIMB-CB and XLRI.** A roadmap passes the litmus test if anyone can scan it and see what, why and how it ties to the OKRs. XLRI files OKRs, theme-based and Gantt charts as the three roadmap frameworks, and wants SMART success metrics.[^160][^40][^161]
+- **IIMB ConceptBook and XLRI.** A roadmap passes the litmus test if anyone can scan it and see what, why and how it ties to the OKRs. XLRI files OKRs, theme-based and Gantt charts as the three roadmap frameworks, and wants SMART success metrics.[^160][^40][^161]
 - **Christina Wodtke.** OKRs are a vitamin, not medicine: they need strategy, empowered teams and psychological safety first. Three KRs that triangulate: a hard number, a squishier quality measure and something with a dollar sign. Weekly check-in: confidence per KR, what you did, what is next, what blocks you.[^162][^163][^164]
 - **Matt LeMay.** The cascade trap: stacking goals by level means team goals do not add up. Pick a goal one step from the company number, such as single-product users converted to multi-product.[^165][^166]
 - **Marty Cagan.** He has stopped recommending OKRs to most companies. They were designed for firms that already run empowered product teams. Failure causes: feature teams that keep roadmaps and dates, split objectives, and absent leadership.[^167]
 - **Shreyas Doshi.** Many "execution" problems are missing strategy. Teams craft OKRs without priorities and then argue over minutiae.[^168]
-- **BTC-HB.** In a travel-company design round the interviewer asked why the candidate chose a particular goal after framing "objectives and OKRs". Know why you picked the goal, not only its wording.[^169]
+- **ISB handbook.** In a travel-company design round the interviewer asked why the candidate chose a particular goal after framing "objectives and OKRs". Know why you picked the goal as well as its wording.[^169]
 
 **Where sources disagree.** Counts (table). Grading target: re:Work 0.6 to 0.7, the playbook 1.0 for committed and about 0.7 for aspirational, Wodtke and Product Compass talk of roughly 50 percent confidence. Cagan treats OKRs as outcome objectives that replace feature roadmaps and warns that layering them on an output roadmap changes nothing.[^170]
 
@@ -940,7 +938,7 @@ Every row has one A. The decision on consent wording belongs to legal.
 - **Atlassian.** RACI says who is involved but not how the work is done, and it does not track a changing project, so pair it with stand-ups and retros.[^177]
 - **Ravi Mehta.** A hiring process with a moderator who circulates feedback and a designated decider is DACI-shaped.[^182]
 - **Class (S7).** The human side: bring engineers the problem, involve designers before requirements freeze, tell sales and support early, and bring legal and finance a reason for yes because they default to no.[^23]
-- **IIMB-CB and IIMA.** Neither teaches it. The PRD is the document that keeps customer, engineering, design and sales inputs aligned, and IIMA stresses adapting your message to each function.[^90][^183]
+- **IIMB ConceptBook and IIMA.** Neither teaches it. The PRD is the document that keeps customer, engineering, design and sales inputs aligned, and IIMA stresses adapting your message to each function.[^90][^183]
 
 **Where sources disagree.** DACI's A is Approver in Atlassian's play and Accountable in Tan's usage. Say which you mean. RACI allows several Rs but one A.
 
@@ -1027,7 +1025,7 @@ Every row has one A. The decision on consent wording belongs to legal.
 - **Shreyas Doshi.** Add a third question: at which level does this person reason, impact, execution or optics? See [Three levels of product work](#r2-prioritisation-and-delivery-frameworks~three-levels-of-product-work).[^148]
 - **Vikrama Dhiman.** Raise hard issues without being hard to work with, and push back in a way that adds value, not obstruction.[^189][^190]
 - **Gibson Biddle.** Misalignment among leaders can look like a process problem. Two executives ranked growth, engagement and monetisation in opposite orders; the fix was a forced agreement.[^108]
-- **BTC-HB and D&C.** Role-play with an engineer: do not try to talk them into your work. Give legitimate reasons, ask clarifying questions, look for why the task sits with them. A client who wants an expensive feature for little value tests whether you build it or convince them otherwise. Lin's sample: asked for three days, pulled revenue data, gave his boss a heads-up, found the VP's real concern was ad quality and proposed a policy fix.[^191][^192][^193]
+- **ISB handbook and Decode and Conquer.** Role-play with an engineer: do not try to talk them into your work. Give legitimate reasons, ask clarifying questions, look for why the task sits with them. A client who wants an expensive feature for little value tests whether you build it or convince them otherwise. Lin's sample: asked for three days, pulled revenue data, gave his boss a heads-up, found the VP's real concern was ad quality and proposed a policy fix.[^191][^192][^193]
 - **Class (S7).** Bring the problem rather than the solution, brief sales and support before launch, and bring legal and finance a reason for yes.[^23]
 
 **Where sources disagree.** Quadrant actions. The version above is the common Mendelow convention: high power with low interest is "keep satisfied", low power with high interest is "keep informed". CareerFoundry swaps them and uses new names (Players, Context setters, Subjects, Crowd). So a second source may sound reversed to you. Learn this version and say the action aloud when you place someone.[^186]
@@ -1079,7 +1077,7 @@ Risk sits at the end: defects show up in testing, when rework is costly. FMS lis
 
 **What each source adds.**
 - **IIMA.** A ten-row comparison with Agile: flow, flexibility, delivery (one release versus frequent small ones), customer involvement (start and end versus continuous), risk (late versus incremental), testing (after build versus in each sprint), documentation.[^198]
-- **IIMB-CB.** Waterfall is one discipline finishing and throwing work over the wall, against cross-functional agile teams.[^199]
+- **IIMB ConceptBook.** Waterfall is one discipline finishing and throwing work over the wall, against cross-functional agile teams.[^199]
 - **XLRI.** No overlap between phases, and a bug found at testing can derail the design. Agile principles worth quoting: early and continuous delivery, welcoming change late, working software as the measure.[^200]
 - **Melissa Perri.** Agile started because teams building for years and shipping in a big bang carried large risk and got no customer feedback until the end.[^201]
 - **Wikipedia on the history.** Benington described phased development in 1956 without the word waterfall. Royce's 1970 paper is where the diagram comes from, but he presented the sequential model as risky because testing comes last, and proposed five extra steps to cut risk. The earliest known use of the name may be 1976. I could not fetch Royce's paper itself.[^202]
@@ -1089,7 +1087,7 @@ Risk sits at the end: defects show up in testing, when rework is costly. FMS lis
 **In the interview.** The interviewer wants to hear that you choose a method by uncertainty. Place it in a "how would you run this project" answer, 30 seconds. Expect: "Is waterfall dead?" Answer: no, regulated and fixed-scope work still fits it. Old claims such as "fixing a problem early is 50 to 200 times cheaper" are industry lore, not a law.[^202]
 
 **Traps.**
-- **Gaming.** Sign-offs happen without reading, so blame has a paper trail but quality does not improve. **Fix:** review prototypes, not only documents.
+- **Gaming.** Sign-offs happen without reading, so blame has a paper trail but quality does not improve. **Fix:** review prototypes as well as documents.
 - **Waterfall with sprint labels.** Two-week "sprints" that are really design, build and test in a row. **Fix:** ship something usable each cycle or call it waterfall.
 - **Fixed scope and fixed date.** Quality gets cut at the end. **Fix:** vary one of the two.
 
@@ -1125,14 +1123,14 @@ Risk sits at the end: defects show up in testing, when rework is costly. FMS lis
 **Mini example (illustrative).** Last three sprints delivered 30, 34 and 32 points, so planning capacity is 32. Ordered backlog: A 8, B 5, C 13, D 3, E 5, F 8. Pull A, B, C, D = 29. E would reach 34, so it waits. The sprint goal covers A to D.
 
 **What each source adds.**
-- **IIMB-CB.** Scrum is lightweight and its required practice is the sprint. Four stated benefits: better quality, coping with change, better estimates with less time spent estimating, and tighter control of schedule. The 12 agile principles are an interview fallback.[^205][^207]
+- **IIMB ConceptBook.** Scrum is lightweight and its required practice is the sprint. Four stated benefits: better quality, coping with change, better estimates with less time spent estimating, and tighter control of schedule. The 12 agile principles are an interview fallback.[^205][^207]
 - **IIMA.** Agile values: working software over comprehensive documentation, responding to change over following a fixed plan. Testing runs inside each sprint.[^208][^198]
 - **FMS.** Agile gives incremental progress and rapid adaptation, but needs constant stakeholder engagement that may not be possible.[^209]
 - **Melissa Perri.** Two-week sprints, a backlog written by the product owner, the team commits to a slice, the Scrum Master coaches. Team size seven plus or minus two. The product-owner role came from Scrum, not from product management, and the usual two-day training teaches backlog and stand-ups but not experimentation. "Agile" is not "Scrum". If the meetings do not serve you, apply inspect and adapt and drop them.[^210][^211][^212][^213][^214]
 - **Marty Cagan.** A clue for a feature team: it is handed a roadmap of output with dates, an empowered product team is handed problems. Sprints can sit inside either, so ask which a team has.[^215]
-- **BTC-HB.** Reported ISB questions: fitting last-minute important items into a sprint, scrum master responsibilities, and Jira and Agile terms.[^216][^217][^82]
+- **ISB handbook.** Reported ISB questions: fitting last-minute important items into a sprint, scrum master responsibilities, and Jira and Agile terms.[^216][^217][^82]
 
-**Where sources disagree.** Sprint length wording (IIMA 1 to 4 weeks, the Guide one month or less). IIMB-CB says its project-execution chapters are advanced and optional, and most summer interviews will not ask them.[^199]
+**Where sources disagree.** Sprint length wording (IIMA 1 to 4 weeks, the Guide one month or less). The IIMB ConceptBook says its project-execution chapters are advanced and optional, and most summer interviews will not ask them.[^199]
 
 **In the interview.** The interviewer checks that you know the rhythm and can say where a PM fits. 60 seconds. Expect: "A last-minute important item arrives mid-sprint." Answer: protect the sprint goal, swap the item for equal-sized work, or move the goal with the team's agreement, and tell stakeholders the trade.
 
@@ -1216,7 +1214,7 @@ Past velocity 26, 30, 28, so plan to 28. These four stories total 18, leaving 10
 
 **Where sources disagree.** Atlassian treats Kanban as a board with optional WIP limits. The Kanban Guide treats active WIP control as a required practice.
 
-**In the interview.** Saying "work item age" shows you watch in-flight items, not only finished ones. Expect: "How do you know a Kanban board is working?" Answer: falling cycle time and a stable throughput.
+**In the interview.** Saying "work item age" shows you watch in-flight items as well as finished ones. Expect: "How do you know a Kanban board is working?" Answer: falling cycle time and a stable throughput.
 
 **Traps.**
 - **Gaming.** Cards are moved to Done before they are finished, or blockers are hidden to look fast. **Fix:** write a done definition and show blocked cards in red.
@@ -1255,7 +1253,7 @@ Past velocity 26, 30, 28, so plan to 28. These four stories total 18, leaving 10
 - **Vijay.** Make time the input rather than the output. Explore what you would do with four or eight weeks around a six-week appetite, and run Shape Up fully, since a half-done milestone model is not the same.[^233][^234]
 - **Basecamp team (2019).** Mistakes: designing in isolation, splitting front end and back end, huge "2.0" scopes, ignoring rabbit holes, working in the wrong order, grab-bag to-do lists.[^235]
 - **Marty Cagan.** Commit to outcomes, not outputs: a feature counts only if it moves its key result.[^236]
-- **IIMB-CB.** Shape Up appears only as a name on the cheat sheet of process frameworks.[^124]
+- **IIMB ConceptBook.** Shape Up appears only as a name on the cheat sheet of process frameworks.[^124]
 
 **Where sources disagree.** Basecamp wants six weeks for everything, Vijay prefers picking a plausible appetite and checking its neighbours, and Singer himself calls six weeks a maximum. Scope can flex while the team builds to fit the appetite, but Singer is clear that a project unfinished at the deadline is not extended or declared shipped.
 
@@ -1348,7 +1346,6 @@ Past velocity 26, 30, 28, so plan to 28. These four stories total 18, leaving 10
 - IIMB One Stop ConceptBook, p.80: the full page on the Spotify loop; casebook page.
 - IIMB One Stop ConceptBook, p.67: an A/B definition used in the Ship step; casebook page.
 
-
 ## User stories and acceptance criteria
 
 **What it is.** A user story says in one line who wants what and why: "As a [role], I want [goal] so that [benefit]." Acceptance criteria are the checks that decide whether the story is done. Lin says the format spread because it is concise, complete and casual: it names the user, the need and the benefit and says nothing about the solution.[^240] IIMA adds three reasons PMs use it: it keeps requirements user-focused, it gives developers context, and it lets you slice work into smaller deliverables.[^241]
@@ -1373,11 +1370,11 @@ Past velocity 26, 30, 28, so plan to 28. These four stories total 18, leaving 10
 This is three stories, not one. Slice it: send the reminder, choose a language, reply to cancel. Each ships and can be tested alone.
 
 **What each source adds.**
-- **D&C, IIMB-S, IIMB-CB.** The same template. Lin treats writing stories as the Report-needs step in CIRCLES, then ranks them for the chosen persona.[^246][^240][^34][^116]
+- **Decode and Conquer, the IIMB casebook, the IIMB ConceptBook.** The same template. Lin treats writing stories as the Report-needs step in CIRCLES, then ranks them for the chosen persona.[^246][^240][^34][^116]
 - **IIMA.** A worked chain: a story about scanning receipts leads to an OCR upload feature. Its nearest thing to acceptance criteria is the requirements list in the dark-mode PRD: a toggle, a persisted setting, accessible contrast.[^241][^247]
 - **XLRI.** In agile practice the story carries acceptance criteria and an expected time to completion, and the PRD a PM writes lists stories, metrics, acceptance criteria and business impact.[^204][^248]
-- **IIMB-CB.** Stories attach to roadmap themes and gain detail as the card nears the current column.[^249]
-- **BTC-HB.** In hardware and healthcare design rounds, interviewers also asked for functional and non-functional requirements such as availability, resilience and scalability.[^250]
+- **IIMB ConceptBook.** Stories attach to roadmap themes and gain detail as the card nears the current column.[^249]
+- **ISB handbook.** In hardware and healthcare design rounds, interviewers also asked for functional and non-functional requirements such as availability, resilience and scalability.[^250]
 - **Mike Cohn.** The template is a thinking aid, not a rule. A story has three Cs, card, conversation and confirmation, credited to Ron Jeffries, and acceptance criteria are the confirmation.[^251]
 - **Melissa Perri.** A bank product owner spent most of her time writing stories to keep developers busy while someone else talked to customers. Stories are a means; the job is the problem.[^252]
 
@@ -1409,7 +1406,7 @@ This is three stories, not one. Slice it: send the reminder, choose a language, 
 
 **Use it when.** A feature needs several teams aligned, or an interviewer asks you to "walk me through your PRD". **Skip it when.** A small change fits in a ticket. XLRI notes that some firms want formal specs and others run on whiteboard talks.[^255]
 
-**How, step by step.** Follow the IIMB-CB order, each section connecting to the next so it reads as one story.[^256]
+**How, step by step.** Follow the IIMB ConceptBook order, each section connecting to the next so it reads as one story.[^256]
 1. Problem definition, with assumptions stated early.
 2. Market and opportunity, then user research.
 3. Persona and use cases, then prioritise the use cases.
@@ -1433,18 +1430,18 @@ Write requirements you can test. "Checkout should be fast" is a wish. "P95 under
 | Rollout | 10% of clinics for two weeks |
 
 **What each source adds.**
-- **IIMB-CB.** Do not force-fit Kano or MoSCoW into the prioritisation sections; use impact and effort or whatever suits the solution.[^90]
+- **IIMB ConceptBook.** Do not force-fit Kano or MoSCoW into the prioritisation sections; use impact and effort or whatever suits the solution.[^90]
 - **IIMA.** Requirements cover functional and non-functional needs and every use case, with wireframes and technical constraints.[^257]
 - **XLRI.** An internship account lists user stories, metrics, acceptance criteria and business impact, and notes PRDs can cover hardware features.[^248]
 - **GPM.** Strategy write-ups add financial impact, a risk register, a partnerships table and a success narrative.[^258]
-- **BTC-HB.** At one ISB placement the head of product walked a candidate through his PRD for over 30 minutes. Most of the time went on metrics and why that north star.[^259]
+- **ISB handbook.** At one ISB placement the head of product walked a candidate through his PRD for over 30 minutes. Most of the time went on metrics and why that north star.[^259]
 - **Kevin Yien.** The PM draws the perimeter of the problem space and engineers and designers fill it. Show something concrete rather than asking people what they think.[^260][^261]
 - **Claire Vo.** Her template adds out of scope, a UX walkthrough and a narrative that pitches the product, which she says PMs miss.[^262]
 - **Aakash.** A modern PRD shows proof of work, ties the problem to real data, lists risks and dependencies, and uses metrics the PM controls. It is shorter than the old kind and reads more like an argument.[^263]
 
 **Where sources disagree.** Casebooks and Atlassian treat the PRD as the central alignment document. Cagan says it goes wrong when it replaces discovery, because it gives false certainty and people stop questioning it. He would write the detailed document after discovery as a communication aid.[^264] Singer says a long requirements list often falls apart when engineers meet it and prefers a shaped drawing.[^231] In an interview, say "a PRD after the discovery evidence, one page, with kill conditions".
 
-**In the interview.** Expect a deck or doc walk-through, or "how would you specify this for engineering?" Spend most of your time on metrics and trade-offs. Follow-ups seen in BTC-HB: price the feature, give a project plan, name the lifecycle phases.[^265]
+**In the interview.** Expect a deck or doc walk-through, or "how would you specify this for engineering?" Spend most of your time on metrics and trade-offs. Follow-ups seen in ISB's handbook: price the feature, give a project plan, name the lifecycle phases.[^265]
 
 **Traps.**
 - **Written to justify.** The PRD follows the decision and uses a flattering metric. **Fix:** write the success metric and kill condition before building.
@@ -1465,7 +1462,7 @@ Write requirements you can test. "Checkout should be fast" is a wish. "P95 under
 
 ## Roadmap
 
-**What it is.** A picture of order and intent. IIMB-CB says anyone should be able to read what you are doing, why, and how it ties to the OKRs. XLRI calls it a long-term plan of what, roughly when, and by whom, and files OKR-based, theme-based and Gantt roadmaps as the three to name.[^160][^255][^40] Driving it is a daily PM duty.[^266]
+**What it is.** A picture of order and intent. The IIMB ConceptBook says anyone should be able to read what you are doing, why, and how it ties to the OKRs. XLRI calls it a long-term plan of what, roughly when, and by whom, and files OKR-based, theme-based and Gantt roadmaps as the three to name.[^160][^255][^40] Driving it is a daily PM duty.[^266]
 
 **Use it when.** Teams and leadership need to see the sequence and the reasons. **Skip it when.** You have no goal yet. A roadmap sits under strategy and above goals, and Mehta says to define top down and debug bottom up.[^267]
 
@@ -1476,7 +1473,7 @@ Write requirements you can test. "Checkout should be fast" is a wish. "P95 under
 4. Mark real external dates and treat them as [commitments](#r2-prioritisation-and-delivery-frameworks~opportunity-backlog-and-commitments).
 5. Leave slack for bugs and surprises, and revisit about every quarter.[^4]
 
-**Formula or scale.** In an IIMB-S roadmap answer the horizons are 3, 6 and 18 months: immediate enhancements, then business metrics and objectives, then business-model levers. If a question may need success metrics, ask, and offer a mix of positive and negative ones.[^269]
+**Formula or scale.** In a roadmap answer from the IIMB casebook, the horizons are 3, 6 and 18 months: immediate enhancements, then business metrics and objectives, then business-model levers. If a question may need success metrics, ask, and offer a mix of positive and negative ones.[^269]
 
 **Mini example (illustrative).** A lab-test app has 24 squad-weeks this quarter.
 
@@ -1489,14 +1486,14 @@ Write requirements you can test. "Checkout should be fast" is a wish. "P95 under
 Only the state health-ID listing gets a date, because the state sets it. The other 11 weeks hold bugs, tech debt and one experiment.
 
 **What each source adds.**
-- **IIMB-CB.** Cards in the theme version gain detail as they move toward current.[^270]
+- **IIMB ConceptBook.** Cards in the theme version gain detail as they move toward current.[^270]
 - **IIMA.** Split fixes into what ships after a test and what goes to the longer roadmap. Roll out the winner to 100 percent and park the rest.[^271]
 - **Janna Bastow.** Her Gantt roadmaps never landed on time because dates on everything are a guess; the further out you plan, the more you make up. Real dates still go on, with buffer and an earlier soft launch.[^272][^273][^274]
 - **Marty Cagan.** A feature team gets a roadmap of output with dates. An empowered team gets problems and is judged on whether they are solved: time to money, not time to market.[^215][^275]
 - **Itamar Gilad.** Use outcome roadmaps, such as "by October reduce churn", because a release date kills learning.[^73]
 - **Jiaona Zhang.** A roadmap is a story with themes, not a spreadsheet of scored projects.[^44]
 - **Kevin Weil.** At a fast AI company, quarterly roadmaps are not shipped as written. The value is a pause to review, learn and check dependencies.[^127]
-- **Aakash.** Spreadsheets are the most common real form. The free preview points to the same pitfalls: ignoring design and research capacity, dates that become promises, and a build trap (paywalled, preview only).[^276]
+- **Aakash.** Spreadsheets are the most common real form. The free preview points to the same pitfalls: ignoring design and research capacity, dates that become promises, and a build trap.[^276]
 
 **Where sources disagree.** Cagan treats a feature roadmap as the core problem; Aakash calls feature roadmaps acceptable as communication tools. Bastow and Gilad drop dates; Cagan allows high-integrity commitments.[^236][^276] Say which role you give the roadmap.
 
@@ -1539,7 +1536,7 @@ Only the state health-ID listing gets a date, because the state sets it. The oth
 | Report delay complaints | Hindi reports for Tier 2 users | Insurance claims for home tests |
 
 **What each source adds.**
-- **IIMB-CB.** The theme version has current, near-term and future columns, with no dates.[^270]
+- **IIMB ConceptBook.** The theme version has current, near-term and future columns, with no dates.[^270]
 - **Teresa Torres.** The format is often filled with features and still read as a promise. She suggests Now as solutions in progress, Next as opportunities from discovery, and Later as outcomes.[^281]
 - **Cagan.** The roadmap shows direction and OKRs carry commitment.[^280][^236]
 
@@ -1589,7 +1586,7 @@ Only the state health-ID listing gets a date, because the state sets it. The oth
 The split is a prompt, not a prescription.
 
 **What each source adds.**
-- **IIMB-CB.** The same page ties B2B growth to phases: first 10 customers, 10 to 100, and 100 plus, with the long-term share of the roadmap rising from 10 to 30 percent, to 30 to 60, to 60 to 100. Read from the image, so treat the numbers as approximate.[^282]
+- **IIMB ConceptBook.** The same page ties B2B growth to phases: first 10 customers, 10 to 100, and 100 plus, with the long-term share of the roadmap rising from 10 to 30 percent, to 30 to 60, to 60 to 100. Read from the image, so treat the numbers as approximate.[^282]
 - **Paul Adams.** A second audit: how much of the roadmap is differentiation and how much is table stakes, judged from the customer's side.[^91][^283]
 
 **In the interview.** Use it as a quick check when you present a roadmap: "I have mixed the work so it is not all features." About 20 seconds.
@@ -1674,7 +1671,7 @@ Guardrails: payment success within 0.5 points of the 97.0% baseline, crash-free 
 
 **What each source adds.**
 - **IIMA.** A/B outcomes decide the step: success means roll out to 100 percent, failure means scrap and record the lesson, inconclusive means form a new hypothesis. Set a counter-metric and the sample size beforehand.[^291][^292] On mobile, a non-forced update leaves older app versions talking to a backend that may no longer support them; check that rollback is possible, and ship a hot-fix when it is not.[^293][^294]
-- **IIMB-CB.** An A/B test splits users into two groups and rolls out the winner. FMS's foreword promises an A/B section the book lacks.[^160][^295]
+- **IIMB ConceptBook.** An A/B test splits users into two groups and rolls out the winner. FMS's foreword promises an A/B section the book lacks.[^160][^295]
 - **BTC.** The winning Flipkart deck had a phased rollout slide with limited capacity first. The interview version: pilot in the pools likeliest to adopt, A/B in comparable pools, read the metrics, widen.[^296][^297]
 - **Pete Hodgson.** A kill switch is a long-lived ops toggle, like a manually operated circuit breaker. Stale toggles pile up and need expiry dates.[^298]
 - **Matt MacInnis.** A forgotten temporary flag left a new install on a blank screen.[^299]
@@ -1725,7 +1722,7 @@ Guardrails: payment success within 0.5 points of the 97.0% baseline, crash-free 
 **Traps.**
 - **Marketing on engineering's date.** **Fix:** tie spend to live status.
 - **A soft launch with no exit number.** **Fix:** write the hard-launch trigger first.
-- **Soft launch in the easy market.** **Fix:** include a Tier 2 city, not only metros.
+- **Soft launch in the easy market.** **Fix:** include a Tier 2 city as well as metros.
 
 ::: say
 "I would soft launch in two cities with no announcement, and go wide when repeat booking passes 25 percent. Marketing starts from the live date."
@@ -1735,7 +1732,6 @@ Guardrails: payment success within 0.5 points of the 97.0% baseline, crash-free 
 - [Lenny's Podcast, Janna Bastow, 00:28:59](https://www.youtube.com/watch?v=W3cvqPCGcck&t=1739s): soft and hard launch in practice; podcast.
 - XLRI Prometheus PM Casebook 2025, p.71: launch design questions; casebook page.
 - IIMA ProdMan PrepBook 2025-26, p.206: pre, launch and post phases; casebook page.
-
 
 ## Pre-mortem
 
@@ -1750,7 +1746,7 @@ Guardrails: payment success within 0.5 points of the 97.0% baseline, crash-free 
 4. Go round the room. Each person gives a top reason first and a different one on later turns, starting with the team leader. The output is a list of showstoppers.
 5. Rate each on likelihood, impact and ease of prevention, then assign actions.
 
-Product-team version: invite data science, legal, finance, privacy and support too, not only PM, design and engineering. Sort concerns into tigers, paper tigers and elephants. Tag each tiger Launch-blocking, Fast-follow or Track.[^315]
+Product-team version: invite data science, legal, finance, privacy and support too, as well as PM, design and engineering. Sort concerns into tigers, paper tigers and elephants. Tag each tiger Launch-blocking, Fast-follow or Track.[^315]
 
 **Formula or scale.** Risk score = likelihood x impact, each 1 to 5. Klein's refinement adds ease of prevention as a third rating.
 
@@ -1769,9 +1765,9 @@ Product-team version: invite data science, legal, finance, privacy and support t
 - **Shreyas Doshi.** The genius is the opening prompt, which makes it safe to say what people feared. A tiger is a real threat, a paper tiger looks scary but is not, an elephant is the problem nobody names. Each person picks the scariest tiger someone else raised, which works as a vote, and the leader prioritises.[^316][^317][^318][^319][^320]
 - **Annie Duke.** A pre-mortem on its own rarely changes the plan. Use it to extract [Kill criteria](#r2-prioritisation-and-delivery-frameworks~kill-criteria).[^321]
 - **Brian Tolkin.** Opendoor keeps a pre-mortem section in its standard product review template.[^322]
-- **IIMB-CB and GPM.** The Pitfalls principle: know what could fail, plan edge cases and weigh trade-offs. Output goes to a [Risk register](#r2-prioritisation-and-delivery-frameworks~risk-register).[^323][^324]
+- **IIMB ConceptBook and GPM.** The Pitfalls principle: know what could fail, plan edge cases and weigh trade-offs. Output goes to a [Risk register](#r2-prioritisation-and-delivery-frameworks~risk-register).[^323][^324]
 - **IIMA.** Four risk buckets to prompt failure stories: external factors (scan with PESTEL), use risks, product risks, and switching or exit costs. Fintech compliance left late and weak health-data consent are sector prompts.[^307][^325][^326]
-- **BTC-CC and D&C.** Okta winners asked why the company was not already doing the idea and had a teammate play devil's advocate. Lin says to rank risks with a stated criterion, because a pick with no basis looks arbitrary.[^327][^328]
+- **ISB session on case competitions and Decode and Conquer.** Okta winners asked why the company was not already doing the idea and had a teammate play devil's advocate. Lin says to rank risks with a stated criterion, because a pick with no basis looks arbitrary.[^327][^328]
 
 **Where sources disagree.** Klein gives two minutes of silent writing and starts the round with the leader. The product-team version randomises the first speaker so seniors do not dominate. Doshi ranks by team vote, the table above by score. Use his labels to collect and the table to rank.[^315]
 
@@ -1858,7 +1854,7 @@ Product-team version: invite data science, legal, finance, privacy and support t
 Privacy-sensitive features list consent in the mitigation column.[^333]
 
 **What each source adds.**
-- **IIMB-CB.** Close a design answer with the trade-offs of the chosen solution.[^334]
+- **IIMB ConceptBook.** Close a design answer with the trade-offs of the chosen solution.[^334]
 - **GPM.** A strategy write-up may add financial impact and a partnerships table next to the register.[^258]
 
 **In the interview.** End a long answer with three risks and a mitigation each. About 30 seconds.
@@ -1877,7 +1873,7 @@ Privacy-sensitive features list consent in the mitigation column.[^333]
 
 ## Build, buy or partner
 
-**What it is.** A choice about how to get a capability: write it yourself, license it, or work with another company, often on revenue share. D&C ends a LinkedIn answer by saying the PM team can choose build, buy or partner for each product improvement, with partnering with a developer platform as one example.[^335]
+**What it is.** A choice about how to get a capability: write it yourself, license it, or work with another company, often on revenue share. Decode and Conquer ends a LinkedIn answer by saying the PM team can choose build, buy or partner for each product improvement, with partnering with a developer platform as one example.[^335]
 
 **Use it when.** A team asks "should we build this?". **Skip it when.** It is your core differentiator, which you build.
 
@@ -1900,15 +1896,15 @@ Privacy-sensitive features list consent in the mitigation column.[^333]
 Partner beats buy until fees reach about Rs 4.4 crore a year (2.0 divided by 0.45). Comparing run cost alone would put the switch at Rs 4 crore, which ignores the setup fee. Build beats buy only after about 8 years at these numbers (the Rs 1.6 crore upfront gap divided by Rs 0.2 crore a year saved). Build only if video becomes core.
 
 **What each source adds.**
-- **D&C.** A taxi incumbent compared partnering with the rival app, building its own app, or launching an SMS service. It scored them on tech competence risk, who owns the customer, and reach, then proposed partner first and build later.[^338]
-- **GPM and IIMB-CB.** List pros and cons of entering, then stage the decision as enter, partner first. An acquisition is compared on a weighted scorecard. Joint venture and M&A are the "how" options in market entry.[^339][^100][^340]
+- **Decode and Conquer.** A taxi incumbent compared partnering with the rival app, building its own app, or launching an SMS service. It scored them on tech competence risk, who owns the customer, and reach, then proposed partner first and build later.[^338]
+- **GPM and the IIMB ConceptBook.** List pros and cons of entering, then stage the decision as enter, partner first. An acquisition is compared on a weighted scorecard. Joint venture and M&A are the "how" options in market entry.[^339][^100][^340]
 - **IIMA.** A buy ladder: IaaS gives control and responsibility, PaaS gives developer speed, SaaS is ready-made. Low-code brings speed and cost gains with lock-in, scale ceilings and shadow-IT risk. For vendor dependence, building a data centre means high capital and a risk the demand cools.[^341][^342][^104]
 - **Austin Hay.** Ask "build and buy". A firm wanted to build an A/B testing tool, and a financial model showed buying it cheaply and using builders on products around it earned more.[^343][^344]
 - **Marily Nika.** Packaged datasets give you everyone's quality. Collect your own when quality is the edge.[^345]
 - **Marty Cagan.** A partner route must survive business-viability tests: go-to-market fit, partner contracts, compliance, and affordable acquisition and monetisation.[^346]
 - **Aakash.** Build what creates your moat, buy the rest. He lists total cost of ownership with opportunity cost, and warns about underestimating maintenance and lock-in with no switching plan. Treat his figures as heuristics.[^337]
 
-**Where sources disagree.** AKF requires four yes answers to build; Aakash weighs a moat checklist and team capacity. Neither treats partner as a separate third option. I define partner as a revenue share or co-delivery where you share data and customers, and the answer should state who owns the customer relationship. Earlier versions of this card said the books do not cover the choice; D&C does, in a small way.
+**Where sources disagree.** AKF requires four yes answers to build; Aakash weighs a moat checklist and team capacity. Neither treats partner as a separate third option. I define partner as a revenue share or co-delivery where you share data and customers, and the answer should state who owns the customer relationship. Earlier versions of this card said the books do not cover the choice; Decode and Conquer does, in a small way.
 
 **In the interview.** Expect "should we build this ourselves?" Say core or context first, then the three-year cost, then the trigger to revisit. 60 seconds.
 
@@ -1994,12 +1990,12 @@ IIMA ProdMan PrepBook 2025-26, p.285: IIMA recommended option 5 immediately, bec
 - **Fowler, quadrant.** Debt differs by intent: prudent and deliberate (a knowing shortcut for a release), reckless and deliberate (quick and dirty, no plan), reckless and inadvertent (the team does not know better), prudent and inadvertent (you learn the better design only after building).[^350]
 - **Aakash.** Three types: deliberate for speed, accidental from changing technology, and rot from piling on features. Prioritise "just enough": acute or systemic, blocks other work, hurts morale. Let developers estimate.[^349]
 - **IIMA.** Interest shows in engineering-health dashboards, such as build times and deployment frequency. SLOs and error budgets put a number on reliability that you can trade against features.[^351][^352][^353]
-- **IIMB-CB.** The balanced roadmap has a tech backlog and a sustenance bucket so upkeep has a protected share. See [Balanced roadmap buckets](#r2-prioritisation-and-delivery-frameworks~balanced-roadmap-buckets).[^124]
+- **IIMB ConceptBook.** The balanced roadmap has a tech backlog and a sustenance bucket so upkeep has a protected share. See [Balanced roadmap buckets](#r2-prioritisation-and-delivery-frameworks~balanced-roadmap-buckets).[^124]
 - **Marty Cagan.** A common strategy failure is committing teams beyond 100 percent of capacity, counting maintenance and debt, leaving no room for the chosen outcome. Ask engineers about debt before promising dates.[^354][^285]
 - **Gaurav Misra.** For a start-up, debt is a mortgage on a future engineer and how you outrun bigger firms. Each piece costs roughly one or two percent of daily time, and with too much you spend 80 to 90 percent of capacity on interest.[^355][^122]
 - **Ryan Singer.** Engineering orgs can drift into refactoring all day; leaders must at some point choose to build what moves the needle.[^356]
 
-**Where sources disagree.** How much capacity to give it. Misra's team dedicates a whole quarter to infrastructure and debt. Aakash gives no standard percentage, and reports that Google teams spend about a month a year on scalability and debt, which is my arithmetic for about 8 percent. I could not find support in the sources for a fixed 20 percent reserve, so I dropped it.[^357][^349]
+**Where sources disagree.** How much capacity to give it. Misra's team dedicates a whole quarter to infrastructure and debt. Aakash gives no standard percentage, and reports that Google teams spend about a month a year on scalability and debt, which is my arithmetic for about 8 percent. No source supports a fixed 20 percent reserve, so I dropped it.[^357][^349]
 
 **In the interview.** Expect "how do you prioritise tech debt against features?" Say: give each item a symptom and a number, rank it with the same tool as features, and ask engineering for sizes.
 
@@ -2029,7 +2025,7 @@ A: (Reach x Impact x Confidence) / Effort. IIMA uses impact 3, 2, 1, 0.5 while I
 Q: A sponsor lowers effort from 4 to 2 and raises confidence from 50 to 100 percent. What happens to a RICE score?
 A: It rises fourfold with no change to the feature. Have a neutral person set confidence from evidence and engineering size effort. See [Confidence meter and GIST](#r2-prioritisation-and-delivery-frameworks~confidence-meter-and-gist).[^67]
 Q: How do ICE multiplied and ICE averaged differ?
-A: IIMA, IIMC and XLRI multiply, and IIMB-CB's text says average while its worked example multiplies. A 10, 10, 1 idea scores 100 multiplied against 125 for 5, 5, 5, but 7 against 5 averaged. See [ICE](#r2-prioritisation-and-delivery-frameworks~ice).[^358]
+A: IIMA, IIMC and XLRI multiply, and the IIMB ConceptBook's text says average while its worked example multiplies. A 10, 10, 1 idea scores 100 multiplied against 125 for 5, 5, 5, but 7 against 5 averaged. See [ICE](#r2-prioritisation-and-delivery-frameworks~ice).[^358]
 Q: When does MoSCoW break, and how do you fix it?
 A: When every request becomes a Must. The DSDM guideline keeps Must effort at about 60 percent of capacity; write a Won't list and make each sponsor say what leaves. See [MoSCoW](#r2-prioritisation-and-delivery-frameworks~moscow).[^78]
 Q: A job costs Rs 6 lakh a week of delay and takes 2 weeks. Another costs Rs 10 lakh a week and takes 5. Which first by WSJF?
@@ -2065,7 +2061,6 @@ Cited: 96 web sources, 122 podcast moments, 0 subscriber articles (all in the fo
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
-
 
 [^1]: IIMB One Stop ConceptBook, p.30
 [^2]: IIMA ProdMan PrepBook 2025-26, p.30

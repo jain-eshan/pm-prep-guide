@@ -19,10 +19,6 @@ tags: [industry-playbook, food-delivery]
 
 Part of the [Food delivery and restaurants](#i05-food-delivery-restaurants) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 - **Anuj Rathi, formerly Swiggy (seven years), on Lenny's Podcast, 7 Dec 2023.** In a marketplace, every lever on one side stretches the other two, so big bets work better than OKRs per lever; also describes writing product FAQs that force teams to think about restaurant and delivery partner effects. Paraphrased.[^1]
@@ -30,7 +26,6 @@ Researched Oct to Nov 2026 from public sources.
 - **Swiggy management, Q2 FY27 shareholder letter, 22 Oct 2026.** Says Toing could lift growth to 25 to 30%, and that Bolt and 99 Store are over 25% of food volume.[^3]
 - **Bengaluru restaurant associations, 29 Jul 2026.** Over 1,000 owners (PC Rao named for the hotels and restaurants body) threatened a boycott from 15 August and listed six demands.[^4]
 - **Rapido, via OfficeChai and The Week, Aug 2026.** Ownly says it holds close to 10% in Bengaluru; The Week gives 7 to 10% and 40,000 orders.[^5][^6]
-
 
 ::: sources
 Built on:

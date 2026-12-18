@@ -25,18 +25,18 @@ answer_status: none
 
 # Design one loyalty programme for the whole Tata group
 
-In 30 minutes, practise turning a vague loyalty brief into one number a group of brands can move, then working out who pays when a point earned at one brand is spent at another. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+It's tempting to start a loyalty brief with points and tiers. You'll practise turning this one into a number a group of brands can move, then working out who pays when a point earned at one brand is spent at another. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "The Tata group wants its customers to stay loyal to its brands. Design one loyalty programme for the whole group, and tell us how you would build it and move people over from the programmes that run today."
 
-**Setting.** Company: Tata group. The prompt is go-to-market case GTM05 in the IIM Ahmedabad (IIMA) ProdMan PrepBook, written here in our own words.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Retail, FMCG and supply chain brief](#i23-retail-fmcg-supply-chain) covers how retail loyalty earns its keep.
+**Setting.** Company: Tata group. The prompt is go-to-market case GTM05 in the IIM Ahmedabad (IIMA) ProdMan PrepBook, written here in our own words.[^1] Take 30 minutes, the length of a typical campus case. For how retail loyalty pays for itself, read the [Retail, FMCG and supply chain brief](#i23-retail-fmcg-supply-chain).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -59,20 +59,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About fifteen minutes in: "The chief financial officer says rewards are capped at 2% of sales, yet about ₹800 crore of old points is already owed. Does your plan still fit?" A strong candidate separates a debt the brands already carry from new reward cost, honours old points on a schedule, keeps new earning inside the cap, and cuts bonuses before breaking a promise to customers.
+- About fifteen minutes in: "The chief financial officer says rewards are capped at 2% of sales, yet about ₹800 crore of old points is already owed. Does your plan still fit?" A strong candidate separates a debt the brands already carry from new reward cost. They honour old points on a schedule, keep new earning inside the cap, and reduce bonuses before breaking a promise to customers.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you turn "loyalty" into a number the group can move before you design any points. Then whether you handle the hard parts of a shared currency: who pays, and what happens to old balances.
+What number would tell you that loyalty went up? The interviewer wants that settled before you design any points. After that come the hard parts of a shared currency, which are who pays and what happens to old balances.
 
 ### 2. The shape of a good answer
 
@@ -88,12 +87,12 @@ Whether you turn "loyalty" into a number the group can move before you design an
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| What loyalty means | Sign-ups, spend, repeat inside a brand, buying across brands | A goal the group named, written as a number with a baseline |
-| Which members first | Everyone, sleeping members, big-ticket buyers, active one-brand buyers | The group that moves the goal at the lowest cost, with purchase frequency in the reason |
-| Points structure | One group currency, brand points with a conversion bridge, group tiers on top of brand points | A criterion stated first, then each option judged on it |
-| Old balances | Convert, let them expire, or honour them on a schedule | No customer sees a balance vanish, and the plan says when the cash goes out |
+| What loyalty means | Sign-ups, spend, repeat inside a brand, buying across brands | The group named the goal, and you wrote it as a number with a baseline |
+| Which members first | Everyone, sleeping members, big-ticket buyers, active one-brand buyers | They move the goal at the lowest cost, and purchase frequency is part of your reason |
+| Points structure | One group currency, brand points with a conversion bridge, group tiers on top of brand points | You stated a criterion first, then judged each option on it |
+| Old balances | Convert, let them expire, or honour them on a schedule | No customer sees a balance vanish, and your plan says when the cash goes out |
 
 ### 4. Numbers worth reaching for
 
@@ -104,14 +103,14 @@ Whether you turn "loyalty" into a number the group can move before you design an
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to size members by activity and cross-brand buying before designing anything, and find where the gap sits. They pick a first group on what it costs to move them and how often they buy, and say why the others wait. They state a criterion before comparing point designs. Under pressure from a brand head or finance, they keep the structure and change the rules around it. They refuse to break a promise on points already earned.
+Strong answers tend to size members by activity and cross-brand buying before designing anything, and find where the gap is. They pick a first group on what it costs to move them and how often they buy, and say why the others wait. They state a criterion before comparing point designs. Under pressure from a brand head or finance, they keep the structure and change the rules around it, but they don't break a promise on points already earned.
 
 ### 6. Traps
 
 - Earn and burn rules before a goal: ask what success is, then write it as a number.
-- Starting with the whole base or the sleepers: waking someone costs more than nudging an active buyer. Say who you leave out.
-- One structure, no options: compare at least two on a criterion you named first.
-- Ignoring who pays: a point spent at another brand is a cost to that brand. Name the clearing and the single ledger.
+- Starting with the whole base or the sleepers: waking someone costs more than nudging an active buyer, so say who you leave out.
+- One structure and nothing to compare it with: set out at least two, and judge them on a criterion you gave first.
+- Ignoring who pays: a point spent at another brand is a cost to that brand, so explain the clearing and the single ledger.
 - A target with no baseline: ask how many active members buy from two brands today, and set the target from there.
 
 ### 7. Check yourself after you try it
@@ -127,13 +126,13 @@ Strong answers tend to size members by activity and cross-brand buying before de
 
 ## Score yourself
 
-This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business model fluency | "Points make customers loyal" | Ties the reward cap and the point's value to who pays and what a second-brand buyer is worth |
 | Market picture accuracy | Treats a car and a coffee the same | Uses purchase frequency across brands to decide who joins first and what waits |
-| Decision quality | Lists point types with no pick | Picks one structure on a criterion, answers the brand head, and names the signal that would change it |
+| Decision quality | Lists point types with no pick | Picks one structure on a criterion, answers the brand head, and says which signal would change it |
 | Structural clarity | Jumps from segments to features to launch | Goal, customer, structure, economics, build, launch, each feeding the next |
 | Genuine point of view | A points scheme any retailer could run | A stated view on what a group programme can do that one brand's cannot, with the reason |
 

@@ -19,13 +19,9 @@ tags: [industry-playbook, healthtech-and-pharma]
 
 Part of the [Healthcare and pharma](#i19-healthcare-pharma) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts that candidates report in the BTC Handbook 2026 and the casebooks, plus a few written for this guide, all reworded. Rows marked "Reported" come from candidate write-ups on the page named; the handbook groups them by interview year (2026 section from page 69, 2025 from 95, 2024 from 123, 2023 from 147, 2022 from 161), and where an excerpt does not show the company, the row says so. Rows marked "Handbook practice list" are the book's own drills, "Casebook prompt" rows come from a casebook list or worked case, and "Own seed question" rows are the guide's and not reported anywhere. No book holds answers, so every way in here is this guide's own. Page numbers are the PDF page numbers.
+If a row says "Reported", a candidate says they were asked it, and you can see where. The rest are practice questions from handbooks, casebooks and Aced, plus some added here, and each row is labelled. Page numbers are the PDF page numbers.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -60,11 +56,11 @@ These are prompts that candidates report in the BTC Handbook 2026 and the casebo
 | 29 | Design | Senior citizens need digital health most but cannot use the apps: close the adoption gap | Casebook prompt, IIMA prep book (health tech practice themes) | IIMA ProdMan PrepBook 2025-26, p.173 |
 | 30 | Design | Develop a health and fitness app for smartphone users in urban India, as a first-time startup | Casebook worked case, IIMA | IIMA ProdMan PrepBook 2025-26, p.251 |
 | 31 | GTM | Go-to-market for a social fitness app with challenges, shared workouts and wearable sync, launching first in India | Casebook worked case, IIMA | IIMA ProdMan PrepBook 2025-26, p.261 |
-| 32 | Pricing | Price a monthly chronic-care plan (blood pressure and diabetes) for families in Tier 2 and 3 towns | Own seed question | own seed, not reported |
-| 33 | AI | Design an AI scribe for small clinics: what it does, where a doctor must sign, and how you keep it safe | Own seed question | own seed, not reported |
-| 34 | Metrics | Set the north star and guardrails for an e-pharmacy such as Tata 1mg or Apollo 24/7 | Own seed question | own seed, not reported |
-| 35 | Estimation | Estimate how many medicine orders an e-pharmacy gets in a day in a Tier 2 city of 10 lakh people | Own seed question | own seed, not reported |
-| 36 | RCA | Teleconsult cancellations and no-shows rose 20 percent in two weeks and app-store reviews are turning negative | Own seed question | own seed, not reported |
+| 32 | Pricing | Price a monthly chronic-care plan (blood pressure and diabetes) for families in Tier 2 and 3 towns | Practice | Practice, not reported |
+| 33 | AI | Design an AI scribe for small clinics: what it does, where a doctor must sign, and how you keep it safe | Practice | Practice, not reported |
+| 34 | Metrics | Set the north star and guardrails for an e-pharmacy such as Tata 1mg or Apollo 24/7 | Practice | Practice, not reported |
+| 35 | Estimation | Estimate how many medicine orders an e-pharmacy gets in a day in a Tier 2 city of 10 lakh people | Practice | Practice, not reported |
+| 36 | RCA | Teleconsult cancellations and no-shows rose 20 percent in two weeks and app-store reviews are turning negative | Practice | Practice, not reported |
 
 ### A way into each question
 
@@ -132,7 +128,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* User, moment, three ideas, pick, metric, risk.
 
 **Q17. Fitness channel for Netflix (Design).**
-- *Way in.* The user already has a screen and a sofa. Stance: make the habit, not just the catalogue.
+- *Way in.* The user already has a screen and a sofa. Stance: build the habit as well as the catalogue.
 - *Breaks down with.* User, moment, three ideas, pick, metric, risk.
 
 **Q18. Fitness app notifications: edge cases (Improve).**
@@ -426,7 +422,7 @@ Q: Why does the buyer not equal the user in health?
 A: A patient uses the product, but a family, scheme or insurer pays and a doctor decides, so a product has to win three trusts. See What job the industry does.
 
 Q: What is the legal state of Indian e-pharmacy?
-A: The 2018 draft rules were never finalised, so sellers work under existing drug rules and state licences; treat it as unsettled. See Rules and regulators.
+A: The 2018 draft rules were never finalised, so sellers work under existing drug rules and state licences, and the position is unsettled. See Rules and regulators.
 :::
 
 ::: sources

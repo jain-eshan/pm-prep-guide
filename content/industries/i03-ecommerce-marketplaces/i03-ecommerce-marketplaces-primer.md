@@ -21,10 +21,6 @@ Part of the [E-commerce and marketplaces](#i03-ecommerce-marketplaces) brief.
 
 Full breakdowns: [Amazon](#i03-ecommerce-marketplaces-companies~amazon), [Flipkart](#i03-ecommerce-marketplaces-companies~flipkart), [Meesho](#i03-ecommerce-marketplaces-companies~meesho), [Shopify](#i03-ecommerce-marketplaces-companies~shopify) and [Walmart](#i03-ecommerce-marketplaces-companies~walmart). [Short cards](#i03-ecommerce-marketplaces-companies~short-cards) for 11 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -63,7 +59,7 @@ In India the platform does a second job. For a first-time online buyer in a smal
 | Merchant software | Merchant | Shopify subscription solutions $802M, up 22% (Q2 2026) |[^6] |
 | Logistics and ad fees under zero commission | Seller | Meesho marketplace revenue ₹4,120 crore on NMV of ₹12,911 crore, about 32% (derived, Q2 FY27) |[^7] |
 
-Two reading notes. First, a platform's "take rate" depends on what it counts. Etsy's 26.2% bundles marketplace fees, ads, payments and shipping. eBay does not disclose a take rate, and revenue over GMV works out to about 13.8% in Q3 2026 (calculated).[^8] Second, Meesho's 32% is revenue over net merchandise value, not a commission rate. The company charges no commission, so the revenue is mostly logistics fees and seller ad spend. Treat it as a derived ratio, not a rate card.
+Two reading notes. First, a platform's "take rate" depends on what it counts. Etsy's 26.2% bundles marketplace fees, ads, payments and shipping. eBay does not disclose a take rate, and revenue over GMV works out to about 13.8% in Q3 2026 (calculated).[^8] Second, Meesho's 32% is revenue over net merchandise value, not a commission rate. The company charges no commission, so the revenue is mostly logistics fees and seller ad spend. It is a derived ratio rather than a rate card.
 
 <figure class="chart"><figcaption><b>Amazon&#x27;s revenue lines, Q3 2026 (quarter to 30 Sep, $ billion)</b> <em>$ billion</em><span class="cs"> Net sales by line in Amazon's third-quarter 2026 release. Total net sales were $201.9 billion, up 12%. Physical stores and other lines are left off.[^9]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Amazon&#x27;s revenue lines, Q3 2026 (quarter to 30 Sep, $ billion) ($ billion)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">20.0</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">40.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">60.0</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">80.0</text><text class="ax" x="146" y="45.0" text-anchor="end">Online stores</text><rect class="bar s1" x="152" y="24.9" width="417.9" height="30.7"/><text class="vl" x="573.9" y="44.0">68.5</text><text class="ax" x="146" y="91.0" text-anchor="end">AWS</text><rect class="bar s1" x="152" y="70.9" width="280.6" height="30.7"/><text class="vl" x="436.6" y="90.0">46.0</text><text class="ax" x="146" y="137.0" text-anchor="end">3P seller</text><rect class="bar s1" x="152" y="116.9" width="283.6" height="30.7"/><text class="vl" x="439.6" y="136.0">46.5</text><text class="ax" x="146" y="183.0" text-anchor="end">Advertising</text><rect class="bar s1" x="152" y="162.9" width="119.6" height="30.7"/><text class="vl" x="275.6" y="182.0">19.6</text><text class="ax" x="146" y="229.0" text-anchor="end">Subscriptions</text><rect class="bar s1" x="152" y="208.9" width="85.4" height="30.7"/><text class="vl" x="241.4" y="228.0">14.0</text></svg><div class="cn">The slowest line is the first-party store (up 2%); advertising and seller services carry the growth.</div></figure>
 
@@ -295,7 +291,7 @@ rows:
 | Shopify | GMV $115.6B, up 32% | Q2 2026 |[^6] |
 | Others | eBay GMV $23.2B (Q3 2026); Mercado Libre GMV about $22B (Q2 2026); Etsy GMS $2.65B (Q3 2026) | As stated |[^8][^25][^4] |
 
-Do not compare these rows like for like. GMV is gross, NMV is net of returns and cancellations, and net sales is accounting revenue. The research could not open a 2026 market share estimate for India, so the two share rows are stale: one is three years old and the other is undated. If an interviewer asks for the leader, say Flipkart on overall volume, Meesho on orders and users, and Amazon on premium and Prime.
+Do not compare these rows like for like. GMV is gross, NMV is net of returns and cancellations, and net sales is accounting revenue. The two share rows are stale: one is three years old and the other is undated. If an interviewer asks for the leader, say Flipkart on overall volume, Meesho on orders and users, and Amazon on premium and Prime.
 
 Annual scale: Redseer projects India's online retail GMV to cross USD 90 billion in 2026, up 22 to 24%, after about USD 38 billion in the first half. Grocery has overtaken mobiles as the second-largest category after fashion. This is full-year GMV, not the festive-sale figure above.[^26]
 
@@ -339,7 +335,7 @@ A foreign-owned platform still cannot hold inventory sold to Indian consumers. S
 
 #### 7. Still pending
 
-The Competition Commission of India investigation into Amazon and Flipkart on preferred sellers and deep discounting has been in litigation since 2020 and a search turned up no later outcome[^32]. Compliance with the ranking and audit rules is the open item for January.
+The Competition Commission of India investigation into Amazon and Flipkart on preferred sellers and deep discounting has been in litigation since 2020, with no later outcome that I could find[^32]. Compliance with the ranking and audit rules is the open item for January.
 
 ### Feature and product stack
 
@@ -378,9 +374,9 @@ Not researched for this industry: reviews and Q&A systems, returns portals and r
 
 **Large brands and exporters.** Brands want rank, ads and brand protection. Exporters gained a route in September 2026 when export-only inventory was allowed for foreign-funded marketplaces (see 2027 rules).
 
-**Creators and resellers.** Flipkart's Creator Studio turns a catalogue into content. The research did not find a reseller count the research could confirm.
+**Creators and resellers.** Flipkart's Creator Studio turns a catalogue into content.
 
-**Out of scope for this primer.** Women sellers and resellers as a segment, teens and children as buyers, senior buyers, rural buyers on feature phones, and business-to-business buyers (Flipkart Wholesale, Amazon Business). A search turned up no source checked that sizes them, and the [payments and UPI](#i01-payments-upi) brief covers feature-phone payments.
+**Out of scope for this primer.** Women sellers and resellers as a segment, teens and children as buyers, senior buyers, rural buyers on feature phones, and business-to-business buyers (Flipkart Wholesale, Amazon Business). The [payments and UPI](#i01-payments-upi) brief covers feature-phone payments.
 
 ### Technology and infrastructure stack
 

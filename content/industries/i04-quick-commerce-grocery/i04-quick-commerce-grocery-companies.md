@@ -19,10 +19,6 @@ tags: [industry-playbook, quick-commerce]
 
 Part of the [Quick commerce and grocery](#i04-quick-commerce-grocery) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 "Affects" names the company a move touches.
@@ -101,7 +97,7 @@ Researched Oct to Nov 2026 from public sources.
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
-| Order value | GOV ₹9,230 crore (up 16.7% on the quarter); NOV ₹6,594 crore (up 31.4% on the year per the company release; Inc42 prints 34.8%, which the research could not reconcile) | Q2 FY27 |[^21][^22] |
+| Order value | GOV ₹9,230 crore (up 16.7% on the quarter); NOV ₹6,594 crore (up 31.4% on the year per the company release; Inc42 prints 34.8%) | Q2 FY27 |[^21][^22] |
 | Orders | 130 million, up 29.3% on the year | Q2 FY27 |[^22] |
 | Stores | 1,240 across 133 cities, 69 net added | Sep 2026 |[^21] |
 | Contribution margin | Minus 1.0% of GOV (Q1: minus 0.2%) | Q2 FY27 |[^21] |
@@ -209,8 +205,6 @@ Researched Oct to Nov 2026 from public sources.
 | Footprint | Over 700 dark stores; narrowing to about 40 cities from 76 markets | Jul 2026 |[^6] |
 | Business-to-business unit | Revenue ₹2,298 crore, loss ₹102 crore | FY26 |[^6] |
 
-The research could not open any page with BB Now order counts, delivery share or profit by service, so those parts of the card are unconfirmed.
-
 **How it makes money.** Margin on the staples and fresh basket it has sold for years, plus ads and fees; the scheduled-delivery side is cheaper to run per order than a dark store.
 
 **Users and jobs.** Households that plan a weekly or monthly basket and a smaller group that uses BB Now for top-ups. A GTM question in the IIMC book on BigBasket subscriptions reflects that planned-basket habit.[^37]
@@ -222,7 +216,7 @@ The research could not open any page with BB Now order counts, delivery share or
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - Jul 2026: annual report shows the loss and the retreat to about 40 cities.[^6]
-- A search result the research did not open reports Tata Sons pushing BigBasket for outside funding.
+- Tata Sons is reportedly pushing BigBasket to raise outside funding.
 :::
 
 **Where it leaks.**
@@ -261,7 +255,6 @@ The research could not open any page with BB Now order counts, delivery share or
 **Milkbasket.** Subscription grocery with morning delivery, founded in 2015; in 2021 Reliance was reported to be buying it for over $40 million, and it then served 130,000-plus households in seven cities.[^42] The deal outcome and current size are not in the page checked. Why it matters: it is the subscription counter-model to on-demand.
 
 **Instacart.** The US grocery marketplace. Q3 2026: gross transaction value $10.5 billion (up 15%), 91.4 million orders (up 10%), ads and other revenue $331 million (up 23%), net income $147 million. DoorDash agreed to buy it at $65 a share, about $17 billion, with at least 75% in cash.[^43][^11] Why it matters: the profitable global model earns from ads on other people's stores.
-
 
 ::: sources
 Built on:

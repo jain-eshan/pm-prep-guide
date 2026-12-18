@@ -9,7 +9,7 @@ status: researched-unchecked
 as_of: 2026-10-18
 edited: 2026-12-17
 answer_status: draft
-summary: Take any "Design X for Y" prompt, pick one user with a reason, find their real problem, offer options that differ in kind, and close in 20 seconds, while bending the approach when the interviewer pulls you off it.
+summary: Take any "Design X for Y" prompt, pick one user with a reason, find a real problem in their day, compare options that differ in kind, and close in 20 seconds, even when the interviewer pulls you off your plan.
 prereqs: [b1-product-sense]
 group: question-types
 question_type: design
@@ -19,30 +19,30 @@ tags: [circles, personas, segmentation, new-product, accessibility, hardware, de
 
 # Designing a new product
 
-After this page you can take any "Design X for Y" prompt, choose one user with a reason, find a problem that comes from that person's day, offer options that differ in kind, and close in 20 seconds. Reading takes about 25 minutes; the practice prompts at the end fill a week.
+Sooner or later someone will ask you to design something for a person who isn't you: a fridge for blind people, a car for a deaf driver, an ATM in an airport. Features are the easiest thing to say, so most of us start there and then can't explain who they're for. This page shows you how to pick one user, find a problem in that person's day, compare a few different ideas and close in 20 seconds. It takes about 25 minutes to read, and the practice prompts at the end fill a week.
 
 ::: try
 **Test yourself first.** Set a 60-second timer and answer out loud: "Design a fridge for the blind." No features yet. Say three things: what you would ask first, which one group of users you would design for, and the one problem you would solve for them. Write the three lines down.
 
-The worked answer below comes back to this exact prompt. It is from a real Microsoft interview for a product manager (PM) role, in which the candidate's first set of problems turned out to be wrong, so keep your lines to compare.[^1]
+The worked answer below uses this exact prompt. It comes from a real Microsoft interview for a product manager (PM) role, and the candidate's first set of problems turned out to be wrong, so keep your three lines to compare.[^1]
 :::
 
 ## What the interviewer is testing
 
-A design question hands you a vague product and a group of people you probably do not belong to, then watches what you do with the gap. Under pressure, features pull hard. Lewis Lin, who created CIRCLES, names four ways that goes wrong: candidates freeze at the start, ramble while improvising, cannot find an ending, or give a solution without saying for whom or why.[^2] All four come from skipping the dull middle: the goal, one user, one problem.
+The interviewer gives you a vague product and a group of people you probably don't belong to, and wants to see how you think when you don't know much. Lewis Lin, who created CIRCLES, names four ways it goes wrong: candidates freeze at the start, ramble while improvising, can't find an ending, or give a solution without saying for whom or why.[^2] I think all four have the same cause. People skip the slow part, where you settle the goal, one user and one problem.
 
-Interviewers keep choosing people far from a typical candidate: blind or deaf users, the elderly, children.[^3] A framework gives you structure. The judgment about those people has to be yours.
+The users are often people far from a typical candidate: blind or deaf users, the elderly, children.[^3] A framework will give you an order to work in, but it can't tell you what their day is like. You have to think that through yourself.
 
 What gets scored:[^4][^2]
-- **Judgment under ambiguity.** You pick one user and can say why that user and not the others.
-- **Empathy that survives follow-ups.** Your problems come from the person's day, not from a stereotype.
-- **Range, then a decision.** Your options differ in kind, and you choose with reasons.
-- **Realism.** You raise cost, safety and adoption risks before anyone asks.
-- **Coachability.** When pushed, you rethink instead of defending.
+- **How you decide with little information.** You pick one user and can say why that user and not the others.
+- **Whether you understand the person.** Your problems come from their day and hold up when the interviewer asks more about them.
+- **Range.** Your options differ in kind, and you choose one with reasons.
+- **Realism.** You bring up cost, safety and adoption risks before anyone asks.
+- **How you take a push.** You rethink the answer and don't get defensive.
 
 ## The approach
 
-Seven moves, known by the letters CIRCLES. Do them in plain words and never announce the letters: interviewers hear a recited framework as scripted, and they will pull you out of it.[^5][^4]
+There are seven moves, known by the letters CIRCLES. Use them to keep your place, and don't announce the letters. To an interviewer it sounds scripted, and they'll pull you out of it.[^5][^4]
 
 ```diagram
 type: flow
@@ -59,7 +59,7 @@ steps:
 
 ### 1. Pin down the goal
 
-Questions worth asking: what the thing is, who it is for, why they need it, how it works.[^2] For a "design X for Y" prompt three more matter: is this a new product from a named company, is it physical or software, and does success mean adoption, revenue or social impact. Ask only the two whose answers would change your plan. The goal decides what you give up later. For a kids' fridge from Samsung with no rival on the market, one candidate justified "adoption first" in a sentence.[^6] If the interviewer says "your call", choose, say it, and invite correction.
+You could ask what the thing is, who it is for, why they need it and how it works.[^2] For a "design X for Y" prompt, I'd add three more: is this a new product from a named company, is it physical or software, and does success mean adoption, revenue or social impact. You won't have time for all of them, so ask the two whose answers would change your plan. The goal matters later, when you have to give something up. For a kids' fridge from Samsung with no rival on the market, one candidate justified "adoption first" in a sentence.[^6] If the interviewer says "your call", pick one, say it, and ask them to correct you if they disagree.
 
 ::: say
 "Quick scope check: is this a new product from us, and are we optimising for adoption or revenue? If you have no preference I'll assume adoption, since it's new."
@@ -67,11 +67,11 @@ Questions worth asking: what the thing is, who it is for, why they need it, how 
 
 ### 2. Pick one user
 
-Cross two axes and you have four groups in ten seconds. Useful axes: age or role, city size, how often they meet the problem, how able they are (impairment, comfort with technology), who pays versus who uses (parents buy the kids' fridge, children open it), and the job they are trying to get done.[^7][^6]
+The quickest way to split users is to cross two axes, which gives you four groups. Useful axes are age or role, city size, how often they meet the problem, how able they are (impairment, comfort with technology), who pays versus who uses (parents buy the kids' fridge, children open it), and the job they are trying to get done.[^7][^6]
 
-Choose one group with three tests: how sharp the unmet need is, how often it recurs, and whether the company can reach and serve these people. A car-for-the-deaf candidate dropped young bachelors (little money) and the elderly (family drives them) and kept middle-aged professionals.[^8] An Ola-for-schoolkids candidate chose middle-income families, since richer ones already have cars and school buses.[^9]
+Then choose one. I'd start with the group that has the worst time today and the fewest ways around it, and check that the problem comes up often and that the company can reach these people. A car-for-the-deaf candidate dropped young bachelors (little money) and the elderly (family drives them) and kept middle-aged professionals.[^8] An Ola-for-schoolkids candidate chose middle-income families, since richer ones already have cars and school buses.[^9]
 
-A persona is a cluster of people with the same goal, not a demographic, and one persona with one goal keeps the later ranking clean.[^10] Name it by the trait your solution depends on ("Meera, fully blind, lives alone") so the story and the solution stay tied.[^11]
+Now turn the group into a person. A persona is a cluster of people with the same goal, so age and city alone won't give you one, and giving yours a single goal makes the ranking easier later.[^10] Name the trait your solution depends on ("Meera, fully blind, lives alone") so you don't drift away from it when you get to ideas.[^11]
 
 ```diagram
 type: matrix
@@ -86,7 +86,7 @@ items:
   - Partially blind, with support | 0.85 | 0.2
 ```
 
-Fully blind people who live alone are the smaller group, but their need is the sharpest and they have the fewest workarounds, so take them. One airport-ATM answer served all five of its personas on the grounds that their needs did not clash, and the write-up records no pushback.[^12] Read that as a warning. Serve everyone and the answer turns into a feature list with no point of view.
+Fully blind people who live alone are the smaller group here, but they need this most and have the fewest workarounds, so I'd take them. One airport-ATM answer served all five of its personas on the grounds that their needs did not clash, and the write-up records no pushback.[^12] I wouldn't copy it. When you serve everyone, you end up with a list of features and no reason to prefer one over another.
 
 ::: say
 "I'll cut this by how much vision someone has and whether they have help at home. That gives four groups. I'm choosing the fully blind person who lives alone, because she has the fewest workarounds."
@@ -94,41 +94,43 @@ Fully blind people who live alone are the smaller group, but their need is the s
 
 ### 3. Find the needs in that person's day
 
-Walk through one ordinary day, or one journey, with whatever they use today. Before, during and after use is one way to walk it.[^13] Another is the five Es: entice, enter, engage, exit and extend; drop any stage that does not fit.[^14] At each stage ask what the person gains and what hurts, and keep what already works, because a new product must not break it.[^15]
+Walk through one ordinary day, or one journey, with whatever they use today. You can split it into before, during and after use,[^13] or use the five Es (entice, enter, engage, exit and extend) and drop any stage that doesn't fit.[^14] At each stage, ask what the person gains and what annoys or hurts them. Note what already works too, because a new product must not break it.[^15]
 
-Two habits separate real needs from imagined ones. First, describe the struggling moment rather than a trait of the person: Bob Moesta's point is that demand starts with a struggling moment.[^16] Second, keep solutions out of the need. Teresa Torres finds that most people write their opportunities as solutions, and her test is "What are you solving for who?"[^17]
+It's easy to make up needs at this point, and two things help. Describe a moment when the person is stuck, because Bob Moesta's point is that demand starts with a struggling moment.[^16] And check that you haven't written a solution. Teresa Torres finds that most people write their opportunities as solutions, and her test is "What are you solving for who?"[^17]
 
-Write each need as a short story: as a ___, I want ___, so that ___. If you cannot finish the "so that" with something concrete, you wrote a feature dressed as a need.[^2][^11] When a pain sounds shallow, ask why, up to five times.[^18] Stop at about three sharp problems.[^19] Exponent's course adds a useful split: a pain point is what someone feels, a problem statement is why it happens. Fix one problem statement and tie every later idea to it.[^20]
+Write each need as a short story: as a ___, I want ___, so that ___. If you can't finish the "so that" with something concrete, you've probably written a feature.[^2][^11] If a pain sounds shallow, ask why, up to five times.[^18] Stop at about three problems.[^19] Exponent's course adds a split I find useful: a pain point is what someone feels, and a problem statement is why it happens. Fix one problem statement and tie every later idea to it.[^20]
 
 Weak: "wants it to be easy to use." Strong: "wants to know the milk has turned before she pours it, so that she does not get ill or throw away good milk."
 
 ### 4. Rank the needs
 
-Score each need on severity (how bad it is when it happens) and frequency (how often it happens), keep one or two, and say what you leave. One business-school casebook answer scored a blind ATM user's needs 1 to 5 on both and kept the top three.[^21] Ranking needs is a different job from ranking solutions, which comes two steps later.
+Score each need on severity (how bad it is when it happens) and frequency (how often it happens). Keep one or two, and say what you're leaving out. One business-school casebook answer scored a blind ATM user's needs 1 to 5 on both and kept the top three.[^21] People often mix this up with ranking solutions, which comes two steps later and uses a different yardstick:
 
 | What you rank | Rank by | Because |
 |---|---|---|
-| Needs | Severity times frequency | You are choosing which problem deserves your one idea |
-| Solutions | Value against effort: high, medium or low | You are choosing what to build first |
+| Needs | Severity times frequency | You have time for one good idea, and this decides which problem gets it |
+| Solutions | Value against effort: high, medium or low | This decides what gets built first |
 
 ### 5. List options that differ in kind
 
-A frequent weakness is three versions of one app. Even Decode and Conquer's sample answer offers a toolbar, a website and a reporting service, which carry the same information in three wrappers.[^22] The fix is to ask who does the work, and force one idea from at least three rungs:
+A lot of answers offer three versions of the same app. Even Decode and Conquer's sample answer offers a toolbar, a website and a reporting service, which carry the same information in three wrappers.[^22] To avoid it, ask who does the work in each idea, and take one idea from at least three of these rows:
 
-| Rung | Who does the work | Fridge for a blind person living alone |
+| Type | Who does the work | Fridge for a blind person living alone |
 |---|---|---|
 | Assist | The user, with a better tool | Tactile containers, fixed shelf zones |
 | Automate | The product | Shelves that weigh food and sense spoilage, then speak an alert |
 | Delegate | A person or a service | A neighbourhood shop that stocks and labels to a fixed layout |
 | Redesign upstream | Nobody: the need goes away | Packaging a phone can read aloud, so any fridge works |
 
-Exponent's course names the same idea as lenses: software (detect, automate, organise, recommend), physical, service, network and environment.[^20] Check that your ideas really differ: different cost, different dependencies, different ways to fail. Give the obvious one first, then the bolder ones.[^23] If you have a spare minute, describe the moonshot: what you would build if a key constraint vanished, and which constraint.[^20]
+Exponent's course gets to the same place with lenses: software (detect, automate, organise, recommend), physical, service, network and environment.[^20] Either way, check that your ideas cost different amounts, depend on different things and fail in different ways. Give the obvious one first, then the bolder ones.[^23] If you have a spare minute, describe the moonshot: what you would build if a key constraint vanished, and which constraint.[^20]
 
 ### 6. Choose, and say what could go wrong
 
-Score the options on value against effort, give each one honest pro and one honest con, and choose a first version that tests your riskiest assumption. Use high, medium and low unless you can defend a number: one business-school casebook answer scored 16 against 9 on inputs the candidate had to invent, which invites a challenge to every cell.[^24] Some features are table stakes: Braille on a bank machine is the price of entry.[^25][^26] Then run a pre-mortem: imagine the product shipped and failed, and say why it failed. Shreyas Doshi learned it from Gary Klein's Harvard Business Review article and explains how he runs one.[^27]
+Score the options on value against effort, and give each one honest pro and one honest con. Then choose a first version that tests the assumption you're least sure of. I'd stick to high, medium and low. One business-school casebook answer scored 16 against 9 on inputs the candidate had to invent, and once you do that the interviewer can question every cell.[^24] Some features won't win you anything because people expect them. Braille on a bank machine is one.[^25][^26]
 
-The first version can take several shapes, and each proves something different: a concierge done by hand proves the service is wanted, a faked back end proves demand and operations, one feature alone proves the core action is worth something. Pick the shape that tests your riskiest assumption; the [first-version types card](#r1-discovery-and-design-frameworks~mvp-types) has all of them.[^28]
+Before you move on, run a pre-mortem: imagine the product shipped and failed, and say why it failed. Shreyas Doshi learned it from Gary Klein's Harvard Business Review article and explains how he runs one.[^27]
+
+Your first version can take several shapes, and each tells you something different. Doing the service by hand (a concierge) shows whether people want it. Faking the back end shows whether there's demand and whether you could run it. Building one feature alone shows whether the core action is worth something. The [first-version types card](#r1-discovery-and-design-frameworks~mvp-types) has all of them.[^28]
 
 ::: say
 "Tactile labels are cheap and certain, but they only fix finding things. Spoilage shelves fix the safety risk, but they add sensors that can fail. I'd start with the shelves and add the stocking service later."
@@ -136,13 +138,13 @@ The first version can take several shapes, and each proves something different: 
 
 ### 7. Close in 20 seconds
 
-Three beats: what you recommend, why it helps the user and the company, and why it beats the alternatives.[^2][^29] Add the one metric you would watch, and one that might get worse because of your idea, so the trade is out in the open.[^14][^23]
+Say what you recommend, why it helps the user and the company, and why it beats the alternatives.[^2][^29] Then add the one metric you would watch, and one that might get worse because of your idea, so the interviewer can see you know what it costs.[^14][^23]
 
 ::: say
 "I'd build shelves that weigh and sense spoilage, for blind people who live alone. It gives them independence on the one thing they can't check by touch, and gives us a clear first product. I chose it over tactile labels because labels solve finding, and spoilage is the risk. I'd watch the share of alerts that turn out correct, and guard against false alarms."
 :::
 
-**When not to use the seven moves.** If the interviewer hands you the user and the problem, skip to options.[^30] If the question is about an existing product, use [Improving a product](#b3-product-improvement) instead. With ten minutes, say the goal, the user and the problem in one breath and spend the time on options.
+**When not to use the seven moves.** If the interviewer hands you the user and the problem, skip to options.[^30] If the question is about an existing product, use [Improving a product](#b3-product-improvement) instead. If you only have ten minutes, say the goal, the user and the problem in one breath and spend the time on options.
 
 ## Worked answer
 
@@ -154,7 +156,7 @@ Prompt: "How would you design a fridge for the blind?" This is retold from a Mic
 **Users.** "I'll cut by how much a person can see, and whether they have help at home. Four groups. I'll take the fully blind person who lives alone, because the case for independence is strongest there."
 
 ::: why
-Two axes give four groups fast, and the pick has a reason. This is the candidate's own opening move.[^1]
+Two axes give four groups quickly, and the pick comes with a reason. This is the candidate's own opening move.[^1]
 :::
 
 **First pass at problems.** "She cannot tell what is inside, finds it hard to locate things, and finds it hard to stock the fridge."
@@ -164,13 +166,13 @@ Two axes give four groups fast, and the pick has a reason. This is the candidate
 **The interviewer pushes.** "Please reconsider these problems. Think about the user's side."
 
 ::: why
-This is not "you are wrong, guess again". It means one of your assumptions is cracked, and you are being asked to find which one. Silence while you think is fine.
+When you hear this, don't throw everything out and guess again. One of your assumptions is wrong and you're being asked to find which one. It's fine to go quiet for a bit while you think.
 :::
 
 **The correction.** "If she lives alone, she stocks the fridge herself. She already knows roughly what is in there and where. So two of my problems do not hold. What happens without her doing anything? Food goes off. A sighted person sees that. She cannot, and a missed one makes her ill. So the real problems are: she cannot check the contents quickly, and she cannot tell what has gone bad."
 
 ::: why
-The first set came from "blind means cannot see", applied to every step. The second came from her routine. Look for needs created by change she did not cause: spoilage, expiry, leftovers. This is the teaching moment of the case.[^1]
+The first set of problems took "blind means cannot see" and applied it to every step. The second set came from her routine.[^1] I'd look for things that change without her doing anything, such as spoilage, expiry and leftovers. If you remember one thing from this case, make it this.
 :::
 
 **New ideas, same filter.** "Recipe suggestions from what is inside, or sensors that detect spoilage. Sensors win on value against effort."
@@ -178,15 +180,15 @@ The first set came from "blind means cannot see", applied to every step. The sec
 **Metrics, with honesty about hardware.** "I haven't worked on hardware, so I'll reason from first principles. Compare spoiled items caught with sensors against people checking by smell and touch. Compare alerts raised with items actually thrown away; if far fewer are thrown away than flagged, the sensor is oversensitive. I'd want a counter-metric too, and I'm still looking for a good one."
 
 ::: why
-The candid answer worked: the interviewer liked the honesty and the willingness to revisit the problems.[^31] A counter-metric to offer: the share of alerts she mutes, since a sensor that cries wolf gets switched off.
+Being candid worked here. The interviewer liked the honesty and the willingness to revisit the problems.[^31] For the counter-metric, I'd offer the share of alerts she mutes, since she'll switch off a sensor that keeps crying wolf.
 :::
 
 **Close.** "So: spoilage-sensing shelves for blind people who live alone. They solve the one risk she cannot check by touch. I'd judge them by the share of alerts that prove correct, and watch how many she mutes."
 
-**What to add.** The reported answer leaves out two things worth saying: what each unit costs, and what happens if a sensor fails silently, since a missed spoilage is worse than a false alarm. A second idea from a different rung, such as the shop that stocks and labels to a fixed layout, would also show range.
+**What I'd add.** The reported answer leaves out what each unit costs, and what happens if a sensor fails silently, since a missed spoilage is worse than a false alarm. I'd also bring in an idea from a different row of the table, such as the shop that stocks and labels to a fixed layout, to show some range.
 :::
 
-Now compare with your three lines from the start. Did your problems come from her day, or from the word "blind"?
+Now go back to your three lines from the start. Did your problems come from her day, or from the word "blind"?
 
 ## Weak vs strong
 
@@ -203,63 +205,63 @@ Now compare with your three lines from the start. Did your problems come from he
 ## Mistakes to avoid
 
 ::: trap
-**Starting with features.** The interviewer cannot tell for whom or why, so every idea is arguable. **Fix:** say the user and the problem before the first feature.
+**Starting with features.** If you haven't said who it's for or why, the interviewer can argue with every idea. **Fix:** say the user and the problem before the first feature.
 :::
 
 ::: trap
-**Building the persona from a stereotype.** "Blind" became "cannot see anything, so every step is hard", which is how the Microsoft candidate's first problems failed. Judd Antin's warning to PMs: you are nothing like the user.[^32] **Fix:** walk the real day, ask what they already do about it, and treat your list as a hypothesis.
+**Building the persona from a stereotype.** "Blind" became "cannot see anything, so every step is hard", which is how the Microsoft candidate's first problems failed. Judd Antin's warning to PMs is that you are nothing like the user.[^32] **Fix:** walk through the real day, ask what they already do about the problem, and treat your list as a guess to be tested.
 :::
 
 ::: trap
-**Serving everyone.** The airport-ATM answer prioritised all its personas and ended as a feature list.[^12] **Fix:** pick one and name what you leave out.
+**Serving everyone.** The airport-ATM answer prioritised all its personas and ended up as a feature list.[^12] **Fix:** pick one and say who you're leaving out.
 :::
 
 ::: trap
-**Reciting the framework.** Announcing all seven letters at the start sounds scripted, and Decode and Conquer says interviewers read it as inexperience.[^5] **Fix:** do the moves in plain words: "goal first, then who, then what hurts".
+**Reciting the framework.** If you announce all seven letters at the start you'll sound scripted, and Decode and Conquer says interviewers read it as inexperience.[^5] **Fix:** do the moves in plain words: "goal first, then who, then what hurts".
 :::
 
 ::: trap
-**Defending when challenged.** A push is a hint that an assumption broke; arguing throws the hint away. The fridge candidate got the offer after redoing the problems.[^31] **Fix:** say which assumption broke, out loud, and redo that step.
+**Defending when challenged.** When an interviewer pushes, they're usually telling you an assumption is wrong. The fridge candidate got the offer after redoing the problems.[^31] **Fix:** say which assumption was wrong, out loud, and redo that step.
 :::
 
 ::: trap
-**Ignoring cost, safety and failure.** The airport-ATM answer named cost and maintenance only when asked.[^33] **Fix:** add one line on each before you are asked.
+**Ignoring cost, safety and failure.** The airport-ATM answer named cost and maintenance only when asked.[^33] **Fix:** say one line on each before anyone asks.
 :::
 
 ## When the question changes
 
-**Blind, deaf and elderly users.** These prompts come up again and again: Uber for blind people, a fire-safety product for blind people at home, an alarm clock for the blind and elderly, a washing machine, an amusement park.[^34] Five habits:
-1. Never treat the group as one. Ask about degree (partial or full, from birth or later) or state your assumption. The car-for-the-deaf candidate asked whether partial hearing loss counted and got "completely deaf" back.[^8][^35] For older people, 65 to 75 and 75 plus are different users.[^36]
-2. Find the moments the default design assumes the missing sense. For a deaf driver: the lock beep, car horns, spoken directions.[^8]
-3. Move the information to another channel, and check the new channel is free. Looking at a phone for directions overloads the eyes, so the answer put directions on the windshield and turned horns into a vibration plus a dashboard light.[^37]
-4. Protect independence, privacy and dignity. A blind ATM user should not need a stranger to read the PIN screen.[^21]
-5. For elders, split buyer from user. A senior's camera depends on grown children paying for it,[^38] and elders who live apart from their children are the ones who struggle online.[^39] Keep technology optional.[^36]
+**Blind, deaf and elderly users.** You'll see these prompts a lot: Uber for blind people, a fire-safety product for blind people at home, an alarm clock for the blind and elderly, a washing machine, an amusement park.[^34] Here's what I'd keep in mind:
+1. Don't treat the group as one. Ask about degree (partial or full, from birth or later) or state your assumption. The car-for-the-deaf candidate asked whether partial hearing loss counted and got "completely deaf" back.[^8][^35] For older people, 65 to 75 and 75 plus are different users.[^36]
+2. Look for the moments where the usual design relies on the missing sense. For a deaf driver, that's the lock beep, car horns and spoken directions.[^8]
+3. Move the information to another sense, and check that one isn't already busy. A deaf driver looking at a phone for directions has too much to watch, so the answer put directions on the windshield and turned horns into a vibration plus a dashboard light.[^37]
+4. Think about independence, privacy and dignity. A blind ATM user should not need a stranger to read the PIN screen.[^21]
+5. For elders, separate the buyer from the user. A senior's camera depends on grown children paying for it,[^38] and elders who live apart from their children are the ones who struggle online.[^39] Keep technology optional.[^36]
 
-**Hardware.** Each feature adds cost to every unit, repairs need a service network, a shipped sensor cannot be split-tested like a button, and the device stays in a home for years, so say how updates arrive. The Google fridge answer has Google supply the brain and an appliance maker the body.[^40]
+**Hardware.** Every feature adds cost to every unit, and repairs need a service network. You can't split-test a shipped sensor the way you would a button. The device also stays in a home for years, so say how updates arrive. In the Google fridge answer, Google supplies the brain and an appliance maker the body.[^40]
 
-**Smaller Indian cities (Tier 2 and 3).** Treat the constraints as the brief. A Tier 2 teaching prompt came with patchy internet, a small budget and mixed digital literacy, and the strong answer used offline content in local languages and WhatsApp-style peer groups.[^41] Plan for shared low-end phones, voice and local-language input, cash on delivery for elders,[^42] and help from family or a local shop rather than self-serve.
+**Smaller Indian cities (Tier 2 and 3).** Start from the constraints. A Tier 2 teaching prompt came with patchy internet, a small budget and mixed digital literacy, and the strong answer used offline content in local languages and WhatsApp-style peer groups.[^41] Plan for shared low-end phones, voice and local-language input, and cash on delivery for elders.[^42] Expect people to get help from family or a local shop, since many won't do it all themselves.
 
-**B2B and AI.** For business-to-business (B2B) products, name the buyer, the user and the person who signs off. One answer about software sold to schools listed teachers, students, parents and school leadership before choosing teachers.[^43] For an AI feature, say where AI beats a simple rule and what happens when it is wrong.
+**B2B and AI.** For business-to-business (B2B) products, name the buyer, the user and the person who signs off. One answer about software sold to schools listed teachers, students, parents and school leadership before choosing teachers.[^43] For an AI feature, say where AI does better than a simple rule and what happens when it's wrong.
 
-**A live prototype.** Exponent's course says some teams at Meta, Google (Gemini) and Microsoft (AI) now ask for a rough prototype built with an AI tool in 10 to 15 minutes, with your prompts defended.[^20] Practise one timed build with narration: user, problem, two screens, one failure state.
+**A live prototype.** Exponent's course says some teams at Meta, Google (Gemini) and Microsoft (AI) now ask for a rough prototype built with an AI tool in 10 to 15 minutes, and you have to defend your prompts.[^20] I'd practise one timed build while talking through it: user, problem, two screens, one failure state.
 
-**When the interviewer pulls you off the moves.** Keep five things in your head (the goal, the one user, the problem, the options, the pick and its risk) and treat the rest as conversation.
-- They jump to solutions: the spice-rack interviewer lost patience with personas and asked for more automation.[^44] Give two or three ideas, say which need each serves, and offer to go back.
-- They tell you to drop frameworks: a Paytm interviewer asked only for target customers, today's journey and the pain points.[^30] Drop to those three.
-- They roam across steps: an interviewer at BCG X, the technology unit of Boston Consulting Group, jumped around to probe features, prioritisation and analytics.[^45] Answer what is asked, then say where you are.
-- You followed the steps and missed the point: a smart-table candidate never mapped the whole restaurant visit, picked small pain points, and had to defend every feature.[^46] Check each step against the goal.
+**When the interviewer pulls you off the moves.** This will happen, and it's fine. Keep five things in your head (the goal, the one user, the problem, the options, the pick and its risk) and treat the rest as a conversation.
+- They jump to solutions. The spice-rack interviewer lost patience with personas and asked for more automation.[^44] Give two or three ideas, say which need each serves, and offer to go back.
+- They tell you to drop frameworks. A Paytm interviewer asked only for target customers, today's journey and the pain points.[^30] Give them those three.
+- They move around. An interviewer at BCG X, the technology unit of Boston Consulting Group, jumped around to probe features, prioritisation and analytics.[^45] Answer what's asked, then say where you are.
+- You followed the steps and still missed the point. A smart-table candidate never mapped the whole restaurant visit, picked small pain points, and had to defend every feature.[^46] Check each step against the goal.
 
 ## Practise
 
-**Time box.** About ten minutes live: a minute each on the goal and the user, about two each on the needs, the ranking, the options and the trade-offs, and 30 seconds to close. That split is this guide's suggestion.
+**Time box.** Keep a live answer to about ten minutes. I'd spend a minute each on the goal and the user, about two each on the needs, the ranking, the options and the trade-offs, and 30 seconds on the close.
 
-**Score yourself.** Run one prompt on a timer, record it on your phone, and score each row from 1 to 5 from the playback. Any row at 2 is tomorrow's drill.
+**Score yourself.** Run one prompt on a timer, record it on your phone, and score each row from 1 to 5 from the playback. If a row is at 2, practise that tomorrow.
 
 | Criterion | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | User choice | "I'll design for everyone, mainly the visually impaired." | "Four groups, cut by sight and help at home. I take the fully blind person who lives alone, since she has the fewest workarounds." |
-| Problem depth | "She can't see, so everything is hard." | A moment in her day with a consequence, and three problems ranked by severity and frequency. |
-| Options | Three versions of one app. | Three options from different rungs (assist, automate, delegate), each tied to the chosen problem. |
+| Problem depth | "She can't see, so everything is hard." | A moment in her day, what it leads to, and three problems ranked by severity and frequency. |
+| Options | Three versions of one app. | Three options from different rows (assist, automate, delegate), each tied to the chosen problem. |
 | Trade-offs and close | "These are all good," then the answer trails off. | A pro and a con per option, cost and failure named, a first version picked, and a 20-second close with the metric and the risk. |
 
 **Prompts, easy to hard.**
@@ -292,15 +294,15 @@ A: That the new channel is not already overloaded; staring at a screen while dri
 Q: The interviewer says "reconsider your problems." What do you do?
 A: Treat it as information: find the assumption that broke, say it aloud, and redo that step.
 Q: The interviewer cuts you off after five personas and says "just solve it." What now?
-A: Pick one persona in a sentence with a reason, give two or three options from different rungs, and offer to go back for the rest.
+A: Pick one persona in a sentence with a reason, give two or three options from different rows of the table, and offer to go back for the rest.
 :::
 
 ## Go deeper
 
-- [Lenny's Podcast, Teresa Torres](https://www.youtube.com/watch?v=9RFaz9ZBXpk&t=428s), from 00:07:08: why needs written as solutions mislead you.
-- [Lenny's Podcast, Judd Antin](https://www.youtube.com/watch?v=L6RKi9ZvkT4&t=4014s), from 01:06:54: why you are not the user. Listen before any accessibility prompt.
-- [Lenny's Podcast, Bob Moesta](https://www.youtube.com/watch?v=xQV7HVyAJjc&t=464s), from 00:07:44: the struggling moment behind demand. Use it to phrase needs.
-- Decode and Conquer, Lewis C. Lin, ch.2: the CIRCLES chapter itself, with a full sample answer. Read it after the worked answer and compare the option sets.
+- [Lenny's Podcast, Teresa Torres](https://www.youtube.com/watch?v=9RFaz9ZBXpk&t=428s), from 00:07:08: what goes wrong when you write needs as solutions.
+- [Lenny's Podcast, Judd Antin](https://www.youtube.com/watch?v=L6RKi9ZvkT4&t=4014s), from 01:06:54: why you are not the user. I'd listen to it before any accessibility prompt.
+- [Lenny's Podcast, Bob Moesta](https://www.youtube.com/watch?v=xQV7HVyAJjc&t=464s), from 00:07:44: where demand comes from. It helps when you're phrasing needs.
+- Decode and Conquer, Lewis C. Lin, ch.2: the CIRCLES chapter itself, with a full sample answer. Read it after the worked answer here and compare the options.
 - [Discovery and design frameworks](#r1-discovery-and-design-frameworks): personas, jobs to be done, journeys and first-version types as one-page cards. [Prioritisation](#b4-prioritisation) covers ranking the options you generate.
 - IIMA ProdMan PrepBook 2025-26, p.189-195: one spread per step plus do's and don'ts, if you have the book.
 

@@ -19,10 +19,6 @@ tags: [industry-playbook, google]
 
 Part of the [Google ecosystem](#i07-google-ecosystem) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 Order: the products that face a big rival first (Search, Chrome, Android and the Gemini surfaces against OpenAI, Perplexity and Apple; Workspace and Meet against Microsoft), then the other full-card products, then the lite ones. Figures reuse the cards; the date is in the last column.
@@ -33,7 +29,7 @@ Order: the products that face a big rival first (Search, Chrome, Android and the
 |---|---|---|---|---|---|
 | Google Search | Default way into the web, about 98% of India's search in Oct 2026[^1] | Paid clicks and, now, ads inside AI answers | Index, distribution, ad stack | AI answers earn less per query; fewer clicks for publishers | 28 Oct 2026: ads in AI Mode scale to ten countries including India[^2] |
 | Chrome | The browser where most searches begin | Free; feeds Search and Gemini | Install base, Android tie | AI browsers from OpenAI and Perplexity; heavy on low-RAM phones | 8 Oct 2026: Gemini in Chrome reaches Android in India with auto browse[^3] |
-| Android | Phone OS on about 95% of Indian mobile web traffic[^4] | Free OS; Play fees and default deals | Distribution to a billion phones | Antitrust cases; developer-verification backlash | Developer registration planned from 30 Sep 2026 in four countries, status unconfirmed[^5] |
+| Android | Phone OS on about 95% of Indian mobile web traffic[^4] | Free OS; Play fees and default deals | Distribution to a billion phones | Antitrust cases; developer-verification backlash | Developer registration planned from 30 Sep 2026 in four countries[^5] |
 | Assistant and Home | Gemini replacing Assistant on phones, speakers and TVs | Free tier, paid Gemini plans | Gemini model, Android reach | Forced switch; Alexa+ is bundled with Prime | 4 Sep 2026: Assistant begins retiring on Android phones[^6] |
 | Gmail and Workspace | Mail habit plus the main rival to Microsoft 365 | Seats, Google One storage, Gemini upsell | Free base, Meet and Docs bundle | Microsoft owns enterprise defaults; storage nags | Oct 2026: subscriptions, platforms and devices at $14.29 billion[^7] |
 | Google Meet | Video layer inside Workspace | Bundled in seats | Live translation, Calendar link | Zoom and Teams; translation limits | 22 Oct 2026: live translation reaches 63 languages[^8] |
@@ -534,7 +530,7 @@ Why: free basics defend the default, paid agents fund inference cost.
 
 ### Google Meet
 
-**Meet is not trying to out-feature Zoom; it is the video layer that keeps 13 million Workspace customers inside Google and carries the Gemini upsell, with live translation as its sharpest new edge.**
+**Meet is the video layer that keeps 13 million Workspace customers inside Google and carries the Gemini upsell, with live translation as its strongest new edge.**
 
 **Thesis.** Meet wins by being included. A team paying for Gmail, Calendar and Drive gets video without a second vendor, plus Gemini features (notes, translation) on paid tiers. Zoom wins seats on quality; Meet wins on bundle value.
 
@@ -619,7 +615,7 @@ Circle to Search tripled its device base in about 27 months (calculated). Quote 
 
 **How it makes money.** Lens has no price. It feeds Search ads and shopping listings: a circled sneaker returns shoppable results, and Google says one search showing more visual results gives merchants more exposure[^117]. Alphabet's Search line is the revenue home.
 
-**Users and jobs.** Shoppers, students, travellers, and in India people who prefer pointing and speaking to typing. India has more monthly Lens users than any other country, per Google[^115]. Farmers photographing crop disease is an assumption; a search turned up no sourced figure.
+**Users and jobs.** Shoppers, students, travellers, and in India people who prefer pointing and speaking to typing. India has more monthly Lens users than any other country, per Google[^115]. Farmers photographing crop disease is an assumption.
 
 **Core loop and flows**
 
@@ -700,7 +696,7 @@ steps:
   - Learn | Routines and camera history refine what Ask Home can answer.
 ```
 
-**Moat.** Real: Android as the default seat, the Gemini model, and Matter tooling that lets any maker plug into Google Home[^125]. Weak: speaker volume against Amazon and Apple, and no sourced Home Assistant (open-source hub) integration facts.
+**Moat.** Real: Android as the default seat, the Gemini model, and Matter tooling that lets any maker plug into Google Home[^125]. Weak: speaker volume against Amazon and Apple.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves** (newest first)
@@ -734,11 +730,11 @@ steps:
 
 **Drive and Docs.** Cloud storage and collaborative editing, shared storage across Gmail and Photos. Earns through Google One and Workspace seats. Drive is among the 13 Google products above 1 billion users[^14] (May 2026), and Google One passed 150 million subscribers (May 2025)[^68]. Leak: shared storage means a Photos backlog triggers a storage warning on Gmail, which feels like a tax on ordinary users and pushes them to pay. It matters to Microsoft OneDrive and Apple iCloud: whoever owns storage owns the AI subscription upsell.
 
-**Calendar.** The scheduling hub that carries every Meet link. It earns nothing alone; it keeps Workspace seats sticky. Calendar is above 1 billion users[^14] (May 2026). A reported candidate question asked for a service that detects meeting conflicts[^62]. Leak: personal and work calendars across accounts still double-book unless the user links them. It matters to Microsoft Outlook and Apple because the calendar decides which meeting tool launches and which assistant books the slot. A search turned up no matching BTC question on Pixel, Chromecast or Calendar improvement.
+**Calendar.** The scheduling hub that carries every Meet link. It earns nothing alone; it keeps Workspace seats sticky. Calendar is above 1 billion users[^14] (May 2026). A reported candidate question asked for a service that detects meeting conflicts[^62]. Leak: personal and work calendars across accounts still double-book unless the user links them. It matters to Microsoft Outlook and Apple because the calendar decides which meeting tool launches and which assistant books the slot.
 
 **Google Play.** Android's app store, earning a commission on in-app purchases. Play is above 1 billion users (May 2026)[^14]. After the Epic settlement, standard in-app fees drop from 30% to 20% and subscriptions from 15% to 10% in the US, EEA and UK from 30 Jun 2026, going global by 30 Sep 2027[^128]. A reported question asked how to raise an app's Play Store rating[^92]. Leak: rating prompts annoy users and small developers cannot reply at scale. It matters to Apple, since its App Store fee is now the benchmark under attack.
 
-**Classroom.** Google's learning management tool, free for schools. It earns indirectly through Workspace for Education and Gemini plans. In Jan 2026 Google set a goal of 75 million Indian students and nearly 2 million educators by end 2027[^16]; a search turned up no sourced Classroom user count. Gemini was reported switched on for students on 14 Aug 2026, with limited detail on controls[^129]. A reported question asked whether Google should enter e-learning[^75]. Leak: students may seek answers over learning. It matters to Microsoft Teams for Education.
+**Classroom.** Google's learning management tool, free for schools. It earns indirectly through Workspace for Education and Gemini plans. In Jan 2026 Google set a goal of 75 million Indian students and nearly 2 million educators by end 2027[^16]. Gemini was reported switched on for students on 14 Aug 2026, with limited detail on controls[^129]. A reported question asked whether Google should enter e-learning[^75]. Leak: students may seek answers over learning. It matters to Microsoft Teams for Education.
 
 **Waze.** A crowd-sourced navigation app Google bought for $1.3 billion in 2013 and folded into its Geo unit alongside Maps, Earth and Street View. It earns from location ads, now sold through Google's ad stack. Nearly 150 million monthly users as of June 2023 (stale)[^17]. Leak: two overlapping navigation apps split engineering and confuse advertisers. It matters to Apple Maps, which lacks Waze's live driver reports, and to Google Maps, which competes with its own sibling for the same drivers and ad budgets.
 
@@ -749,7 +745,6 @@ steps:
 **Extras.**
 - Google Wallet and Pay in India: in May 2026 Google Pay held 32.9% of UPI payments (759.8 crore) behind PhonePe at 46.5%[^131]; the two together fell to 79%[^132]. A reported question asked for a Google Pay critique[^133]. Affects PhonePe and Paytm.
 - Stadia: announced 29 Sep 2022 and shut on 18 Jan 2023, with hardware and software purchases refunded[^134]. A reminder that Google exits products it cannot scale.
-
 
 ::: sources
 Built on:

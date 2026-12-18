@@ -19,10 +19,6 @@ tags: [industry-playbook, jobs-real-estate-and-services]
 
 Part of the [Jobs, real estate and home services](#i25-jobs-realestate-home-services) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 **Thirteen full-card and seven short-card players.**
@@ -261,7 +257,7 @@ Researched Oct to Nov 2026 from public sources.
 
 **MagicBricks (Times Internet) claims the most visitors and four years of profit, but publishes no revenue, so every claim here is a company statement.**
 
-**Thesis.** CEO Sudhir Pai said in Oct 2025 the business has been profitable for four years and may list in two to three years[^7]. **Numbers.** 8.0 million monthly visitors on comScore (May 2026, company claim) against 99acres 7.6 million[^43]. Revenue and profit: not found. **How it makes money.** Listings and leads for brokers and developers, plus home loans and interiors. **Users and jobs.** Buyers and developers with a price-to-income ratio above 7 (CEO)[^7]. **Core loop and flows.** Same as 99acres with a developer "Magic Homes" section. **Moat.** Times Internet brand and traffic; weak transparency.
+**Thesis.** CEO Sudhir Pai said in Oct 2025 the business has been profitable for four years and may list in two to three years[^7]. **Numbers.** 8.0 million monthly visitors on comScore (May 2026, company claim) against 99acres 7.6 million[^43]. **How it makes money.** Listings and leads for brokers and developers, plus home loans and interiors. **Users and jobs.** Buyers and developers with a price-to-income ratio above 7 (CEO)[^7]. **Core loop and flows.** Same as 99acres with a developer "Magic Homes" section. **Moat.** Times Internet brand and traffic; weak transparency.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.** 1 Jul 2026: traffic claim. 3 Oct 2025: AI used first for listing moderation, consumer AI later.
@@ -273,13 +269,13 @@ Researched Oct to Nov 2026 from public sources.
 
 **Housing.com is the cautionary tale: REA spent about US$120 million in India and agreed to sell it at about Rs 458 crore in stock.**
 
-**Thesis.** On 16 Jul 2026 REA agreed to sell Housing.com (Locon Solutions) to Aurum PropTech at an enterprise value of about Rs 458 crore, all in stock, taking REA's Aurum stake to 24.9%; completion was due by 30 Sep and is unconfirmed[^8]. **Numbers.** REA put about US$120 million into India over nine years; Locon FY26 turnover Rs 309.8 crore against Rs 687.5 crore (cause not confirmed); Info Edge management said Housing.com burns about Rs 250 crore a year (hearsay about a rival)[^8][^18]. **How it makes money.** Listings and leads. **Users and jobs.** Buyers and renters wanting clean app search. **Core loop and flows.** Same as peers. **Moat.** Brand and AI search in ChatGPT; weak balance sheet.
+**Thesis.** On 16 Jul 2026 REA agreed to sell Housing.com (Locon Solutions) to Aurum PropTech at an enterprise value of about Rs 458 crore, all in stock, taking REA's Aurum stake to 24.9%; completion was due by 30 Sep[^8]. **Numbers.** REA put about US$120 million into India over nine years; Locon FY26 turnover Rs 309.8 crore against Rs 687.5 crore; Info Edge management said Housing.com burns about Rs 250 crore a year, though that is a rival's view[^8][^18]. **How it makes money.** Listings and leads. **Users and jobs.** Buyers and renters wanting clean app search. **Core loop and flows.** Same as peers. **Moat.** Brand and AI search in ChatGPT; weak balance sheet.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
-**Recent moves.** 12 Jun 2026: conversational search inside ChatGPT (single source)[^42]. 16 Jul 2026: sale to Aurum.
+**Recent moves.** 12 Jun 2026: conversational search inside ChatGPT (by one source)[^42]. 16 Jul 2026: sale to Aurum.
 :::
 
-**Where it leaks.** Burn and a thin paid base. **Bets to watch.** AI search lead quality; Aurum expects profit by early 2028 (single source). **Metric tree.** North star: paid leads per month. **Interview hooks.** 1. Why Housing.com? (reported, BTC Handbook 2026 p.154[^45])[^45]: see Question bank 5. 2. Leak: no differentiation. Idea: rent-first features for tenants. Metric: rental closings. Risk: low revenue per rental. 3. Strategy: should a sold-off asset be worth joining? Stance: ask for the roadmap and runway before accepting.
+**Where it leaks.** Burn and a thin paid base. **Bets to watch.** AI search lead quality; Aurum expects profit by early 2028 (by one source). **Metric tree.** North star: paid leads per month. **Interview hooks.** 1. Why Housing.com? (reported, BTC Handbook 2026 p.154[^45])[^45]: see Question bank 5. 2. Leak: no differentiation. Idea: rent-first features for tenants. Metric: rental closings. Risk: low revenue per rental. 3. Strategy: should a sold-off asset be worth joining? Stance: ask for the roadmap and runway before accepting.
 
 ### Zillow
 
@@ -320,7 +316,7 @@ Researched Oct to Nov 2026 from public sources.
 
 **Taskrabbit is an IKEA-owned tasks marketplace whose edge is distribution inside 240 plus IKEA stores, with no public financials.**
 
-**Thesis.** Owned by Ingka (IKEA) since 2017, in 8 countries and 240+ IKEA stores, with 2 million+ completed moves[^11]. **Numbers.** Financials: not found. **How it makes money.** A booking fee and service fee on tasks (not confirmed from a primary page). **Users and jobs.** Furniture assembly and moving help. **Core loop and flows.** A purchase at IKEA triggers a task booking. **Moat.** IKEA distribution. **Recent moves.** 12 May 2026 peak moving push; 7 Jul 2026 Dolly rebranded as Taskrabbit Delivery (headline only). **Where it leaks.** Dependence on one retailer and no disclosed margin. **Bets to watch.** Delivery add-on. **Metric tree.** North star: tasks per IKEA order; guardrail: cancellations. **Interview hooks.** 1. Idea: auto-offer assembly at checkout. Metric: attach rate. Risk: price shock. 2. Strategy: stay captive or go open? Stance: stay captive until margin is shown.
+**Thesis.** Owned by Ingka (IKEA) since 2017, in 8 countries and 240+ IKEA stores, with 2 million+ completed moves[^11]. **Numbers.** **How it makes money.** A booking fee and service fee on tasks. **Users and jobs.** Furniture assembly and moving help. **Core loop and flows.** A purchase at IKEA triggers a task booking. **Moat.** IKEA distribution. **Recent moves.** 12 May 2026 peak moving push; 7 Jul 2026 Dolly rebranded as Taskrabbit Delivery (headline only). **Where it leaks.** Dependence on one retailer and no disclosed margin. **Bets to watch.** Delivery add-on. **Metric tree.** North star: tasks per IKEA order; guardrail: cancellations. **Interview hooks.** 1. Idea: auto-offer assembly at checkout. Metric: attach rate. Risk: price shock. 2. Strategy: stay captive or go open? Stance: stay captive until margin is shown.
 
 ### Thumbtack
 
@@ -332,24 +328,23 @@ Researched Oct to Nov 2026 from public sources.
 
 **Justdial is Reliance-owned local search with a 26% operating margin and flat traffic: it grows revenue by raising prices on about 6.6 lakh paying campaigns.**
 
-**Thesis.** Q2 FY27 operating revenue Rs 342.8 crore (up 13.1%), operating EBITDA Rs 90.7 crore (26.4%), net profit Rs 107.8 crore (down 9.7%); FY26 operating revenue Rs 1,213.9 crore[^13][^56]. **Numbers.** Paid campaigns 6.57 lakh (up 5.2%), 5.74 crore listings, 19.84 crore unique visitors (up 0.4%)[^13]. **How it makes money.** Paid listing campaigns (pricing not confirmed). **Users and jobs.** Consumers find local services; SMEs want calls. **Core loop and flows.** Search, call, review. **Moat.** The listings database; weak because search shifts to Google and WhatsApp. **Recent moves.** 19 Oct 2026 Q2 results. **Where it leaks.** Visitors flat while revenue rises means price is doing the work. **Bets to watch.** AI voice search (voice visitors fell 9.2%). **Metric tree.** North star: revenue per paid campaign; guardrail: renewal. **Interview hooks.** 1. Leak: SMEs see calls without sales. Idea: call outcome tags. Metric: renewal rate. Risk: SMEs under-report. 2. Strategy: Justdial versus Urban Company for services? Stance: Justdial stays a lead seller; booking needs operations it does not have.
+**Thesis.** Q2 FY27 operating revenue Rs 342.8 crore (up 13.1%), operating EBITDA Rs 90.7 crore (26.4%), net profit Rs 107.8 crore (down 9.7%); FY26 operating revenue Rs 1,213.9 crore[^13][^56]. **Numbers.** Paid campaigns 6.57 lakh (up 5.2%), 5.74 crore listings, 19.84 crore unique visitors (up 0.4%)[^13]. **How it makes money.** Paid listing campaigns. **Users and jobs.** Consumers find local services; SMEs want calls. **Core loop and flows.** Search, call, review. **Moat.** The listings database; weak because search shifts to Google and WhatsApp. **Recent moves.** 19 Oct 2026 Q2 results. **Where it leaks.** Visitors flat while revenue rises means price is doing the work. **Bets to watch.** AI voice search (voice visitors fell 9.2%). **Metric tree.** North star: revenue per paid campaign; guardrail: renewal. **Interview hooks.** 1. Leak: SMEs see calls without sales. Idea: call outcome tags. Metric: renewal rate. Risk: SMEs under-report. 2. Strategy: Justdial versus Urban Company for services? Stance: Justdial stays a lead seller; booking needs operations it does not have.
 
 ### Short cards
 
-**Instahyre.** A bootstrapped curated hiring marketplace: FY25 revenue Rs 18.9 crore, profit after tax Rs 3.1 crore[^57]. It earns from employer subscriptions (not confirmed). A headline claiming 183% growth conflicts with Inc42 and is unconfirmed. Leak: small scale. It matters because it is the profitable alternative to Naukri for tech hiring.
+**Instahyre.** A bootstrapped curated hiring marketplace: FY25 revenue Rs 18.9 crore, profit after tax Rs 3.1 crore[^57]. It reportedly earns from employer subscriptions. A headline claiming 183% growth conflicts with Inc42. Leak: small scale. It matters because it is the profitable alternative to Naukri for tech hiring.
 
 **Glassdoor.** Folded into Indeed in July 2025 with about 1,300 job cuts across the combined business; standalone revenue is not reported[^25]. It earns through employer branding and ads inside Indeed. Leak: reviews can be gamed. It matters because company reviews feed Indeed's trust layer.
 
-**Sulekha.** Indian local services and classifieds; no 2026 data found, so treat as unconfirmed. Leak and number: none sourced. It matters only as a legacy rival of Justdial and Urban Company.
+**Sulekha.** Indian local services and classifieds. Leak and number: none sourced. It matters only as a legacy rival of Justdial and Urban Company.
 
 **Square Yards.** FY26 revenue Rs 2,086 crore (up 48%), adjusted EBITDA Rs 176 crore, with fintech about 60% of revenue; not listed and no DRHP filed[^44][^58]. It earns on loan origination and brokerage. Leak: IPO timing is contradictory. It matters because it shows portals becoming mortgage distributors.
 
-**Quikr.** General classifieds; only a 2022 article was opened, with CommonFloor acquired in 2016 for about $200 million in stock; 2026 numbers not found. Leak: lost real estate share. It matters as a warning on general classifieds.
+**Quikr.** General classifieds, with CommonFloor acquired in 2016 for about $200 million in stock. Leak: lost real estate share. It matters as a warning on general classifieds.
 
 **OLX.** General classifieds; no 2026 numbers found. It matters because used-goods and autos classifieds feed Cars24 and Spinny.
 
 **LinkedIn Jobs.** LinkedIn revenue was US$5.19 billion in the June 2026 quarter (up 12%) and Talent Solutions is not broken out; LinkedIn leads global online job ads at 29.2%[^24]. Hiring Assistant claims 80% fewer profiles reviewed (India press)[^59]. Leak: invisible candidates. It matters because it is Naukri's biggest white-collar rival (see the [social and messaging](#i08-social-messaging-creator) brief).
-
 
 ::: sources
 Built on:

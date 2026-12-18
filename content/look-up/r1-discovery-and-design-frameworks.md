@@ -52,10 +52,10 @@ Read the shelf in order the first time, then jump by question. It runs in five g
 
 | Source | Number | Note |
 |---|---|---|
-| SWPM S2 | Plan 10, expect 6 to 8 good ones | Returns fade after 10 to 15[^2] |
+| ISB product management course S2 | Plan 10, expect 6 to 8 good ones | Returns fade after 10 to 15[^2] |
 | Aakash Gupta | 5 to 8 target users | About past behaviour[^5] |
 | Bob Moesta | Forces repeat at 7 or 8; he runs 10 to 12 | Prefers two rounds of 12 to one of 24[^6] |
-| Shaun Clowes | 7 to 14 | His own claim, not checked[^7] |
+| Shaun Clowes | 7 to 14 | His own claim[^7] |
 | Melissa Tan | 5 target users, think-aloud | Early onboarding usability, low traffic[^8] |
 
 **Mini example.** A teleconsult app sees 4 in 10 patients skip the second visit (invented). Analytics tell you where the drop is, not why. You interview 10 patients in Nashik, and 7 interviews are usable. Five describe losing a day's wage to the follow-up. The need is "check progress without travelling", not "better reminders".
@@ -65,8 +65,8 @@ Read the shelf in order the first time, then jump by question. It runs in five g
 - **Marty Cagan** says evidence runs from a few users' opinions to significant live tests, and the expensive end is for high-risk, high-consequence calls only.[^10]
 - **IIMA** separates explicit needs from latent ones. People state the first, and the PM's harder job is the unstated problem.[^11]
 - **XLRI** shows behavioural data as its own method: funnel and journey tools show where users drop, review analysis shows pain in customers' own words. Run both and compare.[^12]
-- **BTC-CC** says light primary research counts as evidence on a case-comp slide. A Google Form sent to friends or a few interviews shows you checked the ground.[^13]
-- **IIMB-CB** gives Google's rule: observe users in their natural setting before you fix the problem, because intuition carries bias.[^14]
+- **ISB session on case competitions** says light primary research counts as evidence on a case-comp slide. A Google Form sent to friends or a few interviews shows you checked the ground.[^13]
+- **IIMB ConceptBook** gives Google's rule: observe users in their natural setting before you fix the problem, because intuition carries bias.[^14]
 
 **Where sources disagree.** Sample size, as the table shows. Quote your own number and say you would stop when answers repeat.
 
@@ -194,14 +194,14 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 | IIMA PrepBook p.13[^26] | 3 to 4 | Research-backed picture[^26] |
 | IIMA PrepBook p.190[^35] | 2 to 3 | Relatable, with a name[^35] |
 | IIMB Sigma casebook p.9[^36] | At least 3 | Demographics and psychographics[^36] |
-| D&C | Build for one | The rule is about the final choice, not the list[^33] |
+| Decode and Conquer | Build for one | The rule is about the final choice, not the list[^33] |
 
 **Mini example.** A medicine-reminder app for people over 60. Axes: lives alone or with family, and uses a smartphone alone or needs help. You pick "lives alone, WhatsApp only". Persona: Savitri, 68, retired teacher in Nashik, five tablets a day, uses WhatsApp but not UPI. Goal: never miss the evening BP tablet without phoning her daughter.
 
 **What each source adds.**
 - **IIMA** names six persona types: primary, secondary, supplemental, customer (the buyer), served (indirectly affected) and negative (explicitly excluded). A negative persona is a clean way to say who you are not building for. It also lets you defend the roadmap with a persona: "Feature X matters because Persona A struggles with Y."[^37][^26]
 - **XLRI** widens the list to stakeholders who are not users (engineering, sales, legal), and says to ask the interviewer which persona to focus on. In two-sided products, count the company as a user.[^38][^39]
-- **D&C** shows a route to personas: name the verb the product serves, then ask who does that verb most urgently.[^40]
+- **Decode and Conquer** shows a route to personas: name the verb the product serves, then ask who does that verb most urgently.[^40]
 - **NN/g** says personas fail when they are made and never used, built in a silo, or have no defined goal. Scope must match the goal.[^41]
 - **Gia Laudi and Intercom** drop the persona and define the customer by job and outcome. Two people can match on demographics and live very different lives.[^42][^43]
 - **Shreyas Doshi** warns that generic axes such as SMB against enterprise are often useless. Tailor the axes to the product.[^44]
@@ -248,7 +248,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 - **XLRI** writes each persona's need as a first-person statement, and asks you to attach the emotion at each touchpoint, which is the "feels" quadrant in sequence form.[^50][^51]
 - **Teresa Torres** says fast answers to direct questions do not match behaviour, so fill "does" from a recalled story.[^52]
 
-**Where sources disagree.** Quadrant count: NN/g uses four, XPLANE's version adds hears and sees and pains and gains. IIMB-CB lists the empathy map as a way to prioritise personas, which is a loose reading, because it deepens one user rather than ranking several.[^53]
+**Where sources disagree.** Quadrant count: NN/g uses four, XPLANE's version adds hears and sees and pains and gains. The IIMB ConceptBook lists the empathy map as a way to prioritise personas, which is a loose reading, because it deepens one user rather than ranking several.[^53]
 
 **In the interview.** The interviewer is checking that you notice contradictions. Do not draw the grid. State the say-versus-do gap in one sentence (15 seconds), right before you name a need. Expect "How do you know?" Answer with the research you would run.
 
@@ -289,9 +289,9 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 - **XLRI** says to build one linear path with no branches when you diagnose a drop, find the step where it starts, and ask whether the layout there changed. Retell your recommendation as a journey at the end.[^58][^59]
 - **Bill Carr** says map the whole experience, then ask how you would measure speed, quality and ease at each step. Those become input metrics.[^60]
 - **IIMA** prints ready stage templates for patient, provider and chronic-care journeys, and for PLG, enterprise-buyer and edtech journeys. Use them to seed a journey.[^61][^62]
-- **BTC-HB** shows what skipping it costs: a candidate who skipped the journey chose minor pain points and had to defend every feature.[^63]
+- **ISB handbook** shows what skipping it costs: a candidate who skipped the journey chose minor pain points and had to defend every feature.[^63]
 
-**Where sources disagree.** XLRI offers before, during, after as the simplest frame. Erez calls a generic pre, during, post journey a weak move. Reconcile: use the three stages only to place the trigger, then fill each with the persona's own actions and emotions. IIMB-S wants the journey before problem selection, but D&C's CIRCLES has no journey step.[^64]
+**Where sources disagree.** XLRI offers before, during, after as the simplest frame. Erez calls a generic pre, during, post journey a weak move. Reconcile: use the three stages only to place the trigger, then fill each with the persona's own actions and emotions. The IIMB casebook wants the journey before problem selection, but Decode and Conquer's CIRCLES has no journey step.[^64]
 
 **In the interview.** The interviewer is checking that your pain points come from somewhere. Place it between persona and needs, about 3 minutes. Expect "Why that step?" Answer with the emotion low point and how often it happens.
 
@@ -316,7 +316,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 
 **What it is.** The IIMB Sigma casebook's default frame for building a user journey: Entice, Enter, Engage, Exit, Extend.[^36]
 
-**Use it when.** A design or improve question needs a journey and you want a skeleton fast. **Skip it when.** Stages do not fit the question. IIMB-S says not to force-fit all five.[^36]
+**Use it when.** A design or improve question needs a journey and you want a skeleton fast. **Skip it when.** Stages do not fit the question. The IIMB casebook says not to force-fit all five.[^36]
 
 **How, step by step.**
 1. Entice: what event brings the user to the product?
@@ -330,7 +330,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 **Mini example.** Rapido bike taxi for a first-time rider in Indore. Entice: a rain shower and no autos. Enter: allow location, see fare. Engage: pick a pickup point, wait for the captain. Exit: ride, pay, rate. Extend: invoice, a coupon for the next ride. The pain is in Engage: the wait has no live status (invented).
 
 **What each source adds.**
-- **IIMB-S** says to show the journey before problem identification wherever you can, and an ISB interviewer may ask you to size your chosen segment right after.[^64]
+- **IIMB casebook** says to show the journey before problem identification wherever you can, and an ISB interviewer may ask you to size your chosen segment right after.[^64]
 - **XLRI** gives a three-stage version (before, during, after), which is the 5Es squeezed. See [User journey map](#r1-discovery-and-design-frameworks~user-journey-map).[^51]
 
 **In the interview.** The interviewer is checking that you ground pains in a sequence. Say the five words in one breath, then spend your time on the stage where friction peaks (about 2 minutes). Expect "Which stage matters most?" Answer with the stage that drives your goal metric.
@@ -362,8 +362,8 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 **Mini example.** Zepto: "A mother in Pune reorders last week's basket in under a minute." Steps: open app, tap "buy again", check the substitutes, pay. Metric per step: time to basket, substitution accept rate, payment success (invented targets).
 
 **What each source adds.**
-- **IIMB-CB** places CUJs inside Google's product excellence framework, next to "know your users", prioritisation, pitfalls, measurement and the principles of focused utility, simple design and crafted execution.[^14]
-- **FMS** says a journey runs from the first touchpoint to long-term retention and records feelings and struggles, not just clicks.[^67]
+- **IIMB ConceptBook** places CUJs inside Google's product excellence framework, next to "know your users", prioritisation, pitfalls, measurement and the principles of focused utility, simple design and crafted execution.[^14]
+- **FMS** says a journey runs from the first touchpoint to long-term retention and records feelings and struggles as well as clicks.[^67]
 
 **In the interview.** The interviewer is checking that you pick one task and measure it. About 1 minute. Expect "How would you measure it?" Answer: success rate, time to complete and drop-off per step.
 
@@ -398,7 +398,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 **What each source adds.**
 - **Patton's concept paper** says the map is a conversation aid, not a flow chart, and should include what goes wrong and how things work today.[^69]
 - **IIMA and XLRI** use flat versions in worked answers: use cases tagged P1, P2, P3, then solutions built for the P1 rows as the MVP, or a two-row MVP list against a "later" list.[^71][^72]
-- **IIMB-CB** shows stories attached to roadmap cards that get more detailed as they near the present.[^73]
+- **IIMB ConceptBook** shows stories attached to roadmap cards that get more detailed as they near the present.[^73]
 - **John Cutler** recommends Patton's book to new PMs because the idea is simple: lay out the journey, take a slice, build the slice.[^74]
 
 **In the interview.** You use it spoken, not drawn: "I'll lay out what she does left to right, then cut the thinnest slice that still gets her to the goal." About 1 to 2 minutes at the MVP step. Expect "What goes in release two?" Answer with the next slice and why.
@@ -429,15 +429,15 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 2. List pains. Use buckets so the list is not empty: time, money, motivation, trust and safety.[^77]
 3. List gains, and do not assume they mirror the pains. Meeting a baseline expectation is neither a pain nor a gain. Look for a continuum, such as time: 2 minutes is a gain, 5 neutral, 10 a pain.[^78]
 4. Test each pain against the persona's real situation.[^79]
-5. Rank. Erez uses severity and frequency, IIMB-CB uses depth (how acute) and breadth (how frequent), and Aced adds product strength and risk.[^28][^80][^77]
+5. Rank. Erez uses severity and frequency, the IIMB ConceptBook uses depth (how acute) and breadth (how frequent), and Aced adds product strength and risk.[^28][^80][^77]
 6. Carry only the top two or three forward. XLRI rates each pain High or Medium by impact on the segment and relevance to it, and keeps the High ones.[^81]
 
 **Mini example.** A bike-taxi rider in a Tier 2 city. Job: reach the office by 9:30. Pains: autos refuse short fares, waiting time is unpredictable. Gain: a fixed fare shown before booking. Rank: the unpredictable wait is daily and costly, so it comes first.
 
 **What each source adds.**
 - **XLRI** gives a table: user type, "I am" (situation), "I want to" (goal), "I find" (the difficulty), one row per persona.[^82]
-- **D&C** uses the Five Whys to surface pains users never state, by asking why of each answer until the cause is one someone can act on. See [Five Whys](#r4-metrics-and-formulas~five-whys).[^83]
-- **BTC-HB** shows a live check. A candidate listed pains for a blind person living alone, and the interviewer pointed out that someone living alone stocks the fridge herself, so one pain was invalid. He rebuilt the list and was credited for it.[^79]
+- **Decode and Conquer** uses the Five Whys to surface pains users never state, by asking why of each answer until the cause is one someone can act on. See [Five Whys](#r4-metrics-and-formulas~five-whys).[^83]
+- **ISB handbook** shows a live check. A candidate listed pains for a blind person living alone, and the interviewer pointed out that someone living alone stocks the fridge herself, so one pain was invalid. He rebuilt the list and was credited for it.[^79]
 - **Moesta** adds two forces that hold back a switch, anxiety and habit. See [Forces of progress](#r1-discovery-and-design-frameworks~forces-of-progress).[^84]
 
 **Where sources disagree.** Ranking criteria differ (severity and frequency, depth and breadth, or the two plus strength and risk). Use the first to find the pain and Aced's extra two to decide.
@@ -503,7 +503,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 1. Find the struggling moment: the point where the old way stopped working.[^90]
 2. Rebuild the timeline of one recent purchase or switch. Ask about the past, not feature wishes.[^90]
 3. Ask what they used last time and what they would do if the product did not exist. The answer is often a person, WhatsApp, a spreadsheet or doing nothing.[^91][^2]
-4. Keep asking why until you reach the progress they wanted. Add the emotional and social side, not only the task.
+4. Keep asking why until you reach the progress they wanted. Add the emotional and social side as well as the task.
 5. Write the job story (below).
 6. Check that the statement contains no solution. "Track steps" is a feature. "Feel I am keeping up with my doctor's advice" is a job.
 
@@ -542,7 +542,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 - [jobstobedone.org](https://jobstobedone.org/the-four-forces): the forces from the Moesta and Spiek site, article
 - [intercom.com](https://intercom.com/blog/accidentally-invented-job-stories): origin of the job story, article
 - [Lenny's Podcast, Bob Moesta, 00:11:42](https://www.youtube.com/watch?v=xQV7HVyAJjc&t=702s): the forces diagram from the originator, podcast
-- [Lenny's Podcast, Sriram and Aarthi, 01:09:47](https://www.youtube.com/watch?v=HsD5ycT_umw&t=4187s): the sharpest critique, a useful counter-argument, podcast
+- [Lenny's Podcast, Sriram and Aarthi, 01:09:47](https://www.youtube.com/watch?v=HsD5ycT_umw&t=4187s): the strongest critique, a useful counter-argument, podcast
 - [Lenny's Podcast, Brian Tolkin, 00:32:17](https://www.youtube.com/watch?v=sRukk520Fds&t=1937s): how a real company installs JTBD in its templates, podcast
 - XLRI Prometheus PM Casebook 2025, p.213: glossary entry with the PM insight, casebook page
 - IIMB One Stop ConceptBook, p.46-47: the job used to open an app critique, casebook pages
@@ -869,7 +869,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 
 ## Feasibility desirability viability
 
-**What it is.** A three-lens check on an idea. Desirability: do users want it. Feasibility: can we build it. Viability: can the business sustain it. IIMA lists the check among the ways to narrow ideas.[^37] BTC-HB names it as one of the prioritisation options for the Cut step but gives no detail.[^145] The meaning of the three lenses here is my gloss.
+**What it is.** A three-lens check on an idea. Desirability: do users want it. Feasibility: can we build it. Viability: can the business sustain it. IIMA lists the check among the ways to narrow ideas.[^37] ISB's handbook names it as one of the prioritisation options for the Cut step but gives no detail.[^145] The meaning of the three lenses here is my gloss.
 
 **Use it when.** You must cut a list of solutions and want a quick, defensible filter. **Skip it when.** You need a ranked order with numbers. Use [RICE](#r2-prioritisation-and-delivery-frameworks~rice) or [Weighted scoring](#r2-prioritisation-and-delivery-frameworks~weighted-scoring).
 
@@ -916,7 +916,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 
 **What each source adds.**
 - **FMS** places [Problem-solution fit](#r1-discovery-and-design-frameworks~problem-solution-fit) at the discovery stage.[^118]
-- **IIMB-CB** gives Spotify's four-step loop (Think It, Build It, Ship It, Tweak It) for the same early path. See [Think It Build It Ship It Tweak It](#r2-prioritisation-and-delivery-frameworks~think-it-build-it-ship-it-tweak-it).[^149]
+- **IIMB ConceptBook** gives Spotify's four-step loop (Think It, Build It, Ship It, Tweak It) for the same early path. See [Think It Build It Ship It Tweak It](#r2-prioritisation-and-delivery-frameworks~think-it-build-it-ship-it-tweak-it).[^149]
 
 **In the interview.** The interviewer is checking that you do not scale too early. Name the stage and the exit signal for it (20 seconds).
 
@@ -1045,7 +1045,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 **Mini example.** Twelve notes from pharmacy owners in Pune (invented). Groups: "stock-outs I only see when a customer asks", "suppliers call at odd hours", "paper bills pile up". Reversal on the first: the supplier checks stock, not the owner. Ideas: auto-reorder from a photo of the shelf, a supplier dashboard, a weekly stock call.
 
 **What each source adds.**
-- **D&C** says to bring at least three ideas, and to critique your own before the interviewer does.[^169]
+- **Decode and Conquer** says to bring at least three ideas, and to critique your own before the interviewer does.[^169]
 - **XLRI** says to tag each idea with complexity and priority when time is short.[^170]
 - **IIMA** calls the KJ pass the step that turns notes into problem statements.[^164]
 
@@ -1090,7 +1090,7 @@ Silent individual sketching keeps loud voices from steering the room.[^5]
 - **IIMA** has the argument for it: get early versions to users and use prototypes before scaling.[^177]
 - **SVPG** warns that one sprint does not replace a weekly discovery habit.[^15]
 
-**Where sources disagree.** The name "design sprint" also covers a five-phase book by other authors (Understand, Diverge, Converge, Prototype, Test). Same idea, different labels.[^173] IIMC credits CIRCLES to Jake Knapp. That looks like a mix-up with the sprint. D&C names Lewis Lin. See [CIRCLES](#r1-discovery-and-design-frameworks~circles).[^178]
+**Where sources disagree.** The name "design sprint" also covers a five-phase book by other authors (Understand, Diverge, Converge, Prototype, Test). Same idea, different labels.[^173] IIMC credits CIRCLES to Jake Knapp. That looks like a mix-up with the sprint. Decode and Conquer names Lewis Lin. See [CIRCLES](#r1-discovery-and-design-frameworks~circles).[^178]
 
 **In the interview.** The interviewer is checking that you know when a heavy process is worth it. Pitch it for a high-stakes, cross-functional call with a named decider, never for a small change (30 seconds).
 
@@ -1123,7 +1123,7 @@ Silent individual sketching keeps loud voices from steering the room.[^5]
 
 **Mini example.** A founder team for a school-fee fintech (invented). Customer: parents of private-school children in tier 2 towns. Hypothesis: for these parents, a monthly instalment plan, not a loan, will win against school-run cash counters.
 
-**What each source adds.** Only the Lenny's Newsletter page is used here. Some detail on it sits behind a paywall, so treat the day-by-day as partly unchecked.[^179]
+**What each source adds.** Only the Lenny's Newsletter page is used here. Some detail on it sits behind a paywall, so the day-by-day is partial.[^179]
 
 **In the interview.** Mention it as a way to set strategy before building (15 seconds). Skip the mechanics unless asked.
 
@@ -1173,7 +1173,7 @@ Itamar Gilad ranks a longer ladder, no-code tests first (fake door, smoke test, 
 - **XLRI** says to always propose the MVP first, then the iterations, and to shrink a high-effort idea into an experiment.[^59][^39]
 - **Marty Cagan** calls the experiment an "MVP Test", so nobody mistakes it for a product.[^191]
 - **Marily Nika** says for an AI idea, do not train a model first. Build a small prototype and fake what the model will do.[^192]
-- **BTC-CC** says a clickable prototype and a short demo clip beat wired-up APIs in a case competition.[^13]
+- **ISB session on case competitions** says a clickable prototype and a short demo clip beat wired-up APIs in a case competition.[^13]
 
 **Where sources disagree.** Is a smoke test or waitlist an MVP? Aakash says a waitlist is a proof of concept, not an MVP. Cagan would call it an MVP Test. Say "test" in an interview and skip the argument.[^193] Also, XLRI defines Must items as the MVP, but its worked MVP also includes Should items.[^72][^194]
 
@@ -1238,7 +1238,7 @@ Itamar Gilad ranks a longer ladder, no-code tests first (fake door, smoke test, 
 **Use it when.** The design flow asks for screens or you must show what the prototype day produces. **Skip it when.** The question is about strategy. Draw a box diagram and move on.
 
 **How, step by step.**
-1. Sketch the key screens on paper or in a tool. IIMB-CB names Balsamiq, Figma and Adobe XD.[^203]
+1. Sketch the key screens on paper or in a tool. The IIMB ConceptBook names Balsamiq, Figma and Adobe XD.[^203]
 2. Keep the wireframe grey: layout, labels, flow, no colour.
 3. Turn the riskiest flow into a clickable prototype.
 4. Make several versions to compare, and keep it fast.[^37]
@@ -1247,7 +1247,7 @@ Itamar Gilad ranks a longer ladder, no-code tests first (fake door, smoke test, 
 **Mini example.** Medicine reorder flow (illustrative). Wireframe: four grey boxes, "last order", "change quantity", "pay", "confirm". Prototype: the same flow in Figma with real medicine names, so five users can tap through.
 
 **What each source adds.**
-- **BTC-CC** says the winning team made a clickable prototype and embedded a walkthrough video in the deck. Skip wired APIs. Reviewers will not chat with a bot, so show sample questions or a clip.[^13]
+- **ISB session on case competitions** says the winning team made a clickable prototype and embedded a walkthrough video in the deck. Skip wired APIs. Reviewers will not chat with a bot, so show sample questions or a clip.[^13]
 - **Marily Nika** says for AI ideas, a small Figma prototype with a faked model tests the idea before training.[^192]
 
 **In the interview.** The interviewer is checking that you match fidelity to the question. Offer a wireframe sketch in 60 seconds, and say what you would test next.
@@ -1293,8 +1293,8 @@ Itamar Gilad ranks a longer ladder, no-code tests first (fake door, smoke test, 
 - **Eyal** says Hooked is about building habits for good: language, exercise, saving money, enterprise software. Most companies' real problem is that nobody cares.[^209]
 - **Eyal** says internal triggers such as boredom or anxiety drive more behaviour than we credit.[^210]
 - **FMS** pairs the Hook model with the Fogg model, and says to use them for engagement design, drop-off analysis and judging which features build habits.[^211]
-- **BTC-HB** lists Hooked as good-to-read for conversation material. One gaming candidate used it to redesign a Ludo app for day-1 retention.[^212][^213]
-- **IIMB-S** shows a casebook answer turning variable reward into a post-order scratch-card feature, which is how interviewers expect the model to become a feature.[^214]
+- **ISB handbook** lists Hooked as good-to-read for conversation material. One gaming candidate used it to redesign a Ludo app for day-1 retention.[^212][^213]
+- **IIMB casebook** shows a casebook answer turning variable reward into a post-order scratch-card feature, which is how interviewers expect the model to become a feature.[^214]
 - **XLRI** requires "engagement hooks" inside a favourite-app answer.[^215]
 
 **Where sources disagree.** Ethics. Eyal puts true pathological addiction at about three to five percent of people, and says the techniques work but are not mind control. Critics he cites say technology is rewiring brains. The safe interview line is to name a habit the user would endorse.[^216]
@@ -1466,9 +1466,9 @@ One evaluator's rating is unreliable. The mean of about three is usually accepta
 **Mini example.** A pharmacy delivery app (invented). Utility: finds the cheapest generic in two taps. Ease of use: re-order from a past prescription. Honesty: a pre-ticked "express delivery" box adds Rs 49, so it fails. Rival X shows delivery charges before the cart.
 
 **What each source adds.**
-- **D&C** shows three worked critiques with the author's comments. One favourite-product answer is praised for stating criteria and comparing with peers but marked down for choosing what everyone picks.[^226]
-- **D&C** shows a page-by-page format: what you like, what you hate, what you would test. The book notes that the sample answer has little on layout, so add a layout idea.[^227]
-- **D&C** adds that you should walk through how the feature works first, because many candidates overestimate their knowledge.[^228]
+- **Decode and Conquer** shows three worked critiques with the author's comments. One favourite-product answer is praised for stating criteria and comparing with peers but marked down for choosing what everyone picks.[^226]
+- **Decode and Conquer** shows a page-by-page format: what you like, what you hate, what you would test. The book notes that the sample answer has little on layout, so add a layout idea.[^227]
+- **Decode and Conquer** adds that you should walk through how the feature works first, because many candidates overestimate their knowledge.[^228]
 
 **In the interview.** The interviewer is checking that your judgement rests on named standards. State three criteria in ten seconds, then judge.
 
@@ -1487,7 +1487,7 @@ One evaluator's rating is unreliable. The mean of about three is usually accepta
 
 ## App critique scorecard
 
-**What it is.** A way to judge an app against a few stated criteria instead of personal taste. D&C advises capping criteria at three, showing how the product meets or misses each, and backing it with specifics and comparisons.[^229]
+**What it is.** A way to judge an app against a few stated criteria instead of personal taste. Decode and Conquer advises capping criteria at three, showing how the product meets or misses each, and backing it with specifics and comparisons.[^229]
 
 **Use it when.** "Critique app X" or "what do you like or dislike about it?" **Skip it when.** You are asked to improve a goal. Use [Improve a product](#r1-discovery-and-design-frameworks~improve-a-product).
 
@@ -1504,9 +1504,9 @@ One evaluator's rating is unreliable. The mean of about three is usually accepta
 
 | Source | Criteria |
 |---|---|
-| D&C | Any three, for example Rams: innovation, utility, ease of use, honesty[^224] |
+| Decode and Conquer | Any three, for example Rams: innovation, utility, ease of use, honesty[^224] |
 | IIMC | Usefulness, efficiency, innovativeness, improvements[^220] |
-| IIMB-CB | Aesthetic, functional, strategic layers[^230] |
+| IIMB ConceptBook | Aesthetic, functional, strategic layers[^230] |
 
 A strong answer ties the three criteria to the job, cites a specific screen and a rival, and ranks strengths and gaps. A weak one says "good UI" and stays vague. Score depth (beyond looks) and the close (two fixes, one metric).[^233]
 
@@ -1518,7 +1518,7 @@ A strong answer ties the three criteria to the job, cites a specific screen and 
 - **Ken Norton**, as a hiring manager, wants a candidate who raises real concerns, teaches him something, and offers ideas that seem obvious afterwards. Refusing to critique is a weak signal.[^236]
 - **Mika Reyes** advises criticising your own ideas too, then saying what you would improve with more time.[^237]
 
-**Where sources disagree.** IIMC has four lenses and D&C caps criteria at three. Pick three of the four and name them. The IIMB-CB chapter heading also says five steps while its intro says six frameworks, and five are listed.[^91]
+**Where sources disagree.** IIMC has four lenses and Decode and Conquer caps criteria at three. Pick three of the four and name them. The IIMB ConceptBook chapter heading also says five steps while its intro says six frameworks, and five are listed.[^91]
 
 **In the interview.** The interviewer is checking depth and honesty. Give criteria, evidence, a rival and a fix (3 to 4 minutes). Expect "What would you measure?" Give the metric tied to the weakest criterion.
 
@@ -1585,14 +1585,14 @@ A strong answer ties the three criteria to the job, cites a specific screen and 
 **How, step by step.** Habits that build it.
 1. Empathy: talk to varied users and keep asking why.[^239]
 2. Domain knowledge: read and listen on a routine, for example one industry per week.
-3. Creativity: use more apps than your friends and question each detail. BTC-HB lists the same habit, using apps you would not normally use and asking why each feature exists, over three to five months.[^241]
+3. Creativity: use more apps than your friends and question each detail. ISB's handbook lists the same habit, using apps you would not normally use and asking why each feature exists, over three to five months.[^241]
 4. Simulate: before you build, run the user's day in your head and say where it breaks.
 5. Compare: for every product you use, write one thing you like, one you dislike and the metric you would watch. See [Product teardown method](#r1-discovery-and-design-frameworks~product-teardown-method).
 
 **Mini example.** You use a utility-bill payment app daily (illustrative). You notice that the receipt is buried three taps deep. Your note: "Users pay for proof, not for the payment. A receipt on the success screen would cut support questions. I'd watch repeat receipt downloads."
 
 **What each source adds.**
-- **IIMB-CB** says interviewers test empathy directly, so show the user's feelings and context.[^232]
+- **IIMB ConceptBook** says interviewers test empathy directly, so show the user's feelings and context.[^232]
 - **Judd Antin** warns: "You are nothing like the user." Test your picture of the user against real people.[^242]
 - **Ravi Mehta** opens screening with "tell me about a product you love". He reads the answer as a window into what the person values.[^243][^244]
 - **Doshi** also names three PM senses (execution, analytical, product) in an older thread.[^44]
@@ -1606,7 +1606,7 @@ A strong answer ties the three criteria to the job, cites a specific screen and 
 - Treating the user as yourself. **Fix:** name how they differ from you.
 
 ::: say
-"Users pay for proof, not just for the payment. The receipt is three taps deep, so I'd put it on the success screen."
+"Users pay for proof as well as the payment. The receipt is three taps deep, so I'd put it on the success screen."
 :::
 
 **Go deeper.**
@@ -1635,7 +1635,7 @@ A strong answer ties the three criteria to the job, cites a specific screen and 
 7. Show the chosen persona on a 2x2 card. Include non-user stakeholders and ask which persona the interviewer prefers.[^33][^38] See [Personas and segments](#r1-discovery-and-design-frameworks~personas-and-segments).
 
 *R, Report needs.*
-8. Build a short journey for the chosen persona, mark where friction peaks, and end with three crisp problems. ISB's IIMB-S adds the journey with 5Es before problem selection.[^57][^255] See [User journey map](#r1-discovery-and-design-frameworks~user-journey-map).
+8. Build a short journey for the chosen persona, mark where friction peaks, and end with three crisp problems. ISB's the IIMB casebook adds the journey with 5Es before problem selection.[^57][^255] See [User journey map](#r1-discovery-and-design-frameworks~user-journey-map).
 9. Write each need as a story: As a (role), I want (goal), so that (benefit). Lin likes it because it is short, complete and states the need without the solution.[^256] List jobs, frustrations and aspirations together.[^59]
 
 *C, Cut through prioritisation.*
@@ -1648,7 +1648,7 @@ A strong answer ties the three criteria to the job, cites a specific screen and 
 
 *E, Evaluate trade-offs.*
 14. State criteria if you like, then pros and cons per option. XLRI says the criteria are optional but make you look objective.[^167]
-15. Critique your own ideas before the interviewer does. Reject your own cool idea when it is impractical: one D&C answer favoured RFID and then chose simple shelf labels for cost and ease.[^259][^260]
+15. Critique your own ideas before the interviewer does. Reject your own cool idea when it is impractical: one Decode and Conquer answer favoured RFID and then chose simple shelf labels for cost and ease.[^259][^260]
 
 *S, Summarise.*
 16. Add a short metrics line (see disagreements). FMS puts a success matrix with AARRR or HEART before the summary, and wants an MVP plus an advanced version, a moonshot and a gap analysis against any competitor.[^249]
@@ -1658,11 +1658,11 @@ A strong answer ties the three criteria to the job, cites a specific screen and 
 
 | Source | Cut criteria | How scored |
 |---|---|---|
-| D&C | Revenue, customer satisfaction, ease | A to C grades per need, then an overall grade. Lin admits the scores are subjective, prefers an imperfect method to none, and says A/B testing is the true judge.[^262] |
-| D&C, numeric | Revenue per point of effort | Revenue impact divided by story size. 500,000 over 8 gives 62,500, against 20,000 over 2 giving 10,000.[^263] |
-| D&C, variant | Customer wow, reasonable alternative, difficulty | A need people already meet by other means ranks lower.[^264] |
+| Decode and Conquer | Revenue, customer satisfaction, ease | A to C grades per need, then an overall grade. Lin admits the scores are subjective, prefers an imperfect method to none, and says A/B testing is the true judge.[^262] |
+| Decode and Conquer, numeric | Revenue per point of effort | Revenue impact divided by story size. 500,000 over 8 gives 62,500, against 20,000 over 2 giving 10,000.[^263] |
+| Decode and Conquer, variant | Customer wow, reasonable alternative, difficulty | A need people already meet by other means ranks lower.[^264] |
 | XLRI | Revenue, satisfaction, ease | Rank each need on all three and add the ranks. XLRI says only "add"; if rank 1 is best, the lowest sum wins (my reading).[^167] |
-| IIMB-CB | Depth and frequency | How acute and how often; at most four solutions after.[^80] |
+| IIMB ConceptBook | Depth and frequency | How acute and how often; at most four solutions after.[^80] |
 | IIMA | Impact, build resources, complexity | Argue why now.[^57] |
 | Stream | Revenue, satisfaction, difficulty | Grades A to F averaged into a GPA. One source, treat as an option.[^265] |
 
@@ -1672,7 +1672,7 @@ Time boxes. No CIRCLES book gives per-step minutes. Two current structures for a
 |---|---|
 | Ben Erez | About 35 working minutes of a 45-minute slot: assumptions and plan 3 to 5, motivation 3 to 5, segmentation 8 to 10, problems 8 to 10, solutions 8 to 10[^28] |
 | Aced | Core answer of 30 to 35 minutes: clarify 60 to 90 seconds, strategy about 2 minutes, then about 5 each for users, pain points, solutions and MVP[^77] |
-| D&C | Summary 20 to 30 seconds[^261] |
+| Decode and Conquer | Summary 20 to 30 seconds[^261] |
 
 **Mini example.** A worked skeleton on an invented prompt: "Design a feature to help families plan a festival trip on a train-booking app." The minute split is my own guess for a 30-minute answer: 3, 4, 5, 3, 7, 5, 3.
 
@@ -1687,23 +1687,23 @@ Time boxes. No CIRCLES book gives per-step minutes. Two current structures for a
 | S | "Metrics: confirmed tickets per festival family as the headline, meter views and alternate clicks as feature metrics, and revenue per ticket as the one that may fall. I recommend the meter because it fixes the top problem cheaply." |
 
 **What each source adds.**
-- **D&C** adds the persona card, the matrix, the three brainstorming tools, the three-idea rule and the summary recipe above. It also allows you to hold a solution in mind and steer toward it, provided you still explore users and needs.[^266]
+- **Decode and Conquer** adds the persona card, the matrix, the three brainstorming tools, the three-idea rule and the summary recipe above. It also allows you to hold a solution in mind and steer toward it, provided you still explore users and needs.[^266]
 - **IIMA** coaches two to three personas, three crisp problems and two to three solutions, and says to steer the interview without naming the framework.[^35][^258]
 - **XLRI** says to ask how the company earns, name stakeholders, and close with a user-journey story, then an MVP plus future iterations.[^38][^59]
 - **IIMC** uses "5 W's and H" in Comprehend and tells you to cite past decisions in Cut to show prioritisation skill.[^267]
-- **IIMB-CB** lists the common mistakes: jumping to features, rambling, not asking questions. It also says not to propose marketing or partnerships unless asked.[^232][^268]
-- **IIMB-S** adds the journey before problems and a KPI step at the end, and allows a reversed order that derives features from pain points first.[^255][^65]
-- **BTC-HB** lists Cut-step tools: MoSCoW, RICE, impact-effort, Kano and a feasibility, desirability and viability scorecard. See [Feasibility desirability viability](#r1-discovery-and-design-frameworks~feasibility-desirability-viability).[^269]
+- **IIMB ConceptBook** lists the common mistakes: jumping to features, rambling, not asking questions. It also says not to propose marketing or partnerships unless asked.[^232][^268]
+- **IIMB casebook** adds the journey before problems and a KPI step at the end, and allows a reversed order that derives features from pain points first.[^255][^65]
+- **ISB handbook** lists Cut-step tools: MoSCoW, RICE, impact-effort, Kano and a feasibility, desirability and viability scorecard. See [Feasibility desirability viability](#r1-discovery-and-design-frameworks~feasibility-desirability-viability).[^269]
 - **LogRocket** names a "Lean Circle" of three stages (explore, define and prioritise, deliver) for tight time, and says the main weakness is judging ideas against assumed personas. Add a validation step: a pilot, an A/B test, a rollback trigger.[^153]
 
 **Where sources disagree.**
-- **Authorship.** D&C and FMS say Lewis Lin. IIMC says Jake Knapp. That looks like a mix-up with the design sprint. Use Lin.[^178]
+- **Authorship.** Decode and Conquer and FMS say Lewis Lin. IIMC says Jake Knapp. That looks like a mix-up with the design sprint. Use Lin.[^178]
 - **Step names.** IIMA calls the first two steps "Comprehend the Situation" and "Identify the Customer" on one page and "Context" and "Identify User Personas" on another.[^270][^35]
-- **Naming it aloud.** IIMA says do not spell out the framework.[^271] D&C says do not recite it, and warns that an opener reading all seven steps sounded scripted.[^272] IIMB-S uses the name freely. BTC-HB calls it the best place to start, then its feedback pages say put first principles above templates.[^273][^274]
-- **The S step.** D&C and IIMB-CB make it optional. IIMA fills S with KPIs: one north-star metric, a few feature metrics and the metrics that might fall. XLRI uses a three-part close. IIMB-S's approach page has no summary step, though its appendix lists one.[^258][^80]
-- **Metrics.** None in D&C. A last KPI step in IIMB-S. Folded into List in the IIMB-S appendix. A success matrix before the summary in FMS.[^65]
-- **Journey.** Absent in D&C, present in IIMA and IIMB-S.
-- **How many ideas.** At least three (D&C), two to three (IIMA), at most four (IIMB-CB).
+- **Naming it aloud.** IIMA says do not spell out the framework.[^271] Decode and Conquer says do not recite it, and warns that an opener reading all seven steps sounded scripted.[^272] The IIMB casebook uses the name freely. ISB's handbook calls it the best place to start, then its feedback pages say put first principles above templates.[^273][^274]
+- **The S step.** Decode and Conquer and the IIMB ConceptBook make it optional. IIMA fills S with KPIs: one north-star metric, a few feature metrics and the metrics that might fall. XLRI uses a three-part close. The IIMB casebook's approach page has no summary step, though its appendix lists one.[^258][^80]
+- **Metrics.** None in Decode and Conquer. A last KPI step in the IIMB casebook. Folded into List in the IIMB casebook appendix. A success matrix before the summary in FMS.[^65]
+- **Journey.** Absent in Decode and Conquer, present in IIMA and the IIMB casebook.
+- **How many ideas.** At least three (Decode and Conquer), two to three (IIMA), at most four (the IIMB ConceptBook).
 - **Personas.** Two to three (IIMA). See the Personas card for other counts.
 
 Reconcile this way. Name the structure aloud ("I'll clarify, pick a user, find the needs...") but not the acronym. Add a 30-second metrics line before the 20-second summary, so you satisfy both camps. Use before, during and after only to place the trigger. These are my choices, not a source's rule.
@@ -1790,14 +1790,14 @@ IIMA suggests two to five KPIs, for example the share of users on the new path a
 **Mini example.** Improve a bike-taxi app. Goal: week-4 retention. Leak: a first ride in a new city fails to match a driver. Bet: a guaranteed pickup window. Side effect: cost per ride rises. Do-not-disturb: contribution margin.
 
 **What each source adds.**
-- **IIMB-CB** gives a ten-step flow: scope, segment, target, personas and pain points, prioritise pains, solutions, prioritise features, wireframes and task flow, metrics, implementation. A worked answer ends by stating the trade-offs of the chosen solution.[^286][^287]
-- **D&C** says to break "engagement" into named measures (sessions, session length, daily, weekly and monthly actives) before choosing one. On a mobile app, limit scope to one flow.[^252][^288]
-- **BTC-HB** says ISB interviewers expect you to size segments, mention the 4Ps and give metrics, not only rank solutions.[^289]
+- **IIMB ConceptBook** gives a ten-step flow: scope, segment, target, personas and pain points, prioritise pains, solutions, prioritise features, wireframes and task flow, metrics, implementation. A worked answer ends by stating the trade-offs of the chosen solution.[^286][^287]
+- **Decode and Conquer** says to break "engagement" into named measures (sessions, session length, daily, weekly and monthly actives) before choosing one. On a mobile app, limit scope to one flow.[^252][^288]
+- **ISB handbook** says ISB interviewers expect you to size segments, mention the 4Ps and give metrics as well as rank solutions.[^289]
 - **Vijay** (Mixpanel) diagnosed first: collect churn reasons, group by category, sort by revenue at risk, and make the top ten the plan. Keep a balanced slate of bold bets, small gains and debt work.[^290][^291]
 - **Ben Erez** treats improve as design with a known user base. Needs are not problems, and a feature list is not an answer.[^28]
 - **Mika Reyes** suggests two practical ideas and one wild one, with the goal driving the criteria.[^237]
 
-**Where sources disagree.** Start with the user or the business? CIRCLES starts with the user and need. BUS starts with the objective. A prompt that names a metric wants the objective first.[^278] Also, IIMB-CB says no marketing or partnership ideas unless asked, while XLRI lets a CIRCLES close add pricing and go-to-market.[^59]
+**Where sources disagree.** Start with the user or the business? CIRCLES starts with the user and need. BUS starts with the objective. A prompt that names a metric wants the objective first.[^278] Also, the IIMB ConceptBook says no marketing or partnership ideas unless asked, while XLRI lets a CIRCLES close add pricing and go-to-market.[^59]
 
 **In the interview.** The interviewer is checking whether you find the real leak. Spend the first minutes on goal and segment (3 to 5 minutes). Expect "What would you not build?" Answer with the trade-off you rejected.
 
@@ -1829,7 +1829,7 @@ IIMA suggests two to five KPIs, for example the share of users on the new path a
 1. Pick the product. Not too common and not too niche.[^294] Choose one you really use, not one to impress, and not the interviewer's own product.[^236]
 2. Describe it in one or two lines, centred on the biggest user problem it solves.[^283]
 3. Say why you like it in the user's terms: two or three features at most, and how it beats rivals. About a minute.[^283]
-4. State three criteria and back them with evidence. D&C used useful, innovative and easy to use, and compared with peers instead of listing features.[^295]
+4. State three criteria and back them with evidence. Decode and Conquer used useful, innovative and easy to use, and compared with peers instead of listing features.[^295]
 5. Name the engagement hooks and one line of USP.[^215]
 6. Be ready with a least-liked feature and two or three gaps, each with one prioritised fix and its reason.[^215]
 7. For the improve follow-up, ask what to improve, then use the [Improve a product](#r1-discovery-and-design-frameworks~improve-a-product) flow, strategic and not tactical.[^283]
@@ -1849,15 +1849,15 @@ Follow-ups: why is it your favourite, your favourite feature, your least favouri
 **Mini example.** About 105 seconds: 15 on product and problem, 60 on why, 30 on the gap and fix. Why: "It turned paying the vegetable vendor from hunting for change into two taps." Gap: failed payments give no refund time. Fix: a status page. Metric: support contacts per failed payment.
 
 **What each source adds.**
-- **BTC-HB** says one Paytm interviewer asked for a favourite product, then a second, then a third, and quizzed the third: two features liked, two disliked, one improvement. Keep a gaps list for more than one product. A gaming interviewer asked for a favourite and then to redesign it for day-1 retention.[^296][^213]
-- **D&C** marks a mainstream pick as accurate but forgettable.[^297]
+- **ISB handbook** says one Paytm interviewer asked for a favourite product, then a second, then a third, and quizzed the third: two features liked, two disliked, one improvement. Keep a gaps list for more than one product. A gaming interviewer asked for a favourite and then to redesign it for day-1 retention.[^296][^213]
+- **Decode and Conquer** marks a mainstream pick as accurate but forgettable.[^297]
 - **Aced** names three Ps: Passion, Perspective, Personality. Take 60 seconds to think, tie features to pain points and end with what you would add.[^298]
 - **Ravi Mehta** asks "a product you love" first, on purpose, and reads the answer as a window into what you value.[^243]
 - **Claire Vo** says to prepare it with teardown questions: what is good, what is bad, what would I measure, what are the error states. That makes the improve question easy.[^235]
 - **Ken Norton** lists choosing the interviewer's own product and refusing to critique as weak signals.[^236]
 - **RocketBlocks** structure: introduce, deep-dive on features, compare to alternatives, improvements with goal and measure and risk, recap.[^293]
 
-**Where sources disagree.** Length. BTC-HB says one to two minutes. RocketBlocks gives no time. Keep the opener to two minutes and expect follow-ups.
+**Where sources disagree.** Length. ISB's handbook says one to two minutes. RocketBlocks gives no time. Keep the opener to two minutes and expect follow-ups.
 
 **In the interview.** The interviewer is checking enthusiasm, depth and honesty. Aim for one named user problem, two or three features and one gap with a fix (1 to 2 minutes). Expect "And your least favourite thing about it?" Have it ready.
 
@@ -1896,7 +1896,7 @@ A: Wizard of Oz. In a concierge test the user knows a human is doing the work.[^
 Q: What are Lin's four stumbling points, and what do the CIRCLES letters stand for?
 A: Starting, rambling, ending, and a solution with no context. Comprehend, Identify, Report needs, Cut, List, Evaluate, Summarise.[^245]
 Q: Does CIRCLES have a metrics step?
-A: Not in D&C. IIMA's Summarise step includes KPIs and the metrics that may fall, and IIMB-S adds a final KPI step. Add a short metrics line before the summary.[^258]
+A: Not in Decode and Conquer. IIMA's Summarise step includes KPIs and the metrics that may fall, and the IIMB casebook adds a final KPI step. Add a short metrics line before the summary.[^258]
 Q: The interviewer gives you the user. Which CIRCLES steps can you shorten?
 A: Confirm the user in one line and go to needs. If the need is given too, start at List.[^249]
 Q: How do you run a heuristic evaluation and rate what you find?
@@ -1921,7 +1921,6 @@ Cited: 71 web sources, 70 podcast moments, 0 subscriber articles (all in the foo
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
-
 
 [^1]: [nngroup.com](https://nngroup.com/articles/which-ux-research-methods)
 [^2]: ISB Software Product Management course, session 2

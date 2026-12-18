@@ -19,10 +19,6 @@ tags: [industry-playbook, wealth-insurance-and-crypto]
 
 Part of the [Wealth, insurance and crypto](#i18-wealth-insurance-crypto) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 Eight views from people who run brokers, wealth apps, insurers, insurance marketplaces and crypto exchanges, in India and the US. Everything below was read as a web page on 16 Nov 2026, so wording is paraphrase.
@@ -35,7 +31,7 @@ Eight views from people who run brokers, wealth apps, insurers, insurance market
 
 4. **Ravi Kumar, co-founder and CEO of Upstox. Business Today interview, 13 Mar 2026.** He said Upstox is not in a rush to list. He said FY26 EBITDA rose nearly 120 percent and PAT was running at more than double last year, credited to unit economics and cost discipline. He reported about 90 percent retention among high-value traders, ARPU growth above 40 percent, and an MTF book that more than doubled on the year. He accepted that a SEBI rule that sharply cuts F&O would hurt discount broker revenue near term, which is why Upstox is applying for more licences, including asset management, and exploring lending. The page gave no active client count. Use for "how would a discount broker diversify away from F&O": licences, MTF and credit, in that order. Affects: Paytm Money, PhonePe, Navi.[^7]
 
-5. **Yashish Dahiya, chairman and CEO of PB Fintech (Policybazaar). Q2 FY27 earnings call, 30 Oct 2026 (call report read).** Numbers from the report: premium sold up 38 percent to Rs 9,385 crore, PAT up 43 percent to Rs 192 crore, renewal and trail revenue almost Rs 1,100 crore on a rolling 12 months, up 42 percent. Attributed to Dahiya by the report: on IRDAI's draft rules he said they leave no scope for point-of-sale persons (POSPs) "the way it is today"; he will wait for final commission rules before recalibrating health growth; he does not plan minority stakes in insurers. The company says it supports IRDAI's goals but lower payouts will cut distribution revenue. The report says gen AI lets advisors handle 15 to 20 percent more leads. The draft status of the rules matters: treat them as draft, not law. Use in a Policybazaar strategy or RCA answer: commission regulation is the single exogenous driver to model. Affects: Paytm, PhonePe, Navi, Ola (insurance distribution), Tata 1mg and Flipkart (health insurance).[^8]
+5. **Yashish Dahiya, chairman and CEO of PB Fintech (Policybazaar). Q2 FY27 earnings call, 30 Oct 2026 (call report read).** Numbers from the report: premium sold up 38 percent to Rs 9,385 crore, PAT up 43 percent to Rs 192 crore, renewal and trail revenue almost Rs 1,100 crore on a rolling 12 months, up 42 percent. Attributed to Dahiya by the report: on IRDAI's draft rules he said they leave no scope for point-of-sale persons (POSPs) "the way it is today"; he will wait for final commission rules before recalibrating health growth; he does not plan minority stakes in insurers. The company says it supports IRDAI's goals but lower payouts will cut distribution revenue. The report says gen AI lets advisors handle 15 to 20 percent more leads. The rules are still draft, not law. Use in a Policybazaar strategy or RCA answer: commission regulation is the single exogenous driver to model. Affects: Paytm, PhonePe, Navi, Ola (insurance distribution), Tata 1mg and Flipkart (health insurance).[^8]
 
 6. **Vlad Tenev, chairman and CEO of Robinhood. Q3 2026 results, 27 Oct 2026.** Record revenue of $1.42 billion, up 12 percent, and net income of $476 million, down 14 percent on higher costs and unrealised losses on its Ventures fund. Funded customers 28.7 million and Gold subscribers 5.2 million. Event contracts (prediction markets) brought $173 million in revenue on a record 16.4 billion contracts, against crypto revenue of $120 million, down 55 percent on the year. Robinhood Chain launched on 1 Jul but was initially used more for meme coins than for tokenised stocks. Roughly, in their words: "Our vision is to make everyone an owner." Use for any "what replaces falling crypto revenue" answer: prediction markets now out-earn crypto at Robinhood. Affects: Google (Finance), PhonePe, Paytm.[^9][^10]
 
@@ -47,7 +43,6 @@ Eight views from people who run brokers, wealth apps, insurers, insurance market
 - Acko (Varun Dua is CEO; the page has no direct Dua quote), Inc42, 11 May 2026: Acko General Insurance turned profitable at Rs 43.6 crore in FY26 against a Rs 193.4 crore loss, on total income of Rs 2,183 crore and a net incurred claims ratio of 66.3 percent. Shifting from ULIP and endowment to pure protection, cut about 5 percent of staff citing AI, reportedly planning a confidential DRHP in H2 2026 at a $2 to 2.5 billion valuation. Entity is the insurer, not the consolidated parent.[^14]
 - Go Digit (Kamesh Goyal is the founder; the page names no speaker), Q2 FY27 results, about 5 Nov 2026: combined ratio 99.8 percent, 97.4 percent excluding flood loss, GWP down 3.6 percent on deliberate non-renewal of badly priced business, solvency 2.40x.[^15]
 - Inc42, "Why Groww Wants To Be Everything At Once", 20 Jul 2026: Q1 FY27 net profit Rs 735 crore, operating revenue Rs 1,501 crore; Keshre on the wealth product: going to be a very large product.[^16]
-
 
 ::: sources
 Built on:

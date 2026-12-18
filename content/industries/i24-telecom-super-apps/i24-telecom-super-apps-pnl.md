@@ -19,10 +19,6 @@ tags: [industry-playbook, telecom-and-super-apps]
 
 Part of the [Telecom and super apps](#i24-telecom-super-apps) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Model P&Ls
 
 **A mobile operator keeps about Rs 56 of EBITDA on Rs 100 of revenue but hands back Rs 20 to depreciation and amortisation and Rs 8 to interest, while a home broadband connection keeps about Rs 49 of EBITDA on Rs 100 and only about Rs 7 after depreciation, so mobile earns its profit on a sunk network and home broadband earns it on hardware and last-mile capex still being paid back.**
@@ -91,7 +87,7 @@ Unit and base: Rs 100 of Reliance Jio Infocomm's standalone revenue from operati
 
 **An Airtel home paying Rs 509 a month earns about Rs 248 of EBITDA (48.8%) but about Rs 214 of that is spent on depreciation of the network and the box, leaving about Rs 34 of EBIT (6.7%, down from 16.2% a year earlier), so the home is profitable only if it stays long enough to repay the CPE and last-mile capex.**
 
-Unit and base: one connection for one month at the reported Homes ARPU of Rs 509, for the quarter to 30 Sep 2026[^3]. Airtel's segment mixes fibre, FWA and partner-run lines and does not disclose an FWA customer count, so this is a blended home, not a pure FWA one; management calls fibre the core and FWA an interim fix on the fringes until an area is fibred[^8]. Reported anchors are ARPU, EBITDA, EBIT and D&A (derived from the two margins). The five cash cost lines are assumptions that add to the reported EBITDA gap, and the D&A split is an assumption; read them as a way to reason, not as Airtel's numbers. Jio discloses 30.0 million home subscribers, of which 15.1 million are AirFiber, but no home ARPU or profit[^9].
+Unit and base: one connection for one month at the reported Homes ARPU of Rs 509, for the quarter to 30 Sep 2026[^3]. Airtel's segment mixes fibre, FWA and partner-run lines and does not disclose an FWA customer count, so this is a blended home, not a pure FWA one; management calls fibre the core and FWA an interim fix on the fringes until an area is fibred[^8]. Reported anchors are ARPU, EBITDA, EBIT and D&A (derived from the two margins). The five cash cost lines are assumptions that add to the reported EBITDA gap, and the D&A split is an assumption, so they are a way to reason rather than Airtel's numbers. Jio discloses 30.0 million home subscribers, of which 15.1 million are AirFiber, but no home ARPU or profit[^9].
 
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -199,7 +195,7 @@ Unit and base: one subscriber for one month at US$66, the average revenue per us
 
 Subtotals tie: US$66.0 less 12.0, 11.0, 9.0 and 8.4 leaves US$25.6, which is 38.8% of 66 (calculated). The capex row is a memo and is not in the chart because depreciation already carries part of it. Two sources agree on 2025 segment revenue (US$11.4 billion and US$11.39 billion), profit and capex.
 
-India overlay. Starlink has not launched commercially in India as of 9 September 2026, when the Digital Communications Commission approved most TRAI recommendations: a spectrum usage charge of 5% of adjusted gross revenue, or 4% for rural-focused operators, with TRAI's per-subscriber fee rejected; Cabinet sign-off and security clearances were still pending[^23]. The reported Rs 8,600 a month price has two conflicting accounts: one report calls it an official residential plan with Rs 34,000 hardware and a 30-day trial[^24], while another says the page showed it briefly and was withdrawn as a technical glitch, with Economic Times expecting Rs 2,500 to 3,500[^25]. Treat Rs 8,600 as unconfirmed. If it were the price, the 5% charge would be Rs 430 a month and the 4% rate Rs 344, before GST (calculated).
+India overlay. Starlink has not launched commercially in India as of 9 September 2026, when the Digital Communications Commission approved most TRAI recommendations: a spectrum usage charge of 5% of adjusted gross revenue, or 4% for rural-focused operators, with TRAI's per-subscriber fee rejected; Cabinet sign-off and security clearances were still pending[^23]. The reported Rs 8,600 a month price has two conflicting accounts: one report calls it an official residential plan with Rs 34,000 hardware and a 30-day trial[^24], while another says the page showed it briefly and was withdrawn as a technical glitch, with Economic Times expecting Rs 2,500 to 3,500[^25]. The Rs 8,600 figure is unconfirmed. If it were the price, the 5% charge would be Rs 430 a month and the 4% rate Rs 344, before GST (calculated).
 
 **Cost and revenue functions.**
 - Revenue per subscriber = list price x discount x country mix. It fell from US$86 to US$66 in a year, about 23% (calculated), and the report on the next quarter attributes a 22% year-on-year fall to international growth and cheaper plans[^21].

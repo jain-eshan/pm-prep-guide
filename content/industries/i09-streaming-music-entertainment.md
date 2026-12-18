@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-08
-summary: "How streaming, music and ticketing earn from subscriptions, ads and seats, why content cost and churn decide the money, who the players are, and the questions you will get."
+summary: "How streaming, music and ticketing earn from subscriptions, ads and seats, why content cost and churn decide the money, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i09-streaming-music-entertainment
@@ -16,19 +16,16 @@ tags: [industry-playbook, media-and-entertainment]
 
 # Streaming, music and entertainment
 
-Read this before any interview at a streaming, music, audio or ticketing company, or any case about falling watch time, plan pricing or a concert sale. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Say you're handed a number that has slipped, such as minutes listened or watch time per user, and asked whether it matters. Candidates for streaming and music roles get questions like that. I'd answer by working out who is paying, who is about to stop, and what the content has already cost. Set aside about 15 minutes for this brief. It covers how the money moves, who the players are, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** win people's spare time, in three ways. Video (Netflix, JioHotstar, Prime Video) fills evenings with stories and live sport. Audio (Spotify, YouTube Music, Kuku FM, Audible) fills commutes and chores. Live events and tickets (BookMyShow, District) sell a night out, where scarce seats set the price.
+- **The job:** win people's spare time. Video (Netflix, JioHotstar, Prime Video) fills evenings with stories and live sport. Audio (Spotify, YouTube Music, Kuku FM, Audible) fills commutes and chores. Live events and tickets (BookMyShow, District) sell a night out, where scarce seats set the price.
 - **The money:** subscriptions, ads and tickets. Content is mostly paid for before the audience shows up, and the subscriber has to be won again every month. In the September 2026 quarter Netflix ran a 34.6% operating margin (the share of revenue left after running costs), while Spotify's was 13.5%.[^1][^2]
-- **The fight now:** who owns the living room and the playlist. Netflix no longer reports member numbers and leans on price, ads and live events. JioHotstar sells through Jio bundles and cricket. YouTube on the TV screen competes with all of them.
-- **Say in an interview:** margin moves with price, plan mix and churn (the share of members who cancel), not only with new members. In India much of the scale is bundled with a phone or shopping plan, so ask how a "subscriber" is counted. Cricket rights are a moat (an edge rivals cannot easily copy), and their price is forecast to stay flat for 2028 to 2032.
-- **Anchors:** JioHotstar, Netflix, Prime Video, Spotify, BookMyShow, Kuku FM, Pocket FM and Audible. YouTube is in the [Google ecosystem](#i07-google-ecosystem) brief and Reels in the [social and creator](#i08-social-messaging-creator) brief. For games see [gaming](#i16-gaming), for telecom bundles [telecom and super apps](#i24-telecom-super-apps), and for payments [payments and UPI](#i01-payments-upi).
+- **What's changing:** everyone wants the living room TV and the playlist. Netflix no longer reports member numbers and leans on price, ads and live events. JioHotstar sells through Jio bundles and cricket. YouTube on the TV screen competes with all of them.
+- **Companies to know:** JioHotstar, Netflix, Prime Video, Spotify, BookMyShow, Kuku FM, Pocket FM and Audible. YouTube is in the [Google ecosystem](#i07-google-ecosystem) brief and Reels in the [social and creator](#i08-social-messaging-creator) brief. For games see [gaming](#i16-gaming), for telecom bundles [telecom and super apps](#i24-telecom-super-apps), and for payments [payments and UPI](#i01-payments-upi).
+
+People tend to talk about new members, so in an interview I'd bring up price, plan mix and churn (the share of members who cancel), because margin moves with those too. In India much of the scale is bundled with a phone or shopping plan, so I'd also ask how a "subscriber" is counted. Cricket rights are a moat (an edge rivals cannot easily copy), and their price is forecast to stay flat for 2028 to 2032.
 
 ## How the money flows
 
@@ -46,7 +43,7 @@ steps:
   - Partner keeps a share | Only if a telecom, retailer or bank sold the bundle
 ```
 
-As a rough sum, assume 18% GST and a 30% app store fee on what is left. About ₹253 is left after tax, and the store keeps about ₹76 of it. The tax rate is an assumption; 30% is the reported standard commission.[^3] That ₹76 is why companies push you to pay outside the app store.
+As a rough sum, assume 18% GST and a 30% app store fee on what is left. About ₹253 is left after tax, and the store keeps about ₹76 of it. I've assumed the tax rate; 30% is the reported standard commission.[^3] That ₹76 is why companies push you to pay outside the app store.
 
 | Revenue line | Who pays | What filings and reports show |
 |---|---|---|
@@ -57,7 +54,7 @@ As a rough sum, assume 18% GST and a 30% app store fee on what is left. About �
 | Ticket convenience fee | Ticket buyer | BookMyShow: ₹25 a ticket alleged in a case at the Competition Commission of India (CCI), shared with cinemas[^5] |
 | Sports rights (a cost) | Broadcasters and streamers pay the BCCI, India's cricket board | Indian Premier League (IPL) media rights: about $5.4 billion for 2023 to 2027[^6] |
 
-The one sentence to remember: **content is paid for before the audience arrives, so the money is in keeping people and charging them the right price.** Tickets work the other way. A ticket earns once, for one night, and whoever controls scarce seats keeps the extra.
+**Content is paid for before the audience arrives, so the money is in keeping people and charging them the right price.** Tickets work the other way. A ticket earns once, for one night, and whoever controls scarce seats keeps the extra.
 
 ## The players
 
@@ -76,7 +73,7 @@ Full breakdowns: [Netflix](#i09-streaming-music-entertainment-companies~netflix)
 ## What PMs here worry about
 
 - **Ads under target.** Netflix lowered its 2026 ad revenue forecast from about $3 billion to about $2.7 billion because ad product features rolled out slowly.[^1]
-- **The TV screen.** In August 2026 YouTube held 15.8% of all US TV viewing time and Netflix 7.7%.[^14] A free video app is a rival to every paid one.
+- **The TV screen.** In August 2026 YouTube held 15.8% of all US TV viewing time and Netflix 7.7%,[^14] so every paid app is competing with a free one.
 - **Getting listeners to pay.** India had 227.3 million monthly audio streaming users and 15 million who paid, about 6.6%, in Ormax Media's 2026 report.[^15] Spotify cut its India Premium Standard plan from ₹199 to ₹139 in May 2026.[^16]
 - **Rights cost against profit.** JioStar, which owns JioHotstar, grew revenue 9.8% in the September 2026 quarter and profit after tax fell 13.2%.[^7]
 - **The big sale.** Coldplay's 2024 Mumbai sale drew 13 million logins for about three shows, and Mumbai's Economic Offences Wing, a police unit, summoned BookMyShow's chief executive.[^17] No outcome had been reported by November 2026.
@@ -105,24 +102,24 @@ tree: |
       Ad fill rate (share of ad slots sold) and price
 ```
 
-If daily users rise while hours per member fall, use the tree to split new members from old ones: light new users can pull down the average while nothing is broken, but old members listening less points to churn ahead.
+Suppose daily users rise while hours per member fall. Split new members from old ones first, because light new users can pull down the average while nothing is broken. If old members are the ones listening less, expect churn.
 
 Guardrails: content and rights cost per hour watched, refunds, support contacts, and for music the share of spam or AI-made tracks. Netflix and Disney have stopped reporting subscriber numbers, so hours and revenue per member carry more weight.[^19][^20]
 
 ## Questions you will get
 
-The [questions page](#i09-streaming-music-entertainment-questions) has them all, with sources and a way into each. Practice marks a handbook's own list, not a reported interview.
+Seven of these were reported by candidates. The Netflix watch time, Spotify hours per user and Hotstar pricing questions come from a handbook's practice list. The [questions page](#i09-streaming-music-entertainment-questions) has them all, with sources and a way into each.
 
-1. **"Spotify listening minutes fell 10% over a weekend. Give four hypotheses, then pick one to investigate."** Reported: Ethos, round 1.[^21] Way in: check logging and outages first, then split by platform, market and tier.
-2. **"Netflix daily watch time per user has slid about 1% a month for six months."** Practice.[^22] Way in: separate a change within each user group from a change in the mix of groups.
-3. **"Spotify daily users are up 8% but listening hours per user are down 6%. Good or bad?"** Practice.[^23] Way in: compare by how long users have been there, their tier and their market.
-4. **"Design an OTT platform for Marathi content."** OTT means video streamed over the internet. Reported: Razorpay, round 1.[^24] Way in: ask what one-language depth can offer that large apps do not.
-5. **"As a Spotify PM, persuade YouTube Music users to switch."** Reported: Flipkart, round 2.[^25] Way in: find why they stay, then lower the cost of moving.
-6. **"How do you increase paid users for Spotify in India?"** Reported: Flipkart, round 2.[^26] Way in: split free users by what stops them: price, payment or no felt need.
-7. **"One new income stream for Spotify, with no ads and no Premium."** Reported: Atlassian, round 1.[^27] Way in: list who else would pay, such as artists, brands or fans.
-8. **"What do you weigh when Netflix launches in a new geography?"** Reported: Amadeus, round 1.[^28] Way in: go through payments, price, content and local rules before market size.
-9. **"Build live-events discovery and ticketing inside a music app, against an incumbent with about 70% share and disliked fees."** Reported: case round for a payments company.[^29] Way in: decide whether fans or event organisers come first.
-10. **"Price Hotstar's sports-only plan when the IPL gives most of the value in two months."** Practice.[^30] Way in: compare a season pass with a monthly plan, and ask who leaves after the final.
+1. **"Spotify listening minutes fell 10% over a weekend. Give four hypotheses, then pick one to investigate."** Reported at Ethos, round 1.[^21] Check logging and outages first, then split by platform, market and tier.
+2. **"Netflix daily watch time per user has slid about 1% a month for six months."** From the practice list.[^22] Either each group of users is watching less or the mix of groups has changed. Separate those two before anything else.
+3. **"Spotify daily users are up 8% but listening hours per user are down 6%. Good or bad?"** From the practice list.[^23] I'd compare by how long users have been there, their tier and their market.
+4. **"Design an OTT platform for Marathi content."** OTT means video streamed over the internet. Reported at Razorpay, round 1.[^24] Ask what depth in one language can offer that the large apps don't.
+5. **"As a Spotify PM, persuade YouTube Music users to switch."** Reported at Flipkart, round 2.[^25] Find out why they stay, then make it easier to move.
+6. **"How do you increase paid users for Spotify in India?"** Reported at Flipkart, round 2.[^26] Split free users by what stops them, which could be the price, the payment or not feeling the need.
+7. **"One new income stream for Spotify, with no ads and no Premium."** Reported at Atlassian, round 1.[^27] List who else might pay, such as artists, brands or fans.
+8. **"What do you weigh when Netflix launches in a new geography?"** Reported at Amadeus, round 1.[^28] I'd go through payments, price, content and local rules before market size.
+9. **"Build live-events discovery and ticketing inside a music app, against an incumbent with about 70% share and disliked fees."** Reported from a case round for a payments company.[^29] Your first decision is whether fans or event organisers come first.
+10. **"Price Hotstar's sports-only plan when the IPL gives most of the value in two months."** From the practice list.[^30] Compare a season pass with a monthly plan, and ask who leaves after the final.
 
 ## Go deeper
 

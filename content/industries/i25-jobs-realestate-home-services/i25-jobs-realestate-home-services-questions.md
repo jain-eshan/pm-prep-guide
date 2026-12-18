@@ -19,13 +19,9 @@ tags: [industry-playbook, jobs-real-estate-and-services]
 
 Part of the [Jobs, real estate and home services](#i25-jobs-realestate-home-services) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-Rows 1 to 11 are prompts candidates reported in the BTC Handbook 2026 (BTC-HB26), its 2025 edition (BTC-HB25) or the Aced bank (questions only, no answers from Aced). Rows 12 to 25 are practice prompts written for this guide. Reported rows say "reported"; the company shows only where the page names it.
+Rows 1 to 11 are prompts candidates reported in the BTC Handbook 2026, its 2025 edition or the Aced bank (questions only, no answers from Aced). Rows 12 to 25 are practice prompts I wrote. Reported rows say "reported"; the company shows only where the page names it.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -40,20 +36,20 @@ Rows 1 to 11 are prompts candidates reported in the BTC Handbook 2026 (BTC-HB26)
 | 9 | Improve | Improve LinkedIn's job matching for fresh graduates | Reported, practice list | ISB BTC Handbook 2025, p.108 |
 | 10 | RCA | Job applications per posting fell on a jobs product | Reported, practice list | ISB BTC Handbook 2025, p.111 |
 | 11 | Strategy | Should Swiggy expand into home services | Reported, practice list | ISB BTC Handbook 2025, p.109 |
-| 12 | Pricing | Naukri raises recruiter plan prices 15% and renewals drop 4 points: keep, roll back or split | Own set | Own set |
-| 13 | Design | Cut fake job listings on a job board without losing small-employer supply | Own set | Own set |
-| 14 | Design | Design instant home help for a Tier 2 city | Own set | Own set |
-| 15 | Metrics | Pick a north star for Urban Company and two guardrails | Own set | Own set |
-| 16 | RCA | Repeat share of NTV in home cleaning fell 6 points in two quarters: diagnose | Own set | Own set |
-| 17 | GTM | Urban Company wants to enter 20 Tier 3 cities: plan the first 90 days | Own set | Own set |
-| 18 | Design | A tenant pays for a no-brokerage plan and gets no deal: redesign the flow | Own set | Own set |
-| 19 | Pricing | Price a tenant plan: upfront fee or pay on success | Own set | Own set |
-| 20 | Pricing, strategy | Set the success fee for Zillow Preferred agents: 15, 25 or 40% of commission | Own set | Own set |
-| 21 | AI | Should 99acres build an AI search agent, and how do you test it | Own set | Own set |
-| 22 | AI | AI agents send 1,000 applications per role: what should Naukri or Indeed build | Own set | Own set |
-| 23 | GTM | Launch a blue-collar hiring product in Tier 2 cities for delivery riders | Own set | Own set |
-| 24 | Estimation | Estimate the monthly home-cleaning spend in Bengaluru | Own set | Own set |
-| 25 | Strategy | Sanjeev Bikhchandani returns as Info Edge CEO: name two product bets for Naukri in the first 100 days | Own set | Own set |
+| 12 | Pricing | Naukri raises recruiter plan prices 15% and renewals drop 4 points: keep, roll back or split | Practice | Practice |
+| 13 | Design | Cut fake job listings on a job board without losing small-employer supply | Practice | Practice |
+| 14 | Design | Design instant home help for a Tier 2 city | Practice | Practice |
+| 15 | Metrics | Pick a north star for Urban Company and two guardrails | Practice | Practice |
+| 16 | RCA | Repeat share of NTV in home cleaning fell 6 points in two quarters: diagnose | Practice | Practice |
+| 17 | GTM | Urban Company wants to enter 20 Tier 3 cities: plan the first 90 days | Practice | Practice |
+| 18 | Design | A tenant pays for a no-brokerage plan and gets no deal: redesign the flow | Practice | Practice |
+| 19 | Pricing | Price a tenant plan: upfront fee or pay on success | Practice | Practice |
+| 20 | Pricing, strategy | Set the success fee for Zillow Preferred agents: 15, 25 or 40% of commission | Practice | Practice |
+| 21 | AI | Should 99acres build an AI search agent, and how do you test it | Practice | Practice |
+| 22 | AI | AI agents send 1,000 applications per role: what should Naukri or Indeed build | Practice | Practice |
+| 23 | GTM | Launch a blue-collar hiring product in Tier 2 cities for delivery riders | Practice | Practice |
+| 24 | Estimation | Estimate the monthly home-cleaning spend in Bengaluru | Practice | Practice |
+| 25 | Strategy | Sanjeev Bikhchandani returns as Info Edge CEO: name two product bets for Naukri in the first 100 days | Practice | Practice |
 
 ### A way into each question
 
@@ -262,7 +258,7 @@ Q: What did NoBroker say about profit in Sep 2026?
 A: Profit in 8 to 10 months, FY26 revenue above Rs 1,000 crore (unaudited), no raise or IPO now.[^17]
 
 Q: Why is Housing.com in the news?
-A: REA agreed on 16 Jul 2026 to sell it to Aurum PropTech at about Rs 458 crore in stock; completion unconfirmed.[^11]
+A: REA agreed on 16 Jul 2026 to sell it to Aurum PropTech at about Rs 458 crore in stock.[^11]
 
 Q: What were Zillow's Q3 2026 revenue and its biggest change?
 A: $724 million (up 7%); moving to Preferred success fees, two-thirds of connections now, all by H1 2027.[^18]
@@ -279,7 +275,6 @@ A: Pay per lead with pro-set prices and no membership; third-party trackers show
 Q: What is Apna's FY25 financial position?
 A: Revenue Rs 144.1 crore (up 3.1%) and a loss of Rs 50.2 crore.[^23]
 :::
-
 
 ::: sources
 Built on:

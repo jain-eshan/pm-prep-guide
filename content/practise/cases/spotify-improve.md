@@ -25,18 +25,18 @@ answer_status: none
 
 # Improve Spotify
 
-In 30 minutes, practise turning "improve Spotify" into one goal the business cares about, then letting the data you ask for choose your user. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+"Improve Spotify" invites you to talk about your own playlists. You'll practise turning it into one goal the business cares about, and then letting the data you ask for choose your user. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "How would you improve Spotify?"
 
-**Setting.** Spotify, the music streaming app. Reported on Aced by candidates at IBM, DoorDash, Spotify and LinkedIn.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Streaming, music and entertainment brief](#i09-streaming-music-entertainment) covers how subscription music makes money.
+**Setting.** Spotify, the music streaming app. Reported on Aced by candidates at IBM, DoorDash, Spotify and LinkedIn.[^1] Take 30 minutes, the length of a typical campus case. For how subscription music makes money, read the [Streaming, music and entertainment brief](#i09-streaming-music-entertainment).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. The Premium base and revenue per subscriber are real.[^2] Every other number is invented for this case and they agree with each other. The case is Premium retention in disguise: the cancellation pool shows up only if they ask what leadership wants and cut users by behaviour.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. The Premium base and revenue per subscriber are real.[^2] Every other number is invented for this case and they agree with each other. The case is Premium retention in disguise: the cancellation pool shows up only if they ask what leadership wants and cut users by behaviour.
 
 | If they ask about | Tell them |
 |---|---|
@@ -63,19 +63,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- After the pick, if they have not asked how to reach silent subscribers: "Only 38% of that group has push on, and email opens are 9%. Does your plan change?" If they already planned for reach, use "The squad drops from six engineers to three. What do you cut?" A strong candidate changes the plan with a reason, not just the wording.
+- After the pick, if they have not asked how to reach silent subscribers: "Only 38% of that group has push on, and email opens are 9%. Does your plan change?" If they already planned for reach, use "The squad drops from six engineers to three. What do you cut?" A strong candidate changes the plan itself, and gives a reason.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you turn an open prompt into one business goal before you design, then let the data you ask for pick the user. An idea is judged by what it does to paying subscribers, not to listening.
+Your idea will be judged by what it does to paying subscribers, so more listening on its own won't impress anyone. The interviewer is checking whether you turn an open prompt into one business goal before you design, and then let the data you ask for pick the user.
 
 ### 2. The shape of a good answer
 
@@ -83,7 +83,7 @@ Whether you turn an open prompt into one business goal before you design, then l
 |---|---|---|
 | Clarify and plan | Which part of Spotify, and what does leadership want? | About a tenth |
 | Goal | What one outcome am I optimising, and what am I not? | About a fifteenth |
-| Users | Which behaviour-based group holds the most of that outcome? | About a sixth |
+| Users | Which group, split by behaviour, accounts for most of that outcome? | About a sixth |
 | Problems | What does one person's month look like before they leave? | About a sixth |
 | Solutions and first version | Which ideas use different levers, which wins, and how does it run on day one? | About a quarter |
 | Metrics and risks | What number counts paying renewals, and how could it rise while things get worse? | About a sixth |
@@ -91,12 +91,12 @@ Whether you turn an open prompt into one business goal before you design, then l
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| The goal | Engagement, listening hours, new subscribers or retention | One goal tied to how Spotify earns, chosen after asking what leadership wants |
-| Which users | The biggest group, the most active, or the group that cancels most | A pick on share of cancellations and how fixable the cause is, with reach in mind |
-| What to build | A reminder, something new to play, or a pause or cheaper plan | An idea aimed at the cause the user data showed, with a way to trace its effect to renewals |
-| What counts as success | Listening, opens, or renewals | A number that counts paying subscribers, with activity as an input |
+| The goal | Engagement, listening hours, new subscribers or retention | You chose one goal tied to how Spotify earns, after asking what leadership wants |
+| Which users | The biggest group, the most active, or the group that cancels most | You picked on share of cancellations and how fixable the cause is, with reach in mind |
+| What to build | A reminder, something new to play, or a pause or cheaper plan | It goes after the cause the user data showed, and you can trace its effect to renewals |
+| What counts as success | Listening, opens, or renewals | The number counts paying subscribers, with activity as an input |
 
 ### 4. Numbers worth reaching for
 
@@ -107,20 +107,20 @@ Whether you turn an open prompt into one business goal before you design, then l
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask what leadership wants before naming a goal, then cut subscribers by what they do and let each group's share of cancellations steer the pick. They look at one person's month before they leave and read the cause from that, not from a survey line alone. They check whether they can reach the group before designing for it. They read success on paying subscribers, split by who came back, and distrust any number that can rise while renewals fall.
+Strong answers tend to ask what leadership wants before choosing a goal, then split subscribers by what they do and let each group's share of cancellations decide the pick. They look at one person's month before they leave and read the cause from that, because a survey line alone can mislead. They check whether they can reach the group before designing for it. They read success on paying subscribers, split by who came back, and distrust any number that can rise while renewals fall.
 
 ### 6. Traps
 
-- Listening hours as the goal: they can rise while renewals fall. Tie the metric to paying subscribers.
-- Cutting users by age or country: cut by what people do inside Spotify.
+- Listening hours as the goal: they can rise while renewals fall, so tie the metric to paying subscribers.
+- Splitting users by age or country: split by what people do inside Spotify.
 - A generic nudge as the fix: say what yours does that a plain "we miss you" message would not.
-- Ignoring reach: the people you want most often have push off. Plan a second channel or an in-app moment.
+- Ignoring reach: the people you want most often have push off, so plan a second channel or an in-app moment.
 - A four-week test on renewals: renewal reads only after a full billing cycle.
 
 ### 7. Check yourself after you try it
 
 - Did I ask what leadership wants before picking a goal?
-- Did I cut users by behaviour and pick on a stated criterion?
+- Did I split users by behaviour and pick on a stated criterion?
 - Did I state the problem with no fix inside it?
 - Did each idea pull a different lever, so one failing would not sink the others?
 - Did I explain what my product does for one silent subscriber on day one?
@@ -130,7 +130,7 @@ Strong answers tend to ask what leadership wants before naming a goal, then cut 
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
@@ -138,7 +138,7 @@ This is a product sense case. Score each row from 1 to 5 using the [product sens
 | User-centricity | "Students and young professionals" | Picks a behaviour group on its share of cancellations, and describes one person's month before they leave |
 | Product taste | A reminder, a better reminder and a discount | Ideas on different levers, the pick tied to the cause the data showed, a clear first version |
 | Metrics | "Daily active users and time spent" | A success number that counts paying subscribers in the target group, split by who returned, with a guardrail against annoying people |
-| Communication | Changes the pick when the earlier push is mentioned | Uses the pilot result to sharpen the design and closes answer first |
+| Communication | Changes the pick when the earlier push is mentioned | Uses the pilot result to improve the design, and closes with the answer first |
 
 ::: sources
 Built on:

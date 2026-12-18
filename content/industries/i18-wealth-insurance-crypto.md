@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-17
-summary: "How brokers, insurers and crypto exchanges make money, why one rule change can move all of it, who the players are, and the questions you will get."
+summary: "How brokers, insurers and crypto exchanges make money, why one rule change can move all of it, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i18-wealth-insurance-crypto
@@ -16,23 +16,20 @@ tags: [industry-playbook, wealth-insurance-and-crypto]
 
 # Wealth, insurance and crypto
 
-Read this before any interview at a broking, mutual fund, insurance or crypto company, or any case about futures and options losses, insurance claims or trading fees. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+One candidate was asked how they'd destroy Zerodha if they had to. To answer that well you need to know where a broker's money comes from and which rule could take it away, and the same goes for an insurer or a crypto exchange. This brief takes about 15 minutes and covers all three: how the money moves, who earns what, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** three businesses in one brief. Wealth apps turn savings into holdings. Insurers sell a promise to pay if something goes wrong. Crypto exchanges let people trade tokens that no bank issues. In all three, ask which regulated or registered firm holds the money and carries the risk.
+- **The job:** there are three businesses in this brief. Wealth apps turn savings into holdings. Insurers sell a promise to pay if something goes wrong. Crypto exchanges let people trade tokens that no bank issues. In all three, ask which regulated or registered firm holds the money and carries the risk.
 - **The money:** brokers earn a fee per order (brokerage) and interest on money they lend. Fund houses earn a fee on the assets they manage. Insurers earn what is left of premiums after claims and costs (the underwriting profit), plus investment income on the float (premium held before it is paid out). Exchanges earn trading fees and income on stablecoins (tokens pegged to a currency such as the dollar).
-- **The fight now:** rules. SEBI (the markets regulator) has tightened futures and options, known as F&O: contracts whose value follows a share or an index. IRDAI (the insurance regulator) has a draft, not yet law, to cut what insurance sellers earn. Crypto in India has a tax but no law of its own.
-- **Say in an interview:** ask who holds the licence, who pays and for what (each order, year or claim), what happens on the worst day (crash, claim, hack), and which rule could move the business in one notification.
-- **Anchors:** Zerodha, Groww, Policybazaar, Acko, Coinbase and CoinDCX. UPI is in the [payments and UPI](#i01-payments-upi) brief, lending and Navi in [banking and lending](#i17-banking-lending-cards), and hospitals and health claims in [healthcare](#i19-healthcare-pharma).
+- **What's changing:** mostly the rules. SEBI (the markets regulator) has tightened futures and options, known as F&O: contracts whose value follows a share or an index. IRDAI (the insurance regulator) has a draft, not yet law, to cut what insurance sellers earn. Crypto in India has a tax but no law of its own.
+- **Companies to know:** Zerodha, Groww, Policybazaar, Acko, Coinbase and CoinDCX. UPI is in the [payments and UPI](#i01-payments-upi) brief, lending and Navi in [banking and lending](#i17-banking-lending-cards), and hospitals and health claims in [healthcare](#i19-healthcare-pharma).
+
+Whichever of the three you're asked about, I'd cover the same ground in my first minute. I'd say who holds the licence, and who pays and for what (each order, year or claim). Then I'd describe the worst day, which could be a crash, a claim or a hack, and name the rule that could move the business in one notification.
 
 ## How the money flows
 
-A SIP (systematic investment plan, a fixed sum invested every month) shows how little of the path the app controls.
+Follow a SIP (systematic investment plan, a fixed sum invested every month) and you can see how little of the path the app controls:
 
 ```diagram
 type: flow
@@ -48,7 +45,7 @@ steps:
 
 A regular plan is bought through a distributor who earns a yearly commission. A direct plan has none, so a direct-only app must earn some other way.
 
-| Revenue line | Who pays | What the figures show |
+| Revenue line | Who pays | Example, with date |
 |---|---|---|
 | Brokerage | The trader, per order | Zerodha: ₹2,738 crore in FY26 (the year to March 2026), down 10.7%[^1] |
 | Interest on client money and lending | The borrower, and the bank holding idle cash | Zerodha: ₹2,269 crore of interest income in FY26[^1] |
@@ -58,9 +55,9 @@ A regular plan is bought through a distributor who earns a yearly commission. A 
 | Insurance marketplace revenue | The insurer | PB Fintech (Policybazaar): ₹2,177.7 crore of operating revenue on ₹9,385 crore of premium sold, July to September 2026 (revenue includes renewals and lending, so this is not a commission rate)[^5] |
 | Trading fees and stablecoins | The trader and the stablecoin issuer | Coinbase: $1.22 billion revenue in July to September 2026, with $328 million from stablecoins in press coverage[^6] |
 
-The one sentence to remember: **the licence holder keeps the money, and the line that pays best is often the one a rule can reprice.**
+The pattern across all three is that **the licence holder keeps the money, and the line that pays best is often the one a rule can reprice.**
 
-For a broker, one worked model helps. Using Groww's July to September 2026 figures, one active client brings about ₹4,598 of income a year and ₹2,164 of profit after tax, with 45% of income from F&O. This is a representative calculation, not company accounts.[^7][^8]
+It helps to have one broker's numbers in your head. Using Groww's July to September 2026 figures, one active client brings about ₹4,598 of income a year and ₹2,164 of profit after tax, with 45% of income from F&O. That's a calculation from those figures, so don't present it as company accounts.[^7][^8]
 
 ## The players
 
@@ -73,7 +70,7 @@ NSE is the National Stock Exchange. An active client is one who has traded on it
 | [Angel One](#i18-wealth-insurance-crypto-companies~short-cards) | Discount broker, heavy in F&O | 69.98 lakh active clients, Oct 2026[^9] | 22.1% of retail equity derivatives turnover, Jul to Sep 2026[^11] | Exposed to every F&O rule |
 | [Policybazaar](#i18-wealth-insurance-crypto-companies~policybazaar) (PB Fintech) | Insurance marketplace | ₹9,385 crore premium sold, Jul to Sep 2026[^5] | Comparison, renewals, claims help | The draft commission rules[^12] |
 | [Acko](#i18-wealth-insurance-crypto-companies~acko) | Digital general insurer (motor, health) | ₹2,732 crore of premium written, FY26[^13] | Sells inside other companies' checkouts | Profit leaned on investment income[^4] |
-| [LIC](#i18-wealth-insurance-crypto-companies~short-cards) | State life insurer | 59% of new life premium, Oct 2026 (calculated)[^14] | Agents and reach | Digital self-serve is not its strength (an assumption) |
+| [LIC](#i18-wealth-insurance-crypto-companies~short-cards) | State life insurer | 59% of new life premium, Oct 2026 (calculated)[^14] | Agents and reach | Probably digital self-serve |
 | [CoinDCX](#i18-wealth-insurance-crypto-companies~coindcx) | Indian crypto exchange, Coinbase-backed | Over 20.4 million users, Jul 2025 (company figure)[^15] | Rupee on-ramp and a global backer | Lost about $44 million in a Jul 2025 breach[^16] |
 | [Coinbase](#i18-wealth-insurance-crypto-companies~coinbase) | US-listed exchange | $1.22 billion revenue, Jul to Sep 2026[^6] | Stablecoin and subscription income | Revenue down 35% year on year[^6] |
 
@@ -83,16 +80,16 @@ Groww had 29.3% of NSE active clients in October 2026, Angel One 15.0% and Zerod
 
 ## What PMs here worry about
 
-- **F&O losses and the rules that follow.** SEBI's study found 87.7% of individual F&O traders lost money in FY26, on average about ₹1.17 lakh.[^18] Individual traders fell from 98.1 lakh in FY25 to 78.6 lakh in FY26 after the curbs.[^19] A broker that grows on this user is growing on money the regulator wants to shrink.
-- **Commission caps.** IRDAI's paper of 23 September 2026 would take general insurers' spending limit on commission and running costs from 30% of premium to 20% over five years. It is a draft. PB Fintech shares fell 48% between the paper and 2 November.[^20][^12]
+- **F&O losses and the rules that follow.** SEBI's study found 87.7% of individual F&O traders lost money in FY26, on average about ₹1.17 lakh.[^18] Individual traders fell from 98.1 lakh in FY25 to 78.6 lakh in FY26 after the curbs.[^19] So a broker that grows on this user is growing on money the regulator wants to shrink.
+- **Commission caps.** IRDAI's paper of 23 September 2026 would take general insurers' spending limit on commission and running costs from 30% of premium to 20% over five years. It's still a draft, but PB Fintech shares fell 48% between the paper and 2 November.[^20][^12]
 - **Accounts that do nothing.** In August 2026 India had about 23.8 crore demat accounts (where shares are held) but about 4.6 crore NSE active clients, a ratio of 19.3%.[^21]
-- **Claims friction.** About 8% of health claims were rejected in FY25, and grievances on IRDAI's complaint portal rose 41% to 1.37 lakh.[^22] A cashless request (the insurer pays the hospital directly) must be decided in one hour, and discharge approved in three.[^23]
-- **Security.** CoinDCX lost about $44 million in July 2025 and kept user funds whole.[^16] One breach can undo years of trust.
-- **A price you do not control.** Crypto trading follows the market. Coinbase's revenue in July to September 2026 was down 35% year on year.[^6] India also takes 30% of crypto gains and deducts 1% tax at source (TDS) on transfers above a yearly limit, and about 73% of Indian volume had moved offshore by FY25.[^24]
+- **Slow or rejected claims.** About 8% of health claims were rejected in FY25, and grievances on IRDAI's complaint portal rose 41% to 1.37 lakh.[^22] A cashless request (the insurer pays the hospital directly) must be decided in one hour, and discharge approved in three.[^23]
+- **Security.** CoinDCX lost about $44 million in July 2025 and kept user funds whole.[^16] Even so, one breach can undo years of trust.
+- **A price you don't control.** Crypto trading follows the market. Coinbase's revenue in July to September 2026 was down 35% year on year.[^6] India also takes 30% of crypto gains and deducts 1% tax at source (TDS) on transfers above a yearly limit, and about 73% of Indian volume had moved offshore by FY25.[^24]
 
 ## Metrics that matter
 
-For a broker, the north star, the one number that shows users getting value, is **contribution across funded active clients**: how many people keep money in the account and still use it, times what each earns you after the cost to serve them. Watch the client count beside it, so you do not chase empty accounts.
+For a broker, the north star, the one number that shows users getting value, is **contribution across funded active clients**. That means how many people keep money in the account and still use it, times what each earns you after the cost to serve them. Watch the client count beside it, so you don't chase empty accounts.
 
 ```diagram
 type: tree
@@ -110,26 +107,26 @@ tree: |
       Minus cost to serve and support
 ```
 
-In this tree, if contribution falls while funded active clients hold steady, check orders per client before acquisition, because a new F&O rule or a quiet market cuts trading first.
+If contribution falls while funded active clients hold steady, I'd check orders per client before acquisition, because a new F&O rule or a quiet market cuts trading first.
 
-Guardrails: outage minutes at market open, complaints and regulator notices, and the share of F&O clients who lose money.
+As guardrails, use outage minutes at market open, complaints and regulator notices, and the share of F&O clients who lose money.
 
-Change the tree for the other two. An insurer watches persistency (policies still in force after 13 months), claim settlement time and the combined ratio (claims plus costs over premium; below 100% means underwriting makes a profit). An exchange watches trading volume times take rate (its cut of each trade), stablecoin balances and security incidents.
+The other two businesses need a different tree. An insurer watches persistency (policies still in force after 13 months), claim settlement time and the combined ratio (claims plus costs over premium; below 100% means underwriting makes a profit). An exchange watches trading volume times take rate (its cut of each trade), stablecoin balances and security incidents.
 
 ## Questions you will get
 
-The [questions page](#i18-wealth-insurance-crypto-questions) has them all, with sources and a way into each. Practice and casebook prompts come from a book or this guide, not a reported interview.
+Seven of these were reported by candidates. Number eight is from a casebook, nine is from a handbook's practice list, and ten is one I've added. The rest are on the [questions page](#i18-wealth-insurance-crypto-questions), with sources and a way into each.
 
-1. **"Your favourite product is Zerodha: if you had to destroy it, how would you do it?"** Reported: Games24x7, Product Manager round 1.[^25] Way in: say what destroy means (profit, clients or standing) and where the money comes from before you name an attack.
-2. **"An auto-insurance marketplace sees insurer prices rise 5% and its commission fall 10%. Find the causes and protect the bottom line."** Reported: Ethos, Product Manager round 2.[^26] Way in: separate the price effect on conversion from the cut in commission.
-3. **"You are CEO of an insurer and claims surge suddenly. Do you continue the business?"** Reported: OLX, round 1.[^27] Way in: find out whether it is a one-off event, a pricing error or fraud.
-4. **"Estimate how many insurance claims, and how much money, an insurer or the market pays in a year."** Reported: HiLabs, Product Manager round 1.[^28] Way in: draw a tree, label every assumption and check it against premium collected.
-5. **"How would you launch Gemini Exchange in India, and is crypto viable in the long term?"** Reported: Gemini Intergalactic, Product Manager round 4.[^29] Way in: start with tax and registration, then the product, and give a view.
-6. **"Design an MVP for EMI payment on the Navi insurance app that must launch in 15 days."** Reported: Navi, Associate Product Manager round 2.[^30] Way in: an MVP is the smallest version that tests the idea, and EMI is payment in instalments, so cut scope to one buyer and one screen.
-7. **"Design a product for early retirement and financial freedom for young adults."** Reported: Acko, Product Manager 1 round 2.[^31] Way in: pick one saver and one habit, not a shelf of products.
-8. **"Strategise to double the daily active users of Zerodha."** Casebook prompt.[^32] Way in: daily use follows the market, so ask what brings someone back on a quiet day.
-9. **"Cross-sell insurance on Ola rides without hurting booking conversion. Where in the flow, and what is the stop rule?"** Practice.[^33] Way in: protect the booking first, and name the number at which you pull the offer.
-10. **"Improve a broking app so fewer retail traders blow up in F&O without killing the revenue line."** This guide's practice prompt. Way in: say what harm you are cutting and how much revenue you will accept losing.
+1. **"Your favourite product is Zerodha: if you had to destroy it, how would you do it?"** Reported at Games24x7, Product Manager round 1.[^25] Before you name an attack, say what "destroy" means (its profit, its clients or its standing) and where the money comes from.
+2. **"An auto-insurance marketplace sees insurer prices rise 5% and its commission fall 10%. Find the causes and protect the bottom line."** Reported at Ethos, Product Manager round 2.[^26] Separate what the price rise does to conversion from what the commission cut does to revenue.
+3. **"You are CEO of an insurer and claims surge suddenly. Do you continue the business?"** Reported at OLX, round 1.[^27] It depends on whether this is a one-off event, a pricing error or fraud. Find that out first.
+4. **"Estimate how many insurance claims, and how much money, an insurer or the market pays in a year."** Reported at HiLabs, Product Manager round 1.[^28] Draw a tree and label every assumption. Premium collected gives you a number to check the answer against.
+5. **"How would you launch Gemini Exchange in India, and is crypto viable in the long term?"** Reported at Gemini Intergalactic, Product Manager round 4.[^29] Start with tax and registration, then the product. The second half asks for your view, so give one.
+6. **"Design an MVP for EMI payment on the Navi insurance app that must launch in 15 days."** Reported at Navi, Associate Product Manager round 2.[^30] An MVP is the smallest version that tests the idea, and EMI is payment in instalments. With 15 days, I'd cut the scope to one buyer and one screen.
+7. **"Design a product for early retirement and financial freedom for young adults."** Reported at Acko, Product Manager 1 round 2.[^31] It's tempting to offer a whole shelf of products. Pick one saver and one habit.
+8. **"Strategise to double the daily active users of Zerodha."** From the IIM Calcutta casebook.[^32] Daily use follows the market, so ask what would bring someone back on a quiet day.
+9. **"Cross-sell insurance on Ola rides without hurting booking conversion. Where in the flow, and what is the stop rule?"** Protect the booking first, and name the number at which you'd pull the offer.[^33]
+10. **"Improve a broking app so fewer retail traders blow up in F&O without killing the revenue line."** Say what harm you're cutting and how much revenue you'd accept losing to do it.
 
 ## Go deeper
 

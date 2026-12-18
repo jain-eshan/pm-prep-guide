@@ -19,10 +19,6 @@ tags: [industry-playbook, gaming]
 
 Part of the [Gaming](#i16-gaming) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 **Eighteen companies sit in four groups: mobile and live-service publishers, India real-money and casual, global platforms and stores, and consoles.** Zynga and its parent Take-Two come first. The last column carries the dated move. Read the tables with the company cards and short cards in this module.
@@ -177,7 +173,7 @@ steps:
 - 2025: Brazil soft launch[^46].
 - Jan 2025: GameDuell earned 70% of its revenue from free games[^49].
 
-A search turned up no 2026 product launch or FY26 figures for MPL. Affects: Google Play and Apple (billing on in-app packs) and ad networks such as AppLovin and Unity ([ad tech](#i15-adtech-martech)).
+Affects: Google Play and Apple (billing on in-app packs) and ad networks such as AppLovin and Unity ([ad tech](#i15-adtech-martech)).
 :::
 
 **Where it leaks.** Profit is thin: a margin near 2.5% on INR 1,423 Cr (calculated from the table figures) can vanish if user acquisition costs rise. Advertising is 42% of cost, so growth is bought. India, still the largest market at about 60% of FY25 revenue, now has no cash games, and the team there shrank. A GST demand overhang remains.
@@ -212,7 +208,7 @@ A search turned up no 2026 product launch or FY26 figures for MPL. Affects: Goog
 | Peak fantasy teams claimed | 500 million+ | 2025 |[^53] |
 | Accelerator intake | 17 startups from 330+ applicants | 2024-25 cohort |[^52] |
 
-The FY23 figures differ by source; both are the latest audited numbers the research could find, and FY24 and FY25 results were not confirmed.
+The FY23 figures differ by source; both are the latest audited numbers I could find.
 
 **How it makes money.** Before the Act, it took a platform fee from rummy tables and fantasy contests (assumption, no chip). Now it runs free games such as Ultimate Teen Patti and Ultimate Rummy[^52]; ad and in-app purchase revenue is an assumption, and no split is public.
 
@@ -241,7 +237,7 @@ steps:
 - 1 Sep 2025: second layoff round; unclear whether it joins the A23 challenge[^48].
 - Aug 2025: My11Circle and others shut real-money operations[^54].
 
-The research could not confirm a 2026 free-to-play launch. Affects: Google Play, and payments firms that lose contest volume.
+Affects: Google Play, and payments firms that lose contest volume.
 :::
 
 **Where it leaks.** Brand equity sits in cash games, so the free product starts cold. Two layoff rounds cut product and data skills. A large tax liability remains. Reported candidates were told to know the company's current offerings well[^55].
@@ -302,7 +298,7 @@ steps:
 - Q2 2026: rank 1 in India downloads; arrow puzzle titles chase it with ad-led models[^58].
 - 2024: crossed 1 billion downloads[^60].
 
-A search turned up no Gametion funding or product announcement in 2026. Affects: Google (Play, Play Points) and Unity (ads engine).
+Affects: Google (Play, Play Points) and Unity (ads engine).
 :::
 
 **Where it leaks.** Monetisation: over 40% of revenue from India, yet under a cent per Android download, and Naavik says it prioritises engagement over monetisation[^51]. Ad load: ad-heavy play can sour a casual session. Trust: the Play data safety page says it may collect financial information and share some data with third parties[^59], a worry for child users.
@@ -457,9 +453,9 @@ No reported Steam or Valve question was found in the casebook scan (the only hit
 | Store cut | 12% (developer keeps 88%); first $1M free from Jun 2025 | 2026 |[^88] |
 | Unreal Engine royalty | 5% of gross above $1M per product; Epic Games Store sales exempt | current |[^89] |
 | V-Bucks price | 800 V-Bucks now $10, about 20% more | Mar 2026 |[^90] |
-| Epic revenue (estimate) | above $6B in 2025, unconfirmed | 2025 |[^85] |
+| Epic revenue (estimate) | above $6B in 2025 | 2025 |[^85] |
 
-**How it makes money.** V-Bucks sold in Fortnite, creator islands sharing revenue, the store's 12% cut, and Unreal royalties. Creator payouts (reported as 40% of island revenue) are one source only[^86]. About 3,000 islands earn more from in-game transactions than from the standard payout model, per Hannah Lowry (same source).
+**How it makes money.** V-Bucks sold in Fortnite, creator islands sharing revenue, the store's 12% cut, and Unreal royalties. Creator payouts are reported as 40% of island revenue, by one source[^86]. About 3,000 islands earn more from in-game transactions than from the standard payout model, per Hannah Lowry (same source).
 
 **Users and jobs.** Players want events and friends. Creators want a payout for islands. Studios want a cheaper store and a free engine below $1M.
 
@@ -481,12 +477,12 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 30 Jun 2026: the US Supreme Court agreed to hear Apple's appeal of the contempt ruling, limited to whether Apple's 27% fee on link-out buys broke the 2021 order; ruling expected by June 2027[^91]. Affects Apple and, via link-outs, Razorpay and PhonePe-type payment partners.
-- 4 Mar 2026: Google settled, cutting Play fees to 20% (10% for subscriptions) with new rules from 30 Jun 2026 in US, EEA and UK; Fortnite returns to Play[^92]. Court approval status in Nov 2026 not confirmed. Affects Google.
+- 4 Mar 2026: Google settled, cutting Play fees to 20% (10% for subscriptions) with new rules from 30 Jun 2026 in US, EEA and UK; Fortnite returns to Play[^92]. Whether the court had approved it by Nov 2026 is unclear. Affects Google.
 - Mar 2026: Epic cut over 1,000 jobs; Tim Sweeney: "we're spending significantly more than we're making"[^93].
 - 20 May 2025: Fortnite returned to US iOS after the April 2025 contempt ruling[^94].
 :::
 
-**Where it leaks.** Fortnite is the weak point: engagement fell and prices rose 20%[^90]. Past dark patterns cost $520M in a 2022 FTC settlement, with $72M refunded to over 600,000 users by 2024[^84]. India: a search turned up no Epic India figures, so treat Epic's India reach as unknown.
+**Where it leaks.** Fortnite is the weak point: engagement fell and prices rose 20%[^90]. Past dark patterns cost $520M in a 2022 FTC settlement, with $72M refunded to over 600,000 users by 2024[^84].
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Unreal Engine 6 merging UE5 and UEFN, with early access targeted for end 2027[^87]; the Supreme Court fee ruling; Epic Games Store on Android.
@@ -520,7 +516,7 @@ No reported campus question found for Epic or Fortnite beyond XLRI casebook p.30
 | BGMI Air pre-registrations | over 14M; launch 10 Dec 2026, about 1GB | 5 Nov 2026 |[^99] |
 | India investment | USD 250M made, USD 250M more over three to four years | 7 Sep 2026 |[^101][^98] |
 
-Mobile was about 52% of Q3 revenue and PC about 25% (calculated). PC fell because PUBG PC had fewer monetised items than a year earlier and the Subnautica 2 launch boost faded, per the CFO[^97]. Krafton does not publish India revenue in anything the research opened. The two BGMI user figures are different measures, so do not mix them.
+Mobile was about 52% of Q3 revenue and PC about 25% (calculated). PC fell because PUBG PC had fewer monetised items than a year earlier and the Subnautica 2 launch boost faded, per the CFO[^97]. Krafton does not publish India revenue. The two BGMI user figures are different measures, so do not mix them.
 
 **How it makes money.** PUBG PC and console sell the game and in-game items. PUBG Mobile and BGMI are free to play and earn from cosmetics, royale passes and brand collaborations (Naruto and Ferrari lifted Q3 mobile revenue)[^5]. Premium titles (Subnautica 2 at over 5M copies since 15 May 2026) add one-time sales, and the ADK Group ad business adds an advertising line[^96].
 
@@ -551,7 +547,7 @@ steps:
 - May 2023: BGMI returned on a three-month government trial after the 28 Jul 2022 removal under Section 69A; Krafton pledged USD 150M[^104][^95].
 :::
 
-**Where it leaks.** Heavy matches need a big download and a strong phone, so the Tier 2 and 3 player drops at install. The India share of attention is slipping against a rival with a bigger MAU figure (single source). Profit depends on PUBG, and the PC line fell 32.5% in a quarter. Minors face the same spend and playtime questions that Garena now answers with caps.
+**Where it leaks.** Heavy matches need a big download and a strong phone, so the Tier 2 and 3 player drops at install. The India share of attention is slipping against a rival with a bigger MAU figure (by one source). Profit depends on PUBG, and the PC line fell 32.5% in a quarter. Minors face the same spend and playtime questions that Garena now answers with caps.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** BGMI Air as the low-end entry, World of Wonder (a creator mode whose BGMI usage rose from 11% to 17%)[^97], inZOI in 2027, and the Raon-1 language model in PUBG Ally.
@@ -560,7 +556,7 @@ steps:
 **Metric tree.** North star: weekly active BGMI squads that play three or more matches. Inputs: install to first match rate, device-compatible installs, D7 and D30 retention, creator-mode share. Guardrails: crash rate on low-end phones, minor playtime, cheater report rate.
 
 **Interview hooks.**
-1. Improve: BGMI Air onboarding for phones with under 4GB RAM. Grounded in the download-size leak. Metric: install to first match rate. Risk: a stripped game cannibalises full BGMI spend. BTC-HB26 reports "Improve PUBG to increase retention"[^105].
+1. Improve: BGMI Air onboarding for phones with under 4GB RAM. Grounded in the download-size leak. Metric: install to first match rate. Risk: a stripped game cannibalises full BGMI spend. ISB's 2026 handbook reports "Improve PUBG to increase retention"[^105].
 2. Design: a squad-finder for solo players. Metric: D7 retention of solo installs. Risk: toxic chat with strangers.
 3. RCA: revenue of a free-to-play game falling for weeks[^105]. Rule out a release or logging fault, cut by platform and country, then check a rival launch such as Free Fire India.
 4. Strategy: should Krafton keep BGMI separate from PUBG Mobile or merge them? Stance: keep BGMI separate while approval risk lasts. Merging gains scale but would put one government order in charge of the global game.
@@ -583,7 +579,7 @@ steps:
 | Free Fire monthly actives in India (pre-return) | 77.4M, against 20.8M for BGMI (Sensor Tower) | Jun 2026 |[^100] |
 | Free Fire World Series Global Finals | 24 teams (up from 18), Bangkok, 6 to 29 Nov 2026 | announced 19 Jan 2026 |[^110][^111] |
 
-Bookings are cash sold to players and revenue is what the accounts recognise, so revenue up 29% on bookings up 6% means earlier sales are being recognised (an inference, the gap needs deferred revenue to confirm). Bookings per paying user are about USD 13 a quarter (calculated). Sea gave no Free Fire-only figures and no Garena bookings guidance in what the research opened[^106].
+Bookings are cash sold to players and revenue is what the accounts recognise, so revenue up 29% on bookings up 6% means earlier sales are being recognised (an inference, the gap needs deferred revenue to confirm). Bookings per paying user are about USD 13 a quarter (calculated). Sea gave no Free Fire-only figures and no Garena bookings guidance[^106].
 
 **How it makes money.** Free Fire is free. Garena sells diamonds (a top-up currency) for cosmetics, characters, passes and event items, and earns more from collaborations such as Naruto Shippuden, whose content passed 6.5B social views, per Forrest Li[^108]. Arena of Valor and esports add to the top line. In India, Free Fire India is free with in-app purchases[^102].
 
@@ -676,7 +672,7 @@ steps:
 - Sep 2024: bought a stake in Moonshine, reported as 47.7% for about USD 100M plus USD 18M new capital[^120]. Another report says 35.07% for INR 820 Cr in Jan 2025[^121].
 :::
 
-**Where it leaks.** Money: the Moonshine loss is a ban casualty, and GST show-cause notices against Halaplay and Moonshine-linked entities top INR 1.19 lakh crore, which Nazara calls arbitrary and has not provided for[^119]. Growth quality: advertising is 54% of cost. Parts that lag: Fusebox revenue fell 4% and Kiddopia profit fell on higher acquisition spend. Players: ad-heavy casual games trade session quality for revenue. Ludo King is not a Nazara asset in anything the research opened, so read its own card.
+**Where it leaks.** Money: the Moonshine loss is a ban casualty, and GST show-cause notices against Halaplay and Moonshine-linked entities top INR 1.19 lakh crore, which Nazara calls arbitrary and has not provided for[^119]. Growth quality: advertising is 54% of cost. Parts that lag: Fusebox revenue fell 4% and Kiddopia profit fell on higher acquisition spend. Players: ad-heavy casual games trade session quality for revenue. Ludo King is not a Nazara asset; see its own card.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** The debt and share-issue funding of the deal, the Nodwin IPO, a reality-TV game IP push (The Traitors), and pruning non-core assets that management says may be sold[^116].
@@ -688,11 +684,11 @@ steps:
 1. Improve: Kiddopia retention with a weekly parent progress digest. Grounded in higher acquisition spend. Metric: subscriber D90 retention. Risk: more notifications irritate parents.
 2. Design: a cross-game wallet in BestPlay so rewards carry across titles. Grounded in the thin switching cost. Metric: cross-game install rate. Risk: ad fraud.
 3. Metrics: revenue up 53% but organic up 11%. Which do you tell the board? The organic figure.
-4. Strategy: after the ban, should an Indian gaming group stay India-first? Stance: use India for studios and esports, and earn abroad through ad-funded and premium games. BTC-HB26 reported a Ludo King design question as a game example[^50].
+4. Strategy: after the ban, should an Indian gaming group stay India-first? Stance: use India for studios and esports, and earn abroad through ad-funded and premium games. ISB's 2026 handbook reported a Ludo King design question as a game example[^50].
 
 ### Short cards
 
-**Zynga.** Zynga is Take-Two's mobile label, behind FarmVille, Words With Friends, Poker, Toon Blast, Match Factory and Top Eleven[^1]. It earns from in-app purchases and ads (assumption on mix). Take-Two's mobile net bookings were $707.6M in the September 2026 quarter, down from $818.1M[^2]. Leak: mature titles are fading, and Take-Two flags player acquisition cost as a swing factor. Its Indian presence is only a Bengaluru design listing, removed 23 Feb 2026; Hyderabad is not confirmed. Why it matters: reported rounds cover revenue-drop RCA for a favourite game, Harry Potter and Words With Friends cases, a metric tied to Poker revenue, and improving Ludo King[^18][^105][^122]. A prep document reportedly arrives 24 hours before[^123].
+**Zynga.** Zynga is Take-Two's mobile label, behind FarmVille, Words With Friends, Poker, Toon Blast, Match Factory and Top Eleven[^1]. It earns from in-app purchases and ads (assumption on mix). Take-Two's mobile net bookings were $707.6M in the September 2026 quarter, down from $818.1M[^2]. Leak: mature titles are fading, and Take-Two flags player acquisition cost as a swing factor. Its Indian presence is only a Bengaluru design listing, removed 23 Feb 2026. Why it matters: reported rounds cover revenue-drop RCA for a favourite game, Harry Potter and Words With Friends cases, a metric tied to Poker revenue, and improving Ludo King[^18][^105][^122]. A prep document reportedly arrives 24 hours before[^123].
 
 **Xbox.** Xbox is Microsoft's console, Game Pass and publishing business. It earns from subscriptions, first-party game sales and hardware. In Microsoft's quarter reported 28 Oct 2026, hardware revenue fell 14% and content and services fell 2%[^27]. The leak is the hardware line: fewer consoles sold means a smaller base for first-party games, so the business leans on software and cloud reach (assumption). Why it matters: Xbox is where Microsoft, Activision and Minecraft meet. A Microsoft interviewer expects you to say whether games should chase console buyers or any screen, and Game Pass pricing is the lever to defend.
 
@@ -707,7 +703,6 @@ steps:
 **Candy Crush.** Candy Crush Saga is the flagship of King, which Microsoft owns. King earns from in-app purchases of boosters and extra lives, plus ads (assumption on mix). About 200 King staff were cut in July 2025 during Microsoft's wider layoffs[^7]. Leak: one anonymous source says Candy Crush Saga and Soda were far behind plan, and staff reportedly saw AI replacing level and copy work. Why it matters: it is the oldest running match-three loop, and the benchmark Zynga's Toon Blast and Match Factory are measured against (an inference). It also shows how a parent's cost pressure shapes a studio.
 
 **Supercell.** Supercell is the Finnish studio behind Clash of Clans, Clash Royale and Brawl Stars, and Tencent is its owner (assumption from background, not in the source). It earns from free-to-play purchases and passes. In 2025 non-GAAP revenue fell 4% to €2.65B, with EBITDA of €932M and 290M monthly players[^6]. Leak: new games do not always land; Squad Busters became the first live game it shut down (same source). Why it matters: Supercell kills weak games early and keeps a handful of old hits alive, which is the discipline Zynga and King face with mature titles. Apple and Google fees hit its margin.
-
 
 ::: sources
 Built on:

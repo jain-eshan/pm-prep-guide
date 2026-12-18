@@ -19,13 +19,9 @@ tags: [industry-playbook, hr-tech-and-vertical-saas]
 
 Part of the [HR tech and vertical SaaS](#i14-hr-tech-vertical-saas) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts candidates report and the books list for HR tech and vertical software, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; where the page does not print a round, the row says so. "Handbook practice list" rows are the book's own drills. Rows marked "practice" are built by this guide from this module and are not reported at any company. No bank holds answers, so every answer here is this guide's own.
+Start with the rows marked "Reported", because candidates say they were asked those in interviews. The others are for practice. They come from handbooks, casebooks and Aced, or were added here, and the row tells you which.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -50,7 +46,7 @@ These are the prompts candidates report and the books list for HR tech and verti
 | 19 | Metrics | Metrics for a recruiter product where the customer pays but the supply is candidates | Handbook practice list (LinkedIn Recruiter) | ISB BTC Handbook 2026, p.182 |
 | 20 | Strategy | A B2B platform has strong individual employee use but weak organisation adoption; turn bottom-up use into enterprise sales | Handbook practice list | ISB BTC Handbook 2026, p.179 |
 | 21 | RCA | A restaurant POS vendor's net new locations fall from about 9,500 to 8,500 in a quarter | practice | practice |
-| 22 | Metrics | How do you prove an AI HR service desk gives right answers and not only fewer tickets | practice | practice |
+| 22 | Metrics | How do you prove an AI HR service desk gives right answers as well as fewer tickets | practice | practice |
 | 23 | AI | Design an AI agent that answers leave and payroll questions for 40,000 employees; say where a human must stay | practice | practice |
 | 24 | AI | Veeva wants an agent that drafts a pharma rep's call report; how do you ship it safely | practice | practice |
 | 25 | GTM | Darwinbox wants to win US enterprises; pick the wedge and plan the entry | practice | practice |
@@ -373,9 +369,9 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Think.* Moat means switching cost plus data. This is Q8 in the ways in; run that first, then add the India twist.
 - *Breakdown.* Switching cost = data migration + compliance validation + rep retraining.
 
-**Cross-apply A, with [payments and UPI](#i01-payments-upi), 10 minutes.** You are the PM for Razorpay POS for restaurants and kirana. Reports say UPI merchant fees of 0.4% above Rs 2,000 began on 15 Oct 2026, with small QR merchants exempt, while earlier reports said fees were still zero. Design the pricing and monetisation plan under both cases.
+**Cross-apply A, with [payments and UPI](#i01-payments-upi), 10 minutes.** You are the PM for Razorpay POS for restaurants and kirana. A UPI merchant fee of 0.4% above Rs 2,000, with small QR merchants exempt, was announced for 15 Oct 2026 and then deferred with no new date. Design the pricing and monetisation plan with the fee and without it.
 
-- *Think.* The status is unreconciled in this guide (see Sources), so a good answer works under both and names what would change it.
+- *Think.* Sources disagree on the status (see Sources), so a good answer works under both and names what would change it.
 - *Breakdown.* Revenue per merchant = software fee + volume x take rate + loan x spread.
 
 **Cross-apply B, with [B2B SaaS](#i11-b2b-saas-collaboration-crm) and the [data and AI](#i13-data-analytics-enterprise-ai) brief (Glean), 10 minutes.** A 6,000-person Hyderabad capability centre runs Workday for HR, ServiceNow for IT and Microsoft 365. Its CIO asks which tool should be the single front door where employees ask HR questions: Copilot, Workday's Sana or ServiceNow's EmployeeWorks. Recommend.
@@ -388,7 +384,7 @@ More reps on these players: see the Question bank.
 
 ## Cross-industry hooks {fold}
 
-- **[Payments and UPI](#i01-payments-upi).** Toast earns about 50 basis points on payments, and Indian merchant apps cannot copy it until the 0.4 percent UPI fee reported for 15 Oct 2026 above Rs 2,000 (small merchants exempt), which reaches banks and apps first; quote it with its date.[^15][^40]
+- **[Payments and UPI](#i01-payments-upi).** Toast earns about 50 basis points on payments, and Indian merchant apps cannot copy it while UPI earns no merchant fee. A 0.4 percent fee above Rs 2,000 (small merchants exempt) was announced for 15 Oct 2026 and then deferred, and it would reach banks and apps first.[^15][^40]
 - **[Quick commerce](#i04-quick-commerce-grocery).** Restaurant software lives beside the aggregators: Petpooja says it handles about 25% of online order volume on Zomato and Swiggy, so a POS that cannot take their orders loses.[^16]
 - **[Google ecosystem](#i07-google-ecosystem).** Sana self-service now runs inside Gemini Enterprise as well as Copilot, so Workday is a channel for Google's front door and a rival to it.[^41]
 - **[Consumer AI](#i10-consumer-ai).** Flat prices against metered cost shows up in HR as agent credits: Rippling sells its AI at about $20 a month base plus usage, and its CEO cut limits for some staff after finding one employee spent about $30,000 a year.[^42]
@@ -430,7 +426,6 @@ A: A judge let California and disability claims in Mobley v. Workday proceed to 
 Q: How do float and the small-business HR players earn, and what are the numbers?
 A: ADP earned $329.3M of interest on client funds in the quarter to 30 Sep 2026 (average balance $36.9B at 3.6%), so a yield move is worth money independent of product. Rippling reached $1B ARR in April 2026 and Gusto passed $1B of actual trailing revenue and is cash flow positive.[^28][^71]
 :::
-
 
 ::: sources
 Built on:

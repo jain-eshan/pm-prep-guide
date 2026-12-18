@@ -25,18 +25,18 @@ answer_status: none
 
 # Turn Cult's internal gym software into a product for outside gyms
 
-After this case you can turn an internal tool into a product another business will pay for, from the first customer to the price, in 30 minutes plus about 10 to score. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+Cult built this software for itself, and now someone wants to sell it. You'll practise turning an internal tool into a product another business will pay for, from the first customer to the price. It takes 30 minutes, plus about 10 to score. Answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a PM at Cult. Cult built software to run its own centres. Build a gym management product from it, end to end, and sell it to gyms outside Cult."
 
-**Setting.** Set at Cult; reported as a PM interview question at Darwinbox.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Healthcare brief](#i19-healthcare-pharma) covers Cult.
+**Setting.** This was reported as a PM interview question at Darwinbox, and here it's set at Cult.[^1] Take 30 minutes, the length of a typical campus case. You can read about Cult in the [Healthcare brief](#i19-healthcare-pharma).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. The case facts below are invented and are not a description of Cult's real tools; only the recent news row is real. After about three clarifiers, say "Assume what you think is reasonable and go ahead."
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. The case facts below are invented and are not a description of Cult's real tools; only the recent news row is real. After about three clarifiers, say "Assume what you think is reasonable and go ahead."
 
 | If they ask about | Tell them |
 |---|---|
@@ -61,19 +61,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In the solution stage: "Engineering says the internal software cannot serve a second customer without redoing how it stores data. Does your pick survive?" A strong candidate treats the rebuild as the cost of entry, shrinks the first version to fit five people and a quarter, and may start with gyms already in the Cult network while the rebuild lands.
+- In the solution stage: "Engineering says the internal software cannot serve a second customer without redoing how it stores data. Does your pick survive?" A strong candidate accepts the rebuild as the cost of getting in, and shrinks the first version to fit five people and a quarter. They may start with gyms already in the Cult network while the rebuild is under way.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you see that turning an internal tool into a product is mostly the work of setup, configuration and support, and whether you pick one kind of gym and price against money the owner can see.
+Turning an internal tool into a product is mostly setup, configuration and support, and the interviewer wants to see if you know that. They also want you to pick one kind of gym, and to set a price against money the owner can see.
 
 ### 2. The shape of a good answer
 
@@ -88,12 +88,12 @@ Whether you see that turning an internal tool into a product is mostly the work 
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Ship as is, or rebuild | Sell the internal stack, or productise a small core | Saying what a second customer needs that Cult's own centres never did |
-| Which gym first | Single owner-run gyms, class studios, small chains, or Cult's own partners | A criterion tied to the goal and to what Cult has that a software company does not |
-| What to charge | Copy global gym software prices, or price against the gym's own money | A price checked against what the gym collects in fees each month |
-| Channel conflict | Ignore it, or set a rule | A stated rule for gyms near Cult centres and for using their members' data |
+| Ship as is, or rebuild | Sell the internal stack, or productise a small core | You said what a second customer needs that Cult's own centres never did |
+| Which gym first | Single owner-run gyms, class studios, small chains, or Cult's own partners | Your criterion is tied to the goal and to what Cult has that a software company doesn't |
+| What to charge | Copy global gym software prices, or price against the gym's own money | You checked the price against what the gym collects in fees each month |
+| Channel conflict | Ignore it, or set a rule | You have a rule for gyms near Cult centres and for using their members' data |
 
 ### 4. Numbers worth reaching for
 
@@ -103,14 +103,14 @@ Whether you see that turning an internal tool into a product is mostly the work 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask what the internal tool was built for before promising it to anyone else, and say what a second customer needs that Cult never did. They pick one kind of gym on a criterion tied to what Cult has that a software company does not. They walk a new gym through its first day, and they price against money the owner can see. They set a rule for gyms that compete with Cult before anyone asks, and refuse to ship the whole internal stack.
+Strong answers tend to ask what the internal tool was built for before promising it to anyone else, and say what a second customer needs that Cult never did. They pick one kind of gym on a criterion tied to what Cult has that a software company doesn't. They follow a new gym through its first day, and they price against money the owner can see. They also set a rule for gyms that compete with Cult before anyone asks, and leave most of the internal stack out of the first version.
 
 ### 6. Traps
 
-- Assuming the tool can be sold as is: ask who uses it and what a second customer needs.
+- Assuming the tool can be sold as it is: ask who uses it and what a second customer needs.
 - Treating the member as the customer: the buyer is the gym owner.
-- Listing every feature: name the module an owner would miss first, and cut the rest.
-- Forgetting day one: say how a gym imports its members and takes its first payment.
+- Listing every feature: pick the module an owner would miss first, and drop the rest.
+- Forgetting day one: how does a gym import its members and take its first payment?
 - A North Star of signups: count gyms that pay and keep using it.
 
 ### 7. Check yourself after you try it
@@ -125,15 +125,15 @@ Strong answers tend to ask what the internal tool was built for before promising
 
 ## Score yourself
 
-This is a product sense case with a go-to-market half. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case with a go-to-market half. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Sell software for a new revenue stream" | A goal for Cult, a price set against the gym's own money, and a rule for channel conflict |
-| User-centricity | "Small, medium and large gyms" | Gyms cut by how they run today, one picked on a criterion, owner and member kept apart |
-| Product taste | The internal tool's full feature list | Ideas that differ in how they work, a first version sized to the team and the quarter, and sharp cuts |
+| User-centricity | "Small, medium and large gyms" | Gyms grouped by how they run today, one picked on a criterion, owner and member kept apart |
+| Product taste | The internal tool's full feature list | Ideas that differ in how they work, a first version sized to the team and the quarter, and clear choices about what to drop |
 | Prototyping | "The owner logs in and sets it up" | Day one step by step: import, plans, payment collection, messy data handled |
-| Communication | Changes the customer midway without saying so | Signposts each stage, holds the pick when the constraint changes, and closes with the answer first |
+| Communication | Changes the customer midway without saying so | Signposts each stage, keeps the pick when the constraint changes, and closes with the answer first |
 
 ::: sources
 Built on:

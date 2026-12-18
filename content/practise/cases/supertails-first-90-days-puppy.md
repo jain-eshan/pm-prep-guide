@@ -25,18 +25,18 @@ answer_status: none
 
 # Design the first 90 days for a Tier 2 puppy parent
 
-In 30 minutes, practise holding one thread from goal to user to problem to metric while designing for a new puppy owner far from the big cities. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+Goal, user, problem, metric: it's easy to get each one right and still have them point in different directions. You'll practise keeping them connected while designing for a new puppy owner far from the big cities. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a PM at Supertails. Design a product for a first-time pet parent in a Tier 2 city, for their first 90 days with a puppy."
 
-**Setting.** Supertails, the online pet-care store. A Tier 2 city is a mid-sized Indian city a step below the big metros. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces) covers repeat orders and order economics.
+**Setting.** Supertails, the online pet-care store. A Tier 2 city is a mid-sized Indian city a step below the big metros. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For repeat orders and order economics, read the [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case.
 
 | If they ask about | Tell them |
 |---|---|
@@ -62,19 +62,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- About 20 minutes in: "Engineering drops from 8 to 4, and no vet partner can start for three months." A strong candidate keeps the one thing the pilot must prove, cuts every feature that does not test it, and says what moves to version two.
+- About 20 minutes in: "Engineering drops from 8 to 4, and no vet partner can start for three months." A strong candidate keeps the one thing the pilot must prove and drops every feature that doesn't test it. They also say what moves to version two.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you hold one chain from goal to user to problem to pick to metric without it drifting, and whether your design reaches an owner in a smaller city through something she already has.
+The interviewer follows your goal through to the user, the problem, the pick and the metric, and notices when one of them stops matching the others. They also want a design that reaches an owner in a smaller city through something she already has.
 
 ### 2. The shape of a good answer
 
@@ -85,17 +85,17 @@ Whether you hold one chain from goal to user to problem to pick to metric withou
 | Ecosystem and user | Who advises the owner in the first weeks, and which owner do I design for? | About a fifth |
 | Journey and problem | What happens week by week, and which pain is frequent, serious and fixable without a clinic? | About a fifth |
 | Ideas and pick | Which idea reaches this owner at the painful moment, and what criterion did I judge them on? | About a fifth |
-| First version | What ships in one city in three months, and what is cut? | About a tenth |
+| First version | What ships in one city in three months, and what is left out? | About a tenth |
 | Metric, test and close | Does my main number count owners still active at day 180, and what early read stops the pilot? | About a tenth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Who to design for | Any first-time owner, the one who follows the local shop, the household where someone else bought the dog, the one who just ordered online | A segment cut by how the owner decides and whom they trust, picked on reach and fit with the goal, with a signal that would change the pick |
-| What the problem is | Loneliness while away, choosing a food, a lack of information, no trusted next step | A pain tied to a moment in the first weeks that recurs, touches the puppy's health and Supertails can fix without a clinic |
-| Which surface | A new app, a community, a sitter service, something that rides on the order | A surface the owner will actually see in week one, with a reason it works in a smaller city |
-| Which metric | Messages sent, weekly users, new users, repeat orders | A North Star that is the goal written as a number, with a shorter window checked against day 180 |
+| Who to design for | Any first-time owner, the one who follows the local shop, the household where someone else bought the dog, the one who just ordered online | You split by how the owner decides and whom they trust, picked on reach and fit with the goal, and said what would change the pick |
+| What the problem is | Loneliness while away, choosing a food, a lack of information, no trusted next step | It's tied to a moment in the first weeks, it recurs, it touches the puppy's health, and Supertails can fix it without a clinic |
+| Which surface | A new app, a community, a sitter service, something that rides on the order | The owner will see it in week one, and you've said why it works in a smaller city |
+| Which metric | Messages sent, weekly users, new users, repeat orders | Your North Star is the goal written as a number, with a shorter window checked against day 180 |
 
 ### 4. Numbers worth reaching for
 
@@ -106,14 +106,14 @@ Whether you hold one chain from goal to user to problem to pick to metric withou
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to map who else advises a new owner before choosing one, and they settle on an owner Supertails can already reach, saying why. They pin the problem to one moment in the first weeks rather than a general lack of knowledge. They look for something the owner already uses before building anything new, and they leave medical calls with vets. They avoid a forum or a discount as the main answer.
+Strong answers tend to map who else advises a new owner before choosing one, and they settle on an owner Supertails can already reach, saying why. They place the problem at one moment in the first weeks, because a general lack of knowledge gives you nothing to design for. They look for something the owner already uses before building anything new, and they leave medical calls with vets. A forum or a discount isn't their main answer.
 
 ### 6. Traps
 
-- Segmenting by age or income: it rarely changes what you build. Cut by how the owner decides and whom they trust.
-- Calling it an education problem: information is everywhere. Say what the owner lacks at one specific moment.
+- Segmenting by age or income: it rarely changes what you build, so split by how the owner decides and whom they trust.
+- Calling it an education problem: information is everywhere, so say what the owner lacks at one specific moment.
 - Picking a community for network effects: check it solves the problem you picked, and that it works with few owners per neighbourhood.
-- A North Star that is not the goal: messages or weekly users can rise while owners leave. Make the metric the goal as a number.
+- A North Star that isn't the goal: messages or weekly users can rise while owners leave, so use the goal itself, written as a number.
 - A cost guardrail with no economics: work out what a retained owner is worth before you set the limit.
 
 ### 7. Check yourself after you try it
@@ -124,19 +124,19 @@ Strong answers tend to map who else advises a new owner before choosing one, and
 - Was my problem a moment in her first weeks, with no solution inside it?
 - Did my pick solve that problem, and did I say how it reaches her?
 - Did my main number count owners still buying or consulting at day 180, with an earlier read I would stop on?
-- When the team was halved, did I keep the core test and cut the rest?
+- When the team was halved, did I keep the core test and drop the rest?
 :::
 
 ## Score yourself
 
-This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "We want more engagement", with no baseline | The goal as a number from today's baseline, and a cost per owner kept under what a retained owner earns |
 | User-centricity | "First-time owners in Tier 2" | One owner segment picked on reach and trust, with the signal that would change the pick |
 | Product taste | A community or an app with no link to the problem | A pick tied to the moment of pain, a stated way it reaches the owner in week one, and a reason for each idea rejected |
-| Communication | Goal, problem and metric drift apart | Says the chain out loud and closes on the number it opened with |
+| Communication | Goal, problem and metric drift apart | Says out loud how each step follows from the last, and closes on the number it opened with |
 
 ::: sources
 Built on:

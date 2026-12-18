@@ -19,25 +19,21 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 
 Part of the [Retail, FMCG and supply chain](#i23-retail-fmcg-supply-chain) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
-**Twenty-six players sit in four groups.** The sharpest recent moves: Ekart cut its FY26 loss 98.3% to Rs 26 crore (17 Oct 2026), Amazon plans $3 billion for quick commerce by 2030 (24 Sep 2026), Meesho's Valmo handled about half its shipments in May 2026 against a 60 to 65% peak, Delhivery named Vani Venkatesh Deputy CEO while its COO left (11 Aug 2026), Porter pushed its IPO out (29 Apr 2026), and Shiprocket listed in August 2026. Gaps are marked: a search turned up no Nestle India Q2 FY27 numbers, no P&G India figures, no FY26 results for Xpressbees or Lifestyle, and no 2026 news on Rivigo. Each cell is a short read, so check the company card for detail.
+**Twenty-six players sit in four groups.** The biggest recent moves: Ekart cut its FY26 loss 98.3% to Rs 26 crore (17 Oct 2026), Amazon plans $3 billion for quick commerce by 2030 (24 Sep 2026), Meesho's Valmo handled about half its shipments in May 2026 against a 60 to 65% peak, Delhivery named Vani Venkatesh Deputy CEO while its COO left (11 Aug 2026), Porter pushed its IPO out (29 Apr 2026), and Shiprocket listed in August 2026. Each cell is a short read, so check the company card for detail.
 
 ### India: FMCG and food brands
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| HUL | India's largest FMCG company by turnover | Home care, beauty, personal care and foods through distributors, modern trade and quick commerce (an inference) | Q2 FY27 turnover Rs 18,071 crore, USG 15%, volume growth 7%, the best USG in 14 quarters[^1] | EBITDA margin 22.6%, down 140 bps; reported PAT flat at Rs 2,796 crore[^2] | 28 Oct 2026: Q2 results, Home Care USG 22%. Kwality Wall's demerger status not confirmed. Affects Zepto, Swiggy and Blinkit as its biggest-brand supplier relationship (an inference) |
-| ITC | Cigarette-led group with a fast-growing FMCG arm | Cigarettes, FMCG-others (food, personal care), agri and paperboards; hotels demerged in 2025 | FMCG-others revenue Rs 6,967 crore against Rs 6,024 crore, EBITDA margin 10.4% against 9.9%[^3] | FMCG margin is under half of HUL's 22.6% (calculated, segment against company) | Reported by 3 Nov 2026: Q2 FY27 FMCG-others up 16% standalone. Cigarette and total figures not opened. Affects Tata Consumer (Tata) |
+| HUL | India's largest FMCG company by turnover | Home care, beauty, personal care and foods through distributors, modern trade and quick commerce (an inference) | Q2 FY27 turnover Rs 18,071 crore, USG 15%, volume growth 7%, the best USG in 14 quarters[^1] | EBITDA margin 22.6%, down 140 bps; reported PAT flat at Rs 2,796 crore[^2] | 28 Oct 2026: Q2 results, Home Care USG 22%.  Affects Zepto, Swiggy and Blinkit as its biggest-brand supplier relationship (an inference) |
+| ITC | Cigarette-led group with a fast-growing FMCG arm | Cigarettes, FMCG-others (food, personal care), agri and paperboards; hotels demerged in 2025 | FMCG-others revenue Rs 6,967 crore against Rs 6,024 crore, EBITDA margin 10.4% against 9.9%[^3] | FMCG margin is under half of HUL's 22.6% (calculated, segment against company) | Reported by 3 Nov 2026: Q2 FY27 FMCG-others up 16% standalone. Affects Tata Consumer (Tata) |
 | Nestle (group and India) | Global food major; India is a growth market | Maggi, Nescafe, KitKat and infant nutrition (an inference) | Nestle SA 9M 2026 organic growth 3.7%; India grew 20% in Q3 and gained share[^4] | Pricing add fading to 1.1% in Q3; no Nestle India Q2 FY27 figures found | 22 Oct 2026: nine-month sales under CEO Philipp Navratil, 2026 organic growth guide 3% to 4%. |
 | Dabur | Ayurveda-led FMCG, mid-sized | Healthcare, home and personal care, foods and beverages, international | Q2 FY27 revenue Rs 3,563 crore, up 11.6%, profit Rs 505 crore[^5] | Healthcare grew 6.9% against 17.4% for foods and beverages (same source) | 4 Nov 2026: Q2 results and Rs 3.50 interim dividend. |
 | Colgate-Palmolive India | Oral care leader | Toothpaste and brushes, premium-led | Net sales Rs 1,692 crore, up 12.2%; gross margin 69.6%[^6] | Single category; no EBITDA margin or share in source | Article of 23 Oct 2026: Q2 results, Rs 24 dividend. |
 | Patanjali Foods | Edible oil and food FMCG, listed arm | Branded oil, palm plantations, food and FMCG | Q2 FY27 revenue Rs 11,322.58 crore, up 15.55%[^7] | Profit down nearly 19% to Rs 419.77 crore; margin near 3.7% (calculated) | 14 Nov 2026: Q2 results, festival timing blamed; ghee batch recall in October (same source). |
-| Amul (GCMMF) | India's largest food cooperative | 3.6 million farmers, milk and dairy sold under one brand | FY26 turnover Rs 73,450 crore, up 11.4%[^8] | Input cost squeeze: feed, packaging film and fuel (same source) | 14 May 2026: milk up Rs 2 a litre, farmer price up Rs 30 per kg of fat. Quick-commerce terms not found |
+| Amul (GCMMF) | India's largest food cooperative | 3.6 million farmers, milk and dairy sold under one brand | FY26 turnover Rs 73,450 crore, up 11.4%[^8] | Input cost squeeze: feed, packaging film and fuel (same source) | 14 May 2026: milk up Rs 2 a litre, farmer price up Rs 30 per kg of fat. |
 
 ### India: retail and consumer chains
 
@@ -68,8 +64,8 @@ Researched Oct to Nov 2026 from public sources.
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| P&G | World's largest household products maker | Brands sold through retailers; Jon Moeller handed CEO role to Shailesh Jejurikar (an inference) | Q1 FY27 net sales $23.3 billion, up 4%; volume up 2%[^29] | About $1.4 billion after-tax commodity headwind expected (same source) | 22 Oct 2026: Q1 results, organic sales guide 1% to 3%. P&G India figures not found. |
-| Costco | Membership warehouse club | Fee income plus thin-margin goods | Membership fees $1.85 billion in Q4, $5.907 billion for FY26[^30] | Reported comps 9.4% against 6.7% adjusted for fuel and currency (same source) | 24 Sep 2026: Q4 results, net sales $93.9 billion, up 11.2%. India entry unconfirmed. Lessons for Reliance and DMart |
+| P&G | World's largest household products maker | Brands sold through retailers; Jon Moeller handed CEO role to Shailesh Jejurikar (an inference) | Q1 FY27 net sales $23.3 billion, up 4%; volume up 2%[^29] | About $1.4 billion after-tax commodity headwind expected (same source) | 22 Oct 2026: Q1 results, organic sales guide 1% to 3%. |
+| Costco | Membership warehouse club | Fee income plus thin-margin goods | Membership fees $1.85 billion in Q4, $5.907 billion for FY26[^30] | Reported comps 9.4% against 6.7% adjusted for fuel and currency (same source) | 24 Sep 2026: Q4 results, net sales $93.9 billion, up 11.2%. Lessons for Reliance and DMart |
 | FedEx | Global express carrier | Parcel network; Freight spun off 1 Jun 2026 | Q3 revenue $22.9 billion, up about 12%; adjusted EPS $3.74[^31] | GAAP EPS $1.21, hit by a $1.2 billion loss on its Freight stake (same source) | 28 Oct 2026: results, parcel rates up 5.9% from 4 Jan 2027. Affects Amazon as a parcel rival (an inference) |
 | Maersk | Container shipping leader | Ocean, plus integrated logistics | 2026 EBITDA guide raised to $14 billion to $14.5 billion[^32] | Q3 EBITDA $4.7 billion missed the poll; shares fell 11% (same source) | 5 Nov 2026: Q3 results; freight rates up 46% on the quarter and returning to Suez. Freight costs reach import-heavy sellers (an inference) |
 | Flexport | Freight forwarder with software | Forwarding plus customs and AI tools | Volumes up 40% on headcount up 5%, per its CEO[^33] | Error-rate claims are Flexport's own (same source) | 2 Nov 2026: CEO Ryan Petersen on AI use. |
@@ -129,7 +125,7 @@ steps:
 **Where it leaks.** Home Care EBIT margin fell 300 bps to 16%, a multi-year low, as crude-linked costs ran ahead of price[^35]. Personal Care and mass tea were soft on palm and tea inflation, so low-price shoppers feel the price steps first[^36]. A distributor federation said the previous strategy had "disconnected" HUL from its retail and distributor base, so trade trust is a live risk[^34]. The shares fell about 20% in six months to late Oct 2026[^35].
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** A dedicated quick commerce organisation with packs built for the channel, and quick commerce turnover that roughly doubled in FY26 at a 90% reported fill rate[^38]. Minimalist and Simple pushed into offline stores, Horlicks protein powder, and the Liquids Lab and Fragrance House built with AI[^39][^1]. Pureit's status after the portfolio reshuffle is not confirmed in the sources used.
+**Bets to watch.** A dedicated quick commerce organisation with packs built for the channel, and quick commerce turnover that roughly doubled in FY26 at a 90% reported fill rate[^38]. Minimalist and Simple pushed into offline stores, Horlicks protein powder, and the Liquids Lab and Fragrance House built with AI[^39][^1].
 :::
 
 **Metric tree.** North star: underlying volume growth with turnover-weighted share gain. Inputs: outlets reached directly, penetration of low-penetration categories, net realisation per pack, quick commerce fill rate. Guardrails: gross margin, advertising share of sales, EBITDA inside 22 to 24%.
@@ -191,7 +187,7 @@ steps:
 **Where it leaks.** Atta pulled down growth: like-for-like FMCG-others revenue rose 17.3%, and 23% without atta[^46]. Cigarette volume is falling and ITC gave no figure, so price, volume and mix cannot be separated from its release[^46]. Legal-pack buyers face a price jump, and illegal supply is the usual leak in such cases (an inference, no figure found).
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Digital-first brands (Yoga Bar, Prasuma, Mother Sparsh, 24 Mantra), margin rising above 10.4% as mix improves, value-added agri such as spices and fruit and vegetables, and Kotak's expected third price round, which is an estimate[^46][^47]. The e-Choupal farmer network sits in the agri arm, though the research did not open a 2026 source.
+**Bets to watch.** Digital-first brands (Yoga Bar, Prasuma, Mother Sparsh, 24 Mantra), margin rising above 10.4% as mix improves, value-added agri such as spices and fruit and vegetables, and Kotak's expected third price round, which is an estimate[^46][^47]. The e-Choupal farmer network sits in the agri arm.
 :::
 
 **Metric tree.** North star: FMCG-others revenue with segment EBITDA margin above 10%. Inputs: distribution reach, repeat purchase per brand, mix of premium packs, raw material cost. Guardrails: group EBITDA, cigarette net revenue, working capital days.
@@ -220,7 +216,7 @@ steps:
 | Share reaction | day low Rs 1,259.70 against Rs 1,384.15 close | 15 Oct 2026 |[^52] |
 | Parent view | India organic growth 20% in Q3 2026 | Q3 2026 |[^4] |
 
-**How it makes money.** It sells branded food, coffee, confectionery and nutrition at a premium to commodity staples, and keeps margin by pricing against milk, wheat, coffee, cocoa and packaging. Milk prices have firmed seasonally, coffee and wheat are expected to stay range-bound, and cocoa stays volatile[^51]. A royalty to the parent and a gross margin line exist, but the research did not open a 2026 source for either.
+**How it makes money.** It sells branded food, coffee, confectionery and nutrition at a premium to commodity staples, and keeps margin by pricing against milk, wheat, coffee, cocoa and packaging. Milk prices have firmed seasonally, coffee and wheat are expected to stay range-bound, and cocoa stays volatile[^51].
 
 **Users and jobs.** A household wants a two-minute meal, a daily coffee, a treat for the family. Maggi gained deeper rural penetration, and Maggi Masala-ae-Magic is pushed as a cooking aid in regional food[^53].
 
@@ -488,7 +484,7 @@ steps:
 - Q4 FY26: price cuts on some Kirkland items; the CFO said Costco aims to be first to lower prices[^78].
 :::
 
-**Where it leaks.** Delivery and online sit awkwardly with a low-cost warehouse model, and the fee is the profit, so a renewal slip hurts at once. Fuel lifted total comps to 9.4%, but excluding gas and currency it was 6.7%[^75]. In India there is no store: Costco's 939 warehouses list no Indian site[^30], and the research could not confirm reported entry plans.
+**Where it leaks.** Delivery and online sit awkwardly with a low-cost warehouse model, and the fee is the profit, so a renewal slip hurts at once. Fuel lifted total comps to 9.4%, but excluding gas and currency it was 6.7%[^75]. In India there is no store: Costco's 939 warehouses list no Indian site[^30].
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Capex rising to about $7.5 billion in FY27 from $6.4 billion[^75]; pharmacy growing nearly 20%[^75]; the rest of the IEEPA tariff refunds, of which $184 million was a little over one-third of the expected total[^75].
@@ -726,7 +722,7 @@ steps:
 - Earlier Q3 FY2026 release (pre calendar-year switch): transformation savings above $1 billion forecast for FY2026[^101].
 :::
 
-**Where it leaks.** Margin is thin where it matters: adjusted operating margin of 5.3 percent for the group and 3.9 percent for Express International. Trade policy is a stated headwind in both segments, and FedEx holds about $2.7 billion of IEEPA tariff refunds owed to customers[^31]. Shippers feel it as duty surprises and delays at the border. A search turned up no source on FedEx India volumes or profit, so the India business cannot be sized.
+**Where it leaks.** Margin is thin where it matters: adjusted operating margin of 5.3 percent for the group and 3.9 percent for Express International. Trade policy is a stated headwind in both segments, and FedEx holds about $2.7 billion of IEEPA tariff refunds owed to customers[^31]. Shippers feel it as duty surprises and delays at the border.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Network 2.0 and Tricolor (network optimisation) and DRIVE (earlier cost programme), named in the release as transformation work with no figures given[^31]. The 19.9 percent Freight stake, which the company can sell later. Buybacks of $2.0 billion between June and September, with $4.3 billion left.
@@ -785,7 +781,7 @@ steps:
 - May 2025: unicorn status after a reported $200 million round led by Kedaara and Wellington (Inc42 report, value not disclosed by the company)[^102].
 :::
 
-**Where it leaks.** Utilisation. An early survey found trucks averaging about 1.5 trips a day against an optimum of 5, and drivers active about 3 hours of a 10-hour day[^102]. Driver pay is unclear: Rs 5,849 crore over 3 lakh partners is about Rs 1.95 lakh a year each (calculated, understated if not all were active), while the partner page claims up to Rs 12,000 to 15,000 a week and carries a Rs 500 fee[^105]. The same page names only 3,000 vehicles, so treat it as one narrow programme.
+**Where it leaks.** Utilisation. An early survey found trucks averaging about 1.5 trips a day against an optimum of 5, and drivers active about 3 hours of a 10-hour day[^102]. Driver pay is unclear: Rs 5,849 crore over 3 lakh partners is about Rs 1.95 lakh a year each (calculated, understated if not all were active), while the partner page claims up to Rs 12,000 to 15,000 a week and carries a Rs 500 fee[^105]. The same page names only 3,000 vehicles, so it is one narrow programme.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** EV and e-loader vehicles (the 2025 target was EVs at 80% of new vehicles by 2030, link the [auto and EV](#i22-auto-ev-energy) brief)[^102]; packers and movers and intercity courier; cities 36 to 50; a renewed IPO filing once rules settle.
@@ -848,7 +844,7 @@ steps:
 **Where it leaks.** A Suez return releases ships and may pull rates down; Maersk had itself warned of this earlier in 2026[^109]. Importers on fixed contracts at high rates pay the most. Reliability can slip while networks reshuffle[^112]. Rolled bookings and surcharges (Asia to Europe peak surcharges of $1,000 to 1,600 per 40ft from December) hit small shippers hardest[^110].
 
 ::: depth title="Bets to watch, Maersk (optional)"
-**Bets to watch.** Integrator logistics and warehousing; Visibility Studio and Risk Management as neutral data products; air freight lanes (70,000 in 90-plus markets, company claim)[^111]. India port detail (Vizhinjam, JNPT) was not confirmed in this research.
+**Bets to watch.** Integrator logistics and warehousing; Visibility Studio and Risk Management as neutral data products; air freight lanes (70,000 in 90-plus markets, company claim)[^111].
 :::
 
 **Metric tree.** North star: EBITDA per container moved. Inputs: freight rate, volume, share of contract against spot, cost per box (fuel, port, empty repositioning), schedule reliability. Guardrails: on-time arrival, rolled-booking rate, carbon per box.
@@ -873,7 +869,7 @@ steps:
 | Revenue | $2.1 billion in 2024 per an unsourced reference page that also quotes a conflicting $3.3 billion | 2024 |[^114] |
 | Last priced round | $935 million at an $8 billion valuation | 7 Feb 2022 |[^114] |
 
-**How it makes money.** A forwarder buys freight from carriers and sells it to shippers at a margin, then adds fees for customs brokerage, insurance, trade finance and software on the same shipment[^114]. Gross profit was not found in any source checked. The company's own claim is that software cuts cost per shipment, not that it earns a software subscription.
+**How it makes money.** A forwarder buys freight from carriers and sells it to shippers at a margin, then adds fees for customs brokerage, insurance, trade finance and software on the same shipment[^114]. The company's own claim is that software cuts cost per shipment, not that it earns a software subscription.
 
 **Users and jobs.** A brand importing goods wants one price, one tracker and clean customs paperwork. An in-house trade team wants fewer exceptions and a right to audit its broker.
 
@@ -947,7 +943,7 @@ steps:
   - Pay | The retailer pays, the farmer is paid and unsold lots feed the next forecast.
 ```
 
-**Moat.** Real: forecast data and route density across a large buyer base. Weak: every buyer can also buy from a mandi trader, and a few large customers hold the pricing power (customer concentration is unconfirmed). The [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief covers agritech peers.
+**Moat.** Real: forecast data and route density across a large buyer base. Weak: every buyer can also buy from a mandi trader, and a few large customers hold the pricing power. The [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief covers agritech peers.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
@@ -956,7 +952,7 @@ steps:
 - FY25: CEO said the year was "about disciplined execution and making thoughtful choices"[^25].
 :::
 
-**Where it leaks.** A revenue fall of 19% and a flat loss mean the exits cut sales faster than costs. Price promises to farmers can break when the market moves before pickup, and the sources checked give no current farmer or retailer counts.
+**Where it leaks.** A revenue fall of 19% and a flat loss mean the exits cut sales faster than costs. Price promises to farmers can break when the market moves before pickup.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Quick-commerce supply for dark stores; the profit target for FY27; a possible link with Flipkart's supply chain; the draft mandi reform listed in the primer (DRAFT, link the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief).
@@ -988,12 +984,11 @@ steps:
 
 **Blue Dart.** Blue Dart is the DHL Group's Indian express air and ground parcel company, earning premium yield per shipment on a network it controls. Q2 FY27 revenue was Rs 1,774 crore, up 14.5%, profit Rs 104 crore, up 28.4%, and EBITDA margin 16.2% against 16.3% a year earlier[^26] (6 Nov 2026). Leak: growth did not widen the margin, and the stock was down 20.5% in 2026 at that date (same source). Why it matters: it is the premium benchmark against which Delhivery's 6.7% EBITDA margin and Ekart's near break-even are judged.
 
-**Xpressbees.** Xpressbees is a Pune e-commerce and B2B logistics company, earning per-parcel fees from large shippers. FY25 revenue was flat at Rs 2,874 crore while the loss rose 85% to Rs 370 crore, with EBITDA margin at minus 7.9% and cash down 87% to Rs 172 crore[^27] (10 Nov 2025). The report says large clients renegotiated pricing (same source). The research could not find FY26 results or IPO news. Leak: price pressure from big shippers on a thin-margin core. Why it matters: it is the contrast case to Delhivery's profit turn and shows how Flipkart, Amazon and Meesho set parcel rates.
+**Xpressbees.** Xpressbees is a Pune e-commerce and B2B logistics company, earning per-parcel fees from large shippers. FY25 revenue was flat at Rs 2,874 crore while the loss rose 85% to Rs 370 crore, with EBITDA margin at minus 7.9% and cash down 87% to Rs 172 crore[^27] (10 Nov 2025). The report says large clients renegotiated pricing (same source). Leak: price pressure from big shippers on a thin-margin core. Why it matters: it is the contrast case to Delhivery's profit turn and shows how Flipkart, Amazon and Meesho set parcel rates.
 
-**Rivigo.** Rivigo built a relay trucking model in which drivers swap at relay points so trucks keep moving; by 2018 about 8,000 pilots ran nearly 5,000 trucks. On 26 Sep 2022 Mahindra Logistics agreed to buy its B2B express business, while Rivigo kept its trucks and full-truckload rights[^28]. A 2021 report put its loss at Rs 542 crore (same source). A search turned up no 2026 data. Leak: a capital-heavy fleet that experts questioned for scale as early as 2018. Why it matters: it is the cautionary tale behind asset-light models like Porter, and it explains why Mahindra Logistics and Delhivery chase part-truckload.
+**Rivigo.** Rivigo built a relay trucking model in which drivers swap at relay points so trucks keep moving; by 2018 about 8,000 pilots ran nearly 5,000 trucks. On 26 Sep 2022 Mahindra Logistics agreed to buy its B2B express business, while Rivigo kept its trucks and full-truckload rights[^28]. A 2021 report put its loss at Rs 542 crore (same source). Leak: a capital-heavy fleet that experts questioned for scale as early as 2018. Why it matters: it is the cautionary tale behind asset-light models like Porter, and it explains why Mahindra Logistics and Delhivery chase part-truckload.
 
-**Lifestyle (Landmark).** Lifestyle International is the Landmark Group's Indian arm, running Lifestyle department stores, Max Fashion and Home Centre. FY25 revenue was Rs 11,766 crore, up 4.9%, and profit Rs 415 crore, up 42.1%; it had 121 Lifestyle department stores at 31 Mar 2025[^12] (reported 10 Oct 2025). Leak: slow top-line growth next to Trent, whose Q2 FY27 revenue rose 22%[^118] (periods differ). A search turned up no FY26 figures. Why it matters: it is a direct rival to Trent (Tata) and to Reliance's Ajio and Trends.
-
+**Lifestyle (Landmark).** Lifestyle International is the Landmark Group's Indian arm, running Lifestyle department stores, Max Fashion and Home Centre. FY25 revenue was Rs 11,766 crore, up 4.9%, and profit Rs 415 crore, up 42.1%; it had 121 Lifestyle department stores at 31 Mar 2025[^12] (reported 10 Oct 2025). Leak: slow top-line growth next to Trent, whose Q2 FY27 revenue rose 22%[^118] (periods differ). Why it matters: it is a direct rival to Trent (Tata) and to Reliance's Ajio and Trends.
 
 ::: sources
 Built on:

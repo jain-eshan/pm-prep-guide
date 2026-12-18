@@ -25,18 +25,18 @@ answer_status: none
 
 # Raise a checkout's conversion rate from 25%
 
-In 30 minutes you practise turning one checkout percentage into a funnel, sizing every leak in orders, and fixing the one that wins the most. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+A single checkout percentage hides a lot, starting with what it's a percentage of. You'll practise turning it into a funnel, sizing every leak in orders, and fixing the one that wins the most. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "One of our merchants, a mid-size online fashion brand, converts 25% of the people who reach checkout into paid orders. How would you raise that?"
 
-**Setting.** Reported at Razorpay as a PM interview question.[^1] Give yourself 30 minutes, the length of a typical campus case. You need no payments background beyond the [Payments and UPI brief](#i01-payments-upi).
+**Setting.** Reported at Razorpay as a PM interview question.[^1] Take 30 minutes, the length of a typical campus case. The only payments background you need is in the [Payments and UPI brief](#i01-payments-upi).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -57,19 +57,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Ten minutes in: "Our routing team says the two banks' technical declines will be fixed next week anyway. Does your plan change?" A strong candidate drops that lever, re-ranks the rest and does not argue.
+- Ten minutes in: "Our routing team says the two banks' technical declines will be fixed next week anyway. Does your plan change?" A strong candidate doesn't argue. They drop that lever and re-rank the rest.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you turn one vague percentage into a funnel and size every leak before you fix any of them. Payments knowledge helps less than you think; the interviewer is listening for a pick that comes from the numbers.
+Payments knowledge helps less than you'd think here. The interviewer wants to see you turn one vague percentage into a funnel and size every leak before you fix any of them, so that your pick comes from the numbers.
 
 ### 2. The shape of a good answer
 
@@ -77,7 +77,7 @@ Whether you turn one vague percentage into a funnel and size every leak before y
 |---|---|---|
 | Clarify | What exactly does 25% divide, and over what period? | About a tenth |
 | Build the funnel | What are the stages between landing on checkout and a paid order? | About a tenth |
-| Size the leaks | How many buyers does each stage lose, in orders, not adjectives? | About a fifth |
+| Size the leaks | How many buyers does each stage lose, in orders? | About a fifth |
 | Diagnose the biggest leaks | Why does each big leak happen, split by method, bank and device? | About a fifth |
 | Pick | Which fix wins the most orders that someone can ship this month? | About a sixth |
 | Prove it | How would I know the fix caused the lift, and what must not get worse? | About a tenth |
@@ -85,12 +85,12 @@ Whether you turn one vague percentage into a funnel and size every leak before y
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| What 25% measures | Assume it is payment success, or ask | One question settles it, and the two readings point at different stages |
-| Before or after the Pay button | Go straight to payment failures because it is a payments company, or size both stages | Sizing both first; the stage that loses more buyers gets your time |
-| Which lever first | A surprise fee, the app switch in UPI, or failing banks | The lever with the most orders that one owner can fix soon, said with what waits |
-| How to prove it | Before and after, or a split test | A split test with a guardrail, because sales and seasons move fashion orders on their own |
+| What 25% measures | Assume it is payment success, or ask | You asked, because one question settles it and the two readings point at different stages |
+| Before or after the Pay button | Go straight to payment failures because it is a payments company, or size both stages | You sized both first, and the stage that loses more buyers got your time |
+| Which lever first | A surprise fee, the app switch in UPI, or failing banks | It wins the most orders that one owner can fix soon, and you said what waits |
+| How to prove it | Before and after, or a split test | You ran a split test with a guardrail, because sales and seasons move fashion orders on their own |
 
 ### 4. Numbers worth reaching for
 
@@ -101,15 +101,15 @@ Whether you turn one vague percentage into a funnel and size every leak before y
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to size the loss on both sides of the Pay button before they talk about payments, and let the bigger number decide where the time goes. They split failures by method, then bank, then reason. They prefer what the merchant or Razorpay controls this month over what depends on someone else. When a favourite lever is taken away, they keep the diagnosis and change the fix. They avoid adding new payment methods while the existing ones still fail.
+Strong answers tend to size the loss on both sides of the Pay button before they talk about payments, and let the bigger number decide where the time goes. They split failures by method, then bank, then reason. They prefer what the merchant or Razorpay controls this month over what depends on someone else. When a favourite lever is taken away, they keep the diagnosis and change the fix. New payment methods wait, because the existing ones still fail.
 
 ### 6. Traps
 
-- Adding payment methods first: more methods rarely help when the ones you have fail. Ask for success by method and bank first.
+- Adding payment methods first: more methods rarely help when the ones you have fail, so ask for success by method and bank first.
 - Ignoring the page before the Pay button: size the drop before payment, then discuss payment success.
-- One success rate for everything: UPI, cards and net banking fail for different reasons. Split by method, then bank, then failure type.
+- One success rate for everything: UPI, cards and net banking fail for different reasons, so split by method, then bank, then failure type.
 - A lift with no number: say how many orders each fix could win, as a range, with what you assumed.
-- No guardrail: removing friction can raise fraud or refunds. Name the number that must not get worse.
+- No guardrail: removing friction can raise fraud or refunds, so say which number must not get worse.
 
 ### 7. Check yourself after you try it
 
@@ -123,11 +123,11 @@ Strong answers tend to size the loss on both sides of the Pay button before they
 
 ## Score yourself
 
-This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Work on your lowest row before you try another case.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Starts fixing payments without asking what 25% measures | One clarifying question, a three-stage funnel, and each ask changes direction |
+| Investigation | Starts fixing payments without asking what 25% measures | One clarifying question, a three-stage funnel, and each answer decides the next question |
 | Metric judgment | "We'll watch conversion" | Conversion per checkout visit, split by stage, with a fraud or returns guardrail |
 | Execution | "Roll out a fee change and monitor" | A split test, a lift range, and the number at which you would undo it |
 | Communication | Lists six ideas in no order | Says the pick, why it beats the others and what waits, out loud |

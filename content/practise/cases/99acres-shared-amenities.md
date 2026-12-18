@@ -25,18 +25,18 @@ answer_status: none
 
 # Design a product for using and managing shared amenities in a housing society
 
-After this case you can take a broad prompt about a shared space down to one user and one busy hour, in 30 minutes plus about 10 to score. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+You get a whole housing society and every shared space in it, which is far too much for one answer. You'll practise getting that down to one user and one busy hour. It takes 30 minutes, plus about 10 to score. Answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a product manager at 99acres. Design a product that lets apartment owners access and manage the use of shared amenities in their complex, things like the gym, the garden and the book club."
 
-**Setting.** Reported at Flipkart as a PM interview question.[^1] This version moves it to 99acres, Info Edge's property portal. Give yourself 30 minutes, the length of a typical campus case. The [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services) covers how property portals earn.
+**Setting.** Reported at Flipkart as a PM interview question.[^1] This version moves it to 99acres, Info Edge's property portal. Take 30 minutes, the length of a typical campus case. If you don't know how property portals earn, read the [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services) first.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case except the quarterly loss, which carries a footnote. The two committee rows test whether the candidate thinks of the committee, so give them only on a direct question.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case except the quarterly loss, which carries a footnote. The two committee rows test whether the candidate thinks of the committee, so give them only on a direct question.
 
 | If they ask about | Tell them |
 |---|---|
@@ -64,20 +64,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- After they describe version one: "A few pilot committees say they will not ask residents to install one more app. What now?" A strong candidate stops making an app the price of entry, offers a link or a page or works through the society app people already have, and keeps 99acres' login and the relationship with the owner.
+- After they describe version one: "A few pilot committees say they will not ask residents to install one more app. What now?" A strong candidate no longer asks residents to install an app. They offer a link or a page, or work through the society app people already have, and they keep 99acres' login and the relationship with the owner.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you tie a society product back to why a property portal would build it, and whether you notice that the person who feels the pain and the person who decides to adopt it are different people.
+The interviewer wants to know whether you can explain why a property portal would build a society product at all. They're also watching for whether you notice that the person who feels the pain and the person who decides to adopt it are different people.
 
 ### 2. The shape of a good answer
 
@@ -93,12 +92,12 @@ Whether you tie a society product back to why a property portal would build it, 
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which user | Peak-hour working residents, the committee, retirees and parents, tenants | Frequent users if the goal is weekly return, or the committee if adoption is the blocker, said with the reason |
-| Which amenity first | All of them, or one | A reason tied to when demand outruns supply, checked against the numbers you asked for |
-| Screen or enforcement | A booking screen, or a rule that holds at the door | A design that says what happens to a walk-in, a no-show and an overstay |
-| A new app or not | Ship a module and expect residents to install it, or meet them where they are | A stated view on what a resident must do before a first booking, and what 99acres keeps either way |
+| Which user | Peak-hour working residents, the committee, retirees and parents, tenants | You've said why: frequent users if the goal is weekly return, or the committee if adoption is the blocker |
+| Which amenity first | All of them, or one | Your reason is about when demand outruns supply, and you checked it against the numbers you asked for |
+| Screen or enforcement | A booking screen, or a rule that works at the door | Your design says what happens to a walk-in, a no-show and an overstay |
+| A new app or not | Ship a module and expect residents to install it, or meet them where they are | You've said what a resident must do before a first booking, and what 99acres keeps either way |
 
 ### 4. Numbers worth reaching for
 
@@ -108,14 +107,14 @@ Whether you tie a society product back to why a property portal would build it, 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask why 99acres would care about owners between deals before they pick anyone, then settle on a user whose habit fits that goal. They look for the pain at a named hour rather than in general, and they test their design against the person who turns up without a booking. They ask who decides whether a society takes up a product before they design. They refuse to count downloads or bookings that never became visits.
+Strong answers tend to ask why 99acres would care about owners between deals before they pick anyone, and then settle on a user whose habit fits that goal. They place the pain at a particular hour of the day, and they check their design against the person who turns up without a booking. They find out who decides whether a society takes up a product before they design it. When they get to metrics, they leave out downloads and bookings that never became visits.
 
 ### 6. Traps
 
-- A problem sentence with the fix inside it, like "there is no booking system": say what happens to the person, not what is missing.
-- A booking screen with no answer for the door: say what happens to a walk-in when the gym is full.
-- Designing only for residents and never asking who decides whether the society takes it up: ask before you design.
-- Covering every amenity: the gym and the book club fail in different ways. Scope down and say why.
+- A problem sentence with the fix inside it, like "there is no booking system": describe what happens to the person instead.
+- A booking screen with no answer for the door: what happens to a walk-in when the gym is full?
+- Designing only for residents: ask who decides whether the society takes it up before you design.
+- Covering every amenity: the gym and the book club fail in different ways, so pick one and say why.
 - Downloads or bookings created as the metric: count visits that happened, with a target and a stop number.
 
 ### 7. Check yourself after you try it
@@ -130,14 +129,14 @@ Strong answers tend to ask why 99acres would care about owners between deals bef
 
 ## Score yourself
 
-This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Residents will love it" with no link to 99acres | Ties the product to what 99acres gains between deals, and sizes the pilot to match |
-| User-centricity | Lists four groups and designs for all of them | One user described by when and how often they use an amenity, and a separate answer for who decides adoption |
-| Product taste | Three booking screens with different colours | Ideas that differ in how they work, one pick, and a stated answer for the moment the plan breaks |
-| Communication | Rebuilds the product when the constraint changes | Absorbs the change in two sentences: what stays, what moves and why |
+| User-centricity | Lists four groups and designs for all of them | Describes one user by when and how often they use an amenity, and deals separately with who decides adoption |
+| Product taste | Three booking screens with different colours | Ideas that differ in how they work, one pick, and an answer for the moment the plan breaks |
+| Communication | Rebuilds the product when the constraint changes | Takes the change in two sentences: what stays, what moves and why |
 
 ::: sources
 Built on:

@@ -19,10 +19,6 @@ tags: [industry-playbook, fashion-beauty-and-d2c]
 
 Part of the [Fashion, beauty and D2C](#i06-fashion-beauty-d2c) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 Figures are each company's latest reported period; the date is in the last column. Q2 FY27 results for Nykaa and Lenskart were not out on 4 Nov 2026 (the filing deadline is 14 Nov 2026).[^1][^2]
@@ -37,7 +33,7 @@ Figures are each company's latest reported period; the date is in the last colum
 | Nykaa (FSN) | India's leading beauty platform, fashion second | Beauty and fashion marketplace, own brands, stores, B2B Superstore | 324 stores, House of Nykaa, 20.8M annual beauty customers | Fashion EBITDA margin 0.1% | 5 Oct 2026: guided Q2 GMV growth close to 30%.[^6] |
 | Lenskart | India's largest eyewear chain, listed | Own stores, own manufacturing, Gold membership | 3,459 stores, product margin 70.3% | NPS dip, face-data and smart-glasses privacy | 13 Aug 2026: Q1 FY27 PAT ₹228 crore; B by Lenskart ships at ₹22,000.[^7] |
 | Mamaearth (Honasa) | Largest brand in a multi-brand beauty house | Asset-light brands sold online, general and modern trade | Offline push; younger brands growing faster | Mamaearth growth slower than the house | 6 Oct 2026: Q2 NSV guided early thirties, Mamaearth high-teens.[^8] |
-| boAt (Imagine Marketing) | Mass-market audio and wearables brand | Low-price electronics through marketplaces and offline | Brand recall (unconfirmed share) | Inventory, marketing cost, competition | 29 Jan 2026: IPO on hold despite SEBI observation, about ₹2,000 crore issue.[^9] |
+| boAt (Imagine Marketing) | Mass-market audio and wearables brand | Low-price electronics through marketplaces and offline | Brand recall (no firm share figure) | Inventory, marketing cost, competition | 29 Jan 2026: IPO on hold despite SEBI observation, about ₹2,000 crore issue.[^9] |
 | Purplle | Online-first beauty marketplace that became a private-label house | Marketplace plus own brands (82.5% of operating revenue) | Faces Canada and other owned labels | EBITDA margin minus 7% in FY25 | 23 Jan 2026: FY25 revenue ₹1,367 crore, double FY24.[^10] |
 
 **Table 2. The other lite companies**
@@ -71,7 +67,7 @@ Figures are each company's latest reported period; the date is in the last colum
 | Advertising and promotion spend | ₹2,105.3 crore, +37%; 2.3 times ad income (a division) | FY25 |[^20] |
 | Annual active users | About 200 million expected; Gen Z half; record 80 million monthly in festive season (company) | End 2025 |[^22] |
 | M-Now | 10 cities, 940+ pin codes, about 100,000 styles from 1,000 brands; about 10% of orders in covered areas | Nov 2025 share, Apr 2026 footprint |[^3] |
-| Weekly active users | 60 million (third-party estimate, single source) | Late May 2026 |[^23] |
+| Weekly active users | 60 million (third-party estimate from one source) | Late May 2026 |[^23] |
 
 A check on Entrackr's lines: revenue minus stated expenses is about ₹319 crore, below the ₹548 crore profit, and the article does not explain the gap. Treat ₹548 crore as the filed figure and the build-up as incomplete. Myntra's accounts are not public like a listed firm's; they come from Registrar of Companies filings.
 
@@ -120,7 +116,6 @@ steps:
 - *Seller ad return.* Give sellers a spend and sales dashboard with a suggested budget; metric: seller ad repeat spend; risk: sellers see ad pressure. BTC reports a Myntra seller-portal design round.[^29]
 - *Strategy: scale M-Now across India or fix returns first?* Stance: do both in order. Fix fit and returns in the metros where M-Now already exists, then add cities only where order density clears the dark store cost. BTC reports the M-Now scale question.[^30]
 
-
 ### Nykaa
 
 **Nykaa has turned a beauty retailer into a profitable platform with stores, own brands and a B2B arm, and its next test is whether fashion and 60-minute delivery can add growth without eating the margin.**
@@ -165,7 +160,7 @@ steps:
 **Recent moves.**
 - 5 Oct 2026: Q2 FY27 note; like-for-like store growth in the early twenties.[^6]
 - 4 Aug 2026: Q1 FY27; 51% of premium skincare brand Aminu bought; Rare Beauty launched.[^32]
-- Q1 FY27 (Apr to Jun 2026): Virtual Closet avatar try-on for fashion; 200,000+ avatars in about a month (exact launch date unconfirmed).[^31]
+- Q1 FY27 (Apr to Jun 2026): Virtual Closet avatar try-on for fashion; 200,000+ avatars in about a month.[^31]
 - Week of 21 Jul 2026: Reliance launched Ajio Beauty with 1,500+ brands.[^5]
 :::
 
@@ -174,7 +169,7 @@ steps:
 - **Basket growth lags orders.** Beauty orders grew close to 20% while average order value grew about 5%.[^31] An inference: growth is more orders, not richer baskets. Hurts: delivery cost per rupee.
 - **Fulfilment failure.** In a July 2024 order, a customer's prepaid order never updated or arrived, and she got a refund only after a legal notice; the Chandigarh consumer commission awarded ₹4,000.[^34] One case, not a rate. Hurts: prepaid shoppers.
 - **Missing disclosure.** Repeat and return rates were not given on the call. Hurts: anyone judging fashion quality.
-- **User trend.** A third-party tracker reported sequential weekly user declines (single source).[^23]
+- **User trend.** One third-party tracker reported sequential weekly user declines.[^23]
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Nykaa Now to 25+ cities by end FY27; Nike as a fashion traffic driver; House of Nykaa channel mix (online 33%, own stores 10%, B2B 19% of brand sales); Superstore at 35%+ growth ambition.
@@ -187,7 +182,6 @@ steps:
 - *Tier 2 first purchase.* Offer a store-pickup plus a try-on in the 11 to 14 stores added each quarter; use vernacular guides; metric: first-order repeat in 90 days. BTC reports "improve Nykaa for Tier 2 cities".[^35]
 - *Cut fashion returns.* Use Virtual Closet avatars to show fit before checkout; avatar users convert at over twice the rate (company), so compare return rates too; metric: returns per 100 fashion orders.
 - *Strategy: how should Nykaa answer Ajio Beauty and Tira?* Stance: do not match price. Defend with launches only Nykaa gets and with stores in Tier 2 cities, and track share of prestige customers who also shop Reliance. BTC reports a Nykaa BNPL entry question in a Razorpay round.[^36]
-
 
 ### Lenskart
 
@@ -275,7 +269,7 @@ steps:
 | Channel mix, company view | Online 65 to 70%, offline 25 to 30%, quick commerce under 15% | Apr 2026 |[^49] |
 | IPO | Up to ₹1,500 crore: fresh issue up to ₹500 crore, offer for sale up to ₹1,000 crore | Updated DRHP, 29 Oct 2025 |[^50] |
 
-FY25 detail from a secondary summary of the filing: EBITDA ₹105.2 crore (3.4%), 250+ products, over 34 million units sold.[^48] The research did not open the DRHP itself.
+FY25 detail from a secondary summary of the filing: EBITDA ₹105.2 crore (3.4%), 250+ products, over 34 million units sold.[^48]
 
 **How it makes money.** It designs and brands products that partners build, then sells them at thin margins through marketplaces, its own site, quick commerce and offline distributors. The Dixon joint venture (Califonix) has capacity of 30 million units a year.[^48] Charging and gaming now earn more than wearables. Revenue is one-time hardware.
 
@@ -392,9 +386,9 @@ steps:
 
 **Ajio.** Reliance Retail's fashion and lifestyle app, built on own brands, a luxury shelf and quick delivery in some cities. It earns margin on goods it sells and fees from brands; Reliance does not publish Ajio's sales. In Q2 FY27 its catalogue grew 23% to 3.3 million options, AJIO Luxe reached 1,040 brands and Reliance Retail's own-brand contribution rose 710 basis points.[^4] AJIO Beauty launched on 22 July 2026 with 1,500+ brands.[^64] Leak: no disclosed Ajio sales or margin, while Reliance Retail's profit fell 24.5% and it closed a net 222 stores in the quarter. Matters: it is Myntra's closest rival (Flipkart).
 
-**Tira.** Reliance Retail's beauty retailer, launched in April 2023 with an app, a website and a 4,300 sq ft Mumbai flagship.[^65] It earns retail margin on brands it stocks (assumption). A search turned up no 2026 Tira revenue or store count. The one dated number: at launch, India's beauty and personal care market was about $15 billion, growing about 10% a year, with online near 15% of it.[^65] Leak: Reliance now sells beauty through AJIO Beauty too, which splits focus.[^64] Matters: the only large rival to Nykaa that mixes online and stores.
+**Tira.** Reliance Retail's beauty retailer, launched in April 2023 with an app, a website and a 4,300 sq ft Mumbai flagship.[^65] It earns retail margin on brands it stocks (assumption). The one dated number: at launch, India's beauty and personal care market was about $15 billion, growing about 10% a year, with online near 15% of it.[^65] Leak: Reliance now sells beauty through AJIO Beauty too, which splits focus.[^64] Matters: the only large rival to Nykaa that mixes online and stores.
 
-**Purplle.** A beauty marketplace that moved to owning inventory and added own brands (Faces Canada, Carmesi, Good Vibes, NY Bae). FY25 operating revenue was ₹1,367.3 crore (up 101.2%) and net loss ₹69.4 crore (down 44%); product sales were ₹1,128.9 crore and platform ad income ₹173 crore.[^66] Leak: still loss-making, with advertising and marketing of ₹218.1 crore, about 16% of revenue (calculated). A search turned up no FY26 figures or listing plan. Matters: it squeezes Nykaa on price and on small-city reach (assumption on positioning).
+**Purplle.** A beauty marketplace that moved to owning inventory and added own brands (Faces Canada, Carmesi, Good Vibes, NY Bae). FY25 operating revenue was ₹1,367.3 crore (up 101.2%) and net loss ₹69.4 crore (down 44%); product sales were ₹1,128.9 crore and platform ad income ₹173 crore.[^66] Leak: still loss-making, with advertising and marketing of ₹218.1 crore, about 16% of revenue (calculated). Matters: it squeezes Nykaa on price and on small-city reach (assumption on positioning).
 
 **Zudio (Trent).** Trent's value fashion chain, now past 1,000 stores. It earns by selling own-label clothes at low prices through fast-opening stores (assumption). Trent's standalone revenue was ₹5,788 crore in Q2 FY27, up 23%, with Zudio adding 17 net stores and 1,342 Trent stores in all at 30 September 2026.[^11] Leak: growth is store-led, and like-for-like growth was not in that source. Matters: it sets the price anchor that Myntra, Ajio and Meesho have to answer for budget fashion.
 
@@ -410,8 +404,7 @@ steps:
 
 **Lululemon.** Premium athletic wear. Q2 FY2026 (to 2 August 2026) net revenue was $2.42 billion (down 4%); Americas down 8% with comparable sales down 12%; China Mainland up 4% reported but comparable sales down 8% at constant currency; gross margin 60.5% includes 560 basis points from tariff refunds. Full-year revenue guidance is down 5 to 7%, and the company is led by interim co-CEOs ahead of Heidi O'Neill.[^69] Leak: US demand and leadership. Matters: tests whether a premium brand can keep pricing power.
 
-**Shopify D2C stack.** The software and payments platform behind many online stores. It earns subscriptions plus payments and other merchant services. In the quarter to 30 September 2026, revenue was $3,742 million against $2,844 million (up about 31.6%, calculated): Merchant Solutions $2,906 million and Subscription Solutions $836 million.[^70] Leak: the store is the easy part; demand in India sits on marketplaces and quick commerce. The research could not confirm which Indian brands run on Shopify. Matters: BTC reports an interview prompt on how Wix could beat Shopify in India.[^71]
-
+**Shopify D2C stack.** The software and payments platform behind many online stores. It earns subscriptions plus payments and other merchant services. In the quarter to 30 September 2026, revenue was $3,742 million against $2,844 million (up about 31.6%, calculated): Merchant Solutions $2,906 million and Subscription Solutions $836 million.[^70] Leak: the store is the easy part; demand in India sits on marketplaces and quick commerce. Matters: BTC reports an interview prompt on how Wix could beat Shopify in India.[^71]
 
 ::: sources
 Built on:

@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-23
-summary: "How telecom and super apps make money, why revenue per user and churn decide it, who the players are, and the questions you will get."
+summary: "How telecom and super apps make money, why revenue per user and churn matter most, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i24-telecom-super-apps
@@ -16,23 +16,20 @@ tags: [industry-playbook, telecom-and-super-apps]
 
 # Telecom and super apps
 
-Read this before any interview at a telecom operator or a super app, or any case about recharges, churn, tariffs or caller trust. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about and the questions you are likely to get. Five depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+If you learn only two numbers before a telecom interview, I'd make them revenue per user and churn, because most questions about recharges, tariffs and bundles come back to one or the other. This brief gives you both for the Indian operators. It then covers how super apps earn, what PMs here worry about, and the questions you're likely to get, including how you'd diagnose a login failure on the Airtel app. It takes about 15 minutes, and the five longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
 - **The job:** an operator sells a working connection at a price a household pays again and again. A super app is one app that holds a daily habit, such as chat or rides, and sells payments and credit on top. India had 1,367.93 million telephone subscribers at the end of September 2026.[^1]
 - **The money:** operators earn subscribers times ARPU (average revenue per user per month). In July to September 2026 that was Rs 271 at Airtel's India mobile business, Rs 218.8 at Jio and a blended Rs 178 at Vi.[^2][^3][^4] Jio's telecom company kept about Rs 56 of every Rs 100 as EBITDA (operating profit before interest, tax and the wear-and-tear charges on assets), a calculated figure.[^5]
-- **The fight now:** Jio Platforms listed on 28 October 2026, and analysts expect a tariff rise of 15 to 20% toward the end of 2026, which no operator has announced.[^6][^7] Vi is working through old government dues, and Starlink's satellite broadband still waits for spectrum (rights to radio bands) and security clearance.[^8][^9]
-- **Say in an interview:** the network costs about the same with one more user on it, so revenue per user and churn (the share who leave each month) decide the result. A free bundle wins downloads more easily than paying users. A rule on identity or spam can change a product overnight.
-- **Anchors:** Jio, Airtel, Vi and BSNL in India; WeChat, Grab and Tata Neu as super apps. Recharge payments are in the [payments and UPI](#i01-payments-upi) brief, chat and caller ID apps in [social and messaging](#i08-social-messaging-creator), and AI bundles in [consumer AI](#i10-consumer-ai).
+- **What's changing:** Jio Platforms listed on 28 October 2026, and analysts expect a tariff rise of 15 to 20% toward the end of 2026, which no operator has announced.[^6][^7] Vi is working through old government dues, and Starlink's satellite broadband still waits for spectrum (rights to radio bands) and security clearance.[^8][^9]
+- **Companies to know:** Jio, Airtel, Vi and BSNL in India; WeChat, Grab and Tata Neu as super apps. Recharge payments are in the [payments and UPI](#i01-payments-upi) brief, chat and caller ID apps in [social and messaging](#i08-social-messaging-creator), and AI bundles in [consumer AI](#i10-consumer-ai).
+
+Here's how I'd use a minute on telecom. The network costs about the same with one more user on it, so revenue per user and churn (the share who leave each month) decide the result. A free bundle wins downloads more easily than it wins paying users. And a rule on identity or spam can change the product overnight, so I'd say which one I'm watching.
 
 ## How the money flows
 
-A recharge is a payment followed by switching the plan on. The painful failures come in the second half, when money has moved and the plan has not started.
+A recharge is a payment, and then the operator has to switch the plan on. The failures that hurt most come in that second half, when the money has gone and the plan hasn't started.
 
 ```diagram
 type: flow
@@ -46,17 +43,17 @@ steps:
   - User sees proof | SMS and in-app balance, or a refund or retry if activation failed
 ```
 
-| Revenue line | Who pays | What filings show, July to September 2026 unless said |
+| Revenue line | Who pays | Size, July to September 2026 unless said |
 |---|---|---|
 | Mobile plans | Prepaid and postpaid (monthly bill) users | Jio ARPU Rs 218.8, a blended figure that includes home broadband; Airtel India mobile Rs 271[^3][^2] |
 | Home broadband, by fibre or FWA (fixed wireless access, a 5G radio link to the home) | Households | Airtel Homes: 15.37 million customers, ARPU Rs 509, down 4.6% in a year[^2] |
 | Business services | Firms and government | Airtel Business: Rs 5,878 crore revenue, up 11.4%[^2] |
-| Tower rent | Operators | Indus Towers: 1.63 tenants per tower, in a quarter whose year label differs between reports[^10] |
+| Tower rent | Operators | Indus Towers: 1.63 tenants per tower, though reports differ on which year's quarter this is[^10] |
 | Super app fees and credit | Merchants, riders, borrowers | Grab: $561 million delivery revenue on $4.5 billion of order value, about 12.5% (calculated); lending and banking had their first positive segment EBITDA, $12 million[^11] |
 
-The one sentence to remember: **the network is built first and paid for later, so a higher ARPU from the users you already have is worth more than a thin new one.** At Jio, a Rs 10 rise on 542.4 million subscribers is about Rs 6,509 crore a year before anyone leaves (calculated).[^12] The government still takes its share: licence and spectrum fees took about Rs 9 of every Rs 100 at Jio.[^5]
+**The network is built first and paid for later, so a higher ARPU from the users you already have is worth more than a thin new one.** Jio shows how much more. A Rs 10 rise on 542.4 million subscribers is about Rs 6,509 crore a year before anyone leaves (calculated).[^12] The government still takes its share: licence and spectrum fees took about Rs 9 of every Rs 100 at Jio.[^5]
 
-A super app runs on different arithmetic: users, times products per user, times the take rate (the cut it keeps) on each sale. Rides and food bring the habit on thin margins, and lending moves both the profit and the risk.
+For a super app the sum is different. You multiply users by products per user, and then by the take rate (the cut it keeps) on each sale. Rides and food bring the habit on thin margins, and lending moves both the profit and the risk.
 
 ## The players
 
@@ -75,20 +72,20 @@ Shares below are of mobile subscribers in TRAI (Telecom Regulatory Authority of 
 
 Full breakdowns: [Jio](#i24-telecom-super-apps-companies~jio), [Airtel](#i24-telecom-super-apps-companies~airtel), [Vi](#i24-telecom-super-apps-companies~vi), [BSNL](#i24-telecom-super-apps-companies~bsnl), [WeChat](#i24-telecom-super-apps-companies~wechat), [Grab and Gojek](#i24-telecom-super-apps-companies~grab-and-gojek), [Tata Neu](#i24-telecom-super-apps-companies~tata-neu), [Starlink](#i24-telecom-super-apps-companies~starlink), [Verizon](#i24-telecom-super-apps-companies~verizon), [AT&T](#i24-telecom-super-apps-companies~at-t) and [T-Mobile](#i24-telecom-super-apps-companies~t-mobile). [Short cards](#i24-telecom-super-apps-companies~short-cards) for 13 more.
 
-The [companies page](#i24-telecom-super-apps-companies) also covers Verizon, AT&T and T-Mobile in the US, plus short cards on others.
+The [companies page](#i24-telecom-super-apps-companies) also covers Verizon, AT&T and T-Mobile in the US.
 
 ## What PMs here worry about
 
 - **Churn after a price change.** Airtel's monthly churn went from 2.6% to 2.9% in a quarter, against Jio's 1.6% (the two may count it differently).[^2][^18] In September 2026 there were 16.77 million requests to port, which means moving a number to another operator.[^19]
-- **Reported users who are not active.** Only 54.46% of BSNL SIMs showed as active on the network, against 98 to 99% at Jio and Airtel, in September 2026.[^1] Ask which base a metric uses.
+- **Reported users who aren't active.** Only 54.46% of BSNL SIMs showed as active on the network, against 98 to 99% at Jio and Airtel, in September 2026.[^1] Whenever you're given a telecom number, ask which base it uses.
 - **Rules that break flows.** From 1 January 2027, a messaging account must stop working if its registered SIM is removed or deactivated (SIM binding).[^20] CNAP, the operator showing a caller's verified name, was ordered on by default from 1 November 2026.[^21]
-- **Capex against return.** Capex is money spent on the network. Vi spent Rs 3,946 crore on it against Rs 11,884 crore of revenue in July to September 2026, about 33% (calculated), and still lost money.[^4]
-- **Bundles that do not stick.** Airtel gave a free year of Perplexity, an AI search app, and sign-ups closed in January 2026. Perplexity's monthly users in India were about 14 million in July 2026, down from a 22 million peak in October 2025, on Sensor Tower estimates.[^22]
+- **What the network costs.** Capex is money spent on the network. Vi spent Rs 3,946 crore on it against Rs 11,884 crore of revenue in July to September 2026, about 33% (calculated), and still lost money.[^4]
+- **Bundles that don't stick.** Airtel gave a free year of Perplexity, an AI search app, and sign-ups closed in January 2026. Perplexity's monthly users in India were about 14 million in July 2026, down from a 22 million peak in October 2025, on Sensor Tower estimates.[^22]
 - **Old dues.** AGR (adjusted gross revenue) is the base on which the government takes its share. Vi's dues on it were frozen in December 2025 and set at Rs 64,046 crore in April 2026.[^8]
 
 ## Metrics that matter
 
-The north star, the one number that shows users getting value, is **monthly revenue from active subscribers**, meaning active subscribers times ARPU. Read it with churn beside it.
+The north star, the one number that shows users getting value, is **monthly revenue from active subscribers**, meaning active subscribers times ARPU. Always read it with churn beside it.
 
 ```diagram
 type: tree
@@ -106,24 +103,24 @@ tree: |
       Add-ons (streaming, AI, device, payments)
 ```
 
-Use it like this: if churn rises after plans are repriced, split the exits by plan tier, circle (telecom service area) and active status, to learn whether you lost paying users or SIMs that were already idle.
+Take a case where churn rises after plans are repriced. Split the exits by plan tier, circle (telecom service area) and active status, and you'll learn whether you lost paying users or SIMs that were already idle.
 
-Guardrails: call drops and data speed, complaints, failed recharges, capex as a share of revenue and, for a super app, losses on loans. For a super app, swap the branches for monthly transacting users, products per user and take rate.
+The guardrails to name are call drops and data speed, complaints, failed recharges and capex as a share of revenue. For a super app, add losses on loans, and swap the branches for monthly transacting users, products per user and take rate.
 
 ## Questions you will get
 
-The [questions page](#i24-telecom-super-apps-questions) has them all, with sources and a way into each. Practice marks a prompt from this guide, not a reported interview.
+Candidates reported the first eight, five of them at Airtel. I've added the last two for practice. The [questions page](#i24-telecom-super-apps-questions) has them all, with sources and a way into each.
 
-1. **"You cannot log in to the Airtel app. Diagnose."** Reported: Airtel, Product Manager round 1.[^23] Way in: walk from number entry to the one-time password (OTP) to the session, and cut by the user's mobile network.
-2. **"Persuade me not to build this product."** Reported: Airtel, Product Manager round 2.[^23] Way in: pick one metric, such as customer lifetime value, and argue the whole case against it.
-3. **"Design a KYC product with no facial biometrics."** Reported: Airtel, Product Manager round 1.[^24] Way in: KYC (know your customer) is the identity check, so list the fraud risks before you choose the other proofs.
-4. **"How do you measure the success of KYC, and is an API better than an SDK?"** Reported: Airtel, Product Manager round 3.[^24] Way in: count verified users who stay active, then ask who integrates. An API is a service your code calls; an SDK is a code kit you place inside an app.
-5. **"Launch a partnership between Airtel and a real-money game."** Reported: Airtel, Product Manager round 1.[^25] Way in: open with the law, since a 2025 Act bans real-money online games, then say what you would pivot to.[^26]
-6. **"Pick a Jio product, compare it with rivals and market it to more users."** Reported: Jio, Product Manager round 2.[^27] Way in: choose one you have used and compare price, reach and experience for one segment.
-7. **"Monthly active users fell across Grab food, mart and rides. Why?"** Reported: Grab, product analytics round 2.[^28] Way in: confirm the direction and definition, since the handbook writes it as "40% MAU in November", then check what the three services share.
-8. **"Which super apps do you know, and how would you design a next-generation OTT app inside one?"** Reported: Tata Digital, Product Management rounds 2 and 3.[^29] Way in: OTT means video or other content delivered over the internet; name the habit, the payment and the cross-sell for each app.
-9. **"Airtel's monthly churn rose from 2.6% to 2.9%. Find the cause."** This guide's practice prompt. Way in: rule out a change in how SIMs are counted, then cut by cohort.
-10. **"A 15 to 20% tariff rise is expected. Design the plan ladder and rollout."** This guide's practice prompt. Way in: decide who must not be pushed to port before you set any price.
+1. **"You cannot log in to the Airtel app. Diagnose."** Reported at Airtel, Product Manager round 1.[^23] Follow the login from number entry to the one-time password (OTP) to the session, and cut by the user's mobile network.
+2. **"Persuade me not to build this product."** Reported at Airtel, Product Manager round 2.[^23] I'd pick one metric, such as customer lifetime value, and build the whole case against the product on it.
+3. **"Design a KYC product with no facial biometrics."** Reported at Airtel, Product Manager round 1.[^24] KYC (know your customer) is the identity check. List the fraud risks before you choose what will replace the face.
+4. **"How do you measure the success of KYC, and is an API better than an SDK?"** Reported at Airtel, Product Manager round 3.[^24] Count verified users who stay active. For the second half, ask who integrates, because an API is a service your code calls and an SDK is a code kit you place inside an app.
+5. **"Launch a partnership between Airtel and a real-money game."** Reported at Airtel, Product Manager round 1.[^25] Open with the law, since a 2025 Act bans real-money online games, then say what you'd do instead.[^26]
+6. **"Pick a Jio product, compare it with rivals and market it to more users."** Reported at Jio, Product Manager round 2.[^27] Choose one you've used, and compare price, reach and experience for one segment.
+7. **"Monthly active users fell across Grab food, mart and rides. Why?"** Reported at Grab, product analytics round 2.[^28] Confirm the direction and the definition, since the handbook writes it as "40% MAU in November". Then look at what the three services share.
+8. **"Which super apps do you know, and how would you design a next-generation OTT app inside one?"** Reported at Tata Digital, Product Management rounds 2 and 3.[^29] OTT means video or other content delivered over the internet. For each app you name, say what the habit is, how people pay and what it cross-sells.
+9. **"Airtel's monthly churn rose from 2.6% to 2.9%. Find the cause."** Rule out a change in how SIMs are counted, then cut by cohort.
+10. **"A 15 to 20% tariff rise is expected. Design the plan ladder and rollout."** Some users will port out if you push them, so decide who those are before you set any price.
 
 ## Go deeper
 

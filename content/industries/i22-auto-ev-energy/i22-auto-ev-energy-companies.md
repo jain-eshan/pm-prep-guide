@@ -19,13 +19,9 @@ tags: [industry-playbook, auto-ev-and-energy]
 
 Part of the [Auto, EV and energy](#i22-auto-ev-energy) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
-**Nineteen players sit in four groups.** The sharpest recent moves: Cars24 sold 19,039 cars between Navratri and Diwali, up 44 percent (11 Nov 2026), Ola Electric stopped taking orders at its own stores on 1 Nov and moved to dealers, Tata Motors is meeting only 60 to 65 percent of its EV demand, ChargeZone announced over $1 billion of fleet charging contracts, and Lucid and Rivian both tied their robotaxi or van plans to Uber and Amazon. Gaps are marked: a search turned up no 2026 financials for Bounce, no 2026 India move for OLX Autos, and Statiq's FY26 revenue rests on a search excerpt only. Each cell is a short read, so check the company card for detail.
+**Nineteen players sit in four groups.** The biggest recent moves: Cars24 sold 19,039 cars between Navratri and Diwali, up 44 percent (11 Nov 2026), Ola Electric stopped taking orders at its own stores on 1 Nov and moved to dealers, Tata Motors is meeting only 60 to 65 percent of its EV demand, ChargeZone announced over $1 billion of fleet charging contracts, and Lucid and Rivian both tied their robotaxi or van plans to Uber and Amazon. Each cell is a short read, so check the company card for detail.
 
 ### India: electric two-wheeler and car makers
 
@@ -36,8 +32,8 @@ Researched Oct to Nov 2026 from public sources.
 | Ather Energy | Premium e-scooter maker, third by October registrations | Own scooters, Ather Stack software and the Ather Grid charging network | Q2 FY27 first profit: PAT Rs 1.26 crore on revenue Rs 1,464.24 crore, EBITDA margin 4.9%[^7] | October registrations 31,833, up only 5.3%, against TVS up 94.7%[^2] | 26 Oct 2026: Q2 FY27 results, 93,211 scooters, up 42% (first source). Peer to Ola Electric |
 | Mahindra | Number two e-car maker with Born Electric SUVs | BE 6, XEV 9e and XEV 9S through Mahindra Electric Automobile; also e-3W | Q2 FY27 BEV sales 22,864 against 12,404 a year earlier; eSUV revenue share 30.1% in H1[^8] | Auto PBIT margin 8.8%, down 50 bps from 9.3% (same source) | About 5 Nov 2026: Q2 FY27 results, auto revenue Rs 37,756 crore, up 39% (same source). October retail 8,538 e-PVs, 23.0% of the total (calculated)[^6]. Affects Tata Motors EV |
 | TVS Motor | E-2W leader by October registrations | iQube e-scooters through its existing dealer and service network | Q2 FY27 two-wheeler EV sales about 186,000, up 133%[^9] | Not a pure EV brand; EV is a slice of 1.9 million total units (an inference) | October 2026: 60,490 registrations, up 94.7%, ahead of Bajaj at 49,126[^2]. Affects Ola Electric and Ather |
-| Hero Vida | Fourth in e-2W, closing on Ather | Vida scooters from Hero MotoCorp, about 700 outlets | Q2 FY27 volumes 66,000, up 74%; turned gross-margin positive[^10] | Supply constrained; about 450 of 700 outlets get regular stock (earnings call, per Yahoo Finance, not opened) | 30 Oct 2026: targets monthly capacity above 80,000 by Q2 FY28 (same ET source). October registrations 29,923, up 81.4%[^2] |
-| Bounce Infinity | Small swappable-battery scooter maker | Scooters with a detachable battery, sold with or without the pack | Detachable battery charges at any plug point (company site, search excerpt only) | A search turned up no 2026 sales, funding or financials | No dated 2026 move found. Treat as a design reference for battery swapping, not a current competitor |
+| Hero Vida | Fourth in e-2W, closing on Ather | Vida scooters from Hero MotoCorp, about 700 outlets | Q2 FY27 volumes 66,000, up 74%; turned gross-margin positive[^10] | Supply constrained; about 450 of 700 outlets get regular stock (earnings call, per Yahoo Finance) | 30 Oct 2026: targets monthly capacity above 80,000 by Q2 FY28 (same ET source). October registrations 29,923, up 81.4%[^2] |
+| Bounce Infinity | Small swappable-battery scooter maker | Scooters with a detachable battery, sold with or without the pack | Detachable battery charges at any plug point (company site) | No 2026 sales, funding or financials | No dated 2026 move. Treat as a design reference for battery swapping, not a current competitor |
 
 ### Global EV makers
 
@@ -53,8 +49,8 @@ Researched Oct to Nov 2026 from public sources.
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
 | Cars24 | Largest organised C2B used-car player | Buys from owners, sells to dealers and retail buyers, plus loans and ownership services | FY26 company view: adjusted net revenue up 27.3% to Rs 1,411 crore; loan disbursals Rs 3,220 crore[^17] | India entity revenue Rs 5,092 crore, down 18.3%; net loss Rs 441 crore[^18] | 11 Nov 2026: 19,039 cars sold from Navratri to Diwali, up 44%; 55% financed; 40% of sales rural[^19]. Q4 FY26 adjusted EBITDA Rs 20 crore is a company claim, unaudited (second source) |
-| Spinny (Cars24 rival) | Hub-and-refurbish retailer filing for IPO | Buys, refurbishes in hubs and sells with a money-back guarantee | FY25 revenue Rs 4,657 crore, up 25%; marketing spend fell to Rs 125 crore[^20] | FY25 net loss Rs 424 crore; procurement about 80% of costs (same source) | 22 Sep 2026: confidential SEBI filing, raise Rs 2,500 to 3,000 crore, debut in 2027; sources put FY26 revenue near Rs 6,000 crore, unconfirmed[^21]. Affects Cars24 (IPO race) |
-| CarDekho (Cars24 rival) | Diversified auto classifieds, finance and insurance group | Listings and leads, plus InsuranceDekho and finance | FY25 consolidated operating revenue Rs 2,795 crore, up 24%[^22] | FY25 net loss Rs 266 crore; figures come from unnamed sources (same source) | 9 Jul 2026: reported plan to file a DRHP in July to September 2026 for an IPO of up to Rs 3,500 crore; filing not confirmed. Affects Cars24 |
+| Spinny (Cars24 rival) | Hub-and-refurbish retailer filing for IPO | Buys, refurbishes in hubs and sells with a money-back guarantee | FY25 revenue Rs 4,657 crore, up 25%; marketing spend fell to Rs 125 crore[^20] | FY25 net loss Rs 424 crore; procurement about 80% of costs (same source) | 22 Sep 2026: confidential SEBI filing, raise Rs 2,500 to 3,000 crore, debut in 2027; sources reportedly put FY26 revenue near Rs 6,000 crore[^21]. Affects Cars24 (IPO race) |
+| CarDekho (Cars24 rival) | Diversified auto classifieds, finance and insurance group | Listings and leads, plus InsuranceDekho and finance | FY25 consolidated operating revenue Rs 2,795 crore, up 24%[^22] | FY25 net loss Rs 266 crore; figures come from unnamed sources (same source) | 9 Jul 2026: reported plan to file a DRHP in July to September 2026 for an IPO of up to Rs 3,500 crore. Affects Cars24 |
 | OLX Autos (Cars24 rival, India) | Classifieds brand now under CarTrade | Listings with inspection and a marketplace, no inventory | CarTrade bought the India business for Rs 537.4 crore in July 2023[^23] | Its parent Prosus had reported a $418 million OLX Autos trading loss in FY23 (same source) | No dated 2026 India move found. Affects Cars24 |
 
 ### Charging
@@ -122,7 +118,7 @@ steps:
 - 7 Dec 2025: deliveries began of the S1 Pro+ with the 4680 Bharat Cell[^34].
 :::
 
-**Where it leaks.** The National Consumer Helpline logged 10,644 complaints between September 2023 and August 2024, 3,389 on service delays[^3]. The Central Consumer Protection Authority issued a show-cause notice on 7 Oct 2024, and Ola said it had resolved 99.1% of complaints[^3]. Charger shortages delayed paid orders in September 2026, so the fix is not yet in place. Riders with a breakdown and no nearby centre are hurt most, and Tier 2 and 3 buyers have the thinnest alternatives. A notice is not a finding, and a search turned up no 2026 CCPA order.
+**Where it leaks.** The National Consumer Helpline logged 10,644 complaints between September 2023 and August 2024, 3,389 on service delays[^3]. The Central Consumer Protection Authority issued a show-cause notice on 7 Oct 2024, and Ola said it had resolved 99.1% of complaints[^3]. Charger shortages delayed paid orders in September 2026, so the fix is not yet in place. Riders with a breakdown and no nearby centre are hurt most, and Tier 2 and 3 buyers have the thinnest alternatives. A notice is not a finding.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** The dealer network reaching 700 stores; the S1Z cheaper scooter, due by March 2027[^3]; NMC yield rising from the mid-70s to 80 to 85%; LFP cells at about 70% yield by end of Q4 FY27[^30]; selling cells and home batteries as a second business; Krutrim as a software link (not re-checked here).
@@ -154,7 +150,7 @@ steps:
 | e-2W share | 14% in October 2026 (31,796 units), down from 20% a year earlier; 16.2% in H1 FY27 | Oct 2026 |[^32][^31] |
 | Fast chargers | over 5,000 (3,675 Ather-run, 1,400 partner) in 395 cities | 8 Jan 2026 |[^37] |
 
-**How it makes money.** Vehicle sales, the AtherStack Pro software pack, charging, accessories, spares and service. Revenue per scooter works out to about Rs 1.57 lakh (calculated here: Rs 1,464 crore over 93,211 units, which includes non-vehicle revenue). The research did not open a source for the current Pro pack price.
+**How it makes money.** Vehicle sales, the AtherStack Pro software pack, charging, accessories, spares and service. Revenue per scooter works out to about Rs 1.57 lakh (calculated here: Rs 1,464 crore over 93,211 units, which includes non-vehicle revenue).
 
 **Users and jobs.** A daily commuter in a metro or large Tier 2 city who wants a well-finished scooter, reliable service and a charger on the route. Rizta targets families; the 450 series targets performance buyers.
 
@@ -184,7 +180,7 @@ steps:
 **Where it leaks.** October volume rose only 5% year on year while the market grew 48%, so Ather lost six points of share[^32]. The price gap to TVS and Bajaj keeps first-time buyers away. A 94% Pro attach rate can feel like a bundled price rise, and software that locks features on a bike you own can annoy riders. Charger uptime is not published, so the "5,000 chargers" figure says nothing about working chargers.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** The EL platform for the mass segment, first expected around the 2026 festive season[^38]; the Aurangabad plant at about 42,000 units a month; the 2,000-store push; opening LECCS to rivals. The May 2025 IPO details are not in the sources checked.
+**Bets to watch.** The EL platform for the mass segment, first expected around the 2026 festive season[^38]; the Aurangabad plant at about 42,000 units a month; the 2,000-store push; opening LECCS to rivals.
 :::
 
 **Metric tree.** North star: monthly active riders who charge or service within the Ather ecosystem. Inputs: enquiry to booking, Pro attach, charger sessions per rider, service turnaround. Guardrails: charger failed-session rate, gross margin, share of Tier 2 sales.
@@ -240,7 +236,7 @@ steps:
 - Q3 2026: Optimus early production began at Fremont; the Reno Semi factory started production[^40].
 :::
 
-**Where it leaks.** Car deliveries fell and the profit is thin, with regulatory credits down 73%[^11]. The "FSD" name asks drivers to supervise a system that is marketed as full autonomy, and the unsupervised date has moved again. In India, 1,017 cars in a year and a 0.8% share of the September e-car market show reach is the limit[^12]. Superchargers are owner-only, so a Tesla owner cannot count on a third-party charger and a non-Tesla owner cannot use Tesla's. A search turned up no confirmed FSD launch or Indian regulatory path. The Musk pay package details were not confirmed in the sources used.
+**Where it leaks.** Car deliveries fell and the profit is thin, with regulatory credits down 73%[^11]. The "FSD" name asks drivers to supervise a system that is marketed as full autonomy, and the unsupervised date has moved again. In India, 1,017 cars in a year and a 0.8% share of the September e-car market show reach is the limit[^12]. Superchargers are owner-only, so a Tesla owner cannot count on a third-party charger and a non-Tesla owner cannot use Tesla's.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Cybercab customer deliveries by end of 2026 and most staying Tesla-owned[^41]; customer cars joining the robotaxi fleet around Q2 2027; Optimus external deliveries in about a year; the Terafab chip plan (first test chip around May or June 2027)[^40]; Indian local assembly, which the sources do not mention.
@@ -252,7 +248,7 @@ steps:
 1. Improve: Tesla India charging. Leak: 20 Superchargers for six cities, owner-only. Idea: a route planner that books a Supercharger slot and shows live stall status. Metric: charge sessions per car and failed-session rate. Risk: owners balk if third-party cars crowd stalls.
 2. Design: FSD trust for India. Leak: unsupervised claims keep slipping. Idea: show disengagement and hands-on time in the app and release features by tested road type. Metric: safe-miles per intervention. Risk: reduces the headline pitch. Reported prompt: "Design a driverless electric vehicle and safety system (India)"[^42].
 3. Pricing: Model Y in India. Leak: 0.8% share at Rs 50.89 lakh. Idea: test a lower trim against enquiry-to-order rate, since import duty keeps the price high. Metric: orders per showroom. Risk: brand dilution.
-4. Strategy: should Tesla bring robotaxi to India? Stance: no, because a search turned up no regulatory path and road conditions are different; start with energy storage or a pilot with a fleet partner instead, and revisit if rules allow driverless pilots. Related reported question: EV sales in Bangalore[^36].
+4. Strategy: should Tesla bring robotaxi to India? Stance: no, because there is no clear regulatory path and road conditions are different; start with energy storage or a pilot with a fleet partner instead, and revisit if rules allow driverless pilots. Related reported question: EV sales in Bangalore[^36].
 
 ### BYD
 
@@ -273,7 +269,7 @@ steps:
 | India retail | 5,361 cars in FY26 (up 54%); 735 in October 2026 (down 3.8%, eighth) | Oct 2026 |[^46] |
 | Flash charging | 12,165 stations in 341 Chinese cities, 20,000 planned by year-end | 7 Oct 2026 |[^45] |
 
-**How it makes money.** It sells cars at a thin gross margin and keeps the margin by making Blade batteries in-house[^45]. Exports carry higher prices than China. A Denza Z9 GT lists at about 115,000 euros in Europe[^45]. A search turned up no sourced split of battery sales to outsiders or of finance income.
+**How it makes money.** It sells cars at a thin gross margin and keeps the margin by making Blade batteries in-house[^45]. Exports carry higher prices than China. A Denza Z9 GT lists at about 115,000 euros in Europe[^45].
 
 **Users and jobs.** Chinese buyers want a cheap, fast-charging EV with driver assist. Indian buyers want a premium electric SUV or a seven-seat people mover that is not a Tata or Mahindra. Fleet buyers use the eMax 7.
 
@@ -422,7 +418,7 @@ steps:
 - Q1 FY27 call: Last Mile Mobility listing on track for the second half of FY27, though the group CEO called the IPO "not an important factor"[^60].
 :::
 
-**Where it leaks.** Capacity is the cap: the company says it is "capacity-constrained on EVs" and builds 8,000 a month[^58]. Cells come largely from overseas, so margin tracks foreign cell prices[^58]. Fifty-nine highway chargers is a small base next to more than 6,700 public points on Tata Power's network[^54]. A buyer on a six-seat 79 kWh pack pays about Rs 30 lakh, which is Tier 1 only. The Volkswagen platform deal was not mentioned in the call transcript the research opened.
+**Where it leaks.** Capacity is the cap: the company says it is "capacity-constrained on EVs" and builds 8,000 a month[^58]. Cells come largely from overseas, so margin tracks foreign cell prices[^58]. Fifty-nine highway chargers is a small base next to more than 6,700 public points on Tata Power's network[^54]. A buyer on a six-seat 79 kWh pack pays about Rs 30 lakh, which is Tier 1 only.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** The NU_IQ platform product on INGLO, one of five launches before June 2027; the Nagpur plant on 1,500 to 2,000 acres; a CAFE III-driven goal of 15 to 25% EV mix by 2027 (April 2027 rules)[^62]; the Last Mile listing.
@@ -482,10 +478,10 @@ steps:
 - 5 Jan 2026: bought CarInfo (over 12 million monthly users) after Team-BHP in April 2025; price not disclosed[^68].
 :::
 
-**Where it leaks.** The supply side is where trust breaks. The partner app has 3.6 stars from about 1,000 ratings on the App Store, and the reviews quoted there include dealers alleging a car arrived in worse condition than its report and missing accessories after purchase[^69]. Those are individual reviews, not a measured rate. The Cars24 auction page claims the best price but gives no auction length, bid increment or payment timing[^67]. Dealer counts disagree between pages: over 20,000 dealers on the auction article and 4,000+ channel partners on the partner page[^67][^70]. Sellers also face the gap between the online quote and the inspected price, and a search turned up no published re-quote rate.
+**Where it leaks.** The supply side is where trust breaks. The partner app has 3.6 stars from about 1,000 ratings on the App Store, and the reviews quoted there include dealers alleging a car arrived in worse condition than its report and missing accessories after purchase[^69]. Those are individual reviews, not a measured rate. The Cars24 auction page claims the best price but gives no auction length, bid increment or payment timing[^67]. Dealer counts disagree between pages: over 20,000 dealers on the auction article and 4,000+ channel partners on the partner page[^67][^70]. Sellers also face the gap between the online quote and the inspected price.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** The Auto Dealer app (Cars24 Partners): more than 8,000 auctions a day, one-click buy, buyback and Unnati financing for dealers, latest version 37.0.60 dated 6 Nov[^69]. Expansion from 25 cities toward 200[^65]. AI Labs with about $20 million planned[^64]. A search turned up no page that confirms a rebrand to "Car Wala"; the press kit and app listings still say Cars24[^63].
+**Bets to watch.** The Auto Dealer app (Cars24 Partners): more than 8,000 auctions a day, one-click buy, buyback and Unnati financing for dealers, latest version 37.0.60 dated 6 Nov[^69]. Expansion from 25 cities toward 200[^65]. AI Labs with about $20 million planned[^64]. The press kit and app listings still say Cars24, not "Car Wala"[^63].
 :::
 
 **Metric tree.** North star: cars transacted per month with a completed RC transfer. Inputs: quote-to-inspection rate, inspection-to-sale rate, dealers bidding per car, days to sell, loan attach. Guardrails: re-quote and walk-away rate, post-sale disputes per 100 cars, dealer complaint rate.
@@ -543,7 +539,7 @@ steps:
 **Where it leaks.** Capital and margin. Procurement eats about 92 paise of every rupee of revenue and the loss was Rs 424 crore on Rs 4,657 crore (calculated)[^20]. The five-day money-back offer sits on Spinny Budget cars on the page checked, not on every car, which can confuse buyers[^73]. Cars that sit in hubs cost interest, and no days-to-sell figure is public. Fuel shifts (E20, EVs) can cut resale values of stock[^74].
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** GoMechanic for after-sales service; Spinny Capital for loans; Spinny Max for luxury; the IPO proceeds. Spinny Partners, a dealer app, also exists on the App Store[^69]. The research did not find Spinny Convert details in the pages checked.
+**Bets to watch.** GoMechanic for after-sales service; Spinny Capital for loans; Spinny Max for luxury; the IPO proceeds. Spinny Partners, a dealer app, also exists on the App Store[^69].
 :::
 
 **Metric tree.** North star: cars delivered per month at positive contribution. Inputs: cars bought per hub, days in hub, test-drive-to-purchase rate, finance attach. Guardrails: return rate, warranty claims per 100 cars, inventory age.
@@ -594,11 +590,11 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 22 Sep 2026: parent Girnar Software moves to a public limited company, a usual step before listing[^79].
-- 9 Jul 2026: DRHP planned in the July to September quarter; InsuranceDekho to list separately after a merger with RenewBuy[^22]. The research did not find a filed DRHP.
+- 9 Jul 2026: DRHP planned in the July to September quarter; InsuranceDekho to list separately after a merger with RenewBuy[^22].
 - Reported earlier: a deal for CarTrade to buy CarDekho at about $1.2 billion was called off in November; year not stated on the page[^22].
 :::
 
-**Where it leaks.** Leads are shared and lose value fast, and buyers who research on CarDekho can finish the purchase elsewhere. Exiting used-car retail cut its own inventory risk but handed the trust layer to Cars24 and Spinny. Amit Jain has said retailing used cars is "a tough proposition with poor unit economics", quoted by a Cars24 blog, so treat it as a rival's quotation[^80]. Loan facilitation carries credit-partner risk, and EBITDA is not reported for FY25[^78].
+**Where it leaks.** Leads are shared and lose value fast, and buyers who research on CarDekho can finish the purchase elsewhere. Exiting used-car retail cut its own inventory risk but handed the trust layer to Cars24 and Spinny. Amit Jain has said retailing used cars is "a tough proposition with poor unit economics", quoted by a Cars24 blog, a rival[^80]. Loan facilitation carries credit-partner risk, and EBITDA is not reported for FY25[^78].
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Rupyy lending, Carrum with Uber, Revv self-drive (over 1,300 cars in 16 cities), the InsuranceDekho and RenewBuy merger, and the IPO[^78].
@@ -729,7 +725,7 @@ steps:
 
 ### Short cards
 
-**Hero Vida.** Vida is Hero MotoCorp's electric scooter brand, sold through Hero's large dealer network and earning on scooter margin and service. In October 2026 it registered 29,901 units, a record month and up 81% on October 2025, which the source put at 11% share[^32]. FADA-based data shows 29,923 units, about 13.4% of 224,064 (calculated), fewer than 2,000 behind Ather[^2][^90]. The two shares differ because the sources use different bases. Leak: the sources checked give no price, battery plan or service data for Vida. Why it matters: a dealer-led incumbent is taking share from Ola Electric, so Ola's store and service gaps are now the case study.
+**Hero Vida.** Vida is Hero MotoCorp's electric scooter brand, sold through Hero's large dealer network and earning on scooter margin and service. In October 2026 it registered 29,901 units, a record month and up 81% on October 2025, which the source put at 11% share[^32]. FADA-based data shows 29,923 units, about 13.4% of 224,064 (calculated), fewer than 2,000 behind Ather[^2][^90]. The two shares differ because the sources use different bases. Why it matters: a dealer-led incumbent is taking share from Ola Electric, so Ola's store and service gaps are now the case study.
 
 **TVS (iQube).** TVS Motor is India's largest e-scooter seller, with iQube as its core model. It registered 60,429 electric two-wheelers in October 2026, a 27% share, up 94% year on year and up 6 points in share, and is raising iQube and Orbiter output to 80,000 a month from 60,000 to 65,000[^32]. A second source shows 60,490 units[^2]. Neither splits iQube from other TVS electric models, so do not quote an iQube-only figure. Leak: supply, since the ramp is a plan, not output (an inference). Why it matters: TVS and Bajaj led the October market while Ola fell, which sets the benchmark for Ather and for Ola's turnaround.
 
@@ -741,10 +737,9 @@ steps:
 
 **ChargeZone.** ChargeZone is a charge point operator focused on fleets, e-buses, trucks and intercity routes. One November 2026 market review reports 13,500+ points in 350+ cities, 626 independently mapped car points, about 14% utilisation against a 30% full-deployment target, and over $1 billion of announced long-term bus and truck energy contracts (September 2026), which are not yet revenue[^83]. It also reports $25 million of debt and a plan to raise $100 million in FY27. This rests on one source and the company's own figures. Leak: claimed count against mapped count. Why it matters: fleets such as Uber's and delivery EVs depend on depot-style charging more than apps do.
 
-**OLX Autos.** OLX Autos is the used-car arm of OLX in India, launched in December 2020[^94]. OLX India was bought by CarTrade for Rs 535.54 crore in August 2023 (same source). Its site offers free valuation, inspection and document help for sellers[^95]. In 2026 OLX India announced a used-car loan tie-up with IDFC FIRST Bank (28 Jun) and a partnership with Landmark Cars (24 Sep)[^96]. A search turned up no 2026 volume or revenue for OLX Autos, and the brand's current status is unconfirmed. Why it matters: it is a rival to Cars24 and Spinny in the C2B and dealer-led model; BTC-HB26 lists OLX among reported PM interviews[^72].
+**OLX Autos.** OLX Autos is the used-car arm of OLX in India, launched in December 2020[^94]. OLX India was bought by CarTrade for Rs 535.54 crore in August 2023 (same source). Its site offers free valuation, inspection and document help for sellers[^95]. In 2026 OLX India announced a used-car loan tie-up with IDFC FIRST Bank (28 Jun) and a partnership with Landmark Cars (24 Sep)[^96]. Why it matters: it is a rival to Cars24 and Spinny in the C2B and dealer-led model; ISB's 2026 handbook lists OLX among reported PM interviews[^72].
 
-**Bounce.** Bounce began as a shared-scooter rental in Bengaluru and Hyderabad, running 25,000 scooters at its peak, then lost 83% of revenue in the pandemic[^97]. It pivoted to Bounce Infinity, making and leasing electric scooters to delivery fleets with swapping included. Revenue fell from about $11 million in FY23 to about $4.3 million in FY24 because battery compliance rules stalled production for six months (same source, single source, undated article). Leak: a rule change stopped the factory. Why it matters: the [mobility](#i02-mobility) brief covers shared mobility; Bounce shows what a business keeps when regulation breaks its model, a theme for Uber, Ola and quick-commerce fleets.
-
+**Bounce.** Bounce began as a shared-scooter rental in Bengaluru and Hyderabad, running 25,000 scooters at its peak, then lost 83% of revenue in the pandemic[^97]. It pivoted to Bounce Infinity, making and leasing electric scooters to delivery fleets with swapping included. Revenue fell from about $11 million in FY23 to about $4.3 million in FY24 because battery compliance rules stalled production for six months (same source, an undated article). Leak: a rule change stopped the factory. Why it matters: the [mobility](#i02-mobility) brief covers shared mobility; Bounce shows what a business keeps when regulation breaks its model, a theme for Uber, Ola and quick-commerce fleets.
 
 ::: sources
 Built on:

@@ -25,18 +25,18 @@ answer_status: none
 
 # Decide where AI works first on contracts that lose money after signing
 
-In 30 minutes you practise sizing where a Sirion customer's signed contracts leak money, then designing a narrow AI build that is checked before it acts. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+This customer loses money after its contracts are signed, and it's tempting to point AI at everything. You'll practise sizing where the money leaks, then designing a narrow AI build that is checked before it acts. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a PM at Sirion. A large Indian infrastructure company tells you its contracts lose money after they are signed. Where should AI work first, and what would you build?"
 
-**Setting.** Company: Sirion. An original case written for this guide, shaped after a contract lifecycle question reported at Sirion.[^1] Give yourself 30 minutes, the length of a typical campus case. The [B2B SaaS (software as a service) brief](#i11-b2b-saas-collaboration-crm) covers how business software is sold and renewed.
+**Setting.** Company: Sirion. This is an original case written for the guide, shaped after a contract lifecycle question reported at Sirion.[^1] Take 30 minutes, the length of a typical campus case. For how business software is sold and renewed, read the [B2B SaaS (software as a service) brief](#i11-b2b-saas-collaboration-crm).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -57,20 +57,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- During the design: "The squad is cut to four engineers, with no ML specialists. What changes?" A strong candidate keeps the user and the safety checks, switches to a hosted model, shrinks the first launch, and does not swap the user for an easier one.
+- During the design: "The squad is cut to four engineers, with no ML specialists. What changes?" A strong candidate keeps the user and the safety checks, switches to a hosted model and shrinks the first launch. They don't swap the user for an easier one.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you size each place AI could work against the leak before you pick. Then whether you keep the AI's job narrow enough to check, with a person between a wrong output and a vendor.
+Every place AI could work should be sized against the leak before you pick one, and the interviewer will wait for that. Then they'll look at whether the AI's job is narrow enough to check, with a person between a wrong output and a vendor.
 
 ### 2. The shape of a good answer
 
@@ -81,17 +80,17 @@ Whether you size each place AI could work against the leak before you pick. Then
 | Map and pick | Where in the contract's life could AI work, and what does each place recover in time? | About a fifth |
 | User and moment | Who is there at the moment money is lost, and what can they not see? | About a sixth |
 | Design | What is the AI's one job, what does plain code do, and who checks the output? | About a fifth |
-| Evals and first version | What accuracy is needed, how do I test it before launch, and what is cut? | About a tenth |
+| Evals and first version | What accuracy is needed, how do I test it before launch, and what is left out? | About a tenth |
 | Metric and close | Which number moves with the problem, what is the target, and what stops it? | About a tenth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Before or after signing | Drafting and negotiation, or running signed contracts | The loss is after signing; pick the place that pays back inside two quarters |
-| Which leak first | Escalation, penalties, renewal dates, or all at once | The bucket worth the most, at a moment where you can name the person who could stop it |
-| What the AI does | Reads and decides, or only reads | A job narrow enough to test, with every output checked before it reaches a vendor |
-| How you know it works | Trust the demo, or set a bar | A labelled test set and a pass mark set by what each error costs |
+| Before or after signing | Drafting and negotiation, or running signed contracts | You went where the loss is, after signing, and picked the place that pays back inside two quarters |
+| Which leak first | Escalation, penalties, renewal dates, or all at once | It's worth the most, and you can say who could stop it and when |
+| What the AI does | Reads and decides, or only reads | The job is narrow enough to test, and every output is checked before it reaches a vendor |
+| How you know it works | Trust the demo, or set a bar | You have a labelled test set, and the pass mark comes from what each error costs |
 
 ### 4. Numbers worth reaching for
 
@@ -102,13 +101,13 @@ Whether you size each place AI could work against the leak before you pick. Then
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to turn the evidence into rupees by cause before naming any AI, and to pick by value and by who is present when the money goes. They give the model the narrowest job that still matters, and say what plain code and a person do around it. They set the accuracy bar by what each kind of error costs, and start small enough to prove recovery inside two quarters. They refuse to build for a stage of the contract's life where the loss does not happen.
+Strong answers tend to turn the evidence into rupees by cause before any AI comes up, and to pick by value and by who is present when the money goes. They give the model the narrowest job that still matters, and say what plain code and a person do around it. They set the accuracy bar by what each kind of error costs, and start small enough to prove recovery inside two quarters. They don't build for a stage of the contract's life where the loss doesn't happen.
 
 ### 6. Traps
 
-- Solving before signing: drafting tools do not touch the live contracts that leak. Match the fix to where the loss is.
+- Solving before signing: drafting tools don't touch the live contracts that leak, so match the fix to where the loss is.
 - No rupees per option: give each place one line of value against the goal.
-- Letting the model do the sums: reading is the AI's job; formulas belong in code.
+- Letting the model do the sums: the AI reads, and formulas belong in code.
 - "It will not hallucinate": show the source sentence, send doubtful cases to a reviewer and keep human approval.
 - Target and stop as one number: success and pause need different thresholds.
 
@@ -116,7 +115,7 @@ Strong answers tend to turn the evidence into rupees by cause before naming any 
 
 - Did I ask for the goal, the team and the audit before mapping?
 - Did I size the leak in rupees and split it by cause?
-- Did I pick one place, with the reason and what I parked?
+- Did I pick one place, and say why and what I left for later?
 - Did I name one user at one moment of loss?
 - Did I say what the AI does, what code does, and who approves?
 - Did I give a test set and a pass mark before launch?
@@ -125,15 +124,15 @@ Strong answers tend to turn the evidence into rupees by cause before naming any 
 
 ## Score yourself
 
-This is a design case with an AI build in it. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), and the last row with the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a design case with an AI build in it. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), and the last row with the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "AI will save the customer money" | Ties the first build to Sirion's renewal and to money shown inside two quarters |
 | User-centricity | "Legal teams" | One person named by role at the moment money is lost, and what they cannot see |
-| Product taste | An end-to-end platform with a supplier portal | A first version inside a tool they already use, a short cut list, and a reason a simpler tool will not do |
+| Product taste | An end-to-end platform with a supplier portal | A first version inside a tool they already use, a short list of what's dropped, and a reason a simpler tool will not do |
 | Communication | Answers the finance head with an opinion | Answers who and when in two sentences and ties the next step to the test set |
-| Failure mode awareness | "The model will be accurate" | Names the costliest error and the checks that catch it before anything reaches a vendor |
+| Failure mode awareness | "The model will be accurate" | Says which error costs most and which checks catch it before anything reaches a vendor |
 
 ::: sources
 Built on:

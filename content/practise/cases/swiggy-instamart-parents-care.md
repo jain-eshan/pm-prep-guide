@@ -25,18 +25,18 @@ answer_status: none
 
 # Help adult children look after parents in another city, on Swiggy Instamart
 
-In 30 minutes, practise designing for two people in two cities, the one who pays and the one who receives, and measuring the outcome the business actually wants. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+One person pays and another receives, in two different cities. You'll practise designing for both of them, and measuring the outcome the business actually wants. Give it 30 minutes, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a PM at Swiggy Instamart. Design a product that helps adult children who live in another city take care of their elderly parents' daily needs."
 
-**Setting.** Swiggy Instamart, in an original case written for this guide. Picture a son in Gurugram whose parents live in Pune, and who hears what ran out at home only on the Sunday call. Give yourself 30 minutes, the length of a typical campus case. The [quick commerce brief](#i04-quick-commerce-grocery) covers how dark stores and baskets work.
+**Setting.** Swiggy Instamart, in an original case written for the guide. Picture a son in Gurugram whose parents live in Pune, and who hears what ran out at home only on the Sunday call. Take 30 minutes, the length of a typical campus case. For how dark stores and baskets work, read the [quick commerce brief](#i04-quick-commerce-grocery).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every detail here is invented for this case.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every detail here is invented for this case.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,20 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In the solutions stage: "Legal says no orders through outside messaging apps for now, and the parent will not install a new app." A strong candidate keeps the user and the problem, moves the same flow to a channel the parent already uses, such as a phone call, and says what changes in the build and what stays.
+- In the solutions stage: "Legal says no orders through outside messaging apps for now, and the parent will not install a new app." A strong candidate keeps the user and the problem, and moves the same flow to a channel the parent already uses, such as a phone call. They say what changes in the build and what stays.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you design for a pair, the child who pays and the parent who receives, and whether your metric counts new households that keep ordering, which is the goal.
+The child pays and the parent receives, so the interviewer wants to see you design for the pair. They'll also check that your metric counts new households that keep ordering, because that's the goal you were given.
 
 ### 2. The shape of a good answer
 
@@ -79,20 +78,20 @@ Whether you design for a pair, the child who pays and the parent who receives, a
 |---|---|---|
 | Clarify | What does the business want, what is in scope, and who pays? | About a tenth |
 | Users | Which parent households already buy often, and how do they buy today? | About a sixth |
-| Problem | Where does one pair's week break, and which break sits in front of every order? | About a sixth |
+| Problem | Where does one pair's week go wrong, and which of those problems comes before every order? | About a sixth |
 | Solutions | Which idea removes that break for this pair, and how does it work from request to door? | About a quarter |
-| First version | What ships in four months, and what is cut? | About a tenth |
+| First version | What ships in four months, and what is left out? | About a tenth |
 | Metrics and risks | What number shows new households still ordering, and what protects the parent? | About a sixth |
 | Close | Would a head of product hear who I chose, what I built and the household number I would watch? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Who the user is | The child, the parent, or the pair | A clear answer on who pays, who receives and whose phone the product lives on |
-| How to segment | Age or comfort with phones, or how the household buys daily items today | A cut that shows the buying frequency you inherit, since the goal is repeat customers |
-| What the parent must learn | A new simple app, or nothing new | A stated reason the parent will use it in week one, given what they do today |
-| What success counts | Orders among people already on the app, or new households still ordering weeks later | A metric that counts acquisition and repeat together |
+| Who the user is | The child, the parent, or the pair | You said clearly who pays, who receives and whose phone the product is on |
+| How to segment | Age or comfort with phones, or how the household buys daily items today | The split shows how often they already buy, since the goal is repeat customers |
+| What the parent must learn | A new simple app, or nothing new | You gave a reason the parent will use it in week one, given what they do today |
+| What success counts | Orders among people already on the app, or new households still ordering weeks later | It counts acquisition and repeat together |
 
 ### 4. Numbers worth reaching for
 
@@ -102,14 +101,14 @@ Whether you design for a pair, the child who pays and the parent who receives, a
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to settle early who pays, who receives and whose phone the product lives on. They cut households on a habit that predicts what they will build, and pick one group on a criterion tied to the goal, with a reason the others wait. They test each idea against what the parent would have to learn. Their metric follows the goal the interviewer gave, not activity among people already on the app, and they name a harm to the parent that the number could hide.
+Strong answers tend to settle early who pays, who receives and whose phone the product is on. They split households on a habit that predicts what they will build, and pick one group on a criterion tied to the goal, with a reason the others wait. They test each idea against what the parent would have to learn. Their metric follows the goal the interviewer gave, so activity among people already on the app doesn't count, and they mention a harm to the parent that the number could hide.
 
 ### 6. Traps
 
-- Segmenting by digital literacy alone: it says little about how often they buy. Cut on today's buying habit.
-- A solution that does not fix the problem you picked: check that the build answers the pain you chose.
+- Segmenting by digital literacy alone: it says little about how often they buy, so split on today's buying habit.
+- A solution that doesn't fix the problem you picked: check that the build answers the pain you chose.
 - A metric about existing users when the goal is acquisition: count new households still ordering.
-- No first-version cut: say what ships in four months and what waits.
+- Nothing left out of the first version: say what ships in four months and what waits.
 - A short beta with volunteers: invite at random and run at least two monthly cycles.
 
 ### 7. Check yourself after you try it
@@ -124,13 +123,13 @@ Strong answers tend to settle early who pays, who receives and whose phone the p
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "More orders from parents" | Asks what the business wants, builds the metric on that outcome, and says how the product reaches its users |
-| User-centricity | Parents split by comfort with phones | Households cut on a habit that predicts the build, one picked on a criterion tied to the goal, with a reason the others wait |
-| Product taste | A simplified parent app | Ideas judged on what could sink each, a pick the parent will really use, and a four-month cut list |
+| User-centricity | Parents split by comfort with phones | Households split on a habit that predicts the build, one picked on a criterion tied to the goal, with a reason the others wait |
+| Product taste | A simplified parent app | Ideas judged on what could go wrong with each, a pick the parent will really use, and a list of what waits beyond four months |
 | Communication | Metrics with no target | Ends on the pick, the household number it should move and the main risk to the parent |
 
 ::: sources

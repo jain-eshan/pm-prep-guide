@@ -19,10 +19,6 @@ tags: [industry-playbook, e-commerce-and-marketplaces]
 
 Part of the [E-commerce and marketplaces](#i03-ecommerce-marketplaces) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance
 
 | Player | Position | Model | Edge | Weakness | Latest move |
@@ -123,7 +119,7 @@ The group figure is mostly buy-and-sell: purchases of traded goods were ₹1.17 
 
 **Recent moves.**
 - Mar 2026: reverse flip from Singapore to India.[^3]
-- 15 May 2026: reported IPO deferral and an EBITDA breakeven target for FY27 (unconfirmed by Flipkart).[^41]
+- 15 May 2026: reported IPO deferral and an EBITDA breakeven target for FY27, neither confirmed by Flipkart.[^41]
 - 21 Aug 2026: Walmart says Big Billion Days timing moves between quarters and will cost it more than 100 basis points of Q3 growth.[^42]
 - 9 Oct 2026: Big Billion Days begins, with Myntra and Cleartrip running parallel sales.
 
@@ -161,7 +157,7 @@ The group figure is mostly buy-and-sell: purchases of traded goods were ₹1.17 
 | Meesho Mall | About 1,800 brands; NMV up 81% (89% in Tier 3-plus); commission-free for brands |[^5] |
 | IPO | ₹5,421 crore at ₹105 to ₹111; about $5.6B valuation at the top; listed 12 Dec 2025 |[^48] |
 
-Two items sit on a single primary source: the festive-aligned growth view and the Mall figures. The Inc42 report confirms revenue, loss, NMV and users. The Mega Blockbuster Sale moved from Q2 last year into Q3 this year, so Q2 growth understates the trend.[^5]
+The festive-aligned growth view and the Mall figures each rest on a single primary source. The Inc42 report confirms revenue, loss, NMV and users. The Mega Blockbuster Sale moved from Q2 last year into Q3 this year, so Q2 growth understates the trend.[^5]
 
 **How it makes money.** No commission from sellers. Revenue comes from logistics fees through its Valmo network and from seller ad spend. Revenue is about 32% of NMV (derived). Costs run as shares of NMV: growth spend 2.9%, servers 2.3%.[^5] The CEO says ad revenue is growing steadily and he expects it to add substantially to profit.[^49]
 
@@ -222,7 +218,7 @@ Two items sit on a single primary source: the festive-aligned growth view and th
 - **Traffic dependence.** Merchants buy visitors from Google and Meta; when costs rise, small merchants fold first. Hurts: merchants with thin margins.
 - **Disintermediation.** When checkout happens inside an AI chat, the merchant may lose the brand moment and the data it relied on.
 - **Payments concentration.** Payments carry more of the revenue every year (64% to 68% of GMV in a year), which ties Shopify to chargeback and processor risk.
-- **India fit.** Its payments and trust stack was built for card markets; whether it handles UPI and cash on delivery as a first-class flow in India is something the research could not confirm.
+- **India fit.** Its payments and trust stack was built for card markets.
 
 **Bets to watch.** Agentic Storefronts and UCP adoption, Shop app discovery, payments penetration, and enterprise merchants.
 
@@ -305,7 +301,6 @@ The one Walmart ad-growth figure for FY26 as a whole is inconsistent in the arti
 **Mercado Libre.** Latin America's commerce and fintech leader. It earns marketplace fees, ads, payments and credit. Q2 2026 net revenue was $10.2B, up 50%; GMV about $22B; 89M unique buyers; credit book above $16B.[^20][^58] The leak is credit risk on a book growing 75%. It matters as the model of commerce plus payments plus credit that Flipkart with PhonePe could chase.
 
 **Croma.** Tata's electronics retailer with stores and an online arm. FY26 turnover ₹21,532 crore and a loss of ₹614 crore.[^11] The leak is a loss despite scale. It matters because smartphones and electronics were 63 to 67% of the first-two-day festive GMV (a sum of Redseer's category shares), and after-sales trust is where a store can beat a marketplace.[^59]
-
 
 ::: sources
 Built on:

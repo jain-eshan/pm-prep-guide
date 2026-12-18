@@ -20,7 +20,7 @@ tags: [rubric, scoring, interview, reference]
 
 This shelf shows what an interviewer writes down after your round. Each card lists the five things they score, what separates a Hire from a Strong Hire, and one habit that raises the score. Use it three ways: read the card before a drill, score yourself right after the answer, and hand it to a mock partner so their feedback uses the same words.
 
-The rubrics come from Exponent (now Aced), which says it built them from real rubrics at large tech companies and AI labs. They are US and global loops, not campus processes. Treat them as a checklist for what good looks like, not as the exact form any one company uses. Cards: scoring routine, product sense, strategy, analytical and execution, leadership and drive, technical and AI, take-home.
+The rubrics come from Exponent (now Aced), which says it built them from real rubrics at large tech companies and AI labs. They are US and global loops, not campus processes. They are a checklist for what good looks like rather than the exact form any one company uses. Cards: scoring routine, product sense, strategy, analytical and execution, leadership and drive, technical and AI, take-home.
 
 ## How to score yourself
 
@@ -37,7 +37,7 @@ The rubrics come from Exponent (now Aced), which says it built them from real ru
 
 **Traps.** Scoring the answer you meant to give instead of the one you gave: score from the recording. Giving yourself Hire for knowing the right idea: the step depends on whether you said it, specifically, in the answer.
 
-Source: Exponent (Aced) course rubrics, read 18 Oct 2026. Exponent-reported.
+Source: Exponent (Aced) course rubrics. Exponent-reported.
 
 ::: say
 "Evidence first, then the score: what did I actually say that earns it?"
@@ -100,7 +100,7 @@ Source: Exponent (Aced) analytical rubric. Exponent-reported.
 - **Scope of impact.** Make scope visible through who was involved and what changed beyond your task. Senior stories are problems you found, not tasks you were handed. "My manager asked me to..." in every story reads a level lower.
 - **Stakeholder management.** Name the person by role and function, what they were protecting, the approach you chose and why not another. A story with no tension scores badly.
 - **Ownership.** Initiative on something that was not your job or had stalled. Owning a mistake honestly counts here.
-- **Communication.** A story with shape: hook, stakes, a decision with a real alternative, a close on what changed or what you learned, not only a metric.
+- **Communication.** - **Communication.** A story with shape: hook, stakes, a decision with a real alternative, a close on what changed or what you learned, as well as a metric.
 - **Passion.** Spontaneous, specific detail and honest reflection. A calm candidate can still score Strong Hire.
 
 **Habit.** Prepare anchors, not scripts: a one or two sentence opening with the result, a closing line, and three scenes (the stakes, the key decision, the hardest moment). Flip which scene you stress to match the question.
@@ -117,7 +117,6 @@ Source: Exponent (Aced) leadership and drive rubric. Exponent-reported.
 - **Tradeoff reasoning.** Commit. Name the winner, the condition that would change it, and a second-order effect. Listing options is No Hire territory.
 - **Product grounding.** Start from the user and end at the user. "We would add confidence thresholds" is half an answer; add that it protects trust where a wrong answer is costly.
 - **Depth under pressure.** When pushed for specifics, give one (a metric, a model choice, a decision you reversed), not the same principle restated.
-
 
 Source: Exponent (Aced) technical rubric. Exponent-reported.
 

@@ -25,18 +25,18 @@ answer_status: none
 
 # Decide whether a new Tier 3 coaching centre stays open
 
-In 30 minutes you practise turning "should this centre stay open?" into a break-even sum and a keep, fix or close rule with a date. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+"Should this centre stay open?" is the sort of question that gets a long answer with no decision in it. You'll practise turning it into a break-even sum and a keep, fix or close rule with a date. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "PhysicsWallah opened a new offline centre in a Tier 3 town six months ago. How do you decide whether it stays open?"
 
-**Setting.** Company: PhysicsWallah (PW), which sells test prep online and runs paid offline centres. An original case written for this guide; the centre and its numbers are invented. Give yourself 30 minutes, the length of a typical campus case. The [Edtech brief](#i26-edtech) covers how online test prep and offline centres fit together.
+**Setting.** Company: PhysicsWallah (PW), which sells test prep online and runs paid offline centres. This is an original case written for the guide, and the centre and its numbers are invented. Take 30 minutes, the length of a typical campus case. The [Edtech brief](#i26-edtech) covers how online test prep and offline centres fit together.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,20 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Near the end: "Leadership says the group can carry only one more quarter of losses here." A strong candidate keeps the rule, brings the review date forward, gets the smaller-format option ready now, and states one quarter's loss as the price of keeping the centre alive.
+- Near the end: "Leadership says the group can carry only one more quarter of losses here." A strong candidate keeps the rule and brings the review date forward. They get the smaller-format option ready now, and state one quarter's loss as the price of keeping the centre alive.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you turn "stays open" into a rule with numbers and a date. And whether you notice that a student who already paid online is worth less to the centre than a new one.
+The interviewer wants "stays open" turned into a rule with numbers and a date. They're also waiting to see if you notice that a student who already paid online is worth less to the centre than a new one.
 
 ### 2. The shape of a good answer
 
@@ -81,18 +80,18 @@ Whether you turn "stays open" into a rule with numbers and a date. And whether y
 | Define the decision | What does "stays open" mean in money and in new students? | About a tenth |
 | Split the students | Which students are new to PW and which moved from online? | About a tenth |
 | Break-even | How many students does the centre need to cover its cost at today's mix? | About a fifth |
-| Forecast | Which pools feed the centre, how big are they, and what happens in a bad half-year? | About a fifth |
+| Forecast | Which groups of students feed the centre, how big are they, and what happens in a bad half-year? | About a fifth |
 | Options and rule | Which options can be undone, and what numbers trigger keep, fix or close? | About a fifth |
 | Close | Does my call name the student count, the loss I accept and the date I look again? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| What "stays open" means | Seats filled, revenue, break-even, new students | A definition that counts what each student adds, not just a filled seat |
-| Missing cost data | Keep asking, or assume and say it | A labelled assumption with a reason, open to correction |
+| What "stays open" means | Seats filled, revenue, break-even, new students | It counts what each student adds, because a filled seat can add very little |
+| Missing cost data | Keep asking, or assume and say it | You labelled your assumption, gave a reason, and stayed open to correction |
 | How to forecast | A straight line from six months, or pools with sizes | Each source of students has a size and a reason to slow down |
-| The decision | Close now, wait, fix with a date, shrink | A criterion that weighs the cost of waiting against what closing throws away |
+| The decision | Close now, wait, fix with a date, shrink | Your criterion weighs the cost of waiting against what closing throws away |
 
 ### 4. Numbers worth reaching for
 
@@ -103,7 +102,7 @@ Whether you turn "stays open" into a rule with numbers and a date. And whether y
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask early where each student came from, and they carry that split all the way to the rule. They check the plan's own target against their break-even count instead of taking the plan as the bar. They weigh the cost of waiting against what closing throws away before giving a verdict, and they name a fallback whichever way they lean. They give every source of new students a size and a reason to slow down, and refuse to let hope fill the gap.
+Strong answers tend to ask early where each student came from, and they carry that split all the way to the rule. They check the plan's own target against their break-even count before they accept it as the bar. They weigh the cost of waiting against what closing throws away before giving a verdict, and they have a fallback whichever way they lean. Every source of new students gets a size and a reason to slow down, so the forecast doesn't run on hope.
 
 ### 6. Traps
 
@@ -111,7 +110,7 @@ Strong answers tend to ask early where each student came from, and they carry th
 - Asking for every number: when the sheet is silent, assume, label it and move on.
 - A forecast with no pool: say how many online students are left to move, and expect the rate to fall.
 - Ending on a projection: finish with keep, fix and close thresholds, each with a number and a date.
-- Ignoring dropouts: a student who leaves mid-year takes a full fee out of the run rate. Make it a line in the rule.
+- Ignoring dropouts: a student who leaves mid-year takes a full fee out of the run rate, so make it a line in the rule.
 
 ### 7. Check yourself after you try it
 
@@ -125,11 +124,11 @@ Strong answers tend to ask early where each student came from, and they carry th
 
 ## Score yourself
 
-This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Business model fluency | "120 of 300 seats is 40%, so it is behind" | Says what each kind of student adds to PW, and which pools can keep feeding the centre |
+| Business model fluency | "120 of 300 seats is 40%, so it is behind" | Says what each kind of student adds to PW, and which groups can keep feeding the centre |
 | Market picture accuracy | Treats every student in town as new demand | Separates demand PW already had from demand the centre creates |
 | Decision quality | "Keep it and monitor" | A ranked choice with keep, fix and close numbers, a date, and the strongest objection answered |
 | Structural clarity | Sums with no destination | Definition, split, break-even, forecast, rule, each feeding the next |

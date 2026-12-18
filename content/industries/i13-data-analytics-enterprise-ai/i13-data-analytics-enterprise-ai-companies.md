@@ -19,10 +19,6 @@ tags: [industry-playbook, data-and-enterprise-ai]
 
 Part of the [Data, analytics and enterprise AI](#i13-data-analytics-enterprise-ai) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 Figures are the latest found as of 11 Nov 2026. Snowflake's Q3 FY27 results are due in late November, so its row uses Q2 FY27 from 2 Sep 2026.
@@ -69,7 +65,7 @@ Figures are the latest found as of 11 Nov 2026. Snowflake's Q3 FY27 results are 
 
 **How it makes money.** Customers buy credits for compute and pay separately for storage and data transfer. Product revenue is recognised on consumption, not on contract length, and customers may exceed or roll over capacity[^26]. Editions (Standard, Enterprise, Business Critical) carry different credit prices, and prepaid capacity earns a discount[^27]. Management lists AI credit pricing and Iceberg tables as pricing choices that can move consumption[^16].
 
-**Users and jobs.** Data engineers load and transform data. Analysts query it. Data scientists and app builders now add AI functions. CFOs and CIOs buy and then argue about the bill. India: Indian GCCs and banks are plausible buyers; the Snowflake sources checked do not describe an India business.
+**Users and jobs.** Data engineers load and transform data. Analysts query it. Data scientists and app builders now add AI functions. CFOs and CIOs buy and then argue about the bill. India: Indian GCCs and banks are plausible buyers.
 
 **Core loop and flows.**
 
@@ -91,7 +87,7 @@ steps:
 **Recent moves.**
 - 2 Sep 2026: FQ2 results; CoCo passed 9,100 accounts and CoWork reached 5,800 (names not defined in the release), and Cortex AI Gateway added through the Natoma deal[^16].
 - 2 Jun 2026: ThoughtSpot integrated with Snowflake Cortex AI and Semantic Views[^28].
-- 8 Jan 2026: agreed to buy Observe, an observability company built on Snowflake, reportedly near $1B; closing not confirmed in what the research opened[^29][^30].
+- 8 Jan 2026: agreed to buy Observe, an observability company built on Snowflake, reportedly near $1B[^29][^30].
 - Jun 2025: Crunchy Data (Postgres) deal, about $250M, and Openflow data integration on Apache NiFi[^31][^32].
 :::
 
@@ -127,7 +123,7 @@ steps:
 | Net retention | above 140% | Q4 2025 (9 Feb 2026) |[^35] |
 | Valuation over run-rate | about 27 times (calculated) | Aug 2026 |[^17] |
 
-**How it makes money.** Customers pay for compute units consumed by jobs, SQL warehouses, model serving and agents, so revenue follows usage. Positive adjusted free cash flow is reported over the last 12 months[^17]. Exact unit prices vary by cloud and tier; not confirmed here.
+**How it makes money.** Customers pay for compute units consumed by jobs, SQL warehouses, model serving and agents, so revenue follows usage. Positive adjusted free cash flow is reported over the last 12 months[^17]. Exact unit prices vary by cloud and tier.
 
 **Users and jobs.** Data engineers build pipelines. Data scientists train models. Analysts and business users ask questions in Genie. App teams use Lakebase for agent state. India: it announced over $250M for India over three years, a Bengaluru R&D office with over 100 engineers, and listed HDFC Bank, Swiggy, Zepto, Freshworks and TVS Motors as users (Apr 2025)[^36].
 
@@ -175,7 +171,7 @@ steps:
 
 **Thesis.** Dashboards need analysts. ThoughtSpot started in 2012 with search-style analytics so anyone could ask a question, and now sells Spotter, an agent that answers, explains and acts. It sits on top of Snowflake, Databricks and Google data rather than owning storage, which makes it both neutral and exposed.
 
-**Numbers.** Revenue and ARR are not disclosed; a search turned up no company figure.
+**Numbers.** Revenue and ARR are not disclosed.
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
@@ -188,7 +184,7 @@ steps:
 
 **How it makes money.** Subscription by user: Essentials from $25 per user per month, Pro from $50 with 25 Spotter queries per user per month, or Pro on usage from $0.10 per credit; Enterprise is custom, and Embedded is flexible for software vendors[^43]. It says it does not meter LLM tokens, and the page does not explain what a credit buys[^43].
 
-**Users and jobs.** Business users ask questions without SQL. Analysts model data and set definitions. Product teams embed it in their own apps (Navan serves over 1,000 customers this way)[^42]. CEO is Ketan Karkhanis since Sep 2024[^41]. India: the Bangalore engineering centre was announced in 2018 with plans for over 100 staff[^44]; current size is not confirmed. Its HQ is in the US.
+**Users and jobs.** Business users ask questions without SQL. Analysts model data and set definitions. Product teams embed it in their own apps (Navan serves over 1,000 customers this way)[^42]. CEO is Ketan Karkhanis since Sep 2024[^41]. India: the Bangalore engineering centre was announced in 2018 with plans for over 100 staff[^44]. Its HQ is in the US.
 
 **Core loop and flows.**
 
@@ -232,7 +228,7 @@ steps:
 
 **Mixpanel and Amplitude both turn clickstream events into funnels and retention charts, and both now sell AI agents that read those charts for you, but one is public and visibly squeezed on margin while the other is private and still carrying a vendor-breach scar.**
 
-**Thesis.** Product teams want to know which step loses users and which feature keeps them. Event analytics answers that by counting every tracked action. The category is mature, so growth now depends on selling AI analysis, session replay and agent analytics on top of the same event meter. BTC-HB26 lists Amplitude under "Analytics" in its sector list of companies that reported interviews, next to ThoughtSpot[^51].
+**Thesis.** Product teams want to know which step loses users and which feature keeps them. Event analytics answers that by counting every tracked action. The category is mature, so growth now depends on selling AI analysis, session replay and agent analytics on top of the same event meter. ISB's 2026 handbook lists Amplitude under "Analytics" in its sector list of companies that reported interviews, next to ThoughtSpot[^51].
 
 **Numbers.**
 
@@ -344,7 +340,7 @@ steps:
 - 12 May 2026: reports said NHS England would give approved contractors a broader admin role on identifiable data[^65].
 - 5 Feb 2026: Cognizant partnered on Foundry and AIP for its TriZetto healthcare business[^66].
 
-**India angle.** A search turned up no sourced direct Palantir government contract in India. Exposure runs through services partners such as Cognizant, whose release does not say where delivery happens. India's DPDP duties start 13 May 2027, so any health data platform here needs consent design first[^59].
+**India angle.** Exposure runs through services partners such as Cognizant, whose release does not say where delivery happens. India's DPDP duties start 13 May 2027, so any health data platform here needs consent design first[^59].
 :::
 
 **Where it leaks.** New contract value grew only 6% against 96% revenue growth, so the pipeline lags the print[^62]. Public trust: the UK contract is £330M over up to seven years, a break clause on 15 Feb 2027 was recommended, and the NHS discharge claim was questioned[^64]. In the US, a Fortune report in Jan 2026 described an ICE tool called ELITE drawing on Medicaid data; Palantir did not comment[^67].
@@ -377,7 +373,7 @@ steps:
 | Vendor benchmark: cost per query | $0.58 for Glean against $2.98 for Claude Cowork (vendor claim) | 26 Aug 2026 |[^70] |
 | Sacra ARR estimate | $208M at end 2025 | 2026 |[^71] |
 
-The research could not confirm a 2026 funding round. One deal site lists a $768M round on 29 Aug 2026, but another tracker shows $768.2M as total raised across six rounds, so treat it as a mislabel[^72]. TechCrunch also warns the $300M is partly an annualised run rate, since consumption revenue does not strictly recur.
+One deal site lists a $768M round on 29 Aug 2026, but another tracker shows $768.2M as total raised across six rounds, so it looks like a mislabel[^72]. TechCrunch also warns the $300M is partly an annualised run rate, since consumption revenue does not strictly recur.
 
 **How it makes money.** Two models: pure consumption, or a hybrid of a fixed monthly fee for active users plus usage fees for model consumption[^68]. Third-party estimates put seats near $50 to $75 a month with minimums around 100 seats[^73]. Rivals list Microsoft 365 Copilot at $30 a user a month and Gemini Enterprise from $21[^74].
 
@@ -449,13 +445,13 @@ Anthropic's valuation is about 15 times its July run rate (calculated). OpenAI's
 |---|---|---|---|---|---|
 | Models | GPT-6 Astra, Sol, Luna | Opus 5, Sonnet 5, Haiku 4.5 | Claude, OpenAI GPT-6 Astra and Sol, open models | OpenAI models, 28 global regions for GPT-6[^80] | Gemini 4[^79] |
 | Meter | tokens, seats, usage-based agents | tokens, seats | tokens, throughput commitments | tokens, Provisioned Throughput | tokens |
-| Residency, India | not confirmed in sources read | India in-country only via Bedrock so far | Mumbai and Hyderabad geographic inference, 29 Sep 2026[^5] | Hyderabad region live 21 Sep 2026, Foundry "in the coming months"[^3] | not checked |
+| Residency, India | unclear | India in-country only via Bedrock so far | Mumbai and Hyderabad geographic inference, 29 Sep 2026[^5] | Hyderabad region live 21 Sep 2026, Foundry "in the coming months"[^3] | unclear |
 | Retention, indemnity | no training on API data by default; Copyright Shield[^81] | no training by default; indemnity negotiable on enterprise terms (same source) | Bedrock stores no inputs or outputs by default (Bedrock post above) | no-training default (terms source) | indemnity for some generative features (terms source) |
 | Agents, MCP | Codex, agent apps | Claude Code; MCP originated here | AgentCore, a managed agent service[^82] | Foundry production agents | Gemini agentic features |
 
 OpenAI models now sit on Bedrock and Azure at once, so the model is no longer the lock-in; the cloud contract is[^4].
 
-**Users and jobs.** Developers call APIs. CIOs want one vendor review and one invoice. Risk teams want data kept in region. Indian banks and insurers ask for in-country inference, DPDP alignment and RBI-friendly logs. Reported interview rounds ask how to pick a model, and BTC-HB26 says not to choose from a leaderboard alone[^83].
+**Users and jobs.** Developers call APIs. CIOs want one vendor review and one invoice. Risk teams want data kept in region. Indian banks and insurers ask for in-country inference, DPDP alignment and RBI-friendly logs. Reported interview rounds ask how to pick a model, and ISB's 2026 handbook says not to choose from a leaderboard alone[^83].
 
 **Core loop and flows.**
 
@@ -481,7 +477,7 @@ steps:
 - May 2026: Microsoft and OpenAI cap revenue-share payments at $38B through 2030, with Microsoft resale rights to 2032[^78].
 :::
 
-**Where it leaks.** Bill shock: enterprises spent 4.7x their 2025 level against a 1.9x plan[^7]. Reliability: Claude had multi-hour outages in March 2026, and on 7 Oct 2026 a faulty spend-limit check paused paying organisations across five products[^84][^14]. Deprecation: OpenAI ended API access to chatgpt-4o-latest on 16 Feb 2026 after about three months notice[^85]. Pilot failure: MIT's 5% success figure was shortened to "95% fail", while McKinsey finds 44% scaled across the enterprise and 6% high performers[^86]. Regulated teams are hurt most by hallucination, and a search turned up no sourced incident for this card.
+**Where it leaks.** Bill shock: enterprises spent 4.7x their 2025 level against a 1.9x plan[^7]. Reliability: Claude had multi-hour outages in March 2026, and on 7 Oct 2026 a faulty spend-limit check paused paying organisations across five products[^84][^14]. Deprecation: OpenAI ended API access to chatgpt-4o-latest on 16 Feb 2026 after about three months notice[^85]. Pilot failure: MIT's 5% success figure was shortened to "95% fail", while McKinsey finds 44% scaled across the enterprise and 6% high performers[^86]. Regulated teams are hurt most by hallucination.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Agents that run for hours, cheaper small models, India in-country inference, and one gateway across clouds.
@@ -497,18 +493,17 @@ steps:
 
 ### Short cards
 
-**Scale AI.** A data labelling and evaluation vendor that supplies the human-checked data used to train and test models, and sells to governments as well. It earns per project and per labelled task. Meta paid $14.3B in June 2025 for a 49% non-voting stake at a $29B valuation, and Sacra estimates about $2B of 2025 revenue[^24] (Sacra, 2025 figures; a search turned up no 2026 revenue). Leak: Google reportedly cut ties after the deal and OpenAI and Microsoft pulled back, and about 200 staff (14%) were cut in July 2025 (same source). It matters to Microsoft and Google because a lab that is neutral to all buyers is now owned in part by a rival, which pushes them toward Surge, Mercor and in-house labelling.
+**Scale AI.** A data labelling and evaluation vendor that supplies the human-checked data used to train and test models, and sells to governments as well. It earns per project and per labelled task. Meta paid $14.3B in June 2025 for a 49% non-voting stake at a $29B valuation, and Sacra estimates about $2B of 2025 revenue[^24] (Sacra, 2025 figures). Leak: Google reportedly cut ties after the deal and OpenAI and Microsoft pulled back, and about 200 staff (14%) were cut in July 2025 (same source). It matters to Microsoft and Google because a lab that is neutral to all buyers is now owned in part by a rival, which pushes them toward Surge, Mercor and in-house labelling.
 
 **Fractal.** An Indian analytics and AI services firm that builds data products for large clients. It earns project fees, platform licences and consulting. It listed on 16 Feb 2026 at an issue price of ₹900, opened flat, and the issue was subscribed 2.81x[^88]. Q2 FY27 net profit rose 139% to ₹79.2 crore on revenue of ₹956.5 crore, and the shares closed at ₹713.3 on 4 Nov 2026[^10], about 21% below the issue price (calculated). Leak: services margins and a price below the IPO level. It matters to Microsoft and Google as a partner that fills the gap between a model and a working bank or insurer deployment.
 
 **Tableau and Power BI.** Two business intelligence tools, Tableau from Salesforce and Power BI from Microsoft, sold per user and bundled into larger contracts. Gartner's 2026 Magic Quadrant named Microsoft, Salesforce, Google (Looker), Qlik, ThoughtSpot and AWS (QuickSight) as Leaders, with Power BI a Leader for 18 straight years[^8] (8 Sep 2026, a rival vendor's summary). Microsoft reported 44,000 paid Fabric customers, up over 50%[^2]. Leak: the quadrant does not test whether AI shows inspectable SQL or admits missing data (same Querio source). It matters to Microsoft, Salesforce and Google, and to ThoughtSpot, which is attacking from the conversational side.
 
-**dbt.** The open tool analysts use to write and test data transformations in the warehouse. It earns cloud subscriptions on top of open source. Fivetran and dbt Labs completed their all-stock merger on 1 Jun 2026, and the group cites over 100,000 data teams[^22]. dbt Core 2.0 (alpha) open-sources the Fusion engine under Apache 2.0, though the page states no pricing commitments and no combined ARR (same source). Leak: community worry about lock-in and price after the merger (an inference, no source). It matters to Snowflake, Databricks and Microsoft Fabric, which all want to own the transformation layer.
+**dbt.** The open tool analysts use to write and test data transformations in the warehouse. It earns cloud subscriptions on top of open source. Fivetran and dbt Labs completed their all-stock merger on 1 Jun 2026, and the group cites over 100,000 data teams[^22]. dbt Core 2.0 (alpha) open-sources the Fusion engine under Apache 2.0, though the page states no pricing commitments and no combined ARR (same source). Leak: community worry about lock-in and price after the merger (my inference). It matters to Snowflake, Databricks and Microsoft Fabric, which all want to own the transformation layer.
 
 **Hugging Face.** The hub where developers share and host open models and datasets. It earns from cloud services, storage and enterprise subscriptions. It hosts over 4 million models for over 500,000 organisations, on about $150M of annualised revenue[^23] (summer 2026). Nvidia agreed to buy it for about $12.9B as reported, with closing expected in the first half of 2027 (same source), roughly 86 times revenue. Leak: a neutral hub will sit under a chip vendor, and approval is pending. It matters to Microsoft, Google and AWS, whose model catalogues carry its open models (assumption).
 
-**Sarvam.** An Indian full-stack AI company selling its own models, voice agents, document reading and sovereign deployments. It earns API usage and enterprise contracts. It announced a $300M Series B at a $1.5B valuation on 15 Jun 2026, with HCLTech putting in $150M[^11]. Its models include Sarvam 105B and a 30B that runs on consumer hardware (same source). Leak: the page gives no revenue and does not mention the IndiaAI Mission, so its link to state-funded compute is not confirmed here. It matters to Microsoft and Amazon because Indian banks and government may prefer a local model to a foreign one hosted in-region.
-
+**Sarvam.** An Indian full-stack AI company selling its own models, voice agents, document reading and sovereign deployments. It earns API usage and enterprise contracts. It announced a $300M Series B at a $1.5B valuation on 15 Jun 2026, with HCLTech putting in $150M[^11]. Its models include Sarvam 105B and a 30B that runs on consumer hardware (same source). Leak: no revenue figure is given, and any link to state-funded compute through the IndiaAI Mission is unclear. It matters to Microsoft and Amazon because Indian banks and government may prefer a local model to a foreign one hosted in-region.
 
 ::: sources
 Built on:

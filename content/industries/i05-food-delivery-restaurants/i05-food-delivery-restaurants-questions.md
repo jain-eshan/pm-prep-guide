@@ -19,13 +19,9 @@ tags: [industry-playbook, food-delivery]
 
 Part of the [Food delivery and restaurants](#i05-food-delivery-restaurants) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books report for this industry, in this guide's wording. "Asked at" states what the book says; HB25 pages 109 to 111 are the handbook's own practice lists, not reported interviews. Casebook rows are practice cases.
+The "Asked at" column names the company where a candidate reported the question. Rows from casebooks and practice lists say so.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -245,7 +241,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B5. A labelling system for Uber Eats items (design, taxonomy). Also Q17 in the bank.** BTC Handbook 2026 p.94[^15], listed in the Uber block, round 2, as reported.[^15]
 - *Asked.* Design the label taxonomy, the fields captured and the rules, with a vegan burger at McDonald's as the example.
 - *Structure.* Goal and users (diner, restaurant, search team). Entity model: item, variant, add-on. Label layers: dietary, allergen, cuisine, dish type, spice, portion. Source of truth: restaurant input with validation, plus model suggestions. Conflict rules (a vegan burger with cheese add-on). Metrics: search success, filter use, complaints on wrong labels.
-- *Bring.* Menu data is an onboarding problem more than an AI problem. Veg-marker rules not confirmed. FSSAI licence and hygiene display advisory.[^16]
+- *Bring.* Menu data is an onboarding problem more than an AI problem. FSSAI licence and hygiene display advisory.[^16]
 - *Strong looks like.* Clear fields and rules for edge cases. Trap: a flat tag list with no precedence.
 
 **B6. A photo-evidence feature in Swiggy disputes (metrics, strategy). Also Q36 in the bank.** BTC Handbook 2026 p.94[^15], listed in the Uber block, round 2, as reported.[^15]
@@ -299,14 +295,14 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B14. Break-even pay for a Swiggy delivery agent (estimation). Also Q33 in the bank.** BTC Handbook 2026 p.131[^27], eGovernment Foundations, round 1 (APM), as reported.[^27]
 - *Asked.* How much must a delivery agent be paid to break even on costs?
 - *Structure.* Costs per day: fuel, vehicle wear, phone and data, insurance, platform and tax items. Convert to cost per hour. Hours worked and orders per hour. Break-even pay per order is cost per hour divided by orders per hour; add a living wage on top.
-- *Bring.* A search turned up no verified per-order rider pay figure; label all numbers assumption. Rider time is the scarce resource at peak.[^1] GST of 18% applies to the delivery service.[^28]
+- *Bring.* Label all rider pay numbers as assumptions. Rider time is the scarce resource at peak.[^1] GST of 18% applies to the delivery service.[^28]
 - *Strong looks like.* Bottom-up on one unit. Trap: ignoring idle time.
 
 **B15. Drop in Swiggy's ARPDAU (RCA). Also Q7 in the bank.** BTC Handbook 2026 p.135[^29], Media.net, round 3, as reported.[^29]
 - *Asked.* Why did ARPDAU fall? The round also covered a conversion-rate graph over time and reducing conversion time.
 - *Structure.* Define ARPDAU: revenue divided by daily active users. Split numerator (commission, fees, ads, discounts) and denominator (DAU mix, new users). Check mix shift to cheap orders. Segment by city and cohort. Validate each cause.
 - *Bring.* Short, cheap orders (Bolt, 99 Store) are over 25% of volume, which lowers basket size.[^1] Take rate 26.1%, lifted by ads. Notes: platform fee and discount changes move revenue per user.
-- *Strong looks like.* Naming mix shift, not only a fall in spend. Trap: treating DAU growth as bad news.
+- *Strong looks like.* Naming mix shift as well as a fall in spend. Trap: treating DAU growth as bad news.
 
 **B16. Drop in new customers for Swiggy (RCA). Also Q5 in the bank.** BTC Handbook 2026 p.137[^30], Navi, round 1 (Associate Manager, Analytics), as reported.[^30]
 - *Asked.* New customers are falling; the candidate found value drivers and proposed fixes. Round 4 was similar.
@@ -347,7 +343,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B22. Starbucks coffees sold in India per day (estimation).** BTC Handbook 2026 p.157[^38], Nium, round 2, as reported.[^38]
 - *Asked.* Estimate the number of coffees Starbucks sells in India per day.
 - *Structure.* Bottom-up: stores, customers per store per day, coffee share of orders. Cross-check top-down: urban café-goers times visit frequency times share. Peak versus average, weekday versus weekend.
-- *Bring.* Starbucks global base: 41,607 stores, comparable sales up 7.2% (Q4 FY26).[^39] India figures not found; all India inputs are assumptions. Mobile ordering is a channel.
+- *Bring.* Starbucks global base: 41,607 stores, comparable sales up 7.2% (Q4 FY26).[^39] All India inputs are assumptions. Mobile ordering is a channel.
 - *Strong looks like.* The note on this round: be foolproof with clarifying questions. Trap: skipping the cross-check.
 
 **B23. PM at Zomato: "What should you do?" (design, open).** BTC Handbook 2026 p.158[^40], Razorpay, round 3, as reported.[^40]
@@ -473,7 +469,6 @@ A: Eternal's going-out business: NOV ₹3,259 crore (+58%), adjusted EBITDA minu
 Q: Name the Bengaluru restaurants' demands.
 A: No auto-deductions after complaints, no loss on cancellations after prep, no ads without consent, itemised settlements, no discounts without consent, and a relationship manager.[^17]
 :::
-
 
 ::: sources
 Built on:

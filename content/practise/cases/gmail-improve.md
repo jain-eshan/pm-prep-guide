@@ -25,18 +25,18 @@ answer_status: none
 
 # Improve Gmail
 
-After this case you can narrow the widest prompt there is to one goal, one user and one problem, and defend a pick against what Gmail already ships. It takes 45 minutes: read the prompt, close the page and answer out loud for 35 to 40, then work through the guide. A friend playing the interviewer opens the kit; you do not.
+"Improve Gmail" is about as wide as a prompt gets, and Google may already have built the first idea you think of. You'll practise narrowing it to one goal, one user and one problem, and defending a pick against what Gmail already ships. It takes 45 minutes: read the prompt, close the page and answer out loud for 35 to 40, then work through the guide. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "How would you improve Gmail?"
 
-**Setting.** Gmail, Google's email product. Reported on Aced by candidates at Google, Stripe, Meta and Monday.[^1] Give yourself 45 minutes, the length of a typical big-tech product case. The [Google ecosystem brief](#i07-google-ecosystem) covers how Google's products feed each other.
+**Setting.** Gmail, Google's email product. Reported on Aced by candidates at Google, Stripe, Meta and Monday.[^1] Take 45 minutes, the length of a typical big-tech product case. If you want to see how Google's products feed each other, read the [Google ecosystem brief](#i07-google-ecosystem).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. This case has no numbers: if they ask for a real statistic, say "Use whatever you believe." The facts below are invented for this case, except the news item, which is real. Play a calm interviewer who asks "why" after most claims.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. This case has no numbers: if they ask for a real statistic, say "Use whatever you believe." The facts below are invented for this case, except the news item, which is real. Play a calm interviewer who asks "why" after most claims.
 
 | If they ask about | Tell them |
 |---|---|
@@ -61,19 +61,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- After the pick: "The Gemini team cannot give you any capacity for the next two quarters." A strong candidate re-scopes to a version that needs no new model work and keeps the same problem. If their pick used no AI, use "Legal says nothing may read message bodies for this user group" instead.
+- After the pick: "The Gemini team cannot give you any capacity for the next two quarters." A strong candidate keeps the same problem and re-scopes to a version that needs no new model work. If their pick used no AI, use "Legal says nothing may read message bodies for this user group" instead.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you can turn the widest possible prompt into one goal, one user and one problem, then defend a pick that Google is not already shipping.
+With a prompt this wide, the interviewer is watching how you narrow it. They want one goal, one user and one problem, and then a pick you can defend because Google isn't already shipping it.
 
 ### 2. The shape of a good answer
 
@@ -81,20 +81,20 @@ Whether you can turn the widest possible prompt into one goal, one user and one 
 |---|---|---|
 | Clarify and plan | Which user, platform and constraints change what I build? | About a tenth |
 | Mission and goal | What is Gmail for, and which one goal do I chase here? | About a tenth |
-| Users | Who sends and receives, and which behaviour-based group hurts most? | About a fifth |
-| Problems | What does a day in this person's inbox look like, and where does it bite? | About a fifth |
+| Users | Who sends and receives, and which group, split by behaviour, has the worst time? | About a fifth |
+| Problems | What does a day in this person's inbox look like, and where does it go wrong? | About a fifth |
 | Solutions | Which ideas work in different ways, which wins, and how does it work behind the screen? | About a quarter |
 | Metrics and risks | What number mirrors the problem, and what must not get worse? | About a seventh |
 | Close | Can I say what Gmail ships first, for whom, and what changes in the inbox they open tomorrow? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| The goal | Engagement, retention, acquisition or monetisation | One goal tied to Gmail's position, with a reason the others lose |
-| How to cut users | By age or job, or by how they handle their inbox | Behaviour cuts that do not overlap, so the pick changes what you build |
-| AI or not | Lead with a Gemini feature, or start from data Gmail already has | The cheapest mechanism that solves the problem, with a plan for when it is wrong |
-| Where to stand against what ships | Ignore it, copy it, or build where it does not reach | A clear view of what exists and a gap your user falls into |
+| The goal | Engagement, retention, acquisition or monetisation | One goal tied to Gmail's position, with a reason you left the others |
+| How to split users | By age or job, or by how they handle their inbox | You split by behaviour, the groups don't overlap, and your pick changes what you build |
+| AI or not | Lead with a Gemini feature, or start from data Gmail already has | It's the cheapest mechanism that solves the problem, and you have a plan for when it is wrong |
+| Where to stand against what ships | Ignore it, copy it, or build where it does not reach | You know what exists, and your user falls into a gap it leaves |
 
 ### 4. Numbers worth reaching for
 
@@ -104,14 +104,14 @@ Whether you can turn the widest possible prompt into one goal, one user and one 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to commit to one goal, then group people by how they handle their inbox and ask what that group is afraid of losing before naming any feature. They tend to choose a first version that is cheap to build and safe on privacy, and leave the hardest cases for later. They say how the feature behaves when it is wrong and where it sits next to what Gmail already ships. They steer clear of a metric like time in app, which can rise when the product gets worse.
+Strong answers tend to commit to one goal, then group people by how they handle their inbox and ask what that group is afraid of losing before any feature comes up. The first version they choose is cheap to build and safe on privacy, and the hardest cases wait for later. They say how the feature behaves when it's wrong and how it fits next to what Gmail already ships. They steer clear of a metric like time in app, which can rise when the product gets worse.
 
 ### 6. Traps
 
 - Proposing something Gmail already has: check search, tabs, summaries and suggested replies before you pitch.
-- Carrying two goals forward: pick one and say what you are not optimising for.
+- Carrying two goals forward: pick one and say what you're not optimising for.
 - "The AI will handle it": say what the system reads, what it returns and what is checked before the user sees it.
-- Opens or replies as the North Star: a good summary can lower opens. Mirror the problem instead.
+- Opens or replies as the North Star: a good summary can lower opens, so measure the problem itself.
 - Forgetting a fact you were given: if the interviewer told you something, use it or say why not.
 
 ### 7. Check yourself after you try it
@@ -119,23 +119,23 @@ Strong answers tend to commit to one goal, then group people by how they handle 
 - Did I state a one-line mission and one goal with a reason?
 - Did my segments not overlap, and did I pick one on a criterion?
 - Did I say the problem in one sentence with no fix inside it?
-- Did my ideas differ in how they work, not only in name (a smart filter, a smart inbox, a smart label)?
+- Did my ideas differ in how they work, or only in name (a smart filter, a smart inbox, a smart label)?
 - Did I explain the mechanism, including what happens when it is wrong?
 - Did my North Star measure the problem I picked, with a cap on wrong items shown?
-- Did I say how my idea sits next to what Gmail already ships?
+- Did I say how my idea fits next to what Gmail already ships?
 :::
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Gmail should increase engagement" | A goal tied to Google's position, and a view on why now given what Gmail ships |
-| User-centricity | "Professionals, students and seniors" | Behaviour-based groups, one pick, and a pain that feels found rather than assumed |
-| Product taste | A smart filter, a smart inbox and a smart label | Ideas that differ in how they work, rejected for precise reasons, and one first version |
-| Metrics | Opens, time in app or replies sent | A metric that mirrors the problem, a baseline source, a guardrail with a threshold |
-| Communication | Lists ideas and asks if this is right | Signposts each stage, holds the pick under the flip, closes answer first |
+| User-centricity | "Professionals, students and seniors" | Groups based on behaviour, one pick, and a pain that sounds like a real person's |
+| Product taste | A smart filter, a smart inbox and a smart label | Ideas that differ in how they work, turned down for precise reasons, and one first version |
+| Metrics | Opens, time in app or replies sent | A metric that follows the problem, a baseline source, a guardrail with a threshold |
+| Communication | Lists ideas and asks if this is right | Signposts each stage, keeps the pick when the constraint changes, and closes with the answer first |
 
 ::: sources
 Built on:

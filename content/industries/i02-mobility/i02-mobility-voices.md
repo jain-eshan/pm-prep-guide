@@ -19,10 +19,6 @@ tags: [industry-playbook, mobility]
 
 Part of the [Mobility and ride-hailing](#i02-mobility) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators
 
 - **Dan Hockenmaier.** Wait time is the liquidity metric, with a click around four to five minutes[^1]. Early on, Uber lost money on every drive[^2]. Use it to justify why a PM looks at wait time before price.
@@ -34,7 +30,6 @@ Researched Oct to Nov 2026 from public sources.
 - **M.S. Shanmugavel, Namma Yatri.** "We were prepared for a zero-commission model from day one."[^9] (Rest of World, Aug 2025). Use it to answer whether a fee model is a strategy or a feature.
 - **Saurav Kumar Chachan, Redseer.** Said in the same piece that every platform will be fighting for the same pool of drivers, which is the multi-homing point in an analyst's words[^9].
 - **The Ken, Daybreak podcast.** An episode titled "Rapido broke the ride-hailing duopoly. Now it's coming for Zomato and Swiggy" exists on the-ken.com. It is audio with no transcript available, so its content is not used here.
-
 
 ::: sources
 Built on:

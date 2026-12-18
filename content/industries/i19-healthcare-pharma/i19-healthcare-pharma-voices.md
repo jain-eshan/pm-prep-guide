@@ -19,10 +19,6 @@ tags: [industry-playbook, healthtech-and-pharma]
 
 Part of the [Healthcare and pharma](#i19-healthcare-pharma) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 Eight views from people who run Indian e-pharmacy, consultation, hospital-digital and fitness businesses, plus the heads of Epic, Hims and Hers and Eli Lilly. Read on 17 Nov 2026. No timestamps exist for article-based items.
@@ -48,8 +44,7 @@ Eight views from people who run Indian e-pharmacy, consultation, hospital-digita
 - Pfizer Q3 2026, 3 Nov 2026 (listing only, no Bourla quote read): revenue $16.6 billion, flat; 2026 revenue guidance raised to $62 to 64 billion; the page did not mention Metsera, MFN or TrumpRx.[^15]
 - The Ken, "Pharmeasy's mis-selling puts its 3.9 million customers' health at risk", 6 May 2024 (older, subscriber article): PharmEasy had about 3.9 million transacting users and Rs 6,644 crore revenue in FY23; former pharmacists described daily targets to sell private-label supplements and generics at 40 to 90 percent margin; the company had just raised Rs 1,804 crore at a 90 percent valuation cut. The Ken's 2026 Tata 1mg piece gives PharmEasy's last priced valuation as $710 million against a $5.6 billion peak in 2021 and Thyrocare bought in 2021.[^16]
 - Epic UGM, relayed quote: Carl Dvorak read a line from Sue Sheridan of Patients for Patient Safety US: "Clinicians adopt AI at the speed of trust. Patients adopt it at the speed of desperation." Useful for an AI-in-care adoption answer.[^8]
-- Entrackr, 11 Mar 2026 (snippet page): former Union Health Secretary C.K. Mishra joined Practo's board.[^17]
-
+- Entrackr, 11 Mar 2026: former Union Health Secretary C.K. Mishra joined Practo's board.[^17]
 
 ::: sources
 Built on:

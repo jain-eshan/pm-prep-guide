@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-11
-summary: "How cloud, developer tools and security make money, why AI is moving prices from seats to usage, who the players are, and the questions you will get."
+summary: "How cloud, developer tools and security make money, why AI is moving prices from seats to usage, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i12-dev-tools-cloud-security
@@ -16,19 +16,16 @@ tags: [industry-playbook, developer-tools-and-cloud]
 
 # Dev tools, cloud and security
 
-Read this before any interview at a cloud, developer tool or security company, or any case about AI coding prices, outages or winning developers. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+In cloud, developer tools and security, the person using the product often isn't the one who signs for it. You'll get questions from both sides: why IT admins can't find an integration, and whether a coding assistant should charge by the seat when its AI costs more than the seat. It takes about 15 minutes to read this brief, which covers how the money moves, who earns what, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
 - **The job:** let a company run software without owning the machines, the build pipeline or the defences. Cloud rents computers and storage, developer tools turn ideas into running code, and security products watch and block.
 - **The money:** companies commit to cloud spend for a discount, developers and teams pay per seat (per user), and more of it is metered by use. AWS (Amazon Web Services) sold $46.0 billion in the July to September 2026 quarter at a 38.7% operating margin (calculated).[^1]
-- **The fight now:** who gets paid for AI work: the cloud that hosts the model, the tool that writes the code, or the lab that makes the model.
-- **Say in an interview:** name the meter (the unit the customer pays by) before the feature. It may be a spend commitment, a seat, a token (a chunk of text a model reads or writes), a host (one monitored server) or an event. Then say who signs: the chief information officer (CIO), the engineering head, the chief information security officer (CISO), or a developer with a card.
-- **Anchors:** BrowserStack and Postman from India's developer tools; AWS, Microsoft Azure and Google Cloud; GitHub Copilot, Cursor and Datadog. Sister briefs: [B2B SaaS](#i11-b2b-saas-collaboration-crm) (software sold to businesses), [data and enterprise AI](#i13-data-analytics-enterprise-ai), [ad tech](#i15-adtech-martech) and [payments and UPI](#i01-payments-upi), where Razorpay and PhonePe are cloud buyers.
+- **What's changing:** it isn't settled who gets paid for AI work. It could be the cloud that hosts the model, the tool that writes the code, or the lab that makes the model.
+- **Companies to know:** BrowserStack and Postman from India's developer tools; AWS, Microsoft Azure and Google Cloud; GitHub Copilot, Cursor and Datadog. Related briefs: [B2B SaaS](#i11-b2b-saas-collaboration-crm) (software sold to businesses), [data and enterprise AI](#i13-data-analytics-enterprise-ai), [ad tech](#i15-adtech-martech) and [payments and UPI](#i01-payments-upi), where Razorpay and PhonePe are cloud buyers.
+
+Before I talked about any feature, I'd name the meter, which is the unit the customer pays by. It may be a spend commitment, a seat, a token (a chunk of text a model reads or writes), a host (one monitored server) or an event. After that I'd say who signs, because a chief information officer (CIO), an engineering head, a chief information security officer (CISO) and a developer with a card all buy differently.
 
 ## How the money flows
 
@@ -53,11 +50,11 @@ steps:
 | Security subscriptions | CISOs | CrowdStrike: $5.84 billion of annual recurring revenue (ARR, the yearly value of running subscriptions), up 25%, reported August 2026[^7] |
 | Marketplace fee | Software vendors | AWS takes 3% on public software listings, and 3%, 2% or 1.5% on private deals by size (January 2024); Microsoft takes a flat 3% (July 2026)[^8][^9] |
 
-The one sentence to remember: **a flat seat is easy to sell, but an AI agent (software that carries out a task on its own) can run for hours and cost more than the seat earns.** A meter follows cost and can give the buyer a surprise bill.
+**A flat seat is easy to sell, but an AI agent (software that carries out a task on its own) can run for hours and cost more than the seat earns.** Charging by use keeps price in line with cost, though it can give the buyer a surprise bill.
 
-In a case, write margin per seat as seat price plus overage (extra usage billed) minus inference cost (the cost of running the model). As an invented example, a $19 seat that costs $25 to serve loses $6 a month. A good design is often a seat with included credits, a budget cap the admin controls and a clear overage rate.
+In a case, I'd write margin per seat as seat price plus overage (extra usage billed) minus inference cost (the cost of running the model). As an invented example, a $19 seat that costs $25 to serve loses $6 a month. A good design is often a seat with included credits, a budget cap the admin controls and a clear overage rate.
 
-The cash is in capex (spending on long-lived things such as chips and buildings). In late October 2026 Amazon expected about $220 billion for 2026, and Alphabet, Google's parent, guided $195 to 205 billion.[^1][^10] Microsoft trimmed its 2026 outlook to about $170 billion from $175 billion.[^11][^12]
+The cash goes into capex (spending on long-lived things such as chips and buildings). In late October 2026 Amazon expected about $220 billion for 2026, and Alphabet, Google's parent, guided $195 to 205 billion.[^1][^10] Microsoft trimmed its 2026 outlook to about $170 billion from $175 billion.[^11][^12]
 
 ## The players
 
@@ -81,14 +78,14 @@ In the July to September 2026 quarter, world spending on cloud infrastructure wa
 
 - **Cost per user.** GitHub moved Copilot to credits billed by tokens on 1 June 2026.[^23] Cursor cut its yearly Teams seat price and added a $120 premium tier with five times the usage.[^24] In July 2026 Cursor also launched a ₹649 a month plan for India, without the OpenAI and Anthropic top models.[^25]
 - **One failure, many customers.** A fault in AWS's address system (DNS) took its us-east-1 region down for about 14 and a half hours on 19 to 20 October 2025.[^26] Nine days later a bad configuration change hit Azure for about 8 hours.[^27]
-- **Stolen keys and poisoned code.** On 19 May 2026 attackers used stolen tokens (here, login keys) to publish 639 bad versions of 323 npm packages (shared JavaScript code) in about an hour.[^28] Every integration you ship is a way in.
+- **Stolen keys and poisoned code.** On 19 May 2026 attackers used stolen tokens (here, login keys) to publish 639 bad versions of 323 npm packages (shared JavaScript code) in about an hour.[^28] Every integration you ship gives an attacker another way in.
 - **Trust in generated code.** In a July 2025 survey 46% of developers distrusted the accuracy of AI output; in India 56% trusted it.[^29] A 2025 trial by METR, a research group, found experienced developers 19% slower with AI, and its 2026 follow-up pointed to a speed-up, but METR called that data unreliable.[^30]
 - **The clock after a breach.** CERT-In, India's cyber incident agency, expects a report within six hours.[^31] The Digital Personal Data Protection (DPDP) Rules add a detailed report within 72 hours, with core duties due about mid-2027 as notified.[^32]
-- **Switching rules.** The EU Data Act bans charges for switching cloud from 12 January 2027.[^33] Lock-in then rests more on data, identity and committed spend.
+- **Switching rules.** The EU Data Act bans charges for switching cloud from 12 January 2027.[^33] After that, what keeps a customer is more about data, identity and committed spend.
 
 ## Metrics that matter
 
-For a developer tool, a good north star, the one number that shows users getting value, is **weekly active developers who complete a task with the tool**.
+For a developer tool, I'd use **weekly active developers who complete a task with the tool** as the north star, the one number that shows users getting value.
 
 ```diagram
 type: tree
@@ -106,24 +103,24 @@ tree: |
       Review time on each pull request (a change sent for review)
 ```
 
-Use the tree like this: if accepted suggestions rise but releases do not, go down the "work that survives" branch and check whether defects and review queues have grown.
+If accepted suggestions rise but releases don't, go down the "work that survives" branch and check whether defects and review queues have grown.
 
 Guardrails: inference cost per task, incidents and leaked secrets, rate-limit complaints (users blocked by usage caps) and surprise-bill tickets. For cloud, watch availability and how much backlog turns into revenue. For security, watch false alarms, time to detect and outages your own product causes.
 
 ## Questions you will get
 
-The [questions page](#i12-dev-tools-cloud-security-questions) has them all, with sources and a way into each. Anything marked practice comes from a handbook's list or this guide, not a reported interview.
+The first seven were reported by candidates, the next two come from a handbook's practice list, and the pricing one at the end is mine, for practice. The [questions page](#i12-dev-tools-cloud-security-questions) has them all, with sources and a way into each.
 
-1. **"IT admins cannot discover integrations on the Okta Integration Network, so usage is low. Fix it."** Reported: Okta, Product Manager, round 1.[^34] Way in: walk search, browse, trust, install and first use, and find the step that breaks.
-2. **"IT admins drown in suspicious-login notifications. Design the fix, then verify and rank it."** Reported: Okta, Product Manager, round 3.[^35] Way in: how many alerts, how many matter, and which number proves you did not hide a real attack.
-3. **"Microsoft makes multi-factor sign-in (MFA) mandatory on Office 365. How can an identity vendor use that?"** Reported: Okta, Product Manager, round 1.[^36] Way in: find what the mandate leaves uncovered, such as a company's other apps.
-4. **"A new API vulnerability appears in the middle of a big sale. What do you do?"** Reported: Okta, Product Manager, round 2 (engineering manager).[^34] Way in: is it being exploited, what is exposed, contain, then decide with the business owner whether to keep selling.
-5. **"Improve the market share of Microsoft Authenticator."** Reported: Microsoft, Product Manager, round 1, a live 45-minute case.[^37] Way in: define which share first, such as company users, then pick one pain.
-6. **"Google Chrome ships a Jira plug-in like yours. Should BrowserStack chase it?"** Reported: BrowserStack, Associate Product Manager, round 1.[^38] Way in: separate a feature from a platform and start at the company's vision.
-7. **"Pitch a BrowserStack product to a client, then keep an existing customer from switching."** Reported: BrowserStack, Senior Associate Product Strategy, round 2.[^39] Way in: tie the pitch to the client's release pain, and name the warning signs of churn.
-8. **"Errors from customer integrations on your API tripled overnight while your uptime is flat."** Handbook practice list.[^40] Way in: split errors by customer, version and error type; the fault may sit outside your dashboard.
-9. **"You add an AI feature with real, variable cost. Bundle it or price it separately?"** Handbook practice list.[^41] Way in: estimate cost per task and how use spreads across accounts.
-10. **"Agent sessions cost more than the seat. How should a coding assistant price them?"** This guide's practice prompt. Way in: price the thing that drives cost, and give the admin a cap.
+1. **"IT admins cannot discover integrations on the Okta Integration Network, so usage is low. Fix it."** Reported at Okta, Product Manager, round 1.[^34] You've been told it's discovery, but check. Walk through search, browse, trust, install and first use, and find the step that breaks.
+2. **"IT admins drown in suspicious-login notifications. Design the fix, then verify and rank it."** Reported at Okta, Product Manager, round 3.[^35] Ask how many alerts there are and how many matter. You'll also need a number that proves you didn't hide a real attack.
+3. **"Microsoft makes multi-factor sign-in (MFA) mandatory on Office 365. How can an identity vendor use that?"** Reported at Okta, Product Manager, round 1.[^36] Find what the mandate leaves uncovered, such as a company's other apps.
+4. **"A new API vulnerability appears in the middle of a big sale. What do you do?"** Reported at Okta, Product Manager, round 2 (engineering manager).[^34] Find out whether it's being exploited and what is exposed, and contain it. Then decide with the business owner whether to keep selling.
+5. **"Improve the market share of Microsoft Authenticator."** Reported at Microsoft, Product Manager, round 1, a live 45-minute case.[^37] I'd settle which share we mean, such as company users, then pick one pain.
+6. **"Google Chrome ships a Jira plug-in like yours. Should BrowserStack chase it?"** Reported at BrowserStack, Associate Product Manager, round 1.[^38] Start from the company's vision, and ask whether Chrome has built a feature or a platform.
+7. **"Pitch a BrowserStack product to a client, then keep an existing customer from switching."** Reported at BrowserStack, Senior Associate Product Strategy, round 2.[^39] Tie the pitch to whatever hurts when the client ships a release. For the second half, name the warning signs of churn.
+8. **"Errors from customer integrations on your API tripled overnight while your uptime is flat."** From the practice list.[^40] Split errors by customer, version and error type. The fault may be somewhere your dashboard doesn't look.
+9. **"You add an AI feature with real, variable cost. Bundle it or price it separately?"** From the practice list.[^41] Estimate the cost per task and how use spreads across accounts before you take a side.
+10. **"Agent sessions cost more than the seat. How should a coding assistant price them?"** I'd price the thing that drives the cost, and give the admin a cap.
 
 ## Go deeper
 

@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: spot-checked
 as_of: 2026-11-03
-summary: "How 10-minute delivery makes money, why orders per store decide it, who the players are, and the questions you will get."
+summary: "How 10-minute delivery makes money, why orders per store decide it, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i04-quick-commerce-grocery
@@ -16,23 +16,20 @@ tags: [industry-playbook, quick-commerce]
 
 # Quick commerce and grocery
 
-Read this before any interview at a quick commerce company, or any case about dark stores, late orders or delivery fees. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+One candidate was told that Instamart orders in Mumbai had been down for two weeks, and was asked to find the cause and fix it. It's hard to answer that from the app alone, because most of what goes wrong in quick commerce happens in a small warehouse the customer never sees. Give this brief about 15 minutes. You'll get how the money moves, who earns what, what PMs here worry about, and the questions you're likely to face. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** sell the "I need it now and I do not want to go out" moment. The product is a promise of time. The shelf is a dark store, a small warehouse customers cannot enter, 1 to 3 km from dense demand with 4,000 to 8,000 items.[^1]
+- **The job:** sell to the person who needs something now and doesn't want to go out. They're paying for a promise of time. The shelf is a dark store, a small warehouse customers cannot enter, 1 to 3 km from dense demand with 4,000 to 8,000 items.[^1]
 - **The money:** goods margin or commission, ads and brand fees, plus small customer fees that mostly cover the rider. One leader makes a thin profit. In the September 2026 quarter Blinkit earned ₹184 crore of adjusted EBITDA (operating profit before some non-cash costs) on ₹20,940 crore of net order value (orders after discounts), while Instamart lost ₹895 crore.[^2][^3]
-- **The fight now:** store density and owning the stock. Blinkit already owns its inventory, Swiggy plans to move Instamart over by mid Q3 FY27 (the quarter from October to December 2026), and Flipkart and Amazon are adding stores fast.
-- **Say in an interview:** orders per store per day decide whether a store covers its costs. Profit comes from ads and a better product mix, not the delivery fee. "Faster" is no longer the default answer, because speed claims now carry legal and safety limits.
-- **Anchors:** Blinkit, Swiggy Instamart, Zepto and BigBasket. Food delivery is in the [food delivery](#i05-food-delivery-restaurants) brief.
+- **What's changing:** companies are racing to add stores and to own their stock. Blinkit already owns its inventory, Swiggy plans to move Instamart over by mid Q3 FY27 (the quarter from October to December 2026), and Flipkart and Amazon are adding stores fast.
+- **Companies to know:** Blinkit, Swiggy Instamart, Zepto and BigBasket. Food delivery is in the [food delivery](#i05-food-delivery-restaurants) brief.
+
+With a minute to explain quick commerce, I'd talk about orders per store per day, because that decides whether a store covers its costs. The profit comes from ads and a better product mix, and the delivery fee does little. I also wouldn't propose "faster" by default any more, because speed claims now carry legal and safety limits.
 
 ## How the money flows
 
-One order is six hand-offs inside a few minutes, and the delays that matter are mostly inside the store.
+One order goes through six steps in a few minutes, and the delays that matter are mostly inside the store.
 
 ```diagram
 type: flow
@@ -54,9 +51,9 @@ steps:
 | Warehousing, packaging, last mile | Brands | Zepto: ₹2,779.84 crore in FY26[^6] |
 | Platform fees and subscriptions | Customer | Zepto: ₹564.17 crore of platform services and ₹28.31 crore of subscriptions in FY26[^6] |
 
-The one sentence to remember: **groceries bring the order, and ads and mix make the profit.** The hard cost is delivery. Zepto's delivery and handling cost was ₹45.74 per order in FY26 (the year to March 2026) against ₹45.80 a year earlier, even as orders roughly doubled.[^6] It falls only if each rider does more orders an hour.
+**Groceries bring the order, and ads and mix make the profit.** The hard cost is delivery. Zepto's delivery and handling cost was ₹45.74 per order in FY26 (the year to March 2026) against ₹45.80 a year earlier, even as orders roughly doubled.[^6] It falls only if each rider does more orders an hour.
 
-The break-even is one line of arithmetic. With fixed cost F per store per day and contribution c per order (what an order leaves after its own costs), a store breaks even at F divided by c orders. Ads and mix raise c, density raises orders. No company discloses store-level rent or payback, so in a case, state your assumptions.
+You can work out break-even in one line. With fixed cost F per store per day and contribution c per order (what an order leaves after its own costs), a store breaks even at F divided by c orders. Ads and mix raise c, and density raises orders. No company discloses store-level rent or payback, so say your assumptions out loud in a case.
 
 ## The players
 
@@ -71,16 +68,16 @@ The break-even is one line of arithmetic. With fixed cost F per store per day an
 
 Full breakdowns: [Blinkit](#i04-quick-commerce-grocery-companies~blinkit), [Swiggy Instamart](#i04-quick-commerce-grocery-companies~swiggy-instamart), [Zepto](#i04-quick-commerce-grocery-companies~zepto) and [BigBasket](#i04-quick-commerce-grocery-companies~bigbasket). [Short cards](#i04-quick-commerce-grocery-companies~short-cards) for 9 more.
 
-Blinkit is the leader on every operating measure. Splitting FY26 orders among the three specialists gives Blinkit about 47%, Zepto 33% and Instamart 21%, calculated from company figures and not a market share study.[^11] No independent value share for the September 2026 quarter was found.
+Blinkit leads on nearly every operating measure, though Zepto has the most orders per store. If you split FY26 orders among the three specialists, Blinkit has about 47%, Zepto 33% and Instamart 21%. That's a calculation from company figures and not a market share study, so describe it that way.[^11]
 
 ## What PMs here worry about
 
-- **The promise.** A late order is a rider and store problem before it is an app problem. In January 2026 the labour ministry pressed companies to drop the "10-minute" claim.[^12]
-- **The shelf.** A stock-out loses the sale and teaches the customer to open a rival. Blinkit lost about 1.8% of net order value to expiry, damage and loss in the June 2026 quarter.[^13]
-- **The fee.** A fee shown late costs trust, and Zepto was fined ₹7 lakh for dark patterns in December 2025.[^14] A month earlier it had removed handling and surge fees.[^15]
-- **The rider.** Zepto averaged about 222,000 delivery partners a month in FY26, and staff attrition among operating staff was 73.2%.[^6][^7] Rider welfare is now law and policy.
-- **The margin.** Ads pay well and can still push the basket down. Distributors have also told the competition regulator that a tea pack costing a retailer ₹657 sold for ₹461 on Instamart.[^16]
-- **Rules on five fronts.** Labour, food safety, consumer protection, competition and foreign investment each change a product decision. The [primer](#i04-quick-commerce-grocery-primer) goes through them.
+- **The promise.** When an order is late, look at the rider and the store before the app. In January 2026 the labour ministry pressed companies to drop the "10-minute" claim.[^12]
+- **The shelf.** A stock-out loses the sale and teaches the customer to open a rival. Stock also goes to waste: Blinkit lost about 1.8% of net order value to expiry, damage and loss in the June 2026 quarter.[^13]
+- **The fee.** People stop trusting an app that shows a fee late, and Zepto was fined ₹7 lakh for dark patterns in December 2025.[^14] A month earlier it had removed handling and surge fees.[^15]
+- **The rider.** Zepto averaged about 222,000 delivery partners a month in FY26, and attrition among its operating staff was 73.2%.[^6][^7] Rider welfare is now written into law and policy.
+- **The margin.** Ads pay well, though they can push the basket down. Distributors have also told the competition regulator that a tea pack costing a retailer ₹657 sold for ₹461 on Instamart.[^16]
+- **Rules on five fronts.** Labour, food safety, consumer protection, competition and foreign investment rules can each change a product decision. The [primer](#i04-quick-commerce-grocery-primer) goes through them.
 
 ## Metrics that matter
 
@@ -106,22 +103,22 @@ tree: |
       Minus rider, picker, packaging, shrink and discount
 ```
 
-Guardrails: late-order rate, on-shelf availability, shrink as a share of net order value, complaints per 1,000 orders, rider attrition and the share of sponsored slots. When orders rise on discounts, the test is repeat rate at full price and contribution per order. In the tree, if orders rise and contribution falls, check discounts and rider cost first.
+Guardrails: late-order rate, on-shelf availability, shrink as a share of net order value, complaints per 1,000 orders, rider attrition and the share of sponsored slots. If orders rise on discounts, I'd look at repeat rate at full price and contribution per order before calling it growth. If orders rise and contribution falls, check discounts and rider cost first.
 
 ## Questions you will get
 
-The [questions page](#i04-quick-commerce-grocery-questions) has them all, with sources and a way into each. Practice marks a prompt from a handbook's list or this guide, not a reported interview.
+Three of these were reported by candidates: the Mumbai one, the Zepto cart one and the Instamart estimate. I've added the last one for practice, and the others come from casebooks and handbooks. The [questions page](#i04-quick-commerce-grocery-questions) has them all, with sources and a way into each.
 
-1. **"Instamart orders in Mumbai are down for two weeks. Find the cause and fix it."** Reported: Gameberry, round 1.[^17] Way in: check which stores and which hours, then stock, riders, weather and a rival's offer before the app.
-2. **"Zepto cart additions declined. Give hypotheses and size the revenue lost."** Reported in a round 1.[^18] Way in: split by category, store and new against repeat users; an empty shelf shows up as a missing add.
-3. **"Zepto delivery time breaches are rising in Bengaluru."** Casebook.[^19] Way in: time each step from order to door, including the last hundred metres at a gate.
-4. **"Instamart orders jumped 30% in a week with no campaign."** Practice.[^20] Way in: rule out a tracking change, then a rival's outage, weather or a festival.
-5. **"Basket value fell 8% while order frequency rose 15%. Is it a problem?"** Practice.[^20] Way in: compare contribution per customer per month, since smaller baskets still pay a rider each time.
-6. **"Instamart wants to add a delivery fee to a free service."** Practice.[^21] Way in: who orders small baskets, what they do at a threshold, and whether the fee beats the orders lost.
-7. **"Launch Stories on the Blinkit app."** A handbook sample question.[^22] Way in: name the job first. A shopper in a hurry may not want to browse.
-8. **"Which segment should Swiggy push among food, Instamart and Genie?"** Casebook.[^23] Way in: pick the yardstick, such as frequency or margin, before the segment.
-9. **"How many orders does Instamart get a day?"** Reported in an interview, per the XLRI casebook.[^24] Way in: households in the cities served, times share who order, times frequency, then check it against orders per store.
-10. **"Should Instamart move to owning its inventory?"** This guide's practice prompt. Way in: margin and control against working capital and spoilage; say which one you would check first.
+1. **"Instamart orders in Mumbai are down for two weeks. Find the cause and fix it."** Reported at Gameberry, round 1.[^17] Check which stores and which hours. Then go through stock, riders, weather and a rival's offer before you get to the app.
+2. **"Zepto cart additions declined. Give hypotheses and size the revenue lost."** Reported in a round 1.[^18] Split by category, store and new against repeat users. An empty shelf shows up here as a missing add.
+3. **"Zepto delivery time breaches are rising in Bengaluru."** From a casebook.[^19] Time each step from order to door, including the last hundred metres at a gate.
+4. **"Instamart orders jumped 30% in a week with no campaign."** From a handbook's practice list.[^20] I'd rule out a tracking change first, then look for a rival's outage, weather or a festival.
+5. **"Basket value fell 8% while order frequency rose 15%. Is it a problem?"** From the same list.[^20] Smaller baskets still pay a rider each time, so compare contribution per customer per month.
+6. **"Instamart wants to add a delivery fee to a free service."** Another practice prompt.[^21] Work out who orders small baskets, what they'd do at a threshold, and whether the fee beats the orders you lose.
+7. **"Launch Stories on the Blinkit app."** A handbook sample question.[^22] A shopper in a hurry may not want to browse, so say what job Stories would do before you design it.
+8. **"Which segment should Swiggy push among food, Instamart and Genie?"** From a casebook.[^23] Pick the yardstick, such as frequency or margin, before you pick the segment.
+9. **"How many orders does Instamart get a day?"** Reported in an interview, per the XLRI casebook.[^24] Take households in the cities served, the share who order and how often, then check the answer against orders per store.
+10. **"Should Instamart move to owning its inventory?"** You gain margin and control, and you take on working capital and spoilage. Say which one you'd check first.
 
 ## Go deeper
 

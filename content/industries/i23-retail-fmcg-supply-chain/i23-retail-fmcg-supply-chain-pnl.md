@@ -19,10 +19,6 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 
 Part of the [Retail, FMCG and supply chain](#i23-retail-fmcg-supply-chain) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Model P&Ls
 
 **Three ways to sell goods earn three different margins: a brand maker kept about Rs 22 of EBITDA on Rs 100 of net sales in Q2 FY27, a value hypermarket about Rs 7, and a warehouse club about $3.85 of operating income on $100 of revenue, with more than half of the club's operating income coming from membership fees.**
@@ -234,7 +230,7 @@ Ekart is a captive network whose parent is also its biggest customer, so its pri
 
 **A trucking marketplace books the whole fare as revenue and pays almost 88% of it straight back to the owner-driver, so its P&L is a 12% take rate minus the people and ads needed to find loads; Porter turned that into Rs 229 Cr of profit in FY26 because revenue grew 54% while employee cost rose 14%.**
 
-Unit and base: one trip, billed at an assumed Rs 700 (assumption, a mid-size intra-city goods trip; Porter does not disclose the average trip value[^27]). Lines are shown as a share of the billed amount, which is Porter's reported operating revenue of Rs 6,650 Cr in FY26[^28]. The accounts appear to book the gross fare because "fleet operator costs" are a large expense line; the source does not say so, so treat it as an inference. Representative per-unit numbers rescaled from company filings, not their accounts.
+Unit and base: one trip, billed at an assumed Rs 700 (assumption, a mid-size intra-city goods trip; Porter does not disclose the average trip value[^27]). Lines are shown as a share of the billed amount, which is Porter's reported operating revenue of Rs 6,650 Cr in FY26[^28]. The accounts appear to book the gross fare because "fleet operator costs" are a large expense line; the source does not say so, so this is my inference. Representative per-unit numbers rescaled from company filings, not their accounts.
 
 | Line | Per trip (Rs) | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -276,7 +272,7 @@ The margins are not comparable: a 3.4% net margin on the whole fare and a 17.6% 
 - Disintermediation: a repeat shipper and a driver who have met once can trade directly, so the platform loses the trip. The line hit is revenue; the shipper saves the 12%.
 - Empty returns: the truck often drives back with no load, so the owner-driver's real income per kilometre is lower than the fare suggests (an inference). The driver feels it and quits to a rival that offers return loads.
 - Support and disputes: damaged goods, waiting time and fare disagreements are handled by people, which sits in the employee line (Rs 324 Cr). The shipper feels a delay and the driver feels a deduction.
-- Tax on the fare: reports flagged a proposal to raise goods-transport GST on the platform's services from 5% to 18%; treat it as a proposal and check the notification[^31].
+- Tax on the fare: reports flagged a proposal to raise goods-transport GST on the platform's services from 5% to 18%; it remains a proposal[^31].
 
 **Probe in a case.**
 - Platform-share line: ask the take rate by city and vehicle class and how it moved in the last four quarters; a case that cuts the take rate to win drivers should show the trips needed to pay back.

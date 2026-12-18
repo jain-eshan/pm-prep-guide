@@ -25,18 +25,18 @@ answer_status: none
 
 # A board game app's revenue is down 20% in a month: find out why
 
-After this case you can take a revenue drop in a free-to-play game apart branch by branch and size the cause in rupees, in 30 minutes plus about 10 to score. Answer out loud before you read on. If a friend plays the interviewer, they open the kit and you do not.
+A free-to-play game earns money in several places at once, so "revenue is down" doesn't tell you much. You'll practise taking the drop apart branch by branch and sizing the cause in rupees. Give it 30 minutes, plus about 10 to score, and answer out loud before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Revenue from a casual multiplayer board game app in India is down about 20% over the last month. Find out why and tell me what you would do."
 
-**Setting.** A casual multiplayer board game app in India, the kind where four friends play Ludo on their phones from different cities. The prompt is a mobile gaming root cause question from the ISB (Indian School of Business) BTC Handbook, in our words.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Gaming brief](#i16-gaming) gives you enough background.
+**Setting.** A casual multiplayer board game app in India, the kind where four friends play Ludo on their phones from different cities. The prompt is a mobile gaming root cause question from the ISB (Indian School of Business) BTC Handbook, in our words.[^1] Take 30 minutes, the length of a typical campus case. The [Gaming brief](#i16-gaming) gives you enough background.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, and ask for a reason with each request. Every number is invented for this case, and the numbers add up with each other.
+Release a fact only when the candidate asks for it, and ask for a reason with each request. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -62,19 +62,19 @@ Release a fact only when the candidate asks for it, and ask for a reason with ea
 
 **Change one constraint.**
 
-- After they pick a fix: "Product says friends mode is the best thing shipped this year. Retention is up and it is not going back." A strong candidate shows the plan never needed a rollback, keeps the mode free, and says what gives way first if the test shows friends are annoyed.
+- After they pick a fix: "Product says friends mode is the best thing shipped this year. Retention is up and it is not going back." A strong candidate keeps the mode free and shows that their plan never needed a rollback. They also say what they'd drop first if the test shows friends are annoyed.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you draw the revenue tree before you guess, and turn each branch's change into its share of the total. Then whether your fix keeps the thing players like.
+Do you draw the revenue tree before you guess? That's the first thing the interviewer looks for, along with whether you can turn each branch's change into its share of the total. After that they want a fix that keeps the thing players like.
 
 ### 2. The shape of a good answer
 
@@ -83,19 +83,19 @@ Whether you draw the revenue tree before you guess, and turn each branch's chang
 | Clarify | What revenue, is the drop real, and was it a cliff or a slide? | About a tenth |
 | Draw the tree | Which branch carries the drop, and does its change explain the whole fall? | About a tenth |
 | Commit to guesses | What are my top two causes, and why does the shape of the drop rank them? | About a tenth |
-| Narrow | Is it fewer players, fewer ads per player or cheaper ads, and what would kill each cause? | About a fifth |
+| Narrow | Is it fewer players, fewer ads per player or cheaper ads, and what would rule out each cause? | About a fifth |
 | Land and size | What is the cause in one sentence, and what is it worth per month? | About a sixth |
 | Fix and test | Which option recovers the most without hurting what players love, and what makes me undo it? | About a fifth |
 | Prevent and close | What check would have caught this in week one? | About a tenth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Bug or product change | Assume something broke, or a change in how the game is played | Using the shape of the drop to rank them before asking for more cuts |
-| Volume or price | Ask for every cut at once, or pick the one that matters with a reason | Choosing the cut the timing of the drop points to, and saying why |
-| Which fix | Roll the change back, charge for it, or add something lighter | A fix that recovers revenue without taking away what players came for |
-| How hard to monetise | Win back the whole gap, or part of it | A target below full recovery, with retention as the number that overrides revenue |
+| Bug or product change | Assume something broke, or a change in how the game is played | You used the shape of the drop to rank them before asking for more data |
+| Volume or price | Ask for every cut at once, or pick the one that matters with a reason | You chose the split that the timing of the drop points to, and said why |
+| Which fix | Roll the change back, charge for it, or add something lighter | It recovers revenue without taking away what players came for |
+| How hard to monetise | Win back the whole gap, or part of it | Your target is below full recovery, and retention can overrule revenue |
 
 ### 4. Numbers worth reaching for
 
@@ -106,37 +106,37 @@ Whether you draw the revenue tree before you guess, and turn each branch's chang
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to split revenue into its sources and check which one carries the whole fall before they guess. They walk down that branch one factor at a time, players, then volume, then price, and stop where something moved. Then they ask what changed in how people play, and test the suspect against a part of the game that did not change. Their fix wins back part of the money while protecting whatever keeps players around, and they refuse to make a feature players like worse to close the gap.
+Strong answers tend to split revenue into its sources and check which one carries the whole fall before they guess. They go down that branch one factor at a time, from players to volume to price, and stop where something moved. Then they ask what changed in how people play, and they test the suspect against a part of the game that didn't change. Their fix wins back part of the money and protects whatever keeps players around, even if some of the gap stays open.
 
 ### 6. Traps
 
-- Guessing before the tree: split revenue first, or every hypothesis is a coin toss.
+- Guessing before the tree: until you split revenue, every hypothesis is a coin toss.
 - Treating a branch's fall as the total's fall: convert the part's percentage into a share of the whole.
-- One hypothesis and no kill check: say what result would rule each cause out, cheapest test first.
+- One hypothesis with no way to rule it out: say what result would clear each cause, and run the cheapest test first.
 - No money figure: assume a base out loud and size the loss in rupees.
-- Fixing revenue by making a feature players like worse: protect retention first and let revenue be the second check.
+- Fixing revenue by making a feature players like worse: check retention first and revenue second.
 
 ### 7. Check yourself after you try it
 
-- Did I draw the revenue tree before asking for cuts?
+- Did I draw the revenue tree before asking for data?
 - Did I tie the falling branch to the 20% headline in one sum?
 - Did I commit to ranked guesses with a reason?
-- Did each cause get a result that would kill it?
+- Did each cause get a result that would rule it out?
 - Did I size the loss in rupees from a stated base?
 - Did I say which player number would make me pull the fix, even if revenue recovered?
 :::
 
 ## Score yourself
 
-This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an analytical and execution case. Score each row from 1 to 5 using the [analytical and execution rubric](#r8-interviewer-rubrics~analytical-and-execution-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
-| Investigation | Asks about rivals, festivals and cities before splitting revenue | A tree first, the falling branch tied to the headline, then a check that could have killed the cause |
+| Investigation | Asks about rivals, festivals and cities before splitting revenue | A tree first, the falling branch tied to the headline, then a check that could have cleared the suspect |
 | Metric judgment | "Get revenue back up" | An outcome metric tied to the broken branch, with guardrails on what players value that override it |
 | Execution | "Put ads before every match and monitor" | A test on a random share of players, a target with a date and a stop number |
 | Communication | Never says what the loss is worth | States cause, size and fix in one line when finance asks |
-| Curiosity | Stops at the first branch that moved | Keeps cutting until one slice holds the fall, and checks a slice that did not change |
+| Curiosity | Stops at the first branch that moved | Keeps splitting until one slice explains the fall, and checks a slice that did not change |
 
 ::: sources
 Built on:

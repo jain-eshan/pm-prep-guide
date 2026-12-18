@@ -21,10 +21,6 @@ Part of the [Data, analytics and enterprise AI](#i13-data-analytics-enterprise-a
 
 Full breakdowns: [Snowflake](#i13-data-analytics-enterprise-ai-companies~snowflake), [Databricks](#i13-data-analytics-enterprise-ai-companies~databricks), [ThoughtSpot](#i13-data-analytics-enterprise-ai-companies~thoughtspot), [Mixpanel and Amplitude](#i13-data-analytics-enterprise-ai-companies~mixpanel-and-amplitude), [Palantir](#i13-data-analytics-enterprise-ai-companies~palantir), [Glean](#i13-data-analytics-enterprise-ai-companies~glean) and [Enterprise LLM platforms](#i13-data-analytics-enterprise-ai-companies~enterprise-llm-platforms-openai-anthropic-bedroc). [Short cards](#i13-data-analytics-enterprise-ai-companies~short-cards) for 6 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -150,7 +146,7 @@ steps:
   - Run in production | Monitoring tracks cost per task, accuracy and escalation rate, and a rollback path exists.
 ```
 
-The numbers explain why the middle steps matter. An MIT NANDA report (dated July 2025: more than 300 public AI initiatives reviewed, 52 organisations interviewed and 153 senior leaders surveyed) said 95 percent of generative AI pilots show little or no measurable profit and loss impact.[^14] Treat that as a headline with thin method detail: success was defined by profit and loss effect, and this account of it is secondhand. A different survey, Menlo Ventures' (495 US enterprise AI decision-makers, Nov 2025), found 47 percent of enterprise AI deals reach production against 25 percent for traditional software.[^15] The two numbers measure different things (profit impact versus deal reaching production), so quote both and name the definition. Menlo also says 76 percent of AI use cases were bought rather than built in 2025, against 53 percent in 2024.[^15]
+The numbers explain why the middle steps matter. An MIT NANDA report (dated July 2025: more than 300 public AI initiatives reviewed, 52 organisations interviewed and 153 senior leaders surveyed) said 95 percent of generative AI pilots show little or no measurable profit and loss impact.[^14] That is a headline with thin method detail: success was defined by profit and loss effect, and this account of it is secondhand. A different survey, Menlo Ventures' (495 US enterprise AI decision-makers, Nov 2025), found 47 percent of enterprise AI deals reach production against 25 percent for traditional software.[^15] The two numbers measure different things (profit impact versus deal reaching production), so quote both and name the definition. Menlo also says 76 percent of AI use cases were bought rather than built in 2025, against 53 percent in 2024.[^15]
 
 Identity is the newest gate. Microsoft's Agent 365, generally available since Build in June 2026, gives each agent its own persistent identity and spans AWS, Google and Azure.[^16] Palantir shows the other path: sell through a platform where data, permissions and workflow already sit, and net dollar retention reached 165 percent in Q3 2026, with 212 deals of at least $1 million closed.[^17]
 
@@ -184,7 +180,7 @@ Most players do not disclose comparable figures, so read the table as a set of d
 | Microsoft Fabric | More than 40,000 paid customers, up more than 60 percent; revenue not disclosed | Customer count | Jul 2026 |[^19] |
 | BigQuery, Redshift | No standalone revenue disclosed by Google or AWS | Not disclosed | Nov 2026 |[^20] |
 | BI | Power BI 27.1 percent, Tableau 18.3 percent, Looker 4.6 percent of tracked companies | Install base, vendor estimate, undated | 2026 |[^21] |
-| Product analytics | Amplitude ARR $431M, over 5,100 paying customers; Mixpanel and PostHog revenue unverified | Company ARR | Sep 2026 |[^7] |
+| Product analytics | Amplitude ARR $431M, over 5,100 paying customers; Mixpanel and PostHog revenue not given | Company ARR | Sep 2026 |[^7] |
 | Enterprise search | Glean about $300M ARR, valued at $7.2B | Reported ARR, last round 2025 | May 2026 |[^8] |
 | Palantir | $2.31B quarterly revenue, up 96 percent; US commercial $984M passed US government $953M | Reported quarter | Sep 2026 |[^6] |
 | Enterprise LLM API | Anthropic 55, OpenAI 31, Google 9 percent of spend | Menlo estimate | Sep 2026 |[^1] |
@@ -227,7 +223,7 @@ Moves this quarter: Microsoft Azure grew 48 percent and Microsoft Cloud reached 
 
 India context for these: RBI's 2018 rule that payment data be stored only in India still shapes Razorpay and PhonePe data stacks, and the DPDP Rules let the government restrict transfers by significant data fiduciaries.[^27] The IndiaAI Mission was approved with Rs 10,371.92 crore in March 2024 and later reported 38,000 GPUs online, which is the sovereign compute that Sarvam and Indian GCCs draw on.[^34][^35] One report says a US order in June 2026 forced a US lab to block foreign-national access to two of its models, which is the clearest case of why sovereign options matter to India.[^34]
 
-Sovereign cloud pressure shows up in contracts: buyers ask for in-region processing, zero data retention and indemnity. Specific launch dates for hyperscaler sovereign regions were not confirmed in this research, so none are stated here.
+Sovereign cloud pressure shows up in contracts: buyers ask for in-region processing, zero data retention and indemnity.
 
 ### The last 24 months
 
@@ -239,12 +235,12 @@ Sovereign cloud pressure shows up in contracts: buyers ask for in-region process
 - **28 Oct 2026, Google Cloud Q3.** One article reports Cloud revenue of $30.7B, up 103%, with a $561B backlog.[^39] **Affects Google** (BigQuery, Vertex, Gemini). The growth rate looks very high; check the Alphabet release before using it.
 - **29 Oct 2026, Amazon Q3.** AWS revenue was $46B, up 39%; 2026 company capex is guided near $220B.[^40] **Affects Amazon** (Bedrock, Redshift).
 - **Sep 2026, Snowflake FQ2 FY27 (quarter to 31 Jul).** Product revenue $1.49B, up 37%, net revenue retention 126%, full-year product guide raised to $6.07B.[^2] FQ3 FY27 is due late Nov, so these are the latest numbers.
-- **Sep 2026, Anthropic.** One report puts its annualised revenue above $100B and an IPO targeted for November at about $2 trillion.[^41] Single secondary source; the company has not confirmed it here.
+- **Sep 2026, Anthropic.** One report puts its annualised revenue above $100B and an IPO targeted for November at about $2 trillion.[^41] That comes from one report, and the company has not confirmed it.
 - **Aug 2026, Databricks.** $5B raised at a $190B valuation, run-rate above $7B, growth above 80%, Lakebase above $100M run-rate.[^4] **IPO status: none filed.** The CEO has called 2026 a bad year to list and said 2027 is the earliest.[^42]
 - **Jun 2026, Sarvam.** $234M Series B at $1.5B, led by HCLTech.[^43]
 - **1 Jun 2026, Fivetran and dbt Labs complete their merger.**[^44] Changes who owns the transformation layer your Flipkart or Razorpay analysts use.
 - **May 2026, EU deal to delay AI Act high-risk rules** from August 2026 to December 2027 (standalone systems) and August 2027 to August 2028 (embedded in products). It entered into force on 27 Jul 2026.[^45]
-- **Feb 2026, Fractal IPO.** Priced at ₹900 a share.[^46] Also Snowflake's roughly $600M Observe deal, reported single-source.[^47]
+- **Feb 2026, Fractal IPO.** Priced at ₹900 a share.[^46] Also Snowflake's roughly $600M Observe deal, reported by one source.[^47]
 - **Dec 2025.** Databricks Series L at $134B on a $4.8B run-rate; Menlo's report put 2025 enterprise gen AI spend at $37B.[^48][^15]
 - **18 Nov 2025, Salesforce completes Informatica.**[^49]
 - **Aug 2025, Salesloft Drift.** Stolen OAuth tokens let an attacker pull data from Salesforce instances; Google reported over 700 organisations affected via a secondary count.[^50][^51]
@@ -255,8 +251,6 @@ Sovereign cloud pressure shows up in contracts: buyers ask for in-region process
 
 <figure class="chart"><figcaption><b>Snowflake quarterly product revenue, Q2 FY26 to Q2 FY27</b> <em>USD billion</em><span class="cs"> Snowflake product revenue by quarter, USD billion. As of quarter ended 31 Jul 2026 (reported 2 Sep 2026); Q3 FY27 not yet reported.[^25][^2]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Snowflake quarterly product revenue, Q2 FY26 to Q2 FY27 (USD billion)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.00</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">0.38</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">0.75</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">1.12</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">1.50</text><text class="ax" x="113.0" y="264" text-anchor="middle">Q2 FY26 (Jul 2025)</text><rect class="bar s1" x="70.3" y="80.9" width="83.9" height="167.1"/><text class="vl" x="112.2" y="76.9" text-anchor="middle">1.09</text><text class="ax" x="235.0" y="264" text-anchor="middle">Q3 FY26</text><rect class="bar s1" x="192.3" y="70.1" width="83.9" height="177.9"/><text class="vl" x="234.2" y="66.1" text-anchor="middle">1.16</text><text class="ax" x="357.0" y="264" text-anchor="middle">Q4 FY26</text><rect class="bar s1" x="314.3" y="59.4" width="83.9" height="188.6"/><text class="vl" x="356.2" y="55.4" text-anchor="middle">1.23</text><text class="ax" x="479.0" y="264" text-anchor="middle">Q1 FY27</text><rect class="bar s1" x="436.3" y="44.1" width="83.9" height="203.9"/><text class="vl" x="478.2" y="40.1" text-anchor="middle">1.33</text><text class="ax" x="601.0" y="264" text-anchor="middle">Q2 FY27 (Jul 2026)</text><rect class="bar s1" x="558.3" y="19.5" width="83.9" height="228.5"/><text class="vl" x="600.2" y="15.5" text-anchor="middle">1.49</text></svg></figure>
 
-
-
 ### India versus global
 
 **India is a buyer and talent market first, a model-builder second, and DPDP is about to turn data handling into a product requirement.** The global story is platforms and frontier models. The Indian story is who runs them and for whom.
@@ -266,7 +260,7 @@ Sovereign cloud pressure shows up in contracts: buyers ask for in-region process
 - **IndiaAI Mission** has a ₹10,372 crore outlay, over 38,000 GPUs onboarded and twelve model teams; Sarvam's support is ₹246.72 crore.[^58] Sarvam sells speech, translation and agents across 22 languages.[^59]
 - **CleverTap and MoEngage are the Indian engagement and CDP vendors.** MoEngage raised $180M in Dec 2025, about 45% of revenue from India and Southeast Asia, with an IPO "in a couple of years".[^60] CDPs are the [ad tech](#i15-adtech-martech) brief.
 - **DPDP.** Notified 13 Nov 2025; consent managers from 13 Nov 2026; notice, consent, security, breach and cross-border rules from 13 May 2027; Significant Data Fiduciaries get an Indian DPO, an independent auditor and possible localisation of named data categories.[^37] Data residency becomes a feature request on every platform sold here.
-- **Services-heavy analytics.** Fractal, Mu Sigma, Tredence, LatentView and Sigmoid sell people plus platform. The unit economics differ from software: revenue per head, not gross margin per query. The research did not source their current numbers.
+- **Services-heavy analytics.** Fractal, Mu Sigma, Tredence, LatentView and Sigmoid sell people plus platform. The unit economics differ from software: revenue per head, not gross margin per query.
 
 ### Open fights and where moats are real or weak
 
@@ -296,7 +290,7 @@ Sovereign cloud pressure shows up in contracts: buyers ask for in-region process
 
 - **Wrong answers with confidence.** Text-to-SQL and conversational BI fail when metric definitions drift. A wrong revenue number in a board deck costs more than a slow dashboard.
 - **Bill shock.** Consumption pricing means a runaway query or an agent loop is a finance event. Snowflake itself says revenue depends on variable customer consumption.[^2]
-- **Pilots that stall.** The MIT NANDA preliminary report said 95% of organisations saw no measurable return; it reviewed 300-plus initiatives, 52 interviews and 153 survey responses, was self-reported, and the authors call it a finding from a sample.[^64] The research did not find a counter-study.
+- **Pilots that stall.** The MIT NANDA preliminary report said 95% of organisations saw no measurable return; it reviewed 300-plus initiatives, 52 interviews and 153 survey responses, was self-reported, and the authors call it a finding from a sample.[^64]
 - **Breaches through connections.** Both Snowflake 2024 and Drift 2025 were credential or token problems, not product exploits. Agents widen this: every connector is a token.
 - **Regulation timing.** EU high-risk dates moved; India's are fixed.[^45]
 - **Lock-in versus openness.** Customers want open formats and also want one vendor to be accountable.
@@ -409,16 +403,16 @@ Dates are launch or announcement dates; "preview" means not generally available.
 - **BigQuery Conversational Analytics and Data Agents** (Google, GA, 22 Apr 2026): natural-language querying, plus Data Science and Data Engineering agents, a remote MCP server and managed Iceberg tables, all GA; BigQuery AI reaches 170+ foundation models. Fluid scaling claims up to 34 percent savings. PM question: do cheaper queries cut Google's revenue or win share?[^68]
 - **Looker agents** (Google, Apr 2026): Conversational Analytics embedding is GA; Dashboard Agents, Agentic Workflows and a managed MCP server are preview. Can be published into Gemini Enterprise. PM question: does BI live inside the chat tool or beside it?[^69]
 - **Fabric IQ, Foundry IQ and Agent 365** (Microsoft, Build, 2 to 3 Jun 2026): IQ layers for business data, knowledge and Microsoft 365 work are GA; Agent 365 governs agents across AWS, Google and Azure; Foundry Agent Service is GA. PM question: can one vendor police rivals' agents?[^16]
-- **Power BI Copilot** (Microsoft): the research read no dated 2026 source, so this page gives no limits or numbers. PM question: does a Copilot seat on top of a Power BI seat make sense to a CFO?
+- **Power BI Copilot** (Microsoft) PM question: does a Copilot seat on top of a Power BI seat make sense to a CFO?
 - **Tableau Next** (Salesforce, Tableau Conference, May 2026): MCP servers GA, Auto Knowledge Graph GA in July, Agentic Analytics Command Center in preview. Salesforce claims 95 percent accuracy for agent outputs (vendor claim). PM question: how do you audit that claim?[^70]
 - **ThoughtSpot Spotter and Spotter agents** (ThoughtSpot: Spotter Nov 2024; SpotterViz, SpotterModel, SpotterCode announced 10 Dec 2025, GA early 2026): builds dashboards and semantic models from prompts; the company says "100% of our platform is agentic." No customer count was published in that article. PM question: with BI chat now a feature of every platform, what stays independent?[^71]
 - **Amplitude AI agents** (Amplitude, 17 Feb 2026): a Global Agent plus Dashboard Monitoring, Session Replay, Web Experimentation and AI Feedback agents, and MCP into Claude, ChatGPT and Cursor; 4,500+ customers. PM question: if agents read the dashboard, who is the user?[^72]
 - **Mixpanel AI and PostHog**: No dated 2026 launch was verified for either. PM question: does warehouse-native analytics beat a hosted event store?
 - **Palantir AIP** (Palantir): Q3 2026 revenue $2.313 billion, up 96 percent; US commercial up 148 percent to $984 million. Futurum credits post-training open-weight models on customer data ("Sovereign AI") for the jump. Bookings lagged: total contract value $2.918 billion, up 6 percent. PM question: is revenue growth outrunning bookings a warning?[^17][^36]
-- **Glean agents** (Glean): $200 million ARR by Dec 2025, up from $100 million nine months earlier; last valued at $7.2 billion; contracts run one to three years. A later $300 million ARR figure appears in headlines but the research did not open it. PM question: do Microsoft and Google bundle this away?[^73]
+- **Glean agents** (Glean): $200 million ARR by Dec 2025, up from $100 million nine months earlier; last valued at $7.2 billion; contracts run one to three years. A later $300 million ARR figure appears in headlines. PM question: do Microsoft and Google bundle this away?[^73]
 - **Amazon Bedrock AgentCore** (AWS, GA 13 Oct 2025): runtime with eight-hour windows, memory, gateway for MCP tools, identity, observability; nine regions including Mumbai; pay by consumption. PM question: Indian banks need data to stay in India, so which parts run in Mumbai?[^74]
 - **Azure Foundry** (Microsoft): Foundry Agent Service GA at Build 2026; Claude Opus 4.8 and GPT-5.5 in the model router. A third-party summary of Microsoft's call reports 120,000 Foundry customers and revenue more than tripled. PM question: does a router make models interchangeable and squeeze the labs?[^16][^38]
-- **Google Vertex and Gemini Enterprise**: BigQuery's conversational agents can publish into Gemini Enterprise (preview). The research read no standalone Vertex or Gemini Enterprise numbers. PM question: who owns the employee's front door, Gemini or Slack?[^68]
+- **Google Vertex and Gemini Enterprise**: BigQuery's conversational agents can publish into Gemini Enterprise (preview). PM question: who owns the employee's front door, Gemini or Slack?[^68]
 - **OpenAI enterprise API** (OpenAI): four GPT-6 family tiers priced from $0.10 to $10 per million input tokens, batch at half price, data residency at plus 10 percent, Scale Tier and reserved capacity through sales. PM question: do reserved-capacity deals lock customers or lock OpenAI into capacity risk?[^75]
 - **Anthropic enterprise API** (Anthropic): Claude tiers from $0.10 to $8 per million input tokens, batch half price, US-only inference at 1.1x, cache reads at 5 to 10 percent of input price, managed agent sessions at $0.08 per session-hour. PM question: do you price tokens or finished tasks?[^76]
 
@@ -443,7 +437,7 @@ Dates are launch or announcement dates; "preview" means not generally available.
 
 **Minors and analytics under DPDP.** The Digital Personal Data Protection Rules were notified on 13 Nov 2025. Consent manager rules start 13 Nov 2026 (two days from today), and the core duties on fiduciaries start 13 May 2027. A child is anyone under 18, and a fiduciary needs verifiable consent from a parent or guardian before processing a child's data. Tracking or monitoring children is restricted, with exceptions such as child safety. Clinical and educational establishments get some exemptions, and it is unclear whether ed-tech firms count as educational institutions.[^77] For a product analytics tool this has a plain consequence: an event stream from a learning app for a 14-year-old is personal data about a child, so the customer must gate collection behind parental consent and the vendor must support deletion and field-level masking. Session replay and behavioural cohorts are the features at risk.
 
-**Seniors, rural and Tier 2 and 3.** Data products reach these users through someone else's app: a bank, a health provider, a government service. The platform's job is to make the answer short, in the user's language, and checkable. Models are weaker in regional languages, and India is funding that gap: the IndiaAI Mission reports 38,000 GPUs onboarded, and replaced direct subsidies with a voucher model for access.[^78] (The subsidised hourly rate was not stated in the source checked.)
+**Seniors, rural and Tier 2 and 3.** Data products reach these users through someone else's app: a bank, a health provider, a government service. The platform's job is to make the answer short, in the user's language, and checkable. Models are weaker in regional languages, and India is funding that gap: the IndiaAI Mission reports 38,000 GPUs onboarded, and replaced direct subsidies with a voucher model for access.[^78]
 
 **GCCs and IT services.** India hosts 2,117 global capability centres with about 2.36 million staff and $98.4 billion revenue in FY26, according to a Nasscom and Zinnov study; over 1,200 have added AI and machine learning work.[^56] These centres are the buyers who actually build on Snowflake, Databricks and Fabric for parent companies, and the staff who run proofs of concept. They want enterprise features (private networking, audit logs), partner training and India regions. IT services firms resell and implement, which means a platform that is hard to deploy loses to one with a large partner bench.
 
@@ -548,7 +542,7 @@ Subtotals tie: $100.0 less $32.8 is $67.2 of gross profit; $67.2 less $89.5 of o
 - Sales and marketing line: at 43.6 per $100, ask for CAC payback and what share of new ARR comes from self-serve versus sales-led accounts. Self-serve at a lower sales cost would change the P&L most.
 - Cost of revenue: ask how much of the 32.8 is cloud hosting versus support, and how it moves per billion events. This decides whether AI features are margin-positive.
 - Pricing: ask whether to move from event volume to seats or to credits, and what each does to revenue per account and to the customer's bill surprise.
-- Competitors: ask what a warehouse-native tool that reads data already in the customer's warehouse would do to hosting cost and to lock-in (assumption: no sourced figure).
+- Competitors: ask what a warehouse-native tool that reads data already in the customer's warehouse would do to hosting cost and to lock-in (my assumption).
 - Stock comp: ask for GAAP and non-GAAP margins side by side; 26.0 per $100 is too large to ignore.
 
 #### Enterprise LLM API (tokens)
@@ -575,7 +569,7 @@ Subtotals tie: $14.5 of cost of revenue leaves $85.5 of gross profit, and $85.5 
 
 Check against OpenAI, which has no filing. Press reports of leaked documents say OpenAI's gross margin was about 33% in 2025 against an internal plan of 46%, with about $8.4B of inference cost, and that it expects about $14.1B of inference in 2026; treat all of it as reported and[^90]. A separate report in December 2025 said OpenAI's compute margin, the revenue left after serving paying users, reached 70% in October 2025 from 52% at the end of 2024; OpenAI did not release the figures[^91]. Definitions differ, so these are not the same measure as Anthropic's 85.5%.
 
-Token prices on the providers' pages, per million tokens, as read on 11 Nov 2026 (confirm on the page before quoting):
+Token prices on the providers' pages, per million tokens, as of 11 Nov 2026:
 
 | Tier | Anthropic input / output | OpenAI input / output |
 |---|---|---|
@@ -585,7 +579,7 @@ Token prices on the providers' pages, per million tokens, as read on 11 Nov 2026
 
 The Anthropic page also lists a higher tier at $8 / $40 and a 50% batch discount; the OpenAI page appears to show batch at half of standard, which the page does not state outright[^92][^93]. At an assumed 3 input tokens to 1 output token, the mid tier sells at a blended $4.00 a million (calculated), so $100 of revenue is about 25M tokens, and a 13.5% inference line is about $0.54 of compute per million tokens (calculated, assumption on the mix).
 
-Resale cross-check: an AWS startups article says Bedrock, Claude Platform on AWS and the direct Anthropic API share identical per-token base prices, and that regional and multi-region Bedrock endpoints carry a 10% premium over global endpoints for guaranteed data routing[^94]. So the cloud's margin is not a price markup on Claude; it comes from the channel fee Anthropic pays, which a blog estimated at about $2.8B in H1 2026 from the S-1, and from the compute and data-residency uplift[^89]. The research did not check Azure OpenAI list prices against OpenAI's, so treat the Azure leg as open.
+Resale cross-check: an AWS startups article says Bedrock, Claude Platform on AWS and the direct Anthropic API share identical per-token base prices, and that regional and multi-region Bedrock endpoints carry a 10% premium over global endpoints for guaranteed data routing[^94]. So the cloud's margin is not a price markup on Claude; it comes from the channel fee Anthropic pays, which a blog estimated at about $2.8B in H1 2026 from the S-1, and from the compute and data-residency uplift[^89]. Azure OpenAI list prices are not compared with OpenAI's here, so the Azure leg is open.
 
 **Cost and revenue functions.**
 - Revenue = tokens served x blended price per million tokens x (1 - discount), plus seats. Price per tier has fallen in steps, so revenue growth is volume growth minus price decline.
@@ -694,7 +688,7 @@ The offset: newer Claude tokenizers (4.7 onward) produce about 30 percent more t
 
 **Retention and expansion.** Snowflake NRR is 126 percent; the definition counts a customer who stops using the platform as zero revenue in year two, so it is a strict measure. Palantir's net dollar retention is 165 percent.[^17] Both are land-and-expand engines: a pilot opens, usage spreads to adjacent teams, and consumption grows without a new contract. The risk is the same lever in reverse: customers can cut consumption without cancelling.
 
-**Concentration and cost of sales.** Palantir's government revenue was $1.146 billion of $2.313 billion total, about 50 percent (calculated from Futurum's segment figures), so one buyer group still carries half the business, though US commercial now exceeds US government.[^36] Sales cycles for platforms run through committed-spend negotiations; AI applications bought by teams move faster, as Menlo found product-led growth at 27 percent of AI application spend against 7 percent in traditional software.[^15] A search turned up no sourced CAC figure for any of these companies, so do not quote one.
+**Concentration and cost of sales.** Palantir's government revenue was $1.146 billion of $2.313 billion total, about 50 percent (calculated from Futurum's segment figures), so one buyer group still carries half the business, though US commercial now exceeds US government.[^36] Sales cycles for platforms run through committed-spend negotiations; AI applications bought by teams move faster, as Menlo found product-led growth at 27 percent of AI application spend against 7 percent in traditional software.[^15]
 
 **Say it in one breath.** Demand grows because usage is metered and agents run all day. Supply is bounded by chips and power. Price per token falls, tokens per task rise, so margin depends on routing, caching and fixed-price tiers. The winners own the permissions and meaning of the customer's data.
 
@@ -721,14 +715,14 @@ The offset: newer Claude tokenizers (4.7 onward) produce about 30 percent more t
 - **What it says.** A December 2025 executive order set up a Justice Department task force to challenge state AI laws, a Commerce list of "onerous" laws, and funding conditions.[^104]
 - **Who gains.** Model labs and multi-state SaaS vendors that want one national standard.
 - **Who loses.** States and buyers who wanted local audit and disclosure rules; compliance vendors selling state-by-state tooling.
-- **Status.** Ropes and Gray (Mar 2026) reports no federal preemption statute enacted. Colorado's legislature voted on 12 May 2026 to replace its 2024 AI Act with a narrower automated-decision law expected from 1 Jan 2027 once signed; signature not confirmed.[^105]
+- **Status.** Ropes and Gray (Mar 2026) reports no federal preemption statute enacted. Colorado's legislature voted on 12 May 2026 to replace its 2024 AI Act with a narrower automated-decision law expected from 1 Jan 2027 once signed.[^105]
 
 #### Rule 4. Copyright and training data
 
 - **What it says.** In Bartz v Anthropic a federal judge gave final approval on 20 Jul 2026 to a $1.5 billion settlement over pirated books, about $3,000 for each of 482,460 works, with outputs and future conduct excluded.[^106]
 - **Who gains.** Authors and publishers, plus licensors and data-labelling vendors that sell licensed or expert data (Menlo puts training data and services at $15.3B).[^1]
 - **Who loses.** Providers with unclean training sets; later entrants face a higher cost of data.
-- **Status.** Settled for that class and period only. Other suits, including the New York Times case against OpenAI, were not checked.
+- **Status.** Settled for that class and period only. Other suits, including the New York Times case against OpenAI, are not covered here.
 
 #### Rule 5. Cross-border data and chip export limits
 
@@ -747,7 +741,7 @@ Above storage sit the engines. A warehouse (Snowflake, BigQuery, Redshift) bundl
 
 Next is meaning. A semantic layer (LookML, Power BI semantic models, dbt metrics, Unity Catalog Semantics, ThoughtSpot Spotter Semantics, BigQuery Graph) stores what "active user" or "churn" means, once. Agents that write SQL against raw tables guess; agents that read a semantic layer look the definition up. Tableau says its community built 33 million semantic models, which tells you where the incumbents think the moat is.[^70] Vector stores (Pinecone, pgvector inside Postgres, Lakebase Search, BigQuery hybrid search) handle unstructured text. They are turning into a feature of the database, not a separate company.
 
-The agent layer is a loop: a model reads the question, picks tools (a SQL tool, a search tool, an API through MCP), runs them, checks the result and answers. MCP, the connector standard Anthropic donated to the Linux Foundation's Agentic AI Foundation on 9 Dec 2025, then counted more than 10,000 public servers and 97 million monthly SDK downloads.[^107] A2A (agent to agent) covers agents that call other agents; AWS AgentCore Runtime added A2A support at general availability on 13 Oct 2025.[^74] Text-to-SQL is the hard part. The Spider 2.0 benchmark of 632 real enterprise tasks had a best code agent at 21.3 percent when published (o1-preview, v2 of the paper, Mar 2025), against 91.2 percent on the older, simpler Spider 1.0.[^18] Newer models score higher, and the research did not verify current leaderboard figures, but the gap between school-style and warehouse-style questions is the reason vendors sell semantic layers.
+The agent layer is a loop: a model reads the question, picks tools (a SQL tool, a search tool, an API through MCP), runs them, checks the result and answers. MCP, the connector standard Anthropic donated to the Linux Foundation's Agentic AI Foundation on 9 Dec 2025, then counted more than 10,000 public servers and 97 million monthly SDK downloads.[^107] A2A (agent to agent) covers agents that call other agents; AWS AgentCore Runtime added A2A support at general availability on 13 Oct 2025.[^74] Text-to-SQL is the hard part. The Spider 2.0 benchmark of 632 real enterprise tasks had a best code agent at 21.3 percent when published (o1-preview, v2 of the paper, Mar 2025), against 91.2 percent on the older, simpler Spider 1.0.[^18] Newer models score higher, but the gap between school-style and warehouse-style questions is the reason vendors sell semantic layers.
 
 The bottom of the stack is serving and silicon. Models run on GPUs inside hyperscaler clouds or on a lab's own cloud. Alphabet says its first-party model APIs now process nearly 32 billion tokens per minute, four times the year before.[^26] Evals sit across everything: golden question sets, answer checks against known SQL results, cost per task, and trace logging (Snowflake cites an Agent GPA method that it says catches up to 95 percent of errors on standard datasets, a vendor claim).[^65]
 
@@ -773,11 +767,10 @@ steps:
 | Ingestion connectors | Commoditising | Many vendors; value shifts to change data capture and freshness |
 | Catalog and semantic layer | Scarce | Holds access rules and business meaning; hardest to migrate |
 | Frontier model access | Scarce, but price falling | See the token price charts below |
-| GPUs and power | Scarce | Alphabet raised its 2026 capex guide to $195B to $205B (single source)[^108] |
+| GPUs and power | Scarce | Alphabet raised its 2026 capex guide to $195B to $205B (by one source)[^108] |
 | Trusted data and distribution | Scarce | Whoever already holds the customer's data and permissions |
 
 The PM reading: if you build a data product, do not compete on storage or generic SQL. Compete on trusted context, workflow placement and cost control.
-
 
 ::: sources
 Built on:

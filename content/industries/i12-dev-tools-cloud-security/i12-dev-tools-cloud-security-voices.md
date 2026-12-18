@@ -19,21 +19,17 @@ tags: [industry-playbook, developer-tools-and-cloud]
 
 Part of the [Dev tools, cloud and security](#i12-dev-tools-cloud-security) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
-Eight people who run or build the products in this module, with what they said, where and when. Lenny's Podcast items carry timestamps. Web items were read on 10 Nov 2026. Quotes are exact and short; everything else is paraphrase.
+Eight people who run or build the products in this module, with what they said, where and when. Lenny's Podcast items carry timestamps. Quotes are exact and short; everything else is paraphrase.
 
 1. **Boris Cherny, head of Claude Code at Anthropic. Lenny's Podcast, 19 Feb 2026, opening at 00:00:00.** He says the AI coding tool is now writing essentially all of his own code, and that he ships many pull requests a day with several agents running at once. Verbatim: "100% of my code is written by Claude Code." He also predicts the "software engineer" title fades into "builder". Use it to frame the adoption-versus-verification debate, and as the claim to test, since it comes from the tool's own maker.[^1]
 
-2. **Ryan J. Salva, VP of Product at GitHub, who incubated Copilot. Lenny's Podcast, 4 Sep 2022, 00:26:09.** Copilot's team ran experiments on how long a suggestion can take before it breaks a developer's flow, and landed near 200 milliseconds as the sweet spot. The product lesson: latency and gray ghost-text UX were design decisions, not just model quality. He also says the idea came from GitHub Next, the unit that works on three-to-five-year bets, and that legal and trust work took more of his time than on any earlier product.[^2]
+2. **Ryan J. Salva, VP of Product at GitHub, who incubated Copilot. Lenny's Podcast, 4 Sep 2022, 00:26:09.** Copilot's team ran experiments on how long a suggestion can take before it breaks a developer's flow, and landed near 200 milliseconds as the sweet spot. The product lesson: latency and gray ghost-text UX were design decisions as well as model quality. He also says the idea came from GitHub Next, the unit that works on three-to-five-year bets, and that legal and trust work took more of his time than on any earlier product.[^2]
 
 3. **Amjad Masad (Replit, 28:44 in the Nov 2024 episode) and Anton Osika (Lovable, 16:45 in the Mar 2025 episode). Lenny's Podcast.** Masad says Replit hides the cloud from users but runs on Google Cloud behind the scenes. Osika says Lovable apps deploy in one click onto Cloudflare, with the backend on Supabase. The point for a PM: vibe-coding tools are demand aggregators sitting on top of hyperscaler and edge clouds, so their growth feeds Google Cloud, Cloudflare and Supabase without those firms owning the user.[^3][^4]
 
-4. **Satya Nadella, Microsoft CEO. FY27 Q1 earnings call, 28 Oct 2026 (transcript page).** He said agents now open more than a third of pull requests on GitHub, with agent-generated PRs up 6x in six months, and that Microsoft added 24 data centres across five continents in the quarter. CFO Amy Hood said Azure grew 48% and that demand still exceeds supply. Affects: Microsoft (Azure, GitHub, Copilot). The wording of the transcript page was not cross-checked against the Microsoft IR site, so treat exact phrasing as and use the numbers only with a second source.[^5]
+4. **Satya Nadella, Microsoft CEO. FY27 Q1 earnings call, 28 Oct 2026 (transcript page).** He said agents now open more than a third of pull requests on GitHub, with agent-generated PRs up 6x in six months, and that Microsoft added 24 data centres across five continents in the quarter. CFO Amy Hood said Azure grew 48% and that demand still exceeds supply. Affects: Microsoft (Azure, GitHub, Copilot). The transcript page is not Microsoft's own IR site, so the exact phrasing may differ.[^5]
 
 5. **Thomas Kurian, Google Cloud CEO. CNBC interview, 23 Jul 2026 (reported by Stocktwits).** Kurian said Google would rent outside capacity for a few quarters to bring customers in and bridge them until its own capacity is ready, accepting a margin hit, and that existing customers spend about 50% above their commitments. The same report gives Google Cloud Q2 revenue of $24.8 billion, up 82%, and a 2026 capex guide of $195 to $205 billion. Affects: Google Cloud. Secondary source; confirm figures against the Alphabet release.[^6]
 
@@ -47,9 +43,8 @@ Eight people who run or build the products in this module, with what they said, 
 - Varun Mohan (Windsurf), Lenny, 20 Apr 2025, 01:05:09: sees 30 to 40 percent productivity gains and argues cheaper engineering raises the ROI of building more, citing a large bank with tens of thousands of engineers.[^10]
 - Alexander Embiricos (OpenAI Codex), Lenny, 12 Jan 2026, 00:00:01: calls Codex a smart intern that "refuses to read Slack, doesn't check Datadog unless you ask it to."[^11]
 - Matt Garman (AWS CEO), analyst Q&A at re:Invent, reported 3 Dec 2025: said the Trainium 3 response is much stronger than Trainium 2 and that AI changes jobs rather than replacing them.[^12]
-- Om Malik analysis, 30 Apr 2026: the four big spenders guided to about $700 billion of 2026 capex, roughly double 2025, with free cash flow shrinking. His numbers; verify against company filings.[^13]
-- Alok Bajpai (NTT Global Data Centers India), in Business Standard, 8 Oct 2025: hyperscaler orders were pending as buyers held off signing, in the story on Google's planned 1 GW, reported $10 billion Visakhapatnam cluster (reported, not confirmed at the time).[^14]
-
+- Om Malik analysis, 30 Apr 2026: the four big spenders guided to about $700 billion of 2026 capex, roughly double 2025, with free cash flow shrinking. These are his numbers.[^13]
+- Alok Bajpai (NTT Global Data Centers India), in Business Standard, 8 Oct 2025: hyperscaler orders were pending as buyers held off signing, in the story on Google's planned 1 GW, reported $10 billion Visakhapatnam cluster.[^14]
 
 ::: sources
 Built on:

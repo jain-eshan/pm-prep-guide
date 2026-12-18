@@ -19,13 +19,9 @@ tags: [industry-playbook, devices]
 
 Part of the [Devices, hardware and wearables](#i21-devices-hardware-wearables) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
-Eight views from people who build or run phones, wearables, smart-home devices and glasses. Four are company calls or press pieces opened as page summaries on the same day; those are summaries of a call, not the transcript. A direct quote appears only where the exact words were in the text checked. None of the eight is paywalled. The research did not find a free Acquired, Dwarkesh or 20VC episode on Apple, Meta or Garmin for this page.
+Eight views from people who build or run phones, wearables, smart-home devices and glasses. Four are company calls or press pieces opened as page summaries on the same day; those are summaries of a call, not the transcript. A direct quote appears only where the exact words were in the text checked.
 
 1. **Tony Fadell, creator of the iPod and Nest, co-inventor of the iPhone. Lenny's Podcast, 7 Jun 2026.** His method for any new box: start from pain, then ask what new technology can solve it. Verbatim at 00:00:26: "I always start from pain. Are there new technologies to solve that pain?" At 00:31:15 he says the first iPods and iPhones made no money, so you make the product, fix it with customer feedback, and only then make the business (margin). At 01:07:16 he argues devices should put voice first, then keyboard, then tap and swipe, the reverse of today. Use it like this: in a design question, name the pain and the "why now" technology before any feature, and say the margin comes in generation two or three. Affects: Apple, Google (Nest), Amazon (Alexa), Meta.[^1]
 
@@ -52,7 +48,6 @@ Eight views from people who build or run phones, wearables, smart-home devices a
 - Mark Zuckerberg, Meta, via MixedNews, 28 Oct 2026: paraphrase only. New VR devices wait for a significant advance and VR still leads toward everyday glasses.[^13]
 - Samsung Electronics Q3 2026 release, 29 Oct 2026: MX's 2027 plan is mix, form-factor innovation and cost control; the release describes memory as a rising selling price and not a cost.[^14]
 - Evan Spiegel, Snap CEO, Lenny's Podcast, 26 Apr 2026 (catalog, no link): says hardware is hard to copy and that Specs are coming this year. Snap is outside the [devices and wearables](#i21-devices-hardware-wearables) brief scope.
-
 
 ::: sources
 Built on:

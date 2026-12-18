@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-18
-summary: "How health care money moves in India, why prescriptions and repeat orders decide pharmacy apps, who the players are, and the questions you will get."
+summary: "How health care money moves in India, why prescriptions and repeat orders matter so much to pharmacy apps, who the players are, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i19-healthcare-pharma
@@ -16,23 +16,20 @@ tags: [industry-playbook, healthtech-and-pharma]
 
 # Healthcare and pharma
 
-Read this before any interview at a healthtech, e-pharmacy, hospital, diagnostics or pharma company, or any case about prescriptions, bookings or drug prices. In 15 minutes you will know who pays, how each business earns, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+In a healthcare case, the person using the product often isn't the one paying for it, and I think that's what makes these cases hard. So before any interview at a healthtech, e-pharmacy, hospital, diagnostics or pharma company, get clear on who pays and how each business earns. This brief takes about 15 minutes and covers that, what PMs here worry about, and the questions you're likely to get, from obesity products to rising support tickets at Tata 1mg. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** get a person from a symptom or a refill to a safe result. The one who uses the product is often not the one who pays: a family member, a government scheme or an insurer does.
+- **The job:** get a person from a symptom or a refill to a safe result. The person who uses the product is often not the one who pays, because a family member, a government scheme or an insurer does.
 - **The money:** in 2022-23 government paid 43.7% of India's health spending, households paid 43.4% out of pocket (straight from their own money) and private insurance paid 9.2%.[^1] Apps still struggle: Tata 1mg lost ₹287 crore on ₹2,936 crore of revenue in FY26 (the year to March 2026).[^2]
-- **The fight now:** quick commerce apps deliver medicines in about 10 minutes, and chemists object to how prescriptions are checked.[^3] Obesity drugs have also gone mass market since the patent on semaglutide (the medicine in Ozempic) ended in India in March 2026.[^4]
-- **Say in an interview:** name who is licensed to do the medical act, who pays, what happens on the worst day (wrong drug, missed diagnosis, leaked record) and which rule could change the business.
-- **Anchors:** Tata 1mg, PharmEasy, Apollo 24/7, Practo, Eli Lilly. Insurance is in the [wealth and insurance](#i18-wealth-insurance-crypto) brief, health assistants in [consumer AI](#i10-consumer-ai), trackers in [devices and wearables](#i21-devices-hardware-wearables), and public health systems in [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech).
+- **What's changing:** quick commerce apps deliver medicines in about 10 minutes, and chemists object to how prescriptions are checked.[^3] Obesity drugs have also gone mass market since the patent on semaglutide (the medicine in Ozempic) ended in India in March 2026.[^4]
+- **Companies to know:** Tata 1mg, PharmEasy, Apollo 24/7, Practo, Eli Lilly. Insurance is in the [wealth and insurance](#i18-wealth-insurance-crypto) brief, health assistants in [consumer AI](#i10-consumer-ai), trackers in [devices and wearables](#i21-devices-hardware-wearables), and public health systems in [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech).
+
+With a minute to talk about a health product, I'd name who is licensed to do the medical act and who pays for it. I'd spend the rest on safety: what happens on the worst day (wrong drug, missed diagnosis, leaked record), and which rule could change the business.
 
 ## How the money flows
 
-A medicine refill looks like one tap. It is a chain of licence checks, and the app usually owns the first and last steps while a registered pharmacist owns the middle.
+A medicine refill looks like one tap, but behind it is a chain of licence checks. The app usually owns the first and last steps, and a registered pharmacist owns the middle:
 
 ```diagram
 type: flow
@@ -46,7 +43,7 @@ steps:
   - Refill and record | The next refill is scheduled and the prescription is stored
 ```
 
-| Revenue line | Who pays | What filings show |
+| Revenue line | Who pays | Size, with date |
 |---|---|---|
 | Hospital beds and procedures | Patient, insurer or government scheme | Apollo's hospitals earned ₹3,900 crore at a 24% EBITDA margin (operating profit as a share of revenue, before interest, tax and depreciation) in July to September 2026[^5] |
 | Medicines | Patient | Pharmacies took ₹1,62,511 crore, 21.19% of current health spending, in 2022-23[^1] |
@@ -55,9 +52,9 @@ steps:
 | Patented drugs | Insurer, government or patient | Eli Lilly: $24.4 billion revenue, up 39%, July to September 2026[^8] |
 | Fitness subscriptions | Member | Cult.fit: subscriptions were ₹1,104 crore of ₹1,720 crore revenue in FY26[^9] |
 
-The one sentence to remember: **a hospital earns from filled beds, a lab from tests on a fixed base, a drug maker from a patent or brand, and a pharmacy app from a thin spread that delivery and discounts can wipe out.**
+If it helps to hold the whole industry in one line, here's mine: **a hospital earns from filled beds, a lab from tests on a fixed base, a drug maker from a patent or brand, and a pharmacy app from a thin spread that delivery and discounts can wipe out.**
 
-This playbook's model of one online pharmacy order shows how thin. It rests on assumptions, so treat it as a practice case and not company accounts. A ₹600 order after discount leaves about ₹144 of gross profit (sales less the cost of the goods). Delivery, marketing, technology, support and leakage take about ₹159, a loss of ₹15.[^10][^11] The levers are more own-brand and generic medicines (cheaper unbranded equivalents), bigger baskets and repeat refills.
+To see how thin, take one online pharmacy order. These numbers are assumptions for practice, so don't quote them as company accounts. A ₹600 order after discount leaves about ₹144 of gross profit (sales less the cost of the goods). Delivery, marketing, technology, support and leakage take about ₹159, a loss of ₹15.[^10][^11] You can improve it with more own-brand and generic medicines (cheaper unbranded equivalents), bigger baskets and repeat refills.
 
 ## The players
 
@@ -67,27 +64,27 @@ This playbook's model of one online pharmacy order shows how thin. It rests on a
 | [PharmEasy](#i19-healthcare-pharma-companies~pharmeasy) | Medicine app, wholesale and the Thyrocare lab chain | Parent's operating revenue ₹6,618.5 crore, FY26[^14] | Owns 51.02% of Thyrocare[^15] | Parent lost ₹520 crore in FY26[^14] |
 | [Apollo 24/7](#i19-healthcare-pharma-companies~apollo-24-7) | Hospital-backed consults, medicines and tests | Core order value ₹570.8 crore, July to September 2026[^7] | Tied to 7,662 Apollo pharmacy stores[^7] | Still an operating loss once staff share options are counted[^7] |
 | [Practo](#i19-healthcare-pharma-companies~practo) | Doctor booking, consults and clinic software | ₹234 crore revenue, FY25 (year to March 2025)[^16] | Doctor supply and clinic software | Consumer loyalty is thin |
-| [Dr Lal PathLabs](#i19-healthcare-pharma-companies~short-cards) | Own labs and collection points | ₹874 crore revenue, July to September 2026[^6] | 32.1% EBITDA margin[^6] | Depends on doctor referrals (an inference) |
+| [Dr Lal PathLabs](#i19-healthcare-pharma-companies~short-cards) | Own labs and collection points | ₹874 crore revenue, July to September 2026[^6] | 32.1% EBITDA margin[^6] | Probably depends on doctor referrals |
 | [Max Healthcare](#i19-healthcare-pharma-companies~short-cards) | Premium hospital network, strong in North India | ₹3,219 crore revenue, July to September 2026[^17] | 77% of beds occupied[^18] | Booking across many branches is a design problem |
 | [Cult.fit](#i19-healthcare-pharma-companies~cult-fit) | Gyms, classes, app and products | ₹1,720 crore operating revenue, FY26[^9] | Membership habit | Net loss ₹252 crore[^9] |
 | [Eli Lilly](#i19-healthcare-pharma-companies~eli-lilly) | Patented drugs, including Mounjaro for diabetes and weight | $24.4 billion revenue, July to September 2026[^8] | Leads in obesity drugs | Faces cheaper semaglutide generics in India[^4] |
 
 Full breakdowns: [Practo](#i19-healthcare-pharma-companies~practo), [Tata 1mg](#i19-healthcare-pharma-companies~tata-1mg), [PharmEasy](#i19-healthcare-pharma-companies~pharmeasy), [Apollo 24/7](#i19-healthcare-pharma-companies~apollo-24-7), [ABDM and Eka Care](#i19-healthcare-pharma-companies~abdm-and-eka-care), [Cult.fit](#i19-healthcare-pharma-companies~cult-fit), [HealthifyMe](#i19-healthcare-pharma-companies~healthifyme), [Innovaccer](#i19-healthcare-pharma-companies~innovaccer), [Teladoc](#i19-healthcare-pharma-companies~teladoc), [Hims and Hers](#i19-healthcare-pharma-companies~hims-and-hers), [Epic Systems](#i19-healthcare-pharma-companies~epic-systems), [Pfizer](#i19-healthcare-pharma-companies~pfizer), [Novartis](#i19-healthcare-pharma-companies~novartis), [Cipla](#i19-healthcare-pharma-companies~cipla), [Sun Pharma](#i19-healthcare-pharma-companies~sun-pharma) and [Eli Lilly](#i19-healthcare-pharma-companies~eli-lilly). [Short cards](#i19-healthcare-pharma-companies~short-cards) for 11 more.
 
-The [companies page](#i19-healthcare-pharma-companies) has full breakdowns of pharmacy, health record, fitness, US software and drug makers, plus short cards.
+The [companies page](#i19-healthcare-pharma-companies) covers pharmacy, health record, fitness, US software and drug companies.
 
 ## What PMs here worry about
 
 - **A wrong or unchecked prescription.** Quick commerce apps have offered a "doctor on call" prescription in about 30 seconds, which chemists call a rubber stamp.[^3] Since June 2026, cough syrups also need a prescription.[^19]
-- **A rule that was never written.** India has no final e-pharmacy rules: the 2018 draft never became law.[^20] Chemists held a nationwide shutdown on 20 May 2026.[^21] Treat online sale as open to a court order.
-- **Price and margin.** In September 2026 a Supreme Court judge cited a cancer drug priced to retailers at about ₹2,700 with a printed price of about ₹27,000.[^22] A court question is not law, but it points at the pool that discounts come from.
+- **A rule that was never written.** India has no final e-pharmacy rules, because the 2018 draft never became law.[^20] Chemists held a nationwide shutdown on 20 May 2026.[^21] I'd plan as if a court order could change online sale at any time.
+- **Price and margin.** In September 2026 a Supreme Court judge cited a cancer drug priced to retailers at about ₹2,700 with a printed price of about ₹27,000.[^22] A judge's question isn't law, but discounts come out of exactly that gap.
 - **Health data.** The main duties under India's data protection (DPDP) rules, including consent and penalties, start on 13 May 2027.[^23]
-- **Small orders.** In the pharmacy model above, a ₹250 order pays the same ₹50 of delivery and loses about ₹30 before other costs.[^11]
-- **AI advice.** OpenAI says over 230 million people ask health questions on ChatGPT each week, and says its health product does not diagnose or treat.[^24] Decide where your product hands off to a human.
+- **Small orders.** In the pharmacy example above, a ₹250 order pays the same ₹50 of delivery and loses about ₹30 before other costs.[^11]
+- **AI advice.** OpenAI says over 230 million people ask health questions on ChatGPT each week, and says its health product does not diagnose or treat.[^24] If you're designing one of these, decide where it hands off to a human.
 
 ## Metrics that matter
 
-For an e-pharmacy, make the north star, the one number that shows users getting value, **repeat orders delivered correctly and on time**. Pair it with contribution profit per order (what an order leaves after its own costs), because orders alone reward discounting.
+For an e-pharmacy, I'd make the north star, the one number that shows users getting value, **repeat orders delivered correctly and on time**. Pair it with contribution profit per order (what an order leaves after its own costs), because counting orders alone rewards discounting.
 
 ```diagram
 type: tree
@@ -108,24 +105,24 @@ tree: |
       Minus discount, delivery, packing and support
 ```
 
-Using the tree: if orders rise while contribution per order falls, check discounts and the share of small baskets before blaming the delivery team. Guardrails: orders with a valid prescription, wrong-drug and fake-medicine complaints, and stock-outs on the top 500 medicines.
+If orders rise while contribution per order falls, check discounts and the share of small baskets before blaming the delivery team. The guardrails are orders with a valid prescription, wrong-drug and fake-medicine complaints, and stock-outs on the top 500 medicines.
 
-Other models need other trees: completed consults that solve the problem, profit per occupied bed-day for hospitals, and patients still on therapy at month 12 for a drug launch. The [primer](#i19-healthcare-pharma-primer) draws each.
+Other businesses need other trees. Online consults would track completed consults that solve the problem, hospitals would track profit per occupied bed-day, and a drug launch would track patients still on therapy at month 12. The [primer](#i19-healthcare-pharma-primer) draws each.
 
 ## Questions you will get
 
-The [questions page](#i19-healthcare-pharma-questions) has the full list with a way into each.
+Seven of these come from candidates, the next two from casebooks, and I've added the last one for practice. The [questions page](#i19-healthcare-pharma-questions) has the full list with a way into each.
 
-1. **"Build a health product for people with obesity, with a daily tracker, food photos, community and dietician links."** Reported: Eli Lilly, PM round 1.[^25] Way in: pick one user and one behaviour, then handle the postpartum and disability cases the brief raised.
-2. **"Let a user search a department in a hospital app and book a doctor by distance and availability."** Reported: HiLabs, PM round 2.[^26] Way in: model branches, doctors and time slots first, then what stops double booking.
-3. **"How would you stop patients carrying paper files between hospitals?"** Reported: Providence, programme manager round 2.[^27] Way in: check what India's public health record system already links, and find where the hospital fails to connect.
-4. **"Design a meditation app for someone who feels anxious."** Reported: Darwinbox, PM2 round 1.[^28] Way in: choose one group, name the cause of its anxiety, and plan the hand-off for severe cases.
-5. **"Work out the break-even time and customer acquisition cost for a calling centre."** Reported: Practo CEO's Office, round 2.[^29] Way in: split fixed from variable cost, then find what one agent contributes a month.
-6. **"Why Practo, and why healthcare?"** Reported: Practo CEO's Office, round 4.[^29] Way in: a personal link, then one Practo product you used and where it leaks.
-7. **"Guesstimate the number of healthcare providers."** Reported: HiLabs, PM round 2.[^30] Way in: define "provider" first, then size doctors, facilities, labs and chemists separately.
-8. **"Tata 1mg support tickets about placing orders are rising. Why?"** Casebook prompt.[^31] Way in: find what changed that week in the checkout, payment and release before looking outside.
-9. **"Many people consult on Practo but few then order medicines there. Fix it."** Casebook prompt.[^32] Way in: follow the prescription from the end of the consult and find the step where it leaves the app.
-10. **"Set the north star and guardrails for an e-pharmacy."** This guide's practice prompt. Way in: decide what a good order is before you count orders.
+1. **"Build a health product for people with obesity, with a daily tracker, food photos, community and dietician links."** Reported at Eli Lilly, PM round 1.[^25] I'd pick one user and one behaviour to change. Then handle the postpartum and disability cases, because the brief raised them.
+2. **"Let a user search a department in a hospital app and book a doctor by distance and availability."** Reported at HiLabs, PM round 2.[^26] Model branches, doctors and time slots first, then work out what stops two people booking the same slot.
+3. **"How would you stop patients carrying paper files between hospitals?"** Reported at Providence, programme manager round 2.[^27] Check what India's public health record system already links, then find where the hospital fails to connect.
+4. **"Design a meditation app for someone who feels anxious."** Reported at Darwinbox, PM2 round 1.[^28] Choose one group and name what causes its anxiety. You'll also need a plan for handing severe cases to someone qualified.
+5. **"Work out the break-even time and customer acquisition cost for a calling centre."** Reported at Practo CEO's Office, round 2.[^29] Split fixed from variable cost, then find what one agent contributes a month.
+6. **"Why Practo, and why healthcare?"** Reported at Practo CEO's Office, round 4.[^29] Start with a personal link if you have one, then talk about one Practo product you've used and where it loses people.
+7. **"Guesstimate the number of healthcare providers."** Reported at HiLabs, PM round 2.[^30] "Provider" could mean several things, so define it, then size doctors, facilities, labs and chemists separately.
+8. **"Tata 1mg support tickets about placing orders are rising. Why?"** From the IIM Calcutta casebook.[^31] Find what changed that week in the checkout, payment and release before you look outside.
+9. **"Many people consult on Practo but few then order medicines there. Fix it."** From the IIM Ahmedabad prep book.[^32] Follow the prescription from the end of the consult and find the step where it leaves the app.
+10. **"Set the north star and guardrails for an e-pharmacy."** Decide what a good order is before you count orders.
 
 ## Go deeper
 

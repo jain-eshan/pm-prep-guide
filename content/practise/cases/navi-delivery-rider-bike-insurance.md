@@ -25,18 +25,18 @@ answer_status: none
 
 # Get delivery riders to insure their bikes with Navi
 
-In 30 minutes you practise noticing when a "design a product" prompt is really a leak to find in a funnel that already exists, and treating insurance risk as part of the design. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+The prompt says "design a product", and you should ask whether that's really the job before you start. You'll practise spotting when a design prompt is about a leak in a funnel that already exists, and treating insurance risk as part of the design. It takes 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Navi now sells two-wheeler insurance. Design a product that gets delivery riders insured with Navi, and tell me how you would launch it."
 
-**Setting.** Company: Navi. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [Wealth, insurance and crypto brief](#i18-wealth-insurance-crypto) covers how digital insurers sell.
+**Setting.** Company: Navi. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For how digital insurers sell, read the [Wealth, insurance and crypto brief](#i18-wealth-insurance-crypto).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Everything in this table is invented for this case, including what Navi sells and how its filings work, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Everything in this table is invented for this case, including what Navi sells and how its filings work, and the numbers add up with each other.
 
 | If they ask about | Tell them |
 |---|---|
@@ -57,19 +57,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Fifteen minutes in: "Underwriting checks the wording. Our private two-wheeler policy may not cover a bike used for deliveries." A strong candidate makes this a gate before launch, not a footnote: sell the right policy type for delivery use, or wait for a filing, rather than sell riders a policy that fails at the claim.
+- Fifteen minutes in: "Underwriting checks the wording. Our private two-wheeler policy may not cover a bike used for deliveries." A strong candidate makes this a gate before launch. They sell the right policy type for delivery use, or wait for a filing, so that riders never buy a policy that fails at the claim.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you notice that the product exists and the users are already yours, so you diagnose the funnel before you design. Then whether you treat insurance risk as part of the design.
+The product exists and the users are already yours, so the interviewer is watching for whether you diagnose the funnel before you design. They also want insurance risk treated as part of the design.
 
 ### 2. The shape of a good answer
 
@@ -77,7 +77,7 @@ Whether you notice that the product exists and the users are already yours, so y
 |---|---|---|
 | Clarify and name the type | Does the product exist, do these users already touch it, is there a number to move? | About a tenth |
 | Find the leak | Where in the quote flow do riders drop, and what do they say there? | About a tenth |
-| Users | Which split changes what I build, and which group sits at the leak? | About a sixth |
+| Users | Which split changes what I build, and which group is stuck at the leak? | About a sixth |
 | Problem | At each step from quote to staying covered, what pain stops the rider? | About a sixth |
 | Solutions and version one | What fixes the biggest leak this quarter with cover we already sell? | About a fifth |
 | Metrics | What is the North Star (the one number I steer by), the guardrails, and a target built from the funnel? | About a sixth |
@@ -85,12 +85,12 @@ Whether you notice that the product exists and the users are already yours, so y
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Design or growth | Start from a blank page, or diagnose the funnel first | Asking the three type questions out loud and letting the answers set the order |
-| How to split riders | Income, city or platform, or whose name the bike is in | The axis that changes what you build for motor insurance |
-| Which pain first | Awareness, the purchase itself, claims or renewals | The step that loses the most interested riders and can be fixed this quarter |
-| Selling to riskier buyers | Exit, sell everything, or sell a careful mix | A view on where the extra risk can be priced and where it must be capped, with a tripwire set before launch |
+| Design or growth | Start from a blank page, or diagnose the funnel first | You asked the three type questions out loud and let the answers set the order |
+| How to split riders | Income, city or platform, or whose name the bike is in | The split changes what you build for motor insurance |
+| Which pain first | Awareness, the purchase itself, claims or renewals | You chose the step that loses the most interested riders and can be fixed this quarter |
+| Selling to riskier buyers | Exit, sell everything, or sell a careful mix | You know where the extra risk can be priced and where it must be capped, and you set a tripwire before launch |
 
 ### 4. Numbers worth reaching for
 
@@ -101,14 +101,14 @@ Whether you notice that the product exists and the users are already yours, so y
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask early whether the product and the users already exist, and when they do, they find the leak before they choose a user. They split riders on whatever decides who gets stuck at that leak, not on who riders are. They read what the policy covers as part of the design, and they size the target from the funnel with the assumption said out loud.
+Strong answers tend to ask early whether the product and the users already exist, and when they do, they find the leak before they choose a user. They split riders on whatever decides who gets stuck at that leak, because income or age rarely does. They read what the policy covers as part of the design, and they size the target from the funnel with the assumption said out loud.
 
 ### 6. Traps
 
 - Building personas before asking for data: on a growth-shaped case, ask where riders drop right after the goal.
-- Splitting on an axis that changes nothing: income or age rarely decides who can buy a motor policy.
+- Splitting riders in a way that changes nothing: income or age rarely decides who can buy a motor policy.
 - Selling policies that fail at the claim: check what the cover includes before you push it.
-- A target that is a wish: build it from the funnel in round numbers.
+- A target that is a wish: work it out from the funnel in round numbers.
 - Caving to finance or arguing with them: split the product by where risk can be priced and cap the rest.
 
 ### 7. Check yourself after you try it
@@ -123,14 +123,14 @@ Strong answers tend to ask early whether the product and the users already exist
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Riders are a big market, so sell them insurance" | Ties the goal to policies in force at a healthy loss ratio and to Navi's UPI base |
-| User-centricity | Four rider personas by income and city | One split on an axis that changes what gets built, and the group stuck at the leak, found by asking |
+| User-centricity | Four rider personas by income and city | One split that changes what gets built, and the group stuck at the leak, found by asking |
 | Product taste | A long feature list with no pick | Ideas that differ in kind, a version one sized to one quarter, and a guard against misuse |
-| Communication | Asks the same clarifier twice, pauses to regroup | Names the case type, says the plan once, and closes on what launches first and what would stop it |
+| Communication | Asks the same clarifier twice, pauses to regroup | Says what type of case it is, gives the plan once, and closes on what launches first and what would stop it |
 
 ::: sources
 Built on:

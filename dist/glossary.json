@@ -307,7 +307,6 @@
     "a2-toolkit",
     "b7-experimentation",
     "r7-interview-answer-structures",
-    "t6-lab-data-ml",
     "r1-discovery-and-design-frameworks",
     "r2-prioritisation-and-delivery-frameworks",
     "r4-metrics-and-formulas"
@@ -413,6 +412,7 @@
     "i19-healthcare-pharma-companies",
     "i19-healthcare-pharma-primer",
     "i21-devices-hardware-wearables-companies",
+    "i21-devices-hardware-wearables-primer",
     "i22-auto-ev-energy-pnl",
     "i22-auto-ev-energy-questions",
     "i23-retail-fmcg-supply-chain-questions",
@@ -553,6 +553,7 @@
    "theme": "Product basics",
    "card": "r2-prioritisation-and-delivery-frameworks~opportunity-cost-vs-roi",
    "used_on": [
+    "b4-prioritisation",
     "r2-prioritisation-and-delivery-frameworks"
    ],
    "url": "/pm-prep/look-up/r5-glossary"
@@ -992,7 +993,6 @@
     "i27-public-digital-infrastructure-agritech",
     "i27-public-digital-infrastructure-agritech-primer",
     "b12-estimation",
-    "b4-prioritisation",
     "r2-prioritisation-and-delivery-frameworks",
     "r4-metrics-and-formulas"
    ],
@@ -2195,7 +2195,6 @@
    "theme": "Design and UX",
    "card": "r1-discovery-and-design-frameworks~wireframe-vs-prototype",
    "used_on": [
-    "r7-interview-answer-structures",
     "r1-discovery-and-design-frameworks"
    ],
    "url": "/pm-prep/look-up/r5-glossary"
@@ -2364,7 +2363,6 @@
     "i01-payments-upi-primer",
     "i06-fashion-beauty-d2c-primer",
     "i11-b2b-saas-collaboration-crm-primer",
-    "i13-data-analytics-enterprise-ai-primer",
     "i14-hr-tech-vertical-saas-primer",
     "i15-adtech-martech-primer",
     "i16-gaming-primer",
@@ -2959,6 +2957,7 @@
    "theme": "Data and analytics",
    "card": "r4-metrics-and-formulas~experiment-statistics",
    "used_on": [
+    "b7-experimentation",
     "r4-metrics-and-formulas"
    ],
    "url": "/pm-prep/look-up/r5-glossary"
@@ -3419,7 +3418,6 @@
     "i21-devices-hardware-wearables-pnl",
     "i21-devices-hardware-wearables-primer",
     "i22-auto-ev-energy-primer",
-    "i23-retail-fmcg-supply-chain",
     "i23-retail-fmcg-supply-chain-primer",
     "i23-retail-fmcg-supply-chain-questions",
     "r1-discovery-and-design-frameworks",
@@ -6472,46 +6470,33 @@
     "i14-hr-tech-vertical-saas-companies",
     "i14-hr-tech-vertical-saas-primer",
     "i14-hr-tech-vertical-saas-questions",
-    "i15-adtech-martech",
     "i15-adtech-martech-companies",
     "i15-adtech-martech-primer",
-    "i16-gaming",
     "i16-gaming-companies",
     "i16-gaming-primer",
-    "i17-banking-lending-cards",
     "i17-banking-lending-cards-companies",
     "i17-banking-lending-cards-primer",
     "i17-banking-lending-cards-questions",
-    "i18-wealth-insurance-crypto",
     "i18-wealth-insurance-crypto-companies",
     "i18-wealth-insurance-crypto-primer",
-    "i19-healthcare-pharma",
     "i19-healthcare-pharma-companies",
     "i19-healthcare-pharma-primer",
-    "i20-travel-hospitality",
     "i20-travel-hospitality-companies",
     "i20-travel-hospitality-primer",
     "i20-travel-hospitality-questions",
-    "i21-devices-hardware-wearables",
     "i21-devices-hardware-wearables-companies",
     "i21-devices-hardware-wearables-primer",
-    "i22-auto-ev-energy",
     "i22-auto-ev-energy-companies",
     "i22-auto-ev-energy-primer",
-    "i23-retail-fmcg-supply-chain",
     "i23-retail-fmcg-supply-chain-companies",
     "i23-retail-fmcg-supply-chain-primer",
-    "i24-telecom-super-apps",
     "i24-telecom-super-apps-companies",
     "i24-telecom-super-apps-primer",
     "i24-telecom-super-apps-questions",
-    "i25-jobs-realestate-home-services",
     "i25-jobs-realestate-home-services-companies",
     "i25-jobs-realestate-home-services-primer",
-    "i26-edtech",
     "i26-edtech-companies",
     "i26-edtech-primer",
-    "i27-public-digital-infrastructure-agritech",
     "i27-public-digital-infrastructure-agritech-companies",
     "b3-product-improvement",
     "b6-metrics",
@@ -6792,7 +6777,6 @@
    "card": "r6-technical-and-ai-fundamentals~precision-recall-and-f1",
    "used_on": [
     "i17-banking-lending-cards-questions",
-    "r7-interview-answer-structures",
     "t2-lab-llm-rag",
     "t3-lab-evals",
     "t6-lab-data-ml",
@@ -7772,7 +7756,6 @@
     "i02-mobility-primer",
     "i02-mobility-questions",
     "i03-ecommerce-marketplaces",
-    "i03-ecommerce-marketplaces-companies",
     "i03-ecommerce-marketplaces-primer",
     "i03-ecommerce-marketplaces-questions",
     "i04-quick-commerce-grocery",
@@ -8610,7 +8593,9 @@
    "term": "So what",
    "definition": "The test for every number or point in your answer: what does it mean for the decision?",
    "theme": "Interview jargon",
-   "used_on": [],
+   "used_on": [
+    "naukri-ai-resume-evaluation"
+   ],
    "url": "/pm-prep/look-up/r5-glossary"
   },
   {

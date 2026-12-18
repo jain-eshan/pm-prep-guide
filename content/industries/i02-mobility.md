@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: researched-unchecked
 as_of: 2026-11-01
-summary: "Why wait time and driver supply decide ride-hailing, how Uber, Ola, Rapido, Namma Yatri and Waymo compete, and the questions you will get."
+summary: "Why wait time and driver supply decide ride-hailing, how Uber, Ola, Rapido, Namma Yatri and Waymo compete, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i02-mobility
@@ -16,23 +16,20 @@ tags: [industry-playbook, mobility]
 
 # Mobility and ride-hailing
 
-Read this before any interview at a ride-hailing company, or any case about long waits, cancelled rides or driver supply. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Ride-hailing interviews tend to hand you something that has broken: rides are down, cancellations are up, or there are 500 customers and 100 drivers at an airport. You can't answer any of those well until you know where the drivers come from and who pays them. This brief takes about 15 minutes. It covers how the money moves, who the players are, what PMs here worry about, and the questions you're likely to get. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** get a vehicle to you fast, at a price you can predict, driven by someone you can trust. The driver is a customer too, so you are serving two groups.[^1]
+- **The job:** get a vehicle to you fast, at a price you can predict, driven by someone you can trust. The driver is a customer too, so you're serving two groups.[^1]
 - **The money:** a rider pays for the trip, and the platform keeps a cut as a commission, a flat fee from the driver or a membership from the rider. Uber's mobility (rides) business made operating income (profit from running the business, before interest and tax) equal to 7.6% of gross bookings (everything riders paid) in April to June 2026.[^2]
-- **The fight now:** India is moving from commission to driver subscriptions, a fixed fee for a day or a month.[^3][^4] The fight is over who owns the rider's habit. Rules are set state by state, and Maharashtra is the hardest line. Globally, the open question is robotaxis, cars that drive themselves.
-- **Say in an interview:** wait time is the product, and driver supply is what you are usually short of. Add drivers only as far as they cut the wait.[^5]
-- **Anchors:** Uber, Rapido, Ola and Namma Yatri. Drivers share a two-wheeler pool with [food delivery](#i05-food-delivery-restaurants) and [quick commerce](#i04-quick-commerce-grocery). Cash and UPI (India's instant bank transfer system) are covered in [payments](#i01-payments-upi).
+- **What's changing:** India is moving from commission to driver subscriptions, a fixed fee for a day or a month,[^3][^4] and the apps are fighting over who owns the rider's habit. Rules are set state by state, and Maharashtra's are the strictest. Globally, the open question is robotaxis, cars that drive themselves.
+- **Companies to know:** Uber, Rapido, Ola and Namma Yatri. Drivers share a two-wheeler pool with [food delivery](#i05-food-delivery-restaurants) and [quick commerce](#i04-quick-commerce-grocery). Cash and UPI (India's instant bank transfer system) are covered in [payments](#i01-payments-upi).
+
+My one-minute version would start with the wait. Riders are buying a short wait more than anything else, and what you're usually short of is drivers. So I'd add drivers only as far as they cut the wait.[^5]
 
 ## How the money flows
 
-One ride is six hand-offs, and the platform can lose money or trust at any of them.
+One ride has six steps, and the platform can lose money or the rider's trust at any of them.
 
 ```diagram
 type: flow
@@ -55,9 +52,9 @@ steps:
 | Ads | Brands | Uber: above $2.5 billion a year at the April to June 2026 pace[^8] |
 | Delivery | Customers and merchants | Rapido: ₹340 crore in FY25 (the year to March 2025)[^9] |
 
-The one sentence to remember: **the pricing model decides who pays for an empty hour.** Under commission, the platform earns less when trips dry up. Under a flat fee, it earns the same on one trip or twenty, so the driver carries the risk, and the platform has less control over which trips drivers take.
+**The pricing model decides who pays for an empty hour.** I'd keep that line ready, because it explains most of the argument about subscriptions. Under commission, the platform earns less when trips dry up. Under a flat fee, it earns the same on one trip or twenty, so the driver carries the risk, and the platform has less control over which trips drivers take.
 
-The largest cost you control is often incentives, the extra money paid to drivers to get or keep them. Rapido paid its captains (its word for drivers) about ₹500 crore in FY25 against ₹934 crore of revenue from operations (income from the business itself), about 54% by calculation.[^9][^10] Its subscription income was ₹275 crore that year, nearly level with commission at ₹277 crore, which fell 23.5%.[^9]
+The largest cost you control is often incentives, the extra money paid to drivers to get or keep them. Rapido paid its captains (its word for drivers) about ₹500 crore in FY25 against ₹934 crore of revenue from operations (income from the business itself), which works out to about 54%.[^9][^10] Its subscription income was ₹275 crore that year, nearly level with commission at ₹277 crore, which fell 23.5%.[^9]
 
 ## The players
 
@@ -73,16 +70,16 @@ The largest cost you control is often incentives, the extra money paid to driver
 
 Full breakdowns: [Uber](#i02-mobility-companies~uber), [Ola](#i02-mobility-companies~ola), [Rapido](#i02-mobility-companies~rapido), [Namma Yatri and ONDC mobility](#i02-mobility-companies~namma-yatri-and-ondc-mobility) and [Waymo](#i02-mobility-companies~waymo). [Short cards](#i02-mobility-companies~short-cards) for 12 more.
 
-For India, Ola held 20% to 25% of four-wheelers in December 2025, down from over 50% two years earlier.[^12] In April 2025, Rapido held 31% and Ola 26% of two and three-wheelers.[^6] These shares are dated and the market has moved, so say the month when you quote them.
+In India, Ola held 20% to 25% of four-wheelers in December 2025, down from over 50% two years earlier.[^12] In April 2025, Rapido held 31% and Ola 26% of two and three-wheelers.[^6] The market has moved since, so say the month when you quote them.
 
 ## What PMs here worry about
 
-- **Driver supply.** Drivers multi-home, meaning they run several apps at once, so loyalty is thin. Earnings guarantees in the first week and month are one way to fix a bad start.[^17]
+- **Driver supply.** Drivers multi-home, meaning they run several apps at once, so they aren't very loyal to any of them. Earnings guarantees in the first week and month are one way to fix a bad start.[^17]
 - **Cancellations.** Maharashtra's 2026 rules fine a driver 10% of the fare, capped at ₹100, for cancelling after accepting, and 50% for airport, railway station and hospital trips.[^18]
-- **Safety.** In Uber's own survey, published in 2024, 95% of women riders named safety as the top reason to use it. Its women-only matching enabled over 21,000 trips at launch in November 2024, and it shrinks the pool of drivers who can take a request.[^19]
+- **Safety.** In Uber's own survey, published in 2024, 95% of women riders named safety as the top reason to use it. Its women-only matching enabled over 21,000 trips at launch in November 2024, but it also shrinks the pool of drivers who can take a request.[^19]
 - **A fair price.** In September 2026 the consumer protection authority fined Rapido's operator ₹10 lakh for dark patterns (screens that push you into a choice), including tip prompts before the ride.[^20]
-- **State rules.** One product cannot launch the same way everywhere. Karnataka's High Court allowed bike taxis with permits in January 2026 and the state appealed.[^21] Maharashtra revoked provisional bike taxi licences in March 2026.[^22]
-- **The fare you cannot see.** When the rider pays the driver directly, the platform cannot take incentives or fines out of the payment. It has to steer drivers with ratings, bans and nudges.
+- **State rules.** You can't launch one product the same way everywhere. Karnataka's High Court allowed bike taxis with permits in January 2026 and the state appealed.[^21] Maharashtra revoked provisional bike taxi licences in March 2026.[^22]
+- **The fare you can't see.** When the rider pays the driver directly, the platform can't take incentives or fines out of the payment. It has to steer drivers with ratings, bans and nudges.
 
 The [primer](#i02-mobility-primer) goes through the rules one by one, including labour law and tax.
 
@@ -109,24 +106,24 @@ tree: |
         Rider cancels, driver cancels and no-shows
 ```
 
-If rides fall while requests hold, the leak is in the lower half: check wait time by zone and hour, then which side is cancelling, before you touch the rider app. For Uber and Lyft, wait time has a click point around four or five minutes, according to the marketplace operator Dan Hockenmaier.[^24]
+If rides fall while requests hold, the problem is in the lower half of the tree. I'd check wait time by zone and hour, then which side is cancelling, before touching the rider app. For Uber and Lyft, the wait that matters is around four or five minutes, where the marketplace operator Dan Hockenmaier says things click.[^24]
 
 Guardrails: driver earnings per hour, safety incidents, support contacts per 1,000 trips, take rate (the share of the booking the platform keeps), incentive per trip and contribution per trip (what a trip leaves after its own costs). Be careful comparing take rates, because an accounting change can move reported revenue with no change in rides, as Uber's UK change did in 2026.[^8]
 
 ## Questions you will get
 
-The [questions page](#i02-mobility-questions) has 42 of them, with sources and a way into each. Company names are candidate reports from handbooks and casebooks, not confirmed records. RCA means root cause analysis: find why a number moved.
+All ten below were reported by candidates in handbooks and casebooks. The [questions page](#i02-mobility-questions) has 42, with sources and a way into each. RCA, which you'll see there, means root cause analysis: find why a number moved.
 
-1. **"Uber rides are down 20 percent."** Reported: Amadeus.[^25] Way in: walk from request to completed ride, find the step that broke, then split internal from external causes.
-2. **"Cancellations are up 20 percent."** Reported: Microsoft round.[^26] Way in: find out which side cancels before anything else.
-3. **"Rapido cancellations are down 20 percent."** Reported: HiLabs.[^27] Way in: check requests and completed rides, since fewer requests can look like an improvement.
-4. **"The ratio of confirmed to requested rides has dropped."** Reported: HiLabs.[^28] Way in: check driver supply first, matching second, the product third.
-5. **"500 customers and 100 drivers at an airport. How do you assign them?"** Reported: Media.net.[^29] Way in: match in batches to cut total wait, and cap how long any one rider waits.
-6. **"Demand surges for a World Cup final in a week and engineering has no time. What do you do?"** Reported: Uber, PM role.[^30] Way in: the demand is known and peaked, so use operations and settings, not new code.
-7. **"Uber versus BluSmart."** Reported: Razorpay.[^31] Way in: compare owning cars with renting a marketplace on capital, use of each car, margin and governance.
-8. **"Should Uber enter kids ride-hailing? Size the market."** Reported: HiLabs.[^27] Way in: size it step by step, but say early that trust and liability decide it.
-9. **"Launch in a new city and get the first 1,000 drivers."** Reported: Uber.[^32] Way in: supply first, from lead to document check, first trip and week-four retention, with wait time as the test.
-10. **"Estimate Uber rides a day in Hyderabad."** Reported in an interview, per the ISB handbook.[^33] Way in: population, who can use it, share who do, how often, then check against a known figure.
+1. **"Uber rides are down 20 percent."** Reported at Amadeus.[^25] Walk from the request to the completed ride and find the step that broke. Then split internal causes from external ones.
+2. **"Cancellations are up 20 percent."** Reported from a Microsoft round.[^26] Find out which side is cancelling before anything else.
+3. **"Rapido cancellations are down 20 percent."** Reported at HiLabs.[^27] This sounds like good news, but fewer requests can look like an improvement, so check requests and completed rides.
+4. **"The ratio of confirmed to requested rides has dropped."** Reported at HiLabs.[^28] I'd check driver supply first, then matching, and the product after that.
+5. **"500 customers and 100 drivers at an airport. How do you assign them?"** Reported at Media.net.[^29] Match in batches to cut the total wait, and cap how long any one rider waits.
+6. **"Demand surges for a World Cup final in a week and engineering has no time. What do you do?"** Reported at Uber, for a PM role.[^30] You know when the peak is coming and you can't write new code, so use operations and settings.
+7. **"Uber versus BluSmart."** Reported at Razorpay.[^31] One owns its cars and the other runs a marketplace of other people's. Compare the two on capital, use of each car, margin and governance.
+8. **"Should Uber enter kids ride-hailing? Size the market."** Reported at HiLabs.[^27] Size it step by step, but say early that trust and liability will decide it.
+9. **"Launch in a new city and get the first 1,000 drivers."** Reported at Uber.[^32] Start with supply and follow a driver from lead to document check, first trip and week-four retention. Wait time tells you whether it's working.
+10. **"Estimate Uber rides a day in Hyderabad."** Reported in an interview, per the ISB handbook.[^33] Go from population to who can use it, how many do and how often, then check against a known figure.
 
 ## Go deeper
 

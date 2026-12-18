@@ -7,7 +7,7 @@ minutes: 15
 level: playbook
 status: spot-checked
 as_of: 2026-11-07
-summary: "How social, messaging and creator platforms make money, why price per ad and revenue per user matter, what rules now bind them, and the questions you will get."
+summary: "How social, messaging and creator platforms make money, why price per ad and revenue per user matter, what rules now bind them, and the questions you're likely to get."
 prereqs: [i00-playbook-system]
 group: industries
 industry: i08-social-messaging-creator
@@ -16,24 +16,21 @@ tags: [industry-playbook, social-and-creator]
 
 # Social, messaging and creator platforms
 
-Read this before any interview about Instagram, WhatsApp, LinkedIn, Snapchat, ShareChat or a dating or creator app. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
-
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
+Ask someone for the success metrics of Instagram Reels and they'll usually talk about the person watching. The creator who posted it and the advertiser who paid for the next slot matter just as much, and the interviewer will push you on them. This brief sets out what each side wants at companies such as Instagram, WhatsApp, LinkedIn, Snapchat and ShareChat, and at dating and creator apps. It covers how the money moves, who earns what, what PMs here worry about, and the questions you're likely to get. Allow about 15 minutes. The four longer pages linked at the end have the detail.
 
 ## The industry in one screen
 
-- **The job:** collect attention, trust and creative effort in one place, and sell access to it.[^1] Every product decision trades one for another.
-- **Three scarce things:** attention (minutes a day), trust and identity (a friend list, a phone number, a verified employer) and creators. Feeds spend trust to win attention; messaging lives on trust.
+- **The job:** collect attention, trust and creative effort in one place, and sell access to it.[^1] Most product decisions give up some of one to get more of another.
+- **What's scarce:** attention (minutes a day), trust and identity (a friend list, a phone number, a verified employer) and creators. A feed uses up trust to win attention, and a messaging app can't work without trust.
 - **The money:** ads pay for nearly everything. Meta booked $64.6 billion in the September 2026 quarter, up 26%, and $63.1 billion of it was advertising.[^2][^1]
-- **The fight now:** who may be the feed for teenagers and for India. A US teen-safety settlement, Australia's under-16 ban and India's privacy rules change what a youth account can be, and Reels, Shorts and ShareChat fill the space TikTok left.
-- **Say in an interview:** price per ad now drives growth more than user numbers. In India scale is not the gap, revenue per user is. Messaging is the most trusted and least monetised surface.
-- **Anchors:** Instagram, WhatsApp, LinkedIn, X, Snapchat, TikTok and ShareChat. YouTube is in the [Google ecosystem](#i07-google-ecosystem) brief and WhatsApp Pay in the [payments and UPI](#i01-payments-upi) brief.
+- **What's changing:** who may be the feed for teenagers and for India. A US teen-safety settlement, Australia's under-16 ban and India's privacy rules change what a youth account can be, and Reels, Shorts and ShareChat fill the space TikTok left.
+- **Companies to know:** Instagram, WhatsApp, LinkedIn, X, Snapchat, TikTok and ShareChat. YouTube is in the [Google ecosystem](#i07-google-ecosystem) brief and WhatsApp Pay in the [payments and UPI](#i01-payments-upi) brief.
+
+I'd open with price per ad, because it now drives growth more than user numbers do. India already has the users, so the gap there is revenue per user. And I'd point at messaging, which people trust the most and which earns the least.
 
 ## How the money flows
 
-One rupee of ad spend goes through an auction, a screen and a few toll collectors.
+Here's what happens to one rupee of ad spend, from the auction to everyone who takes a cut.
 
 ```diagram
 type: flow
@@ -55,7 +52,7 @@ steps:
 | Recruiting and professional | Employers, members | LinkedIn: $19.8 billion in the year to June 2026[^6] |
 | Data licences | AI developers | Inside Reddit's $48 million of "other" revenue in one quarter[^7] |
 
-The one sentence to remember: **a feed earns when it holds a person longer, and a messaging app earns when a business gets a reply, so an idea that helps one can hurt the other.** In India from July 2025 a business pays per message, with marketing priced well above utility messages such as order updates, and service replies free for 24 hours.[^8]
+**A feed earns when it holds a person longer, and a messaging app earns when a business gets a reply, so an idea that helps one can hurt the other.** In India from July 2025 a business pays per message, with marketing priced well above utility messages such as order updates, and service replies free for 24 hours.[^8]
 
 ## The players
 
@@ -72,13 +69,13 @@ The one sentence to remember: **a feed earns when it holds a person longer, and 
 
 Full breakdowns: [Instagram](#i08-social-messaging-creator-companies~instagram), [WhatsApp](#i08-social-messaging-creator-companies~whatsapp), [LinkedIn](#i08-social-messaging-creator-companies~linkedin), [X](#i08-social-messaging-creator-companies~x-twitter), [Snapchat](#i08-social-messaging-creator-companies~snapchat), [TikTok](#i08-social-messaging-creator-companies~tiktok) and [ShareChat and Moj](#i08-social-messaging-creator-companies~sharechat-and-moj). [Short cards](#i08-social-messaging-creator-companies~short-cards) for 13 more.
 
-TikTok has been blocked in India since June 2020.[^14] India has about 500 million social media user identities, which are not the same as unique people.[^9]
+TikTok has been blocked in India since June 2020.[^14] India has about 500 million social media user identities, which isn't the same as 500 million people.[^9]
 
 ## What PMs here worry about
 
-- **Time spent against well-being.** A rising time-spent line is now evidence in court. Meta booked a $9.9 billion charge for a US state settlement on teen harm.[^1][^15]
+- **Time spent against well-being.** A rising time-spent line can now be used as evidence in court. Meta booked a $9.9 billion charge for a US state settlement on teen harm.[^1][^15]
 - **Revenue per user in India.** Pinterest earned $8.38 a user in the US and Canada and $0.23 in the rest of the world in one quarter.[^16]
-- **Trust in messaging.** Ads in WhatsApp sit outside encrypted chats, and Meta said early ad levels in Status would be low.[^3]
+- **Trust in messaging.** Ads in WhatsApp are kept outside encrypted chats, and Meta said early ad levels in Status would be low.[^3]
 - **AI content.** From 20 February 2026 India requires labels on AI-generated content and three-hour takedown for certain orders.[^17]
 - **Privacy and consent.** The Rs 213.14 crore competition penalty on WhatsApp stood while WhatsApp committed to a consent framework.[^18]
 - **Creators.** They leave when the deal gets worse, and since March 2026 Meta has paid $1,000 or $3,000 a month to win them from rivals.[^19]
@@ -109,22 +106,22 @@ tree: |
       Viewers lost after ad changes
 ```
 
-For messaging, watch daily senders, sends per user, businesses paying to message, and block and spam rates. A one-sided reading of sends hides spam. In the tree, if revenue rises only on ad load, watch how many viewers leave next.
+For messaging, watch daily senders, sends per user, businesses paying to message, and block and spam rates. If you only look at sends, you'll miss the spam. For the feed, if revenue rises only because ad load went up, I'd watch how many viewers leave next.
 
 ## Questions you will get
 
-The [questions page](#i08-social-messaging-creator-questions) has all 36, with sources and a way into each.
+Candidates reported most of these, though some didn't name the company. The Stories views, LinkedIn engagement and WhatsApp Business ones are handbook practice prompts, and I've added the last for practice. The [questions page](#i08-social-messaging-creator-questions) has all 36, with sources and a way into each.
 
-1. **"Instagram Stories views fell 15% week on week, everywhere, with no release."** A handbook practice prompt.[^20] Way in: check the logging, then a holiday or an outage, then what else took the time.
-2. **"WhatsApp daily active users are decreasing."** Reported in a round 3; company not clear.[^21] Way in: split by country, device and new against existing users.
-3. **"LinkedIn post engagement fell 20% after a ranking update. Was it the model?"** A handbook practice prompt.[^20] Way in: compare against a holdout group before blaming the model.
-4. **"Success metrics for Instagram Reels."** Reported: Razorpay, round 3.[^22] Way in: viewers, creators and advertisers each need one metric and one guardrail.
-5. **"Raise WhatsApp Pay's market share."** Reported: Acko, round 2.[^23] Way in: reach is solved; find a habit and a merchant use case.
-6. **"Improve Instagram for older people."** Reported in a round 2.[^24] Way in: pick one segment and one job, and size it before designing.
-7. **"Solve WhatsApp spam."** Reported in a round 3.[^25] Way in: you cannot read messages, so work from sender behaviour, limits and reports.
-8. **"Should Instagram build in-app commerce?"** Reported in a round 1.[^26] Way in: decide who prices, lists and ships before saying yes.
-9. **"Where should WhatsApp Business draw the line between free and paid?"** A handbook practice prompt.[^27] Way in: charge where the business gets value, and protect the user's inbox.
-10. **"Your teen growth feature lifts usage and a safety lead objects."** This guide's practice prompt. Way in: name the harm metric, the threshold that would stop you and who decides.
+1. **"Instagram Stories views fell 15% week on week, everywhere, with no release."** A handbook practice prompt.[^20] Check the logging, then a holiday or an outage, then what else took the time.
+2. **"WhatsApp daily active users are decreasing."** Reported in a round 3; company not clear.[^21] Split by country, device and new against existing users.
+3. **"LinkedIn post engagement fell 20% after a ranking update. Was it the model?"** A handbook practice prompt.[^20] I wouldn't blame the model until I'd compared against a holdout group.
+4. **"Success metrics for Instagram Reels."** Reported at Razorpay, round 3.[^22] Viewers, creators and advertisers each need one metric and one guardrail.
+5. **"Raise WhatsApp Pay's market share."** Reported at Acko, round 2.[^23] Nearly everyone already has WhatsApp, so reach won't help you. Look for a habit and a merchant use case.
+6. **"Improve Instagram for older people."** Reported in a round 2.[^24] Pick one segment and one job, and size it before you design.
+7. **"Solve WhatsApp spam."** Reported in a round 3.[^25] You can't read the messages, so you have to work from sender behaviour, limits and reports.
+8. **"Should Instagram build in-app commerce?"** Reported in a round 1.[^26] Before you say yes, decide who prices, lists and ships.
+9. **"Where should WhatsApp Business draw the line between free and paid?"** A handbook practice prompt.[^27] I'd charge where the business gets value, and protect the user's inbox.
+10. **"Your teen growth feature lifts usage and a safety lead objects."** Name the harm metric, the threshold that would stop you and who decides.
 
 ## Go deeper
 

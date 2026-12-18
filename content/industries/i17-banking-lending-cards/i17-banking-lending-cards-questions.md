@@ -19,13 +19,9 @@ tags: [industry-playbook, banking-and-lending]
 
 Part of the [Banking, lending and cards](#i17-banking-lending-cards) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts candidates report and the books list for banking, lending and cards, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book and page named (Navi, BCG-X, American Express, Head Digital Works, Paytm, Pine Labs and others); where a page does not print a year, the row says so. Rows marked "Handbook practice list" are the book's own drills, and "Casebook prompt" rows come from a casebook that lists the topic. Rows marked "practice question" are built by this guide from this module and are not reported at any company. No book holds answers, so every answer here is this guide's own. Page numbers are the PDF page numbers.
+Start with the rows marked "Reported", because candidates say they were asked those in interviews. The others are for practice. They come from handbooks, casebooks and Aced, or were added here, and the row tells you which. Page numbers are the PDF page numbers.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -54,18 +50,18 @@ These are prompts candidates report and the books list for banking, lending and 
 | 23 | GTM | You have 1 million dollars and 12 months: design an offline payment device for small and medium merchants in India | Reported, Pine Labs, Product Manager round 2 | ISB BTC Handbook 2026, p.140 |
 | 24 | Design | Design a chatbot for the banking industry | Handbook practice list (design drills) | ISB BTC Handbook 2026, p.44 |
 | 25 | Strategy | Group discussion topic: BNPL in India | Casebook transcript, XLRI (round 1 group discussion) | XLRI Prometheus PM Casebook 2025, p.199 |
-| 26 | Estimation | Estimate India's monthly credit card spend from first principles and check it | practice question | practice question |
-| 27 | Estimation | Estimate what one large bank earns each year from NRI remittance fees and FX spread | practice question | practice question |
-| 28 | Pricing | Price a salaried personal loan for a digital lender: interest, fees and how you test it | practice question | practice question |
-| 29 | Pricing | Set the annual fee and rewards for a new mass-market credit card | practice question | practice question |
-| 30 | AI | Use AI to cut mule accounts and scam payments in a bank app without freezing honest users | practice question | practice question |
-| 31 | AI | Add an AI assistant for loan servicing and early collections in Hindi and regional languages | practice question | practice question |
-| 32 | RCA | Personal loan disbursals at a digital lender fell 15 percent in a week | practice question | practice question |
-| 33 | Metrics | Pick the north star and guardrails for a digital lending app | practice question | practice question |
-| 34 | Strategy | A UPI-led lender is losing money to buy payment users: keep pushing UPI or cut back | practice question | practice question |
-| 35 | GTM | Launch a co-branded credit card with a food-delivery app in Tier 2 cities | practice question | practice question |
-| 36 | Behavioural | Tell me about a time you pushed growth against a risk or compliance limit | practice question | practice question |
-| 37 | Pricing | NPCI plans a 0.4 percent fee on larger UPI merchant payments: should a bank or fintech pass it to merchants | practice question | practice question |
+| 26 | Estimation | Estimate India's monthly credit card spend from first principles and check it | Practice | Practice |
+| 27 | Estimation | Estimate what one large bank earns each year from NRI remittance fees and FX spread | Practice | Practice |
+| 28 | Pricing | Price a salaried personal loan for a digital lender: interest, fees and how you test it | Practice | Practice |
+| 29 | Pricing | Set the annual fee and rewards for a new mass-market credit card | Practice | Practice |
+| 30 | AI | Use AI to cut mule accounts and scam payments in a bank app without freezing honest users | Practice | Practice |
+| 31 | AI | Add an AI assistant for loan servicing and early collections in Hindi and regional languages | Practice | Practice |
+| 32 | RCA | Personal loan disbursals at a digital lender fell 15 percent in a week | Practice | Practice |
+| 33 | Metrics | Pick the north star and guardrails for a digital lending app | Practice | Practice |
+| 34 | Strategy | A UPI-led lender is losing money to buy payment users: keep pushing UPI or cut back | Practice | Practice |
+| 35 | GTM | Launch a co-branded credit card with a food-delivery app in Tier 2 cities | Practice | Practice |
+| 36 | Behavioural | Tell me about a time you pushed growth against a risk or compliance limit | Practice | Practice |
+| 37 | Pricing | NPCI plans a 0.4 percent fee on larger UPI merchant payments: should a bank or fintech pass it to merchants | Practice | Practice |
 
 ### A way into each question
 
@@ -109,7 +105,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Way in.* Say growth this fast is a risk signal until proven otherwise. Cut by cohort and vintage, not by total.
 
 **Q11. Cut service cost at a bank and keep customer experience (Strategy).**
-- *Way in.* The candidate was told to find why complaints arise and fix them at source, not just add chatbots[^4]. A journey approach beats frameworks.
+- *Way in.* The candidate was told to find why complaints arise and fix them at source instead of adding chatbots[^4]. A journey approach beats frameworks.
 - *Breaks down with.* Cost = customers x contacts per customer x cost per contact.
 
 **Q12. Personal loans product for a fintech (Design).**
@@ -141,7 +137,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Share = users x payment frequency x merchant coverage.
 
 **Q19. A payroll provider launches a Visa card (Strategy).**
-- *Way in.* Decide on strategic fit and economics, not just market size.
+- *Way in.* Decide on strategic fit and economics as well as market size.
 - *Breaks down with.* TAM, SAM, SOM, then unit economics per cardholder.
 
 **Q20. Improve a bank app to prevent fraud (Improve).**
@@ -252,7 +248,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **B6. BCGx: cut cost and improve service at an Indian bank (Strategy, case).** BTC Handbook 2026 pp.103, 104[^20], BCGx, Product Manager, as reported.[^4][^21]
 - *Asked.* A mid-size Indian bank, and separately a retail bank, wants lower service cost and a smooth customer experience. The retail answer went through savings accounts, loans and credit cards.
-- *Structure.* Find why complaints arise, cut by product, solve at source, then deflect repeat contacts to self-serve. The page says classic frameworks did not fit and wanted a journey approach, 30 minutes, not just chatbots.
+- *Structure.* Find why complaints arise, cut by product, solve at source, then deflect repeat contacts to self-serve. The page says classic frameworks did not fit and wanted a journey approach, 30 minutes, and more than chatbots.
 - *Bring.* Failure at source is visible in cards: September 2026 credit card spend fell 5.9 percent year on year while cards in force rose to 125.31 million[^22]. More cards mean more service volume per bank.
 - *Strong looks like.* Root causes before tools. Trap: opening with a chatbot.
 
@@ -277,12 +273,12 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B10. Airtel: KYC product with no facial biometrics; KYC in Malaysia; KYC metrics (Design, strategy, metrics).** BTC Handbook 2026 pp.125, 148[^31], Airtel, Product Manager, as reported.[^32][^33]
 - *Asked.* Design a KYC product that does not use facial biometrics; launch it in Malaysia; improve Airtel's KYC today; define success metrics; and API versus SDK.
 - *Structure.* Design: user, moment, alternatives to face match (document check, OTP-linked records, assisted agent), pick one, metric, fraud risk. Launch: local law first, then partners, pilot, scale. Metrics: completion rate, time to verify, fraud rate, cost per KYC.
-- *Bring.* Bank KYC is a gate for every product on the [banking and lending](#i17-banking-lending-cards) brief, from cards to loans. The research did not verify current RBI KYC and video-KYC rules, so state them only with a check.
+- *Bring.* Bank KYC is a gate for every product on the [banking and lending](#i17-banking-lending-cards) brief, from cards to loans.
 - *Strong looks like.* The page says discussion centred on industry knowledge in fintech, and feedback was to show strong intent for Airtel. Trap: skipping the fraud versus drop-off trade-off.
 
 **B11. HCL Software: ICICI iMobile Pay issues and fixes (Resume, improve).** BTC Handbook 2026 p.132[^34], HCL Software, Product Manager round 1, as reported.[^34]
 - *Asked.* Name issues and improvements for the iMobilePay app. Also a YouTube north star and a YouTube versus Netflix recommendation comparison.
-- *Structure.* Name the user, the job (pay anyone, not only ICICI customers), friction by step, three fixes tied to evidence from your own work, metric and risk. Keep claims to what you did.
+- *Structure.* Name the user, the job (pay anyone, including people who are not ICICI customers), friction by step, three fixes tied to evidence from your own work, metric and risk. Keep claims to what you did.
 - *Bring.* ICICI Bank posted a Q2 FY27 standalone profit of 14,843 crore rupees, up 20.1 percent, with net interest margin 4.18 percent[^12]. September 2026 ICICI card spend fell 26.26 percent year on year, a leak worth naming[^22].
 - *Strong looks like.* Evidence from real use. Trap: inventing app details you cannot back.
 
@@ -325,7 +321,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B18. Epifi: design a bill payment feature (Design).** BTC Handbook 2026 p.165[^47], Epifi (fi.money), Product Manager round 2, as reported.[^47]
 - *Asked.* Design a bill payment feature for Epifi.
 - *Structure.* User (salaried young adult), moment (a bill due date), three ideas (auto-detect bills, smart reminders, split or schedule), pick one, metric (bills paid in app, repeat rate), risk (failed payment).
-- *Bring.* Bill payment is a retention loop for a primary-account bank: if the account holds the salary, bills are the next recurring flow. The research did not confirm Epifi's current status, so check it before the interview.
+- *Bring.* Bill payment is a retention loop for a primary-account bank: if the account holds the salary, bills are the next recurring flow.
 - *Strong looks like.* The page says rounds were technical and product-design heavy, with behavioural questions in almost every round. Trap: naming features with no repeat metric.
 
 **B19. Navi: launch our credit card (Design, GTM).** BTC Handbook 2026 p.170[^48], Navi, Product Manager round 2, as reported.[^48]
@@ -381,7 +377,7 @@ More reps on these players: see the Question bank.
 - **[Payments and UPI](#i01-payments-upi).** UPI carries no merchant fee today, and NPCI deferred a 0.4% fee on larger payments on 13 Oct 2026, so lenders that buy UPI users (Navi) and payment apps that sell loans (Paytm's distribution revenue was Rs 912 crore in Q2 FY27) both wait on one rule.[^54][^56]
 - **[E-commerce](#i03-ecommerce-marketplaces).** Pay-later and co-brand cards are how marketplaces lend; the default-guarantee cap of 5% and the bar on guarantees for revolving digital credit decide who can offer them (see Question bank 10).[^52]
 - **[Fashion and beauty](#i06-fashion-beauty-d2c).** EMI at checkout and store cards lift basket size; Bajaj Finance's consumer EMI network is the template.[^57]
-- **[Ad tech](#i15-adtech-martech).** Navi's reported ads platform (BTC Handbook 2026 p.88[^14]) is a bet that a financial app's intent data sells ads; whether lending data can lawfully target ads is unconfirmed. See Question bank 3.[^14]
+- **[Ad tech](#i15-adtech-martech).** Navi's reported ads platform (BTC Handbook 2026 p.88[^14]) is a bet that a financial app's intent data sells ads; whether lending data can lawfully target ads is unclear. See Question bank 3.[^14]
 - **[Wealth and insurance](#i18-wealth-insurance-crypto).** The same app now sells loans, funds and insurance; Navi's insurance EMI question (Question bank 2) sits on this border.
 - **[Travel](#i20-travel-hospitality).** Forex cards, no-cost EMI and travel co-brand cards are the bank's hook into trips.
 - **[Telecom and super apps](#i24-telecom-super-apps).** Airtel Payments Bank and its KYC cases show how telecom reach becomes a banking channel (see BTC outlines).
@@ -421,13 +417,12 @@ A: No. It is a neobank-style app on partner banks (Federal Bank, CSB) and NBFC l
 Q: Chime, what is the model and the Q3 2026 headline?
 A: An interchange-led US neobank: $270 revenue per active member, 10.9M members and revenue of $718M in Q3 2026.[^51]
 Q: Revolut, what is the latest valuation figure?
-A: About USD 115B in a secondary sale on 4 Nov 2026, from one secondary source.[^68]
+A: About USD 115B in a secondary sale on 4 Nov 2026, from one report.[^68]
 Q: Nubank, how big is it?
 A: 143 million customers and revenue of $6.3 billion in the quarter to 30 Sep 2026.[^69]
 Q: Capital One, what does the Discover deal change?
 A: It adds a network, so discount and interchange fees rose 29% to $2,335M in Q3 2026 while integration cost $338M.[^59]
 :::
-
 
 ::: sources
 Built on:

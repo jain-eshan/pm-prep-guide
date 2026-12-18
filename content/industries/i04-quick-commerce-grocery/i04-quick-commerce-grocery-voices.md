@@ -19,10 +19,6 @@ tags: [industry-playbook, quick-commerce]
 
 Part of the [Quick commerce and grocery](#i04-quick-commerce-grocery) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 - **Albinder Dhindsa, Blinkit CEO, via The Ken's Two by Two, Dec 2025 (subscriber only).** Told Bloomberg a bubble in quick commerce may be close to bursting, and in the same breath said Blinkit is not worried because it is far ahead.[^1]
@@ -31,7 +27,6 @@ Researched Oct to Nov 2026 from public sources.
 - **Aadit Palicha, Zepto CEO, Forbes India, 17 Nov 2025.** Called the dark-pattern design a mistake and said the company fixed it on its own in about 45 to 60 days.[^3]
 - **Rajit Punhani, food regulator CEO, 13 Oct 2026.** Wants consumers to see manufacturing date, expiry date and batch number before ordering, and says prosecutions of e-commerce firms are up five to six times.[^4]
 - **Swiggy management, Q2 FY27 shareholder letter, 22 Oct 2026.** Says Instamart losses peaked in Q2 and the inventory model should add about 80 basis points and cut the cash cycle by 8 to 10 days.[^5]
-
 
 ::: sources
 Built on:

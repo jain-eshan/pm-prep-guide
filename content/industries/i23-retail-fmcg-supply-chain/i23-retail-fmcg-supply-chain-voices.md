@@ -19,13 +19,9 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 
 Part of the [Retail, FMCG and supply chain](#i23-retail-fmcg-supply-chain) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
-Seven views from FMCG, retail, express parcel, shipping-software and freight leaders, read on 21 Nov 2026. All items come from public pages, and every one was read through a page summary, not a full transcript. No timestamps exist for article-based items.
+Seven views from FMCG, retail, express parcel, shipping-software and freight leaders. All items come from public pages, and every one was read through a page summary, not a full transcript. No timestamps exist for article-based items.
 
 1. **Priya Nair, MD and CEO of Hindustan Unilever, with CFO Niranjan Gupta. Q2 FY27 earnings call, 28 Oct 2026.** Q2 turnover was Rs 18,071 crore with 15 percent underlying sales growth, 7 percent underlying volume growth (the highest in 14 quarters, Nair said) and 8 percent price. Nair called quick commerce very beneficial because it carries premium products to affluent shoppers, and Gupta said rural demand remains positive and has stepped up for four quarters. Near-term EBITDA margin guidance is 22 to 24 percent against 22.6 percent in Q2, and Gupta would not commit to the old 25 percent peak. Use for any FMCG answer: price-led growth that still holds volume is the proof of brand strength, and margin guidance is a range, not a promise. Affects: Zepto, Swiggy and Blinkit (brand and distributor conflict, see the [quick commerce](#i04-quick-commerce-grocery) brief), Flipkart Minutes, Amazon Fresh.[^1] The summary itself gives two margin ranges (22 to 24 and 20 to 24 percent), so check the transcript.
 
@@ -40,7 +36,6 @@ Seven views from FMCG, retail, express parcel, shipping-software and freight lea
 6. **Porter founders Pranav Goel and Uttam Digga. FY26 filings as reported by Inc42, 11 Aug 2026.** No founder quote was found. The filings show net profit of Rs 229 crore on operating revenue of Rs 6,650 crore (up 54 percent), with fleet operator cost of Rs 5,849 crore, the largest line. Goods transport is almost all of revenue and platform fees only Rs 5.2 crore, and Inc42 says Porter keeps up to 30 percent of the billed amount and passes the rest to drivers. About 3 lakh driver-partners are served monthly, per the company. Use for the owner-driver case: revenue here is gross billing, so take rate (calculated here: Rs 6,650 crore less Rs 5,849 crore fleet cost is about 12 percent of operating revenue) is the number to defend, not the headline. Affects: Uber Freight, Flipkart and Amazon (intra-city), Delhivery.[^9]
 
 7. **DMart (Avenue Supermarts) management, CEO Neville Noronha. Q2 FY27 results, 10 Oct 2026.** No management quote was available in either page. Revenue was about Rs 19,644 crore (up 17.8 percent), profit after tax about Rs 743 crore, consolidated EBITDA margin 7.1 percent (down from 7.3), and stores open two years or more grew 9.5 percent (up from 6.8). The store count was 518, and DMart Ready lost about Rs 75 crore in the quarter. The first source lists a net profit of Rs 804 crore in its headline, so the profit figure differs across pages: use the filing. Use for a grocery-retail answer: a low-price own-and-buy model keeps growing, but margin is slipping as it chases quick-commerce-style convenience. Affects: Zepto, Blinkit and Swiggy (the Ken's Nov 2025 headline compared Zepto to DMart), Reliance Retail, Trent.[^10][^11]
-
 
 ::: sources
 Built on:

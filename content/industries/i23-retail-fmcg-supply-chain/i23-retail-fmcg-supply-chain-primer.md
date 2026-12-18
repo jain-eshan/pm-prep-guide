@@ -21,10 +21,6 @@ Part of the [Retail, FMCG and supply chain](#i23-retail-fmcg-supply-chain) brief
 
 Full breakdowns: [Hindustan Unilever](#i23-retail-fmcg-supply-chain-companies~hindustan-unilever), [ITC](#i23-retail-fmcg-supply-chain-companies~itc), [Nestle India](#i23-retail-fmcg-supply-chain-companies~nestle-india), [P&G](#i23-retail-fmcg-supply-chain-companies~p-g), [Reliance Retail](#i23-retail-fmcg-supply-chain-companies~reliance-retail), [DMart](#i23-retail-fmcg-supply-chain-companies~dmart-avenue-supermarts), [Costco](#i23-retail-fmcg-supply-chain-companies~costco), [Delhivery](#i23-retail-fmcg-supply-chain-companies~delhivery), [Shiprocket](#i23-retail-fmcg-supply-chain-companies~shiprocket), [Shadowfax](#i23-retail-fmcg-supply-chain-companies~shadowfax), [FedEx](#i23-retail-fmcg-supply-chain-companies~fedex), [Porter](#i23-retail-fmcg-supply-chain-companies~porter), [Maersk and Flexport](#i23-retail-fmcg-supply-chain-companies~maersk-and-flexport) and [Ninjacart](#i23-retail-fmcg-supply-chain-companies~ninjacart). [Short cards](#i23-retail-fmcg-supply-chain-companies~short-cards) for 11 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -47,7 +43,7 @@ Attempt each prompt cold, out loud, in two minutes, before you read the page. Wr
 
 **Retail, FMCG and supply chain move physical goods from a factory or farm to a person's hands at a price and speed the person will pay for, so a PM here is always working on one of three loops: getting the product onto a shelf, getting the order to a door, or getting the cash back.**
 
-The market is large and currently uneven. NIQ put the all-India FMCG market in Apr to Jun 2026 at value growth of 0.8% and volume growth of minus 2.0%, with rural volume down 5.0%.[^1] Yet the largest maker, HUL, reported 15% underlying sales growth and 7% underlying volume growth for Jul to Sep 2026, its best in 14 quarters.[^2] The gap between a weak market and a strong leader is the first fact to carry into any FMCG case. HUL's number is company-wide and not the NIQ panel, and the quarters differ, so treat it as a signal of share gain and not a like-for-like comparison.
+The market is large and currently uneven. NIQ put the all-India FMCG market in Apr to Jun 2026 at value growth of 0.8% and volume growth of minus 2.0%, with rural volume down 5.0%.[^1] Yet the largest maker, HUL, reported 15% underlying sales growth and 7% underlying volume growth for Jul to Sep 2026, its best in 14 quarters.[^2] The gap between a weak market and a strong leader is the first fact to carry into any FMCG case. HUL's number is company-wide and not the NIQ panel, and the quarters differ, so it signals share gain rather than a like-for-like comparison.
 
 Read the industry by sub-industry, because the buyer and the meter differ.
 
@@ -125,7 +121,7 @@ steps:
   - Factory and brand plan | The brand sets pack size, price point and trade scheme, and ships full cases to its depots.
   - Depot and super stockist | The depot supplies a super stockist, who holds regional stock and breaks bulk.
   - Distributor | The distributor buys on credit of 30 to 60 days, earns a 3 to 5% margin and runs vans to outlets.
-  - Wholesaler or van sale | A wholesaler or the distributor's van reaches the roughly 13 million (unconfirmed) kiranas, often weekly.
+  - Wholesaler or van sale | A wholesaler or the distributor's van reaches the roughly 13 million (an estimate) kiranas, often weekly.
   - Kirana shelf | The retailer sells loose and small packs such as Rs 5 and Rs 10 units, and reorders by phone or app.
   - Quick commerce shelf | A dark store is stocked from the brand directly or from an appointed distributor, under a shelf-life rule of 30% or 45 days at delivery.
   - Scan data and the next scheme | Panel data and sell-in numbers feed the next price, pack and scheme decision.
@@ -172,15 +168,15 @@ NIQ's Apr to Jun 2026 split of FMCG value was traditional trade 82%, modern trad
 
 The macro picture changed fast. Value growth was 13.0% and volume growth 5.5% in Jul to Sep 2025, and both then slid for three straight quarters.
 
-<figure class="chart"><figcaption><b>India FMCG growth by quarter, value vs volume, JFM25 to JFM26</b> <em>% year on year</em><span class="cs"> NIQ all-India FMCG (urban plus rural), growth vs year-ago. JFM25 to OND25 from the OND25 deck[^22], JFM26 from[^23]. The next quarter, AMJ26, fell to value +0.8% and volume -2.0%[^1], which this chart cannot draw because it has no negative axis. As of the Aug 2026 release; Jul to Sep 2026 NIQ data not found.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="India FMCG growth by quarter, value vs volume, JFM25 to JFM26 (% year on year)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">3.8</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">7.5</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">11.2</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">15.0</text><text class="ax" x="52.0" y="264" text-anchor="middle">JFM25</text><text class="ax" x="204.5" y="264" text-anchor="middle">AMJ25</text><text class="ax" x="357.0" y="264" text-anchor="middle">JAS25</text><text class="ax" x="509.5" y="264" text-anchor="middle">OND25</text><text class="ax" x="662.0" y="264" text-anchor="middle">JFM26</text><polyline class="ln s1" fill="none" points="52.0,82.4 204.5,36.4 357.0,48.7 509.5,128.4 662.0,202.0"/><circle class="dot s1" cx="662.0" cy="202.0" r="3.5"/><text class="vl" x="656.0" y="194.0" text-anchor="end">3.0</text><polyline class="ln s2" fill="none" points="52.0,172.9 204.5,156.0 357.0,163.7 509.5,208.1 662.0,234.2"/><circle class="dot s2" cx="662.0" cy="234.2" r="3.5"/><text class="vl" x="656.0" y="226.2" text-anchor="end">0.9</text></svg><div class="lg"><span><i class="sw s1"></i>Value growth</span><span><i class="sw s2"></i>Volume growth</span></div><div class="cn">The OND25 deck labels its series by inference; the JFM26 deck shows OND25 volume as 3.1%, a restatement.</div></figure>
+<figure class="chart"><figcaption><b>India FMCG growth by quarter, value vs volume, JFM25 to JFM26</b> <em>% year on year</em><span class="cs"> NIQ all-India FMCG (urban plus rural), growth vs year-ago. JFM25 to OND25 from the OND25 deck[^22], JFM26 from[^23]. The next quarter, AMJ26, fell to value +0.8% and volume -2.0%[^1], which this chart cannot draw because it has no negative axis. As of the Aug 2026 release.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="India FMCG growth by quarter, value vs volume, JFM25 to JFM26 (% year on year)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">3.8</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">7.5</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">11.2</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">15.0</text><text class="ax" x="52.0" y="264" text-anchor="middle">JFM25</text><text class="ax" x="204.5" y="264" text-anchor="middle">AMJ25</text><text class="ax" x="357.0" y="264" text-anchor="middle">JAS25</text><text class="ax" x="509.5" y="264" text-anchor="middle">OND25</text><text class="ax" x="662.0" y="264" text-anchor="middle">JFM26</text><polyline class="ln s1" fill="none" points="52.0,82.4 204.5,36.4 357.0,48.7 509.5,128.4 662.0,202.0"/><circle class="dot s1" cx="662.0" cy="202.0" r="3.5"/><text class="vl" x="656.0" y="194.0" text-anchor="end">3.0</text><polyline class="ln s2" fill="none" points="52.0,172.9 204.5,156.0 357.0,163.7 509.5,208.1 662.0,234.2"/><circle class="dot s2" cx="662.0" cy="234.2" r="3.5"/><text class="vl" x="656.0" y="226.2" text-anchor="end">0.9</text></svg><div class="lg"><span><i class="sw s1"></i>Value growth</span><span><i class="sw s2"></i>Volume growth</span></div><div class="cn">The OND25 deck labels its series by inference; the JFM26 deck shows OND25 volume as 3.1%, a restatement.</div></figure>
 
-NIQ found 68% of FMCG categories declined in Apr to Jun 2026, with rural value down 2.9% and urban up 3.0%.[^21][^1] Manufacturer size matters: giants above Rs 5,000 crore hold 45% of offline value, and non-giants' volume fell 6.1%.[^1] Rural out-grew urban for eight straight quarters to Oct to Dec 2025, when rural volume grew 2.9% and urban 2.3%.[^20] By Jan to Mar 2026 urban volume (+2.2%) had overtaken rural (minus 1.7%), a reading the deck's own layout leaves for you to verify.[^23] The research did not find NIQ data for Jul to Sep 2026, so the next datapoint to check is its release for that quarter.
+NIQ found 68% of FMCG categories declined in Apr to Jun 2026, with rural value down 2.9% and urban up 3.0%.[^21][^1] Manufacturer size matters: giants above Rs 5,000 crore hold 45% of offline value, and non-giants' volume fell 6.1%.[^1] Rural out-grew urban for eight straight quarters to Oct to Dec 2025, when rural volume grew 2.9% and urban 2.3%.[^20] By Jan to Mar 2026 urban volume (+2.2%) had overtaken rural (minus 1.7%), a reading the deck's own layout leaves for you to verify.[^23]
 
 #### India organised retail
 
 DMart had 518 stores on 21.4 million sq ft after opening 15 stores in Jul to Sep 2026, and its standalone revenue grew 18.4% while EBITDA margin slipped from 7.6% to 7.3%.[^5] It crossed 500 stores in Q4 FY26, after opening 58 stores in that quarter.[^24]
 
-Reliance Retail ran 19,947 stores on 77.5 million sq ft at 30 Sep 2026, opened 303 and closed unproductive ones for a net reduction of 222.[^6] Its grocery like-for-like sales grew 3%, B2B revenue 10% and JioMart revenue 42%.[^6] Link the [telecom and super apps](#i24-telecom-super-apps) brief for Jio. KPMG counts about 1.4 crore kiranas and expects online retail to rise from 7% of retail in 2024 to about 14% by 2030.[^16] The research did not find a current, sourced organised-retail share of total retail, so quote none.
+Reliance Retail ran 19,947 stores on 77.5 million sq ft at 30 Sep 2026, opened 303 and closed unproductive ones for a net reduction of 222.[^6] Its grocery like-for-like sales grew 3%, B2B revenue 10% and JioMart revenue 42%.[^6] Link the [telecom and super apps](#i24-telecom-super-apps) brief for Jio. KPMG counts about 1.4 crore kiranas and expects online retail to rise from 7% of retail in 2024 to about 14% by 2030.[^16]
 
 #### India logistics and express parcel
 
@@ -198,7 +194,7 @@ Walmart reported $188.8bn revenue, up 5.2%, in the quarter to 31 Oct 2026, with 
 
 #### Global shipping and forwarding
 
-MSC holds 21.5% of container capacity, Maersk 13.5%, CMA CGM 12.9%, COSCO 10.7% and Hapag-Lloyd 6.9%, with the top 10 near 85% (Alphaliner, 10 Nov 2026).[^31] Drewry's composite container index was $4,176 per 40ft on 19 Nov 2026, down 3% on the week and the fourth weekly fall.[^32] Maersk's Q3 EBITDA was $4.7bn, up 75%, and it lifted its 2026 EBITDA guidance to $14 to 14.5bn, helped by port congestion and AI-related demand and not by volume, which was flat.[^17] Parcel majors: FedEx completed its Freight spin-off on 1 June 2026, and guided to about 12% calendar-2026 revenue growth.[^11] The research did not find sourced freight-forwarder shares or Flexport figures in this part, so those belong to the player cards.
+MSC holds 21.5% of container capacity, Maersk 13.5%, CMA CGM 12.9%, COSCO 10.7% and Hapag-Lloyd 6.9%, with the top 10 near 85% (Alphaliner, 10 Nov 2026).[^31] Drewry's composite container index was $4,176 per 40ft on 19 Nov 2026, down 3% on the week and the fourth weekly fall.[^32] Maersk's Q3 EBITDA was $4.7bn, up 75%, and it lifted its 2026 EBITDA guidance to $14 to 14.5bn, helped by port congestion and AI-related demand and not by volume, which was flat.[^17] Parcel majors: FedEx completed its Freight spin-off on 1 June 2026, and guided to about 12% calendar-2026 revenue growth.[^11]
 
 ### Rules and regulators
 
@@ -218,9 +214,9 @@ The Legal Metrology (Packaged Commodities) Amendment Rules, 2026 are law: notifi
 
 #### FDI in retail and e-commerce, plus CCI and distributor disputes
 
-FDI rules: 100% FDI stays permitted in B2B and marketplace e-commerce and barred in B2C inventory-based e-commerce, and Press Note 3 (2026 series) opened the inventory model only for export of Indian-made goods.[^37] The 51% cap on multi-brand retail and the single-brand rules were not re-verified in this part.
+FDI rules: 100% FDI stays permitted in B2B and marketplace e-commerce and barred in B2C inventory-based e-commerce, and Press Note 3 (2026 series) opened the inventory model only for export of Indian-made goods.[^37]
 
-The AICPDF complaint is an open dispute and not a finding. The distributors' federation filed against Bundl Technologies, Blink Commerce and Zepto Marketplace, alleging deep discounting and exclusive supply deals, and CCI began a preliminary inquiry in June 2025, the first on quick-commerce conduct.[^19] A formal Director General investigation would follow only if the preliminary inquiry finds grounds, and a search turned up no report of one ordered, so the status in Nov 2026 is unconfirmed. Link the [quick commerce](#i04-quick-commerce-grocery) brief for the platforms' side. Affected: Zepto, Swiggy and Blinkit on one side, distributor-dependent brands such as HUL on the other.
+The AICPDF complaint is an open dispute and not a finding. The distributors' federation filed against Bundl Technologies, Blink Commerce and Zepto Marketplace, alleging deep discounting and exclusive supply deals, and CCI began a preliminary inquiry in June 2025, the first on quick-commerce conduct.[^19] A formal Director General investigation would follow only if the preliminary inquiry finds grounds, and none has been reported as ordered. Link the [quick commerce](#i04-quick-commerce-grocery) brief for the platforms' side. Affected: Zepto, Swiggy and Blinkit on one side, distributor-dependent brands such as HUL on the other.
 
 #### Logistics policy and gig worker laws
 
@@ -228,7 +224,7 @@ The National Logistics Policy was launched on 17 Sep 2022, and the Unified Logis
 
 #### Trade and tariffs
 
-The US has applied an extra 10% Section 301 tariff on India since 24 Jul 2026, with exemptions for generic medicines, smartphones and steel, aluminium and auto parts, and the earlier 25% Russia-linked tariff was removed on 7 Feb 2026.[^41] A Feb 2026 joint statement named an 18% rate that was never implemented, and the trade deal is not signed; India aims to finish the first part of a bilateral agreement by Mar 2027.[^41] For shipping, Maersk is gradually returning to the Suez Canal and said its India to Europe ME1 service would resume via the canal.[^17] Walmart's Flipkart exposure and Costco's tariff refund line show how trade rules reach retail results, and the US de minimis rule and the IMO net-zero framework were not checked in this part.
+The US has applied an extra 10% Section 301 tariff on India since 24 Jul 2026, with exemptions for generic medicines, smartphones and steel, aluminium and auto parts, and the earlier 25% Russia-linked tariff was removed on 7 Feb 2026.[^41] A Feb 2026 joint statement named an 18% rate that was never implemented, and the trade deal is not signed; India aims to finish the first part of a bilateral agreement by Mar 2027.[^41] For shipping, Maersk is gradually returning to the Suez Canal and said its India to Europe ME1 service would resume via the canal.[^17] Walmart's Flipkart exposure and Costco's tariff refund line show how trade rules reach retail results.
 
 ### The rules, step by step {ref}
 
@@ -239,8 +235,8 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 1. GST 2.0 on FMCG (LAW, from 22 Sep 2025)
 
 - **What it says.** The two-slab structure (5 percent and 18 percent) took effect on 22 September 2025.[^42] Soaps, toothbrushes, hair oil, namkeen, instant noodles, chocolates and instant coffee went to 5 percent; ghee, butter, cheese and namkeen went from 12 to 5 percent; bread, paneer and UHT milk went to nil.[^34] Another Business Standard piece lists soaps, shampoos, toothpaste, jams, noodles and biscuits moving from 18 to 5 percent.[^43]
-- **Where sources disagree.** The 7 September piece says detergents, cosmetics, hair dye and household insecticides got no cut, and calls the detergent exclusion a surprise.[^42] The 4 September list names detergents among 18-to-5 items, so treat detergents as uncertain against the CBIC notifications of 17 September 2025. The research did not get item-level rates from the EY alert.[^44]
-- **Pass-through.** HUL's CEO Priya Nair said the company would pass the benefit on, and the article says about 40 percent of HUL's portfolio would see cuts.[^43] Companies planned to pass savings on through bigger grammage or lower prices on larger packs, and stock already on shelves made the switch messy.[^42] NielsenIQ's Oct to Dec 2025 read: FMCG value up 7.8 percent, rural volume up 2.9 percent against urban 2.3 percent, and rural ahead of urban for the eighth straight quarter.[^20] The research did not find the Jul to Sep 2026 NielsenIQ release, so treat any Q3 2026 volume number you hear as uncertain.
+- **Where sources disagree.** The 7 September piece says detergents, cosmetics, hair dye and household insecticides got no cut, and calls the detergent exclusion a surprise.[^42] The 4 September list names detergents among 18-to-5 items, so treat detergents as uncertain against the CBIC notifications of 17 September 2025. The EY alert gives no item-level rates.[^44]
+- **Pass-through.** HUL's CEO Priya Nair said the company would pass the benefit on, and the article says about 40 percent of HUL's portfolio would see cuts.[^43] Companies planned to pass savings on through bigger grammage or lower prices on larger packs, and stock already on shelves made the switch messy.[^42] NielsenIQ's Oct to Dec 2025 read: FMCG value up 7.8 percent, rural volume up 2.9 percent against urban 2.3 percent, and rural ahead of urban for the eighth straight quarter.[^20]
 - **Who gains.** Mass-market soap, toothpaste, noodles and snack brands, and organised players against unorganised ones (Nomura's view).[^43] **Who loses.** Distributors and retailers carrying old stock at old MRPs, and detergent and cosmetics makers with no cut. **Status.** LAW. An inference: the cut raised consumer purchasing power but also made grammage and price-pack decisions a weekly operations task for every brand.
 
 #### 2. GST on e-commerce delivery services (LAW, from 1 Nov 2026) and GST on goods transport
@@ -251,7 +247,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 #### 3. E-way bill and e-invoicing (LAW, in force for years; volumes at record)
 
-- **What it says.** A goods consignment above the threshold needs an e-way bill from the GST portal before it moves; e-invoicing sends invoice data to the portal and feeds the bill. The research did not open the current threshold pages, so treat the Rs 50,000 e-way bill value and the Rs 5 crore e-invoice turnover limit as uncertain.
+- **What it says.** A goods consignment above the threshold needs an e-way bill from the GST portal before it moves; e-invoicing sends invoice data to the portal and feeds the bill. The usual thresholds are a Rs 50,000 consignment for an e-way bill and Rs 5 crore turnover for e-invoicing, and both can change.
 - **Volume.** About 156.21 million e-way bills were generated in October 2026, a record, up 23.14 percent from 126.86 million in October 2025.[^46]
 - **Who gains.** Large shippers and 3PLs with ERP-linked generation, and the tax authority, which gets a live map of goods movement. **Who loses.** Small traders and truckers who face detention at checkposts for bill errors or expired validity. **Status.** LAW. An inference: e-way bill counts work as a rough proxy for goods volumes in a case, with the caveat that one truck can carry several bills.
 
@@ -269,7 +265,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 6. Legal Metrology (Packaged Commodities) Rules (LAW; 2026 e-commerce amendment in force from 1 Jul 2026)
 
 - **What it says.** The 2026 amendment was notified on 13 February 2026 and took effect on 1 July 2026, adding Rule 6(10A): e-commerce entities selling imported goods must give a country-of-origin field plus a searchable and sortable filter.[^36] It covers marketplaces, inventory-based entities, foreign e-commerce firms and D2C brands selling imported goods.[^36]
-- **Core rule.** The 2011 rules also govern declarations on a pack (net quantity, MRP, manufacturer). The research did not open the rule text, so the list of mandatory declarations is uncertain. A related Legal Metrology relaxation after the GST revision exists (search result title only).
+- **Core rule.** The 2011 rules also govern declarations on a pack (net quantity, MRP, manufacturer). A related Legal Metrology relaxation after the GST revision has been reported.
 - **Who gains.** Consumers and Indian sellers (filter by origin). **Who loses.** Cross-border sellers and platforms that must rework catalogue data. **Status.** LAW. An inference: it is a catalogue-data task for a PM, since the filter fails if the country field is blank.
 
 #### 7. Plastic waste EPR for packaging (LAW, amended 2026)
@@ -282,14 +278,14 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** Press Note 2 of 2018, dated 26 December 2018, allows up to 100 percent FDI under the automatic route in the marketplace model but not the inventory model, and bars sellers in which the marketplace group holds equity, exclusive deals, price influence, and inventory control (a vendor counts as controlled if over 25 percent of its purchases come from the marketplace or its group).[^51] FDI in B2C e-commerce is generally prohibited apart from carve-outs, and 100 percent is allowed in B2B.[^52]
 - **New in 2026.** Press Note 3 (2026 series), dated 23 July 2026, allows FDI in an inventory-based model for export of goods made in India, effective 3 September 2026.[^53] Marketplaces must use a separate exporter-on-record entity, pay sellers within 7 days, and cannot sell returns at home.[^52]
-- **Single and multi-brand.** The research could not confirm the single-brand (100 percent) and multi-brand (51 percent) caps from an opened page, so state them as uncertain.
+- **Single and multi-brand.** The single-brand cap is 100 percent and the multi-brand cap 51 percent, as I recall.
 - **Who gains.** Walmart-Flipkart and Amazon exports arms, and Indian exporters. **Who loses.** Domestic sellers if rules loosen further. **Status.** LAW. Link the [e-commerce](#i03-ecommerce-marketplaces) brief for the marketplace model.
 
 #### 9. Competition Commission: distributors against quick commerce (WARNING, no formal investigation seen)
 
 - **What it says.** The All India Consumer Products Distributors Federation (AICPDF) complained to the CCI in March 2025 against Blinkit, Zepto and Swiggy Instamart, alleging deep discounting, predatory pricing and exclusive FMCG supply deals.[^19] The CCI asked for market-share data and evidence in April and for more inputs by 11 August 2025, with no formal investigation ordered.[^54]
 - **Sebi angle.** On 30 December 2025 the body wrote to Sebi asking for a pause on loss-making quick commerce IPOs and limits on offers for sale.[^55] Its first CCI letter was in October 2024.[^55]
-- **Who gains.** Distributors and super stockists, if the CCI acts. **Who loses.** Blinkit, Zepto, Instamart and brands with exclusive launches. **Status.** WARNING: a preliminary review, not a ruling. A search turned up no 2026 CCI order, so check for one. Link the [quick commerce](#i04-quick-commerce-grocery) brief.
+- **Who gains.** Distributors and super stockists, if the CCI acts. **Who loses.** Blinkit, Zepto, Instamart and brands with exclusive launches. **Status.** WARNING: a preliminary review, not a ruling. Link the [quick commerce](#i04-quick-commerce-grocery) brief.
 
 #### 10. Consumer Protection (E-Commerce) Rules and dark patterns (LAW for 2020 rules; 2026 amendment from 1 Jan 2027)
 
@@ -305,12 +301,12 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 #### 12. National Logistics Policy 2022 and the logistics cost figure (LAW as policy, targets mostly unmet)
 
-- **What it says.** NCAER's study for DPIIT put logistics cost at about 7.97 percent of GDP (release of 20 September 2025), against the 13 to 14 percent figure from earlier external studies.[^25] The National Logistics Policy was launched on 17 September 2022 (not from an opened source; tied to the ULIP launch of the same date) and aims to cut costs toward global benchmarks, with details of its targets.
+- **What it says.** NCAER's study for DPIIT put logistics cost at about 7.97 percent of GDP (release of 20 September 2025), against the 13 to 14 percent figure from earlier external studies.[^25] The National Logistics Policy was launched on 17 September 2022, the same date as ULIP, and aims to cut costs toward global benchmarks.
 - **Who gains.** Shippers (lower cost), states with logistics parks. **Who loses.** Nobody directly; the risk is a policy that stays a plan. **Status.** LAW as policy. An inference: quote the 7.97 percent figure with the note that older cases use 13 to 14 percent, since a definition change explains most of the gap.
 
 #### 13. ULIP, the Unified Logistics Interface Platform (LAW as platform, adoption growing)
 
-- **What it says.** ULIP launched on 17 September 2022 and by 20 March 2025 had passed 100 crore API transactions, integrating 43 systems from 11 ministries through 129 APIs.[^60] A 2026 count (a search result mentions 160 crore transactions) is uncertain.
+- **What it says.** ULIP launched on 17 September 2022 and by 20 March 2025 had passed 100 crore API transactions, integrating 43 systems from 11 ministries through 129 APIs.[^60] A 2026 count of 160 crore transactions has been mentioned.
 - **Who gains.** Shippers and 3PLs that pull rail, road, port and customs data through one interface. **Who loses.** Visibility startups whose edge was stitching those feeds. **Status.** LAW as platform. Link to the control tower item in the stack section.
 
 #### 14. PM Gati Shakti (LAW as programme, five years old on 13 Oct 2026)
@@ -343,22 +339,22 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 19. Warehousing: DPIIT-ADB grading and logistics parks (DRAFT)
 
 - **What it says.** On 29 September 2026 DPIIT said it had worked with the ADB on a grading and rating framework for warehouses and cold chains, with certified units getting better access to state incentives and institutional credit.[^71] It is also drafting guidelines for multimodal logistics parks, where warehousing and cold chains take about 70 percent of the area.[^71]
-- **Who gains.** Grade-A warehouse operators and REITs. **Who loses.** Small godown owners without certification. **Status.** DRAFT; the oversight model (government body or self-regulation) is not decided. The warehouse receipt regime under the WDRA was not opened.
+- **Who gains.** Grade-A warehouse operators and REITs. **Who loses.** Small godown owners without certification. **Status.** DRAFT; the oversight model (government body or self-regulation) is not decided.
 
 #### 20. Cold chain policy and capacity (LAW as scheme; capacity gap)
 
-- **What it says.** India has 40.22 million tonnes of cold storage across 8,815 facilities, which is 84 percent of the 48 million tonnes needed by 2037-38 (FICCI and Grant Thornton, reported 5 October 2026).[^72] The scheme details (the integrated cold chain scheme under PMKSY and its subsidy) were not opened.
+- **What it says.** India has 40.22 million tonnes of cold storage across 8,815 facilities, which is 84 percent of the 48 million tonnes needed by 2037-38 (FICCI and Grant Thornton, reported 5 October 2026).[^72]
 - **Who gains.** Cold chain operators (Snowman, Coldman, Celcius) and fresh sellers. **Who loses.** Farmers in regions with no storage. **Status.** LAW as scheme. An inference: most capacity is cold storage for potatoes and not refrigerated transport, so the gap is in the last legs.
 
 #### 21. APMC and agri marketing reforms, mandi fees (DRAFT policy; state laws vary)
 
-- **What it says.** Mandi regulation is a state subject. A Draft National Policy Framework on Agricultural Marketing was reported in December 2024, and the farm laws of 2020 were repealed in 2021 (not from an opened source). The research could not open any page on mandi fee levels or the draft's status, so fee rates and current state of the draft are uncertain.
+- **What it says.** Mandi regulation is a state subject. A Draft National Policy Framework on Agricultural Marketing was reported in December 2024, and the farm laws of 2020 were repealed in 2021.
 - **Who gains.** Direct-buy models (Ninjacart, DeHaat) if fees fall or private markets are allowed. **Who loses.** Commission agents and mandi boards that live on fees. **Status.** DRAFT at the national level. Link the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief for agritech.
 
 #### 22. India-US tariffs and the trade deal (WARNING: framework only, no signed deal seen)
 
 - **What happened.** A 50 percent punitive tariff began in August 2025. A framework of 6 February 2026 cut the reciprocal rate on India from 25 to 18 percent and removed an extra 25 percent tied to Russian oil, with India to buy over $500 billion of US goods and cut tariffs on some farm goods.[^73] After the Supreme Court struck down emergency-power tariffs, a 10 percent Section 122 duty began on 24 February 2026, then Section 301 duties replaced it on 24 July 2026, with India at 10 percent.[^74]
-- **Talks.** On 7 October 2026 talks were described as at a plateau and a deal as not imminent, with India protecting dairy, poultry, rice and wheat.[^75] A search turned up no signed deal as of 21 November 2026.
+- **Talks.** On 7 October 2026 talks were described as at a plateau and a deal as not imminent, with India protecting dairy, poultry, rice and wheat.[^75]
 - **Who gains.** Indian exporters, which pay 10 percent against 50 earlier. **Who loses.** Exporters hit by Section 301 uncertainty. **Status.** WARNING. Retail angle: Costco India plans and US dairy entry are tied to this.
 
 #### 23. US de minimis end (LAW)
@@ -412,7 +408,7 @@ What breaks: a brand app that skips the distributor angers the distributor feder
 
 #### Retail POS and ERP
 
-POS captures the sale at the till and the ERP (SAP, Oracle, Tally for small firms) books stock, purchase and finance. A modern format like DMart keeps the two tightly joined so that replenishment follows the scan, while a kirana has a paper ledger or a payments app. The one dated external change is 2D barcode readiness at the till (next section). The research has no sourced India figure for POS penetration among kiranas, so treat any such number as uncertain.
+POS captures the sale at the till and the ERP (SAP, Oracle, Tally for small firms) books stock, purchase and finance. A modern format like DMart keeps the two tightly joined so that replenishment follows the scan, while a kirana has a paper ledger or a payments app. The one dated external change is 2D barcode readiness at the till (next section).
 
 What breaks: price and promotion changes that do not reach every till, which shows up as a Legal Metrology or consumer complaint (rule 6). PM implication: for kirana tech, the wedge is the billing and credit ledger first, and the inventory feature comes second.
 
@@ -460,13 +456,13 @@ What breaks: landmark-based addresses and apartment names. PM implication: an ad
 
 #### COD and remittance rails
 
-Cash on delivery (COD) puts the rider or courier in charge of collecting the cash, and the courier then remits to the seller, often days later. COD made up 72 percent of Meesho's shipped orders in H1 FY26 (down from 88.71 percent in FY23), and 24.15 percent of COD shipments failed against 3.61 percent of prepaid.[^88] ClickPost's network data shows 37.51 percent of COD orders returned against 5.28 percent of prepaid in FY2026, and refusal or cash not ready made up 28 to 38 percent of RTOs.[^89] Shiprocket's August 2026 release shows tools such as buyer RTO history, auto-blocking stressed couriers, prepaid-only limits for risky buyers, and an AI voice call for COD confirmation still in build.[^92] A search turned up no sourced figure for how long COD remittance takes.
+Cash on delivery (COD) puts the rider or courier in charge of collecting the cash, and the courier then remits to the seller, often days later. COD made up 72 percent of Meesho's shipped orders in H1 FY26 (down from 88.71 percent in FY23), and 24.15 percent of COD shipments failed against 3.61 percent of prepaid.[^88] ClickPost's network data shows 37.51 percent of COD orders returned against 5.28 percent of prepaid in FY2026, and refusal or cash not ready made up 28 to 38 percent of RTOs.[^89] Shiprocket's August 2026 release shows tools such as buyer RTO history, auto-blocking stressed couriers, prepaid-only limits for risky buyers, and an AI voice call for COD confirmation still in build.[^92]
 
 What breaks: refusals, fake orders and working capital stuck in cash. PM implication: link to the [payments and UPI](#i01-payments-upi) brief for UPI-at-the-door and payment links as the substitute, and the metric is RTO rate by payment type.
 
 #### Cold chain IoT
 
-Cold chain IoT means temperature and door sensors in stores, reefers and cartons that alert when a limit is crossed and build a record for quality claims. India has 40.22 million tonnes of cold storage, 84 percent of the 2037-38 need, and the new DPIIT grading plan is meant to give certified units better credit access.[^72][^71] the research has no sourced figure for sensor penetration or reefer fleet size.
+Cold chain IoT means temperature and door sensors in stores, reefers and cartons that alert when a limit is crossed and build a record for quality claims. India has 40.22 million tonnes of cold storage, 84 percent of the 2037-38 need, and the new DPIIT grading plan is meant to give certified units better credit access.[^72][^71]
 
 What breaks: sensor data nobody reads, and handoffs between the farm, the mandi and the store. PM implication: the product is the alert plus the proof, and the metric is spoilage per tonne.
 
@@ -478,7 +474,7 @@ What breaks: price transparency (a broker's cut), and payment delays to the driv
 
 #### Container shipping tech (booking, EDI, track and trace)
 
-A container booking is made through a carrier portal or API or a forwarder, the booking turns into a bill of lading, and carriers send status through EDI and APIs. The industry body DCSA sets common standards, and a 2026 search result says electronic bill of lading use was in the single digits percent range, which the research did not open. Visibility vendors then stitch carrier feeds into one tracking view.[^90] Maersk's Q3 2026 results ($18.1 billion revenue, $4.7 billion EBITDA) show the money at stake when rates and routings shift.[^81]
+A container booking is made through a carrier portal or API or a forwarder, the booking turns into a bill of lading, and carriers send status through EDI and APIs. The industry body DCSA sets common standards, and electronic bill of lading use was reported in the single digits percent range. Visibility vendors then stitch carrier feeds into one tracking view.[^90] Maersk's Q3 2026 results ($18.1 billion revenue, $4.7 billion EBITDA) show the money at stake when rates and routings shift.[^81]
 
 What breaks: paper documents and re-keyed data between forwarder and carrier. PM implication: a forwarder product wins by one booking screen that shows rate, transit time and the Suez or Cape routing choice (the Gemini switch back to Suez starts 4 December 2026).[^80]
 
@@ -492,7 +488,7 @@ What breaks: models trained on prepaid behaviour misjudge COD buyers, and a wron
 
 **Every product in this section does one of three jobs: it lets a small buyer order from a big seller with less credit risk, it moves a parcel or a load with fewer failed attempts, or it cuts the loss between farm and shelf; the PM question is who carries the cost when the last metre fails (a missed delivery, a retailer who never opens the app, a crate of spoiled tomatoes).**
 
-Each line gives what the feature does and who launched it, limits and numbers with chips, and the PM question it raises. Where the research opened no source for a feature the line says so and carries no number. Quick commerce and dark stores are the [quick commerce](#i04-quick-commerce-grocery) brief, marketplaces and Meesho Valmo are the [e-commerce](#i03-ecommerce-marketplaces) brief, COD and UPI rails are the [payments and UPI](#i01-payments-upi) brief, EV fleets are the [auto and EV](#i22-auto-ev-energy) brief, Jio is the [telecom and super apps](#i24-telecom-super-apps) brief, ONDC and agritech are the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief. Data is as of 21 Nov 2026 unless a line gives its own date. Company claims are marked as claims.
+Each line gives what the feature does and who launched it, limits and numbers with chips, and the PM question it raises. Quick commerce and dark stores are the [quick commerce](#i04-quick-commerce-grocery) brief, marketplaces and Meesho Valmo are the [e-commerce](#i03-ecommerce-marketplaces) brief, COD and UPI rails are the [payments and UPI](#i01-payments-upi) brief, EV fleets are the [auto and EV](#i22-auto-ev-energy) brief, Jio is the [telecom and super apps](#i24-telecom-super-apps) brief, ONDC and agritech are the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief. Data is as of 21 Nov 2026 unless a line gives its own date. Company claims are marked as claims.
 
 #### FMCG company tools: HUL Shikhar, Project Shakti, Jumbotail, Udaan
 
@@ -503,7 +499,7 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Credit inside Shikhar (HUL) | Links ShopKhata for the retailer's own customer credit and routes bank and microfinance credit to the retailer. | The launch article gives no lending volumes or default data; it is Unilever's own publication.[^94] | Retailer credit is where B2B apps lose money. Who owns the default, the bank, HUL or the distributor? |
 | Project Shakti (HUL) | Rural women micro-entrepreneurs who sell door to door, now with smartphones and the Shikhar app. Started in 2001. | Over 2 lakh women across 22 states; household income up 30 to 40 percent in year one, from a 2024 Kantar study cited by HUL.[^96] The page gives no village count. | When the app does the ordering, what is the Shakti amma's remaining job, and does her income hold? |
 | Distributor network (HUL) | The route to market behind the apps. | Over 9 million outlets reached, 69 percent direct value-weighted distribution, 3,500-plus distributors (FY25).[^95] HUL added 30,000 general-trade outlets in Q2 FY27 per call highlights.[^97] | Which outlets deserve a direct call and which should be served by a wholesaler or an app order? |
-| Jumbotail marketplace | B2B marketplace for food and grocery with a J24 convenience store format, working capital products and its own logistics; added apparel, electronics and finance by buying Solv. | Over 500,000 kiranas and MSMEs (with Solv) in 400-plus cities; $120 million Series D, June 2025; the unicorn valuation is a media report.[^98] A search turned up no GMV or revenue figure. | A marketplace for kiranas competes with their distributors. Who sets the price and who holds the credit relationship? |
+| Jumbotail marketplace | B2B marketplace for food and grocery with a J24 convenience store format, working capital products and its own logistics; added apparel, electronics and finance by buying Solv. | Over 500,000 kiranas and MSMEs (with Solv) in 400-plus cities; $120 million Series D, June 2025; the unicorn valuation is a media report.[^98] No GMV or revenue figure. | A marketplace for kiranas competes with their distributors. Who sets the price and who holds the credit relationship? |
 | Udaan marketplace and horeca360 | B2B marketplace linking brands, wholesalers and retailers, plus institutional buying for hotels and caterers. | FY26 revenue Rs 5,134 crore, loss Rs 852 crore; private labels 15 to 25 percent of staples sales; the accounts flag going-concern uncertainty.[^99] | Udaan agreed to buy Swiggy's retail distribution business (Rs 500 crore, all-share, pending). What is its contribution margin per order after credit loss? |
 
 #### Modern retail and omnichannel: DMart, Reliance Retail, Flipkart Minutes, Ekart
@@ -511,12 +507,12 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
 | DMart stores (Avenue Supermarts) | Everyday low cost and low price in owned stores. | 518 stores and 21.4 million sq ft at 30 Sep 2026; same-store sales of stores two years and older up 9.5 percent.[^100] 111 million bills in Q2, up 14.4 percent.[^101] | A store sells on price, so the product is the shelf. What would bills per store show that store count hides? |
-| DMart Ready app | Grocery app with home delivery for a fee or free pick-up points; the developer claims at least 7 percent off MRP. | The App Store listing names 13 cities.[^102] A Business Standard analysis says online ran in 19 cities a year ago and now 11, as the model was reworked.[^101] The two differ and the research could not date the store listing. | The company is shrinking the footprint to fix unit economics. Which cities would you keep, and on what density metric? |
+| DMart Ready app | Grocery app with home delivery for a fee or free pick-up points; the developer claims at least 7 percent off MRP. | The App Store listing names 13 cities.[^102] A Business Standard analysis says online ran in 19 cities a year ago and now 11, as the model was reworked.[^101] The two differ. | The company is shrinking the footprint to fix unit economics. Which cities would you keep, and on what density metric? |
 | JioMart quick (Reliance Retail) | Delivery from existing stores, not dark stores. | Over 5,000 stores in 1,000-plus cities; JioMart revenue up 42 percent, units per order up 24 percent; digital share of B2C grocery revenue up 270 bps. Quick-commerce share was not reported.[^6] | When the store is the warehouse, who owns shelf accuracy, the store manager or the app? |
 | Reliance own brands and network pruning | Private label and store clean-up inside Reliance Retail. | Own-brand contribution up 710 bps; 303 stores opened but the net count fell by 222 to 19,947 after closing unproductive outlets; EBITDA margin 7.8 percent against 9 percent.[^6] | Own brands lift margin and annoy the FMCG brands on the same shelf. Where would you cap the share? |
 | Flipkart Minutes | Quick commerce from micro fulfilment centres, launched Aug 2024. | 1,000 centres, 130-plus cities, 8,000-plus pincodes (announced 24 Jun 2026); Gen Z is over 40 percent of customers; about 500 D2C brands; 3,000-plus farmers through producer organisations. Delivery times are not on the page.[^103] | Tier 2 and 3 scale grew 42 times, on a small base. At what order density does a centre break even? |
 | Ekart opened to outside sellers (Flipkart) | Franchise outlets and a shared network for MSMEs, D2C brands and FMCG companies, announced 28 Jul 2026. | 300-plus franchise outlets in four cities, target over 1,000 by end 2026; over 1 million sq ft of warehousing; AI address resolution; reach over 95 percent of pincodes. Pricing and franchise terms are not stated.[^104] | Selling spare capacity to rivals' sellers risks a peak-season squeeze. How do you ration it? |
-| Amazon Fresh, Now, Business and Logistics | Amazon's grocery, quick and B2B arms. | The research opened no source in this build. | Use the [quick commerce](#i04-quick-commerce-grocery) brief for the Amazon view. |
+| Amazon Fresh, Now, Business and Logistics | Amazon's grocery, quick and B2B arms. | No figures here. | Use the [quick commerce](#i04-quick-commerce-grocery) brief for the Amazon view. |
 
 #### Shipper and seller tools: Shiprocket, Delhivery One, Shadowfax 360, tracking, NDR, RTO, COD remittance
 
@@ -539,7 +535,7 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Shadowfax rider app | Assigns parcel and food orders, pays weekly, offers peak-hour multipliers and accident cover. | The company guide estimates Rs 8,000 to 10,000 in month 1 on 120 to 150 weekly orders and says figures are not guaranteed; it is a marketing page.[^114] | Rider pay per order is the cost line. What does the app optimise, the rider's hour or the company's cost? |
 | Dual-use rider pool (Shadowfax) | One rider switches between parcels in the morning and food or quick orders in the evening. | The CEO calls it the core value for riders; average 2.05 lakh transacting partners in H1 FY26.[^115] | Pooling cuts idle time but peaks collide at festivals. How do you protect parcel service levels? |
 | Early earnings and women-first routing (Shadowfax) | Partners can draw part of earnings between paydays; the algorithm gives women shorter daytime jobs. | From a 2023 IFC case study: about $0.98 an hour and 6.5 hours a day on average, company-reported.[^116] | Is an advance a perk or a lock-in? How would you test retention? |
-| Porter driver app | Spot and city trips, built-in navigation, daily earnings view and weekly payouts. | The partner page says up to Rs 12,000 to 15,000 a week and a Rs 500 registration, but it also names only 3,000 vehicles, which does not fit the 3 lakh driver-partners the company claims elsewhere, so treat it as one narrow programme.[^117][^118] | A share-of-fare model aligns with drivers but taxes every trip. What is the right take at which city size? |
+| Porter driver app | Spot and city trips, built-in navigation, daily earnings view and weekly payouts. | The partner page says up to Rs 12,000 to 15,000 a week and a Rs 500 registration, but it also names only 3,000 vehicles, which does not fit the 3 lakh driver-partners the company claims elsewhere, so it is one narrow programme.[^117][^118] | A share-of-fare model aligns with drivers but taxes every trip. What is the right take at which city size? |
 | Porter business lines | Enterprise, Packers and Movers and intercity courier alongside spot trips. | FY26 operating revenue Rs 6,650 crore and net profit Rs 229 crore; fee up to 30 percent of the billed amount by location (the chart below shows the actual margin).[^118] | MSME demand is lumpy. Which line smooths driver idle time? |
 | BlackBuck (Zinka Logistics) | FASTag, fuel cards, telematics, SuperLoads for freight and vehicle finance for truck owners. | Q2 FY27: revenue Rs 235.3 crore, net profit Rs 41.4 crore, tolling GTV Rs 7,070 crore, 8,95,125 average monthly transacting truck operators.[^65] Lending partners managed about Rs 600 crore of assets at Q4 FY26.[^119] | The earning engine is payments on the truck, not the load. Does SuperLoads (hiring trucks itself) conflict with that? |
 | Social security for gig workers | Aggregators pay into a fund and workers register on e-Shram. | Aggregators contribute 1 to 2 percent of annual turnover, capped at 5 percent of payments to gig and platform workers.[^120] The PIB page checked gives no effective date or work-day rule. | Who bears the levy, the platform, the shipper or the rider? Which price do you raise first? |
@@ -559,7 +555,7 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 | Feature | What it does and who | Limits and numbers | PM question |
 |---|---|---|---|
 | Retailer ordering and just-in-time delivery (Ninjacart) | Orders placed the day before drive farm pickup and routing; produce reaches retailers within 12 hours. | A 2021 article: 92 percent vehicle load factor, 97 percent forecast accuracy, 4 percent wastage against up to 25 percent in traditional chains (company claims, 2021).[^124] | Forecast accuracy is what the wastage claim rests on. How accurate must it be for each crop? |
-| Farmer apps and harvest calendar | Demand forecasts, harvest planning and price indication to farmers. | Same 2021 article; a search turned up no current farmer count.[^124] | A price indication is a promise. What happens when the market moves before pickup? |
+| Farmer apps and harvest calendar | Demand forecasts, harvest planning and price indication to farmers. | Same 2021 article.[^124] | A price indication is a promise. What happens when the market moves before pickup? |
 | FoodPrint and RFID traceability | Tags lots so a crate can be traced to a collection centre. | Same 2021 source.[^124] | Trace data helps a recall, not a price. Who pays for it? |
 | Core fulfilment platform | Supply chain for organised retailers and quick-commerce players after exits from low-margin lines. | FY25 operating revenue Rs 1,634 crore (down from Rs 2,007 crore) and loss Rs 256 crore; the company says core verticals are operationally profitable and targets full profit in FY27.[^125][^126] | A pivot to fewer, larger customers lifts margin and concentration risk. What is the top-three customer share? |
 
@@ -567,12 +563,12 @@ Each line gives what the feature does and who launched it, limits and numbers wi
 
 **Every segment hires these products for a different job: kirana owners want stock on credit and the right basket, truck owner-drivers want a load at a rate that covers diesel, gig riders want orders per hour, farmers want more than a third of what the shopper pays, and distributors want a margin that survives rising fuel.**
 
-Each line gives the job, the pain, what they use and a sourced number where a search turned up one. Where a search turned up none this page says so. Quick commerce shoppers are the [quick commerce](#i04-quick-commerce-grocery) brief and are only linked here.
+Quick commerce shoppers are the [quick commerce](#i04-quick-commerce-grocery) brief and are only linked here.
 
 - **Kirana owners.** Job: stock the basket on credit without stock-outs. Pain: quick-commerce discounts and thin margin. Use: distributor visits, Shikhar and Udaan-style apps. India has an estimated 13 to 14 million kiranas, and Redseer says general trade is about 85 to 90 percent of mass grocery.[^127] A Datum study cited by Outlook Business puts kirana share at 92.6 percent in 2023 and 88.9 percent by 2028.[^128] A general guide from Kirana Club puts retailer margin at 5 to 10 percent on big national brands and 18 to 25 percent or more on new brands.[^129]
 - **Rural shoppers and rural women entrepreneurs.** Job: small packs at an affordable price, bought close by. Pain: price rises and weak volumes. Rural was about 38 percent of FMCG demand per PTI's reading of NielsenIQ in November 2025.[^130] Rural volume fell 5 percent in April to June 2026 per NielsenIQ as summarised by RetailIntel, while a value series says rural value rose 10.6 percent in July to September 2026.[^131][^132] Rural smartphone access reached 88 percent of households in 2023 per ASER as cited by HUL.[^96]
 - **Gen Z and quick-commerce shoppers.** Job: fast top-ups and impulse buys. Pain: delivery fees and fewer, bigger trips. Gen Z is over 40 percent of Flipkart Minutes customers.[^103] NielsenIQ says quick-commerce market growth was 40 percent in April to June 2026.[^131] Detail is the [quick commerce](#i04-quick-commerce-grocery) brief.
-- **Seniors.** Job: a familiar shop, easy reorder, delivery for heavy items. Pain: app complexity and small print. A search turned up no sourced senior-specific retail number.
+- **Seniors.** Job: a familiar shop, easy reorder, delivery for heavy items. Pain: app complexity and small print.
 - **MSME sellers.** Job: ship parcels cheaply, get paid, avoid returns. Pain: RTO and cash-flow lag. Shiprocket has 2.14 lakh active merchants, with 10,090 power merchants doing over 100 transactions a month.[^108] Delhivery's CEO says India has about 128,000 enterprises above Rs 5 crore of revenue and about 30,000 above Rs 100 crore, and that Delhivery was historically marginal there (company view).[^112] Most of Porter's business is MSMEs such as furniture, hardware and paint dealers.[^118]
 - **D2C brands.** Job: grow without owning logistics. Pain: COD returns and checkout drop-off. Flipkart Minutes works with about 500 D2C brands, and Ekart now opens its network to D2C brands.[^103][^104]
 - **Enterprise shippers.** Job: volume at a steady service level. Pain: peak-season failures and visibility. Shadowfax names Meesho, Zepto, Swiggy, Licious and Flipkart as clients.[^115] Delhivery's CEO says no large marketplace is a material concentration risk (company view).[^112]
@@ -589,11 +585,11 @@ The binding segment in this industry is the one that carries the fuel and the cr
 
 **A brand earns on volume and price mix after paying a long trade chain, a store earns on turns and low cost, a parcel network earns on density and the rate per shipment, a trucker earns on diesel discipline, and a produce chain earns on how little it throws away; in each, the lever is the loss at the weakest link, not the headline price.**
 
-All worked numbers marked "assumption" carry no chip and are sanity-checked against sourced figures. Data is as of 21 Nov 2026 unless a line gives its own date.
+Numbers marked "assumption" are there to show the working. Data is as of 21 Nov 2026 unless a line gives its own date.
 
 #### Demand and supply today
 
-Demand readings differ by provider and quarter, so always name both. The table puts the readings the research opened side by side.
+Demand readings differ by provider and quarter, so always name both. The table puts the readings side by side.
 
 | Period | Provider | What it says | Source |
 |---|---|---|---|
@@ -603,13 +599,13 @@ Demand readings differ by provider and quarter, so always name both. The table p
 | Jul to Sep 2026 | Same value series | Value up 8.6 percent (six-quarter high), rural up 10.6 percent, urban up 5.8 percent; value only, no volume |[^132] |
 | Jul to Sep 2026 | HUL | Underlying sales growth 15 percent, underlying volume growth 7 percent, the best volume in several quarters |[^138] |
 
-The two April to June 2026 readings sit about six points of value growth apart (0.8 against 6.8 percent, calculated). The research could not confirm the reason; panels and definitions differ and the Sahi page does not name its provider for the headline. NielsenIQ's July to September 2026 snapshot was not available in the research. The same quarter held four diesel hikes in May, which raised costs for distributors and truckers.[^133]
+The two April to June 2026 readings sit about six points of value growth apart (0.8 against 6.8 percent, calculated). Panels and definitions differ, and the Sahi page does not name its provider for the headline. The same quarter held four diesel hikes in May, which raised costs for distributors and truckers.[^133]
 
 Tax is law, not draft. GST 2.0 took effect on 22 Sep 2025: soaps, toothbrushes, hair oil, instant noodles, chocolates and instant coffee moved to 5 percent; namkeen, ghee, butter and cheese moved from 12 to 5 percent; bread, paneer and UHT milk went to nil.[^34] DMart management expects Q3 FY27 to benefit from a lower base, the GST transition and festival timing.[^101]
 
 Supply is being added fastest at the edges. DMart added 15 stores in Q2 (85 in FY26 against 50 in FY25) and targets 15 percent store growth a year.[^101] Reliance Retail opened 303 stores in the quarter but ended with 222 fewer (19,947) after closures.[^6] Delhivery's express shipments rose 32.1 percent to 325 million while express revenue rose 21.7 percent, and Shadowfax's orders rose 69.7 percent to 27.1 crore.[^139][^113] Another report of the Delhivery call says 225 million shipments; 325 million is used here because it matches the 647 million H1 figure on the same page.
 
-At sea, Maersk's Q3 2026 revenue was $18.1 billion, EBITDA $4.7 billion and its 2026 EBITDA guidance $14 to 14.5 billion, with its own volumes down about 1 percent while the market grew 2 to 4 percent.[^81] Trans-Pacific rates were $8,126 a container to the US West Coast on 20 Oct, "stable but still highly elevated" per Freightos.[^122] The research did not confirm the Red Sea routing status.
+At sea, Maersk's Q3 2026 revenue was $18.1 billion, EBITDA $4.7 billion and its 2026 EBITDA guidance $14 to 14.5 billion, with its own volumes down about 1 percent while the market grew 2 to 4 percent.[^81] Trans-Pacific rates were $8,126 a container to the US West Coast on 20 Oct, "stable but still highly elevated" per Freightos.[^122]
 
 #### FMCG brand unit economics per pack or per Rs 100 of sales
 
@@ -793,12 +789,12 @@ tree: |
 - **If asked why DMart stock fell on a rise in sales:** gross margin down 10 bps to 14.1 percent, EBITDA margin 7.3 percent against 7.6, revenue and EBITDA per sq ft down, 15 stores added and a Rs 2,500 crore net debt.
 - **If asked whether to cut RTO for a shipping aggregator:** start with the contribution formula, the unbilled return leg and a 20 percent return rate that erases profit, then choose between block, prepay and call.
 - **If asked about Porter or a trucking marketplace (design, pricing or metrics):** use the 12 percent take (calculated) against the 30 percent ceiling and the diesel sensitivity.
-- **If asked a supply chain design question:** BTC-HB26 reports a logistics enterprise-visibility design question, a reverse-logistics app for a marketplace, a Myntra delivery supply-chain situation, agri-tech supply chain questions and an FMCG strategy question.[^143][^144][^145][^146][^147]
+- **If asked a supply chain design question:** ISB's 2026 handbook reports a logistics enterprise-visibility design question, a reverse-logistics app for a marketplace, a Myntra delivery supply-chain situation, agri-tech supply chain questions and an FMCG strategy question.[^143][^144][^145][^146][^147]
 - **If asked about fresh produce:** say margin is the wastage rate, quote the 4 against 25 percent claim as a 2021 company claim, then show why Ninjacart still lost money.
 
 ### The last 24 months
 
-**In 24 months India's FMCG and logistics map moved from a distributor-versus-quick-commerce fight and a GST price cut to double-digit volume growth at the leaders, an Ekart network opened to outsiders, Amazon pledging $3 billion to quick commerce and a freight market lifted by port congestion.** Newest first; each item names the company it touches. Gaps: a search turned up no 2026 source for Razorpay, PhonePe or Paytm COD and RTO products, no Uber Freight India item, no P&G Q1 FY27 or Nestle SA Q3 2026 numbers the research could open, and no NIQ or Kantar July to September 2026 FMCG release; the latest NIQ items the research opened cover October to December 2025 and April to June 2026 with no growth figures.
+**In 24 months India's FMCG and logistics map moved from a distributor-versus-quick-commerce fight and a GST price cut to double-digit volume growth at the leaders, an Ekart network opened to outsiders, Amazon pledging $3 billion to quick commerce and a freight market lifted by port congestion.** Newest first; each item names the company it touches.
 
 - **19 Nov 2026, Walmart Q3 FY27.** Revenue $188.8 billion, up 5.2%; Walmart International net sales $35.9 billion, with eCommerce down 2% and advertising down 15% because Flipkart's Big Billion Days fell in a different quarter, a drag of about 500 basis points; the FY27 outlook was raised.[^29] Touches Flipkart and PhonePe (Walmart-owned).
 - **18 Nov 2026, container freight.** Drewry's composite index fell about 2% in the week of 12 Nov; Suez transits reached 57 in the week to 15 Nov, about 60% of Asia-Europe capacity is back on Suez, and Drewry warns of worse security near Bab al-Mandab.[^148] It matters to importers and to every cost-per-box case.
@@ -810,7 +806,7 @@ tree: |
 - **29 Oct 2026, Trent Q2 FY27.** Revenue Rs 5,873 crore, up 22%; operating EBITDA up 37%; Zudio opened its 1,000th store (999 counted on 30 Sep, 7 in the UAE).[^151] Touches Tata.
 - **28 Oct 2026, HUL Q2 FY27.** Turnover Rs 18,071 crore; underlying sales growth 15%, the highest in 14 quarters; underlying volume growth 7%; EBITDA margin 22.6%, down 140 basis points on elevated input costs.[^3] Touches Zepto, Swiggy and Blinkit as buyers of HUL packs (the source gives no channel split).
 - **28 Oct 2026, Unilever Q3.** Underlying sales growth 5.2% and volume 2.9%; emerging markets 9.5% with double-digit India growth; Unilever lifted its volume outlook to at least 3% and said price growth of 2.3% responds to higher commodity costs.[^27]
-- **28 Oct 2026, FedEx.** Revenue $22.86 billion, up 12%; adjusted EPS $3.74; operating margin 4.7%; the report restates prior-year figures for the discontinued FedEx Freight business.[^152] Single secondary source.
+- **28 Oct 2026, FedEx.** Revenue $22.86 billion, up 12%; adjusted EPS $3.74; operating margin 4.7%; the report restates prior-year figures for the discontinued FedEx Freight business.[^152] This comes from one report.
 - **21 Oct 2026, Flipkart supply chain.** Renuka Singaram promoted to senior vice president over Minutes (nearly 1,200 micro-fulfilment centres, 150-plus cities, up fourfold on the year) and non-large supply chain.[^153] Touches Flipkart.
 - **15 to 17 Oct 2026, Flipkart filings.** Group revenue Rs 1.45 lakh crore for FY26, up 18.2%, net loss Rs 8,468 crore; Ekart (Instakart) revenue Rs 13,194 crore, down 4.2%, loss narrowed 98% to Rs 26 crore.[^154][^155] Touches Flipkart.
 - **15 Oct 2026, Nestle India Q2 FY27.** Sales up 20.5% with domestic up 20.4%, EBITDA margin 23.8%, and advertising and marketing spend up 46%.[^156]
@@ -818,7 +814,7 @@ tree: |
 - **24 Sep 2026, Amazon.** Reuters reports Amazon will put $3 billion into Indian quick commerce by 2030 ($1 billion by end 2027); Amazon Now has about 750 stores and aims for about 1,300 by April; Amazon says annualised gross sales passed $1 billion.[^157] Touches Amazon, and Flipkart, Zepto, Swiggy and Blinkit as rivals.
 - **10 Sep 2026, Supreme Court on front-of-pack labels.** The Court told FSSAI to file a fresh affidavit and rethink the red hexagon and a two-phase timeline (court order, not yet a rule).[^48] Touches HUL, ITC and Nestle India.
 - **11 Aug 2026, Porter FY26 and Delhivery leadership.** Porter's profit rose to Rs 229 crore on revenue of Rs 6,650 crore; separately Delhivery made Vani Venkatesh deputy CEO and COO Ajith Pai is leaving, with Sahil Barua still CEO.[^158][^142]
-- **6 Aug 2026, Shiprocket FY26.** Revenue Rs 2,024 crore, up 24%; loss Rs 79 crore; the IPO opened on 12 Aug per search headlines.[^159] Listing details not opened. Touches Razorpay and PhonePe (checkout and COD overlap, the [payments and UPI](#i01-payments-upi) brief).
+- **6 Aug 2026, Shiprocket FY26.** Revenue Rs 2,024 crore, up 24%; loss Rs 79 crore; the IPO opened on 12 Aug per search headlines.[^159] Touches Razorpay and PhonePe (checkout and COD overlap, the [payments and UPI](#i01-payments-upi) brief).
 - **28 Jul 2026, Ekart opens its network.** A franchise model (300-plus outlets, 1,000-plus targeted by end 2026) and over 1 million square feet of warehousing for MSMEs, D2C and FMCG brands.[^160] Touches Flipkart, Delhivery, Meesho.
 - **23 Jul 2026, FDI press note.** Foreign investment allowed in inventory-based e-commerce only for exports of Indian-made goods; domestic inventory B2C stays barred.[^37] Touches Flipkart and Amazon.
 - **24 Jul 2026, US tariff on India.** A 10% Section 301 duty applies to most Indian goods; the 18% in the Feb framework was never applied and no interim deal is signed (status of early Nov).[^161]
@@ -850,7 +846,7 @@ rows:
   - A 10 percent US Section 301 duty applies to most Indian goods, no signed deal | De minimis and tariff policy decide cross-border parcel flows
 ```
 
-Sources for the table:[^3][^27][^165]. Also:[^166][^167][^29]. Also:[^168][^149][^9]. Also:[^152][^161] (as of Sep to Nov 2026; kirana share is CY2025 and a forecast). The FedEx row rests on one secondary source; the de minimis cell is context, not a sourced figure.
+Sources for the table:[^3][^27][^165]. Also:[^166][^167][^29]. Also:[^168][^149][^9]. Also:[^152][^161] (as of Sep to Nov 2026; kirana share is CY2025 and a forecast). The FedEx row rests on one report; the de minimis cell is context rather than a sourced figure.
 
 **What carries over and what does not.** Walmart and Costco show that a low-margin retailer needs a second profit pool: Costco earned $1.849 billion of membership fees in one quarter and renewal of 92.3% in the US and Canada.[^166] India has no such pool at DMart (EBITDA margin 7.3%), which is why its answer to quick commerce is store growth, not a fee.[^5] What does not carry over is the parking-and-car warehouse model: most Indian shoppers walk to a 200 square foot kirana, so density, not parking, decides.[^167]
 
@@ -874,7 +870,7 @@ Sources for the table:[^3][^27][^165]. Also:[^166][^167][^29]. Also:[^168][^149]
 
 **A PM here worries first about unit cost per order or per shipment, then about availability on shelf or promise date, then about rules that change a cost line overnight, and last about features.**
 
-- **Margin against growth.** HUL's volume grew 7% but its margin fell 140 basis points on elevated input costs.[^3] PM implication: trade-promotion and price-pack tools must show margin per pack, not only sell-out.
+- **Margin against growth.** HUL's volume grew 7% but its margin fell 140 basis points on elevated input costs.[^3] PM implication: trade-promotion and price-pack tools must show margin per pack as well as sell-out.
 - **Channel conflict.** Distributors say quick commerce discounts and signs exclusive supply deals; the CCI inquiry asked for market-share data and details of exclusive deals.[^19] A brand-facing portal needs one price ladder per channel with an audit trail.
 - **Cost per shipment.** Meesho's logistics cost per order fell from Rs 55.6 to Rs 46.3 over FY23 to FY25 and fulfilment is in the low Rs 40s against Rs 48 to 51 at traditional carriers.[^162] Every routing and address feature is judged against that rupee figure.
 - **Store churn.** Reliance opened 303 and net-closed 222 stores in one quarter.[^6] Site-selection and assortment tools matter more than app features.

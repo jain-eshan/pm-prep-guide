@@ -25,18 +25,18 @@ answer_status: none
 
 # Design an AI system that evaluates resumes for recruiters
 
-In 30 minutes you practise designing an AI that judges people who never see it: what it checks, how a recruiter can trust its output, and what it must never do on its own. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+The people this AI judges will never see it. So what does it check, how can a recruiter trust its output, and what must it never do on its own? You'll work through all three in 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You're a PM at Naukri. Design an AI system that evaluates resumes for recruiters."
 
-**Setting.** An original case written for this guide, set at Naukri. A close cousin of it is on Aced.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services) and the [AI module](#b14-ai) give you the background.
+**Setting.** This is an original case written for the guide, set at Naukri. A close cousin of it is on Aced.[^1] Take 30 minutes, the length of a typical campus case. The [Jobs, real estate and home services brief](#i25-jobs-realestate-home-services) and the [AI module](#b14-ai) give you the background.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other. The news row is real and carries a footnote.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up. The news row is real and carries a footnote.
 
 | If they ask about | Tell them |
 |---|---|
@@ -65,15 +65,14 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you state the problem as what today's keyword filter gets wrong, so that the AI's job, its mechanism and its error bar follow from it. And whether you protect the jobseeker, who is judged by the system but never uses it.
+The AI's job, how it works and how wrong it can be should all follow from one thing: what today's keyword filter gets wrong. The interviewer wants you to start there. They also want to see you protect the jobseeker, who is judged by the system but never uses it.
 
 ### 2. The shape of a good answer
 
@@ -81,7 +80,7 @@ Whether you state the problem as what today's keyword filter gets wrong, so that
 |---|---|---|
 | Clarify | Who pays, what does Naukri want, and what do recruiters use today? | About a tenth |
 | Goal | What one outcome for the payer, and what am I protecting on the other side? | About a twentieth |
-| Users | Which recruiter, cut by how they hire, matters most to the goal? | About a seventh |
+| Users | Which recruiter, split by how they hire, matters most to the goal? | About a seventh |
 | Problems | What goes wrong between 500 applications and a shortlist, and which pain costs a hire? | About a seventh |
 | Solution and the AI | Is AI needed here, what exactly does it do, and how does one resume become a score? | About a third |
 | Metrics, evals and risks | How do I test it before launch, what moves after, and what makes me pause it? | About a sixth |
@@ -89,12 +88,12 @@ Whether you state the problem as what today's keyword filter gets wrong, so that
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which recruiter | In-house teams, staffing consultants, small business owners | A recruiter whose renewal moves most with a better shortlist, picked on that criterion |
-| What the AI outputs | A score out of 100, a ranking, or a checklist with proof per requirement | An output the recruiter can check against the resume, honest about what it could not find |
-| Who rejects | The AI, above a cut-off, or always the recruiter | A rule on who owns a reject, argued from what a wrong reject costs and who bears it |
-| What the AI learns from | Past shortlists and rejects as truth, or a labelled set built for the job | A source of truth whose bias is named, with results checked by group |
+| Which recruiter | In-house teams, staffing consultants, small business owners | You picked the recruiter whose renewal moves most with a better shortlist |
+| What the AI outputs | A score out of 100, a ranking, or a checklist with proof per requirement | The recruiter can check it against the resume, and it's honest about what it couldn't find |
+| Who rejects | The AI, above a cut-off, or always the recruiter | You have a rule on who owns a reject, argued from what a wrong one costs and who bears it |
+| What the AI learns from | Past shortlists and rejects as truth, or a labelled set built for the job | You've said how your source of truth is biased, and you check results by group |
 
 ### 4. Numbers worth reaching for
 
@@ -105,22 +104,22 @@ Whether you state the problem as what today's keyword filter gets wrong, so that
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to choose the recruiter by how much a better shortlist moves renewal, and they ask which failure costs a hire before designing anything. They give the AI one narrow job whose output a recruiter can check against the resume. They settle who owns a reject before sales asks, and they name the bias in whatever the model learns from. They stay away from a single score nobody can explain.
+Strong answers tend to choose the recruiter by how much a better shortlist moves renewal, and they ask which failure costs a hire before designing anything. They give the AI one narrow job whose output a recruiter can check against the resume. They settle who owns a reject before sales asks, and they say what bias comes in with whatever the model learns from. They stay away from a single score nobody can explain.
 
 ### 6. Traps
 
-- A problem sentence that restates the prompt: "too many resumes" leads to a generic score. Say what the current filter gets wrong.
+- A problem sentence that restates the prompt: "too many resumes" leads to a generic score, so say what the current filter gets wrong.
 - A match score with no proof: recruiters will either ignore it or trust it blindly. Show the evidence behind each judgement.
-- Treating past shortlists as ground truth: they carry old bias. Say how you label fairly and how you check by group.
+- Treating past shortlists as ground truth: they carry old bias, so say how you label fairly and how you check by group.
 - Caving on auto-reject: say what a wrong reject costs and who pays for it, then offer what sales actually needs.
-- Time saved as the North Star (the one number the team steers by): it can rise while the wrong people are shortlisted faster. Tie the metric to shortlists that reach an interview or an offer.
+- Time saved as the North Star (the one number the team steers by): it can rise while the wrong people are shortlisted faster, so tie the metric to shortlists that reach an interview or an offer.
 
 ### 7. Check yourself after you try it
 
 - Did I ask who pays and what Naukri wants before picking a recruiter?
 - Did I pick one recruiter type with a criterion tied to renewals?
 - Did my problem sentence name what the keyword filter gets wrong?
-- Could I walk one resume from arrival to the recruiter's screen, including how a made-up skill is caught?
+- Could I follow one resume from arrival to the recruiter's screen, including how a made-up skill is caught?
 - Did I name both errors and say which costs more?
 - Did I give a pre-launch test with a pass bar and a fairness check?
 - Could my metric rise while recruiters hire worse people, and did I say how I would catch it?
@@ -128,15 +127,15 @@ Strong answers tend to choose the recruiter by how much a better shortlist moves
 
 ## Score yourself
 
-This is an AI product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), plus one row from the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is an AI product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric), plus one row from the [technical and AI rubric](#r8-interviewer-rubrics~technical-and-ai-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | Lists four metrics for Naukri and picks none | One goal tied to who pays, the jobseeker side named as something to protect, cost checked against the posting price |
-| User-centricity | Picks the biggest recruiter group by headcount | A recruiter cut by how they hire, picked on renewal impact, with the runner-up rejected for a reason |
-| Product taste | A match score out of 100 | An output a recruiter can check in seconds, a rule for weak matches that loses nobody silently, and a clear cut list |
-| Failure mode awareness | "The model is accurate enough" | Raises silent wrong rejects, invented skills and inherited bias unprompted, each with a check |
-| Communication | Agrees to auto-reject when pushed | Holds the position with two reasons, offers a middle path, says what would change it |
+| User-centricity | Picks the biggest recruiter group by headcount | A recruiter defined by how they hire, picked on renewal impact, with the runner-up rejected for a reason |
+| Product taste | A match score out of 100 | An output a recruiter can check in seconds, a rule for weak matches that loses nobody silently, and a clear list of what's dropped |
+| Failure mode awareness | "The model is accurate enough" | Raises silent wrong rejects, invented skills and inherited bias without being asked, each with a check |
+| Communication | Agrees to auto-reject when pushed | Keeps the position with two reasons, offers a middle path, says what would change it |
 
 ::: sources
 Built on:

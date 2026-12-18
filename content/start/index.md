@@ -7,7 +7,7 @@ minutes: 40
 level: core
 status: researched-unchecked
 as_of: 2026-12-17
-summary: "Who the guide is for, how a week with it works, a 15-minute self-test scored on paper, and the 2, 6 or 12-week path your score points to."
+summary: "How I used Claude to prepare, how to work through the guide, a 15-minute self-test, and the 2, 6 or 12-week path your score points to."
 prereqs: []
 tags: [start, diagnostic, paths, plan]
 group: start
@@ -15,30 +15,48 @@ group: start
 
 # Start here
 
-This guide is for anyone trying to land a product manager (PM) job, from a final-year engineering student to a consultant switching careers or a PM changing companies. It has a page for each type of PM interview question, a brief on each industry you might be asked about, and practice cases to run with a friend. Everything is free to read. Examples lean on Indian companies and numbers, because that is what most readers get asked about; the thinking works anywhere.
+If you have product manager (PM) interviews coming up, you're probably wondering where to begin and how far off you are. I was too. Most of my own preparation happened in conversation with Claude, using the material that became this guide. This page shows you how I worked, gives you a short self-test, and points you to a plan of two, six or twelve weeks.
 
-Give this page about 40 minutes: 15 to answer the self-test, 15 to play it back and score it, and a few to pick your path.
+The guide has a page for each type of PM interview question, a brief on each industry you might be asked about, and practice cases. It's for anyone going after a PM job, whether you're a final-year engineering student, a consultant switching careers or a PM changing companies. Most examples use Indian companies and numbers, because that's what most readers get asked about, but the thinking works anywhere. Everything is free to read.
+
+## How I used Claude to prepare
+
+**I kept one set of files that Claude read first.** They held how I like to learn, my plan, my progress, a list of my mistakes and a short log of every session. Because Claude read them at the start of a chat, I could stop one day and pick up from the same point the next, even in a new chat.
+
+**I answered before it taught me anything.** Claude gave me a page's question cold. I dictated my answer without tidying it up, then it told me what I got right and the biggest gap, and we worked on that gap. This was uncomfortable every time, and it's what made the reading stick.
+
+**I did mocks in voice mode.** Claude played the interviewer. The early ones felt scripted and gave me too many hints, so I changed the rules. It had to answer only what I asked, push once on a point and move on, and help only when I said I was stuck.
+
+**I got feedback on the whole conversation.** After a mock, Claude read the full transcript, scored it, and showed me how the same case could have gone from start to finish. I did this for cases a friend ran with me too. We recorded them, and I gave Claude the transcript.
+
+**I drilled the part I was bad at.** If the same mistake kept coming up, I did short rounds on only that part. For product design, that meant doing just the opening again and again with different prompts: the clarifying questions, the users and their problems.
+
+**I turned my resume into questions.** Claude made a card for each main line on it, with what an interviewer might ask, and I practised answering those aloud.
+
+Claude also gets things wrong. I caught examples that didn't hold up, and we redid them. Treat what it says as something to argue with.
+
+You can set up the same thing in about 15 minutes. The [AI coach](/pm-prep/coach) page has the study buddy and the case interviewer to download, with blank versions of the files. If you don't use Claude, everything here still works with a friend and the [mock partner guide](#mock-partner).
 
 ## How a week with the guide works
 
-Every page follows the same loop, because it is how skills stick:
+Each Learn page covers one type of question. I'd take it in this order:
 
-1. **Try it cold.** Each Learn page opens with a 60-second question. Answer it before reading; you learn more from the gap.
-2. **Learn the approach.** One question type per page, with a worked answer from a real interview and the mistakes that cost candidates.
-3. **Practise out loud.** Every page ends with 8 to 10 prompts and a score table. Use a timer and say your answer aloud; reading it in your head does not count.
-4. **Review on day 2, 7 and 21.** Answer the page's "Check yourself" cards before looking. Put the three dates in your calendar the day you finish a page.
-5. **Mock it.** A friend can run a [practice case](#razorpay-checkout-conversion) from its interviewer kit, with the [mock partner guide](#mock-partner) to tell them how.
+1. **Try it cold.** Answer the 60-second question at the top before you read. With the coach set up, type `start b2` and it asks you the question itself.
+2. **Learn the part you missed.** The page has the approach, a worked answer from a real interview, and the mistakes that cost candidates. Ask Claude about anything that doesn't make sense.
+3. **Practise.** Pick from the 8 to 10 prompts at the end and say your answers aloud, to Claude or to a friend.
+4. **Review on day 2, 7 and 21.** Answer the "Check yourself" cards before you look. The coach tells you what's due, or you can put the dates in your calendar.
+5. **Do a mock.** Ask Claude for a `case`, or have a friend run [one from this guide](#razorpay-checkout-conversion). I'd do both. Claude is there whenever you want to practise, but the pauses and the nerves are only real with a person.
 
-A week on the six-week path looks like this:
-- **Monday to Wednesday:** one Learn page a day. Answer its test question cold, read it, then say two of its prompts out loud on a timer.
-- **Thursday:** one more prompt from each of this week's pages, recorded on your phone and scored from the playback.
-- **Friday:** the "Check yourself" cards that are due, from pages you finished 2, 7 or 21 days ago.
-- **Saturday:** a mock with a friend, or one full prompt recorded and scored if no one is free.
-- **Sunday:** off.
+On the six-week path, a week looks like this:
+- **Monday to Wednesday:** one Learn page a day, with two of its prompts said out loud.
+- **Thursday:** one more prompt from each of this week's pages, then a short drill on whatever went worst.
+- **Friday:** the "Check yourself" cards that are due, and a couple of questions on your own resume.
+- **Saturday:** a full mock, with a friend if you can.
+- **Sunday:** take the day off.
 
 ## The 15-minute self-test
 
-Record yourself on your phone. Give each prompt 90 seconds and answer out loud, without preparing. Then play the recording back and score each answer on paper, from 1 to 5, with the anchors below the list. Each label links to the page that teaches that type.
+Give each prompt 90 seconds and answer out loud, with no preparation. You can dictate your answers to Claude, paste in the table below the list and ask for a score from 1 to 5 on each. Or record yourself and score it on paper. Don't worry if the first few are bad. You're only trying to find out which types to work on first. The label on each prompt links to the page that teaches it.
 
 1. **[Design](#b2-product-design).** Design a ride app for night-shift nurses.
 2. **[Improvement](#b3-product-improvement).** How would you improve Google Maps for people who commute by bus?
@@ -59,19 +77,19 @@ Record yourself on your phone. Give each prompt 90 seconds and answer out loud, 
 | 4 | A specific user or number, a decision, and a reason for it |
 | 5 | Everything in 4, plus the trade-off you accepted and how you would know you were right |
 
-Two prompts need their own anchors. For estimation, a 4 says the formula out loud, states each assumption with a number, and checks the answer against something known; a 5 also says which assumption moves the answer most. For behavioural, a 4 is one specific story in which you say what you did, in the first person, and how it ended; a 5 also says what you would do differently.
+Estimation and behavioural answers need a slightly different yardstick. In estimation, a 4 says the formula out loud, puts a number on each assumption, and checks the answer against something known. A 5 also says which assumption moves the answer most. In behavioural, a 4 is one specific story where you say what you did, in the first person, and how it ended. A 5 also says what you would do differently.
 
-Add up the ten scores. Then note every prompt where you scored 1 or 2: those question types come first, whatever your path.
+Add up the ten scores. Then note every prompt where you scored 1 or 2. I'd start with those types whichever path you end up on.
 
 ## Pick your path
 
 | Total | Path | Who it suits |
 |---|---|---|
-| 38 to 50 | Two weeks | You have the basics and an interview soon. Sharpen weak types and learn your companies' industries. |
-| 25 to 37 | Six weeks | You can structure some answers but not all. Work through every question type once, with practice. |
-| Under 25 | Twelve weeks | You are new to product. Build foundations first, then question types, then mocks. |
+| 38 to 50 | Two weeks | You have the basics and an interview soon. Work on your weak types and read up on your companies' industries. |
+| 25 to 37 | Six weeks | You can structure some answers but not all of them. Go through every question type once, with practice. |
+| Under 25 | Twelve weeks | You're new to product. Start with the foundations, then the question types, then mocks. |
 
-If your interview comes sooner than your path allows, use the two-week plan anyway and start with the types you scored 1 or 2.
+If your interview is closer than your path allows, use the two-week plan anyway and start with the types you scored 1 or 2.
 
 **Two weeks.**
 
@@ -95,9 +113,9 @@ If your interview comes sooner than your path allows, use the two-week plan anyw
 
 ## What to do today
 
-1. Take the self-test above, recorded, and write down your total and your two weakest types.
-2. Open the first page of your path and answer its "Test yourself first" question before you read anything else.
-3. Pick the week you will finish [Root cause analysis](#b8-rca), book a friend for a 30-minute mock that week, and send them the [checkout conversion case](#razorpay-checkout-conversion) and the [mock partner guide](#mock-partner). A date in the calendar does more for your prep than another hour of reading.
+1. Take the self-test above and write down your total and your two weakest types.
+2. Set up the [AI coach](/pm-prep/coach), give it those scores and your interview dates, and type `start`. If you'd rather work without it, open the first page of your path and answer its "Test yourself first" question before you read anything else.
+3. Pick the week you'll finish [Root cause analysis](#b8-rca) and book a friend for a 30-minute mock in it. Send them the [checkout conversion case](#razorpay-checkout-conversion) and the [mock partner guide](#mock-partner) now. I'd do this before you feel ready, because a mock without a date keeps getting pushed back.
 
 ::: sources
 Built on: the Learn, Industries and Practise pages linked above

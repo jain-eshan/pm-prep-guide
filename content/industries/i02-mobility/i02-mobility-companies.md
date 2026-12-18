@@ -19,10 +19,6 @@ tags: [industry-playbook, mobility]
 
 Part of the [Mobility and ride-hailing](#i02-mobility) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance
 
 | Player | Type | Latest number and date | Edge | Weak spot |
@@ -235,7 +231,7 @@ The Rest of World figures come through ET's quote, not the original. The key cav
 
 Other Bets is Alphabet's whole group of non-core businesses, not Waymo alone. Do not read the $2bn loss as Waymo's loss.
 
-**How it makes money.** Per-ride fares, plus a Premier membership at $29.99 a month (invite-only, June 2026, secondary source). Waymo also appears on Uber in Austin and Atlanta, where it sells supply to a demand platform.
+**How it makes money.** Per-ride fares, plus a Premier membership at $29.99 a month (invite-only as of June 2026, by one report). Waymo also appears on Uber in Austin and Atlanta, where it sells supply to a demand platform.
 
 **Users and jobs.** Riders: a safe, private, driver-free ride, often with a premium price. Cities: fewer crashes and curb conflicts. Alphabet: prove a second business.
 
@@ -265,13 +261,13 @@ Other Bets is Alphabet's whole group of non-core businesses, not Waymo alone. Do
 
 **Bolt.** Estonian, across Europe and Africa. 2025 revenue EUR 2.27B (+14%) and its first net profit, EUR 0.9M, with 200M plus customers across 50 plus countries[^8]. Lucid AV partnership announced 17 Sep 2026[^45]. Interview angle: low take rate plus multi-product as a way to beat Uber on price.
 
-**Grab.** SE Asia super-app. Q2 2026 Mobility GMV $2,214M (+18%), Mobility revenue $331M (+12%), Mobility adjusted EBITDA 8.6 percent of GMV, On-Demand incentives 10.9 percent of GMV, and a committed driver-support pledge of over $7M during a fuel crisis[^9]. A Grab and GoTo merger was under discussion in Nov 2025, status unconfirmed[^46]. The book also asks for a Grab feature to help riders identify the ride[^47].
+**Grab.** SE Asia super-app. Q2 2026 Mobility GMV $2,214M (+18%), Mobility revenue $331M (+12%), Mobility adjusted EBITDA 8.6 percent of GMV, On-Demand incentives 10.9 percent of GMV, and a committed driver-support pledge of over $7M during a fuel crisis[^9]. A Grab and GoTo merger was reportedly under discussion in Nov 2025[^46]. The book also asks for a Grab feature to help riders identify the ride[^47].
 
 **BluSmart.** Owned-fleet electric cabs in Delhi-NCR and Bengaluru. Over 300M km of fare trips. SEBI's interim order of 15 Apr 2025 alleges founders diverted Rs 262 crore of loans meant for 6,400 EVs[^10]. Evera took 220 ex-BluSmart cabs; Refex runs 1,400 EVs. The lesson: a good product on a bad capital structure fails. The book asks Uber vs BluSmart[^48].
 
 **Yulu.** Shared e-bikes that pivoted to renting to gig workers. $93M Series C in Aug 2026 ($63M equity, $30M debt), about 50,000 vehicles, 750,000 plus deliveries a day, revenue up 7x from FY23 to FY26[^11]. A secondary newsletter says 85 to 90 percent of revenue is now from gig workers. Interview angle: customer base shift from consumer to B2B2C.
 
-**Bounce.** Shared scooters that stalled on battery compliance: revenue about $11M in FY23 to $4.3M in FY24, then a pivot to Bounce Infinity with battery swap[^12]. Single secondary source. Interview angle: when regulation breaks a business model, what do you keep?
+**Bounce.** Shared scooters that stalled on battery compliance: revenue about $11M in FY23 to $4.3M in FY24, then a pivot to Bounce Infinity with battery swap[^12]. That comes from one secondary report. Interview angle: when regulation breaks a business model, what do you keep?
 
 **redBus.** Intercity bus ticketing, part of MakeMyTrip. Bus tickets sold +27.6% in Q4 FY26 and +32.9% in FY26, with about 46,000 average daily private-bus schedules (19 May 2026 call)[^13]. The book asks about Uber bus rides with redBus and who owns the payment experience[^49]. A starting stance: the app that holds the rider owns payment.
 
@@ -282,7 +278,6 @@ Other Bets is Alphabet's whole group of non-core businesses, not Waymo alone. Do
 **Didi.** Q2 2026: core daily orders above 55M, GTV RMB 133.9B (+22.2%), international GTV +61%, 99 in Brazil above 60M users[^16]. Single aggregator source. Interview angle: how a home-market champion expands (Latin America) and what it borrows from Uber's playbook.
 
 **Cabify and regional.** Cabify, Uber and Bolt added about 3,047 VTC licences in Spain in 2026 while taxis lost 3,999; Madrid has 9,781 VTC licences (20 Oct 2026, Spanish source)[^17]. Careem is now part of Uber's reconsolidated perimeter (Jul 2026). Cabify is lightly researched here. Interview angle: licence caps decide who can scale.
-
 
 ::: sources
 Built on:

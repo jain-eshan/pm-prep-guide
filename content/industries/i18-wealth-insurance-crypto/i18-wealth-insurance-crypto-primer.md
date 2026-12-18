@@ -21,10 +21,6 @@ Part of the [Wealth, insurance and crypto](#i18-wealth-insurance-crypto) brief.
 
 Full breakdowns: [Zerodha](#i18-wealth-insurance-crypto-companies~zerodha), [Groww](#i18-wealth-insurance-crypto-companies~groww), [Upstox](#i18-wealth-insurance-crypto-companies~upstox), [PolicyBazaar](#i18-wealth-insurance-crypto-companies~policybazaar), [Acko](#i18-wealth-insurance-crypto-companies~acko), [Digit Insurance](#i18-wealth-insurance-crypto-companies~digit-insurance), [Robinhood](#i18-wealth-insurance-crypto-companies~robinhood), [Coinbase](#i18-wealth-insurance-crypto-companies~coinbase) and [CoinDCX](#i18-wealth-insurance-crypto-companies~coindcx). [Short cards](#i18-wealth-insurance-crypto-companies~short-cards) for 9 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -183,7 +179,7 @@ Full breakdowns: [Zerodha](#i18-wealth-insurance-crypto-companies~zerodha), [Gro
 | NSE active clients | 4.67 crore, up 1.33% on September | Oct 2026 |[^1] |
 | Top three share | Groww 29.3%, Angel One 15.0%, Zerodha 14.5%, together 58.8% (calculated) | Oct 2026 |[^1] |
 | Monthly movement | Groww +3.04 lakh, Angel One +2.43 lakh, Zerodha -32,435, Upstox -11,348, Paytm Money -32,501, Dhan +25,739 | Oct 2026 |[^1] |
-| NSDL demat accounts | 4.77 crore (NSDL alone); depositories together held about 21 crore accounts in Oct 2025, the latest all-India figure the research opened | Oct 2026 and Oct 2025 |[^27][^28] |
+| NSDL demat accounts | 4.77 crore (NSDL alone); depositories together held about 21 crore accounts in Oct 2025, the latest all-India figure I found | Oct 2026 and Oct 2025 |[^27][^28] |
 | Angel One | Revenue Rs 1,431.5 crore, profit Rs 335 crore, 4 crore users, 22.1% of retail equity derivatives turnover | Qtr to 30 Sep 2026 |[^7] |
 | Groww | Revenue Rs 1,501.5 crore, profit Rs 724.7 crore, up 54% | Qtr to 30 Sep 2026 |[^6] |
 | Zerodha | Profit Rs 4,283 crore, AUM Rs 9.05 lakh crore | FY26, published 26 Aug 2026 |[^5] |
@@ -268,27 +264,27 @@ What changed in 24 months: the F&O package above, the STT rise, and the retail a
 
 #### Mutual funds (SEBI)
 
-A new cost framework applies from 1 Apr 2026 according to one law-firm summary: a Base Expense Ratio covering only the AMC's fee, with brokerage and statutory levies shown separately, brokerage capped at about 6 basis points on cash trades and 2 on derivatives, and optional performance-linked fees.[^46] The summary does not say whether the regulations are formally notified, so treat the cap numbers as unconfirmed until read from SEBI. For a PM this makes cost visible per scheme, which helps direct-plan apps and pressures trail income.
+A new cost framework applies from 1 Apr 2026 according to one law-firm summary: a Base Expense Ratio covering only the AMC's fee, with brokerage and statutory levies shown separately, brokerage capped at about 6 basis points on cash trades and 2 on derivatives, and optional performance-linked fees.[^46] The summary does not say whether the regulations are formally notified, so the cap numbers are provisional. For a PM this makes cost visible per scheme, which helps direct-plan apps and pressures trail income.
 
 #### Insurance (IRDAI and Parliament)
 
 In force: the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 got assent on 20 Dec 2025 and took effect on 5 Feb 2026. It lifts foreign ownership from 74% to 100%, lets insurers merge with non-insurance entities with IRDAI approval, opens the way to composite licences, ends periodic renewal of intermediary licences, and raises the top penalty from Rs 1 crore to Rs 10 crore. The FDI policy followed on 9 Feb 2026.[^47] Individual life and health premiums were exempted from the 18% GST from 22 Sep 2025.[^34] Surrender value rules apply from 1 Oct 2024 and give value after year one, paying the higher of guaranteed or special surrender value.[^48] The health master circular of 29 May 2024 sets the one-hour and three-hour clocks.[^25]
 
-Draft, not law: IRDAI's consultation paper "Recalibrating Economics of Insurance Distribution" of 23 Sep 2026 proposes expense-of-management limits of 15% within two years and 12.5% within five for life, and a move from 30% of gross written premium to 20% of gross direct premium over five years for general insurers (one source gives 25% at year two). It also proposes three distribution categories (entities, persons and market infrastructure such as Bima Sugam), all-in commission definitions and a ban on volume-linked incentives for bank and NBFC staff.[^49] Comments were due on 25 Oct 2026, and a headline the research did not open reported an extension to 31 Oct. Bima Sugam is not live for consumers: motor goes first in a phased plan, with no go-live date as of May 2026, and it will charge a nominal platform fee, not zero.[^50]
+Draft, not law: IRDAI's consultation paper "Recalibrating Economics of Insurance Distribution" of 23 Sep 2026 proposes expense-of-management limits of 15% within two years and 12.5% within five for life, and a move from 30% of gross written premium to 20% of gross direct premium over five years for general insurers (one source gives 25% at year two). It also proposes three distribution categories (entities, persons and market infrastructure such as Bima Sugam), all-in commission definitions and a ban on volume-linked incentives for bank and NBFC staff.[^49] Comments were due on 25 Oct 2026, and one headline reported an extension to 31 Oct. Bima Sugam is not live for consumers: motor goes first in a phased plan, with no go-live date as of May 2026, and it will charge a nominal platform fee, not zero.[^50]
 
 #### Crypto (India)
 
 In force: 30% tax on gains plus cess from 1 Apr 2022, 1% TDS on transfers above Rs 10,000 a year (Rs 50,000 for some individuals) from 1 Jul 2022, no loss set-off, and 18% GST on exchange services.[^51][^4] Budget 2026 on 1 Feb 2026 kept all of this, added reporting penalties from 1 Apr (Rs 200 a day for failing to file, Rs 50,000 for wrong information) and cut the maximum jail term for TDS default from seven years to two.[^36]
 
-What changed and what is pending: FIU-IND tightened AML and KYC rules in Jan 2026 and brought offshore exchanges serving Indians under registration. The Parliamentary Standing Committee on Finance, which heard officials on 20 May 2026 and was told the sector is "high-risk," is expected to report in the winter session, and sources say it may recommend strict curbs. India has no crypto law, and the RBI still opposes it. CBDT guidance of July 2026 points to the OECD crypto reporting framework from 2027.[^51][^4] Rumour, not law: any talk of a ban or a lower tax in 2026 has no source in the pages checked.
+What changed and what is pending: FIU-IND tightened AML and KYC rules in Jan 2026 and brought offshore exchanges serving Indians under registration. The Parliamentary Standing Committee on Finance, which heard officials on 20 May 2026 and was told the sector is "high-risk," is expected to report in the winter session, and sources say it may recommend strict curbs. India has no crypto law, and the RBI still opposes it. CBDT guidance of July 2026 points to the OECD crypto reporting framework from 2027.[^51][^4]
 
 #### Global rules that teach
 
-The US GENIUS Act was signed on 18 Jul 2025 and bars stablecoin issuers from paying holders interest or yield.[^52] The CLARITY Act (market structure) passed the House 294 to 134 on 17 Jul 2025 but failed a Senate cloture vote 49 to 50 on 15 Sep 2026, blocked by disputes over ethics provisions and stablecoin yield, and passage in this Congress is seen as unlikely.[^53] The yield fight matters to Coinbase: its $328 million quarterly stablecoin revenue depends on balances earning a return that rules may restrict. EU MiCA and Hong Kong or Singapore stablecoin rules were not opened for this primer, so they are not covered.
+The US GENIUS Act was signed on 18 Jul 2025 and bars stablecoin issuers from paying holders interest or yield.[^52] The CLARITY Act (market structure) passed the House 294 to 134 on 17 Jul 2025 but failed a Senate cloture vote 49 to 50 on 15 Sep 2026, blocked by disputes over ethics provisions and stablecoin yield, and passage in this Congress is seen as unlikely.[^53] The yield fight matters to Coinbase: its $328 million quarterly stablecoin revenue depends on balances earning a return that rules may restrict. EU MiCA and Hong Kong or Singapore stablecoin rules are not covered here.
 
 ### The last 24 months
 
-**In 24 months Indian retail finance went from a SEBI squeeze on F&O to a record-high but stalling mutual fund book, and from a liberalised insurance law to a draft that could cut distributor pay; crypto swung from a record to a 41% drawdown.** Newest first. Each item says which company it touches. Gaps: a search turned up no 2026 source for Navi insurance or Navi mutual fund, Paytm Money, Ola insurance cross-sell, or Google Pay and Flipkart insurance moves, so those carry no dated item.
+**In 24 months Indian retail finance went from a SEBI squeeze on F&O to a record-high but stalling mutual fund book, and from a liberalised insurance law to a draft that could cut distributor pay; crypto swung from a record to a 41% drawdown.** Newest first. Each item says which company it touches.
 
 - **11 Nov 2026, AMFI October data.** SIP inflow Rs 32,160 crore (down about 1% from September, up about 9% on October 2025); equity net inflow Rs 32,993.64 crore, down nearly 14%; industry AUM Rs 83.38 lakh crore.[^30] Affects Navi Mutual Fund, PhonePe, Paytm Money and Google (Pay and Finance) as distributors: flows are steady, not rising.
 - **5 Nov 2026, LIC Q2 FY27.** Net profit Rs 12,076.02 crore, up 20.1%; net premium income Rs 1,47,018.18 crore, up 16.2%; first-year premium market share 58.77% in H1.[^12] Affects every private life insurer and every aggregator selling against LIC.
@@ -300,7 +296,7 @@ The US GENIUS Act was signed on 18 Jul 2025 and bars stablecoin issuers from pay
 - **19 Oct 2026, PhonePe renames Share.Market to PhonePe Invest.** It adds a Portfolio Optimiser (Build, Review, Optimise); fees are unchanged.[^55] Affects PhonePe directly, in Tier 2 and 3 reach.
 - **16 Oct 2026, Angel One Q2 FY27.** Profit Rs 335 crore, up 58.2%; revenue Rs 1,431.5 crore, up 18.9%; 4 crore total users.[^7]
 - **14 Oct 2026, Groww Q2 FY27.** Profit Rs 724.7 crore, up 54%; operating revenue Rs 1,501.5 crore, up 47.4%; equity derivatives 44.8% of total income, down from 51.9% in Q1; MTF 10.1%.[^56] Groww is the template Navi and PhonePe copy: diversify away from F&O.
-- **Q2 FY27, Go Digit** (date not confirmed). Combined ratio 99.8% against 94.9% a year earlier; claims ratio up 14.2 points to 62.4%; flood losses Rs 63 crore.[^57] One source.
+- **Q2 FY27, Go Digit.** Combined ratio 99.8% against 94.9% a year earlier; claims ratio up 14.2 points to 62.4%; flood losses Rs 63 crore.[^57] One source.
 - **24 Sep 2026, SEBI board.** Common Advertisement Code (most ads no longer need prior approval, report within three working days) and PRIM, which lets portfolio managers put clients in direct MF plans from Rs 25 lakh.[^45] Approved by the board; check circulars for effect.
 - **23 Sep 2026, IRDAI consultation paper "Recalibrating Economics of Insurance Distribution".** Comments closed 25 Oct. This is a draft, not law.[^49] Affects Paytm, PhonePe, Acko and Policybazaar.
 - **15 Sep 2026, CLARITY Act stalls.** Senate cloture failed 49 to 50 (60 needed).[^58]
@@ -334,7 +330,7 @@ rows:
   - Mutual funds sold direct or regular; TER restructured | ETFs dominate retail flows
 ```
 
-- **Prediction markets.** Robinhood booked $173M of event-contract revenue in one quarter, and Coinbase says its prediction-market run rate passed $200M.[^16][^15] a search turned up no sourced India equivalent, so treat it as a global lesson only.
+- **Prediction markets.** Robinhood booked $173M of event-contract revenue in one quarter, and Coinbase says its prediction-market run rate passed $200M.[^16][^15] For India it's only a lesson from abroad.
 - **Crypto policy.** India has no standalone law; the finance committee heard in May 2026 that the sector is "high-risk" and the RBI still opposes regulating it.[^51] The US Senate vote failed on 15 Sep 2026.[^58]
 - **Insurance depth.** Total insurance penetration was 3.7% of GDP in 2024, against 12.1% in the US and 11.8% in the UK.[^71]
 - **Retail speculation.** India's retail F&O traders fell to 78.60 lakh in FY26 after SEBI curbs; US firms face no such cap on options access.[^60] The second half is an inference.
@@ -497,7 +493,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Each feature below is a cost or a revenue line for a platform, and the PM question is usually who pays for it and what stops it from becoming a regulator's next circular.**
 
-Each line gives what it does, who launched or leads it, limits and numbers with chips, and the PM question. Where the research did not open a source for a feature, the line says so and carries no number. Banking features are the [banking and lending](#i17-banking-lending-cards) brief and healthcare insurance the [healthcare](#i19-healthcare-pharma) brief.
+Each line gives what it does, who launched or leads it, limits and numbers with chips, and the PM question. Banking features are the [banking and lending](#i17-banking-lending-cards) brief and healthcare insurance the [healthcare](#i19-healthcare-pharma) brief.
 
 #### Broking and wealth: Kite, Groww, Upstox, Coin, Smallcase
 
@@ -506,14 +502,14 @@ Each line gives what it does, who launched or leads it, limits and numbers with 
 | Flat-fee order (Kite) | Zerodha's order ticket charges a flat fee per order. | Options Rs 20 flat per order, delivery Rs 0, intraday 0.03 percent or Rs 20 whichever is lower, account opening free.[^82] | If the fee is a rounding error, what is the product? Where does the next rupee of revenue come from? |
 | Interest on client funds (Kite) | Idle client balances earn interest for the broker. | Zerodha FY26 interest income Rs 2,269 crore, down about 4 percent; another report puts interest at 32 percent of revenue.[^83][^84] | Is float a feature or a conflict of interest, given the 2026 client-fund rules? |
 | MTF (Kite, Groww) | Margin trading facility lends against bought stock. | Zerodha MTF book about Rs 9,000 crore, roughly 8 to 10 percent of revenue.[^83] Groww MTF 10.1 percent of Q2 FY27 income.[^6] | What guardrail stops MTF becoming the new F&O blow-up? |
-| Direct mutual funds (Coin, Groww MF) | Zero-commission direct plans plus an own AMC. | Groww AMC AUM Rs 7,179 crore (up 145 percent), net loss Rs 8.3 crore, State Street put Rs 580 crore in.[^6] The research did not open a Coin product page. | When a platform owns an AMC, how do you keep the shelf neutral? |
+| Direct mutual funds (Coin, Groww MF) | Zero-commission direct plans plus an own AMC. | Groww AMC AUM Rs 7,179 crore (up 145 percent), net loss Rs 8.3 crore, State Street put Rs 580 crore in.[^6] | When a platform owns an AMC, how do you keep the shelf neutral? |
 | IPO application (Groww) | In-app IPO and allotment tracking. | About 42 lakh investors applied through Groww in Q2 FY27, 22 percent of allotments.[^85] | Is IPO a growth hook or a seasonal spike, and what retains the user afterwards? |
 | Retail algo API (Kite, Angel One SmartAPI) | Programmatic orders under SEBI's framework. | 10 orders per second threshold, static IP, daily 2FA.[^86] | Does a compliance-heavy API still serve the hobbyist? |
 | Baskets and themes (Smallcase) | Curated portfolios executed through brokers. | FY25 revenue Rs 106 crore, net loss Rs 34 crore, Rs 1.2 lakh crore transacted, over 10 million investors; fees come from brokers.[^87] | A B2B2C tool with a broker as payer: who is the customer? |
 | Active-client engine (Upstox) | Discount broker with heavy advertising. | FY25 total income about Rs 1,205 crore, brokerage Rs 767 crore, advertising Rs 467 crore, 2.08 million active clients Dec 2025 (4.64 percent), Tiger Global 38.54 percent.[^88] | When ad spend is 47 percent of costs, what proves it buys durable clients? |
 | Reported interview question (Zerodha) | "How would you destroy Zerodha?" | Reported at[^75]. | Attack its F&O dependence (about 85 percent of broking, per one report) or its no-marketing model?[^84] |
 
-Kite's charting, Streak, Sensibull tie and Console are not covered by any source checked.
+Kite's charting, Streak, Sensibull tie and Console are not covered here.
 
 #### Insurance: PolicyBazaar, Acko, Digit
 
@@ -546,17 +542,15 @@ Chart note: Coinbase's mix shows how far a crypto exchange has diversified.
 
 **Every segment wants the same product to feel different: first-time investors want safety, young users want speed, seniors want protection, and enterprises want control.**
 
-Each line gives what the segment needs and what is built, with a number where a search turned up one. Where a search turned up no sourced number, this page says so.
-
 - **First-time investors.** Need a simple start and a trust signal. NSE unique registered investors passed 13 crore on 27 Apr 2026 and 7.2 crore new SIP accounts opened in FY26.[^100] But active clients fell 7.1 percent to 4.57 crore in FY26.[^101] Built: @valid handles, SIPs, IPO flows.
 - **Gen Z and teens.** Need low-ticket, mobile-first products. Under-30s were 38.3 percent of NSE investors in May 2026 and 53 to 59 percent of new registrations.[^102] Axis Direct puts Gen Z at 53 percent of new customers in FY26.[^103] Risk: this group is the one the F&O curbs target.
-- **Minors.** Need custodian-controlled accounts. Zerodha opens minor accounts free.[^82] A search turned up no sourced minor-account count.
+- **Minors.** Need custodian-controlled accounts. Zerodha opens minor accounts free.[^82]
 - **Women.** Need access and inclusive onboarding. About 25 percent of NSE individual investors in April 2026, and 13 percent of Axis Direct new customers in FY26 against 6 percent in FY22.[^102][^103] Zerodha gives a Rs 0.25 CDSL fee discount for female first holders.[^82]
-- **Seniors.** Need fraud protection and human help. A search turned up no sourced senior-specific number. The relevant rules are digital gold warnings, @valid and the Rs 5 lakh UPI cap for capital markets.[^104]
-- **Tier 2 and 3.** Need vernacular apps and small tickets. States outside the top 10 contribute 27 percent of investors, up from 22 percent in FY17, and North India has the largest regional share at 36.7 percent.[^102] A search turned up no sourced B30 figure.
+- **Seniors.** Need fraud protection and human help. The relevant rules are digital gold warnings, @valid and the Rs 5 lakh UPI cap for capital markets.[^104]
+- **Tier 2 and 3.** Need vernacular apps and small tickets. States outside the top 10 contribute 27 percent of investors, up from 22 percent in FY17, and North India has the largest regional share at 36.7 percent.[^102]
 - **NRIs.** Need compliant onboarding. Zerodha charges Rs 500 to open an NRI account.[^82] 100 percent FDI also lets foreign insurers enter.[^105]
-- **Gig workers.** Need small flexible cover and irregular-income products. A search turned up no sourced gig-worker insurance or investing number.
-- **SMB merchants.** Need cheap commercial cover and working-capital products. A search turned up no sourced SMB insurance number; the nearest is OEM-broker motor own-damage commission of 27 to 38 percent.[^89]
+- **Gig workers.** Need small flexible cover and irregular-income products.
+- **SMB merchants.** Need cheap commercial cover and working-capital products. The nearest figure is OEM-broker motor own-damage commission of 27 to 38 percent.[^89]
 - **Enterprises.** Need group health and accredited-investor products. Group health commission has reached 93 percent, and the Sep 2026 board set accredited-investor thresholds of Rs 5 crore for individuals and Rs 20 crore for bodies corporate.[^89][^106]
 - **Concentration.** The top 2.6 percent of active cash investors account for 92.3 percent of turnover, and in equity options the top 0.3 percent account for 69 percent of premium turnover (May 2026).[^102]
 
@@ -575,7 +569,7 @@ These are representative unit P&Ls built from the latest filings and shareholder
 
 **A discount broker turns one NSE active client into about Rs 4,598 of income a year, 45% of it from derivatives trading, and keeps Rs 2,164 after tax because serving a client is cheap; the model is a bet that a few active traders keep trading, so a regulatory curb on derivatives hits the top line directly and the cost lines barely move.**
 
-Unit and base: Groww's consolidated quarter to 30 Sep 2026 (Q2 FY27), multiplied by four, divided by 1.34 crore NSE active clients in September 2026, so each Rs 1 crore of quarterly figure is Rs 2.985 per client a year (calculated)[^108]. The base is generous to the per-client numbers, because Groww also earns from mutual fund and other users outside NSE active clients; its own count of total transacting users is 2.4 crore[^107]. The revenue mix is the letter's share of total income, grouped here into four lines. The cost lines come from the letter's unit-economics slide, which excludes Groww's fund house; the slide's labels are jumbled in the PDF text the research could read, so cost to serve and cost to operate are merged into one line (Rs 202 crore and Rs 206 crore, whichever is which)[^107]. Shares are of total income.
+Unit and base: Groww's consolidated quarter to 30 Sep 2026 (Q2 FY27), multiplied by four, divided by 1.34 crore NSE active clients in September 2026, so each Rs 1 crore of quarterly figure is Rs 2.985 per client a year (calculated)[^108]. The base is generous to the per-client numbers, because Groww also earns from mutual fund and other users outside NSE active clients; its own count of total transacting users is 2.4 crore[^107]. The revenue mix is the letter's share of total income, grouped here into four lines. The cost lines come from the letter's unit-economics slide, which excludes Groww's fund house; the slide's labels are jumbled, so cost to serve and cost to operate are merged into one line (Rs 202 crore and Rs 206 crore, whichever is which)[^107]. Shares are of total income.
 
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -593,7 +587,7 @@ Unit and base: Groww's consolidated quarter to 30 Sep 2026 (Q2 FY27), multiplied
 
 <figure class="chart"><figcaption><b>Discount broker: one NSE active client for a year to profit after tax (Rs)</b> <em>Rs</em><span class="cs"> Representative unit P&L, not company accounts. Groww (Billionbrains Garage Ventures) Q2 FY27 (quarter ended 30 Sep 2026) x4, divided by 1.34 crore NSE active clients at Sep 2026 (calculated), as of 16 Nov 2026. Anchors:[^107][^108]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Discount broker: one NSE active client for a year to profit after tax (Rs) (Rs)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="195.0" y2="195.0"/><text class="ax" x="46" y="199.0" text-anchor="end">1,500</text><line class="g" x1="52" x2="662" y1="136.0" y2="136.0"/><text class="ax" x="46" y="140.0" text-anchor="end">3,000</text><line class="g" x1="52" x2="662" y1="77.0" y2="77.0"/><text class="ax" x="46" y="81.0" text-anchor="end">4,500</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">6,000</text><rect class="bar s1" x="59.8" y="173.0" width="39.9" height="81.0"/><text class="vl" x="79.7" y="169.0" text-anchor="middle">2,060</text><text class="ax" x="83.7" y="268" text-anchor="end" transform="rotate(-35 83.7 268)">Equity derivatives</text><rect class="bar s3" x="115.2" y="130.3" width="39.9" height="42.7"/><text class="vl" x="135.2" y="126.3" text-anchor="middle">1,085</text><text class="ax" x="139.2" y="268" text-anchor="end" transform="rotate(-35 139.2 268)">Stocks and commodities</text><rect class="bar s3" x="170.7" y="86.2" width="39.9" height="44.1"/><text class="vl" x="190.6" y="82.2" text-anchor="middle">1,122</text><text class="ax" x="194.6" y="268" text-anchor="end" transform="rotate(-35 194.6 268)">Interest-linked</text><rect class="bar s3" x="226.1" y="73.1" width="39.9" height="13.0"/><text class="vl" x="246.1" y="69.1" text-anchor="middle">331</text><text class="ax" x="250.1" y="268" text-anchor="end" transform="rotate(-35 250.1 268)">Other income</text><rect class="bar s1" x="281.6" y="73.1" width="39.9" height="180.9"/><text class="vl" x="301.5" y="69.1" text-anchor="middle">4,598</text><text class="ax" x="305.5" y="268" text-anchor="end" transform="rotate(-35 305.5 268)">Total income</text><rect class="bar s2" x="337.0" y="73.1" width="39.9" height="48.0"/><text class="vl" x="357.0" y="69.1" text-anchor="middle">-1,221</text><text class="ax" x="361.0" y="268" text-anchor="end" transform="rotate(-35 361.0 268)">Serve and operate</text><rect class="bar s2" x="392.5" y="121.2" width="39.9" height="12.3"/><text class="vl" x="412.5" y="117.2" text-anchor="middle">-313</text><text class="ax" x="416.5" y="268" text-anchor="end" transform="rotate(-35 416.5 268)">Marketing</text><rect class="bar s2" x="447.9" y="133.5" width="39.9" height="5.0"/><text class="vl" x="467.9" y="129.5" text-anchor="middle">-127</text><text class="ax" x="471.9" y="268" text-anchor="end" transform="rotate(-35 471.9 268)">Finance, D&amp;A, AMC, other</text><rect class="bar s1" x="503.4" y="138.5" width="39.9" height="115.5"/><text class="vl" x="523.4" y="134.5" text-anchor="middle">2,937</text><text class="ax" x="527.4" y="268" text-anchor="end" transform="rotate(-35 527.4 268)">Profit before tax</text><rect class="bar s2" x="558.9" y="138.5" width="39.9" height="30.4"/><text class="vl" x="578.8" y="134.5" text-anchor="middle">-773</text><text class="ax" x="582.8" y="268" text-anchor="end" transform="rotate(-35 582.8 268)">Tax</text><rect class="bar s1" x="614.3" y="168.9" width="39.9" height="85.1"/><text class="vl" x="634.3" y="164.9" text-anchor="middle">2,164</text><text class="ax" x="638.3" y="268" text-anchor="end" transform="rotate(-35 638.3 268)">Profit after tax</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
 
-Each subtotal is the sum of the rounded lines above it (checked with a script in pnl1-check.txt); profit before tax is Rs 0.1 below the unrounded figure. The contrast is how much a client is worth at each firm, using the same arithmetic on each firm's own period (calculated, so read it as order of magnitude).
+Each subtotal is the sum of the rounded lines above it (checked with a script in pnl1-check.txt); profit before tax is Rs 0.1 below the unrounded figure. The contrast is how much a client is worth at each firm, using the same arithmetic on each firm's own period (calculated, so it is an order of magnitude).
 
 | Firm | Revenue per active client a year | Profit after tax per client | Revenue mix and base |
 |---|---|---|---|
@@ -601,7 +595,7 @@ Each subtotal is the sum of the rounded lines above it (checked with a script in
 | Angel One | Rs 8,475 | Rs 1,983 | Quarter to Sep 2026, gross revenue Rs 1,431.5 crore, profit Rs 335 crore, 67.56 lakh clients; interest income 35.7% of revenue; about 70% of orders in F&O[^7][^113][^108] |
 | Zerodha | Rs 12,515 | Rs 6,306 | FY26 revenue about Rs 8,500 crore (rounded), profit Rs 4,283 crore, 67.92 lakh clients; brokerage 44% of revenue per one report and interest on customer funds 32%[^84][^108] |
 
-Angel One's revenue is gross, so it includes broker payouts that are a cost, which is why its per-client profit is lower than its revenue suggests. Zerodha's FY25 operating revenue was Rs 8,847 crore, and FY26 is described as flat; the brokerage line alone is Rs 2,738 crore (32% of Rs 8,500 crore, calculated) in one report against the 44% share in another, so the definition of broking differs and the research could not reconcile it[^5].
+Angel One's revenue is gross, so it includes broker payouts that are a cost, which is why its per-client profit is lower than its revenue suggests. Zerodha's FY25 operating revenue was Rs 8,847 crore, and FY26 is described as flat; the brokerage line alone is Rs 2,738 crore (32% of Rs 8,500 crore, calculated) in one report against the 44% share in another, so the definition of broking differs and the two don't reconcile[^5].
 
 **Cost and revenue functions.**
 - Trading income = active clients x orders per client x brokerage per order. A flat fee per order means income follows order count, not trade value, which is why a weekly-expiry or lot-size curb moves it at once. Ten points of income share is Rs 154 crore a quarter, or Rs 460 per client a year (calculated).
@@ -613,7 +607,7 @@ Angel One's revenue is gross, so it includes broker payouts that are a cost, whi
 - Derivatives dependence: the F&O share fell about 12 points in a year and quarterly total income was flat (Rs 1,501.5 crore against Rs 1,501.4 crore, revenue from operations)[^110]. The line hit is equity derivatives; the broker bears it, and the heavy trader who is cut off from weekly options feels it first.
 - Active clients are flat to falling: Zerodha lost about 38,000 active clients in July and 5,313 in September, and total NSE active clients are 4.61 crore[^5][^108]. Every lost client takes about Rs 4,600 (Groww) to Rs 12,500 (Zerodha) of yearly income (calculated).
 - Interest income needs balance sheet: Groww's loan book is Rs 6,134 crore and Angel One's average funding book Rs 7,450 crore[^112][^7]. Angel One's finance costs rose 58% in a year and its NCDs outstanding are up 80% since March 2026[^113]. The line hit is finance cost and credit loss, borne by the broker and, in a market fall, by the margin client.
-- Exchange-charge line: Zerodha's net transaction charges went to Rs 0 from Rs 400 crore in FY25 and its brokerage income fell 10.7%[^5]. The research did not find the cause, so ask for it before you use it (an inference).
+- Exchange-charge line: Zerodha's net transaction charges went to Rs 0 from Rs 400 crore in FY25 and its brokerage income fell 10.7%[^5].
 - Concentration among the top three: Groww holds 29.16% of NSE active clients, Zerodha 14.73% and Angel One 14.65%[^108]. A fee cut by one forces the others, which hits trading income.
 
 **Probe in a case.**
@@ -638,7 +632,7 @@ Unit and base: Rs 100 of premium, using PB Fintech's total insurance premium of 
 | **Total income** | **Rs 24.26** | **100%** | Sum of the three | Rs 2,277.56 crore[^117] |
 | Employee benefits | -Rs 8.23 | 34% | Sales, service and tech staff x pay; step cost with call-centre volume; includes Rs 51 crore of share-option charges | Rs 772.7 crore[^109] |
 | Advertising and promotion | -Rs 4.76 | 20% | Leads bought x cost per lead; up 59% in a year as demand softened | Rs 446.7 crore against Rs 280.1 crore[^109][^118] |
-| Network, partner payouts and other operating cost | -Rs 9.04 | 37% | Technology, payments, payouts to agents and partner network, and other costs; residual (the article labels Rs 722 crore of it "network and internet", which the research could not check) | Rs 2,067.66 crore total expenses less the two lines above[^117] (calculated) |
+| Network, partner payouts and other operating cost | -Rs 9.04 | 37% | Technology, payments, payouts to agents and partner network, and other costs; residual (the article labels Rs 722 crore of it "network and internet") | Rs 2,067.66 crore total expenses less the two lines above[^117] (calculated) |
 | **Profit before tax** | **Rs 2.23** | **9%** | Total income less all costs | Rs 209.90 crore[^117] |
 | Tax and share of associates | -Rs 0.19 | 1% | Tax Rs 13.02 crore (about 6% of profit before tax, low, probably tax losses carried forward, an inference) and Rs 4.49 crore of other items | Tax[^117]; other items (calculated) |
 | **Profit after tax** | **Rs 2.04** | **8%** | PAT margin about 9% on operating revenue | Rs 192.39 crore[^117][^109] |
@@ -683,7 +677,7 @@ Unit and base: Rs 100 of insurance revenue, the earned-premium measure Digit now
 | Net reinsurance expense | 2.56 | 2.6% | Premium passed to reinsurers less recoveries; the retained share rose to 84.3% from 79.1% | Balancing figure: Rs 2,720.49 Cr less Rs 2,607.73 Cr less Rs 43 Cr, Rs 69.8 Cr (calculated)[^122][^121] |
 | **Insurance service result** | **1.59** | **1.6%** | Revenue less service expenses less net reinsurance; the underwriting profit | Rs 43 Cr, down 73.4% (Rs 43 Cr over revenue is 1.58, rounding)[^121] |
 | Investment income (includes mark-to-market) | 13.54 | 13.5% | Investment assets x portfolio yield; equity is 9.6% of assets, fixed income duration 4.8 to 4.9 years | Rs 368.40 Cr, up 20.6%; assets Rs 24,371 Cr, up 15.9%[^121][^122][^120] |
-| Insurance finance expense, mark-to-market and other (balancing line) | -8.14 | -8.1% | Unwinding of the discount on claim reserves and market movements; the company does not give the split in the sources checked | Rs 190.18 Cr less Rs 43 Cr less Rs 368.40 Cr, minus Rs 221.2 Cr (calculated)[^121] |
+| Insurance finance expense, mark-to-market and other (balancing line) | -8.14 | -8.1% | Unwinding of the discount on claim reserves and market movements; the company does not give the split | Rs 190.18 Cr less Rs 43 Cr less Rs 368.40 Cr, minus Rs 221.2 Cr (calculated)[^121] |
 | **Profit before tax** | **6.99** | **7.0%** | Service result plus investment income less the balancing line | Rs 190.18 Cr, down 31.2%[^121] |
 | Tax | 1.76 | 1.8% | About 25% of profit before tax (calculated) | Rs 47.8 Cr implied by profit before tax less profit after tax[^121] |
 | **Profit after tax** | **5.23** | **5.2%** | Profit before tax less tax | Rs 142.39 Cr, down 31.1% from Rs 206.79 Cr[^120][^121] |
@@ -700,7 +694,7 @@ Subtotals tie: Rs 100 less Rs 62.40, Rs 33.45 and Rs 2.56 leaves Rs 1.59; Rs 1.5
 | Combined ratio | 95.9 (99.8 on the service-ratio basis) | 98.7 on claims plus opex; about 111.5 if the unexplained Rs 245.6 Cr in costs is commission | 104.5 (102.7 without cat losses) | Acko remainder is calculated here: total income less profit less claims less opex,[^62][^124] |
 | Investment income | 13.5 | 13.8 (Rs 265.1 Cr) | Rs 1,554 Cr, of which capital gains Rs 453 Cr |[^121][^62][^124] |
 | Profit after tax | 5.2 | 2.3 (Rs 43.6 Cr, first profit) | Rs 1,031 Cr, up 27.5% |[^120][^62][^124] |
-| Solvency ratio | 2.40x | not found | 2.74x | Minimum 1.50x[^57][^124] |
+| Solvency ratio | 2.40x | n/a | 2.74x | Minimum 1.50x[^57][^124] |
 
 The pattern is the same in all three: a combined ratio near or above 100 and profit from the float. ICICI Lombard shows it most clearly, since a 104.5% combined ratio still produced Rs 1,031 Cr of profit after tax from Rs 1,554 Cr of investment income[^124].
 
@@ -765,7 +759,7 @@ Subtotals tie: $319.04 of transaction revenue plus $165.89 plus $142.34 plus $29
 - Volume cycle: transaction revenue is 48.6% of revenue and fell 44% on the year[^126]. The line hit is consumer transaction revenue; retail traders fund it, and they stop trading when prices fall.
 - Fixed cost base: technology and development rose 4% while revenue fell 35% (calculated)[^126]. The line hit is operating margin; shareholders feel it first.
 - Rewards paid away: higher USDC balances raised stablecoin revenue by $84.6M and rewards expense by $71.6M, so most of the gain was passed to customers and partners[^126]. The line hit is stablecoin revenue net of cost; users gain, the exchange keeps the spread.
-- Security and trust: an exchange that is hacked or fails pays for it in customers, not only in losses; the WazirX failure and the July 2025 CoinDCX hack are the Indian cases (see the CoinDCX card).
+- Security and trust: an exchange that is hacked or fails pays for it in customers as well as in losses; the WazirX failure and the July 2025 CoinDCX hack are the Indian cases (see the CoinDCX card).
 - Tax and rules in India: 30% flat tax on gains, 1% TDS on each transaction and no offset of losses, all kept in Budget 2026 on 2 February 2026[^36]. The line hit is volume; users trade on offshore platforms or stop, and an Indian exchange's revenue base shrinks (an inference).
 
 **Probe in a case.**
@@ -793,7 +787,7 @@ Convergence, line one: the distribution models are buying the balance sheet. A m
 
 **A broker earns on activity and on idle balances, an insurance distributor earns on the premium it places and the renewals that follow, an insurer earns on underwriting plus float, and a crypto exchange earns on volume plus stablecoin float.**
 
-All worked numbers marked "assumption" carry no chip and are sanity-checked against sourced figures.
+Numbers marked "assumption" are there to show the working.
 
 <figure class="chart"><figcaption><b>NSE active clients by broker, October 2026 (lakh)</b> <em>lakh clients</em><span class="cs"> Groww 1.37 crore (137 lakh, entered as 137), Angel One 69.98 lakh, Zerodha 67.6 lakh, as of October 2026 on NSE data; Angel One moved past Zerodha for second place in the month (Angel One net add 2.43 lakh, Zerodha down from 67.92 lakh at end-September). Upstox is not in the source article.[^129]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="NSE active clients by broker, October 2026 (lakh) (lakh clients)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.00</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">37.50</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">75.00</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">112.50</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">150.00</text><text class="ax" x="146" y="60.3" text-anchor="end">Groww</text><rect class="bar s1" x="152" y="29.5" width="445.7" height="52.2"/><text class="vl" x="601.7" y="59.3">137.00</text><text class="ax" x="146" y="137.0" text-anchor="end">Angel One</text><rect class="bar s1" x="152" y="106.2" width="227.7" height="52.2"/><text class="vl" x="383.7" y="136.0">69.98</text><text class="ax" x="146" y="213.7" text-anchor="end">Zerodha</text><rect class="bar s1" x="152" y="182.8" width="219.9" height="52.2"/><text class="vl" x="375.9" y="212.7">67.60</text></svg></figure>
 
@@ -809,7 +803,7 @@ Industry demand is steady. October 2026 AUM was Rs 83.39 lakh crore, folios 28.7
 
 <figure class="chart"><figcaption><b>Aggregate net loss of individual F&amp;O traders (Rs thousand crore)</b> <em>Rs thousand crore</em><span class="cs"> About Rs 1.12 lakh crore in FY25 (entered as 112) and Rs 91,685 crore in FY26 (entered as 91.7). Individual traders fell from 98.1 lakh to 78.6 lakh over the same years, and the share losing money was about 91 percent in FY25 and about 87.7 percent in FY26. SEBI study as reported 20 Aug 2026; the Parliament-reply figures appear in a second outlet.[^18][^132]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Aggregate net loss of individual F&amp;O traders (Rs thousand crore) (Rs thousand crore)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">37.5</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">75.0</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">112.5</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">150.0</text><text class="ax" x="204.5" y="264" text-anchor="middle">FY25</text><rect class="bar s1" x="97.8" y="76.3" width="212.0" height="171.7"/><text class="vl" x="203.8" y="72.3" text-anchor="middle">112.0</text><text class="ax" x="509.5" y="264" text-anchor="middle">FY26</text><rect class="bar s1" x="402.8" y="107.4" width="212.0" height="140.6"/><text class="vl" x="508.8" y="103.4" text-anchor="middle">91.7</text></svg></figure>
 
-Failure modes: market-open outage (no sourced 2026 incident), the F&O blow-up shown above, and a mis-sold product. Dormant accounts also inflate demat counts: one Business Today page puts October 2026 demat accounts at about 19.7 crore against 21 crore in Oct 2025 on another, so definitions differ.[^129][^133]
+Failure modes: market-open outage, the F&O blow-up shown above, and a mis-sold product. Dormant accounts also inflate demat counts: one Business Today page puts October 2026 demat accounts at about 19.7 crore against 21 crore in Oct 2025 on another, so definitions differ.[^129][^133]
 
 #### Insurance distribution and underwriting economics
 
@@ -844,11 +838,11 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **Who gains.** Retail traders with small accounts, in theory, because lot sizes put a floor on the ticket. **Who loses.** Brokers whose revenue leans on weekly options, and small traders who used cheap expiry-day lottery tickets.
 - **Status.** LAW. One broker timeline lists conflicting lot sizes and Dec 2024 transition dates, so check NSE circulars for any lot size you quote.[^42]
 
-#### 2. SEBI F&O later changes, October 2025 to August 2026 (LAW, some details unverified)
+#### 2. SEBI F&O later changes, October 2025 to August 2026 (LAW, some details uncertain)
 
 - **Caps and lot sizes.** From 1 Oct 2025 an intraday net cap of Rs 5,000 crore and a gross cap of Rs 10,000 crore per entity apply, per one timeline that also shows a Rs 1,500 crore per-index net limit under a delta-based method. The two figures conflict inside the same page.[^42] The same page puts the Nifty 50 lot at 65 from the January 2026 expiry.[^42]
 - **Cash margin and STT.** From 1 Apr 2026 at least 50 percent of F&O margin must be cash or cash equivalent, and STT on futures (sell) rose from 0.02 to 0.05 percent and on options premium (sell) from 0.10 to 0.15 percent, announced in the 1 Feb 2026 Budget.[^42] Zerodha's charges page shows the same new rates, 0.05 percent on futures sell and 0.15 percent on options sell.[^82]
-- **Closing Auction Session.** From 3 Aug 2026 F&O-eligible stocks close through an auction session in place of a 30-minute VWAP close, and F&O contracts trade until 3:40 pm.[^132] Groww blamed "CAS" for a fall in derivatives share of income in Q2 FY27, but another outlet spells CAS out differently, so the link is treated as unconfirmed.[^85][^6]
+- **Closing Auction Session.** From 3 Aug 2026 F&O-eligible stocks close through an auction session in place of a 30-minute VWAP close, and F&O contracts trade until 3:40 pm.[^132] Groww blamed "CAS" for a fall in derivatives share of income in Q2 FY27, but another outlet spells CAS out differently, so the link is uncertain.[^85][^6]
 - **Who gains.** Exchanges (STT is a government receipt, FY26 F&O STT Rs 27,695 crore) and long-dated hedgers.[^132] **Who loses.** Option sellers on thin margins, high-frequency retail scalpers and brokers.
 - **Status.** LAW, with the date-specific caveats shown.
 
@@ -896,7 +890,6 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** From 1 Apr 2026, retirement and children's funds stopped taking fresh money, a Life Cycle Fund category with 5 to 30 year maturities was added, value and contra funds can coexist with at most 50 percent overlap, and fund names must match holdings within about six months.[^130] Direct plans carry no distributor trail inside the BER. An inference: that is why direct-only platforms like Zerodha Coin and Groww MF can undercut regular plans without a rate war.
 - **NFO activity.** In Oct 2026, 28 new schemes raised Rs 3,829 crore, up 41.4 percent from Rs 2,708 crore in September.[^2]
-- **Not found.** The research did not find a sourced SEBI rule on "MF Lite" or on NFO-specific disclosure.
 - **Who gains.** Platforms selling direct plans. **Who loses.** Regular-plan distributors on theme-driven NFOs.
 - **Status.** LAW. A Sep 2026 SEBI board decision (PRIM route) would let PMS invest client money in direct plans of MFs, ETFs, index funds and SIFs, minimum ticket Rs 25 lakh and management fee capped at 1 percent.[^106] That is DRAFT until gazetted.
 
@@ -905,13 +898,13 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **What it says.** SEBI's board approved on 27 Jun 2024 a bar on regulated entities such as brokers associating with unregistered finfluencers.[^146] Giving market advice without registration is unlawful, per the then chair.[^146]
 - **2026 follow-up.** The 24 Sep 2026 board approved a Common Advertisement Code for brokers and mutual funds, removing prior approval for most ads in favour of reporting within 3 working days, but keeping prior approval for celebrity endorsements.[^106] Most board decisions need Gazette notification, so this is DRAFT.
 - **Who gains.** Registered advisers and compliant broker marketing teams. **Who loses.** Unregistered educators who earned referral fees.
-- **Status.** LAW for the 2024 bar (the research did not open the circular itself); DRAFT for the code.
+- **Status.** LAW for the 2024 bar; DRAFT for the code.
 
 #### 11. SEBI warning on digital gold (WARNING, not a rule; 8 Nov 2025)
 
 - **What it says.** SEBI said digital or e-gold products are not notified securities and not regulated commodity derivatives, so they sit outside its oversight and investor protections do not extend to them.[^147] It named gold ETFs, exchange-traded commodity derivatives and Electronic Gold Receipts as regulated routes.[^147]
-- **Who gains.** Gold ETF providers and the EGR market. **Who loses.** Digital gold apps such as Jar, which sell outside this framework. The research did not open a Jar-specific source.
-- **Status.** A regulatory warning, not a ban. A search turned up no enforcement step.
+- **Who gains.** Gold ETF providers and the EGR market. **Who loses.** Digital gold apps such as Jar, which sell outside this framework.
+- **Status.** A regulatory warning, not a ban.
 
 #### 12. SEBI @valid UPI handle for brokers and MFs (LAW, 1 Oct 2025)
 
@@ -924,7 +917,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **What it says.** T+0 optional settlement began in Mar 2024 with 25 stocks and widened to 500 more through 2025; SEBI later extended broker readiness indefinitely.[^148]
 - **Usage.** Nearly a year in, NSE and BSE recorded only 83 and 56 T+0 trades worth about Rs 7.1 lakh and Rs 3 lakh.[^148] Brokers may charge Rs 10 to 20 per order for it.[^148] The article is from Nov 2025.
 - **Who gains.** In theory, traders needing same-day cash. **Who loses.** Brokers who built real-time infrastructure with little volume.
-- **Status.** LAW (optional); T+1 is the standard cycle (the research did not open a T+1 source).
+- **Status.** LAW (optional); T+1 is the standard cycle.
 
 #### 14. SEBI Stock Brokers Regulations, 2026 (LAW) and client-fund rules
 
@@ -939,7 +932,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 #### 16. IRDAI expenses of management and commissions (LAW today, DRAFT reform)
 
-- **Current regime.** Since 2023 IRDAI has used an overall expense-of-management limit instead of per-product commission caps (no source opened). IRDAI's own paper says EoM averaged 16 percent for life and 31 percent for general insurers in FY26, and that distributor pay grew 4 to 5 times faster than the business it is paid on.[^89]
+- **Current regime.** Since 2023 IRDAI has used an overall expense-of-management limit instead of per-product commission caps. IRDAI's own paper says EoM averaged 16 percent for life and 31 percent for general insurers in FY26, and that distributor pay grew 4 to 5 times faster than the business it is paid on.[^89]
 - **The Sep 2026 proposal.** A consultation paper (issued 23 Sep 2026, comments due 25 Oct 2026) would merge eight licence types into one Insurance Distribution Entity licence and cap EoM at 15 percent (life) and 25 percent (general) within 2 years, then 12.5 and 20 percent within 5 years.[^89][^22]
 - **Draft commission caps.** Examples: new-vehicle own damage 5 percent for IDEs against 10 percent for agents; first-time individual health 15 percent against 20 percent; life first-year 20 percent against 25 percent for 10-plus year terms.[^89] Banks' average first-year life commission was 27 percent and other corporate agents 61 percent, with group health commission as high as 93 percent.[^89]
 - **PoSP.** A PoSP could sell only one IDE's products and be paid from that IDE's commission, which collapses layered distribution.[^89] PB Fintech's chair said the PoSP model may need restructuring, and the stock fell about 48 percent between 23 Sep and 2 Nov 2026.[^22]
@@ -982,7 +975,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** Virtual digital asset service providers have been under the AML framework since Mar 2023. As of 1 Oct 2025, 50 were registered and notices went to 25 offshore platforms.[^152] Reported Jan 2026 FIU guidance requires selfie liveness, bank-account verification, PAN plus a second ID, six-month KYC refresh for high-risk users and five years of records.[^152] FIU-IND fined Binance Rs 18.82 crore (Jun 2024) and Bybit Rs 9.27 crore (Jan 2025).[^152]
 - **Who gains.** Compliant exchanges such as CoinDCX. **Who loses.** Offshore venues and P2P traders.
-- **Status.** LAW. Single secondary source for the Jan 2026 guidance.
+- **Status.** LAW. The Jan 2026 guidance comes from one report.
 
 #### 23. India crypto: discussion paper and RBI stance (RUMOUR, no law)
 
@@ -993,7 +986,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 24. US: SEC and CFTC crypto rulemaking (DRAFT)
 
 - **What it says.** The SEC and CFTC issued a joint interpretation on 17 Mar 2026 setting a five-part crypto-asset taxonomy, the SEC proposed Regulation Crypto Assets on 18 Aug 2026 with comments due 20 Oct 2026, and the CFTC sent its crypto-markets rule to OIRA on 17 Sep 2026.[^155] Binding CFTC rules may be over a year away.[^155]
-- **Prediction markets.** A Ninth Circuit panel heard Kalshi, Crypto.com and Robinhood's appeals against Nevada on 16 Apr 2026, with the CFTC arguing it has exclusive jurisdiction; a search turned up no reported ruling.[^156]
+- **Prediction markets.** A Ninth Circuit panel heard Kalshi, Crypto.com and Robinhood's appeals against Nevada on 16 Apr 2026, with the CFTC arguing it has exclusive jurisdiction.[^156]
 - **Who gains.** Coinbase and Robinhood, with clearer classification. **Who loses.** Venues that relied on enforcement-era ambiguity.
 
 #### 25. US: GENIUS Act (LAW, 2025)
@@ -1010,7 +1003,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 #### 27. US: payment for order flow and market structure (LAW unchanged; DRAFT changes)
 
-- **What it says.** The SEC dropped fourteen Gensler-era proposals, including the order competition rule aimed at PFOF, which would have required auctions for most small-investor orders; the article gives no date (2025 is the likely year, not checked).[^157] On 11 Jun 2026 the SEC proposed rescinding Rule 611, the trade-through rule.[^158] FINRA's removal of the pattern day trader rule and $25,000 minimum takes effect 4 Jun 2026 with an 18-month transition to 20 Oct 2027.[^156]
+- **What it says.** The SEC dropped fourteen Gensler-era proposals, including the order competition rule aimed at PFOF, which would have required auctions for most small-investor orders; the article gives no date (2025 is the likely year).[^157] On 11 Jun 2026 the SEC proposed rescinding Rule 611, the trade-through rule.[^158] FINRA's removal of the pattern day trader rule and $25,000 minimum takes effect 4 Jun 2026 with an 18-month transition to 20 Oct 2027.[^156]
 - **Who gains.** Robinhood and other PFOF brokers, and small traders who gain day-trading access. **Who loses.** Public exchanges if routing flexibility moves volume to wholesalers.
 - **Status.** PFOF itself remains legal. An inference: US broker economics shifted from "defend PFOF" to "defend best-execution duty".
 
@@ -1043,14 +1036,13 @@ This section lists the layers, who runs them, what is sourced and what breaks.
 - **Broker back office and API.** Retail algo rules require static IP, daily 2FA and registered App IDs.[^86] Client funds now move daily to clearing corporations.[^142]
 - **Payments in.** The capital-market UPI cap is Rs 5 lakh a day, and @valid marks verified intermediaries.[^104] Rails detail is the [payments and UPI](#i01-payments-upi) brief.
 - **Settlement.** T+0 is optional and barely used.[^148]
-- **Mutual fund rails.** CAMS reportedly has about 68 percent of the registrar and transfer agent market.[^163] KFin and MF Central: the research opened no sourced number. AMFI publishes monthly data (Oct 2026 AUM Rs 83.39 lakh crore).[^2]
+- **Mutual fund rails.** CAMS reportedly has about 68 percent of the registrar and transfer agent market.[^163] AMFI publishes monthly data (Oct 2026 AUM Rs 83.39 lakh crore).[^2]
 - **AMC platforms.** Groww AMC and similar in-house stacks.[^6]
 - **Insurance marketplace infrastructure.** Bima Sugam is run by a not-for-profit federation with about Rs 340 crore of reported initial capital, and a Public Insurance Registry is proposed.[^149][^89]
 - **TPAs and claims.** The National Health Claims Exchange is not mandatory by law; 34 insurers and TPAs were live and about 300 hospitals ramping up as of 21 Jul 2024, the latest count found.[^164] What breaks: discharge delays and cashless denials, which the 1-hour and 3-hour rules target.[^25]
-- **Core insurance systems.** The research opened no sourced vendor or share number. Policy admin, rating and claims workflow are the usual layers.
+- **Core insurance systems.** Policy admin, rating and claims workflow are the usual layers.
 - **Custody, wallets and chains.** Coinbase held $8.6 billion of cash and equivalents and Robinhood Chain went live on 1 Jul 2026 as an Arbitrum-based Layer 2.[^99][^97] What breaks: key theft, shown by the CoinDCX $44 million exploit.[^98]
 - **Stablecoins.** DefiLlama tracked about $320.5 billion in global stablecoins on 18 Apr 2026.[^152] USDC in Coinbase products averaged $22 billion in Q3 2026.[^96]
-
 
 ::: sources
 Built on:

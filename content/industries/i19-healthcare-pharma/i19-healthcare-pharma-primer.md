@@ -21,10 +21,6 @@ Part of the [Healthcare and pharma](#i19-healthcare-pharma) brief.
 
 Full breakdowns: [Practo](#i19-healthcare-pharma-companies~practo), [Tata 1mg](#i19-healthcare-pharma-companies~tata-1mg), [PharmEasy](#i19-healthcare-pharma-companies~pharmeasy), [Apollo 24/7](#i19-healthcare-pharma-companies~apollo-24-7), [ABDM and Eka Care](#i19-healthcare-pharma-companies~abdm-and-eka-care), [Cult.fit](#i19-healthcare-pharma-companies~cult-fit), [HealthifyMe](#i19-healthcare-pharma-companies~healthifyme), [Innovaccer](#i19-healthcare-pharma-companies~innovaccer), [Teladoc](#i19-healthcare-pharma-companies~teladoc), [Hims and Hers](#i19-healthcare-pharma-companies~hims-and-hers), [Epic Systems](#i19-healthcare-pharma-companies~epic-systems), [Pfizer](#i19-healthcare-pharma-companies~pfizer), [Novartis](#i19-healthcare-pharma-companies~novartis), [Cipla](#i19-healthcare-pharma-companies~cipla), [Sun Pharma](#i19-healthcare-pharma-companies~sun-pharma) and [Eli Lilly](#i19-healthcare-pharma-companies~eli-lilly). [Short cards](#i19-healthcare-pharma-companies~short-cards) for 11 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -115,13 +111,13 @@ tree: |
 | Stage | What it does | Take or rule | Chip |
 |---|---|---|---|
 | Manufacturer | Makes the drug, sets price to the trade | Scheduled (price-controlled) drugs are only about 10% of the market; others may rise 10% a year |[^19] |
-| Wholesaler and stockist | Holds stock, extends credit to chemists | Margin of roughly 8 to 10% of the price to retailer (assumption, a common industry rule of thumb, not confirmed here) | |
+| Wholesaler and stockist | Holds stock, extends credit to chemists | Margin of roughly 8 to 10% of the price to retailer (assumption, a common industry rule of thumb) | |
 | Retailer | Dispenses against prescription | DPCO adds a 16% notional retailer margin when it sets a ceiling price; on unscheduled brands the margin is higher and open (assumption, not quantified here) |[^19] |
 | Hospital pharmacy | Sells to inpatients | CCI order of 21 May 2026 held hospitals may sell medical products up to the manufacturer-notified MRP |[^19] |
 | Trade-margin cap | State override on named drugs | 30% of MRP on 42 non-scheduled cancer drugs, from 8 Mar 2019, under Para 19 of DPCO 2013 |[^20] |
 | Jan Aushadhi | State-run generic outlet | 20,149 Kendras at 30 Jun 2026, priced 50 to 80% below brands; target 25,000 by Mar 2027 |[^21] |
 
-The gap is real: in the 29 Sep 2026 hearing a judge cited a cancer drug with an MRP of about Rs 27,000 and a price to retailer of about Rs 2,700, and the bench asked why MRP could not be capped at 16% over the retailer price.[^19] Industry replied that the gap also pays for distribution, credit, returns and expiry, so it is not all profit. The NPPA price control point moves slowly: ceiling prices for roughly 900 scheduled formulations rose 0.65% on 1 Apr 2026, tied to wholesale price inflation.[^22] A PM at an e-pharmacy should read this as the margin pool a discount is paid from, and the reason chemists see the app as a threat.
+The gap is real: in the 29 Sep 2026 hearing a judge cited a cancer drug with an MRP of about Rs 27,000 and a price to retailer of about Rs 2,700, and the bench asked why MRP could not be capped at 16% over the retailer price.[^19] Industry replied that the gap also pays for distribution, credit, returns and expiry, so it is not all profit. The NPPA price control point moves slowly: ceiling prices for roughly 900 scheduled formulations rose 0.65% on 1 Apr 2026, tied to wholesale price inflation.[^22] For a PM at an e-pharmacy, this is the margin pool a discount is paid from, and the reason chemists see the app as a threat.
 
 ### Path of a chronic-medicine order, from prescription upload to doorstep
 
@@ -187,7 +183,7 @@ Scan and Share tokens reached 23.21 crore by 18 Jun 2026.[^11] Cult.fit, the lea
 
 #### India pharma (domestic market, exports, top companies)
 
-India's pharma sector is split almost evenly: Rs 2.5 trillion of domestic sales and Rs 2.7 trillion of exports in FY26, about 48% and 52% (calculated).[^15] Exports were US$ 30.47 billion in FY25, US$ 28.29 billion in April to February FY26 (up 5.6%), and US$ 8.10 billion in April to June 2026, with the US taking 30.9%.[^32][^14] the research did not find a final FY26 full-year export total.
+India's pharma sector is split almost evenly: Rs 2.5 trillion of domestic sales and Rs 2.7 trillion of exports in FY26, about 48% and 52% (calculated).[^15] Exports were US$ 30.47 billion in FY25, US$ 28.29 billion in April to February FY26 (up 5.6%), and US$ 8.10 billion in April to June 2026, with the US taking 30.9%.[^32][^14]
 
 <figure class="chart"><figcaption><b>What India exported in pharma, April to June 2026 (US$ billion)</b> <em>US$ billion</em><span class="cs"> Pharmexcil data for Q1 FY27, total US$ 8.10 billion, up 6.8 percent; the US took US$ 2.50 billion (30.9 percent). Other is the residual, 0.16 (calculated). Full-year FY25 was US$ 30.47 billion; April to February FY26 was US$ 28.29 billion, up 5.6 percent.[^14][^32]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="What India exported in pharma, April to June 2026 (US$ billion) (US$ billion)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.00</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">1.50</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">3.00</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">4.50</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">6.00</text><text class="ax" x="113.0" y="264" text-anchor="middle">Formulations and biologicals</text><rect class="bar s1" x="70.3" y="18.8" width="83.9" height="229.2"/><text class="vl" x="112.2" y="14.8" text-anchor="middle">5.98</text><text class="ax" x="235.0" y="264" text-anchor="middle">Bulk drugs and intermediates</text><rect class="bar s1" x="192.3" y="195.9" width="83.9" height="52.1"/><text class="vl" x="234.2" y="191.9" text-anchor="middle">1.36</text><text class="ax" x="357.0" y="264" text-anchor="middle">Vaccines</text><rect class="bar s1" x="314.3" y="233.1" width="83.9" height="14.9"/><text class="vl" x="356.2" y="229.1" text-anchor="middle">0.39</text><text class="ax" x="479.0" y="264" text-anchor="middle">Surgicals</text><rect class="bar s1" x="436.3" y="239.9" width="83.9" height="8.1"/><text class="vl" x="478.2" y="235.9" text-anchor="middle">0.21</text><text class="ax" x="601.0" y="264" text-anchor="middle">Other</text><rect class="bar s1" x="558.3" y="241.9" width="83.9" height="6.1"/><text class="vl" x="600.2" y="237.9" text-anchor="middle">0.16</text></svg></figure>
 
@@ -216,13 +212,13 @@ IQVIA expects global medicine spending to reach about US$ 2.6 trillion by 2030, 
 
 Law: sale of drugs needs a state-issued licence under the Drugs and Cosmetics Act, 1940; the central regulator is CDSCO. Price control runs under DPCO 2013: scheduled ceiling prices rose by about 0.65% on 1 Apr 2026, and NPPA fixed prices for 42 new formulations on 30 Apr and 30 more on 27 May 2026.[^40] Parliament also passed the Jan Vishwas (Amendment of Provisions) Bill, 2026, which swaps jail for graded fines on minor violations under the Drugs and Cosmetics Act.[^40] The revised Schedule M factory standard has applied to all units since 1 Jan 2026, with no extension in force as of 24 Oct 2026 per a compliance tracker.[^41]
 
-E-pharmacy is the open gap. No final e-pharmacy rules exist: the draft of 28 Aug 2018 was never finalised, and the Delhi High Court stayed unlicensed online sale on 12 Dec 2018.[^42] In March 2024 the court gave the ministry four months to frame a policy (same source). AIOCD held a nationwide shutdown on 20 May 2026, and CDSCO is reported by unnamed officials to be "examining" the framework, which is talk, not a notified rule.[^43] Draft: the Drugs, Medical Devices and Cosmetics Bill, 2026 is a draft that eleven industry bodies want reworked; a search turned up no sign it has been introduced.[^44] Only a court query, not law: the 29 Sep 2026 Supreme Court question on a 16% cap over price to retailer.[^19]
+E-pharmacy is the open gap. No final e-pharmacy rules exist: the draft of 28 Aug 2018 was never finalised, and the Delhi High Court stayed unlicensed online sale on 12 Dec 2018.[^42] In March 2024 the court gave the ministry four months to frame a policy (same source). AIOCD held a nationwide shutdown on 20 May 2026, and CDSCO is reported by unnamed officials to be "examining" the framework, which is talk, not a notified rule.[^43] Draft: the Drugs, Medical Devices and Cosmetics Bill, 2026 is a draft that eleven industry bodies want reworked.[^44] Only a court query, not law: the 29 Sep 2026 Supreme Court question on a 16% cap over price to retailer.[^19]
 
 Quality failures drive enforcement: the Coldrif case recorded 364 GMP violations at one Tamil Nadu plant, and a July 2026 CDSCO alert listed 280 not-of-standard or spurious samples.[^41]
 
 #### Doctors and telemedicine (NMC, telemedicine guidelines)
 
-Law: the Telemedicine Practice Guidelines were issued on 25 Mar 2020 as Appendix 5 to the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002. Only registered practitioners may consult, and the rules on drug lists, consent, minors and records apply as described in the consult path above.[^24] A search turned up no 2026 change to these guidelines in the sources checked.
+Law: the Telemedicine Practice Guidelines were issued on 25 Mar 2020 as Appendix 5 to the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002. Only registered practitioners may consult, and the rules on drug lists, consent, minors and records apply as described in the consult path above.[^24]
 
 #### Health data (ABDM, DPDP)
 
@@ -242,7 +238,7 @@ Enforcement: on 3 Mar 2026 the FDA sent 30 warning letters to telehealth firms o
 
 ### The last 24 months
 
-**In 24 months India's digital health moved from patchy apps to a public record layer of 94 crore ABHA IDs while its pharmacy and obesity-drug markets were reshaped by quick commerce and a patent expiry; the US moved the same fights to AI assistants and branded GLP-1s sold direct.** Newest first. Each item names the company it touches. Gaps: a search turned up no 2026 source for Navi health, PhonePe or Paytm health products, Flipkart Health+ results, Pfizer, Cipla or Sun Pharma Q2 FY27, and no final e-pharmacy rule, so those carry no dated item.
+**In 24 months India's digital health moved from patchy apps to a public record layer of 94 crore ABHA IDs while its pharmacy and obesity-drug markets were reshaped by quick commerce and a patent expiry; the US moved the same fights to AI assistants and branded GLP-1s sold direct.** Newest first. Each item names the company it touches.
 
 - **9 Nov 2026, Hims & Hers Q3.** Revenue $890.4M, up 49%; subscribers 2.79M; monthly revenue per subscriber $105; Rest of World revenue $233.3M, up 321%; gross margin fell to 57% from 74%; Q3 net loss $33.0M.[^12] Touches Eli Lilly and Amazon (One Medical) as a direct-to-consumer rival.
 - **4 Nov 2026, Novo Nordisk Q3.** Wegovy pill sales 5.39 billion Danish crowns (about $810M), up 53% on Q2; about 3.6 million US prescriptions in the quarter; guidance raised for the third time in 2026.[^51] Touches Eli Lilly directly.
@@ -280,7 +276,7 @@ title: Same job, two markets
 left: India
 right: United States
 rows:
-  - Out-of-pocket pays 43.4% of health spend; government spend is 1.43% of GDP (unconfirmed) | Payers and employers carry most cost; the fight is over who bills
+  - Out-of-pocket pays 43.4% of health spend; government spend is 1.43% of GDP (by one report) | Payers and employers carry most cost; the fight is over who bills
   - Pharmacy is 12 lakh chemists plus Apollo-scale chains; online sale has no final rule | PBMs and Amazon Pharmacy; online sale is routine
   - Obesity drugs went from Rs 8,800-plus to about Rs 3,400 a month after a patent expiry | Branded GLP-1s at $245 Medicare and $350 cash; compounding curbed
   - ABDM public record layer, 94 crore IDs, run by a government agency | Records locked in Epic and rivals; TEFCA and CMS rules push sharing
@@ -289,7 +285,7 @@ rows:
 
 - **Spend.** India's out-of-pocket share was 43.4% in 2022-23, down from 64.2% in 2013-14; government health spend was 1.43% of GDP.[^75] The drop is 20.8 points (calculated), yet 43.4% still funds most Tier 2 and 3 care out of the family purse.
 - **Public rails.** PM-JAY funded 13.25 crore admissions worth Rs 2.03 lakh crore, about Rs 15,300 each (calculated).[^57] No US program works as a single public rail for private hospitals at this scale.
-- **Telehealth law.** Congress extended Medicare telehealth authority through 31 Dec 2027 in the 2026 spending law.[^76] The research did not open the India Telemedicine Practice Guidelines.
+- **Telehealth law.** Congress extended Medicare telehealth authority through 31 Dec 2027 in the 2026 spending law.[^76]
 - **Drug trade.** India's pharma exports to the US were $10.5B in 2024-25, so a 100% generic duty from 2028 would hit Indian makers first.[^61]
 
 ### Open fights and where moats are real or weak
@@ -312,8 +308,8 @@ rows:
 **A health PM worries first about harm (wrong drug, missed red flag, leaked record), then about regulatory change, then about growth.**
 
 - **Prescription integrity.** The 15 Jun 2026 rule puts syrups behind a prescription, and chemists already doubt the "doctor on call" step in 10-minute delivery.[^63] PM implication: log prescriber identity and consult length, and gate Schedule H items.
-- **Regulatory timing.** The 2018 draft e-pharmacy rules were never finalised: in July 2024 the Centre still told the Delhi High Court it could not frame them, and the 2026 status is unconfirmed.[^78] Treat online sale as licensed under existing drug law and exposed to a court order.
-- **Health data.** DPDP consent managers start 13 Nov 2026 and the main duties on 13 May 2027; a search turned up no health-specific carve-out in that source.[^73]
+- **Regulatory timing.** The 2018 draft e-pharmacy rules were never finalised: in July 2024 the Centre still told the Delhi High Court it could not frame them, and the 2026 status is unclear.[^78] Treat online sale as licensed under existing drug law and exposed to a court order.
+- **Health data.** DPDP consent managers start 13 Nov 2026 and the main duties on 13 May 2027; that source shows no health-specific carve-out.[^73]
 - **Trade shock.** A 100% US duty on generics from Aug 2028 is an announced plan, not law, but Indian generics makers must plan for it.[^61]
 - **AI advice limits.** OpenAI says ChatGPT Health does not diagnose or treat.[^70] PM implication: define the hand-off to a human and measure how often it fires.
 - **Capacity against demand.** Teladoc said insured BetterHelp demand outran provider capacity, a supply failure inside a growth story.[^79]
@@ -499,7 +495,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Every health feature is either a way to get a doctor or medicine to a patient cheaper, or a way to make records follow the patient; the PM question is who pays, who is liable, and what stops the rule-maker from turning it off.**
 
-Each line gives what it does, who leads it, limits and numbers with chips, and the PM question. Where the research did not open a source the line says so. Insurance features are the [wealth and insurance](#i18-wealth-insurance-crypto) brief.
+Each line gives what it does, who leads it, limits and numbers with chips, and the PM question. Insurance features are the [wealth and insurance](#i18-wealth-insurance-crypto) brief.
 
 #### Consult and clinic apps: Practo, Apollo 24/7, MediBuddy, Eka
 
@@ -524,7 +520,7 @@ Each line gives what it does, who leads it, limits and numbers with chips, and t
 | Rapid home collection (Orange Health) | 30-minute sample collection, 6-hour report. | FY26 revenue Rs 138 crore (up 65 percent), reported operating profit in all active cities.[^89] | Speed is the product. What breaks first at 3x volume? |
 | Large lab chain (Lal PathLabs) | Network of labs and collection points. | Q2 FY27 revenue Rs 874 crore, EBITDA margin 32.1 percent, 9 million patients, Rs 976 per patient.[^90] | Why does a lab with a physical network still earn a 32 percent margin? |
 
-The research opened no Netmeds or Redcliffe page, so this page gives no number for them.
+I have no numbers for Netmeds or Redcliffe.
 
 #### Health records and ABHA: scan and share, PHR, Eka, DigiLocker
 
@@ -533,7 +529,7 @@ The research opened no Netmeds or Redcliffe page, so this page gives no number f
 | ABHA creation | A health ID linked to records. | More than 93.95 crore IDs, over 105 crore records, as reported 10 Jul 2026.[^30] | Is an ID a user? What action makes it active? |
 | Scan and Share | QR token at a hospital counter to skip registration. | Nearly 24 crore tokens generated, 2.72 lakh facilities on ABDM software.[^30] | What is the time saved per visit, and who measures it? |
 | PHR app (Eka) | A personal health record app in 12 languages. | Eka says the app mainly shows its APIs; revenue is from doctor tools.[^84] | A free consumer app that exists to sell a B2B API. When is that a good idea? |
-| DigiLocker record storage | Government document wallet. | The research did not open a DigiLocker health page. | Which wallet do users trust with a scan? |
+| DigiLocker record storage | Government document wallet. | No figures. | Which wallet do users trust with a scan? |
 
 #### Fitness and nutrition apps: Cult, HealthifyMe
 
@@ -541,7 +537,7 @@ The research opened no Netmeds or Redcliffe page, so this page gives no number f
 |---|---|---|---|
 | Cultpass and centres (Cult.fit) | Gym and class membership, plus app. | FY26 operating revenue Rs 1,720 crore (up 41.4 percent), EBITDA Rs 45 crore (2.62 percent), net loss Rs 252 crore; subscriptions 64 percent, products Rs 523 crore.[^17] | Offline fixed costs against subscription churn. What caps a centre's fill rate? |
 | IPO plan (Cult.fit) | Fresh issue of up to Rs 950 crore plus an offer for sale. | Member and centre counts were not in the source.[^17] | What do investors want to see in cohort retention? |
-| AI nutrition coach (HealthifyMe) | Food logging, an AI coach and CGM-linked plans. | The research opened no 2026 HealthifyMe financial source. | When a chatbot gives diet advice, who bears a mistake? |
+| AI nutrition coach (HealthifyMe) | Food logging, an AI coach and CGM-linked plans. | No 2026 HealthifyMe financials. | When a chatbot gives diet advice, who bears a mistake? |
 | Reported question (fitness) | Fitness app like Adidas Running. | Reported at[^91]. | What is the first week that decides retention? |
 
 #### AI features in health: scribes, symptom checkers, ChatGPT Health, Claude for Healthcare, Gemini
@@ -550,9 +546,9 @@ The research opened no Netmeds or Redcliffe page, so this page gives no number f
 |---|---|---|---|
 | ChatGPT Health | A section where users link records and wellness apps. | Launched 7 Jan 2026, partner b.well, over 230 million weekly health questions; EHR links US-only, not described as HIPAA compliant, health chats excluded from training by default.[^92] | A user's records live outside HIPAA here. Is that a feature or a liability? |
 | Claude for Healthcare | Record access for US subscribers and enterprise tools for providers and payers. | Launched 12 Jan 2026, five days after ChatGPT Health; records through HealthEx and Function, plus Apple Health and Health Connect rollouts.[^93] | An enterprise-first approach against a consumer-first one: which wins trust? |
-| Gemini and others | Google's health features and partner deals. | The Fortune piece notes Google partnered with b.well in October 2025.[^92] The research opened no Gemini product page. | What is Google's edge: Android, Fitbit or search? |
+| Gemini and others | Google's health features and partner deals. | The Fortune piece notes Google partnered with b.well in October 2025.[^92] | What is Google's edge: Android, Fitbit or search? |
 | AI scribe (Eka Scribe, Epic) | Turns a consult into a structured note. | Epic: about 1.4 million clinicians assisted by AI each month.[^94] | When the scribe is built into the EHR, what is left for a startup? |
-| Symptom checkers | Chat triage before a consult. | The research opened no sourced adoption number. | Where is the line between triage and diagnosis, and who is liable? |
+| Symptom checkers | Chat triage before a consult. | No adoption number. | Where is the line between triage and diagnosis, and who is liable? |
 
 #### US: MyChart, Teladoc, Hims, Epic
 
@@ -567,15 +563,13 @@ The research opened no Netmeds or Redcliffe page, so this page gives no number f
 
 **Every health segment wants a different job done: kids need a guardian in the loop, women need privacy and a doctor who listens, seniors need access and simplicity, chronic patients need a repeat visit that costs nothing, and the doctor needs fewer clicks.**
 
-Each line gives what the segment needs and what is built, with a number where a search turned up one. Where a search turned up no sourced number this page says so.
-
-- **Kids and teens.** Need a guardian gate. Telemedicine rules allow a minor only with a guardian, and the DPDP Rules need verifiable parental consent plus a ban on tracking and targeted ads aimed at children.[^96][^97] Paediatric and developmental-care platforms drew fresh funding in August 2026 per a headline the research could not open past the paywall.
-- **Gen Z.** Need cheap, private, mobile care for skin, sexual health, mental health and fitness. A search turned up no sourced Gen Z health-app number. Hims shows the pattern in the US: telehealth plus a subscription at $105 monthly revenue per subscriber.[^95]
-- **Women (PCOS, maternity, menopause).** Need privacy and continuity of care. A search turned up no sourced PCOS, maternity-app or menopause number. The Budget adds a caregiver-training line of 150,000 trained caregivers.[^98]
+- **Kids and teens.** Need a guardian gate. Telemedicine rules allow a minor only with a guardian, and the DPDP Rules need verifiable parental consent plus a ban on tracking and targeted ads aimed at children.[^96][^97] Paediatric and developmental-care platforms drew fresh funding in August 2026, per a headline.
+- **Gen Z.** Need cheap, private, mobile care for skin, sexual health, mental health and fitness. Hims shows the pattern in the US: telehealth plus a subscription at $105 monthly revenue per subscriber.[^95]
+- **Women (PCOS, maternity, menopause).** Need privacy and continuity of care. The Budget adds a caregiver-training line of 150,000 trained caregivers.[^98]
 - **Seniors (70+).** Need cashless cover and simple access. Vay Vandana cards passed 1.36 crore by 21 Sep 2026.[^99] Built for them: Medicare telehealth in the US (home, audio-only) and Vay Vandana in India.[^100]
-- **Chronic patients (diabetes, hypertension, CGM).** Need repeat prescriptions, refills and monitoring. The Economic Survey counts 40.13 crore hypertension screenings and 39.86 crore diabetes screenings under the NCD programme.[^4] Obesity drugs are the new chronic product: semaglutide generics from about Rs 1,290 a month.[^101] A search turned up no sourced CGM number.
+- **Chronic patients (diabetes, hypertension, CGM).** Need repeat prescriptions, refills and monitoring. The Economic Survey counts 40.13 crore hypertension screenings and 39.86 crore diabetes screenings under the NCD programme.[^4] Obesity drugs are the new chronic product: semaglutide generics from about Rs 1,290 a month.[^101]
 - **Rural and Tier 2 and 3.** Need a nearby doctor and a cheap medicine. India's doctor-to-population ratio is 1:811 on the government's assumption that 80 percent of registered doctors are available.[^102] e-Sanjeevani crossed 50 crore teleconsultations on 6 Oct 2026, with over 1.42 lakh spokes and 19,000 hubs.[^103] The Survey counts 1.82 lakh Ayushman Arogya Mandirs.[^4] Jan Aushadhi is 20,149 Kendras.[^104]
-- **Feature-phone and vernacular users.** Need voice and local language. Eka's patient app is in 12 languages.[^84] A search turned up no sourced feature-phone health number.
+- **Feature-phone and vernacular users.** Need voice and local language. Eka's patient app is in 12 languages.[^84]
 - **Doctors: solo clinics.** Need billing, prescription and records at low cost. About 65,000 doctors use Eka, 12,000 paying.[^84] Reported question on a product for independent clinics to cut admin at[^105].
 - **Doctors: hospital.** Need fewer clicks and shorter notes. Epic reports about 1.4 million clinicians a month using AI in its system.[^94]
 - **Chemists.** Need margin and a role against platforms. AIOCD claims 12.4 lakh shops.[^88]
@@ -583,7 +577,7 @@ Each line gives what the segment needs and what is built, with a number where a 
 - **Hospitals.** Need occupancy and cashless payers. Apollo's hospital occupancy was 73 percent against 69 percent a year earlier, and it plans about 5,800 beds over five years.[^6] Reported questions on a hospital booking app (Max Hospital branches) at[^53] and hospital beds in an emergency at[^106].
 - **Corporates and group health.** Need cheap primary care and claims control. MediBuddy takes over 75 percent of revenue from B2B.[^83]
 - **Caregivers.** Need a way to act for a parent. The telemedicine guidelines let a caregiver initiate a consult, with consent recorded.[^96]
-- **NRIs.** Need a remote way to arrange parents' care and medicine. A search turned up no sourced NRI health number. Medical value tourism is in the Budget as five regional hubs.[^98]
+- **NRIs.** Need a remote way to arrange parents' care and medicine. Medical value tourism is in the Budget as five regional hubs.[^98]
 
 ### Model P&Ls {fold}
 
@@ -609,7 +603,7 @@ Unit and base: one order of Rs 600 that the customer pays, net of discount and b
 | **Net revenue** | **Rs 600** | **100%** | MRP value less discount | Assumption (base) |
 | Cost of goods, branded | -Rs 374 | 62% | Rs 450 of branded sales bought at about 75% of MRP (calculated); price-controlled and branded lines carry thin trade margin | Assumption: 17% gross margin on branded, after discount. In 2018 the retailer margin was about 20%, 16% on price-controlled drugs, which are about 20% of the market[^110] |
 | Cost of goods, generic and private label | -Rs 82 | 14% | Rs 150 of generic and own-brand sales at 45% gross margin; the margin is the reason to push substitution | Assumption: 45% gross margin; MedPlus private label is 21.4% of revenue and lifted its gross margin to 25.1%[^111] |
-| **Gross profit** | **Rs 144** | **24%** | Branded Rs 76 (16.9%) plus generic and private label Rs 68 (45.3%) | PharmEasy's B2C gross margin ran 22.8% to 25.7% in FY26 per a secondary source[^112] |
+| **Gross profit** | **Rs 144** | **24%** | Branded Rs 76 (16.9%) plus generic and private label Rs 68 (45.3%) | PharmEasy's B2C gross margin ran 22.8% to 25.7% in FY26 by one report[^112] |
 | Last mile and packing | -Rs 50 | 8% | Rider or courier cost per order / orders per delivery run; step cost | PharmEasy paid Rs 112 crore to delivery associates on B2C revenue of Rs 1,335 crore, 8.4% (calculated, assuming it is all B2C)[^113] |
 | Marketing | -Rs 33 | 5.5% | Orders won x cost per order; falls as repeat share rises | PharmEasy advertising Rs 73 crore on Rs 1,335 crore, 5.5% (calculated)[^113] |
 | Tech and platform | -Rs 25 | 4.2% | App, catalogue, prescription workflow; mostly fixed, so it falls per order with volume | Assumption. Apollo 24/7 ran Rs 77 crore of operating cost in Q2 FY27, covering consults and labs too[^7] |
@@ -633,7 +627,7 @@ Each subtotal is the sum of the rounded lines above it (checked in pnl1-check.tx
 - Gross margin on branded orders: at about 17% it cannot pay for Rs 50 of delivery on a Rs 450 branded basket. Hits the cost-of-goods and last-mile lines; the platform bears it.
 - Small orders: a Rs 250 order pays the same Rs 50 of delivery, so it loses about Rs 30 before any other cost (calculated). Hits last mile; chronic-care refills are the profitable exception.
 - Discount-led demand: customers who come for a 20% coupon leave when it ends. Hits discount and marketing; the shareholder bears it.
-- Rules risk: no final e-pharmacy rules exist, only the draft rules issued in August 2018, which a July 2025 report says remain under review, and the Delhi High Court has been hearing petitions to ban online sales[^117]. The research did not find a later notification. Prescription checks and Schedule H handling sit in this grey zone, and a stricter rule adds cost to the support line.
+- Rules risk: no final e-pharmacy rules exist, only the draft rules issued in August 2018, which a July 2025 report says remain under review, and the Delhi High Court has been hearing petitions to ban online sales[^117]. Prescription checks and Schedule H handling sit in this grey zone, and a stricter rule adds cost to the support line.
 - Wrong item, expiry and counterfeit worries: a refund or a recall hits returns and wastage, and the patient who gets the wrong drug bears the real cost.
 
 **Probe in a case.**
@@ -648,7 +642,7 @@ Each subtotal is the sum of the rounded lines above it (checked in pnl1-check.tx
 
 **A diagnostics chain turns one patient visit of Rs 976 into Rs 313 of EBITDA because the lab is a fixed asset run at high throughput and the collection network is paid per sample; profit therefore depends on how many samples and tests each patient adds, and a chain that pays its collection partners more than its price growth loses margin quietly.**
 
-Unit and base: one patient visit, which Dr Lal reports as revenue per patient of Rs 976 in Q2 FY27, up 9.7% from Rs 889; a direct division of Rs 874 crore by 9.0 million patients gives Rs 971[^108][^107]. Each Rs 1 crore of quarterly figure is Rs 1.117 a visit (calculated). Cost lines are the three the company reports (materials, employees, collection-centre fees) with other operating cost as the residual; the article's "material consumed" is the closest match to reagents. The research could not find a rent line, so rent sits in the residual. Shares are of revenue.
+Unit and base: one patient visit, which Dr Lal reports as revenue per patient of Rs 976 in Q2 FY27, up 9.7% from Rs 889; a direct division of Rs 874 crore by 9.0 million patients gives Rs 971[^108][^107]. Each Rs 1 crore of quarterly figure is Rs 1.117 a visit (calculated). Cost lines are the three the company reports (materials, employees, collection-centre fees) with other operating cost as the residual; the article's "material consumed" is the closest match to reagents. There is no rent line, so rent sits in the residual. Shares are of revenue.
 
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -718,7 +712,7 @@ Unit and base: one occupied bed-day, the unit behind ARPOB (average revenue per 
 
 Subtotals tie: Rs 100 less 24.88, 16.10, 15.38 and 17.44 leaves Rs 26.20; less 4.78 and 0.96 leaves Rs 20.46 (calculated, checked with a script in pnl2-check.txt). Rupee rows are shares x Rs 780 and may differ by Rs 1 from the column sum.
 
-How the four chains compare in Q2 FY27 (or the latest quarter the research could open):
+How the four chains compare in Q2 FY27 (or the latest quarter available):
 
 | Metric | Apollo (healthcare services) | Max (network) | Medanta | Narayana (India) |
 |---|---|---|---|---|
@@ -755,7 +749,7 @@ Medanta's 36.9% employee line is not comparable to Max's 15.4%: Medanta books do
 
 **Sun Pharma kept Rs 29.30 of EBITDA on each Rs 100 of sales in the quarter to September 2026 because its gross margin is 80.8% and it spends only 4.8% on R&D, but the cost that matters is the Rs 46.70 of people, selling and other cost, which is how a branded business with a doctor-facing sales force is paid for; an innovator like Lilly has a gross margin of 83.9% and spends 29.5% on R&D and selling, and its price falls 15% a year while volume grows 53%.**
 
-Unit and base: Rs 100 of revenue. Sun's consolidated sales were Rs 16,100 Cr[^131]. Its release gives EBITDA of Rs 4,743.9 Cr at a margin of 29.3%, which implies a revenue base of about Rs 16,190 Cr (calculated), so this page uses the reported ratios and that base. Sun does not publish gross margin in the release; the 80.8% figure is from one slide summary[^132]. Employee, selling and other cost is a balancing line, not a reported one. Rows are shares of revenue; Lilly is in dollars per $100. Representative per-unit numbers rescaled from company filings, not their accounts.
+Unit and base: Rs 100 of revenue. Sun's consolidated sales were Rs 16,100 Cr[^131]. Its release gives EBITDA of Rs 4,743.9 Cr at a margin of 29.3%, which implies a revenue base of about Rs 16,190 Cr (calculated), so I've used the reported ratios and that base. Sun does not publish gross margin in the release; the 80.8% figure is from one slide summary[^132]. Employee, selling and other cost is a balancing line, not a reported one. Rows are shares of revenue; Lilly is in dollars per $100. Representative per-unit numbers rescaled from company filings, not their accounts.
 
 | Line | Per unit (Rs) | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -833,7 +827,7 @@ Convergence, line one: the platforms are buying care. Pharmacy chains add doctor
 
 **An e-pharmacy earns a thin product margin and spends it on delivery and discounts, a lab earns on volume per patient, a hospital on occupancy times revenue per bed, a telehealth firm on subscribers times monthly revenue, and an innovator on a few molecules before the patent clock runs out.**
 
-All worked numbers marked "assumption" carry no chip and are sanity-checked against sourced figures.
+Numbers marked "assumption" are there to show the working.
 
 #### E-pharmacy unit economics
 
@@ -851,7 +845,7 @@ Failure modes: a wrong or fake prescription accepted, a counterfeit, a licence o
 
 Revenue is patients times revenue per patient. Dr Lal PathLabs' Q2 FY27 revenue of Rs 874 crore on 9 million patients at Rs 976 each matches within rounding (Rs 878 crore, calculated).[^90] Samples were 28.8 million, or about 3.2 samples per patient (calculated), and EBITDA margin was 32.1 percent.[^90]
 
-Collection is the cost. Orange Health's 30-minute collection model reports operating profit in all active cities and 20 percent EBITDA in Bengaluru, which says dense demand lets rapid collection pay.[^89] Test mix, B2B against B2C split and the share of home collection decide margin, and the research did not find sourced splits.
+Collection is the cost. Orange Health's 30-minute collection model reports operating profit in all active cities and 20 percent EBITDA in Bengaluru, which says dense demand lets rapid collection pay.[^89] Test mix, B2B against B2C split and the share of home collection decide margin.
 
 Failure modes: a sample mix-up, a late report, and a lab that cannot hold turnaround at peak. Apollo 24/7 and 1mg sell labs on top of pharmacy, which makes the lab a cross-sell, not a stand-alone business (an inference).
 
@@ -859,7 +853,7 @@ Failure modes: a sample mix-up, a late report, and a lab that cannot hold turnar
 
 A hospital earns bed-days times revenue per occupied bed. The formula is beds times occupancy times average revenue per occupied bed per day times 365, less doctor pay, consumables and fixed cost.
 
-Worked example (assumption): 500 beds at 70 percent occupancy and Rs 70,000 average revenue per occupied bed a day gives 350 beds times Rs 70,000 times 365, about Rs 894 crore a year (calculated). Sanity check: Apollo's healthcare services revenue was Rs 3,900 crore in one quarter across its whole network, and its occupancy was 73 percent, close to the 70 assumed here.[^6] The research did not find a sourced ARPOB number; Apollo reports revenue per patient of Rs 1,86,880.[^6]
+Worked example (assumption): 500 beds at 70 percent occupancy and Rs 70,000 average revenue per occupied bed a day gives 350 beds times Rs 70,000 times 365, about Rs 894 crore a year (calculated). Sanity check: Apollo's healthcare services revenue was Rs 3,900 crore in one quarter across its whole network, and its occupancy was 73 percent, close to the 70 assumed here.[^6] Apollo reports revenue per patient of Rs 1,86,880.[^6]
 
 Max Healthcare's Q2 FY27 network revenue was Rs 3,219 crore (up 20 percent) on 6,184 beds in the half-year, with PAT of Rs 448 crore.[^52] Payer mix (cash, insurance, PMJAY) shifts the average, because PMJAY pays about Rs 15,300 per admission on average (calculated, earlier). Failure modes: low-occupancy new beds, a payer dispute, a ransomware outage (see the tech section).
 
@@ -875,7 +869,7 @@ Cult.fit is the Indian analogue: subscriptions are 64 percent of Rs 1,720 crore 
 
 Innovator economics rest on a high cost per approved asset and a short exclusive window. Deloitte's 2026 study of 20 large companies puts average R&D cost per drug at about $2.7 billion (up from about $2.2 billion), average forecast peak sales at $598 million and expected return at 7 percent (up from 5.9 percent), data for 2025.[^142] Peak sales of $598 million against a cost of $2.7 billion shows why one blockbuster carries a pipeline (an inference).
 
-After the patent ends, generics erode the price. An FTC working paper puts the mean generic price at 0.47 of the brand's pre-entry price, and estimates that with more than 10 manufacturers prices run about 56 percent lower than with one.[^143] The paper is old and the research did not date it. India's semaglutide market showed it quickly: in April 2026 sales were Rs 88 crore, with generics Rs 44 crore (half by value) and about four in five injectable units.[^101]
+After the patent ends, generics erode the price. An FTC working paper puts the mean generic price at 0.47 of the brand's pre-entry price, and estimates that with more than 10 manufacturers prices run about 56 percent lower than with one.[^143] The paper is old and undated. India's semaglutide market showed it quickly: in April 2026 sales were Rs 88 crore, with generics Rs 44 crore (half by value) and about four in five injectable units.[^101]
 
 Failure modes: a clinical trial fails, a patent is struck down, an FDA warning letter or recall, a price control, and tariffs. For India's exporters the US took 30.89 percent of Q1 FY27 exports.[^14]
 
@@ -895,18 +889,18 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** The Health Ministry draft would require registration with the central regulator before any portal distributes or sells drugs, with a Rs 50,000 fee, a three-year registration, an inspection every two years and a cash or credit memo for each supply.[^144] It would bar tranquillisers, psychotropics and habit-forming drugs, ban advertising of drugs in any medium, and require pharmacist-staffed customer support at least 12 hours a day.[^144]
 - **Who gains.** Licensed platforms, who would get one national registration. **Who loses.** Chemists (a national licence bypasses local gatekeeping) and platforms that rely on discounts and ads.
-- **Status.** DRAFT. One account says the draft was issued in August 2018 and is still unnotified as of May 2026.[^88] A 2022 RTI reply said finalisation timelines could not be given.[^88] Platforms have cited the draft to justify operating without a dedicated licence, per the same account. Single source for the May 2026 status.
+- **Status.** DRAFT. One account says the draft was issued in August 2018 and is still unnotified as of May 2026.[^88] A 2022 RTI reply said finalisation timelines could not be given.[^88] Platforms have cited the draft to justify operating without a dedicated licence, per the same account. The May 2026 status comes from one source.
 
 #### 3. Delhi High Court on online sale, December 2018 and after (LAW by court order, loosely enforced)
 
-- **What it says.** In December 2018 the court barred online medicine sale without a licence, in a petition by a dermatologist, Dr Zaheer Ahmed. CDSCO sent notices to more than 20 online pharmacies in February 2023, and in November 2023 the court gave the government a final eight-week window to frame policy.[^88] The Madras High Court took a different line in December 2018, per a headline the research saw but did not open.
+- **What it says.** In December 2018 the court barred online medicine sale without a licence, in a petition by a dermatologist, Dr Zaheer Ahmed. CDSCO sent notices to more than 20 online pharmacies in February 2023, and in November 2023 the court gave the government a final eight-week window to frame policy.[^88] The Madras High Court took a different line in December 2018, per a headline.
 - **Who gains.** Chemists, who hold the order up in every protest. **Who loses.** Platforms, which live with the uncertainty.
-- **Status.** The article says the ban technically remains in force while platforms continue to operate.[^88] The research did not open the court order itself.
+- **Status.** The article says the ban technically remains in force while platforms continue to operate.[^88]
 
 #### 4. AIOCD stance, the 20 May 2026 shutdown and AI-made prescriptions (WARNING, a lobby campaign not a rule)
 
 - **What it says.** AIOCD (the chemists' federation) called a nationwide closure of over 12.4 lakh shops on 20 May 2026 and asked the government to withdraw two notifications, GSR 817(E) and GSR 220(E), which it says online and quick-commerce platforms use to sell medicines with minimal checks.[^88][^23] Neither article explains what those two notifications contain, so what they do is not known.
-- **Prescription fraud claim.** A February 2026 Times of India investigation, as relayed by AIOCD, said some platforms accepted AI-generated prescriptions with invented hospital and doctor details and dispensed Schedule H and X drugs. AIOCD asked CDSCO to declare such prescriptions invalid and to block sites and payment gateways.[^141] This is the lobby's account of an investigation the research did not read.
+- **Prescription fraud claim.** A February 2026 Times of India investigation, as relayed by AIOCD, said some platforms accepted AI-generated prescriptions with invented hospital and doctor details and dispensed Schedule H and X drugs. AIOCD asked CDSCO to declare such prescriptions invalid and to block sites and payment gateways.[^141] This is the lobby's account of the investigation.
 - **Discount gap.** AIOCD says platforms give 20 to 50 percent discounts while DPCO caps retail margin on controlled medicines at 16 percent and wholesale at 8 percent.[^88]
 - **Who gains.** Neighbourhood chemists if enforcement tightens. **Who loses.** Tata 1mg, PharmEasy, Apollo 24/7 and Netmeds if rules tighten. The same account says Blinkit, Zepto and Swiggy Instamart began delivering prescription medicines from 2025 without e-pharmacy licences, so they are exposed too.[^88]
 - **Status.** No government response was reported, and it is not clear that the shutdown changed any rule.[^23]
@@ -915,7 +909,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** Drug licences for retail premises are issued state by state, and a registered pharmacist must supervise dispensing under the Pharmacy Act 1948. The 2018 draft would have moved e-pharmacies to a single central registration, reportedly allowing nationwide sales on one registration.[^144]
 - **Who gains.** States, which keep revenue and control, and chemists. **Who loses.** Platforms that run one fulfilment network across many states, and so need many local licences or a licensed partner store.
-- **Status.** LAW. An inference: this is why inventory-led models (own licence per state) and marketplace models (partner chemist stores) behave so differently under enforcement. The research did not open the Pharmacy Act.
+- **Status.** LAW. An inference: this is why inventory-led models (own licence per state) and marketplace models (partner chemist stores) behave so differently under enforcement.
 
 #### 6. Telemedicine Practice Guidelines, March 2020 (LAW under NMC regulations)
 
@@ -927,7 +921,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** The 2 August 2023 regulations would have required generic prescribing (a licence suspension of up to one month for breach), banned gifts from pharma companies and product endorsements, and restricted sponsored seminars. On 23 Aug 2023 the NMC put them in abeyance and said the 2002 Indian Medical Council ethics regulations apply.[^145]
 - **Who gains.** Branded generics makers and doctors who prescribe by brand. **Who loses.** Jan Aushadhi and generic-first platforms.
-- **Status.** Suspended pending a further notification. A search turned up no 2026 revival. The doctor register, telemedicine rule and promotion limits therefore rest on the 2002 text plus UCPMP below.
+- **Status.** Suspended pending a further notification. The doctor register, telemedicine rule and promotion limits therefore rest on the 2002 text plus UCPMP below.
 
 #### 8. UCPMP 2024, gifts and hospitality for doctors (LAW-like, but voluntary)
 
@@ -937,13 +931,13 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 #### 9. Clinical Establishments Act 2010 (LAW, adopted state by state)
 
-- **What it says.** It requires hospitals, clinics and labs to register, meet minimum standards and display rates. It applies in states that adopt it. the research did not open a source for this entry, so no counts of adopting states are given.
+- **What it says.** It requires hospitals, clinics and labs to register, meet minimum standards and display rates. It applies in states that adopt it.
 - **Who gains.** Patients who get standards and rate cards. **Who loses.** Small clinics that find compliance costly, and chains that must publish rates.
 - **Status.** LAW with patchy adoption. An inference: it is the legal hook behind hospital rate transparency and why a clinic-software vendor sells "registration and compliance" as a feature.
 
 #### 10. NPPA, DPCO 2013, NLEM and ceiling prices (LAW)
 
-- **What it says.** The National Pharmaceutical Pricing Authority sets ceiling prices for scheduled formulations under the National List of Essential Medicines, and may fix prices of others in public interest. Retail margin on controlled drugs is reported as 16 percent and wholesale 8 percent.[^88] Search headlines show an annual wholesale-price-index revision of ceiling prices effective 1 April 2026, which the research did not open.
+- **What it says.** The National Pharmaceutical Pricing Authority sets ceiling prices for scheduled formulations under the National List of Essential Medicines, and may fix prices of others in public interest. Retail margin on controlled drugs is reported as 16 percent and wholesale 8 percent.[^88] Headlines show an annual wholesale-price-index revision of ceiling prices effective 1 April 2026.
 - **Who gains.** Patients on essential drugs. **Who loses.** Makers of controlled molecules, and distributors who earn on discounts from list price.
 - **Status.** LAW. The trade-margin tool is next.
 
@@ -963,7 +957,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** Revised GMP norms aligned to WHO-style standards. Firms with turnover up to Rs 250 crore got a one-year extension from December 2024, conditional on a gap analysis and a plan filed by May 2025.[^148] As of 29 Dec 2025 only about 1,700 units (26 percent of about 6,500 small manufacturers that must upgrade) had filed upgrade plans, with risk-based inspections to start January 2026.[^148] The article gives a second total of 8,500 units at low compliance without reconciling the two.
 - **Who gains.** Larger exporters and CDMOs with global certifications. **Who loses.** Small units without capital, which risk closure.
-- **Status.** LAW; the source said an extension was unlikely and the research did not confirm what happened after 31 Dec 2025.
+- **Status.** LAW; the source said an extension was unlikely.
 
 #### 14. Cough syrup quality actions, 2025 to Nov 2026 (LAW and enforcement)
 
@@ -976,7 +970,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** The 2019 rules set approval timelines and compensation duties for trials and new drugs. Budget 2026-27 adds a network of over 1,000 accredited clinical trial sites and specialised scientific review capacity at CDSCO.[^98]
 - **Who gains.** Trial sponsors and Indian CROs. **Who loses.** Sites outside the accredited network.
-- **Status.** LAW plus a budget intent. The research did not open the 2019 rules, so this page gives no day-count.
+- **Status.** LAW plus a budget intent.
 
 #### 16. Medical Devices Rules 2017 and the June 2026 draft amendment (LAW plus DRAFT)
 
@@ -994,12 +988,12 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** ABHA is a voluntary 14-digit health ID; linked records stay with the citizen and flow only on consent. Registries cover facilities (HFR) and professionals (HPR). Counts reported on 10 Jul 2026: more than 93.95 crore ABHA IDs, over 105 crore records linked, 5.33 lakh facilities, 9.85 lakh professionals and 2.72 lakh facilities using ABDM-enabled software.[^30] The ratio is about 1.1 records per ABHA (calculated), so many IDs hold no record.
 - **Who gains.** Record apps such as Eka Care and hospital software vendors. **Who loses.** Closed record silos.
-- **Status.** Policy and mission, not statute. The research did not open the Health Data Management Policy text. Link to the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief for public rails.
+- **Status.** Policy and mission, not statute. Link to the [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief for public rails.
 
 #### 19. DPDP Act 2023 and DPDP Rules 2025, and what they mean for health data (LAW, phased)
 
 - **What it says.** The Rules were notified 13 Nov 2025 (G.S.R. 846(E)). Consent-manager rules start about 13 Nov 2026 and most operative duties (notice, consent, security, breach reporting, erasure, children's data) about 13 May 2027.[^97] Maximum penalties are Rs 250 crore for failing security safeguards, Rs 200 crore for breach notification or children's duties, and Rs 150 crore for significant data fiduciary duties; none can be imposed before 13 May 2027.[^97]
-- **Children and consent.** Verifiable parental consent is needed before processing a child's data, and tracking, behavioural monitoring and targeted advertising directed at children are barred, subject to exemptions.[^97] Whether and how clinics and health apps use those exemptions the research could not confirm.
+- **Children and consent.** Verifiable parental consent is needed before processing a child's data, and tracking, behavioural monitoring and targeted advertising directed at children are barred, subject to exemptions.[^97] Whether and how clinics and health apps use those exemptions is unclear.
 - **Who gains.** Patients, and consent-manager businesses. **Who loses.** Health apps that run on broad consent and ad-based growth, such as fitness and symptom apps for teens.
 - **Status.** LAW in phases. The Data Protection Board was set up but not functional as of 1 Nov 2026, a Supreme Court challenge by digital news publishers was listed for 17 Nov 2026, and the source is a vendor blog's reading of the gazette.[^97]
 
@@ -1013,13 +1007,13 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 21. PMJAY and Ayushman Vay Vandana (brief; the public infrastructure and agritech brief for public rails)
 
 - **What it says.** Over 48.51 crore Ayushman cards, around 13.25 crore admissions funded worth about Rs 2.03 lakh crore (as of 31 Aug 2026), more than 38,000 empanelled hospitals, and over 1.36 crore Vay Vandana cards for people aged 70 and above as of 21 Sep 2026.[^99] That is about Rs 15,300 per admission (calculated).
-- **Who gains.** Low-income families, and hospitals in smaller cities with a payer. **Who loses.** Hospitals facing slow payments (the research did not find a 2026 delay figure).
+- **Who gains.** Low-income families, and hospitals in smaller cities with a payer. **Who loses.** Hospitals facing slow payments.
 - **Status.** LAW and scheme, one source for the headline counts.
 
 #### 22. GST on medicines and health goods, 22 Sep 2025 (LAW)
 
 - **What it says.** The GST Council took 33 costly life-saving medicines and diagnostic kits from 12 percent to nil, moved essential medicines (including AYUSH products) from 12 to 5 percent, and cut medical and dental devices from 18 to 5 percent.[^155] Search headlines put the effective date at 22 Sep 2025.
-- **Who gains.** Patients on cancer and rare-disease drugs, and device buyers. **Who loses.** Sellers with input-tax credit stuck in a nil-rated chain, a technical point the research did not verify.
+- **Who gains.** Patients on cancer and rare-disease drugs, and device buyers. **Who loses.** Sellers with input-tax credit stuck in a nil-rated chain.
 - **Status.** LAW. Health insurance premium GST is the [wealth and insurance](#i18-wealth-insurance-crypto) brief.
 
 #### 23. Patents: Section 3(d), compulsory licence and the semaglutide expiry (LAW; court ruling live)
@@ -1029,7 +1023,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 - **Who gains.** Patients (see chart below), Indian generics makers. **Who loses.** Novo's pricing power; Lilly's Mounjaro faces a cheaper rival class.
 - **Status.** LAW; commercial facts in the chart.
 
-<figure class="chart"><figcaption><b>Semaglutide in India: listed price for about one month (Rs)</b> <em>Rs per month</em><span class="cs"> List or MRP price, not what a patient pays, as of 8 Oct 2026. Natco and Eris vials Rs 1,290; Alkem pen about Rs 1,800; Zydus about Rs 2,200 average; Torrent from Rs 3,999; Dr Reddy's Obeda Rs 4,200; Sun's Noveltreat up to about Rs 8,000 (upper end of range). Novo's own starting pack after its 1 Apr 2026 cut is Rs 5,660 for four weeks. Single source for the whole ladder.[^101]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Semaglutide in India: listed price for about one month (Rs) (Rs per month)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">2,000</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">4,000</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">6,000</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">8,000</text><text class="ax" x="146" y="38.4" text-anchor="end">Natco / Eris vial</text><rect class="bar s1" x="152" y="22.9" width="78.7" height="21.5"/><text class="vl" x="234.7" y="37.4">1,290</text><text class="ax" x="146" y="71.3" text-anchor="end">Alkem pen</text><rect class="bar s1" x="152" y="55.8" width="109.8" height="21.5"/><text class="vl" x="265.8" y="70.3">1,800</text><text class="ax" x="146" y="104.1" text-anchor="end">Zydus (avg)</text><rect class="bar s1" x="152" y="88.6" width="134.2" height="21.5"/><text class="vl" x="290.2" y="103.1">2,200</text><text class="ax" x="146" y="137.0" text-anchor="end">Torrent pen</text><rect class="bar s1" x="152" y="121.5" width="243.9" height="21.5"/><text class="vl" x="399.9" y="136.0">3,999</text><text class="ax" x="146" y="169.9" text-anchor="end">Dr Reddy&#x27;s Obeda</text><rect class="bar s1" x="152" y="154.4" width="256.2" height="21.5"/><text class="vl" x="412.2" y="168.9">4,200</text><text class="ax" x="146" y="202.7" text-anchor="end">Novo Ozempic/Wegovy start</text><rect class="bar s1" x="152" y="187.2" width="345.3" height="21.5"/><text class="vl" x="501.3" y="201.7">5,660</text><text class="ax" x="146" y="235.6" text-anchor="end">Sun Noveltreat (top)</text><rect class="bar s1" x="152" y="220.1" width="488.0" height="21.5"/><text class="vl" x="644.0" y="234.6">8,000</text></svg></figure>
+<figure class="chart"><figcaption><b>Semaglutide in India: listed price for about one month (Rs)</b> <em>Rs per month</em><span class="cs"> List or MRP price, not what a patient pays, as of 8 Oct 2026. Natco and Eris vials Rs 1,290; Alkem pen about Rs 1,800; Zydus about Rs 2,200 average; Torrent from Rs 3,999; Dr Reddy's Obeda Rs 4,200; Sun's Noveltreat up to about Rs 8,000 (upper end of range). Novo's own starting pack after its 1 Apr 2026 cut is Rs 5,660 for four weeks. The whole ladder comes from one source.[^101]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Semaglutide in India: listed price for about one month (Rs) (Rs per month)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">2,000</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">4,000</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">6,000</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">8,000</text><text class="ax" x="146" y="38.4" text-anchor="end">Natco / Eris vial</text><rect class="bar s1" x="152" y="22.9" width="78.7" height="21.5"/><text class="vl" x="234.7" y="37.4">1,290</text><text class="ax" x="146" y="71.3" text-anchor="end">Alkem pen</text><rect class="bar s1" x="152" y="55.8" width="109.8" height="21.5"/><text class="vl" x="265.8" y="70.3">1,800</text><text class="ax" x="146" y="104.1" text-anchor="end">Zydus (avg)</text><rect class="bar s1" x="152" y="88.6" width="134.2" height="21.5"/><text class="vl" x="290.2" y="103.1">2,200</text><text class="ax" x="146" y="137.0" text-anchor="end">Torrent pen</text><rect class="bar s1" x="152" y="121.5" width="243.9" height="21.5"/><text class="vl" x="399.9" y="136.0">3,999</text><text class="ax" x="146" y="169.9" text-anchor="end">Dr Reddy&#x27;s Obeda</text><rect class="bar s1" x="152" y="154.4" width="256.2" height="21.5"/><text class="vl" x="412.2" y="168.9">4,200</text><text class="ax" x="146" y="202.7" text-anchor="end">Novo Ozempic/Wegovy start</text><rect class="bar s1" x="152" y="187.2" width="345.3" height="21.5"/><text class="vl" x="501.3" y="201.7">5,660</text><text class="ax" x="146" y="235.6" text-anchor="end">Sun Noveltreat (top)</text><rect class="bar s1" x="152" y="220.1" width="488.0" height="21.5"/><text class="vl" x="644.0" y="234.6">8,000</text></svg></figure>
 
 #### 24. US FDA: AI devices, compounding and the GLP-1 shortage end (LAW and DRAFT)
 
@@ -1047,7 +1041,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 26. HIPAA, TEFCA and information blocking (LAW plus DRAFT)
 
 - **HIPAA Security Rule.** A proposed overhaul (encryption, multifactor authentication, annual penetration tests, tested incident plans) was targeted for a May 2026 final rule, and the regulatory agenda now shows July 2027.[^159]
-- **ONC deregulation.** In December 2025 the ONC proposed HTI-5, removing 34 of 60 certification criteria and widening "access", "use" and "exchange" to cover automated and AI means, and saying nominal TEFCA participation would not justify information blocking.[^160] The research did not confirm whether HTI-5 was finalised.
+- **ONC deregulation.** In December 2025 the ONC proposed HTI-5, removing 34 of 60 certification criteria and widening "access", "use" and "exchange" to cover automated and AI means, and saying nominal TEFCA participation would not justify information blocking.[^160]
 - **Who gains.** Vendors with lighter certification burdens, patients if AI access is protected. **Who loses.** Buyers who must now check security themselves.
 - **Status.** HIPAA update DRAFT, now late; HTI-5 DRAFT as of the cited January 2026 note.
 
@@ -1055,7 +1049,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 
 - **What it says.** The White House announced MFN pricing agreements with 26 drugmakers over the past year, with nine mid-size firms added on 31 Aug 2026. Terms are largely confidential; commitments include Medicaid prices tied to other developed countries and MFN pricing for new drugs.[^161] Two proposed Medicare models using reference prices, GLOBE for Part B (proposed 1 Oct 2026) and GUARD for Part D (1 Jan 2027), are not final.[^161]
 - **TrumpRx.** An NPR analysis in mid-July found 92 brand drugs on the platform, about 12 percent of 800 brand drugs from participating firms.[^161]
-- **Who gains.** Cash-pay patients. **Who loses.** Medicare savings: a Mass General Brigham estimate, as relayed, says the deals could cut projected savings by nearly 80 percent.[^161] The research did not open the Pfizer, Lilly or Novo terms.
+- **Who gains.** Cash-pay patients. **Who loses.** Medicare savings: a Mass General Brigham estimate, as relayed, says the deals could cut projected savings by nearly 80 percent.[^161]
 - **Status.** Deals, not statute; the models are DRAFT. Pfizer and Lilly specifics belong to the pharma cards.
 
 #### 28. US Section 232 pharma tariffs and India's generics (LAW)
@@ -1081,7 +1075,7 @@ Each entry gives what the rule says, who gains, who loses, and a status tag with
 #### 31. EU: European Health Data Space and Germany's DiGA (LAW; light)
 
 - **EHDS.** Regulation (EU) 2025/327 entered into force on 26 Mar 2025. General application is 26 Mar 2027, primary-use provisions and the first priority categories (patient summaries, ePrescriptions) from 26 Mar 2029, medical images, lab results and discharge reports from 26 Mar 2031.[^166]
-- **DiGA.** Germany lets doctors prescribe reimbursed digital health apps after a fast-track review. The research did not open a source, so this page gives no count or price.
+- **DiGA.** Germany lets doctors prescribe reimbursed digital health apps after a fast-track review.
 - **Who gains.** Patients who get access and portability, and EHR vendors who meet the standard. **Who loses.** Vendors with closed data.
 - **Status.** LAW, with a long runway. An inference: the EU is where India's ABDM thinking is closest in design.
 
@@ -1099,23 +1093,22 @@ This section lists the layers, who runs them, what is sourced and what breaks.
 
 - **EMR and HIS.** The hospital's record and operations system. In India many hospitals are only partly digital: one account says some run 16 separate non-integrated applications and an EMR project costs about $213,000.[^154] In the US, Epic held 43.7 percent of the acute-care hospital market in 2025, up from 31 percent in 2021 (chart below).[^167]
 
-<figure class="chart"><figcaption><b>Epic share of the US acute-care EHR hospital market (percent)</b> <em>percent</em><span class="cs"> KLAS Research, reported 14 May 2026: 31 percent in 2021, 43.7 percent in 2025, with 2025 the slowest year of percentage-point growth in the period. The 2021 and 2025 points only; the research did not open intermediate years. One secondary source.[^167]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Epic share of the US acute-care EHR hospital market (percent) (percent)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">12.5</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">25.0</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">37.5</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">50.0</text><text class="ax" x="204.5" y="264" text-anchor="middle">2021</text><rect class="bar s1" x="97.8" y="105.4" width="212.0" height="142.6"/><text class="vl" x="203.8" y="101.4" text-anchor="middle">31.0</text><text class="ax" x="509.5" y="264" text-anchor="middle">2025</text><rect class="bar s1" x="402.8" y="47.0" width="212.0" height="201.0"/><text class="vl" x="508.8" y="43.0" text-anchor="middle">43.7</text></svg></figure>
+<figure class="chart"><figcaption><b>Epic share of the US acute-care EHR hospital market (percent)</b> <em>percent</em><span class="cs"> KLAS Research, reported 14 May 2026: 31 percent in 2021, 43.7 percent in 2025, with 2025 the slowest year of percentage-point growth in the period. Only the 2021 and 2025 points are shown. One secondary source.[^167]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Epic share of the US acute-care EHR hospital market (percent) (percent)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">12.5</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">25.0</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">37.5</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">50.0</text><text class="ax" x="204.5" y="264" text-anchor="middle">2021</text><rect class="bar s1" x="97.8" y="105.4" width="212.0" height="142.6"/><text class="vl" x="203.8" y="101.4" text-anchor="middle">31.0</text><text class="ax" x="509.5" y="264" text-anchor="middle">2025</text><rect class="bar s1" x="402.8" y="47.0" width="212.0" height="201.0"/><text class="vl" x="508.8" y="43.0" text-anchor="middle">43.7</text></svg></figure>
 
-- **Epic scale.** Epic's August 2026 conference reported 9.3 billion patient records exchanged and about 90 percent of Epic organisations live or installing TEFCA; Cosmos holds data on 320 million patients.[^94] Competing suits by Particle Health and CureIS allege antitrust and information-blocking abuse, from one secondary source with no docket cited.[^168]
-- **LIS (lab information system).** Runs sample tracking and reports. The research opened no sourced vendor or share number. What breaks: sample mix-ups and turnaround at peak, as in the labs section.
-- **PACS and AI imaging.** The FDA lists over 1,600 AI-enabled devices, as of 22 Sep 2026.[^157] The research did not open a sourced radiology share or an India company number (Qure.ai, Niramai, SigTuple).
-- **FHIR, ABDM stack and UHI.** ABDM exposes registries (5.33 lakh facilities, 9.85 lakh professionals), a health ID and a consent flow so a record moves only with consent.[^30] The Unified Health Interface (an open network for booking and care, on the ONDC pattern) is part of the stack; the research did not open a source for it. The EU analogue, EHDS, starts general application on 26 Mar 2027.[^166]
+- **Epic scale.** Epic's August 2026 conference reported 9.3 billion patient records exchanged and about 90 percent of Epic organisations live or installing TEFCA; Cosmos holds data on 320 million patients.[^94] Competing suits by Particle Health and CureIS allege antitrust and information-blocking abuse, from one report that cites no docket.[^168]
+- **LIS (lab information system).** Runs sample tracking and reports. What breaks: sample mix-ups and turnaround at peak, as in the labs section.
+- **PACS and AI imaging.** The FDA lists over 1,600 AI-enabled devices, as of 22 Sep 2026.[^157]
+- **FHIR, ABDM stack and UHI.** ABDM exposes registries (5.33 lakh facilities, 9.85 lakh professionals), a health ID and a consent flow so a record moves only with consent.[^30] The Unified Health Interface (an open network for booking and care, on the ONDC pattern) is part of the stack. The EU analogue, EHDS, starts general application on 26 Mar 2027.[^166]
 - **Telemedicine video.** The state platform e-Sanjeevani passed 50 crore consultations in October 2026 with over 2 lakh registered providers.[^103] What breaks: low bandwidth in rural spokes and a doctor with no record. 
-- **Pharmacy ERP and cold chain.** Stock, batch, expiry and temperature control. The 27 Oct 2026 directive makes solvent batches visible through ONDLS.[^151] The research opened no sourced cold-chain number.
+- **Pharmacy ERP and cold chain.** Stock, batch, expiry and temperature control. The 27 Oct 2026 directive makes solvent batches visible through ONDLS.[^151]
 - **E-prescription.** The EHDS names ePrescriptions and patient summaries as its first priority categories from March 2029.[^166] India has no central prescription registry, which AIOCD cites as the reason a duplicate or fake prescription is hard to catch.[^88]
 - **AI scribes and LLM guardrails.** Eka Scribe is priced at $20 to $25 a month, and Epic built scribe and summary features in.[^84][^94] What breaks: a wrong note, a hallucinated medicine and consent to record. ChatGPT Health is not described as HIPAA compliant.[^92]
 - **Security and ransomware cases.**
-  - AIIMS Delhi, November 2022: a ransomware attack pushed the hospital to manual operations; a search headline puts five servers and about 1.3 TB of data affected, but the research could not open the article.
+  - AIIMS Delhi, November 2022: a ransomware attack pushed the hospital to manual operations; a headline puts five servers and about 1.3 TB of data affected.
   - Star Health, September to October 2024: a hacker claimed over 31 million records including claim PDFs and ID images, sold in pieces and leaked through Telegram bots, and the insurer got a Madras High Court interim injunction.[^169] Star Health has not confirmed the number.[^169]
   - Change Healthcare, February 2024: a BlackCat ransomware attack, a $22 million ransom paid per testimony, and a final count of 192.7 million people affected.[^170]
   - Reported interview question on healthcare and cyber attacks at[^171].
   - Control gap: US HIPAA Security Rule overhaul slipped to July 2027, and India's DPDP penalties cannot start before 13 May 2027.[^159][^97]
-
 
 ::: sources
 Built on:

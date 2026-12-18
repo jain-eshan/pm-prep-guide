@@ -25,18 +25,18 @@ answer_status: none
 
 # Design a product to improve last-mile delivery
 
-In 30 minutes you practise turning a vague "improve last-mile delivery" into one user, one cause of failed deliveries and one fix that ships in three months. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend plays the interviewer, they open the kit and you do not.
+"Improve last-mile delivery" could mean the seller, the rider or the person waiting at home. You'll practise turning it into one user, one cause of failed deliveries and one fix that ships in three months. It takes 30 minutes. Read the prompt, close the page and answer out loud for 25 minutes before you read on. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are a product manager at a logistics startup in India. Design a product to improve last-mile delivery."
 
-**Setting.** Company: a fictional Indian logistics startup. Last mile is the leg from the local hub to the door, where every missed parcel means a second trip or a return to the seller. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces) covers the economics of a parcel network.
+**Setting.** Company: a fictional Indian logistics startup. Last mile is the leg from the local hub to the door, where every missed parcel means a second trip or a return to the seller. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. For the economics of a parcel network, read the [E-commerce and marketplaces brief](#i03-ecommerce-marketplaces).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -62,15 +62,14 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you settle whose experience you are improving before any idea. Then whether your segment, your problem and your fix all follow from the same cause of failure.
+Whose experience are you improving? The interviewer wants that settled before any idea. After that they check whether your segment, your problem and your fix all follow from the same cause of failure.
 
 ### 2. The shape of a good answer
 
@@ -86,12 +85,12 @@ Whether you settle whose experience you are improving before any idea. Then whet
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Whose experience | The seller who books, or the person receiving | One question settles it, and it changes every later step |
-| How to segment | Age, income, city, or whether anyone can accept the parcel | A cut on one behaviour that ties to why deliveries fail |
-| Which fix | A message to the receiver, live tracking, lockers or pickup points | A fix that acts on the cause and ships in three months on what exists |
-| Who owns the problem | Push it to sellers' checkout, or fix it at delivery | Fixing what you control, while saying what you do not |
+| Whose experience | The seller who books, or the person receiving | You settled it with one question, and you know it changes every later step |
+| How to segment | Age, income, city, or whether anyone can accept the parcel | You split on one behaviour that ties to why deliveries fail |
+| Which fix | A message to the receiver, live tracking, lockers or pickup points | It acts on the cause and ships in three months on what exists |
+| Who owns the problem | Push it to sellers' checkout, or fix it at delivery | You fix what you control, and say what you don't |
 
 ### 4. Numbers worth reaching for
 
@@ -101,13 +100,13 @@ Whether you settle whose experience you are improving before any idea. Then whet
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to ask early whose experience matters and anchor on a number the receiver feels and the business pays for. They cut receivers by the cause of failure the kit gives, not by who they are, and they say why the group they leave out can wait. Their fix tends to run on systems that exist today, with a fallback for when it does not reach the receiver. They protect rider productivity as carefully as they chase the lift.
+Strong answers tend to ask early whose experience matters, and they anchor on a number the receiver feels and the business pays for. They group receivers by the cause of failure the kit gives, because who those people are won't explain a missed parcel, and they say why the group they leave out can wait. Their fix runs on systems that exist today, with a fallback for when it doesn't reach the receiver. They protect rider productivity as carefully as they chase the lift.
 
 ### 6. Traps
 
 - Solving for the seller by default: ask whose experience matters before you pick a user.
-- Segments by demographics: cut by whether someone can take the parcel, which ties to failure.
-- Three versions of one idea: a live map, an alert and a status page are one idea. Spread ideas across the receiver, the rider and the place of handover.
+- Segments by demographics: split by whether someone can take the parcel, because that ties to failure.
+- Three versions of one idea: a live map, an alert and a status page all tell the receiver the same thing. Spread ideas across the receiver, the rider and the place of handover.
 - A fix that informs but changes nothing: tracking says the rider is coming but makes nobody available.
 - No guardrail: name what must not get worse, such as stops per rider or cost per delivery.
 
@@ -123,14 +122,14 @@ Strong answers tend to ask early whose experience matters and anchor on a number
 
 ## Score yourself
 
-This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product design case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Customers will be happier" | Ties the receiver's experience to the cost of a second trip and a return to the seller |
-| User-centricity | "Working professionals", with no reason | A receiver group cut by a behaviour tied to failed attempts, with the reason it comes first |
-| Product taste | Three tracking features | Ideas aimed at different causes of failure, one picked, with a clear cut for version one |
-| Communication | Re-argues the pick under every push | Holds the pick on the stated criterion and changes the build when the app is frozen |
+| User-centricity | "Working professionals", with no reason | A receiver group defined by a behaviour tied to failed attempts, with the reason it comes first |
+| Product taste | Three tracking features | Ideas aimed at different causes of failure, one picked, with a clear line on what version one leaves out |
+| Communication | Re-argues the pick under every push | Keeps the pick on the stated criterion and changes the build when the app is frozen |
 
 ::: sources
 Built on:

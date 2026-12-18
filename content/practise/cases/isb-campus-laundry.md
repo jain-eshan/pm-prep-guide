@@ -25,18 +25,18 @@ answer_status: none
 
 # Design a laundry service for a business-school campus
 
-After this case you can keep one thread from user to problem to fix to metric in a service design case, and launch the result small. The setting is the Indian School of Business (ISB) campus. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. A friend playing the interviewer opens the kit; you do not.
+Laundry on a campus sounds small enough to fix in five minutes, and that makes it easy to wander. You'll practise keeping the user, the problem, the fix and the metric connected in a service design case, and then launching it small. The setting is the Indian School of Business (ISB) campus. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Design a laundry service for ISB."
 
-**Setting.** Reported at BrowserStack as a PM interview question, with a launch plan asked at the end.[^1] The case is set on the ISB campus; you need no knowledge of it beyond the kit. Give yourself 30 minutes, the length of a typical campus case.
+**Setting.** Reported at BrowserStack as a PM interview question, with a launch plan asked at the end.[^1] The case is set on the ISB campus; you need no knowledge of it beyond the kit. Take 30 minutes, the length of a typical campus case.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers agree with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -59,20 +59,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In the solutions stage: "Facilities says outside staff cannot enter the student villages. Drop and collect can only happen at the village counter." A strong candidate says which ideas this rules out, checks whether the pick survives, and sizes the extra load on the counter once.
+- In the solutions stage: "Facilities says outside staff cannot enter the student villages. Drop and collect can only happen at the village counter." A strong candidate says which ideas this rules out, checks whether the pick still works, and sizes the extra load on the counter once.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether one thread runs through your answer: the student you pick, the problem, the fix and the metric all about the same moment. Then whether you can launch it small with a clear rule for pausing.
+The student you pick, the problem, the fix and the metric should all be about the same moment, and the interviewer will notice if they aren't. They also want to see you launch it small, with a clear rule for pausing.
 
 ### 2. The shape of a good answer
 
@@ -87,12 +86,12 @@ Whether one thread runs through your answer: the student you pick, the problem, 
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Who to serve | Routine washers, students with a fixed deadline, families | The group where a failure costs most and who will pay, given the no-subsidy goal |
-| Which pain | Counter hours, no promised time, late or missing items, no proof of handover | The pain the complaints point to, with the others parked out loud |
-| Build first or start manual | Wait for the app, or run a manual version now | Whatever puts a working version in front of students before demand peaks |
-| What the metric measures | A satisfaction score, bags handled, or bags back complete and on time | A number that moves only when your problem shrinks, and that the vendor cannot easily game |
+| Who to serve | Routine washers, students with a fixed deadline, families | A failure costs this group the most, and they'll pay, which the no-subsidy goal needs |
+| Which pain | Counter hours, no promised time, late or missing items, no proof of handover | The complaints point to it, and you've said which others you're leaving for now |
+| Build first or start manual | Wait for the app, or run a manual version now | A working version reaches students before demand peaks |
+| What the metric measures | A satisfaction score, bags handled, or bags back complete and on time | The number moves only when your problem shrinks, and the vendor can't easily game it |
 
 ### 4. Numbers worth reaching for
 
@@ -103,15 +102,15 @@ Whether one thread runs through your answer: the student you pick, the problem, 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to choose a student by what a failure costs them and whether they would pay, since the service must cover its own costs. They ask what the administration hears before naming the problem, then follow one bag from room to hanger to find where it breaks. They tend to put something working in front of students before the next busy week rather than wait for an app. They launch in one place and say what pauses the rollout.
+Strong answers tend to choose a student by what a failure costs them and whether they would pay, since the service must cover its own costs. They ask what the administration hears before settling on the problem, then follow one bag from room to hanger to find where things go wrong. They put something working in front of students before the next busy week, because waiting for an app means missing it. They launch in one place and say what pauses the rollout.
 
 ### 6. Traps
 
-- A persona picked on frequency and a problem picked as universal: the thread breaks. Let the persona shape the problem.
+- A persona picked on frequency, then a problem that applies to everyone: the two don't connect. Let the persona shape the problem.
 - Stating the cause of complaints as fact: ask what the administration hears, then pick.
-- Numbers said once and dropped: reuse them at the flip, the target and the launch.
+- Numbers said once and then dropped: reuse them when the constraint changes, in the target and at the launch.
 - A fix that adds waiting time for an urgent user, such as pooling loads: check the pick against the pain.
-- No first version: say what the two engineers build, and what runs before it is ready.
+- No first version: what do the two engineers build, and what runs before it is ready?
 
 ### 7. Check yourself after you try it
 
@@ -125,14 +124,14 @@ Strong answers tend to choose a student by what a failure costs them and whether
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Whatever scored lowest is what to practise next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Students will be happier" | Both goals used as tests, a higher rating and no subsidy, checked at the pick and the metric |
 | User-centricity | "All students" | One student, picked on the cost of failure and willingness to pay, with what would change the pick |
 | Product taste | Lockers everywhere | Ideas that attack the problem differently, a pick tested against the counter rule, and a first version that runs before the app |
-| Communication | Changes the pick when pushed | Holds the pick on reasons and names what would change it |
+| Communication | Changes the pick when pushed | Gives reasons for keeping the pick and says what would change it |
 
 ::: sources
 Built on:

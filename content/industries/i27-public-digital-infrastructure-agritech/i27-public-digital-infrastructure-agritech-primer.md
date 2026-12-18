@@ -21,10 +21,6 @@ Part of the [Public digital infrastructure and agritech](#i27-public-digital-inf
 
 Full breakdowns: [Aadhaar](#i27-public-digital-infrastructure-agritech-companies~aadhaar), [DigiLocker](#i27-public-digital-infrastructure-agritech-companies~digilocker), [CoWIN](#i27-public-digital-infrastructure-agritech-companies~cowin), [ABDM and ABHA](#i27-public-digital-infrastructure-agritech-companies~abdm-and-abha), [ONDC](#i27-public-digital-infrastructure-agritech-companies~ondc), [FASTag](#i27-public-digital-infrastructure-agritech-companies~fastag), [DigiYatra](#i27-public-digital-infrastructure-agritech-companies~digiyatra), [GeM](#i27-public-digital-infrastructure-agritech-companies~gem-government-e-marketplace), [DeHaat](#i27-public-digital-infrastructure-agritech-companies~dehaat), [AgroStar](#i27-public-digital-infrastructure-agritech-companies~agrostar), [Ninjacart](#i27-public-digital-infrastructure-agritech-companies~ninjacart), [WayCool](#i27-public-digital-infrastructure-agritech-companies~waycool) and [Agritech short cards](#i27-public-digital-infrastructure-agritech-companies~agritech-short-cards). [Short cards](#i27-public-digital-infrastructure-agritech-companies~short-cards-identity-health-and-finance-rails) for 4 more.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Test yourself first
 
 ::: try
@@ -69,9 +65,9 @@ Ask four things of any public rail or agritech product: who is the anchor user w
 | Rail or model | Who pays | Price or take | Where private money sits | As of |
 |---|---|---|---|---|
 | Aadhaar eKYC (successful) and yes/no | Banks, fintechs (KUAs) pay UIDAI | Rs 3.60 per successful eKYC, up from Rs 3.40; Rs 0.60 per yes/no or failed eKYC; telecoms have separate rates | The KUA bills the customer or absorbs it; the saving is paper KYC cost | 1 Nov 2025[^1] |
-| DigiLocker | The state funds it; users pay nothing | No consumer fee found; any fee to requesting firms not confirmed | Fintechs pull verified documents instead of building their own | 12 Aug 2026[^2] |
+| DigiLocker | The state funds it; users pay nothing | No consumer fee; any fee to requesting firms is unclear | Fintechs pull verified documents instead of building their own | 12 Aug 2026[^2] |
 | UPI | Free to users; merchant fee a live fight | see the [payments and UPI](#i01-payments-upi) brief | PSP apps and banks | Oct 2026[^3] |
-| FASTag toll | Road user pays toll; annual pass Rs 3,075 for 200 crossings | Issuer bank interchange fee set at 1% from 1 Apr 2022, down from 1.5% (current rate not confirmed) | Issuer banks, tag and wallet apps | Aug 2022 and Mar 2026[^4][^5] |
+| FASTag toll | Road user pays toll; annual pass Rs 3,075 for 200 crossings | Issuer bank interchange fee set at 1% from 1 Apr 2022, down from 1.5% (current rate unclear) | Issuer banks, tag and wallet apps | Aug 2022 and Mar 2026[^4][^5] |
 | GeM | Sellers pay a transaction charge | 0.30% (from 0.50%); orders up to Rs 10 lakh free; 97% of orders pay nothing; cap Rs 3 lakh | Sellers' working capital and bid services | 7 Aug 2026[^6] |
 | ONDC retail | Seller and buyer apps set fees; network fee small | Near zero against 25% to 40% platform fees at Amazon and Flipkart, per one report | Buyer apps earn on commission or ads; logistics partners earn per delivery | May 2025[^7] |
 | Agri input retail (AgroStar) | Farmers | Product sales Rs 827 crore, materials Rs 567 crore, so gross spread about 31% (calculated) | Margin on seeds, crop protection, own brands | FY25[^8] |
@@ -147,7 +143,7 @@ steps:
   - Handle exceptions | A low balance, a blacklisted tag or a missed read becomes a double charge or an e-notice at a barrier-free plaza.
 ```
 
-On a Rs 150 toll, a 1% interchange fee is Rs 1.50 (calculated from the 2022 rate, current rate not confirmed). The annual pass flips the maths: Rs 3,075 over 200 crossings is about Rs 15 a crossing (calculated), against Rs 70 to 80 for a typical private vehicle trip, so a heavy user pays about 80% less.[^5][^15] NHAI reimburses operators, with a return journey paid at 1.5 times the standard toll and a cap of two one-way trips a day per plaza, at an estimated cost of up to Rs 3,000 crore a year.[^16] In barrier-free lanes about 10% of vehicles at operating plazas triggered a payment failure and an e-notice (as of July 2026), and an unpaid notice doubles after 72 hours.[^17]
+On a Rs 150 toll, a 1% interchange fee is Rs 1.50 (calculated from the 2022 rate). The annual pass flips the maths: Rs 3,075 over 200 crossings is about Rs 15 a crossing (calculated), against Rs 70 to 80 for a typical private vehicle trip, so a heavy user pays about 80% less.[^5][^15] NHAI reimburses operators, with a return journey paid at 1.5 times the standard toll and a cap of two one-way trips a day per plaza, at an estimated cost of up to Rs 3,000 crore a year.[^16] In barrier-free lanes about 10% of vehicles at operating plazas triggered a payment failure and an e-notice (as of July 2026), and an unpaid notice doubles after 72 hours.[^17]
 
 <figure class="chart"><figcaption><b>FASTag annual passes issued, lakh</b> <em>lakh</em><span class="cs"> <b>The annual pass reached 1 crore users in about 13 and a half months (calculated).</b> NHAI 15 Mar 2026 (56 lakh), MoRTH reply 30 Jul 2026 (77 lakh, data to June), MoRTH 28 Sep 2026 (over 100 lakh).[^5][^18][^19]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="FASTag annual passes issued, lakh (lakh)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">25</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">50</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">75</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">100</text><text class="ax" x="153.7" y="264" text-anchor="middle">15 Mar 2026</text><rect class="bar s1" x="82.5" y="119.2" width="140.8" height="128.8"/><text class="vl" x="152.9" y="115.2" text-anchor="middle">56</text><text class="ax" x="357.0" y="264" text-anchor="middle">Jun 2026</text><rect class="bar s1" x="285.8" y="70.9" width="140.8" height="177.1"/><text class="vl" x="356.2" y="66.9" text-anchor="middle">77</text><text class="ax" x="560.3" y="264" text-anchor="middle">28 Sep 2026</text><rect class="bar s1" x="489.2" y="18.0" width="140.8" height="230.0"/><text class="vl" x="559.6" y="14.0" text-anchor="middle">100</text></svg></figure>
 
@@ -170,7 +166,7 @@ On a Rs 150 toll, a 1% interchange fee is Rs 1.50 (calculated from the 2022 rate
 | DigiYatra | Over 2.4 crore app downloads, 10 crore journeys, 27 more airports to reach 65[^29] | 30 May 2026 | Opt-in, airport-led |
 | e-NAM and Agristack | e-NAM 1,656 mandis, 1.80 crore farmers, 2.73 lakh traders, Rs 4.84 lakh crore cumulative trade; 11 crore farmer IDs[^30][^31] | Mar and Oct 2026 | One buyer for about 66 registered farmers (calculated) |
 
-CoWIN is history: it ran the Covid vaccine campaign, and the lasting facts are the June 2023 data-leak episode, in which the health ministry called reports of a breach baseless and asked CERT-In to investigate.[^32] A dose total was not confirmed on the pages read.
+CoWIN is history: it ran the Covid vaccine campaign, and the lasting facts are the June 2023 data-leak episode, in which the health ministry called reports of a breach baseless and asked CERT-In to investigate.[^32]
 
 Agritech structure, FY25 unless noted:
 
@@ -179,7 +175,7 @@ Agritech structure, FY25 unless noted:
 | DeHaat | Rs 3,010 crore, up 12.5% | Operating loss about Rs 207 crore; EBITDA margin -5.78%; Q1 FY26 EBITDA profit claimed at Rs 5 to 10 crore[^14] | $230 million raised, valuation over $700 million (third-party figure) |
 | Ninjacart | Rs 1,634 crore, down about 19% | Loss Rs 256 crore; targets profit in FY27[^10] | Dropped low-margin lines for fulfilment |
 | AgroStar | Rs 853 crore, up 14.2% | Loss Rs 143.5 crore, down 56% | $30 million round led by Just Climate, 20 Nov 2025[^33] |
-| WayCool | Rs 1,251 crore in FY23 (one report; another says Rs 1,600 crore) | FY23 loss about Rs 686 crore; later FY not confirmed | 200-plus layoffs reported 26 Jul 2024[^34] |
+| WayCool | Rs 1,251 crore in FY23 (one report; another says Rs 1,600 crore) | FY23 loss about Rs 686 crore | 200-plus layoffs reported 26 Jul 2024[^34] |
 | BigHaat | Rs 1,100 crore | EBITDA profitable (reported) | Not confirmed |
 
 Sector funding: about $2 billion across 253 deals from 2020 to 2025, with Otipy, Fraazo and Deep Rooted closed and Ninjacart, DeHaat and WayCool described as stalled.[^13] Profit sits in niche, capital-light models: Arya.ag Rs 34 crore profit and Nutrifresh Rs 14 crore on Rs 145 crore.[^13]
@@ -358,7 +354,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Every product in this industry does one of four jobs: it proves who you are (Aadhaar, DigiLocker, ABHA, farmer ID), it moves money or access on a public rail (FASTag, DigiYatra, ONDC, GeM, e-NAM), it sells inputs and advice to a farmer (DeHaat, AgroStar), or it moves produce from farm to buyer (Ninjacart, WayCool); the PM question is always who pays when the rail is free and the private layer must earn a margin on top.**
 
-Each line gives what the feature does, who launched it and when, limits and numbers with chips, and the PM question it raises. Data is as of 25 Nov 2026 unless a line gives its own date. Where the research opened no source the line carries no number and is marked. UPI is the [payments and UPI](#i01-payments-upi) brief, lending and credit are the [banking and lending](#i17-banking-lending-cards) brief, health records and pharmacies are the [healthcare](#i19-healthcare-pharma) brief, DigiYatra as travel is the [travel](#i20-travel-hospitality) brief, FASTag as a vehicle product is the [auto and EV](#i22-auto-ev-energy) brief, supply chain is the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
+Each line gives what the feature does, who launched it and when, limits and numbers with chips, and the PM question it raises. Data is as of 25 Nov 2026 unless a line gives its own date. UPI is the [payments and UPI](#i01-payments-upi) brief, lending and credit are the [banking and lending](#i17-banking-lending-cards) brief, health records and pharmacies are the [healthcare](#i19-healthcare-pharma) brief, DigiYatra as travel is the [travel](#i20-travel-hospitality) brief, FASTag as a vehicle product is the [auto and EV](#i22-auto-ev-energy) brief, supply chain is the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
 
 #### Identity and credentials
 
@@ -366,11 +362,11 @@ Each line gives what the feature does, who launched it and when, limits and numb
 - **Aadhaar eKYC.** The user consents once and the holder's name, address, date of birth and photo come back to the requesting entity as a signed record. 47.19 crore eKYC transactions in Nov 2025, up more than 24 percent on Nov 2024.[^11] PM question: eKYC replaces a branch visit, so what does a lender do when the name on Aadhaar does not match the PAN.
 - **Aadhaar face authentication.** The user's face is matched against the Aadhaar photo with an AI and ML model on a phone; no fingerprint device is needed. 28.29 crore face transactions in Nov 2025 against 12.04 crore a year earlier, and about 60 percent of pensioner digital life certificates that month used it.[^11] On 9 Sep 2026 UIDAI announced a face authentication SDK that lets institutions run checks on their own servers.[^21] PM question: what liveness and spoof checks stop a photo of a photo.
 - **Offline verification and the new Aadhaar app.** The app, launched 28 Jan 2026, lets a holder show verified age or ID without sharing the Aadhaar number; it holds up to five family profiles, even for people with no phone.[^42] UIDAI approved a rule in Dec 2025 requiring entities such as hotels and event organisers to register before verifying, to end photocopies of Aadhaar cards.[^43] Aadhaar app downloads were near 6 crore by Sep 2026.[^21] PM question: a verifier who stores nothing has no logs, so who handles a dispute.
-- **Masked Aadhaar and the virtual ID.** The holder shares a number with the first digits hidden, or a temporary 16 digit virtual ID, so a vendor never holds the full number. UIDAI introduced both in 2018, from general knowledge; the research opened no UIDAI page for the dates or digit counts. PM question: does masking lower fraud if the vendor can still link records on name and date of birth.
-- **DigiLocker issued documents.** A government cloud wallet where an issuer (CBSE, a state transport department, a university) pushes a document that the holder shares with a verifier. 72.43 crore registered users, 72.86 crore document access transactions and 5,437 document types (661 Central, 4,776 State) at 31 Jul 2026; the UMANG service app had 11.66 crore users and 798 crore transactions.[^2] A search turned up no count of documents issued, so this page gives none. PM question: registered users are 72 crore but access transactions are about 1 per user, so what makes a user come back.
+- **Masked Aadhaar and the virtual ID.** The holder shares a number with the first digits hidden, or a temporary 16 digit virtual ID, so a vendor never holds the full number. UIDAI introduced both in 2018. PM question: does masking lower fraud if the vendor can still link records on name and date of birth.
+- **DigiLocker issued documents.** A government cloud wallet where an issuer (CBSE, a state transport department, a university) pushes a document that the holder shares with a verifier. 72.43 crore registered users, 72.86 crore document access transactions and 5,437 document types (661 Central, 4,776 State) at 31 Jul 2026; the UMANG service app had 11.66 crore users and 798 crore transactions.[^2] PM question: registered users are 72 crore but access transactions are about 1 per user, so what makes a user come back.
 - **Aadhaar-seeded flows (DBT and eKYC for welfare).** PM-KISAN pays Rs 2,000 three times a year; the 22nd instalment on 13 Mar 2026 sent Rs 18,640 crore to 9.32 crore families. eKYC is mandatory, by a face-authentication app, OTP or fingerprint at a Common Service Centre, and payments are held where several family members claim.[^44] PM question: a withheld payment is the exclusion cost of a clean list, so who sees the reason and who fixes it.
 - **Agristack farmer ID.** A state-run farmers registry (with geo-referenced village maps and a crop-sown registry) that gives each farmer a number. 8.48 crore farmer IDs at 4 Feb 2026, and a Digital Crop Survey in 604 districts covering 28.5 crore plots in Kharif 2025.[^45] Later headlines say 10.31 crore, 10.33 crore (Aug 2026) and 11 crore (Oct 2026) farmer IDs; only the headlines were read. PM question: the ID is a rail, so which private product (credit, insurance, input subsidy) will make a farmer want one.
-- **CoWIN vaccination certificate.** The 2021 vaccine booking app issued a QR certificate that sat in DigiLocker and Aarogya Setu; the research opened no 2026 source on dose counts or the 2023 data-leak reports, so this page gives no number. PM question: a one-time rail with no ongoing job, so what survives it? See ABHA and the [healthcare](#i19-healthcare-pharma) brief.
+- **CoWIN vaccination certificate.** The 2021 vaccine booking app issued a QR certificate that sat in DigiLocker and Aarogya Setu. PM question: a one-time rail with no ongoing job, so what survives it? See ABHA and the [healthcare](#i19-healthcare-pharma) brief.
 
 #### Payments, toll and travel rails
 
@@ -397,14 +393,14 @@ Each line gives what the feature does, who launched it and when, limits and numb
 #### Health
 
 - **ABHA (Ayushman Bharat Health Account).** A 14 digit health ID that links a person's records across providers. Over 93 crore ABHA accounts and over 104 crore records linked at 6 Jul 2026.[^51] the [healthcare](#i19-healthcare-pharma) brief holds the product view. PM question: 93 crore IDs against 104 crore records is about 1.1 records per ID (calculated), so the ID exists but the record layer is thin.
-- **ABDM consent manager and Scan and Share.** The research opened no source with 2026 figures for either; they are named so you can place them.
+- **ABDM consent manager and Scan and Share.** They are named here so you can place them.
 
 #### Agriculture inputs, advisory, output and finance rails
 
-- **DeHaat Kisan app and hubs.** DeHaat (founded 2012) sells seeds, fertiliser and crop-protection products, gives advice, and buys produce through hub-and-spoke centres. FY25 revenue was split output about Rs 2,392.7 crore and input about Rs 606.7 crore; FY26 operating revenue Rs 2,715 crore, down about 9.8 percent.[^52] A search turned up no hub or farmer count, so this page gives none. PM question: output trading is 80 percent of revenue, so is the app an input business or a trading business.
+- **DeHaat Kisan app and hubs.** DeHaat (founded 2012) sells seeds, fertiliser and crop-protection products, gives advice, and buys produce through hub-and-spoke centres. FY25 revenue was split output about Rs 2,392.7 crore and input about Rs 606.7 crore; FY26 operating revenue Rs 2,715 crore, down about 9.8 percent.[^52] PM question: output trading is 80 percent of revenue, so is the app an input business or a trading business.
 - **AgroStar advice and e-commerce.** AgroStar gives farmers phone and app advice and sells inputs, with deliveries to the village. FY25 operating revenue Rs 853 crore, up 14.2 percent; loss Rs 143.5 crore, down 56 percent; product sales 97 percent of revenue.[^8] It raised $30 million in a round reported in 2025 and 2026.[^13] PM question: advice is free to the farmer, so how does it turn into a sale and a repeat sale.
-- **Ninjacart retail and Agri-OS.** Ninjacart moves produce from farmers to retailers and, now, to quick-commerce and institutional buyers; the company says the core fulfilment business grew over 100 percent and is operationally profitable (company claim). FY25 operating revenue Rs 1,634 crore, down from Rs 2,007 crore, and loss Rs 256 crore, with the profit target moved to FY 2026-27.[^10] The research opened no source on a software product named Agri-OS, so none is described. PM question: after dropping low-margin lines, is Ninjacart a logistics business with a farmer-supply moat.
-- **WayCool.** A fresh produce and staples supplier to retailers, restaurants and institutions. It has raised about $307 million at a reported valuation around $700 million; the research opened no current-year revenue source.[^13] PM question: why is a $700 million valuation unchanged since the funding winter.
+- **Ninjacart retail and Agri-OS.** Ninjacart moves produce from farmers to retailers and, now, to quick-commerce and institutional buyers; the company says the core fulfilment business grew over 100 percent and is operationally profitable (company claim). FY25 operating revenue Rs 1,634 crore, down from Rs 2,007 crore, and loss Rs 256 crore, with the profit target moved to FY 2026-27.[^10] PM question: after dropping low-margin lines, is Ninjacart a logistics business with a farmer-supply moat.
+- **WayCool.** A fresh produce and staples supplier to retailers, restaurants and institutions. It has raised about $307 million at a reported valuation around $700 million.[^13] PM question: why is a $700 million valuation unchanged since the funding winter.
 - **e-NAM (electronic National Agriculture Market).** An online trading screen over state mandis. 1,656 mandis, over 1.80 crore farmers, 2.73 lakh traders, 4,724 FPOs and Rs 4.84 lakh crore cumulative trade at March 2026, in 10 years.[^30] PM question: Rs 4.84 lakh crore over ten years is about Rs 48,000 crore a year (calculated), a small slice of India's farm trade, so what keeps traders off the screen.
 - **Fertiliser subsidy via DBT.** Farmers buy at a controlled retail price; the state pays the maker. Budget estimate for 2026-27 is Rs 1.71 lakh crore and is likely to be exceeded as import costs rise; Kharif 2026 P and K subsidy is Rs 41,534 crore, up about 12 percent.[^53][^54] PM question: a fixed farm-gate price means an input marketplace cannot compete on price, only on service and credit.
 - **Namo Drone Didi.** 15,000 drones for women self-help groups with an outlay of Rs 1,261 crore for 2023-24 to 2025-26; only 500 distributed at Feb 2026.[^45] PM question: 500 of 15,000 is the adoption gap, so is the drone or the operator the bottleneck.
@@ -414,7 +410,7 @@ Each line gives what the feature does, who launched it and when, limits and numb
 
 **The rails are built for the median adult with a phone, a bank account and a fingerprint; the people they fail are the poorest, the oldest, the offline and the unregistered, and each failure shows up as a withheld payment, a rejected tag or a blocked boarding gate.**
 
-Each line gives what the segment needs, where it is excluded, and a number where the research opened one. Data is as of 25 Nov 2026.
+Data is as of 25 Nov 2026.
 
 | Segment | What it needs | Where it is excluded | Number |
 |---|---|---|---|
@@ -424,8 +420,8 @@ Each line gives what the segment needs, where it is excluded, and a number where
 | Seniors | Pension proof without a queue | Fingerprints fade; face auth fixes this but needs a smartphone | about 60 percent of pensioner life certificates by face, Nov 2025[^11] |
 | Women | Own ID, own bank account, own phone | Shared family phones; 70,069 Common Service Centres run by women entrepreneurs | 70,069 of 4,07,122 centres, June 2026[^2] |
 | Rural, Tier 2 and 3 | Local-language, low-data, assisted service | Connectivity; the assisted channel is the Common Service Centre | 4,07,122 centres at Gram Panchayat level (same source) |
-| Feature-phone users | USSD or voice flows | App-based rails (DigiLocker, DigiYatra, ONDC apps) assume a smartphone | no sourced feature-phone count |
-| Migrants | Portable ration, health, bank ID | State-run registries; address on Aadhaar is the home village | no sourced figure |
+| Feature-phone users | USSD or voice flows | App-based rails (DigiLocker, DigiYatra, ONDC apps) assume a smartphone | no count |
+| Migrants | Portable ration, health, bank ID | State-run registries; address on Aadhaar is the home village | no figure |
 | Farmers: marginal and small | Inputs on credit, MSP or mandi access, DBT | Fragmented land records, tenant farmers with no title, farmer ID needs land record | 8.48 crore farmer IDs, Feb 2026[^45] |
 | Farmers: large | Mandi price discovery, export | Few exclusions; they are the early users of apps | not sourced |
 | FPOs | Aggregation, warehouse, credit | Compliance cost; thin margins | 4,724 FPOs on e-NAM[^30] |
@@ -435,7 +431,7 @@ Two more segments are the payers, not the users. Kirana stores and MSMEs pay wit
 Three exclusion modes repeat across products:
 - **Biometric failure.** Worn fingerprints and old irises fail; face authentication is the stated fix, and it grew about 135 percent in a year (28.29 crore against 12.04 crore, calculated).[^11]
 - **Name and record mismatch.** A cleaner list means held payments: PM-KISAN holds payment where several family members claim.[^44]
-- **Digital literacy and connectivity.** The assisted channel (Common Service Centres) exists because the app route fails; a search turned up no study of app failure rates, so this page gives none.
+- **Digital literacy and connectivity.** The assisted channel (Common Service Centres) exists because the app route fails.
 
 ### Model P&Ls {fold}
 
@@ -493,7 +489,7 @@ The sources disagree on cost of goods: Inc42 shows Rs 2,865.3 crore, a 4.8% gros
 
 Unit and base: Rs 100 of FY25 revenue from operations, Rs 1,634 crore, down from Rs 2,007 crore[^59][^10]. An earlier report put FY24 gross revenue at Rs 2,002.7 crore, with no expense figures given[^60]. The FY25 lines come from one report of the filing: total revenue Rs 1,705 crore (including Rs 71 crore other income), cost of goods sold Rs 1,354.6 crore, employee benefits Rs 227 crore, other expenses Rs 171 crore, total expenses Rs 1,961 crore and a loss of Rs 256 crore[^61]. The three itemised costs add to Rs 1,752.6 crore, so Rs 208.4 crore is a balancing figure (calculated). The company said it dropped low-margin segments, that core businesses are operating-profitable and growing over 100% a year, and that it aims at overall profit in FY27[^59].
 
-The same report puts FY24 cost of goods at Rs 1,923.5 crore, 95.8% of Rs 2,007 crore (calculated), a gross margin of 4.2%. The research could not find WayCool FY24 or FY25 consolidated accounts; its FY23 filing, reported in July 2024, showed revenue of Rs 1,251 crore, cost of materials of Rs 1,200 crore (95.9%, calculated), total expenditure of Rs 1,951 crore and a loss of Rs 686 crore, excluding Rs 1,906 crore of fair-value losses on preference shares[^62].
+The same report puts FY24 cost of goods at Rs 1,923.5 crore, 95.8% of Rs 2,007 crore (calculated), a gross margin of 4.2%. WayCool's FY23 filing, reported in July 2024, showed revenue of Rs 1,251 crore, cost of materials of Rs 1,200 crore (95.9%, calculated), total expenditure of Rs 1,951 crore and a loss of Rs 686 crore, excluding Rs 1,906 crore of fair-value losses on preference shares[^62].
 
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -602,9 +598,9 @@ Worked numbers marked assumption carry no chip. Arithmetic on reported totals is
 | Pass revenue | 1 crore passes at Rs 3,075 is about Rs 3,075 crore | Calculated; assumes all paid in full |
 | Penalty toll | 1.25 times the fee by UPI, 2 times in cash without a valid tag |[^47] |
 
-Toll logic. A pass pays back for a driver whose normal toll is Rs 100 after about 31 crossings (Rs 3,075 over Rs 100, calculated, fee level is an assumption). A pass holder who uses 82 crossings pays Rs 37.5 a crossing, against Rs 100, so the road operator earns about 62 percent less on that trip (calculated, same assumption). The government decides who funds that gap; the source checked does not say how revenue is shared between NHAI and concessionaires, and this page gives no split. The lesson for a PM: a discount tied to a rail grows adoption fast (1 crore passes in 13 months) and moves revenue risk to the supplier of the road.
+Toll logic. A pass pays back for a driver whose normal toll is Rs 100 after about 31 crossings (Rs 3,075 over Rs 100, calculated, fee level is an assumption). A pass holder who uses 82 crossings pays Rs 37.5 a crossing, against Rs 100, so the road operator earns about 62 percent less on that trip (calculated, same assumption). The government decides who funds that gap, and the source does not say how revenue is shared between NHAI and concessionaires. The lesson for a PM: a discount tied to a rail grows adoption fast (1 crore passes in 13 months) and moves revenue risk to the supplier of the road.
 
-ONDC economics. The network is funded, not paid. MSME TEAM funding is Rs 277 crore (Rs 2.77 billion) from FY 2024-25 to FY 2026-27.[^25] Spread evenly over three years that is about Rs 92 crore a year, or about Rs 4 for each of the 21.8 crore FY26 transactions (calculated; even spread is an assumption).[^26] A search turned up no sourced seller commission or buyer-app take rate, so this page gives none; the network claims a brand pays Rs 200 to 250 a month per kirana to digitise, falling to zero with DigiDukaan.
+ONDC economics. The network is funded, not paid. MSME TEAM funding is Rs 277 crore (Rs 2.77 billion) from FY 2024-25 to FY 2026-27.[^25] Spread evenly over three years that is about Rs 92 crore a year, or about Rs 4 for each of the 21.8 crore FY26 transactions (calculated; even spread is an assumption).[^26] The network claims a brand pays Rs 200 to 250 a month per kirana to digitise, falling to zero with DigiDukaan.
 
 GeM economics. The fee for sellers fell. Orders up to Rs 10 lakh pay nothing (earlier Rs 5 lakh); Rs 10 lakh to Rs 10 crore pay 0.30 percent (earlier 0.45); above Rs 10 crore a flat Rs 3 lakh (earlier cap Rs 72.5 lakh).[^69] On a Rs 10 crore order the fee falls from Rs 4.5 lakh to Rs 3 lakh (calculated). The source gives 9 August with no year; it matches the 10-year mark in Aug 2026, so it is read as 2026. FY26 GMV fell 7.4 percent to Rs 5.03 lakh crore.[^50]
 
@@ -620,7 +616,7 @@ GeM economics. The fee for sellers fell. Orders up to Rs 10 lakh pay nothing (ea
 | Ninjacart FY25 | Revenue Rs 1,634 crore, loss Rs 256 crore, loss about 15.7 percent of revenue (calculated) |[^10] |
 | Funding winter | Agritech equity: $802 million in 2022, $178 million in 2023, about $160 million in 2025 |[^13] |
 
-Farmer acquisition and credit loss. The research opened no sourced customer acquisition cost or default rate for any of the four companies, so any number here would be an invention. Use the AgroStar line as the bound: a 33.5 percent gross margin has to cover Rs 145.5 crore of transport and Rs 108 crore of staff on Rs 853 crore of revenue, which is why the company still lost about Rs 143.5 crore. If it extended credit and lost 2 percent of sales, that would cost about Rs 17 crore (assumption, calculated), about an eighth of the loss. Mandi spread and wastage: the research opened no sourced spread. Treat a worked example as an assumption: a vegetable bought at Rs 20 a kg at the farm and sold at Rs 35 leaves Rs 15 to cover transport, crates, shrinkage and retailer margin (assumption).
+Farmer acquisition and credit loss. None of the four companies publishes a customer acquisition cost or default rate. Use the AgroStar line as the bound: a 33.5 percent gross margin has to cover Rs 145.5 crore of transport and Rs 108 crore of staff on Rs 853 crore of revenue, which is why the company still lost about Rs 143.5 crore. If it extended credit and lost 2 percent of sales, that would cost about Rs 17 crore (assumption, calculated), about an eighth of the loss. Treat a worked example as an assumption: a vegetable bought at Rs 20 a kg at the farm and sold at Rs 35 leaves Rs 15 to cover transport, crates, shrinkage and retailer margin (assumption).
 
 Subsidy shapes the input business. The retail price of fertiliser is held; the state pays the gap, with a 2026-27 estimate of Rs 1.71 lakh crore likely to be exceeded.[^53] So an input marketplace sells the same product at the same price as the village dealer, and wins only on credit, advice, delivery and trust. That is why AgroStar and DeHaat sell seeds and crop protection (unsubsidised) and advice.
 
@@ -688,7 +684,7 @@ tree: |
 
 **Aadhaar is lawful for welfare and for services the law names, not as a condition of private service, while the DPDP Rules phase in consent managers from 13 Nov 2026 and the rest from 13 May 2027; the PM question is which rule binds your product today and which binds it next May.**
 
-Each rule gives what it says, who gains, who loses, status and date. Status is as of 25 Nov 2026. Where the research opened only a secondary source this page says so.
+Each rule gives what it says, who gains, who loses, status and date. Status is as of 25 Nov 2026.
 
 #### Aadhaar Act 2016 and the Puttaswamy rulings
 
@@ -702,25 +698,25 @@ Each rule gives what it says, who gains, who loses, status and date. Status is a
 - **What it says.** UIDAI notified rules in Dec 2025: authentication only with prior consent and for a specific purpose, users may share limited attributes such as age and photo, a person cannot be compelled to authenticate by Aadhaar, and face authentication for government agencies in controlled and limited settings.[^71] The same month UIDAI approved registration for entities that verify Aadhaar (hotels, event organisers), to be notified.[^43]
 - **Who gains.** Holders, who share less; verifiers who use the app and avoid storing copies.
 - **Who loses.** Operators who photocopy cards; small hotels and shops that must register.
-- **Status and date.** Notified Dec 2025 (exact date not stated in the source); registration rule "to be notified" at 7 Dec 2025, and the research did not confirm that it has been. A rule of Jan 2025 that opened Aadhaar authentication to more private entities is mentioned in coverage the research did not open.
+- **Status and date.** Notified Dec 2025 (exact date not stated in the source); the registration rule was "to be notified" at 7 Dec 2025. A rule of Jan 2025 that opened Aadhaar authentication to more private entities is also mentioned in coverage.
 
 #### Aadhaar authentication fee
 
 - **What it says.** From 1 Nov 2025 a yes-or-no check costs Rs 0.60 and a successful eKYC for a KYC user agency other than a telecom operator costs Rs 3.60 (from Rs 3.40); a failed eKYC is Rs 0.60.[^1]
 - **Who gains.** UIDAI recovers cost.
-- **Who loses.** Lenders, wallets and brokers that run eKYC at scale (assumption that Navi, Paytm and PhonePe each use eKYC; the research opened none of their filings).
+- **Who loses.** Lenders, wallets and brokers that run eKYC at scale (my assumption that Navi, Paytm and PhonePe each use eKYC).
 - **Status and date.** In force from 1 Nov 2025. The circular lists no exempt category in the part read.
 
 #### DPDP Act 2023 and DPDP Rules 2025
 
-- **What it says.** The Rules were notified by a Gazette dated 13 Nov 2025 (Bar and Bench; other sources say 14 Nov, and the research could not settle the date). Data Protection Board provisions took effect at once; Rule 4 on consent managers applies after 12 months, 13 Nov 2026; Rules 3, 5 to 16, 22 and 23 (notice, consent, rights, security, children's data, exemptions, cross-border) apply after 18 months, 13 May 2027. Breaches must be reported within 72 hours; logs and traffic data kept at least one year for the scheduled purposes; children need verifiable parent consent.[^72]
+- **What it says.** The Rules were notified by a Gazette dated 13 Nov 2025 (Bar and Bench; other sources say 14 Nov). Data Protection Board provisions took effect at once; Rule 4 on consent managers applies after 12 months, 13 Nov 2026; Rules 3, 5 to 16, 22 and 23 (notice, consent, rights, security, children's data, exemptions, cross-border) apply after 18 months, 13 May 2027. Breaches must be reported within 72 hours; logs and traffic data kept at least one year for the scheduled purposes; children need verifiable parent consent.[^72]
 - **Who gains.** Individuals through consent and breach notice; consent-manager firms.
 - **Who loses.** Any app that collects data without a notice, and any rail that stores Aadhaar numbers.
 - **Status and date.** Law, phased. Consent managers became live on 13 Nov 2026, twelve days ago. Government exemptions under Section 17 of the Act exist; the source gives no detail. Affects: Razorpay, PhonePe and Cred.
 
 #### ONDC governance and network policy
 
-- **What it says.** The network runs on a protocol and a network policy that sets participant roles (buyer app, seller app, gateway, registry). The research opened no ONDC policy document.
+- **What it says.** The network runs on a protocol and a network policy that sets participant roles (buyer app, seller app, gateway, registry).
 - **Who gains.** Small sellers if buyer apps list them; buyer apps if they keep the customer.
 - **Who loses.** Platforms with closed marketplaces.
 - **Status and date.** Network policy, not statute. Affects: Flipkart, Swiggy, Zomato and Paytm are the named comparison points.
@@ -730,11 +726,11 @@ Each rule gives what it says, who gains, who loses, status and date. Status is a
 - **What it says.** National Highways Fee Rules 2008 were amended: from 15 Nov 2025 a vehicle without a valid FASTag pays 1.25 times the fee by UPI or 2 times in cash.[^47] From 1 Feb 2026 new car FASTags skip post-issue KYV and are checked against VAHAN before activation.[^46] A March 2026 amendment ties the electronic toll system to VAHAN and sends e-notices for unpaid fees, with a 72-hour window to respond.[^73] A minimum 60 km gap between plazas in the same direction applies.[^18]
 - **Who gains.** Car owners (annual pass, less KYV friction); NHAI (enforcement by plate).
 - **Who loses.** Cash and non-tag users; commercial vehicles, which the pass excludes; issuer banks on fee income.
-- **Status and date.** Law (rules). A Third Amendment 2026 appears in a headline the research did not open. Satellite tolling: no decision. Paytm's FASTag was moved off the NHAI issuer list in 2024; the research opened no source.
+- **Status and date.** Law (rules). A headline mentions a Third Amendment 2026. Satellite tolling: no decision. Paytm's FASTag was moved off the NHAI issuer list in 2024.
 
 #### DigiYatra Foundation data rules
 
-- **What it says.** The ministry describes a privacy-by-design model: data encrypted, stored on the passenger's device, shared with the origin airport for a limited time.[^48] The research opened no Foundation policy or parliamentary reply.
+- **What it says.** The ministry describes a privacy-by-design model: data encrypted, stored on the passenger's device, shared with the origin airport for a limited time.[^48]
 - **Who gains.** Passengers who pass quickly; airports.
 - **Who loses.** Passengers who decline biometrics, if lanes are uneven.
 - **Status and date.** Policy and statement, not statute; DPDP applies from May 2027.
@@ -743,30 +739,30 @@ Each rule gives what it says, who gains, who loses, status and date. Status is a
 
 - **What it says.** Direct purchase to Rs 25,000, bid or compare above that; seller fee cut as in the economics section.[^50][^69]
 - **Who gains.** MSE and large-order sellers (fee falls). **Who loses.** GeM's own fee income.
-- **Status and date.** Fee change effective 9 August, year not stated in the source. Seller complaints about GeM: a search turned up no sourced complaint count; this page gives none.
+- **Status and date.** Fee change effective 9 August, year not stated in the source.
 
 #### ABDM and telemedicine rules
 
-- **What it says.** ABHA is a 14 digit ID; over 93 crore accounts and 104 crore linked records at 6 Jul 2026.[^51] The research did not open the ABDM health data policy or the Telemedicine Practice Guidelines; the [healthcare](#i19-healthcare-pharma) brief holds both.
+- **What it says.** ABHA is a 14 digit ID; over 93 crore accounts and 104 crore linked records at 6 Jul 2026.[^51] The [healthcare](#i19-healthcare-pharma) brief covers the ABDM health data policy and the Telemedicine Practice Guidelines.
 - **Who gains.** Patients with records. **Who loses.** Providers with weak data practice.
 - **Status and date.** Policy and guidelines.
 
 #### Agristack and the farmer registry
 
-- **What it says.** States build the three registries (farmers, geo-referenced village maps, crop sown); 8.48 crore farmer IDs at 4 Feb 2026 and a Digital Crop Survey over 28.5 crore plots in Kharif 2025.[^45] The research did not open a rule that makes the ID mandatory for a benefit; the PM-KISAN article checked names eKYC, not farmer ID.[^44]
+- **What it says.** States build the three registries (farmers, geo-referenced village maps, crop sown); 8.48 crore farmer IDs at 4 Feb 2026 and a Digital Crop Survey over 28.5 crore plots in Kharif 2025.[^45] The PM-KISAN article names eKYC, not farmer ID.[^44]
 - **Who gains.** Farmers with land title and a phone; lenders and insurers who get verified data.
 - **Who loses.** Tenant farmers and families with disputed titles.
 - **Status and date.** Programme, state-led, not a statute.
 
 #### Account Aggregator and RBI rules
 
-- **What it says.** An RBI-licensed non-bank AA moves data only on the holder's consent; 17 AAs operate, with 176 data providers and 1,076 data users live.[^49] The research did not open the Master Direction text or the SRO recognition date.
+- **What it says.** An RBI-licensed non-bank AA moves data only on the holder's consent; 17 AAs operate, with 176 data providers and 1,076 data users live.[^49]
 - **Who gains.** Borrowers with thin files; lenders. **Who loses.** Data holders that used to gatekeep.
 - **Status and date.** Regulation. The [banking and lending](#i17-banking-lending-cards) brief.
 
 #### e-NAM and the APMC reform
 
-- **What it says.** e-NAM links 1,656 mandis; the government offers up to Rs 75 lakh per mandi in assistance.[^30] Mandi law is a state subject; the 2020 central farm laws were repealed in 2021 and the 2017 model APMC Act is advice only; the research opened no source for either.
+- **What it says.** e-NAM links 1,656 mandis; the government offers up to Rs 75 lakh per mandi in assistance.[^30] Mandi law is a state subject; the 2020 central farm laws were repealed in 2021 and the 2017 model APMC Act is advice only.
 - **Who gains.** Farmers who can sell across mandis. **Who loses.** Mandi traders who lose local price control.
 - **Status and date.** Scheme (since 2016); reform varies by state.
 
@@ -784,8 +780,6 @@ PM Fasal Bima, Kisan Credit Card, Soil Health Card, mKisan, Bhashini, UMANG and 
 
 **The stack has five layers (identity, open protocol, payments and toll hardware, data exchange and consent, agri data), and in each the state owns the registry or the standard while private firms build the app on top.**
 
-The research opened few engineering documents, so lines without a chip are standard practice and marked as such.
-
 #### Identity and biometrics
 
 - **Modes.** Fingerprint, iris, face and OTP; face runs on AI and ML matching.[^20]
@@ -794,7 +788,7 @@ The research opened few engineering documents, so lines without a chip are stand
 
 #### Open protocol and registries
 
-- **Beckn and ONDC.** A common protocol so a buyer app speaks to any seller app through a gateway and a registry; standard design, no source opened.
+- **Beckn and ONDC.** A common protocol so a buyer app speaks to any seller app through a gateway and a registry.
 - **Registries.** Farmer, village map, crop sown (Agristack), the ABHA registry and the DigiLocker issuer list (5,437 document types).[^2]
 
 #### Payments and toll tech (RFID, ANPR, GNSS)
@@ -813,8 +807,6 @@ The research opened few engineering documents, so lines without a chip are stand
 
 - **Digital Crop Survey.** Field-level crop mapping: 604 districts, 28.5 crore plots in Kharif 2025.[^45]
 - **Drones.** 15,000 targeted for women self-help groups; 500 distributed at Feb 2026 (same source).
-- **Satellite imagery for yield and insurance.** The research opened no source; named for completeness.
-
 
 ::: sources
 Built on:

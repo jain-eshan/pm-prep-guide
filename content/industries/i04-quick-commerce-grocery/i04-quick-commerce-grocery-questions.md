@@ -19,13 +19,9 @@ tags: [industry-playbook, quick-commerce]
 
 Part of the [Quick commerce and grocery](#i04-quick-commerce-grocery) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are the prompts your books report for this industry, in this guide's wording. "Asked at" states what the book says; the handbook's own practice lists are marked and are not reported interviews. Casebook rows are practice cases.
+The "Asked at" column names the company where a candidate reported the question. Rows from casebooks and practice lists say so.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -52,9 +48,9 @@ These are the prompts your books report for this industry, in this guide's wordi
 | 21 | Pricing | Instamart wants to introduce a delivery fee on a service that has been free | Handbook practice list | ISB BTC Handbook 2026, p.185 |
 | 22 | Strategy | Product strategy round with a Blinkit director; first principles and stakeholder understanding stressed | Reported round 2 | ISB BTC Handbook 2026, p.106 |
 | 23 | Strategy | Which quick commerce segment Swiggy should push among food, Instamart and Genie | IIMB Sigma casebook | IIMB Sigma PM Casebook 2025-26, p.86 |
-| 24 | Strategy | Should Flipkart build or partner for dark stores in smaller towns | Practice, this guide | |
-| 25 | Strategy | Should Instamart move to inventory | Practice, this guide | |
-| 26 | AI | How could demand forecasting and AI improve on-shelf availability in a dark store | Practice, this guide | |
+| 24 | Strategy | Should Flipkart build or partner for dark stores in smaller towns | Practice, my own | |
+| 25 | Strategy | Should Instamart move to inventory | Practice, my own | |
+| 26 | AI | How could demand forecasting and AI improve on-shelf availability in a dark store | Practice, my own | |
 
 ### A way into each question
 
@@ -261,7 +257,6 @@ A: Consolidation in grocery delivery; $65 a share, about $17 billion, closing la
 Q: Where does the profit pool sit?
 A: In ad income and brand fees, which Zepto puts at 7.2% of revenue, and in a richer basket; delivery fees were being cut.[^31]
 :::
-
 
 ::: sources
 Built on:

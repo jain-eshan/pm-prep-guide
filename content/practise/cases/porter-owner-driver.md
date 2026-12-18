@@ -25,18 +25,18 @@ answer_status: none
 
 # Improve Porter for the driver who owns the truck
 
-In 30 minutes you practise staying on the supply side of a marketplace: turning a Porter driver's trips and pay into a day in rupees, then fixing the pain that costs him most. Answer out loud before you read past the prompt. If a friend plays the interviewer, they open the kit and you do not.
+It's easy to drift towards the customer in this one, and the prompt is about the driver. You'll practise staying on his side: turning a Porter driver's trips and pay into a day in rupees, then fixing the pain that costs him most. Give it 30 minutes, and answer out loud before you read past the prompt. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Improve Porter for the driver who owns the truck, not the customer."
 
-**Setting.** Porter, the app that books mini trucks and bikes to move goods within Indian cities. An original case written for this guide. Give yourself 30 minutes, the length of a typical campus case. The [retail and supply chain brief](#i23-retail-fmcg-supply-chain) has a section on how a Porter trip pays the driver.
+**Setting.** Porter, the app that books mini trucks and bikes to move goods within Indian cities. This is an original case written for the guide. Take 30 minutes, the length of a typical campus case. The [retail and supply chain brief](#i23-retail-fmcg-supply-chain) has a section on how a Porter trip pays the driver.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers agree with each other.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,20 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- In the solutions stage: "Engineering says dispatch logic is frozen this quarter. Only driver-app screens can change." A strong candidate keeps the driver and the problem, rebuilds the idea as a screen over data the app already receives, names what that costs (for example, drivers racing for the same job) and measures it.
+- In the solutions stage: "Engineering says dispatch logic is frozen this quarter. Only driver-app screens can change." A strong candidate keeps the driver and the problem, and rebuilds the idea as a screen over data the app already receives. They say what that costs (for example, drivers racing for the same job) and measure it.
 :::
 
 ## Answer guide
 
-
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you stay on the driver's side and size his day from the numbers you are given, so the pain you pick has a rupee value. The interviewer is also listening for whether your fix respects the no-price-rise goal.
+The interviewer gives you enough numbers to work out the driver's day, and wants to see if you use them, so that the pain you pick has a rupee value. They're also listening for whether your fix respects the goal of no price rise.
 
 ### 2. The shape of a good answer
 
@@ -87,12 +86,12 @@ Whether you stay on the driver's side and size his day from the numbers you are 
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Which owner | Full-timer with a loan, part-timer with another business, fleet owner | An owner picked on how much the goal depends on keeping them, with a condition that would switch the pick |
-| Which pain | Unpaid waiting at loading, idle hours between trips, empty drives back, cancellations | The pain worth the most rupees a day, sized from the facts |
-| Driver side or customer side | New fees or rules for customers, or only driver changes | Staying inside the prompt and the no-price-rise goal |
-| How the pick works | A feature name, or inputs and a rule | Saying what data the app has, what it lacks and what changes in the build |
+| Which owner | Full-timer with a loan, part-timer with another business, fleet owner | You picked on how much the goal depends on keeping them, and said what would change the pick |
+| Which pain | Unpaid waiting at loading, idle hours between trips, empty drives back, cancellations | It's worth the most rupees a day, and you sized it from the facts |
+| Driver side or customer side | New fees or rules for customers, or only driver changes | You stayed inside the prompt and the no-price-rise goal |
+| How the pick works | A feature name, or inputs and a rule | You said what data the app has, what it lacks and what changes in the build |
 
 ### 4. Numbers worth reaching for
 
@@ -103,15 +102,15 @@ Whether you stay on the driver's side and size his day from the numbers you are 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to turn the trips, pay and hours they are given into one day in rupees before naming any pain. They pick the owner the goal depends on most, and rank pains by money lost per day rather than by how annoying they sound. The fix stays on the driver's side and is described as inputs and a rule, with a plain note on what data the app lacks. They protect the customer with a guardrail and say which number would make them undo it.
+Strong answers tend to turn the trips, pay and hours they are given into one day in rupees before choosing any pain. They pick the owner the goal depends on most, and rank pains by money lost per day, since the most annoying one may not cost the most. The fix stays on the driver's side and is described as inputs and a rule, with a plain note on what data the app lacks. They protect the customer with a guardrail and say which number would make them undo it.
 
 ### 6. Traps
 
 - A pain picked with no size: turn trips and pay into a day first, then rank pains in rupees.
 - Fixes that touch the customer: the prompt says driver side, and the goal rules out price rises.
-- Ranking a pain second with no reason: say out loud why it loses.
+- Ranking a pain second with no reason: say out loud why it came second.
 - A metric that can rise while drivers lose: read earnings per day beside trips per day.
-- No customer guardrail: name pickup time or unserved bookings, with a threshold.
+- No customer guardrail: pick pickup time or unserved bookings, with a threshold.
 
 ### 7. Check yourself after you try it
 
@@ -125,13 +124,13 @@ Strong answers tend to turn the trips, pay and hours they are given into one day
 
 ## Score yourself
 
-This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a product sense case. Score each row from 1 to 5 using the [product sense rubric](#r8-interviewer-rubrics~product-sense-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business acumen | "Drivers should earn more" | Earnings per driver-day tied to retention, with customer prices held flat |
-| User-centricity | "Truck drivers" | One owner picked over a named rival on a reason tied to the goal, with a condition to switch |
-| Product taste | Ideas that change the customer's booking | Driver-side ideas that fail differently, and a pick that survives a dispatch freeze |
+| User-centricity | "Truck drivers" | One owner picked over another for a reason tied to the goal, with a condition to switch |
+| Product taste | Ideas that change the customer's booking | Driver-side ideas that fail differently, and a pick that still works after a dispatch freeze |
 | Communication | Stalls when asked where a number comes from | Labels each assumption and says how real data would replace it |
 
 ::: sources

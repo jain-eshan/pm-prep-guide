@@ -19,13 +19,9 @@ tags: [industry-playbook, jobs-real-estate-and-services]
 
 Part of the [Jobs, real estate and home services](#i25-jobs-realestate-home-services) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
-Seven dated statements from pages and one podcast read on 23 Nov 2026. Each item is a call, a release or an earlier statement.
+Seven dated statements from pages and one podcast. Each item is a call, a release or an earlier statement.
 
 1. **Benjamin Lauzier, ex-VP product and growth at Thumbtack, Lenny's Podcast, Sep 2024.** His advice is to start with the hardest side of a marketplace and watch a liquidity measure, such as how many intent searches turn into a transaction. The point: for home services the hard side is supply.[^1]
 2. **Hisayuki Idekoba, Recruit CEO, Q2 call, 11 Nov 2026.** He said: "for small businesses, an unfilled position is a matter of life and death." The point: small employers are Indeed's growth engine.[^2]
@@ -34,7 +30,6 @@ Seven dated statements from pages and one podcast read on 23 Nov 2026. Each item
 5. **Jeremy Wacksman, Zillow CEO, 4 Nov 2026.** "We grew revenue and outperformed the real estate category during one of the toughest housing markets in a generation." The point: Zillow frames the miss as category outperformance.[^5]
 6. **Daniel Guarnera, FTC Bureau of Competition, 24 Aug 2026.** "This kind of payment to a competitor to exit a market and stop competing violates the antitrust laws." The point: how regulators view portal deals.[^6]
 7. **Urban Company, Q2 FY27 shareholders letter, 16 Oct 2026.** It calls instant help "a winner-takes-most category with a clear window to cement leadership." The point: management justifies the burn by market structure.[^7]
-
 
 ::: sources
 Built on:

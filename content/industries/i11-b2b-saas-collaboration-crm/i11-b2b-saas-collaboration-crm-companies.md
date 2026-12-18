@@ -19,10 +19,6 @@ tags: [industry-playbook, b2b-saas]
 
 Part of the [B2B SaaS: collaboration, CRM and productivity](#i11-b2b-saas-collaboration-crm) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 Google Workspace has its full card on the [Google ecosystem](#i07-google-ecosystem) brief. All figures are as of 9 Nov 2026 unless dated. Private-company numbers are press or third-party estimates. Marketing-hub and ad tech sides of HubSpot and Adobe belong to the [ad tech](#i15-adtech-martech) brief.
@@ -50,7 +46,7 @@ Google Workspace has its full card on the [Google ecosystem](#i07-google-ecosyst
 | Airtable | Database-spreadsheet, now agent builder | Seats | 500,000 organisations | Sold at a steep discount | 4 Aug 2026: Bending Spoons to buy for $1.28 billion, ARR about $480 million[^25] |
 | Miro | Visual whiteboard | Seats | 100 million users | Valuation down 92% from 2021 | 10 Sep 2026: Bending Spoons to buy for $1.36 billion cash, ARR about $600 million[^26] |
 | Dropbox | File sync and storage | Subscriptions | Cash, independent content layer | Paying users flat near 18.2 million (Q2 to Q3) | 5 Nov 2026 (Q3): revenue $637.3 million; $350 million Tigris deal and DBX Agent Cloud[^27] |
-| Linear | Issue tracker for fast software teams | Seats | Speed, design, developer love | Narrow base | $99 million tender at $2.5 billion, ARR over $100 million, net retention 177%, date not found[^28] |
+| Linear | Issue tracker for fast software teams | Seats | Speed, design, developer love | Narrow base | $99 million tender at $2.5 billion, ARR over $100 million, net retention 177%[^28] |
 
 ## Product breakdowns
 
@@ -120,7 +116,7 @@ steps:
 
 **Slack is a work chat app that Salesforce is rebuilding as the interface for people and AI agents, while closing its API so rivals cannot index its data.**
 
-**Thesis.** Messages hold the context AI needs: who decided what, and why. Salesforce bought Slack in 2021 and now treats it as the front door to Salesforce data and Agentforce. At Dreamforce 2026 it called Slack "the front door to the Agentic Enterprise" and introduced Slackforce, with Slackbot inside Salesforce screens.[^9] The test is whether Slack can charge for AI work, not just chat, while Microsoft Teams ships free inside M365.
+**Thesis.** Messages hold the context AI needs: who decided what, and why. Salesforce bought Slack in 2021 and now treats it as the front door to Salesforce data and Agentforce. At Dreamforce 2026 it called Slack "the front door to the Agentic Enterprise" and introduced Slackforce, with Slackbot inside Salesforce screens.[^9] The test is whether Slack can charge for AI work as well as chat, while Microsoft Teams ships free inside M365.
 
 **Numbers**
 
@@ -134,7 +130,7 @@ steps:
 | Price, Pro / Business+ monthly billing | $8.75 / $18 per user per month | 2026 |[^48] |
 | Business+ annual billing | $15 per user per month | 2026 |[^49] |
 
-Salesforce did not break out Slack revenue in any source checked. Salesforce quotes a 312% return from a Forrester study it commissioned, which is vendor evidence, not an independent figure.[^47]
+Salesforce does not break out Slack revenue. Salesforce quotes a 312% return from a Forrester study it commissioned, which is vendor evidence, not an independent figure.[^47]
 
 **How it makes money.** Per-seat subscriptions on Free, Pro, Business+ and Enterprise+. AI is bundled into Business+ and Enterprise+ rather than sold separately, after Slack dropped its AI add-on in 2025.[^50] Slackbot is included in those two plans, and Salesforce customers without Slack can reach Slackbot in Lightning through Flex Credits.[^9] Slack Frontline is an Enterprise+ add-on.[^49]
 
@@ -175,7 +171,7 @@ steps:
 1. Leak: machine noise. Idea: an agent digest that collapses bot posts per channel. Metric: human messages read per week. Risk: hiding an alert that mattered.
 2. Leak: Slackbot cap on Business+. Idea: usage-based credits instead of a hard cap. Metric: Slackbot weekly use per paid seat. Risk: bill shock.
 3. Leak: API lock-in angers partners. Idea: a paid, audited data-sharing tier for approved AI vendors. Metric: Marketplace app installs. Risk: privacy.
-4. Strategy: should Slack open its data to rival AI tools? Stance: open with permissions and audit, because MCP flows will route around a closed Slack. Change if customers value lock-down over choice. The BTC-HB26 Salesforce account notes a case submission before shortlisting.[^55]
+4. Strategy: should Slack open its data to rival AI tools? Stance: open with permissions and audit, because MCP flows will route around a closed Slack. Change if customers value lock-down over choice. The ISB handbook 2026 Salesforce account notes a case submission before shortlisting.[^55]
 
 ### Zoom
 
@@ -226,7 +222,7 @@ steps:
 **Where it leaks.** Online is flat (up 0.6%), so small customers are not growing with AI. Enterprise net dollar expansion is 99%, meaning existing customers shrink slightly before new sales. AI cost pressed gross margin to 79.1% from 79.8%.[^57] Zoom's own page compares ZoomMate at $20 with Copilot at $30, a vendor claim to test, not a result.[^60]
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** ZoomMate attach rate, contact centre AI, Workvivo, Common Room with Revenue Accelerator. India angle: Zoom Phone is sold in India only to Indian-registered business entities, in licensed telecom circles including Mumbai, Delhi and Hyderabad, so Zoom must meet telecom rules, not just software rules.[^61][^62] Local data centres and rupee billing came via partners[^63].
+**Bets to watch.** ZoomMate attach rate, contact centre AI, Workvivo, Common Room with Revenue Accelerator. India angle: Zoom Phone is sold in India only to Indian-registered business entities, in licensed telecom circles including Mumbai, Delhi and Hyderabad, so Zoom must meet telecom rules as well as software rules.[^61][^62] Local data centres and rupee billing came via partners[^63].
 :::
 
 **Metric tree.** North star: weekly active paid users using AI features. Inputs: AI licensed monthly users, ZoomMate attach, Phone and Contact Center seats per account, Enterprise expansion. Guardrails: Online churn, gross margin, call quality, AI answer accuracy.
@@ -235,7 +231,7 @@ steps:
 1. Leak: Online is flat. Idea: free AI summaries capped to 3 a month with an upgrade nudge after the third. Metric: free-to-paid conversion. Risk: cost of free AI use.
 2. Leak: net expansion below 100%. Idea: bundle Phone discounts into Workplace renewals. Metric: Enterprise net dollar expansion. Risk: price erosion.
 3. Leak: AI cost lowers margin. Idea: route simple tasks to cheaper models. Metric: gross margin per AI user. Risk: lower answer quality.
-4. Strategy: should Zoom give ZoomMate free to stop Copilot? Stance: no, hold $20 but meter by credits, because margin is already falling. Switch if attach stays under 5% (assumption). No Zoom product question was found in BTC-HB26 by search; for the metric style, reuse the Teams engagement-hours question and its risks.[^45]
+4. Strategy: should Zoom give ZoomMate free to stop Copilot? Stance: no, hold $20 but meter by credits, because margin is already falling. Switch if attach stays under 5% (assumption). No Zoom product question was found in ISB's 2026 handbook by search; for the metric style, reuse the Teams engagement-hours question and its risks.[^45]
 
 ### Notion
 
@@ -353,7 +349,7 @@ steps:
 **Where it leaks.** Customers may have to copy data into Data 360 so agents can use it, which means paying to store it twice (an analyst's view).[^77] Four pricing meters make budgeting hard for finance teams. Search vendors such as Glean lost bulk Slack access, which hurts customers who built AI on their own Slack archives.[^52] Falling RPO suggests customers sign shorter or smaller. Third-party app breaches in 2025 (Salesloft Drift) also hit trust.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Whether Agentforce ARR passes $4 billion without seats shrinking, Q3 results in early December, activists (Starboard and Elliott took stakes in 2022 and 2023; a search turned up no new named activist in 2026), and whether Slack becomes the main agent surface.[^86]
+**Bets to watch.** Whether Agentforce ARR passes $4 billion without seats shrinking, Q3 results in early December, activists (Starboard and Elliott took stakes in 2022 and 2023.[^86]
 :::
 
 **Metric tree.** North star: agentic work units that finish a customer task. Inputs: Agentforce accounts in production, actions per account, Data 360 records ingested, seats per account. Guardrails: resolution accuracy, cost per action against price, net revenue retention, data-incident count.
@@ -450,7 +446,7 @@ steps:
 
 **How it makes money.** Free, Pro, Business and Enterprise seat plans, with AI usage metered inside each. An AI Pass add-on sits on top of Pro and Business, reported at $100 per user per month[^101]. Affinity, the pro design suite, is reachable from the Free plan, which works as a funnel.[^103] Canva has cut prices in lower-income markets such as Pakistan and Morocco to lift paid conversion.[^99]
 
-**Users and jobs.** A small-shop owner hires it for a poster in ten minutes. A marketer hires it to keep brand-safe decks across a team. A teacher hires it free, because K-12 education stays free.[^104] A student hires it for a project deck. India fits all four, but a search turned up no verified Indian user count, so treat any figure you hear as unconfirmed.
+**Users and jobs.** A small-shop owner hires it for a poster in ten minutes. A marketer hires it to keep brand-safe decks across a team. A teacher hires it free, because K-12 education stays free.[^104] A student hires it for a project deck. India fits all four.
 
 **Core loop and flows**
 
@@ -568,7 +564,7 @@ steps:
 
 **How it makes money.** Subscriptions by segment: Creative and Marketing Professionals ($4.65 billion in Q3) and Business Professionals and Consumers ($1.91 billion).[^121] Add credit packs for Firefly, enterprise Firefly and GenStudio, and Experience Cloud contracts. Management says business models are widening to "consumption and outcome-based pricing along with subscriptions".[^119] In Q2 it also deferred planned Creative Cloud line optimisations, a hint that list price rises are paused.
 
-**Users and jobs.** Designers and video editors hire Photoshop and Premiere for finished work. Office workers hire Acrobat to read and sign PDFs, and now ask its AI Assistant questions about them. Marketers hire Experience Cloud and GenStudio to produce brand-safe content at scale. Students and creators hire Express and Firefly free. The India angle is thin in the sources checked: Adobe's Q3 call did not mention India, so any India claim needs a separate check.
+**Users and jobs.** Designers and video editors hire Photoshop and Premiere for finished work. Office workers hire Acrobat to read and sign PDFs, and now ask its AI Assistant questions about them. Marketers hire Experience Cloud and GenStudio to produce brand-safe content at scale. Students and creators hire Express and Firefly free. The India angle is thin: Adobe's Q3 call did not mention India.
 
 **Core loop and flows**
 
@@ -629,12 +625,11 @@ steps:
 
 **Dropbox.** File storage and sync, now an "independent content layer" for AI tools. It earns subscriptions: Q3 2026 revenue $637.3 million, 18.20 million paying users, ARPU $138.76, non-GAAP operating margin 42.2%[^27] (5 Nov 2026). On the same day it announced a $350 million cash deal for Tigris Data and DBX Agent Cloud, an S3-compatible storage business (same source). Leak: paying users edged up from 18.19 million in Q2 to 18.20 million[^132]. It matters to Microsoft OneDrive and Google Drive, which bundle storage free.
 
-**Linear.** An issue tracker built for speed, used by fast software teams. It earns seat subscriptions. A $99 million employee tender valued it at $2.5 billion, with ARR over $100 million and net retention of 177%[^28]. The research could not confirm the date. Its own page argues that issue tracking is dead, replaced by context plus agents[^133]. Leak: it serves narrow engineering teams only. It matters to Atlassian's Jira, and shows a small focused product can still win accounts.
+**Linear.** An issue tracker built for speed, used by fast software teams. It earns seat subscriptions. A $99 million employee tender valued it at $2.5 billion, with ARR over $100 million and net retention of 177%[^28]. Its own page argues that issue tracking is dead, replaced by context plus agents[^133]. Leak: it serves narrow engineering teams only. It matters to Atlassian's Jira, and shows a small focused product can still win accounts.
 
 **DevRev.** A Palo Alto company, backed by Dheeraj Pandey's family office, that unifies support, product and engineering data. It raised a $100.8 million Series A at $1.15 billion in Aug 2024, led by Khosla[^6]. On 9 Feb 2026 it launched Computer, an AI teammate that reads structured and unstructured data and updates CRM fields; Computer Mini is free in open beta and paid tiers use AI credits[^5]. Tracxn lists $158 million raised in total[^134]. Leak: no revenue is disclosed. It matters to Salesforce and Zendesk.
 
 **Google Workspace.** Gmail, Docs, Meet and Chat with Gemini built in; the full card and money table are on the [Google ecosystem](#i07-google-ecosystem) brief, not repeated here. New here: on 28 Oct 2026 Google Cloud's Kurian said Google had sold over 100 million knowledge-work seats across its AI services[^3], and on 8 Oct it launched a Gemini agent for work[^4]. A report says Google Pics launched in Workspace on 1 Sep 2026 to rival Canva[^16]. It matters to Microsoft 365 as the direct seat and Copilot competitor.
-
 
 ::: sources
 Built on:

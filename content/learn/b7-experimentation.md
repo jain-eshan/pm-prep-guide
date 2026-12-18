@@ -9,7 +9,7 @@ status: researched-unchecked
 as_of: 2026-10-29
 edited: 2026-12-18
 answer_status: draft
-summary: Design an A/B test from hypothesis to rollout, judge a mixed result, and say when a test is the wrong tool.
+summary: Design an A/B test from hypothesis to rollout, decide what to do with a mixed result, and say when you wouldn't run a test at all.
 prereqs: [b6-metrics]
 group: question-types
 question_type: experimentation
@@ -19,24 +19,24 @@ tags: [ab-testing, experiments, hypothesis, sample-size, guardrails, rollout, de
 
 # Experimentation and A/B testing
 
-After this page you can answer "how would you test this?" and "the result is mixed, do we ship?" out loud, with the sizing and the checks behind your answer. Reading takes about 20 minutes; the practice prompts at the end fill a week.
+"We'll A/B test it" is an easy thing to say, and the interviewer will usually ask how. Or they'll give you a mixed result and ask if you'd ship. This page helps you answer both out loud, with the sizing and the checks behind your answer. It takes about 20 minutes to read, and the practice prompts at the end fill a week.
 
 ::: try
 **Test yourself first.** You ran a two-week A/B test of a redesigned home feed on a food delivery app. Time spent in the app is up 2%. Revenue per user is down 1%. Your manager asks, "So, do we ship?" Take 60 seconds and write the first three questions you would ask before answering.
 
-The worked answer below returns to this exact result, so keep your note.
+The worked answer below uses this exact result, so keep your note.
 :::
 
 ## What the interviewer is testing
 
-An A/B test shows two versions to two groups of users chosen at random, and answers one narrow question: did this change cause that number to move? Everything else protects that claim. Tests matter because meeting rooms are poor at picking winners. Ronny Kohavi, who ran experimentation at Bing, describes a small change to how ad titles were shown that sat unloved in the backlog for months.[^1] When an engineer finally tested it, revenue rose about 12%, worth around $100 million.[^2] The reverse is more common: he reports that about two thirds of ideas at Microsoft failed to improve their target metric, around 85% at Bing and 92% at Airbnb.[^3]
+An A/B test shows two versions to two groups of users chosen at random, and answers one narrow question: did this change cause that number to move? The rest of the method is there to make sure you can believe the answer. We need tests because people in meeting rooms are poor at picking winners. Ronny Kohavi, who ran experimentation at Bing, describes a small change to how ad titles were shown that was left in the backlog for months.[^1] When an engineer finally tested it, revenue rose about 12%, worth around $100 million.[^2] The reverse is more common: he reports that about two thirds of ideas at Microsoft failed to improve their target metric, around 85% at Bing and 92% at Airbnb.[^3]
 
 What gets scored:[^4][^5]
-- **A hypothesis with a reason,** where "let's test the button" has none.
-- **The setup stated first:** what you randomise, the main metric, and the guardrails (numbers that must not get worse).
-- **Doubt about a "significant" result,** which can be wrong or not worth shipping.
+- **A hypothesis with a reason.** "Let's test the button" doesn't have one.
+- **The setup, stated first.** You say what you randomise, the main metric, and the guardrails (numbers that must not get worse).
+- **Doubt about a "significant" result.** It can be wrong, or not worth shipping.
 - **Knowing when not to test,** and what to do instead.
-- **Calm on a mixed result,** asking what the business wants most.
+- **Staying calm on a mixed result.** You ask what the business wants most.
 
 ## The approach
 
@@ -55,7 +55,7 @@ steps:
 
 ### 1. Write the hypothesis
 
-Give four parts: the change, the metric, the expected size and the reason. "If we change the homepage button from blue to orange, click-through rises 10%, because the new colour has higher contrast." "Changing the button will improve clicks" has no size and no reason, so nothing can prove it wrong.[^6] The reason also tells you what else should move, and where to look if it does not.
+Give four parts: the change, the metric, the expected size and the reason. "If we change the homepage button from blue to orange, click-through rises 10%, because the new colour has higher contrast." Compare that with "Changing the button will improve clicks", which has no size and no reason, so nothing can prove it wrong.[^6] The reason also tells you what else should move, and where to look if it doesn't.
 
 ::: say
 "My hypothesis is that showing the cart total earlier raises checkout completion by 3%, because fewer people are surprised at the last step."
@@ -63,7 +63,7 @@ Give four parts: the change, the metric, the expected size and the reason. "If w
 
 ### 2. Choose what you randomise
 
-Usually it is the user, so one person sees one version for the whole test. If you randomise page views, the same person flips between versions and muddies both groups. Some changes need a bigger unit, such as a city, a store, a group of drivers or a company account. The unit decides whether your two groups are independent.
+Usually it's the user, so one person sees one version for the whole test. If you randomise page views, the same person flips between versions and muddies both groups. Some changes need a bigger unit, such as a city, a store, a group of drivers or a company account. Get this right, because the unit decides whether your two groups are independent.
 
 ::: say
 "I'll randomise by user ID, and each user stays in one group for the whole test."
@@ -71,9 +71,9 @@ Usually it is the user, so one person sees one version for the whole test. If yo
 
 ### 3. Fix the metrics
 
-Pick one **primary metric** that decides success, and a few guardrails such as complaints, payment success or page speed. The IIM Ahmedabad book calls a guardrail a counter-metric: if you test a change to raise ad clicks, watch session length and block rate.[^6] Kohavi wants one agreed overall measure, and warns when a room cannot agree which direction is good. His example is a support site that chose time on site: half the room read more time as good and half as bad.[^7]
+Pick one **primary metric** that decides success, and a few guardrails such as complaints, payment success or page speed. The IIM Ahmedabad book calls a guardrail a counter-metric: if you test a change to raise ad clicks, watch session length and block rate.[^6] Kohavi wants one agreed overall measure, and warns about rooms that can't agree which direction is good. His example is a support site that chose time on site, where half the room read more time as good and half as bad.[^7]
 
-Choose the pairs before the test. One ISB course on software product management pairs daily active users with uninstalls, orders with margin per order, and tickets closed with repeat contacts.[^8] It warns that targets get gamed: a support chat that closes itself after 4 idle minutes "closes" more tickets and helps nobody. An Exponent course adds a middle tier of early signs that the main metric is moving for the right reason, and advises against star ratings as a primary metric, since few people rate and ratings measure opinion.[^9] [Metrics](#b6-metrics) covers how to choose.
+Choose the pairs before the test. One ISB course on software product management pairs daily active users with uninstalls, orders with margin per order, and tickets closed with repeat contacts.[^8] It warns that people game targets. A support chat that closes itself after 4 idle minutes "closes" more tickets and helps nobody. An Exponent course adds a middle tier of early signs that the main metric is moving for the right reason. It also advises against star ratings as a primary metric, since few people rate and ratings measure opinion.[^9] [Metrics](#b6-metrics) covers how to choose.
 
 ::: say
 "Primary metric is completed orders per user. Guardrails are complaints and payment success, and either one falling stops us."
@@ -81,7 +81,7 @@ Choose the pairs before the test. One ISB course on software product management 
 
 ### 4. Size the test
 
-The **minimum detectable effect (MDE)** is the smallest change you care to be able to see. **Power**, usually 80%, is the chance the test catches an effect of that size if it is real. Smaller effects need far more users: halve the MDE and you need about four times as many.
+The **minimum detectable effect (MDE)** is the smallest change you want to be able to see. **Power**, usually 80%, is the chance the test catches an effect of that size if it is real. Smaller effects need far more users, so if you halve the MDE you need about four times as many.
 
 Say 5% of visitors complete checkout today. With the standard two-group formula, at a 5% significance level and 80% power:
 
@@ -91,29 +91,28 @@ Say 5% of visitors complete checkout today. With the standard two-group formula,
 | 5% | 5.25% | about 122,000 | about 244,000 |
 | 2% | 5.1% | about 753,000 | about 1.5 million |
 
+At 8,000 eligible users a day, 62,000 takes about 8 days, and I'd still run two full weeks to cover weekdays and weekends. Kohavi's rule of thumb is similar: seeing a 5% change on a retail site takes around 200,000 users, so a startup should hunt for 5 to 10% effects.[^10][^11] Check the window too, because someone who arrives on Friday and buys on Wednesday must fall inside it.[^12]
 
-At 8,000 eligible users a day, 62,000 takes about 8 days, and you still run two full weeks to cover weekdays and weekends. Kohavi's rule of thumb points the same way: seeing a 5% change on a retail site takes around 200,000 users, so a startup should hunt for 5 to 10% effects.[^10][^11] Check the window too: someone who arrives on Friday and buys on Wednesday must fall inside it.[^12]
-
-When traffic is thin, Elena Verna has a plain rule: "if we cannot collect the sample size in the month, we shouldn't test it, period."[^13] Ship it, compare before with after, and keep a way to roll back.
+If you don't have much traffic, Elena Verna has a plain rule: "if we cannot collect the sample size in the month, we shouldn't test it, period."[^13] Ship it, compare before with after, and keep a way to roll back.
 
 ::: say
 "At a 5% baseline, seeing a 5% relative lift needs about 122,000 users per group. Do we have that in a few weeks?"
 :::
 
-For a rough guide to exposure, the Exponent course suggests 1 to 5% of eligible users for a global consumer app and 20 to 50% or more for a regional one, over 2 to 3 weeks.[^9] Treat these as starting points and do the arithmetic.
+For a rough guide to exposure, the Exponent course suggests 1 to 5% of eligible users for a global consumer app and 20 to 50% or more for a regional one, over 2 to 3 weeks.[^9] I'd start from those numbers and then do the arithmetic for your own product.
 
 ### 5. Check the test was sound
 
-Do this before you read the result.
+Do this before you read the result. Here's what can go wrong.
 
-- **Run an A/A test** on new tooling: two identical groups, which should look the same.[^14]
-- **No peeking.** Stopping the moment the numbers turn green inflates false wins. Kohavi says watching in real time can push a 5% error rate to about 30%.[^15]
-- **Sample ratio mismatch (SRM).** You planned 50/50 and got something else. On a million users, 502,000 against 498,000 looks fine, yet the chance of that gap by luck is below 1 in 10,000. Assignment, logging or bots are broken. Kohavi's team found this in about 8% of Microsoft experiments.[^16][^17]
-- **Too many metrics.** With 20 independent metrics at 5%, the chance that at least one looks significant by luck is about 64%. Name the primary first.
-- **Novelty.** People poke at new things, so early lifts fade, and some resist change and then adapt. Run until the curve flattens.
+- **New tooling.** Run an A/A test on it first: two identical groups, which should look the same.[^14]
+- **Peeking.** If you stop the moment the numbers turn green, you'll get more false wins. Kohavi says watching in real time can push a 5% error rate to about 30%.[^15]
+- **Sample ratio mismatch (SRM).** You planned 50/50 and got something else. On a million users, 502,000 against 498,000 looks fine, yet the chance of that gap by luck is below 1 in 10,000. It means assignment, logging or bots are broken. Kohavi's team found this in about 8% of Microsoft experiments.[^16][^17]
+- **Too many metrics.** With 20 independent metrics at 5%, the chance that at least one looks significant by luck is about 64%. That's why you name the primary first.
+- **Novelty.** People poke at new things, so early lifts fade. Others resist a change and then adapt. Run until the curve flattens.
 - **Spillover.** If treated users affect the control group, say by taking the same drivers, randomise by city or time block.[^18]
 - **Too good to be true.** Normal experiments move a metric by under 1%, Kohavi says, so a 10% jump should make you "hold the celebratory dinner" and look for a bug.[^19]
-- **Logging.** The course's warning: "You can add an event next week, never a property to last week." Tag each user's group from day one.[^8]
+- **Logging.** Tag each user's group from day one. The course's warning is "You can add an event next week, never a property to last week."[^8]
 
 ::: say
 "Before I read anything: was the split what we planned, and did it run its full length?"
@@ -121,13 +120,13 @@ Do this before you read the result.
 
 ### 6. Read a range and a practical size
 
-A **p-value** is the chance of seeing a gap this large if the change did nothing. **Statistical significance** means that chance is small. It says nothing about whether the effect is worth having. Read the **interval**, the range of effect sizes the data allows, and ask whether its gloomy end still pays for the change. A test on 3,000 users can show +8% with an interval from -4% to +20%.
+A **p-value** is the chance of seeing a gap this large if the change did nothing. **Statistical significance** means that chance is small. Neither tells you whether the effect is worth having. For that, read the **interval**, the range of effect sizes the data allows, and ask whether the change would still pay for itself at the low end. A test on 3,000 users can show +8% with an interval from -4% to +20%.
 
 Netflix tested next-day DVD delivery because customers said they wanted it. Gibson Biddle says retention rose by a tiny, measurable amount worth about $1 million, while the extra stock would have cost about $5 million.[^20]
 
-A p below 0.05 also does not mean a 95% chance the effect is real. When most ideas fail, false wins pile up. Kohavi says that in Airbnb search, where about 8% of ideas worked, such a result had a 26% chance of being false. Demand a stricter threshold for surprising claims, and rerun big wins.[^21]
+A p below 0.05 also does not mean a 95% chance the effect is real. When most ideas fail, false wins pile up. Kohavi says that in Airbnb search, where about 8% of ideas worked, such a result had a 26% chance of being false. So ask for a stricter threshold when a claim is surprising, and rerun big wins.[^21]
 
-Treat segments as questions for the next test. A lift found only among iPhone users in Pune, after a flat result, is a guess to check.
+If you find something interesting in one segment, save it for the next test. A lift found only among iPhone users in Pune, after a flat result, is a guess to check.
 
 ::: say
 "The lift is real but small. At the low end of the range it wouldn't pay for the running cost, so I'd hold."
@@ -135,7 +134,7 @@ Treat segments as questions for the next test. A lift found only among iPhone us
 
 ### 7. Decide, ramp and write it down
 
-Place a clean result on two axes: did the primary metric move, and are the guardrails healthy?
+Once you have a clean result, I'd ask two questions: did the primary metric move, and are the guardrails healthy?
 
 ```diagram
 type: matrix
@@ -150,11 +149,11 @@ items:
   - LinkedIn photo at signup | 0.68 | 0.3
 ```
 
-Interviews live in the trade-off corner. Choose in line with the company's current objective, and ask what it is: if it needs profit this quarter, protect revenue; if it wants engagement, take engagement.[^22]
+Interviewers mostly ask about the trade-off corner, where the metric went up and a guardrail got hurt. Choose in line with the company's current objective, and ask what it is. If it needs profit this quarter, protect revenue. If it wants engagement, take engagement.[^22]
 
-A win is not yet a launch. Ramp in stages, such as 1%, 5%, 25%, 50% and 100%, checking guardrails at each. Keep a **holdout**, say 1 to 5% of users who never get the feature, for weeks or months, because two weeks cannot show long-run retention. Write the stop rule before you look: "If [metric] is below [x] by [date], we [action]."[^8] Then record the hypothesis, the result and what you now believe, including for a loss.[^6]
+Don't launch to everyone as soon as you win. Ramp in stages, such as 1%, 5%, 25%, 50% and 100%, checking guardrails at each. Keep a **holdout**, say 1 to 5% of users who never get the feature, for weeks or months, because two weeks cannot show long-run retention. Write the stop rule before you look: "If [metric] is below [x] by [date], we [action]."[^8] Then record the hypothesis, the result and what you now believe, even when the test loses.[^6]
 
-If two experienced people with this data would disagree, say so, give the best case for each side, weigh which mistake is costlier and easier to undo, and commit with a condition that reverses you.[^9]
+Sometimes two experienced people could look at this data and disagree. If so, say it, and give the best case for each side. Weigh which mistake is costlier and easier to undo, then commit, and say what would make you reverse.[^9]
 
 ::: say
 "I'll ramp with a holdout, and if the guardrail is below its line after two weeks, we roll back."
@@ -162,11 +161,11 @@ If two experienced people with this data would disagree, say so, give the best c
 
 ### When not to test
 
-Check four things first. Can you reach the sample in about a month? Can users be split without affecting each other? Can you undo the change cheaply? Is the decision big enough to be worth the cost? A "no" points to a before-and-after comparison, a test by city or time block, a careful staged rollout, or simply shipping behind a switch. Ramesh Johari, who believes in experiments, still says you "can't experiment your way out of everything", because teams that test everything drift to small ideas.[^23]
+Check four things first. Can you reach the sample in about a month? Can users be split without affecting each other? Can you undo the change cheaply? Is the decision big enough to be worth the cost? If any answer is "no", you could do a before-and-after comparison, a test by city or time block, a careful staged rollout, or simply ship behind a switch. Ramesh Johari, who believes in experiments, still says you "can't experiment your way out of everything", because teams that test everything drift to small ideas.[^23]
 
 ## Worked answer
 
-The prompt is the one you tried: a redesigned food delivery home feed, two weeks, time in app up 2%, revenue per user down 1%.
+This is the prompt you tried: a redesigned food delivery home feed, two weeks, time in app up 2%, revenue per user down 1%.
 
 ::: example title="Worked answer: Engagement +2%, revenue -1%. Ship?"
 **Interviewer:** Do we ship?
@@ -174,7 +173,7 @@ The prompt is the one you tried: a redesigned food delivery home feed, two weeks
 **Candidate:** Not yet. First, can I trust the result? Was the split what we planned, and did the test run its planned length?
 
 ::: why
-A broken split or a peeked result makes every later number meaningless.
+If the split is broken or someone peeked, none of the later numbers mean anything.
 :::
 
 **Interviewer:** The split is clean and it ran two full weeks.
@@ -186,7 +185,7 @@ A broken split or a peeked result makes every later number meaningless.
 **Candidate:** Revenue per exposed user is the share who order, times orders per ordering user, times order value. If the share who order is down, the feed distracts people from ordering and I'd worry. If only order value is down, that's easier to fix. I'd also check orders per session.
 
 ::: why
-Splitting the number turns a mixed result into something you can check.
+Once you split the number, a mixed result becomes something you can check.
 :::
 
 **Candidate:** Is the revenue drop distinguishable from zero? A 1% fall with a range of -3% to +1% would not be proof of harm.
@@ -200,20 +199,20 @@ Splitting the number turns a mixed result into something you can check.
 **Candidate:** Fair. So I can't count the time as a win yet. Before extending on that basis, I'd compare time to first order and orders per session between the groups. If people take longer to order or order less per session, the extra time is friction: I'd stop and fix the feed, growth phase or not. If ordering is as quick as before and they browse more, I keep the test at its current split for two more weeks to narrow the revenue range, watching order completion and complaints. I stop if the whole range sits below -1.5% after four weeks, or if the share who order falls. If we ramp, I keep a holdout to check that the extra engagement does bring people back.
 
 ::: why
-The challenge changed the plan: a new check now comes before the extension, with a result that would end it.
+The interviewer's challenge changed the plan. There's a new check before the extension, and a result that would end the test.
 :::
 :::
 
-Compare with your three questions. Did one ask whether the result could be trusted?
+Now go back to your three questions. Did one ask whether the result could be trusted?
 
 ## Weak vs strong
 
 | Weak | Strong |
 |---|---|
 | "We'll A/B test it and see what wins" | States a hypothesis with a reason and an expected size |
-| Randomises "traffic" | Names the unit and says why |
+| Randomises "traffic" | Says what the unit is and why |
 | Watches whatever turns green | Picks one primary metric and guardrails first |
-| Reads the p-value only | Reads the range and its practical size |
+| Reads only the p-value | Reads the range, and asks if the effect is big enough to matter |
 | Ships to everyone on a win | Ramps in stages with a holdout |
 
 ## Mistakes to avoid
@@ -223,41 +222,41 @@ Compare with your three questions. Did one ask whether the result could be trust
 :::
 
 ::: trap
-**Reading past a broken split.** You see 50.4% against 49.6% on a large test and move on. **Fix:** test the ratio first, and debug before you read metrics.[^16]
+**Reading past a broken split.** You see 50.4% against 49.6% on a large test and carry on. **Fix:** test the ratio first, and debug before you read metrics.[^16]
 :::
 
 ::: trap
-**Fishing across segments.** With enough cuts, something always lights up. **Fix:** name the segments before the test and treat late finds as new hypotheses.
+**Fishing across segments.** If you cut the data enough ways, something will look like a win. **Fix:** name the segments before the test and treat late finds as new hypotheses.
 :::
 
 ::: trap
-**Calling a flat result a failure.** A flat test can be fine if you wanted the change for simplicity or cost. **Fix:** say what you learned and will do next. Johari argues that teams should count learning as a win.[^24]
+**Calling a flat result a failure.** A flat test can be fine if you wanted the change for simplicity or cost. **Fix:** say what you learned and what you'll do next. Johari argues that teams should count learning as a win.[^24]
 :::
 
 ::: trap
-**Testing everything.** A typo fix does not need a month, and patients' care should not be split at random. **Fix:** run the four checks, and use a pilot or interviews for changes you cannot undo.[^23]
+**Testing everything.** A typo fix does not need a month, and you shouldn't split patients' care at random. **Fix:** run the four checks, and use a pilot or interviews for changes you cannot undo.[^23]
 :::
 
 ## When the question changes
 
-- **Marketplaces and delivery apps.** Buyers and suppliers share a limited pool, so splitting users leaks. Randomise by city, zone or time slice (a "switchback" flips the same area between versions), and measure both sides.[^18]
-- **B2B (business to business).** Colleagues talk, so randomise by company account. Samples are small: expect long tests, larger effects or staged rollouts with interviews.
+- **Marketplaces and delivery apps.** Buyers and suppliers share a limited pool, so if you split by user, one group affects the other. Randomise by city, zone or time slice (a "switchback" flips the same area between versions), and measure both sides.[^18]
+- **B2B (business to business).** Colleagues talk, so randomise by company account. You won't have many, so expect long tests, larger effects or staged rollouts with interviews.
 - **Thin traffic, Tier 2 and 3 India.** Compare before with after and keep a rollback, knowing that anything else that changed gets credited to you.[^13] Where you can, compare similar towns or clinics.
-- **Healthcare.** Never randomise care that could harm. Test what surrounds it, such as reminder timing or booking flow, with safety escalation as a hard guardrail and clinicians reviewing.
-- **AI features.** A test shows behaviour, and it cannot tell you whether answers are right. Check quality on a fixed set first, then test live with cost per request and response time as guardrails. The ISB course gives an example where a model that won a public benchmark raised handovers to a human from 18 to 42 percent.[^25] See the [evals lab](#t3-lab-evals).
+- **Healthcare.** Never randomise care that could harm. Test what's around it, such as reminder timing or booking flow, with safety escalation as a hard guardrail and clinicians reviewing.
+- **AI features.** A test tells you how people behave, but it can't tell you whether the answers are right. Check quality on a fixed set first, then test live with cost per request and response time as guardrails. The ISB course gives an example where a model that won a public benchmark raised handovers to a human from 18 to 42 percent.[^25] See the [evals lab](#t3-lab-evals).
 
 ## Practise
 
-**Time box.** Two minutes out loud for "how would you test this?": hypothesis, unit, metrics, sample and duration, validity checks, decision. Then take one twist, such as a mixed result or "we only have 3,000 users".
+**Time box.** Take two minutes out loud for "how would you test this?" and cover the hypothesis, unit, metrics, sample and duration, validity checks and decision. Then try one twist, such as a mixed result or "we only have 3,000 users".
 
-**Score yourself.** Score each row from 1 to 5. Any row below 3 is your next drill.
+**Score yourself.** Score each row from 1 to 5. If a row is below 3, practise that next.
 
 | Criterion | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Hypothesis | "We'll test the new design." | A change, a metric, a size and a reason. |
 | Unit and size | "Split the traffic for two weeks." | "By user; 5% baseline, 5% relative lift, about 122,000 per group." |
 | Validity | "Wait for green." | Checks the split, fixes the duration, names the primary metric first. |
-| Decision | "Ship the winner." | "Commit, ramp with a holdout, and here is what reverses me." |
+| Decision | "Ship the winner." | "Commit, ramp with a holdout, and here's what would make me reverse it." |
 
 **Prompts, easy to hard.**
 1. **A team claims a Buy Now button in the cart gave a 14 percent lift. What would you check and add?** Trains critique. (IIMA ProdMan PrepBook 2025-26, p.49)
@@ -285,7 +284,7 @@ A: Run a sample ratio test. A gap that size is suspicious, so find the bug befor
 Q: A product has 1,500 weekly users and a new onboarding. What do you do?
 A: A test would take months. Ship behind a switch, compare before with after, talk to five to ten users and keep a rollback.
 Q: Engagement is up and revenue is down. What comes first?
-A: Check validity and definitions, split revenue into its parts, read the range, then ask what the company is optimising.
+A: Check validity and definitions, split revenue into its parts, read the range, then ask what the company wants most this quarter.
 :::
 
 ## Go deeper
@@ -295,7 +294,7 @@ A: Check validity and definitions, split revenue into its parts, read the range,
 - [Lenny's Podcast, Ronny Kohavi](https://www.youtube.com/watch?v=hEzpiDuYFoE&t=3651s), from 01:00:51: why surprising results are usually bugs, and how often ideas fail.
 - [Lenny's Podcast, Elena Verna](https://www.youtube.com/watch?v=IHwS2By9UKM&t=4072s), from 01:07:52: what to do when you lack the traffic.
 - [Lenny's Podcast, Ramesh Johari](https://www.youtube.com/watch?v=BVzTfsUMaK8&t=2449s), from 00:40:49: marketplace experiments and the limits of testing.
-- [exp-platform.com](https://exp-platform.com/abtestingintuitionbusters): Microsoft's "A/B testing intuition busters" paper, for how results mislead.
+- [exp-platform.com](https://exp-platform.com/abtestingintuitionbusters): Microsoft's "A/B testing intuition busters" paper, on how results can mislead you.
 - [Experiment statistics](#r4-metrics-and-formulas~experiment-statistics) and [A/B result readout](#r4-metrics-and-formulas~a-b-result-readout): the maths and a readout layout.
 - [CUPED](#r4-metrics-and-formulas~cuped): a way to cut noise so a smaller product can still test.
 

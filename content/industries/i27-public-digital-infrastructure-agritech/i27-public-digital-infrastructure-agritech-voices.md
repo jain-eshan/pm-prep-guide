@@ -19,10 +19,6 @@ tags: [industry-playbook, govtech-public-rails-and-agritech]
 
 Part of the [Public digital infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Voices and operators {ref}
 
 Nilekani's item is a slide deck, not a transcript. Quotes are exact and short; the rest is paraphrase.
@@ -34,7 +30,6 @@ Nilekani's item is a slide deck, not a transcript. Quotes are exact and short; t
 5. **Shashank Kumar, DeHaat CEO, and investors. Business Today, online 23 Jul 2026.** Kumar called DeHaat a crop-agnostic, service-agnostic platform spanning inputs, market access, warehousing, finance and insurance. Omnivore's Mark Kahn said "the death of agri-tech was greatly exaggerated". IIMA Ventures' Vipul Patel said farmers want results within one farming cycle. PM use: a three-line case for bundling and its adoption test.[^5]
 6. **Kartheeswaran KK, Ninjacart co-founder and CEO. Entrackr, 2 Jul 2026.** He said profit came from category and channel mix, buying closer to the farm, and data to cut wastage. Ninjacart claims EBITDA profit, took $6 million in a first tranche and plans a listing within two years; a company claim, no filing yet. PM use: the answer to "does B2B fresh work".[^6]
 7. **Anuj Rathi, Jupiter Money chief product officer. Lenny's Podcast, listed 7 Dec 2023; about 00:11 in the transcript.** He described India Stack as identity, payments and social-security layers that other apps build on. PM use: a founder-side line for any India-first product answer.[^7]
-
 
 ::: sources
 Built on:

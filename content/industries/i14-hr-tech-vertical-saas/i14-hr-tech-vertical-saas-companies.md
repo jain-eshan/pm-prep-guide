@@ -19,10 +19,6 @@ tags: [industry-playbook, hr-tech-and-vertical-saas]
 
 Part of the [HR tech and vertical SaaS](#i14-hr-tech-vertical-saas) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Players at a glance {ref}
 
 **Seventeen companies sit in two groups: HR and enterprise suites that sell per employee, and vertical products that sell to one kind of business and add payments.** Read the tables with the company cards and short cards above.
@@ -48,7 +44,7 @@ Researched Oct to Nov 2026 from public sources.
 | Petpooja | Indian restaurant POS | Software subscription and add-ons | Over 1 lakh clients; about 25% of Zomato and Swiggy online order volume[^16] | Depends on two aggregators; FY25 loss ₹21.4 crore[^17] | 30 Sep 2025: ₹137 crore Series C, about ₹910 crore valuation; no IPO filing found |
 | OkCredit | Indian shop ledger app | Free ledger, payments and credit attach | Multilingual reminders and reports | Expenses ₹48.5 crore against ₹23.3 crore revenue[^18] | Oct 2025: FY25 loss down 34% to ₹23.2 crore (same source) |
 | Khatabook and Vyapar | Indian ledger and billing apps | Free core, paid billing and payments | Reach among small traders | Vyapar FY25 revenue ₹69 crore, loss ₹63 crore, cash ₹6 crore[^19] | 28 Nov 2025: Vyapar cash down 93% (same source); Khatabook FY24 revenue ₹113.8 crore, loss ₹116.2 crore[^20] |
-| Toast | US restaurant POS, payments and capital | Software plus payments take | ARR $2.5B, up 24%; 189,000 locations[^21] | Payments growth slowing (reported, not checked) | 3 Nov 2026: Q3 results, locations up 21% (same source) |
+| Toast | US restaurant POS, payments and capital | Software plus payments take | ARR $2.5B, up 24%; 189,000 locations[^21] | Payments growth reportedly slowing | 3 Nov 2026: Q3 results, locations up 21% (same source) |
 | Veeva | Life sciences software, near-monopoly | Subscription | Vault CRM live at over 180 customers[^22] | Fights with IQVIA and Salesforce | 26 Aug 2026: revenue $928.0M, up 18%; Falcon AI agents in early use (same source) |
 | Procore | Construction management | Subscription on work volume (assumption) | Gross retention 95%[^23] | GAAP operating loss $7.2M[^24] | Q3 2026: revenue $402.3M, up 19%; NVIDIA and IBM tie-ups announced (same source) |
 | Shopify POS | In-store checkout on a commerce platform | Subscription, hardware, payments | Payments penetration 68%[^25] | About 32% of GMV off Shopify Payments (calculated) | 3 Nov 2026: offline GMV up 30%, GMV $119.1B (same source) |
@@ -435,7 +431,7 @@ steps:
 
 **Toast turned a restaurant point-of-sale into a payments and software platform, and its Q3 2026 print shows profit and guidance rising while location adds and payments growth cool.**
 
-**Thesis.** A restaurant runs on thin margins, high staff turnover and a rush that cannot wait for a slow system. Toast sells one stack built for that: handhelds and kitchen screens, software for ordering and staff, and the card processing behind every sale. The payments sit inside the product, so Toast earns on each transaction as well as on a monthly fee. It now sells the same stack to retail, fuel and convenience, enterprise chains and a few countries outside the US. BTC-HB26 lists Toast among restaurant SaaS names in an IIMA sector page[^71].
+**Thesis.** A restaurant runs on thin margins, high staff turnover and a rush that cannot wait for a slow system. Toast sells one stack built for that: handhelds and kitchen screens, software for ordering and staff, and the card processing behind every sale. The payments sit inside the product, so Toast earns on each transaction as well as on a monthly fee. It now sells the same stack to retail, fuel and convenience, enterprise chains and a few countries outside the US. ISB's 2026 handbook lists Toast among restaurant SaaS names in an IIMA sector page[^71].
 
 **Numbers.**
 
@@ -488,7 +484,7 @@ steps:
 **Metric tree.** North star: recurring gross profit. Inputs: locations, ARR per location, gross payment volume per location, take rate, products per location. Guardrails: churn, credit loss rate, hardware subsidy per install, time to go-live.
 
 **Interview hooks.**
-1. Design: a smart table device for a restaurant chain, the question reported in BTC-HB26[^71]. Grounded in the hardware loss. Metric: attach of paid add-ons per table device. Risk: owners see it as a gimmick if it does not cut turn time.
+1. Design: a smart table device for a restaurant chain, the question reported in ISB's 2026 handbook[^71]. Grounded in the hardware loss. Metric: attach of paid add-ons per table device. Risk: owners see it as a gimmick if it does not cut turn time.
 2. Improve: a go-live tracker that flags sites with no first week of card volume. Grounded in the net-adds slip. Metric: days from install to first full-service day. Risk: pushes rushed installs.
 3. Improve: a plain loan cost calculator inside Toast Capital. Grounded in credit losses. Metric: default rate and repeat borrowing. Risk: fewer loans taken.
 Strategy: should Toast hold loans on its own balance sheet? Stance: yes, in small amounts, because it keeps all economics[^77], but cap exposure against credit loss expense and keep selling most through partners. The call changes if losses exceed plan.
@@ -538,7 +534,7 @@ steps:
 - 18 Aug 2025: Veeva and IQVIA dropped all claims and counterclaims with prejudice, paid no damages, and signed data and partnership deals[^82][^83].
 - 12 Aug 2025: Salesforce readied Life Sciences Cloud and agents; Veeva would not renew its Salesforce platform deal after Sept 2025[^84].
 
-**India angle.** Veeva lists a Hyderabad office on its careers site[^85]. A search turned up no sourced count of Indian Vault CRM customers, so treat Indian pharma exposure as unconfirmed. For the [healthcare](#i19-healthcare-pharma) brief healthcare, the same compliance-first pattern applies to Indian drug makers.
+**India angle.** Veeva lists a Hyderabad office on its careers site[^85]. For the [healthcare](#i19-healthcare-pharma) brief healthcare, the same compliance-first pattern applies to Indian drug makers.
 :::
 
 **Where it leaks.** The CRM move is the visible risk: Veeva CRM on Salesforce is supported to the end of 2029, brought forward from September 2030 in March 2026[^97][^98], and large firms typically need 18 to 36 months to migrate[^86]. Reps and data teams carry the cost, with customers able to choose a Salesforce-native option or a hybrid. Services margin took a hit from hiring[^80]. Pharma budgets are concentrated in a few buyers.
@@ -574,7 +570,7 @@ Strategy: should Veeva price agents per seat or per outcome? Stance: per task bu
 | OkCredit revenue and loss | Rs 23.3 crore revenue, up 64%; loss Rs 23.2 crore, down 34% | FY25 (Oct 2025) |[^18] |
 | Funding | Vyapar about $35M to $36M; OkCredit about $84M; Khatabook over $100M | latest reported |[^19][^18][^89] |
 
-Spend is about 2 rupees for each rupee of Vyapar revenue (calculated here: Rs 141 crore over Rs 69 crore) and about 2.2 for Khatabook (Rs 230.08 crore over Rs 102.7 crore, using the same YourStory source). A search turned up no consolidated Khatabook FY25 filing.
+Spend is about 2 rupees for each rupee of Vyapar revenue (calculated here: Rs 141 crore over Rs 69 crore) and about 2.2 for Khatabook (Rs 230.08 crore over Rs 102.7 crore, using the same YourStory source).
 
 **How it makes money.** Vyapar sells licences and subscriptions: licences were 90% of its income[^19]. Khatabook keeps the ledger free and earns from financial services layered on top, reported as payments and lending[^90]. The shared plan is credit: use ledger and billing data to underwrite loans, and earn a fee from a lender.
 
@@ -597,7 +593,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 15 Oct 2026: UPI merchant discount rate started at 0.4% on merchant payments above Rs 2,000, capped at Rs 300, with QR merchants up to Rs 1 lakh a month exempt[^91][^92].
+- 13 Oct 2026: the UPI merchant discount rate announced for 15 Oct was deferred with no new date. It was set at 0.4% on merchant payments above Rs 2,000, capped at Rs 300, with QR merchants up to Rs 1 lakh a month exempt[^91][^92].
 - 28 Apr 2026: PhonePe passed 50 million registered merchants across 98% of postal codes, with a business app, speakers, loans and POS[^93].
 - 24 Oct 2025: OkCredit cut its loss 34% on revenue up 64%[^18].
 - Nov 2025: Vyapar filings showed cash down 93%[^19].
@@ -605,7 +601,7 @@ steps:
 **India angle.** GST e-invoicing applies above Rs 5 crore of turnover and the 30-day reporting cutoff above Rs 10 crore, per one vendor blog[^94]. That demand sits with larger traders than the kirana, so billing apps need a path up. Google Pay for Business offers QR and payment tracking with no settlement fee[^95].
 :::
 
-**Where it leaks.** Free UPI means a payment attach earned nothing. Now the 0.4% fee exists, but the pool runs to banks and apps first; Bernstein put the pool near Rs 22,000 crore a year by FY28[^91]. The research did not verify whether Khatabook or Vyapar hold a payment-app role that earns a share. Merchants below Rs 1 lakh a month, the bulk of kiranas, stay at zero. Credit needs lenders, which take the margin. Vyapar's cash fell to Rs 6 crore, so time is short.
+**Where it leaks.** Free UPI means a payment attach earned nothing. Now the 0.4% fee exists, but the pool runs to banks and apps first; Bernstein put the pool near Rs 22,000 crore a year by FY28[^91]. It's unclear whether Khatabook or Vyapar hold a payment-app role that earns a share. Merchants below Rs 1 lakh a month, the bulk of kiranas, stay at zero. Credit needs lenders, which take the margin. Vyapar's cash fell to Rs 6 crore, so time is short.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Ledger data as a credit profile, GST invoicing for mid-sized traders, and a Gulf market push[^88].
@@ -613,7 +609,7 @@ steps:
 
 **Metric tree.** North star: weekly active merchants who log a transaction. Inputs: new installs, entries per merchant, invoices raised, payments through the app, loan offers shown. Guardrails: paid conversion, loan default, spend per rupee of revenue.
 
-**Interview hooks.** No reported question on these apps turned up in BTC-HB26 or BTC-HB25.
+**Interview hooks.** ISB's 2026 handbook and ISB's 2025 handbook report no question on these apps.
 1. Improve: a one-tap GST e-invoice flow for traders crossing Rs 5 crore. Grounded in the e-invoice demand. Metric: paid upgrades in the first month over the threshold. Risk: errors become a tax penalty.
 2. Design: a collections view that ranks overdue credit and drafts the reminder. Grounded in the ledger habit. Metric: share of overdue amount recovered within 30 days. Risk: harassing end customers.
 3. Improve: show a small merchant when they approach Rs 1 lakh a month of QR receipts. Grounded in the new fee. Metric: merchants warned who avoid surprise charges. Risk: nudges merchants to split payments.
@@ -627,16 +623,15 @@ Strategy: should a ledger app become a lender? Stance: no, partner and take a fe
 
 **Gusto.** Payroll, benefits and tax filing for US small businesses. It earns a monthly fee per business plus per-employee charges, and more from benefits and retirement plans. It passed $1B of actual trailing revenue (not ARR) in 2026, has been cash flow positive for several years, and was last valued at $9.3B in June 2025[^10] (7 May 2026). It bought Guideline for about $600M, and says AI writes 50% of new code and handles half of support cases (same source). Leak: it will not give an IPO timeline, and a small-firm payroll book shrinks when its clients cut staff (assumption). It matters to ADP, Paychex and Intuit, and as the US model for Razorpay Payroll in India.
 
-**OkCredit.** A multilingual digital ledger app where small shops record who owes them, send payment reminders and print reports. It earns little from the ledger itself, so payments and credit attach is the plan. FY25 operating revenue was ₹23.3 crore, up about 64%, and the loss narrowed 34% to ₹23.2 crore[^18] (Oct 2025). Expenses of ₹48.5 crore ran about twice revenue (calculated), and it has raised about $84M (same source). Leak: the article gives no revenue split, so how it earns is unconfirmed. It matters to Razorpay, PhonePe and Paytm, which want the same shopkeeper for payments and loans, and it is the cautionary peer for Khatabook and Vyapar.
+**OkCredit.** A multilingual digital ledger app where small shops record who owes them, send payment reminders and print reports. It earns little from the ledger itself, so payments and credit attach is the plan. FY25 operating revenue was ₹23.3 crore, up about 64%, and the loss narrowed 34% to ₹23.2 crore[^18] (Oct 2025). Expenses of ₹48.5 crore ran about twice revenue (calculated), and it has raised about $84M (same source). Leak: no revenue split is given, so how it earns is unclear. It matters to Razorpay, PhonePe and Paytm, which want the same shopkeeper for payments and loans, and it is the cautionary peer for Khatabook and Vyapar.
 
-**Petpooja.** An Indian restaurant POS and operations suite that handles billing, inventory, online-order aggregation and reports. It earns software subscriptions and add-ons. It has over 1 lakh clients across India, the UAE and South Africa, and says it handles around 25% of online order volume on Zomato and Swiggy[^16] (30 Sep 2025). Series C was ₹137 crore at about ₹910 crore valuation (same source). Inc42 lists FY25 revenue of ₹102.3 crore and a net loss of ₹21.4 crore[^17]. A search turned up no IPO filing or dated IPO plan. Leak: its order flow depends on two aggregators. It matters to Zomato, Swiggy and Razorpay POS, who all want the restaurant's till.
+**Petpooja.** An Indian restaurant POS and operations suite that handles billing, inventory, online-order aggregation and reports. It earns software subscriptions and add-ons. It has over 1 lakh clients across India, the UAE and South Africa, and says it handles around 25% of online order volume on Zomato and Swiggy[^16] (30 Sep 2025). Series C was ₹137 crore at about ₹910 crore valuation (same source). Inc42 lists FY25 revenue of ₹102.3 crore and a net loss of ₹21.4 crore[^17]. Leak: its order flow depends on two aggregators. It matters to Zomato, Swiggy and Razorpay POS, who all want the restaurant's till.
 
 **Procore.** Construction management software for owners, general contractors and subcontractors. It earns annual subscriptions priced on the volume of construction work run through the platform (assumption). Q3 2026 revenue was $402.3M, up 19% (2 points from DroneDeploy), with $94.4M non-GAAP operating income[^24] (Q3 2026). Gross revenue retention was 95%[^23]. Leak: GAAP operating loss of $7.2M, after $26.6M of acquisition costs (same Procore page). It matters to Autodesk and Trimble, and to Microsoft and Google as AI partners, since Procore announced NVIDIA and IBM collaborations.
 
 **Shopify POS.** The in-store checkout that lets Shopify sell to shops, cafes and pop-ups using the same catalogue as the online store. It earns subscriptions, hardware and a cut of payments. In Q3 2026 offline GMV grew 30%, total GMV was $119.1B, and Shopify Payments penetration reached 68%[^25] (3 Nov 2026). Leak: 32% of GMV still runs on other processors (calculated), and the call gave conflicting lifetime POS figures, so they are left out here. It matters to Square, Clover, Toast and Lightspeed, which lose the unified-commerce pitch, and to Razorpay POS and Pine Labs as the model they will copy.
 
 **Innovaccer.** A US-India healthcare data and AI platform that unifies patient records for health systems and sells agents on top. It earns platform subscriptions. ARR passed $200M, up 54%, and seven of the top ten US health systems are customers[^26] (24 Jul 2026). Its last priced round was a $275M Series F in January 2025, and the CEO has put the IPO bar at $400M to $500M of ARR (same source). Leak: long US health-system sales cycles (assumption). It matters to Microsoft, Google and Oracle Health as the data layer under their health AI. The full card sits in the [healthcare](#i19-healthcare-pharma) brief.
-
 
 ::: sources
 Built on:

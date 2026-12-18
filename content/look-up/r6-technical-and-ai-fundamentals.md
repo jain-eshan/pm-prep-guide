@@ -21,9 +21,9 @@ When you are asked to explain something, use three moves: clarify the scope of t
 
 ## System design in four steps
 
-**What it is.** A way to answer "design X" with boxes, arrows and numbers instead of code. IIMB-CB gives four steps: understand the problem and define scope, propose a high-level design and get agreement, deep dive where the interviewer points, then wrap up with bottlenecks and failure cases.[^3] The book files this chapter under optional topics that most summer interviews skip, and tells you to study it for final placements.[^4]
+**What it is.** A way to answer "design X" with boxes, arrows and numbers instead of code. The IIMB ConceptBook gives four steps: understand the problem and define scope, propose a high-level design and get agreement, deep dive where the interviewer points, then wrap up with bottlenecks and failure cases.[^3] The book files this chapter under optional topics that most summer interviews skip, and tells you to study it for final placements.[^4]
 
-**Use it when.** The prompt is "design a notifications system", "design Instagram" or "an app to find hospital beds". **Skip it when.** The prompt is a concept or an algorithm. For those D&C says clarify, work a simple base case, talk aloud, write, review, and accept pseudo code.[^5]
+**Use it when.** The prompt is "design a notifications system", "design Instagram" or "an app to find hospital beds". **Skip it when.** The prompt is a concept or an algorithm. For those Decode and Conquer says clarify, work a simple base case, talk aloud, write, review, and accept pseudo code.[^5]
 
 **How, step by step.**
 1. **Scope.** Ask which features, which platform, how many users and how fast they grow. Write your assumptions in a corner. Split needs into functional (what it does) and non-functional (speed, uptime, correctness, security), and give each a number.[^6]
@@ -47,8 +47,8 @@ steps:
 
 **What each source adds.**
 - **MentorCruise** (9 Mar 2026) stretches the four steps to nine: numeric goals, architecture and data flow, data model, core APIs with request and reply shapes, one key query, scaling bottlenecks, reliability (single points of failure, degraded modes, consistency), trade-offs, tie back to the customer. Its named pitfalls: hand-waving the technical parts, skipping API design, vague goals like "fast and reliable", one design presented as the only one, ignoring failure.[^9]
-- **Aakash Gupta** (26 Feb 2025, paywalled, intro only) reports from mentees that about half of the questions ask for a large app and about 30% for a product category. At Google, one candidate found scoping and estimation mattered more than the technical solution. He also warns that much public PM system-design content is AI-written or pitched at engineer depth.[^10]
-- **BTC-HB** shows both ends. A hospital-bed-finder answer used CIRCLES, then listed functional and non-functional needs such as availability and scalability.[^11] A senior Airtel interviewer wanted a zoomed-out strategy, not technicalities.[^12]
+- **Aakash Gupta** (26 Feb 2025, paywalled) reports from mentees that about half of the questions ask for a large app and about 30% for a product category. At Google, one candidate found scoping and estimation mattered more than the technical solution. He also warns that much public PM system-design content is AI-written or pitched at engineer depth.[^10]
+- **ISB handbook** shows both ends. A hospital-bed-finder answer used CIRCLES, then listed functional and non-functional needs such as availability and scalability.[^11] A senior Airtel interviewer wanted a zoomed-out strategy, not technicalities.[^12]
 
 **In the interview.** The interviewer checks that you clarify before drawing, size the problem, name trade-offs and think about failure without being asked. A rough split of the time (my advice): a quarter on scope and numbers, half on sketch and deep dive, a quarter on failure and next steps. Expect "What breaks first at ten times the load?" Short answer: the busiest data store or a third party, so you read from a [cache](#r6-technical-and-ai-fundamentals~caching) or replicas, move slow work to a [queue](#r6-technical-and-ai-fundamentals~message-queues) and keep the contested write simple. Answer shape: [Technical round answer](#r7-interview-answer-structures~technical-round-answer).
 
@@ -69,7 +69,7 @@ steps:
 - IIMB One Stop ConceptBook, p.75-77: the four steps with a social-media example; p.77 lists five solved prompts (Twitter, Instagram, Prime Video, web crawler, WhatsApp). Book pages.
 - Decode and Conquer, Lewis C. Lin, ch.7: the five-habit approach and nine practice prompts. Book chapter.
 - [mentorcruise.com](https://mentorcruise.com/blog/systems-design-is-now-a-pm-interview-and-how-to-prepare-for-it-56e07): the nine-step version with sample ride-sharing prompts. Article.
-- [news.aakashg.com](https://news.aakashg.com/p/system-design-interview): how often each question type appears (paywalled, preview only). Article.
+- [news.aakashg.com](https://news.aakashg.com/p/system-design-interview): how often each question type appears (paywalled). Article.
 - [Technical fluency and system design](#b13-tech) six moves and a full payment-flow answer. Module.
 
 ## APIs and REST
@@ -132,7 +132,7 @@ Invented example. The headers say who is asking and which attempt this is. The b
 
 **Read latency with percentiles, not averages.** Google's SRE book gives the case: an average of 100 ms can hide 1% of requests taking near 5 seconds.[^23] Those slow requests are real users. Nielsen's perception limits give you a target: about 0.1 second feels instant, about 1 second keeps the flow, about 10 seconds loses attention.[^24]
 
-**Where the time goes.** D&C's server-bottleneck question splits a slow response into network, server, storage, database and application, then goes layer by layer.[^5] Levers: a CDN serves static files from a copy near the user[^25], a [cache](#r6-technical-and-ai-fundamentals~caching) answers repeat reads, fewer round trips, smaller payloads, servers nearer users.
+**Where the time goes.** Decode and Conquer's server-bottleneck question splits a slow response into network, server, storage, database and application, then goes layer by layer.[^5] Levers: a CDN serves static files from a copy near the user[^25], a [cache](#r6-technical-and-ai-fundamentals~caching) answers repeat reads, fewer round trips, smaller payloads, servers nearer users.
 
 **Mini example.** A booking screen on a weak 4G connection makes 12 calls one after another. At 400 ms each (invented) that is 4.8 seconds before the patient sees anything. Merge them into 3 calls and it is about 1.2 seconds. The fix is a product and API decision, not a faster server.
 
@@ -220,13 +220,13 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 | Wallet balance at payment | No | none | Must be exact when money moves |
 
 **What each source adds.**
-- **D&C** proposes an in-memory distributed cache to cut database trips in its slow-server answer.[^5] IIMA calls the CDN a specific reverse-proxy network that serves static files from the nearest server.[^25]
-- **BTC-HB** records a real question: what is the difference between a cookie and a cache. A cookie is a small note a site stores in your browser to remember you; a cache stores copies of content to load faster.[^32]
+- **Decode and Conquer** proposes an in-memory distributed cache to cut database trips in its slow-server answer.[^5] IIMA calls the CDN a specific reverse-proxy network that serves static files from the nearest server.[^25]
+- **ISB handbook** records a real question: what is the difference between a cookie and a cache. A cookie is a small note a site stores in your browser to remember you; a cache stores copies of content to load faster.[^32]
 - **LLM caches** come in three kinds: a prompt cache reuses a shared prompt prefix, an exact cache returns a stored answer to an identical request, and a semantic cache answers a similar request, which is the riskiest because similar questions can need different answers.[^33][^34] Vendor pricing pages bill cache reads at a fraction of normal input price; check the current page.[^35]
 
 **In the interview.** The interviewer checks that you state the cost, which is staleness, and say why it is acceptable here. A sentence to reuse: "I would cache X for Y because it changes about Z; the risk is stale data, which is fine here because the booking re-checks." Expect "What happens when the cached value is wrong?" Short answer: the final write re-checks the source of truth, and a short TTL bounds the error.
 
-**Product decision it changes.** How stale you let a screen be, and which action re-checks the truth. That is a product call about trust, not only an engineering one.
+**Product decision it changes.** How stale you let a screen be, and which action re-checks the truth. That is a product call about trust as well as an engineering one.
 
 **Traps.**
 - **Caching what must be exact.** Fix: cache for display, re-check for decisions.
@@ -251,7 +251,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 **Mini example.** A patient pays Rs 500. The booking service confirms the booking and drops three jobs on queues: SMS to the patient, alert to the doctor, an analytics event. If the SMS vendor is slow, only the SMS job waits; checkout does not.
 
 **What each source adds.**
-- **IIMB-S** shows what to measure on a notification system: delivery failure rate against the SLA, plus system health such as queue backlog, delivery latency and email bounce rate, alongside opt-out rate.[^37]
+- **IIMB casebook** shows what to measure on a notification system: delivery failure rate against the SLA, plus system health such as queue backlog, delivery latency and email bounce rate, alongside opt-out rate.[^37]
 - **IIMA** places queues, streams and WebSockets in one "async and real-time" layer that answers how spikes and events are handled.[^38]
 - **Failed jobs** need somewhere to wait for inspection. That holding area is called a dead-letter queue.
 
@@ -377,7 +377,7 @@ An **SLI** is the measurement, an **SLO** the internal target, an **SLA** the pr
 
 **What each source adds.**
 - **IIMA** (fintech tips): plan the fallback when a UPI payment fails, say how errors are communicated, and be ready to whiteboard the money flow from user action to settlement and reconciliation.[^45]
-- **BTC-HB** shows the interview angle: a Pine Labs round asked what non-functional requirements are and how to optimise through SQL. Reliability is the obvious non-functional requirement to raise for a payments company.[^46]
+- **ISB handbook** shows the interview angle: a Pine Labs round asked what non-functional requirements are and how to optimise through SQL. Reliability is the obvious non-functional requirement to raise for a payments company.[^46]
 - **Will Larson** on Stripe's incident work: "If the API is down, you lose money." Reliability at a payments company is the product.[^47]
 - **Retries** should wait longer each time, or a failure becomes a retry storm.
 
@@ -507,7 +507,7 @@ Accuracy is 97%. Precision is 40/60 = 0.67. Recall is 40/50 = 0.80. F1 is 80/110
 - **PAIR** says price both errors by real-world consequence, with the thresholds and the action on crossing them fixed in advance.[^65]
 - **Husain and Shankar** use the same 2x2 to check an LLM judge against human labels, and warn that raw agreement misleads when one class dominates.[^66]
 
-**In the interview.** BTC-HB records a head of product asking about precision, recall and confidence, which the candidate called a surprise.[^67] Expect "Recall is 95% and precision is 20%. Ship?" Short answer: it depends on the cost of a false alarm and who absorbs it. If a nurse reviews each flag and has capacity, yes; if every flag sends a patient for an expensive test, no.
+**In the interview.** ISB's handbook records a head of product asking about precision, recall and confidence, which the candidate called a surprise.[^67] Expect "Recall is 95% and precision is 20%. Ship?" Short answer: it depends on the cost of a false alarm and who absorbs it. If a nurse reviews each flag and has capacity, yes; if every flag sends a patient for an expensive test, no.
 
 **Product decision it changes.** Where you set the threshold, who reviews the flags, and which of the two numbers is the launch gate. Link: [AI product metrics](#r4-metrics-and-formulas~ai-product-metrics), [Guardrail and counter metrics](#r4-metrics-and-formulas~guardrail-and-counter-metrics), [Eval design](#r3-strategy-growth-and-pricing-frameworks~eval-design).
 
@@ -537,7 +537,7 @@ Accuracy is 97%. Precision is 40/60 = 0.67. Recall is 40/50 = 0.80. F1 is 80/110
 - **IBM**: the common fixes are more representative data, a simpler model, regularisation, ensembles, cross-validation and early stopping.[^68]
 - **Google**: always hold out a test set that was never used for tuning.[^69]
 - **IIMA** flags the model families: tree-based models can overfit, and neural networks are a black box that hurts user trust and debugging.[^58] Its pre-build checklist asks whether the data is representative of all your users and how you will know performance is degrading over time.[^63]
-- **Bias has a second meaning.** In fairness, bias is when a system treats groups unequally. BTC-HB records a design question where news personalisation should not use gender, income or political leaning, because that brings bias into the recommender.[^32] Keep the two meanings apart and say which you mean; the fairness one belongs to [Trust lens](#r6-technical-and-ai-fundamentals~trust-lens).
+- **Bias has a second meaning.** In fairness, bias is when a system treats groups unequally. ISB's handbook records a design question where news personalisation should not use gender, income or political leaning, because that brings bias into the recommender.[^32] Keep the two meanings apart and say which you mean; the fairness one belongs to [Trust lens](#r6-technical-and-ai-fundamentals~trust-lens).
 
 **In the interview.** The interviewer checks that you do not trust an offline number. Expect "The model tested at 95% but the live metric barely moved. Why?" Short answer: overfitting, data that does not look like production, leakage of test data into training, or an offline metric that is not the product metric. Check these in order, then plan an online test. See [Experiment statistics](#r4-metrics-and-formulas~experiment-statistics).
 
@@ -576,7 +576,7 @@ The **context window** is the model's working memory for one call. It holds the 
 - **Huyen**: outputs are probabilistic, so write prompts like code: version them, test them on examples, and re-test when the model changes.[^74]
 - **Cost and speed levers**: a faster or smaller model, lower effort, shorter prompt and output, token caps, streaming, caching, and batch jobs for non-urgent work. Over-compressing a prompt removes context the model needs.[^75] Caching and batch discounts are on the pricing page.[^35]
 
-**In the interview.** The interviewer checks that you can size an AI feature, not just describe it. Expect "What does this cost at 10 times the volume?" Short answer: calls x tokens x price, then name the levers above and the quality you would risk by pulling each. Follow with [AI product metrics](#r4-metrics-and-formulas~ai-product-metrics), where cost per resolved task lives. Practice: [Tech lab 2](#t2-lab-llm-rag).
+**In the interview.** The interviewer checks that you can size an AI feature as well as describe it. Expect "What does this cost at 10 times the volume?" Short answer: calls x tokens x price, then name the levers above and the quality you would risk by pulling each. Follow with [AI product metrics](#r4-metrics-and-formulas~ai-product-metrics), where cost per resolved task lives. Practice: [Tech lab 2](#t2-lab-llm-rag).
 
 **Product decision it changes.** The prompt-length budget, which model tier each task gets, how much chat history you keep, and whether a task needs steady output (extraction) or varied output (ideas).
 
@@ -638,7 +638,7 @@ The **context window** is the model's working memory for one call. It holds the 
 | Purpose | Raise knowledge and accuracy | Extend what the model can do |
 | Does | Retrieves documents, data or API results to inform an answer | Connects to tools and APIs to run a task |
 | Best for | Enterprise search, Q&A bots, summaries | Agents that must act |
-| Typical risk (this guide, not in IIMA) | Wrong or stale retrieval | Wrong or unsafe action |
+| Typical risk (my view, not in IIMA) | Wrong or stale retrieval | Wrong or unsafe action |
 
 IIMA ProdMan PrepBook 2025-26, p.112
 
@@ -653,7 +653,7 @@ IIMA ProdMan PrepBook 2025-26, p.112
 - **XLRI**: RAG makes answers more factual, lets them cite sources and avoids invented replies on topics outside training data. Its interview angle: enterprise search or a helpdesk with RAG, so talk latency, cost and freshness of the knowledge base.[^88][^89]
 - **Tool use** is the layer underneath. You define a tool with a name, description and argument schema, the model returns a structured call, your code runs it, and the model continues.[^90] MCP standardises how those tools are offered, so you build once and integrate in many clients.[^83]
 
-**Where sources disagree.** IIMA calls RAG "a feature in modern LLMs" and ties it to a 2021 training cut-off for early ChatGPT. That is loose: RAG is a pattern you build (retrieve, then generate), and newer models have later cut-offs.[^91] XLRI describes retrieval pre-processing as tokenisation, stemming and stop-word removal, which is keyword-search preparation and may not match embedding-based retrieval.[^88] Treat them as definitions, not design guidance.
+**Where sources disagree.** IIMA calls RAG "a feature in modern LLMs" and ties it to a 2021 training cut-off for early ChatGPT. That is loose: RAG is a pattern you build (retrieve, then generate), and newer models have later cut-offs.[^91] XLRI describes retrieval pre-processing as tokenisation, stemming and stop-word removal, which is keyword-search preparation and may not match embedding-based retrieval.[^88] They are definitions rather than design guidance.
 
 **In the interview.** The interviewer checks that you do not treat the two as rivals. Expect "Our support bot gives outdated answers and cannot issue refunds. What do you add?" Short answer: RAG over the live policy for the outdated answers; a refund tool, exposed through a protocol like MCP with a confirm step and a limit, for the action. The answer shape is in [AI product answer](#r7-interview-answer-structures~ai-product-answer); the choice among prompt, RAG and fine-tuning is in [Build, prompt, RAG or fine-tune](#r3-strategy-growth-and-pricing-frameworks~build-prompt-rag-or-fine-tune).
 
@@ -695,7 +695,7 @@ IIMA ProdMan PrepBook 2025-26, p.112
 **Mini example.** A clinic assistant is asked, "Is Dr Verma free on Sunday?" With a retrieved timetable it answers and shows the source. With nothing retrieved it says "I am not sure, let me connect you to the front desk" and does not guess. Where errors can enter a voice product: the model never saw the fact, retrieval fetched the wrong page, speech-to-text misheard, or the model overclaimed. See [AI product management](#b14-ai).
 
 **What each source adds.**
-- **Husain and Shankar** show the habit: reading real traces turned up a leasing assistant offering virtual tours that the property did not have, a hallucination found by reading, not by a dashboard.[^94] Hamel's FAQ suggests measuring it with a concrete failing case such as an unanswerable question.[^95]
+- **Husain and Shankar** show the habit: reading real traces turned up a leasing assistant offering virtual tours that the property did not have, a hallucination found by reading rather than by a dashboard.[^94] Hamel's FAQ suggests measuring it with a concrete failing case such as an unanswerable question.[^95]
 - **IIMA** lists "groundedness or hallucination rate" first among AI model metrics.[^64] In finance or health it advises using the model in an advisory role instead of giving it decisions.[^96]
 - **XLRI** says RAG helps the model respond more factually, cite sources and avoid made-up replies outside its training data.[^88]
 
@@ -881,11 +881,11 @@ They name the same loop differently. XLRI adds the digital twin, a virtual copy 
 - **FMS metrics for blockchain**: transaction throughput (TPS), gas fees, latency, retention in decentralised apps, wallet activation and usage.[^128]
 - **IIMA shortcomings**: high energy use in mining, poor user experience (wallets, private keys, smart contracts) and regulatory uncertainty.[^125] Its business examples (a 2017 bank KYC pilot, a 2018 trade-finance settlement, a 2018 Walmart mango trace taking 2.2 seconds instead of 7 days) are the book's dated claims, not benchmarks.[^125]
 - **XLRI** places blockchain inside Web3 with smart contracts, decentralised apps and tokens.[^129]
-- **IIMB-CB** lists IoT and ML products as one of the product types a PM may meet, and notes the text says seven types but lists six.[^130]
+- **IIMB ConceptBook** lists IoT and ML products as one of the product types a PM may meet, and notes the text says seven types but lists six.[^130]
 
 **In the interview.** The interviewer checks that your default is scepticism. Expect "Would you use blockchain to share patient records?" Short answer: only if several parties who distrust each other must write and no one can own the record; otherwise a normal database with access controls and audit logs; and design for key loss, consent and regulation if you do.
 
-**Product decision it changes.** Whether the physical or decentralised layer earns its cost: device lifetime and support for IoT, the user-experience tax of keys and wallets for blockchain.
+**Product decision it changes.** Whether the physical or decentralised layer is worth its cost: device lifetime and support for IoT, the user-experience tax of keys and wallets for blockchain.
 
 **Traps.**
 - **Blockchain as a database upgrade.** Fix: name who the distrusting parties are.
@@ -939,7 +939,6 @@ Cited: 46 web sources, 18 podcast moments, 0 subscriber articles (all in the foo
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
-
 
 [^1]: [igotanoffer.com](https://igotanoffer.com/blogs/product-manager/technical-interview-questions)
 [^2]: [Lenny's Podcast, Marily Nika, 00:45:57](https://www.youtube.com/watch?v=qNPPoj1qUG0&t=2757s)

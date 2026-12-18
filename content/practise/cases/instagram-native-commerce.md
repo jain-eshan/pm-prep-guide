@@ -25,18 +25,18 @@ answer_status: none
 
 # Should Instagram build checkout inside the app?
 
-After this case you can put an old and a new business model on the same 100 clicks and tell revenue a change replaces from revenue it adds. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. A friend playing the interviewer opens the kit; you do not.
+Swapping one business model for another is easy to argue for and easy to get wrong. You'll practise putting the old and the new on the same 100 clicks, and telling the revenue a change replaces from the revenue it adds. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "Instagram wants to make money from shopping by letting people buy inside the app, without leaving for the brand's website. Should it build this?"
 
-**Setting.** Company: Instagram. The prompt is a casebook question, in this guide's words.[^1] Give yourself 30 minutes, the length of a typical campus case. The [Social, messaging and creator brief](#i08-social-messaging-creator) covers how these apps earn.
+**Setting.** Company: Instagram. The prompt is a casebook question, in this guide's words.[^1] Take 30 minutes, the length of a typical campus case. For how these apps earn, read the [Social, messaging and creator brief](#i08-social-messaging-creator).
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Every number is invented for this case, and the numbers add up with each other. If they ask for something not in the table, say "use your assumption".
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Every number here is invented for this case, and they add up. If they ask for something not in the table, say "use your assumption".
 
 | If they ask about | Tell them |
 |---|---|
@@ -57,19 +57,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Fifteen minutes in: "Brands say they will not move buyers off their own site. They want the customer data for repeat purchases." A strong candidate keeps the structure of the pick: the order and the buyer's consented details flow into the brand's own system, brands opt in, and a brand that refuses stays on the click fee.
+- Fifteen minutes in: "Brands say they will not move buyers off their own site. They want the customer data for repeat purchases." A strong candidate keeps the structure of the pick. The order and the buyer's consented details flow into the brand's own system, brands opt in, and a brand that refuses stays on the click fee.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you put the old and new business models on one scale before you say yes, and whether you can split revenue that a change replaces from revenue it adds.
+Saying yes to native checkout feels natural, so the interviewer wants to see what you do before you say it. Do you put both business models on one scale, and can you split the revenue a change replaces from the revenue it adds?
 
 ### 2. The shape of a good answer
 
@@ -85,12 +85,12 @@ Whether you put the old and new business models on one scale before you say yes,
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Replace or layer | Swap the click fee for a commission, or add checkout on top of it | The rate at which a commission matches the click fee on the same traffic, said before you choose |
-| Cannibalisation | Deny it, or size it | Sizing which traffic earns less under the new model before deciding what happens to it |
-| Where to charge | Every order, or only orders Instagram earns nothing on today | A choice made after sizing both, with a rule that stops brands relabelling paid traffic as organic |
-| How far to build | Checkout only, or payments plus delivery | Staying out of what Instagram does not run, and saying who carries cost and refunds |
+| Replace or layer | Swap the click fee for a commission, or add checkout on top of it | Before choosing, you said the rate at which a commission matches the click fee on the same traffic |
+| Cannibalisation | Deny it, or size it | You sized which traffic earns less under the new model before deciding what happens to it |
+| Where to charge | Every order, or only orders Instagram earns nothing on today | You sized both first, and you have a rule that stops brands relabelling paid traffic as organic |
+| How far to build | Checkout only, or payments plus delivery | You stay out of what Instagram doesn't run, and you've said who carries cost and refunds |
 
 ### 4. Numbers worth reaching for
 
@@ -101,15 +101,15 @@ Whether you put the old and new business models on one scale before you say yes,
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to put both models on one scale, the same 100 clicks, before saying yes or no, and size what a switch replaces before what it adds. They look for orders the current model earns nothing on, say plainly how big the direct gain is, and name where a larger gain might come from. They stay out of what Instagram does not run, and they treat brand trust as something to design for, not argue away.
+Strong answers tend to put both models on one scale, the same 100 clicks, before saying yes or no, and size what a switch replaces before what it adds. They look for orders the current model earns nothing on, say plainly how big the direct gain is, and point to where a larger gain might come from. They stay out of what Instagram doesn't run. When brands worry about trust, they change the design to deal with it.
 
 ### 6. Traps
 
 - Saying yes before any sum: size the swap on 100 clicks first, then decide.
-- Denying cannibalisation: name the traffic where the new model earns less before you decide anything about it.
-- Mixing up pricing terms: per click, per thousand views and per sale are different; say which one you mean.
+- Denying cannibalisation: find the traffic where the new model earns less before you decide anything about it.
+- Mixing up pricing terms: per click, per thousand views and per sale are different, so say which one you mean.
 - Ignoring cost to serve: checkout brings payment, fraud and refund cost that ad clicks never had. Say who carries it.
-- No guard against gaming: if organic orders pay less, brands will steer paid traffic there. Write the attribution rule.
+- No guard against gaming: if organic orders pay less, brands will steer paid traffic there, so write the attribution rule.
 
 ### 7. Check yourself after you try it
 
@@ -123,15 +123,15 @@ Strong answers tend to put both models on one scale, the same 100 clicks, before
 
 ## Score yourself
 
-This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business model fluency | "Commerce is a big opportunity for Instagram" | Turns both fees into a share of sales on the same traffic before judging either |
 | Market picture | Lists marketplaces as competitors | Names what Instagram can do that a marketplace or a brand's own site cannot, and why brands would care |
-| Decision quality | "Yes, it makes sense on all fronts" | A pick, its weakest number named, and the signal that would stop it |
-| Structural clarity | Stakeholders, then features, then numbers, with no link | Equation first, each number lands in one term, and the pick follows from the sum |
-| Point of view | A generic yes or no anyone could give | A specific view on which orders should pay and why, held under the CEO's push |
+| Decision quality | "Yes, it makes sense on all fronts" | A pick, its weakest number said aloud, and the signal that would stop it |
+| Structural clarity | Stakeholders, then features, then numbers, with no link | Equation first, each number goes into one term, and the pick follows from the sum |
+| Point of view | A generic yes or no anyone could give | A specific view on which orders should pay and why, which doesn't change under the CEO's push |
 
 ::: sources
 Built on:

@@ -19,13 +19,9 @@ tags: [industry-playbook, telecom-and-super-apps]
 
 Part of the [Telecom and super apps](#i24-telecom-super-apps) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-These are prompts that candidates report in the BTC Handbook 2026 (BTC-HB26) and its 2025 edition (BTC-HB25), plus practice questions on Jio, Airtel, Vi, BSNL, Starlink, US carriers, WeChat, Grab, GoTo and Tata Neu. Rows marked "Reported" come from candidate write-ups on the page named, and the company shows only where the page names it. Rows marked "Own set" are practice prompts written from the facts in this brief; no interviewer is reported to have asked them. Aced has no Airtel, Jio or Grab questions, so none are listed from it. Candidate accounts are not official and a question may be reworded in your round.
+Rows marked "Reported" were asked in a real interview, going by the candidate's own account, and the row says where. The others come from practice lists in handbooks and casebooks, from Aced, or were added for practice, and each row says which.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -43,28 +39,28 @@ These are prompts that candidates report in the BTC Handbook 2026 (BTC-HB26) and
 | 12 | Design | Design a food aggregator app and measure its success (a one-hour round) | Reported, Grab, product analytics round 1 | ISB BTC Handbook 2026, p.117; ISB BTC Handbook 2025, p.48 |
 | 13 | RCA | A drop in monthly active users across Grab food, mart and rides (the page writes it as "40% MAU in November"): find the cause | Reported, Grab, product analytics round 2 | ISB BTC Handbook 2026, p.117; ISB BTC Handbook 2025, p.48 |
 | 14 | Strategy | Which other super apps do you know, and how would you design a next-generation OTT app inside one | Reported, Tata Digital, Product Management rounds 2 and 3 | ISB BTC Handbook 2026, p.159; ISB BTC Handbook 2026, p.174; ISB BTC Handbook 2025, p.91 |
-| 15 | Strategy | Can Tata Neu become a real super app, or should it stay a loyalty and payments layer | Own set | ISB BTC Handbook 2026, p.14 |
-| 16 | Strategy | Why does WeChat work as a super app in China, and which parts would not transfer to India | Own set | ISB BTC Handbook 2026, p.14 |
-| 17 | Strategy | Grab and GoTo may merge: should Grab do it, and what would you ask regulators to accept | Own set | Own set |
-| 18 | Strategy | You are advising Vodafone Idea: how does it survive against Jio and Airtel | Own set | Own set |
-| 19 | Strategy | You run product at BSNL: how do you use rural presence and the 4G rollout to stop losing share | Own set | Own set |
-| 20 | GTM | Launch Starlink in India: who do you sell to first and through whom | Own set | Own set |
-| 21 | Pricing | Price a satellite broadband plan for India given that spectrum may cost 4 to 5 percent of revenue | Own set | Own set |
-| 22 | Improve | Airtel and Jio are adding fixed wireless homes fast: improve the install and first-month experience | Own set | Own set |
-| 23 | Pricing | Industry analysts expect a 15 to 20 percent tariff rise: design the plan ladder and the rollout | Own set | Own set |
-| 24 | RCA | Airtel's monthly mobile churn rose from 2.6 to 2.9 percent in a quarter: find the cause | Own set | Own set |
-| 25 | Improve | Improve the prepaid recharge experience in a telco app | Own set | Own set |
-| 26 | Design | Design the spam-call defence for a mobile operator under TRAI's new rules | Own set | Own set |
-| 27 | Metrics | India mandated caller name display from 1 November 2026: define success metrics for a telco | Own set | Own set |
-| 28 | Design | Design for feature-phone and first-time internet users in rural India | Own set | Own set |
-| 29 | Pricing | Design a bundle that pairs a telco plan with an AI assistant and an OTT service | Own set | Own set |
-| 30 | AI | Build an AI agent for telecom customer care: scope, guardrails and metrics | Own set | Own set |
-| 31 | Estimation | Estimate the number of mobile towers in India | Own set | Own set |
-| 32 | Estimation | Estimate monthly mobile data traffic in India | Own set | Own set |
-| 33 | Estimation | Estimate satellite broadband subscribers in India three years after launch | Own set | Own set |
-| 34 | Strategy | A US carrier with falling wireless pricing power wants to defend share: bundle fibre, fixed wireless and mobile or compete on price | Own set | Own set |
+| 15 | Strategy | Can Tata Neu become a real super app, or should it stay a loyalty and payments layer | Practice | ISB BTC Handbook 2026, p.14 |
+| 16 | Strategy | Why does WeChat work as a super app in China, and which parts would not transfer to India | Practice | ISB BTC Handbook 2026, p.14 |
+| 17 | Strategy | Grab and GoTo may merge: should Grab do it, and what would you ask regulators to accept | Practice | Practice |
+| 18 | Strategy | You are advising Vodafone Idea: how does it survive against Jio and Airtel | Practice | Practice |
+| 19 | Strategy | You run product at BSNL: how do you use rural presence and the 4G rollout to stop losing share | Practice | Practice |
+| 20 | GTM | Launch Starlink in India: who do you sell to first and through whom | Practice | Practice |
+| 21 | Pricing | Price a satellite broadband plan for India given that spectrum may cost 4 to 5 percent of revenue | Practice | Practice |
+| 22 | Improve | Airtel and Jio are adding fixed wireless homes fast: improve the install and first-month experience | Practice | Practice |
+| 23 | Pricing | Industry analysts expect a 15 to 20 percent tariff rise: design the plan ladder and the rollout | Practice | Practice |
+| 24 | RCA | Airtel's monthly mobile churn rose from 2.6 to 2.9 percent in a quarter: find the cause | Practice | Practice |
+| 25 | Improve | Improve the prepaid recharge experience in a telco app | Practice | Practice |
+| 26 | Design | Design the spam-call defence for a mobile operator under TRAI's new rules | Practice | Practice |
+| 27 | Metrics | India mandated caller name display from 1 November 2026: define success metrics for a telco | Practice | Practice |
+| 28 | Design | Design for feature-phone and first-time internet users in rural India | Practice | Practice |
+| 29 | Pricing | Design a bundle that pairs a telco plan with an AI assistant and an OTT service | Practice | Practice |
+| 30 | AI | Build an AI agent for telecom customer care: scope, guardrails and metrics | Practice | Practice |
+| 31 | Estimation | Estimate the number of mobile towers in India | Practice | Practice |
+| 32 | Estimation | Estimate monthly mobile data traffic in India | Practice | Practice |
+| 33 | Estimation | Estimate satellite broadband subscribers in India three years after launch | Practice | Practice |
+| 34 | Strategy | A US carrier with falling wireless pricing power wants to defend share: bundle fibre, fixed wireless and mobile or compete on price | Practice | Practice |
 | 35 | Behavioural | Why Airtel, or why Jio, and what impact do you want to have there | Reported, Airtel and Jio, Product Manager final rounds | ISB BTC Handbook 2026, p.125; ISB BTC Handbook 2026, p.154; ISB BTC Handbook 2026, p.168 |
-| 36 | Strategy | DoT wants messaging apps tied to the active SIM from 1 January 2027: what should WhatsApp or an Indian app do | Own set | Own set |
+| 36 | Strategy | DoT wants messaging apps tied to the active SIM from 1 January 2027: what should WhatsApp or an Indian app do | Practice | Practice |
 
 ### A way into each question
 
@@ -175,7 +171,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Breaks down with.* Detect, decide, act, appeal.
 
 **Q27. Metrics for caller name display (Metrics).**
-- *Way in.* Test of metrics for a mandated feature. Stance: measure trust, not just coverage.
+- *Way in.* Test of metrics for a mandated feature. Stance: measure trust as well as coverage.
 - *Breaks down with.* North star, inputs, guardrails.
 
 **Q28. Feature-phone and rural users (Design).**
@@ -280,7 +276,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B11. Launch a KYC product in Malaysia (GTM).** BTC Handbook 2026 pp.125, 148[^15], Airtel, Product Manager, R2, as reported.[^3][^12]
 - *Asked.* How would you launch a KYC product in a new market, Malaysia chosen.
 - *Structure.* Wedge first: who needs KYC most (assumption: operators and wallets). Check the local rule and ID rail. Partner for supply, pilot with one operator, then expand. Metrics: verified users, pass rate, cost per KYC.
-- *Bring.* Airtel already runs mobile money abroad: Airtel Money Africa had $437 million revenue and 60.91 million active customers in the Sep 2026 quarter[^2]. A search turned up no sourced Malaysia KYC rule.
+- *Bring.* Airtel already runs mobile money abroad: Airtel Money Africa had $437 million revenue and 60.91 million active customers in the Sep 2026 quarter[^2].
 - *Strong looks like.* The page gives no feedback. Trap: copying India's Aadhaar model to a market without that ID rail (assumption).
 
 **B12. Improve Airtel KYC today (Improve).** BTC Handbook 2026 pp.125, 148[^15], Airtel, Product Manager, R2, as reported.[^3][^12]
@@ -334,7 +330,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B20. Myntra delivery supply chain situation (Problem solving).** BTC Handbook 2026 p.154[^21], Jio, Product Manager, R1, as reported.[^21]
 - *Asked.* The page says only that it was a supply chain situation about Myntra's delivery.
 - *Structure.* Ask for the symptom. Split delivery into pick, pack, ship, last mile. Cut by region and carrier. Rule out measurement, then external causes, then fix and measure.
-- *Bring.* A search turned up no sourced Myntra delivery figure; use only labelled assumptions. see the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
+- *Bring.* Use only labelled assumptions; see the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief.
 - *Strong looks like.* The page gives no feedback. Trap: skipping clarifying questions because it is not a telecom case.
 
 **B21. Pick a Jio product and compare with competitors (Strategy, GTM).** BTC Handbook 2026 p.154[^21], Jio, Product Manager, R2, as reported.[^21]
@@ -346,7 +342,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B22. Smart refrigerator for Jio to be market leader (Design).** BTC Handbook 2026 p.154[^21], Jio, Product Manager, R2, as reported.[^21]
 - *Asked.* Design a smart refrigerator for Jio so that it becomes the market leader.
 - *Structure.* Why Jio: connectivity, apps, retail. User: an Indian household. Jobs: stock visibility, food waste, reorder, energy. Leadership needs price, distribution and service, so cover those. Then MVP, metric, risk.
-- *Bring.* Jio's base is 542.4 million customers with 44.2 GB a month each (Sep 2026)[^22], a ready channel. Fridge market share data: a search turned up none.
+- *Bring.* Jio's base is 542.4 million customers with 44.2 GB a month each (Sep 2026)[^22], a ready channel.
 - *Strong looks like.* The page gives no feedback. Trap: gadget features with no path to leadership.
 
 **B23. Favourite product and how to improve it (Improve).** BTC Handbook 2026 pp.154, 159, 162, 167, 174[^23], Jio, Tata Digital and Airtel, Product Manager rounds, as reported, as reported.[^21][^24][^14][^25][^26]
@@ -388,7 +384,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B29. Basketballs and basketball shoes in India (Guesstimate).** BTC Handbook 2026 p.162[^14], Airtel, Product Manager, R1, as reported.[^14]
 - *Asked.* Estimate the number of basketballs and basketball shoes in India.
 - *Structure.* Tree: players (school, club, casual) times ownership. Shoes: players times pairs per year. Balls: courts, schools, clubs times replacement cycle. Sum and sanity check.
-- *Bring.* A search turned up no sourced basketball figure. Label every input as assumption and sanity check against a sourced population figure.
+- *Bring.* Your own assumption for basketball, said aloud as one. Label every input as assumption and sanity check against a sourced population figure.
 - *Strong looks like.* The page gives no feedback. Trap: a single top-down number with no tree.
 
 **B30. Wynk for tier 3 and 4 cities, and how to monetise (Design, pricing).** BTC Handbook 2026 p.162[^14], Airtel, Product Manager, R1, as reported.[^14]
@@ -490,7 +486,6 @@ A: Verizon 406,000 postpaid phones, AT&T 379,000 postpaid phones plus 442,000 fi
 Q: What happened to Perplexity's Airtel users after the free year?
 A: Monthly users fell about 37% from the Oct 2025 peak to about 14 million in July 2026.[^38]
 :::
-
 
 ::: sources
 Built on:

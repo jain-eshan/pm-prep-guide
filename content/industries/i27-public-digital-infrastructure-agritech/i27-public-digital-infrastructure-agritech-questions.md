@@ -19,13 +19,9 @@ tags: [industry-playbook, govtech-public-rails-and-agritech]
 
 Part of the [Public digital infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief.
 
-::: banner
-Researched Oct to Nov 2026 from public sources.
-:::
-
 ## Question bank
 
-Rows 1 to 15 are prompts that candidates report in the BTC Handbooks 2026 and 2025 (BTC-HB26, BTC-HB25) or that appear as worked examples and practice lists in the IIMA, FMS and IIMC handbooks, with the printed page in the chip. Rows 16 to 30 are marked "composed": this guide's own practice prompts, written from the facts in this research to cover every full card, with no page and no interviewer reported to have asked them.
+Rows 1 to 15 are prompts that candidates report in the BTC Handbooks 2026 and 2025 (ISB's 2026 handbook, ISB's 2025 handbook) or that appear as worked examples and practice lists in the IIMA, FMS and IIMC handbooks, with the printed page in the chip. Rows 16 to 30 are marked "composed": practice prompts I wrote from the facts in these pages to cover every full card, with no page and no interviewer reported to have asked them.
 
 | # | Type | Question | Asked at (reported) | Source |
 |---|---|---|---|---|
@@ -318,7 +314,6 @@ A: FY25 revenue Rs 1,634 crore, loss Rs 256 crore; a Jul 2026 claim of EBITDA pr
 Q: Why is WayCool a warning?
 A: FY23 loss about Rs 686 crore on Rs 1,251 crore revenue, materials about 96% of revenue, debt at an 18% coupon, no later filing found.[^16][^34]
 :::
-
 
 ::: sources
 Built on:

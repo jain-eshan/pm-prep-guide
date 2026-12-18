@@ -25,18 +25,18 @@ answer_status: none
 
 # Plan Google Pay's strategy for a 30% cap on UPI share
 
-After this case you can size a rule change before reacting to it, and tell lost volume from lost revenue. The rule: NPCI (National Payments Corporation of India) wants no app above 30% of UPI (Unified Payments Interface) payments. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. A friend playing the interviewer opens the kit; you do not.
+The rule behind this case is real: NPCI (National Payments Corporation of India) wants no app above 30% of UPI (Unified Payments Interface) payments. Losing volume sounds terrible, and you'll practise working out what it really costs before you react, because lost volume and lost revenue are different things. It takes 30 minutes: read the prompt, close the page and answer out loud for 25, then work through the guide. If a friend is playing the interviewer, only they should open the kit.
 
 ## The prompt
 
 > "You are on the strategy team at Google Pay. NPCI and the government plan to cap any UPI app at 30% of UPI volume. Google Pay is above that today, and so is PhonePe; no other app is. Build a strategy for Google Pay for the world after the cap."
 
-**Setting.** Company: Google Pay. An original case written for this guide, built on a real rule: a 30% cap on any one app's share of UPI volume, due on 31 Dec 2026 after earlier deferrals. The date may move again, so check the [Payments and UPI brief](#i01-payments-upi) before you practise. Give yourself 30 minutes, the length of a typical campus case.
+**Setting.** Company: Google Pay. This is an original case written for the guide, built on a real rule: a 30% cap on any one app's share of UPI volume, due on 31 Dec 2026 after earlier deferrals. The date may move again, so check the [Payments and UPI brief](#i01-payments-upi) before you practise. Take 30 minutes, the length of a typical campus case.
 
 ## Interviewer kit
 
 ::: kit
-Release a fact only when the candidate asks for it, or for something close to it. Shares and user splits are invented for this case; the cap itself is real.
+You're the interviewer. Give a fact only when the candidate asks for it, or for something close to it. Shares and user splits are invented for this case; the cap itself is real.
 
 | If they ask about | Tell them |
 |---|---|
@@ -58,19 +58,19 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 **Change one constraint.**
 
-- Fifteen minutes in: "NPCI now wants the excess cut within 90 days, not through a stop on new users." A strong candidate keeps the direction and makes it sharper: it trims rewards on users who only use UPI first, lets the lowest-value payments drift away, tracks share weekly against a ceiling just under the cap, and keeps users who hold other products out of every change.
+- Fifteen minutes in: "NPCI now wants the excess cut within 90 days, not through a stop on new users." A strong candidate keeps the direction and moves faster. They trim rewards on users who only use UPI first, let the lowest-value payments drift away, and track share weekly against a ceiling just under the cap. Users who hold other products stay out of every change.
 :::
 
 ## Answer guide
 
 ::: guide
 ::: banner
-This shows the shape of a good answer. Use it to check your own, not to recite.
+Try the case before you read this. It's the shape of a good answer, to compare yours with. Please don't memorise it.
 :::
 
 ### 1. What this case is really testing
 
-Whether you size what the rule really costs before you react to it, and whether you see that losing volume and losing revenue are different things for a payments app.
+It's tempting to treat the cap as a disaster straight away. The interviewer is checking whether you first work out what the rule costs, and whether you see that a payments app can lose volume without losing the same amount of revenue.
 
 ### 2. The shape of a good answer
 
@@ -79,19 +79,19 @@ Whether you size what the rule really costs before you react to it, and whether 
 | Clarify | What is the goal, and what exactly does the cap measure? | About a tenth |
 | Size the gap | How far over the cap are we, as a share of our own volume? | About a tenth |
 | What is at stake | Which users and which revenue does the lost volume carry? | About a sixth |
-| Enforcement | How will the cap bite, and which version do I plan for first? | About a tenth |
+| Enforcement | How will the cap be enforced, and which version do I plan for first? | About a tenth |
 | Options and pick | Which moves give up volume, which earn elsewhere, and which win on criteria I stated first? | About a quarter |
 | Metric and stop | What number says the strategy works, and what makes me undo a move? | About a sixth |
 | Close | Could I tell Google Pay's leadership which volume we let go, which we keep, and what we build instead? | About a twentieth |
 
 ### 3. The forks that decide it
 
-| Fork | What people choose | What makes a choice defensible |
+| Fork | What people choose | What makes a choice hold up |
 |---|---|---|
-| Fight or let go | Defend share with spending, or let some volume leave on purpose | Knowing what the volume earns before deciding to keep it |
-| Which volume to give up | Cut across the board, or shape the loss | Knowing which users carry the revenue before choosing whom to lose |
-| Where to grow | A new rail such as a wallet, cards and credit, or nothing | A rail that does not count toward the cap and earns money, with the one fact that could break it named |
-| Timing | Act now, or wait for the deadline to hold | Moves that pay off whether or not the cap bites now come first |
+| Fight or let go | Defend share with spending, or let some volume leave on purpose | You knew what the volume earns before deciding to keep it |
+| Which volume to give up | Cut across the board, or shape the loss | You knew which users carry the revenue before choosing whom to lose |
+| Where to grow | A new rail such as a wallet, cards and credit, or nothing | The rail doesn't count toward the cap, it earns money, and you've said which one fact could break it |
+| Timing | Act now, or wait for the deadline to hold | You start with moves that pay off whether or not the cap is enforced now |
 
 ### 4. Numbers worth reaching for
 
@@ -102,14 +102,14 @@ Whether you size what the rule really costs before you react to it, and whether 
 
 ### 5. Where strong answers tend to land
 
-Strong answers tend to redo the sum on the share the kit gives before reacting, and ask what each slice of volume earns before deciding to keep it. They sort users by what they bring in, not by how much they pay through UPI, and decide which ones no change may touch. They plan for the softer way the rule could bite and show the plan still holds under the harder one. They refuse to spend money defending volume they have not priced.
+Strong answers tend to redo the sum on the share the kit gives before reacting, and ask what each slice of volume earns before deciding to keep it. They sort users by what they bring in, since how much someone pays through UPI says little about that, and they decide which users no change may touch. They plan for the softer way the rule could be enforced and show the plan still works under the harder one. They don't spend money defending volume until they know what it's worth.
 
 ### 6. Traps
 
-- Not redoing the sum when the share is given: work the gap from the kit's number, not from a remembered headline.
+- Not redoing the sum when the share is given: work out the gap from the kit's number, even if you remember a different one from the news.
 - Treating lost UPI volume as lost revenue: say what UPI earns first, then what the volume feeds.
 - A long tour of enforcement options: pick one in a sentence, park the other and come back to it if asked.
-- A new rail with no mechanism: a wallet or card idea must say whether its spend counts toward the cap.
+- A new rail with no mechanism: if you pitch a wallet or a card, say whether its spend counts toward the cap.
 - Ignoring that the rival is over the cap too: use it to read the competitive picture.
 
 ### 7. Check yourself after you try it
@@ -119,20 +119,20 @@ Strong answers tend to redo the sum on the share the kit gives before reacting, 
 - Did I say what UPI volume earns before treating it as a loss?
 - Did I judge my options on criteria I stated before listing them?
 - When the rule got harder, did I keep the direction and change the timing?
-- Did I steer by a number tied to what users earn us, not to UPI volume, and say what would make me stop a move?
+- Did I steer by what users earn us, since UPI volume alone can mislead, and say what would make me stop a move?
 :::
 
 ## Score yourself
 
-This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Your lowest row is the next thing to drill.
+This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](#r8-interviewer-rubrics~strategy-rubric) (1 is Strong No Hire, 5 is Strong Hire). Your case score out of 10 is your average row score times two. Practise whatever scored lowest next.
 
 | Dimension | A 2 sounds like | A 5 sounds like |
 |---|---|---|
 | Business model fluency | "We will lose UPI revenue" | Asks what volume earns and what it feeds before calling anything a loss |
 | Market picture | Treats the cap as Google Pay's problem alone | Reads who the cap hurts more and what that means for where users go |
-| Decision quality | A list of moves with no order | A pick, what is parked and why, and the one fact that would break it |
+| Decision quality | A list of moves with no order | A pick, what is left for later and why, and the one fact that would break it |
 | Structural clarity | Opens with minutes on enforcement, never tied back | Goal, gap, stakes, options, pick, metric, each step feeding the next |
-| Point of view | "Comply and diversify" | A stated view on which volume to give up, with the reason, held under the 90-day push |
+| Point of view | "Comply and diversify" | Says which volume to give up and why, and keeps that view under the 90-day push |
 
 ::: sources
 Built on:
