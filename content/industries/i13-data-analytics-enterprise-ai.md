@@ -19,7 +19,7 @@ tags: [industry-playbook, data-and-enterprise-ai]
 Read this before any interview at a data platform, analytics or enterprise AI company, or any case about dashboards, mismatched numbers or an AI feature sold to businesses. In 15 minutes you will know how the money moves, who pays, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -137,7 +137,6 @@ The [questions page](#i13-data-analytics-enterprise-ai-questions) has them all, 
 Built on:
 - ISB BTC Handbook 2026
 Cited: 18 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 12 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

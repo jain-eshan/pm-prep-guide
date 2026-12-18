@@ -20,7 +20,7 @@ tags: [industry-playbook, travel]
 Part of the [Travel and hospitality](#i20-travel-hospitality) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -33,14 +33,14 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |-|-|-|-|-|-|
 | Cleartrip (Flipkart) | Flipkart's travel arm, small and loss-making | Service charges and commissions on flights, hotels, trains and buses | FY26 operating revenue Rs 198.3 crore, up 20.8%[^1] | Net loss Rs 805 crore, cashbacks and discounts Rs 897.5 crore (same source) | 17 Oct 2026: FY26 results; targets operational break-even by end FY27 (same source). Affects Flipkart |
 | MakeMyTrip | India's largest OTA | Commissions on air, hotels and packages, bus, plus inducement spend | Q2 FY27 gross bookings $2.72 billion, up 11.3%; bus revenue up 16.6%[^2] | Revenue $235.2 million, up 2.5%; inducements $108.9 million, 46% of revenue (calculated) (same source) | 26 Oct 2026: Q2 FY27 profit $1.8 million against a $5.7 million loss (same source) |
-| Goibibo | MMT's second brand | Same engine as MakeMyTrip, value and hotel-led | CCI treated MMT-Go as one party (rule 8) | No separate figures found <span class="badge unconfirmed">Unconfirmed</span> | Oct 2022: CCI fine Rs 223.5 crore with MakeMyTrip[^3] |
-| Ixigo (AbhiBus owner) | Train-first app now adding hotels | Train, flight, bus and hotel commissions, plus AI | Q2 FY27 GTV Rs 5,304.5 crore, up 22%; operating revenue Rs 321 crore[^4] | Flight take rate fell to 7% from 9.38%; profit includes Rs 40.7 crore exceptional gain (same source) <span class="badge unconfirmed">Unconfirmed</span> | 17 Oct 2026: Q2 FY27; bought 54.66% of Brevistay for Rs 65.7 crore (same source). AbhiBus runs Uber's intercity bus feature, affects Uber[^5] |
-| IRCTC | Monopoly rail booking and catering PSU | Rs 15 or 30 fee a ticket, catering, tourism, Rail Neer | 53 crore tickets in FY26, 89% of reserved tickets[^6] | Q2 FY27 internet ticketing revenue Rs 389.77 crore, up 1.01%[^7] | 12 Nov 2026: Q2 FY27 profit Rs 263.6 crore, down 22.9%; revenue Rs 1,333.1 crore, up 16.3% (same source). Affects PhonePe and UPI travel payments <span class="badge unconfirmed">Unconfirmed</span> |
-| redBus <span class="badge unconfirmed">Unconfirmed</span> | Largest intercity bus marketplace | Commission on seats; operators and routes | 147.19 million journeys in Oct 2025 to Mar 2026, up 24%[^8] | Average seat price Rs 966, down 3% (same source) | 21 May 2026: half-year bus report (same source). Ownership by MakeMyTrip not confirmed in the sources used <span class="badge unconfirmed">Unconfirmed</span> |
+| Goibibo | MMT's second brand | Same engine as MakeMyTrip, value and hotel-led | CCI treated MMT-Go as one party (rule 8) | No separate figures found | Oct 2022: CCI fine Rs 223.5 crore with MakeMyTrip[^3] |
+| Ixigo (AbhiBus owner) | Train-first app now adding hotels | Train, flight, bus and hotel commissions, plus AI | Q2 FY27 GTV Rs 5,304.5 crore, up 22%; operating revenue Rs 321 crore[^4] | Flight take rate fell to 7% from 9.38%; profit includes Rs 40.7 crore exceptional gain (same source) | 17 Oct 2026: Q2 FY27; bought 54.66% of Brevistay for Rs 65.7 crore (same source). AbhiBus runs Uber's intercity bus feature, affects Uber[^5] |
+| IRCTC | Monopoly rail booking and catering PSU | Rs 15 or 30 fee a ticket, catering, tourism, Rail Neer | 53 crore tickets in FY26, 89% of reserved tickets[^6] | Q2 FY27 internet ticketing revenue Rs 389.77 crore, up 1.01%[^7] | 12 Nov 2026: Q2 FY27 profit Rs 263.6 crore, down 22.9%; revenue Rs 1,333.1 crore, up 16.3% (same source). Affects PhonePe and UPI travel payments |
+| redBus | Largest intercity bus marketplace | Commission on seats; operators and routes | 147.19 million journeys in Oct 2025 to Mar 2026, up 24%[^8] | Average seat price Rs 966, down 3% (same source) | 21 May 2026: half-year bus report (same source). Ownership by MakeMyTrip not confirmed in the sources used |
 | Yatra | Corporate-travel OTA, shrinking | Corporate and consumer travel margin | Gross bookings Rs 2,165.5 crore, up 6%[^9] | Revenue Rs 213.6 crore, down 39.1%; MICE volumes fell (same source) | 13 Nov 2026: Q2 FY27 loss Rs 78.4 lakh; Nasdaq notice, deadline 10 May 2027 (same source) |
 | EaseMyTrip | Low-cost OTA moving to hotels and packages | Commission and package margin | Q2 FY27 operating revenue Rs 157.9 crore, up 33.5%[^10] | Air revenue down 21.9%; trains, buses and others down 39% (same source) | 15 Nov 2026 report: Q2 loss narrowed to Rs 56.5 lakh (same source) |
 | OYO (PRISM) | Largest budget-hotel brand, now debt-light | Franchise and leased rooms | FY25 revenue about Rs 6,253 crore, profit about Rs 245 crore[^11] | CCI fine Rs 168 crore under appeal (rule 8) | 22 Oct 2026 reports: IPO fresh issue cut to up to Rs 3,350 crore from Rs 6,650 crore, launch targeted for Nov 2026, not guaranteed (same source). SEBI cleared the plan by 3 Jun 2026[^12] |
-| Taj (IHCL) | India's premium hotel group | Owned hotels plus management fees; brands incl. Ginger | Q2 FY27 consolidated revenue Rs 2,566 crore, up 21%; 670 hotels, pipeline 280[^13] | Another source gives Rs 2,484 crore, standalone and consolidated may differ <span class="badge unconfirmed">Unconfirmed</span> | 21 Oct 2026: Q2 FY27; FY27 revenue growth guidance raised to 15 to 17% (first source) |
+| Taj (IHCL) | India's premium hotel group | Owned hotels plus management fees; brands incl. Ginger | Q2 FY27 consolidated revenue Rs 2,566 crore, up 21%; 670 hotels, pipeline 280[^13] | Another source gives Rs 2,484 crore, standalone and consolidated may differ | 21 Oct 2026: Q2 FY27; FY27 revenue growth guidance raised to 15 to 17% (first source) |
 
 #### Airlines, global OTAs and hotel chains
 
@@ -62,7 +62,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **MakeMyTrip is India's largest online travel agency, and its job in 2026 is to keep air as a traffic driver while hotels, buses and AI service carry the profit, as it prepares to list its Indian arm.**
 
-**Thesis.** MakeMyTrip Ltd (NASDAQ: MMYT) is a Mauritius-listed group that runs MakeMyTrip, goibibo and redBus. <span class="badge unconfirmed">Unconfirmed</span> In FY26 the group booked $10.4 billion of travel, with revenue above $1 billion[^24]. Air tickets bring users in but earn thin fees. Hotels and packages, buses and add-ons earn the margin. Management also says an assistant can recommend, but a platform is "accountable for delivery"[^25].
+**Thesis.** MakeMyTrip Ltd (NASDAQ: MMYT) is a Mauritius-listed group that runs MakeMyTrip, goibibo and redBus. In FY26 the group booked $10.4 billion of travel, with revenue above $1 billion[^24]. Air tickets bring users in but earn thin fees. Hotels and packages, buses and add-ons earn the margin. Management also says an assistant can recommend, but a platform is "accountable for delivery"[^25].
 
 **Numbers.**
 
@@ -100,7 +100,7 @@ steps:
 **Recent moves.**
 - 26 Oct 2026: Q2 FY27 shows domestic air departures down 7% and international down 4% while fares rose 25% to 30%[^27]. Affects Google (Google Flights competes on search) and the airline side of travel.
 - 17 Jul 2026: confidential draft IPO papers filed with Sebi for MakeMyTrip (India) Ltd, a sale by the parent and ibibo Group Holdings (Singapore)[^30].
-- 19 May 2026: redBus India merged into MakeMyTrip (India); <span class="badge unconfirmed">Unconfirmed</span> no listing timeline given[^28].
+- 19 May 2026: redBus India merged into MakeMyTrip (India); no listing timeline given[^28].
 - 16 Mar 2026: majority stake in Flamingo Transworld (group holidays) and a minority stake in visa platform Atlys[^31].
 - 17 to 18 Jun 2025: Trip.com cut its holding from above 45% to under 20% through a buyback funded by $2.6 billion of equity and convertibles[^32][^33].
 :::
@@ -141,19 +141,19 @@ tree: |
 
 **IRCTC is the monopoly gatekeeper of Indian rail booking, and its job in 2026 is to defend a ticketing fee that cannot rise while catering, Rail Neer and a payments licence carry growth.**
 
-**Thesis.** The Indian Railway Catering and Tourism Corporation sells almost every online railway ticket, runs onboard and station catering, bottles Rail Neer, and sells tourism packages. About 89% of reserved tickets were booked online in FY26, and about 53 crore tickets were booked through IRCTC in the year, roughly 14.5 lakh a day[^6] <span class="badge unconfirmed">Unconfirmed</span>. Its real position is a regulated toll on a rail system it does not control.
+**Thesis.** The Indian Railway Catering and Tourism Corporation sells almost every online railway ticket, runs onboard and station catering, bottles Rail Neer, and sells tourism packages. About 89% of reserved tickets were booked online in FY26, and about 53 crore tickets were booked through IRCTC in the year, roughly 14.5 lakh a day[^6]. Its real position is a regulated toll on a rail system it does not control.
 
 **Numbers.**
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
-| Revenue from operations | Rs 1,333.1 crore, up 16.3% <span class="badge unconfirmed">Unconfirmed</span> | Q2 FY27 (Jul to Sep 2026) |[^34][^35] |
+| Revenue from operations | Rs 1,333.1 crore, up 16.3% | Q2 FY27 (Jul to Sep 2026) |[^34][^35] |
 | Net profit | Rs 263.6 crore, down 22.9% (after a one-off Rs 116.3 crore Rail Neer GST provision) | Q2 FY27 |[^35] |
 | Segment revenue | Catering Rs 655.0 crore (+26.1%), internet ticketing Rs 389.8 crore (+1.0%), tourism Rs 192.0 crore (+28.4%), Rail Neer Rs 101.1 crore (+7.5%) | Q2 FY27 |[^34] |
 | Full-year revenue and profit | Rs 5,214.9 crore (+11.6%) and Rs 1,393.5 crore (+6.0%); dividend Rs 9 per share | FY26 |[^36] |
 | Convenience fee collected | Rs 802 crore, Rs 863 crore, Rs 954 crore (FY23 to FY25), Rs 2,619 crore in total | FY23 to FY25 |[^37] |
 | Convenience fee quarter | Rs 248 crore; fee unchanged for seven years | Q1 FY27 |[^38] |
-| iPay payments | 8.3 crore transactions, Rs 116 crore revenue | FY26 |[^6] <span class="badge unconfirmed">Unconfirmed</span> |
+| iPay payments | 8.3 crore transactions, Rs 116 crore revenue | FY26 |[^6] |
 
 **How it makes money.** Internet ticketing is the profit engine: Rs 15 for non-AC and Rs 30 for AC per ticket plus GST, lower for UPI, with segment profit of Rs 328.6 crore on Rs 389.8 crore of revenue in Q2[^6][^34]. Catering is big revenue at about 9% to 10% margin, and management expects 10% to 12%[^38]. Rail Neer and tourism are small.
 
@@ -212,7 +212,7 @@ tree: |
 1. Improve: Tatkal fairness. Leak: bots and failures at the opening minute. Idea: a verified-user virtual queue with a timed slot, not a race. Metric: confirmed share to verified individuals. Risk: slower opening for all.
 2. Design: a dynamic convenience fee. Leak: flat fee since 2019 against rising cost. Idea: a higher fee for Tatkal and instant-confirm choices, free for senior citizens. Metric: fee revenue per ticket. Risk: policy and public backlash.
 3. Improve: wait-list clarity. Leak: wait-listed travellers cannot see their odds. Idea: show confirmation probability with a nearby alternative train. Metric: wait-list cancellation rate. Risk: wrong predictions.
-4. Strategy: "Should IRCTC become a payments company?" Stance: partly. The aggregator licence earns Rs 116 crore on 8.3 crore transactions today[^6] <span class="badge unconfirmed">Unconfirmed</span>, but it would compete with gateways that also serve it. Start with railway flows, then decide.
+4. Strategy: "Should IRCTC become a payments company?" Stance: partly. The aggregator licence earns Rs 116 crore on 8.3 crore transactions today[^6], but it would compete with gateways that also serve it. Start with railway flows, then decide.
 
 ### Airbnb
 
@@ -235,7 +235,7 @@ tree: |
 
 **How it makes money.** A fee on each booking. Airbnb moved to a single host-paid service fee of 15.5% (16% in Brazil and Mexico) for most hosts, effective October 2026 per management[^46][^44]. Other revenue lines are hotels, services (car rental, meal delivery, laundry) and the Amex Travel partnership[^43].
 
-**Users and jobs.** Guests want a unique stay at a fair all-in price. Hosts want occupancy, fair fees and easy pricing. In India, guests are mostly urban weekend travellers; local data on hosts and listings is thin <span class="badge unconfirmed">Unconfirmed</span>.
+**Users and jobs.** Guests want a unique stay at a fair all-in price. Hosts want occupancy, fair fees and easy pricing. In India, guests are mostly urban weekend travellers; local data on hosts and listings is thin.
 
 **Core loop and flows.**
 
@@ -260,7 +260,7 @@ steps:
 - May 2026: EU Short Term Rental Regulation took effect; Spain fine of about 65 million euro is disputed, with a 70 million euro surety bond[^45][^47].
 :::
 
-**Where it leaks.** Cancellations: rates rose about 3 points to about 19% as Reserve Now, Pay Later grew to over 40% of bookings, which hurts hosts who hold dates[^44]. The single fee shifts cost to hosts and takes headline room rates up for guests.  Airbnb also carries lodging-tax disputes in about 37,000 jurisdictions and a $1.3 billion IRS claim[^47]. A search turned up no source on Experiences metrics this quarter: the Q3 letter gives none <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** Cancellations: rates rose about 3 points to about 19% as Reserve Now, Pay Later grew to over 40% of bookings, which hurts hosts who hold dates[^44]. The single fee shifts cost to hosts and takes headline room rates up for guests. Airbnb also carries lodging-tax disputes in about 37,000 jurisdictions and a $1.3 billion IRS claim[^47]. A search turned up no source on Experiences metrics this quarter: the Q3 letter gives none.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** The AI travel agent (first half of 2027); hotels ("multiple billions of dollars" in the coming years, per Brian Chesky); services; India and Brazil growth[^44].
@@ -287,7 +287,7 @@ tree: |
 
 **Interview hooks.**
 1. Improve: cancellations on Reserve Now, Pay Later. Leak: rate up from about 16% to 19%. Idea: a small refundable hold for hosts or a calendar lock for peak weekends. Metric: host-lost nights. Risk: lower booking conversion.
-2. Design: an India first-trip product for Tier 2 families. Leak: guests expect breakfast and negotiate, and Airbnb has no local habit <span class="badge unconfirmed">Unconfirmed</span>. Idea: curated "family stays" with included meals as a Service. Metric: repeat booking. Risk: quality at scale.
+2. Design: an India first-trip product for Tier 2 families. Leak: guests expect breakfast and negotiate, and Airbnb has no local habit. Idea: curated "family stays" with included meals as a Service. Metric: repeat booking. Risk: quality at scale.
 3. Improve: the AI agent. Leak: general assistants recommend but do not deliver. Idea: agent books and handles change requests with the host. Metric: bookings per conversation. Risk: wrong actions.
 4. Strategy: "How should Airbnb respond to AI trip planners?" Stance: own the booking and the trust layer, and let the AI be the front door, since Chesky plans a proprietary agent for 2027[^44]. Hosts and reviews are what an outside agent cannot copy.
 
@@ -305,7 +305,7 @@ tree: |
 | Gross bookings | $54.5 billion, up 10 percent (11 percent constant currency) | Q3 2026 |[^49] |
 | Adjusted revenue and implied take rate | $9.8 billion, up 9 percent; about 18.0 percent of gross bookings (calculated, vs 18.1 percent a year earlier) | Q3 2026 |[^49] |
 | FTC charge | $900 million revenue reduction plus $100 million accrued loss, so reported revenue fell 1 percent to $8.9 billion | Q3 2026 |[^50] |
-| Direct share and app share | B2C direct mix mid-60 percent; app high-50 percent of room nights <span class="badge unconfirmed">Unconfirmed</span> | trailing four quarters to Q3 2026 |[^48] |
+| Direct share and app share | B2C direct mix mid-60 percent; app high-50 percent of room nights | trailing four quarters to Q3 2026 |[^48] |
 | Merchant share | About 75 percent of gross bookings, up about 3 points | Q3 2026 |[^48] |
 | Genius levels 2 and 3 | More than 30 percent of active customers, high-50 percent of room nights | trailing 12 months |[^48] |
 | Alternative accommodation | About 37 percent of room nights; 9.4 million listings, up 9 percent | Q3 2026 |[^51] |
@@ -391,7 +391,7 @@ tree: |
 | Geography of GBV | US over 52 percent, Europe nearly 18 percent, India 11.9 percent (Rs 2,731.7 crore) | 9M FY26 |[^59] |
 | Network | 24,303 hotel, 124,668 home, 144,583 listing storefronts; 43 brands; 35+ countries | 31 Dec 2025 |[^57] |
 | Borrowings | Rs 7,484.88 crore | Dec 2025 |[^57] |
-| IPO status | SEBI observations 2 Jun 2026; UDRHP filed 30 Jun; Rs 6,650 crore fresh issue; no price band or dates; November launch reported, unconfirmed; cut to Rs 3,350 crore reported <span class="badge unconfirmed">Unconfirmed</span> | 18 Nov 2026 |[^55][^58] |
+| IPO status | SEBI observations 2 Jun 2026; UDRHP filed 30 Jun; Rs 6,650 crore fresh issue; no price band or dates; November launch reported, unconfirmed; cut to Rs 3,350 crore reported | 18 Nov 2026 |[^55][^58] |
 
 **How it makes money.** Four streams: room sales when OYO acts as principal (54.91 percent of 9M FY26 revenue), commission and franchise royalty (31.91 percent), subscription fees from European listings, and technology services. Gross profit rose from 42.58 percent of revenue in FY23 to 60.96 percent in 9M FY26[^57]. 83.77 percent of revenue came from outside India, so Rs GMV for India is small.
 
@@ -420,7 +420,7 @@ steps:
 - May 2026: former SEBI chairman Ajay Tyagi joins the board as independent director[^55].
 :::
 
-**Where it leaks.** Owners have complained for years: in 2019 FHRAI said over 200 hotels ended agreements and took payout deductions and unpaid minimum guarantees to CCI; these were allegations that OYO disputed[^60]. The CCI later fined OYO Rs 168.8 crore, under appeal[^61]. A Houston suit seeks Rs 816.4 crore over alleged trafficking at a franchised motel, and a Varanasi hotel was sealed after an FIR[^61]. Profit quality is another leak: deferred tax credit was about Rs 559.30 crore in 9M FY26[^57]. The research did not find 2026 India owner protests; the evidence is from 2019 <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** Owners have complained for years: in 2019 FHRAI said over 200 hotels ended agreements and took payout deductions and unpaid minimum guarantees to CCI; these were allegations that OYO disputed[^60]. The CCI later fined OYO Rs 168.8 crore, under appeal[^61]. A Houston suit seeks Rs 816.4 crore over alleged trafficking at a franchised motel, and a Varanasi hotel was sealed after an FIR[^61]. Profit quality is another leak: deferred tax credit was about Rs 559.30 crore in 9M FY26[^57]. The research did not find 2026 India owner protests; the evidence is from 2019.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Company-serviced India hotels (1,573 by Dec 2025 from 1,053 in March 2025); premium CheckIn brand; a "GM Agent" to run daily hotel operations[^56]; European homes (Belvilla, DanCenter); the Zostel ruling that could mean up to 7 percent dilution[^59].
@@ -468,9 +468,9 @@ tree: |
 | Traffic | 27.5 million passengers (down 4.7 percent); load factor 80.3 percent; yield Rs 6.30 (up 34.3 percent); capacity 40.8 billion ASKs (down 1 percent) | Q2 FY27 |[^63] |
 | FY26 | Total income Rs 89,513 crore (up 6.4 percent); net loss Rs 2,393.6 crore versus a Rs 7,258.4 crore profit; 123.4 million passengers; 441 aircraft | FY26 |[^64][^65] |
 | Domestic share | 65.4 percent (Air India group 26.8, Akasa 5.6) | Sep 2026, DGCA |[^66] |
-| Ancillary revenue | Rs 2,480.9 crore (up 15.9 percent), about Rs 902 per passenger (calculated); Walsh quotes about Rs 590, so definitions differ <span class="badge unconfirmed">Unconfirmed</span> | Q2 FY27 |[^63][^67] |
+| Ancillary revenue | Rs 2,480.9 crore (up 15.9 percent), about Rs 902 per passenger (calculated); Walsh quotes about Rs 590, so definitions differ | Q2 FY27 |[^63][^67] |
 | Loyalty and premium | BluChip nearly 20 million members, 30+ partners; Stretch on 23 routes | Oct 2026 |[^67] |
-| Direct share | About 18 percent of bookings, from about 12 percent a decade ago; single source <span class="badge unconfirmed">Unconfirmed</span> | 2026 |[^68] |
+| Direct share | About 18 percent of bookings, from about 12 percent a decade ago; single source | 2026 |[^68] |
 
 **How it makes money.** Ticket fares (about 88 percent of Q2 operating revenue, calculated), ancillaries (seats, baggage, meals, UpFront), cargo and now Stretch. The cost side is fuel, aircraft leases, maintenance and airport charges; non-fuel costs rose 0.6 percent, so the squeeze is fuel and currency, not rostering[^69].
 
@@ -499,7 +499,7 @@ steps:
 - 1 to 9 Dec 2025: more than 4,200 flights cancelled after new flight duty rules; DGCA fined Rs 22.20 crore[^62]. Another source counts 3,64,933 stranded passengers on 3 to 5 Dec and 5,689 cancellations in December[^68].
 :::
 
-**Where it leaks.** The December 2025 failure was a planning gap: the schedule assumed about 2,422 captains, and IndiGo told regulators it was "misjudgment and planning gaps"[^62]. Fares are now two to three times higher on some routes, and passengers fell 4.7 percent[^66]. Engine groundings of Pratt and Whitney-powered A320neos hit the fleet; one source says about 70 grounded, undated[^71] <span class="badge unconfirmed">Unconfirmed</span>. OTAs carry the support load in disruption but get few perks.
+**Where it leaks.** The December 2025 failure was a planning gap: the schedule assumed about 2,422 captains, and IndiGo told regulators it was "misjudgment and planning gaps"[^62]. Fares are now two to three times higher on some routes, and passengers fell 4.7 percent[^66]. Engine groundings of Pratt and Whitney-powered A320neos hit the fleet; one source says about 70 grounded, undated[^71]. OTAs carry the support load in disruption but get few perks.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Stretch premium seats; BluChip and Accor points exchange; Amsterdam slot with A321XLR; A350 long haul from 2028; direct booking push with UpFront; ancillary revenue per passenger (Walsh says Ryanair earns five to six times more).
@@ -553,7 +553,7 @@ tree: |
 | Hotels | GTV Rs 111.34 crore, 4.7 lakh room nights, gross take above 12%, 70,000 properties | Q2 FY27 |[^74] |
 | Flights and bus GTV growth | Flights up 37%, bus up 32% | Q2 FY27 |[^75] |
 
-Hotel revenue of Rs 8.1 crore on GTV of Rs 111.34 crore is about 7% (calculated), so the "above 12%" gross take must be before incentives or other deductions (assumption). The quarter's profit includes an exceptional gain; the Rs 40.66 crore figure in one report is not tied to Freshbus in the text[^76] <span class="badge unconfirmed">Unconfirmed</span>.
+Hotel revenue of Rs 8.1 crore on GTV of Rs 111.34 crore is about 7% (calculated), so the "above 12%" gross take must be before incentives or other deductions (assumption). The quarter's profit includes an exceptional gain; the Rs 40.66 crore figure in one report is not tied to Freshbus in the text[^76].
 
 **How it makes money.** A fee per train ticket (service charge and payment-related income), commission from airlines and bus operators, and commission from hotels, with AbhiBus for buses. Trains were 35% of group contribution margin in Q3 FY26[^72]. Buses carried a 45% contribution margin on revenue in the same quarter (same source). Flights revenue was Rs 390.7 crore and bus revenue Rs 298.0 crore in FY26[^73].
 
@@ -579,7 +579,7 @@ steps:
 - 17 Oct 2026: Q2 FY27 results, record profit, hotels disclosed for the first time; train bookings added to Uber alongside the bus integration[^74]. The stock rose 14% on 19 Oct to Rs 164.74[^76]. Affects Uber (as a new rail distribution partner) and Cleartrip and Flipkart (as a rail rival).
 - 21 May 2026: FY26 results with AI as the next phase (ixigo NEXT)[^79]. Same month, AI Seat Finder launched in ConfirmTkt, taking requests in Hindi and English[^77].
 - 16 Feb 2026: agreed to buy 60% of Spain's Trenes for about Rs 125 crore; Trenes had revenue of about Rs 60 crore and profit of about Rs 15 crore in 2025[^80].
-- From July (year not stated in the source, likely 2025): mandatory Aadhaar linking for peak booking windows such as Tatkal[^72] <span class="badge unconfirmed">Unconfirmed</span>.
+- From July (year not stated in the source, likely 2025): mandatory Aadhaar linking for peak booking windows such as Tatkal[^72].
 :::
 
 **Where it leaks.** Train GTV grew only 5% in Q2 FY27 and fell 5% in Q4 FY26 (a brokerage note)[^79]. Waitlisted and Tatkal users hit Aadhaar friction at the moment they most need a ticket, and management admits the friction eases only after the first booking[^72]. In hotels, management said in January that the product had not reached fit, with a gap between "what you see versus what you get" in budget stays (same source). Adjusted EBITDA fell 17% as costs rose faster than revenue in Q2 FY27.
@@ -622,7 +622,7 @@ tree: |
 
 **Cleartrip is Flipkart's travel arm, the second-largest flight seller in India by its own claim, and it buys that position with discounts so large that they are about four and a half times its net revenue (calculated).**
 
-**Thesis.** Flipkart bought Cleartrip near the Covid low to put travel inside its shopping base; it was already a shareholder by October 2021[^81]. Cleartrip's CFO said in an undated Q&A (likely 2022) "Almost every single online-transacting customer in India is on Flipkart"[^82] <span class="badge unconfirmed">Unconfirmed</span>. In 2026 the plan is to cut reliance on cashbacks and grow hotels, trains, buses and add-on services, aiming for operating break-even by the end of FY27[^83]. The cost is a loss of Rs 805 crore funded by the parent.
+**Thesis.** Flipkart bought Cleartrip near the Covid low to put travel inside its shopping base; it was already a shareholder by October 2021[^81]. Cleartrip's CFO said in an undated Q&A (likely 2022) "Almost every single online-transacting customer in India is on Flipkart"[^82]. In 2026 the plan is to cut reliance on cashbacks and grow hotels, trains, buses and add-on services, aiming for operating break-even by the end of FY27[^83]. The cost is a loss of Rs 805 crore funded by the parent.
 
 **Numbers.**
 
@@ -637,7 +637,7 @@ tree: |
 | Negative net worth | Rs 3,066 crore; borrowings from Flipkart Internet Rs 3,964 crore drawn, Rs 3,653 crore repaid (gross flows, not annual burn) | 31 Mar 2026 |[^83] |
 | Revenue mix | Flights about 80%, non-air 20 to 22%; target 30 to 32% non-air by Dec 2026 and 45% a year later | Jul 2026 |[^85] |
 
-Sources disagree on FY25: one trade report gives revenue of Rs 169.3 crore and a loss of Rs 651.1 crore[^78]. This page uses the FY26 filing-based figures and treat the FY25 comparison as approximate <span class="badge unconfirmed">Unconfirmed</span>. The FY26 gross booking value is not reported in the pages checked.
+Sources disagree on FY25: one trade report gives revenue of Rs 169.3 crore and a loss of Rs 651.1 crore[^78]. This page uses the FY26 filing-based figures and treat the FY25 comparison as approximate. The FY26 gross booking value is not reported in the pages checked.
 
 **How it makes money.** Service charges and commissions on flights and hotels, incentives from airlines and partners, and a small advertising line. Partners (banks and wallets) fund an estimated 35 to 40% of discounts, and partner-led channels now bring 25 to 30% of transactions, up from 12% in January 2026[^85].
 
@@ -725,7 +725,7 @@ tree: |
 
 The Q3 release does not break out Expedia, Vrbo or Hotels.com figures[^21].
 
-**How it makes money.** In 2025 about 70% of revenue came from the merchant model (Expedia collects the traveller's money and pays the supplier), 22% from the agency model (supplier pays a commission), and 8% from advertising, media and other[^88]. B2B partners (about 75,000, including airlines such as Qantas) buy Expedia's supply through white-label and API products[^90][^88]; how they are charged is not in the pages checked <span class="badge unconfirmed">Unconfirmed</span>. Hotels and Vrbo hosts also buy sponsored listings.
+**How it makes money.** In 2025 about 70% of revenue came from the merchant model (Expedia collects the traveller's money and pays the supplier), 22% from the agency model (supplier pays a commission), and 8% from advertising, media and other[^88]. B2B partners (about 75,000, including airlines such as Qantas) buy Expedia's supply through white-label and API products[^90][^88]; how they are charged is not in the pages checked. Hotels and Vrbo hosts also buy sponsored listings.
 
 **Users and jobs.** A leisure traveller wants a bundled flight, hotel and activity at a fair price. A family wants a whole home for a group trip (Vrbo). A bank or airline partner wants a travel store without building supply and support.
 
@@ -789,23 +789,23 @@ tree: |
 
 ### Short cards
 
-**Goibibo.** Goibibo is one of MakeMyTrip's consumer brands, run as a separate app (from memory <span class="badge unconfirmed">Unconfirmed</span>), and in 2026 MakeMyTrip plans to merge its India brands into one entity (it names the merger of redBus India into MakeMyTrip India)[^28]. It earns commission and service fees on flights, hotels and buses, like its parent. The group does not report Goibibo alone, so use the parent: Q2 FY27 gross bookings were $2.72 billion, up 11.3%, and revenue was $235.2 million, up 2.5% (11.2% in constant currency)[^2]. Leak: two apps can split loyalty and marketing money (an inference). Why it matters: it shows how Cleartrip and ixigo face a rival with several brands for different users.
+**Goibibo.** Goibibo is one of MakeMyTrip's consumer brands, run as a separate app (from memory), and in 2026 MakeMyTrip plans to merge its India brands into one entity (it names the merger of redBus India into MakeMyTrip India)[^28]. It earns commission and service fees on flights, hotels and buses, like its parent. The group does not report Goibibo alone, so use the parent: Q2 FY27 gross bookings were $2.72 billion, up 11.3%, and revenue was $235.2 million, up 2.5% (11.2% in constant currency)[^2]. Leak: two apps can split loyalty and marketing money (an inference). Why it matters: it shows how Cleartrip and ixigo face a rival with several brands for different users.
 
-**Yatra.** Yatra is a Nasdaq-listed Indian travel company that earns mostly from corporate travel and hotel packages (MICE programmes), plus air tickets. In the quarter to 30 Sep 2026 revenue fell 39.1% to INR 2,136.0 million while gross bookings rose about 5.6% to INR 21,654.6 million, with an adjusted EBITDA loss of INR 32.2 million against a profit of INR 212.0 million a year earlier[^94] <span class="badge unconfirmed">Unconfirmed</span>. The page says corporate programmes were downsized and that gross-basis accounting played a part. Leak: a business built on company travel budgets swings when companies cut events. Why it matters: it is the corporate-travel benchmark for MakeMyTrip and Cleartrip.
+**Yatra.** Yatra is a Nasdaq-listed Indian travel company that earns mostly from corporate travel and hotel packages (MICE programmes), plus air tickets. In the quarter to 30 Sep 2026 revenue fell 39.1% to INR 2,136.0 million while gross bookings rose about 5.6% to INR 21,654.6 million, with an adjusted EBITDA loss of INR 32.2 million against a profit of INR 212.0 million a year earlier[^94]. The page says corporate programmes were downsized and that gross-basis accounting played a part. Leak: a business built on company travel budgets swings when companies cut events. Why it matters: it is the corporate-travel benchmark for MakeMyTrip and Cleartrip.
 
 **EaseMyTrip.** EaseMyTrip is a listed Delhi agent that grew on zero-fee flight booking and is shifting to hotels and packages. Q2 FY27 operating revenue was Rs 157.9 crore, up 33.5%, with a net loss cut to Rs 56.5 lakh from Rs 36 crore; hotel packages were Rs 92 crore, up 189%, while air revenue fell 21.9%[^10]. Hotel night bookings rose 87.5% to 7.9 lakh (same source). Leak: its flight business shrinks as it moves away from low-fee tickets, so profit rests on a young hotel line. Why it matters: it proves a flights-first agent can pivot, which is the road Cleartrip and ixigo are also taking.
 
-**Air India.** Air India is the Tata group airline, which with Air India Express posted a combined FY26 net loss of Rs 22,238 crore (FY25 Rs 10,859 crore) on revenue of Rs 71,870 crore, down nearly 9%, reported 28 Jul 2026[^15]. The separate figures in that article do not add up to the combined totals, so treat the split as approximate <span class="badge unconfirmed">Unconfirmed</span>. It earns from tickets, cargo and loyalty. Leak: a fleet and systems overhaul that costs more than it brings in for now. Why it matters: Air India sells through its own app and (an assumption) through MakeMyTrip, ixigo and Cleartrip, so its fares, refunds and changes drive their conversion and complaints.
+**Air India.** Air India is the Tata group airline, which with Air India Express posted a combined FY26 net loss of Rs 22,238 crore (FY25 Rs 10,859 crore) on revenue of Rs 71,870 crore, down nearly 9%, reported 28 Jul 2026[^15]. The separate figures in that article do not add up to the combined totals, so treat the split as approximate. It earns from tickets, cargo and loyalty. Leak: a fleet and systems overhaul that costs more than it brings in for now. Why it matters: Air India sells through its own app and (an assumption) through MakeMyTrip, ixigo and Cleartrip, so its fares, refunds and changes drive their conversion and complaints.
 
-**Marriott.** Marriott is a global hotel group that earns fees from managing and franchising hotels rather than owning them (from memory <span class="badge unconfirmed">Unconfirmed</span>). Q3 2026 worldwide RevPAR (revenue per available room) rose 6.5%, the pipeline hit a record 634,000 rooms, and its Bonvoy loyalty programme had about 309 million members, reported 2 Nov 2026[^95]. Leak: the pages checked give no India split, and fee income depends on owners who may prefer a rival brand. Why it matters: Bonvoy members book direct, which cuts the commission that Expedia, Booking.com and MakeMyTrip earn.
+**Marriott.** Marriott is a global hotel group that earns fees from managing and franchising hotels rather than owning them (from memory). Q3 2026 worldwide RevPAR (revenue per available room) rose 6.5%, the pipeline hit a record 634,000 rooms, and its Bonvoy loyalty programme had about 309 million members, reported 2 Nov 2026[^95]. Leak: the pages checked give no India split, and fee income depends on owners who may prefer a rival brand. Why it matters: Bonvoy members book direct, which cuts the commission that Expedia, Booking.com and MakeMyTrip earn.
 
-**Taj (IHCL).** Taj is the Tata group's hotel company (Indian Hotels Company Limited), earning room revenue, food and beverage, and management fees. In Q2 FY27 consolidated revenue was Rs 2,566 crore, up 21%, with EBITDA of Rs 788 crore (30.7% margin); it raised FY27 revenue guidance to 15 to 17% growth, and its pipeline is 280 hotels, reported 21 Oct 2026[^13]. Other reports give Rs 2,484 crore, so confirm the base before you quote it <span class="badge unconfirmed">Unconfirmed</span>. Leak: premium hotels have limited rooms, so growth needs new openings. Why it matters: it sells direct and by agents, so it competes for the same traveller as MakeMyTrip and Cleartrip hotels.
+**Taj (IHCL).** Taj is the Tata group's hotel company (Indian Hotels Company Limited), earning room revenue, food and beverage, and management fees. In Q2 FY27 consolidated revenue was Rs 2,566 crore, up 21%, with EBITDA of Rs 788 crore (30.7% margin); it raised FY27 revenue guidance to 15 to 17% growth, and its pipeline is 280 hotels, reported 21 Oct 2026[^13]. Other reports give Rs 2,484 crore, so confirm the base before you quote it. Leak: premium hotels have limited rooms, so growth needs new openings. Why it matters: it sells direct and by agents, so it competes for the same traveller as MakeMyTrip and Cleartrip hotels.
 
-**Emirates.** Emirates is a Dubai airline group (government ownership from memory <span class="badge unconfirmed">Unconfirmed</span>), earning from long-haul tickets, cargo (SkyCargo) and dnata services. In the half year to 30 Sep 2026 revenue fell 12% to AED 66.2 billion and profit before tax fell 66% to AED 4.1 billion; passengers fell 22% to 21.8 million, reported 5 Nov 2026[^96]. The headline of the release ties the drop to regional conflict and high fuel costs. Leak: a hub that sits next to a conflict zone loses traffic fast. Why it matters: it is a main route for Indians flying west, so its capacity changes affect fares on every Indian booking app (an inference).
+**Emirates.** Emirates is a Dubai airline group (government ownership from memory), earning from long-haul tickets, cargo (SkyCargo) and dnata services. In the half year to 30 Sep 2026 revenue fell 12% to AED 66.2 billion and profit before tax fell 66% to AED 4.1 billion; passengers fell 22% to 21.8 million, reported 5 Nov 2026[^96]. The headline of the release ties the drop to regional conflict and high fuel costs. Leak: a hub that sits next to a conflict zone loses traffic fast. Why it matters: it is a main route for Indians flying west, so its capacity changes affect fares on every Indian booking app (an inference).
 
 **Delta.** Delta is a US network airline that makes its money from premium cabins and co-brand card income. In Q3 2026 adjusted revenue was $17.6 billion, up 16%, premium revenue rose 18% on 6% more premium seats, and adjusted fuel expense rose 62% to $4.1 billion, so full-year adjusted EPS guidance fell to $5.10 to $5.60, reported 9 Oct 2026[^97]. Leak: fuel cost can erase revenue gains. Why it matters: it shows the premium-plus-loyalty model that Air India and Indian airlines copy, and its direct sales are a rival channel to Expedia on US air (assumption).
 
-**Skyscanner.** Skyscanner is a flight and hotel search site owned 99.6% by Trip.com, which sends users to airlines and agents; the research did not find a source on its fee model, and the standard model is a fee per click or per booking referred <span class="badge unconfirmed">Unconfirmed</span>. It earned about GBP 485 million in 2025, up 24%, at a 32% operating margin[^98], reported 2 Sep 2026. Leak: it depends on partners and on Google Flights, which can rank itself first. Why it matters: it is the neutral comparison tool that Expedia, ixigo and Cleartrip need for traffic and also compete with.
+**Skyscanner.** Skyscanner is a flight and hotel search site owned 99.6% by Trip.com, which sends users to airlines and agents; the research did not find a source on its fee model, and the standard model is a fee per click or per booking referred. It earned about GBP 485 million in 2025, up 24%, at a 32% operating margin[^98], reported 2 Sep 2026. Leak: it depends on partners and on Google Flights, which can rank itself first. Why it matters: it is the neutral comparison tool that Expedia, ixigo and Cleartrip need for traffic and also compete with.
 
 
 ::: sources
@@ -814,7 +814,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 96 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 33 items in this module
 As of: 19 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, jobs-real-estate-and-services]
 Part of the [Jobs, real estate and home services](#i25-jobs-realestate-home-services) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -57,7 +57,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |---|---|---|---|
 | Recruitment billings and margin | Rs 613.8 crore; operating margin 59.1% | Q2 FY27 |[^15][^14] |
 | Resumes, live jobs | 120 million; 699 thousand | Sep 2026 |[^16] |
-| Billed customers, realisation | 146 thousand (up 14%); Rs 146 thousand each against Rs 152 thousand <span class="badge unconfirmed">Unconfirmed</span> | FY26 |[^16] |
+| Billed customers, realisation | 146 thousand (up 14%); Rs 146 thousand each against Rs 152 thousand | FY26 |[^16] |
 | AI products | About Rs 240 crore annualised, high single-digit share of recruitment | Q2 FY27 |[^16] |
 | Paid job seekers | 313 thousand, 2.7% of users; B2C billings up 37% | Q2 FY27 |[^16] |
 | Customer mix | IT and BPM 27.1%, other sectors 29.2%, consultants 26.4%, GCCs 17.3% | FY26 |[^16] |
@@ -68,7 +68,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Core loop and flows.** Seeker uploads resume, recruiter searches, responds, seeker gets calls and stays; more seekers attract more recruiters, and renewals fund traffic.
 
-**Moat.** Real: 120 million resumes and a prepaid renewal cycle. Weak: job-seeker share is unknown by management's own admission, and agents can reach candidates elsewhere[^18] <span class="badge unconfirmed">Unconfirmed</span>.
+**Moat.** Real: 120 million resumes and a prepaid renewal cycle. Weak: job-seeker share is unknown by management's own admission, and agents can reach candidates elsewhere[^18].
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
@@ -118,7 +118,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 **Recent moves.** 11 Nov 2026: outlook raised to US$11.92 billion[^4]. Jun 2026: the Japan Fair Trade Commission inspected Recruit's Japan staffing business[^23].
 :::
 
-**Where it leaks.** Enterprise clients say AI agents send 100 to 1,000 applications per role; the hiring bot is Indeed's answer. Indian job seekers report scams (93% saw suspicious offers, sample not stated)[^26] <span class="badge unconfirmed">Unconfirmed</span>. Indeed India revenue is not disclosed.
+**Where it leaks.** Enterprise clients say AI agents send 100 to 1,000 applications per role; the hiring bot is Indeed's answer. Indian job seekers report scams (93% saw suspicious offers, sample not stated)[^26]. Indeed India revenue is not disclosed.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Career Scout and Talent Scout agents; per-interview pricing.
@@ -146,7 +146,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Funding | About US$193 million; last round Sep 2021 | 2021 |[^5] |
 | AI calling agent | Claims 50% faster hiring, over 80% connection rate | 22 Aug 2025 |[^28] |
 
-**How it makes money.** Employer-side: job postings, recruiter plans and an AI calling agent; exact revenue split not disclosed. **Users and jobs.** Workers want a job today in their language; employers want volume hiring fast. **Core loop and flows.** Worker finds job, employer calls, hiring happens off platform. **Moat.** Reach and Hindi-language voice AI; weak because employers hire repeatedly and pay little per hire. **Recent moves.** Aug 2025 AI calling agent[^28]; 8 Jun 2026 white-collar shift (one source; the page names a CEO that conflicts with the founder, so treat as <span class="badge unconfirmed">Unconfirmed</span>).
+**How it makes money.** Employer-side: job postings, recruiter plans and an AI calling agent; exact revenue split not disclosed. **Users and jobs.** Workers want a job today in their language; employers want volume hiring fast. **Core loop and flows.** Worker finds job, employer calls, hiring happens off platform. **Moat.** Reach and Hindi-language voice AI; weak because employers hire repeatedly and pay little per hire. **Recent moves.** Aug 2025 AI calling agent[^28]; 8 Jun 2026 white-collar shift (one source; the page names a CEO that conflicts with the founder, so treat as uncertain).
 
 **Where it leaks.** Revenue stagnated while expenses were Rs 194.2 crore; connection rate gaps between manual calling (about 30%) and AI calling (claim) hurt workers who wait. **Bets to watch.** AI calling at scale and white-collar listings.
 
@@ -213,7 +213,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Revenue mix | About half buy, sell and rent plans; about half movers, interiors, NoBrokerHood, home services | 6 Sep 2026 |[^6] |
 | FY24 filed | Revenue Rs 803 crore, loss Rs 411 crore, Rs 1.62 spent per Re 1 of revenue | FY24 |[^38] |
 | Volume | Buying about 60% of volume; payers renew once in 12 months | Jul 2026 |[^39] |
-| Funding raised | US$361 million (PTI); another database says US$614 million <span class="badge unconfirmed">Unconfirmed</span> | 2026 |[^6] |
+| Funding raised | US$361 million (PTI); another database says US$614 million | 2026 |[^6] |
 
 **How it makes money.** Paid plans that give buyers and tenants direct owner contact, plus home loans (lender referral fee), movers, interiors and the NoBrokerHood society app (11 cities, over 25,000 societies). **Users and jobs.** Tenants and buyers avoid brokers; owners want verified leads. **Core loop and flows.** Free listing draws seekers, seekers pay for contact credits, services cross-sell at the move. **Moat.** Brand around no brokerage and society data; weak because brokers still hold much supply.
 
@@ -221,7 +221,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 **Recent moves.** 6 Sep 2026: profit target and no IPO now. Jul 2026: Inc42 reports a shift from rentals to buying and services[^39].
 :::
 
-**Where it leaks.** A Telangana consumer forum ordered a refund of a Rs 1 lakh token plus 9% interest in a failed deal (reported Oct 2024, one source) <span class="badge unconfirmed">Unconfirmed</span>. Premium plans of about Rs 3,000 a month are rarely renewed.
+**Where it leaks.** A Telangana consumer forum ordered a refund of a Rs 1 lakh token plus 9% interest in a failed deal (reported Oct 2024, one source). Premium plans of about Rs 3,000 a month are rarely renewed.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Home loans and primary sales (Rs 1,000 crore processed in Mar 2026), NoBrokerHood.
@@ -243,25 +243,25 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |---|---|---|---|
 | Billings and revenue | Rs 148.3 crore (up 21.2%); Rs 134.3 crore (up 16.7%) | Q2 FY27 |[^2][^41] |
 | Segment result | Loss Rs 1.6 crore against loss Rs 23.4 crore | Q2 FY27 |[^41] |
-| Revenue mix | Developers about 45 to 47%, brokers about 45 to 47%, owners 7 to 10% | Aug 2026 |[^18] <span class="badge unconfirmed">Unconfirmed</span> |
+| Revenue mix | Developers about 45 to 47%, brokers about 45 to 47%, owners 7 to 10% | Aug 2026 |[^18] |
 | Share of Info Edge | 16% of standalone revenue | Q2 FY27 |[^2] |
 | Listings growth | Broker listings up 14%, new projects up 15%, owner listings up 23% | Q2 FY27 |[^41] |
 
-**How it makes money.** Subscriptions and packages from brokers and developers; owners are largely free. **Users and jobs.** Buyers want trustworthy, current listings; brokers want leads; developers want site visits. **Core loop and flows.** Listings attract visitors, visitors send enquiries, enquiries sell plans. **Moat.** Traffic claims (49% web share, company claim) and brand; weak because developers advertise elsewhere and management said it is not building AI-native products now[^18] <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** Subscriptions and packages from brokers and developers; owners are largely free. **Users and jobs.** Buyers want trustworthy, current listings; brokers want leads; developers want site visits. **Core loop and flows.** Listings attract visitors, visitors send enquiries, enquiries sell plans. **Moat.** Traffic claims (49% web share, company claim) and brand; weak because developers advertise elsewhere and management said it is not building AI-native products now[^18].
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
-**Recent moves.** 28 Oct 2026: loss narrows to Rs 1.6 crore. 10 Aug 2026: sales team restructured, target margin 30% ("I hope so") <span class="badge unconfirmed">Unconfirmed</span>.
+**Recent moves.** 28 Oct 2026: loss narrows to Rs 1.6 crore. 10 Aug 2026: sales team restructured, target margin 30% ("I hope so").
 :::
 
 **Where it leaks.** Enquiries up 38% outrun monetisation; fake and stale listings; no published fake-listing rate was found. **Bets to watch.** Owner monetisation, project pricing.
 
-**Metric tree.** North star: billings. Inputs: paying brokers, developer projects, price. Guardrails: lead quality, fake listing rate. **Interview hooks.** 1. Leak: enquiries without visits. Idea: a confirmed site-visit booking. Metric: visits per 100 enquiries. Risk: broker leakage. 2. Leak: stale listings. Idea: auto-expire listings after 30 days without a refresh. Metric: share of listings verified in 30 days. Risk: lower supply count. 3. Leak: owner free plan. Idea: paid tenant screening. Metric: paid owner share. Risk: owners feel charged for nothing. 4. Strategy: build AI search or wait? Stance: build conversational search on top of verified inventory because Housing.com is already in ChatGPT[^42] <span class="badge unconfirmed">Unconfirmed</span>.
+**Metric tree.** North star: billings. Inputs: paying brokers, developer projects, price. Guardrails: lead quality, fake listing rate. **Interview hooks.** 1. Leak: enquiries without visits. Idea: a confirmed site-visit booking. Metric: visits per 100 enquiries. Risk: broker leakage. 2. Leak: stale listings. Idea: auto-expire listings after 30 days without a refresh. Metric: share of listings verified in 30 days. Risk: lower supply count. 3. Leak: owner free plan. Idea: paid tenant screening. Metric: paid owner share. Risk: owners feel charged for nothing. 4. Strategy: build AI search or wait? Stance: build conversational search on top of verified inventory because Housing.com is already in ChatGPT[^42].
 
 ### MagicBricks
 
 **MagicBricks (Times Internet) claims the most visitors and four years of profit, but publishes no revenue, so every claim here is a company statement.**
 
-**Thesis.** CEO Sudhir Pai said in Oct 2025 the business has been profitable for four years and may list in two to three years[^7]. **Numbers.** 8.0 million monthly visitors on comScore (May 2026, company claim) against 99acres 7.6 million[^43] <span class="badge unconfirmed">Unconfirmed</span>. Revenue and profit: not found. **How it makes money.** Listings and leads for brokers and developers, plus home loans and interiors. **Users and jobs.** Buyers and developers with a price-to-income ratio above 7 (CEO)[^7]. **Core loop and flows.** Same as 99acres with a developer "Magic Homes" section. **Moat.** Times Internet brand and traffic; weak transparency.
+**Thesis.** CEO Sudhir Pai said in Oct 2025 the business has been profitable for four years and may list in two to three years[^7]. **Numbers.** 8.0 million monthly visitors on comScore (May 2026, company claim) against 99acres 7.6 million[^43]. Revenue and profit: not found. **How it makes money.** Listings and leads for brokers and developers, plus home loans and interiors. **Users and jobs.** Buyers and developers with a price-to-income ratio above 7 (CEO)[^7]. **Core loop and flows.** Same as 99acres with a developer "Magic Homes" section. **Moat.** Times Internet brand and traffic; weak transparency.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.** 1 Jul 2026: traffic claim. 3 Oct 2025: AI used first for listing moderation, consumer AI later.
@@ -273,7 +273,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Housing.com is the cautionary tale: REA spent about US$120 million in India and agreed to sell it at about Rs 458 crore in stock.**
 
-**Thesis.** On 16 Jul 2026 REA agreed to sell Housing.com (Locon Solutions) to Aurum PropTech at an enterprise value of about Rs 458 crore, all in stock, taking REA's Aurum stake to 24.9%; completion was due by 30 Sep and is unconfirmed[^8] <span class="badge unconfirmed">Unconfirmed</span>. **Numbers.** REA put about US$120 million into India over nine years; Locon FY26 turnover Rs 309.8 crore against Rs 687.5 crore (cause not confirmed); Info Edge management said Housing.com burns about Rs 250 crore a year (hearsay about a rival)[^8][^18] <span class="badge unconfirmed">Unconfirmed</span>. **How it makes money.** Listings and leads. **Users and jobs.** Buyers and renters wanting clean app search. **Core loop and flows.** Same as peers. **Moat.** Brand and AI search in ChatGPT; weak balance sheet.
+**Thesis.** On 16 Jul 2026 REA agreed to sell Housing.com (Locon Solutions) to Aurum PropTech at an enterprise value of about Rs 458 crore, all in stock, taking REA's Aurum stake to 24.9%; completion was due by 30 Sep and is unconfirmed[^8]. **Numbers.** REA put about US$120 million into India over nine years; Locon FY26 turnover Rs 309.8 crore against Rs 687.5 crore (cause not confirmed); Info Edge management said Housing.com burns about Rs 250 crore a year (hearsay about a rival)[^8][^18]. **How it makes money.** Listings and leads. **Users and jobs.** Buyers and renters wanting clean app search. **Core loop and flows.** Same as peers. **Moat.** Brand and AI search in ChatGPT; weak balance sheet.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.** 12 Jun 2026: conversational search inside ChatGPT (single source)[^42]. 16 Jul 2026: sale to Aurum.
@@ -320,13 +320,13 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Taskrabbit is an IKEA-owned tasks marketplace whose edge is distribution inside 240 plus IKEA stores, with no public financials.**
 
-**Thesis.** Owned by Ingka (IKEA) since 2017, in 8 countries and 240+ IKEA stores, with 2 million+ completed moves[^11]. **Numbers.** Financials: not found <span class="badge unconfirmed">Unconfirmed</span>. **How it makes money.** A booking fee and service fee on tasks (not confirmed from a primary page) <span class="badge unconfirmed">Unconfirmed</span>. **Users and jobs.** Furniture assembly and moving help. **Core loop and flows.** A purchase at IKEA triggers a task booking. **Moat.** IKEA distribution. **Recent moves.** 12 May 2026 peak moving push; 7 Jul 2026 Dolly rebranded as Taskrabbit Delivery (headline only). **Where it leaks.** Dependence on one retailer and no disclosed margin. **Bets to watch.** Delivery add-on. **Metric tree.** North star: tasks per IKEA order; guardrail: cancellations. **Interview hooks.** 1. Idea: auto-offer assembly at checkout. Metric: attach rate. Risk: price shock. 2. Strategy: stay captive or go open? Stance: stay captive until margin is shown.
+**Thesis.** Owned by Ingka (IKEA) since 2017, in 8 countries and 240+ IKEA stores, with 2 million+ completed moves[^11]. **Numbers.** Financials: not found. **How it makes money.** A booking fee and service fee on tasks (not confirmed from a primary page). **Users and jobs.** Furniture assembly and moving help. **Core loop and flows.** A purchase at IKEA triggers a task booking. **Moat.** IKEA distribution. **Recent moves.** 12 May 2026 peak moving push; 7 Jul 2026 Dolly rebranded as Taskrabbit Delivery (headline only). **Where it leaks.** Dependence on one retailer and no disclosed margin. **Bets to watch.** Delivery add-on. **Metric tree.** North star: tasks per IKEA order; guardrail: cancellations. **Interview hooks.** 1. Idea: auto-offer assembly at checkout. Metric: attach rate. Risk: price shock. 2. Strategy: stay captive or go open? Stance: stay captive until margin is shown.
 
 ### Thumbtack
 
 **Thumbtack charges professionals per lead and now uses AI to improve intake so fewer leads are wasted.**
 
-**Thesis.** On 30 Apr 2026 Thumbtack launched an AI experience where homeowners describe jobs by text, photo or voice and see matched pros; 300,000+ businesses are listed[^12]. **Numbers.** Pro-set prices; third-party trackers put leads at $20 to 45 for handyman and $45 to 120 for plumbing[^54] <span class="badge unconfirmed">Unconfirmed</span>. Revenue: not public. **How it makes money.** Pay per lead, no membership. **Users and jobs.** Homeowners get quotes; pros get customers. **Core loop and flows.** Request, match, quote, pay per lead. **Moat.** Reviews and category depth; weak because a lead may not close. **Recent moves.** 30 Apr 2026 AI launch. **Where it leaks.** Lead cost against close rate: a $40 lead closing 1 in 5 costs $200 per job (third-party arithmetic) <span class="badge unconfirmed">Unconfirmed</span>. **Bets to watch.** AI intake. **Metric tree.** North star: booked jobs. **Interview hooks.** 1. Idea: refund leads that do not reply. Metric: pro retention. Risk: abuse. 2. Lauzier's advice: pick the hardest side to build, which was supply[^55]. 3. Metric: lead to booking rate. 4. Strategy: leads versus booking fee? Stance: booking fee needs payments control, which is Urban Company's model.
+**Thesis.** On 30 Apr 2026 Thumbtack launched an AI experience where homeowners describe jobs by text, photo or voice and see matched pros; 300,000+ businesses are listed[^12]. **Numbers.** Pro-set prices; third-party trackers put leads at $20 to 45 for handyman and $45 to 120 for plumbing[^54]. Revenue: not public. **How it makes money.** Pay per lead, no membership. **Users and jobs.** Homeowners get quotes; pros get customers. **Core loop and flows.** Request, match, quote, pay per lead. **Moat.** Reviews and category depth; weak because a lead may not close. **Recent moves.** 30 Apr 2026 AI launch. **Where it leaks.** Lead cost against close rate: a $40 lead closing 1 in 5 costs $200 per job (third-party arithmetic). **Bets to watch.** AI intake. **Metric tree.** North star: booked jobs. **Interview hooks.** 1. Idea: refund leads that do not reply. Metric: pro retention. Risk: abuse. 2. Lauzier's advice: pick the hardest side to build, which was supply[^55]. 3. Metric: lead to booking rate. 4. Strategy: leads versus booking fee? Stance: booking fee needs payments control, which is Urban Company's model.
 
 ### Justdial
 
@@ -340,13 +340,13 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Glassdoor.** Folded into Indeed in July 2025 with about 1,300 job cuts across the combined business; standalone revenue is not reported[^25]. It earns through employer branding and ads inside Indeed. Leak: reviews can be gamed. It matters because company reviews feed Indeed's trust layer.
 
-**Sulekha.** Indian local services and classifieds; no 2026 data found, so treat as unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. Leak and number: none sourced. It matters only as a legacy rival of Justdial and Urban Company.
+**Sulekha.** Indian local services and classifieds; no 2026 data found, so treat as unconfirmed. Leak and number: none sourced. It matters only as a legacy rival of Justdial and Urban Company.
 
 **Square Yards.** FY26 revenue Rs 2,086 crore (up 48%), adjusted EBITDA Rs 176 crore, with fintech about 60% of revenue; not listed and no DRHP filed[^44][^58]. It earns on loan origination and brokerage. Leak: IPO timing is contradictory. It matters because it shows portals becoming mortgage distributors.
 
-**Quikr.** General classifieds; only a 2022 article was opened, with CommonFloor acquired in 2016 for about $200 million in stock; 2026 numbers not found <span class="badge unconfirmed">Unconfirmed</span>. Leak: lost real estate share. It matters as a warning on general classifieds.
+**Quikr.** General classifieds; only a 2022 article was opened, with CommonFloor acquired in 2016 for about $200 million in stock; 2026 numbers not found. Leak: lost real estate share. It matters as a warning on general classifieds.
 
-**OLX.** General classifieds; no 2026 numbers found <span class="badge unconfirmed">Unconfirmed</span>. It matters because used-goods and autos classifieds feed Cars24 and Spinny.
+**OLX.** General classifieds; no 2026 numbers found. It matters because used-goods and autos classifieds feed Cars24 and Spinny.
 
 **LinkedIn Jobs.** LinkedIn revenue was US$5.19 billion in the June 2026 quarter (up 12%) and Talent Solutions is not broken out; LinkedIn leads global online job ads at 29.2%[^24]. Hiring Assistant claims 80% fewer profiles reviewed (India press)[^59]. Leak: invisible candidates. It matters because it is Naukri's biggest white-collar rival (see the [social and messaging](#i08-social-messaging-creator) brief).
 
@@ -356,7 +356,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 52 web sources, 1 podcast moment, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 20 items in this module
 As of: 24 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

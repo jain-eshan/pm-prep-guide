@@ -20,7 +20,7 @@ tags: [industry-playbook, devices]
 Part of the [Devices, hardware and wearables](#i21-devices-hardware-wearables) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -33,10 +33,10 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |-|-|-|-|-|-|
 | Google Pixel | Small phone maker that exists to show Android and Gemini | Phone, watch and earbuds sales plus Google Health subscription | Counterpoint: Google shipments in India grew over 50% in Q3 2026 from a small base[^1] | 3% of the US market in Q1 2026 against Apple 58%[^2] | 12 Aug 2026: Pixel 11 range, every model $100 dearer (Pixel 11 now $899), Pixel Watch 5 from $399[^3]. Touches Google |
 | Amazon Echo, Kindle, Ring | Devices as the front door to Alexa+, Prime and shopping | Hardware near cost, then shopping, Prime and subscriptions | Alexa+ reached "tens of millions" of customers by Feb 2026[^4] | No device unit or profit line in Amazon's Q3 release; sales $201.9B, up 12%[^5] | 29 Oct 2026: Alexa for Shopping (the renamed Rufus) used by 400 million+ customers in a year (same source). Touches Amazon and Flipkart |
-| Apple | Premium leader, iPhone is the profit engine | Hardware plus Services lock-in | Sep quarter 2026 revenue $114.5B, up 12%; iPhone $57.6B, up 17%[^6] | Wearables, Home and Accessories $8.3B, down 8% (aggregator, AI-written page) <span class="badge unconfirmed">Unconfirmed</span> | 2 Nov 2026: record FY26 revenue $479B (same source). India: 3.9M units in Q3[^7] |
+| Apple | Premium leader, iPhone is the profit engine | Hardware plus Services lock-in | Sep quarter 2026 revenue $114.5B, up 12%; iPhone $57.6B, up 17%[^6] | Wearables, Home and Accessories $8.3B, down 8% (aggregator, AI-written page) | 2 Nov 2026: record FY26 revenue $479B (same source). India: 3.9M units in Q3[^7] |
 | Samsung | Largest Android maker, number one in India again | Phones, foldables, wearables, plus memory chips next door | Regained India top spot at 17% share, the only top-five brand to grow[^1] | MX and Networks swung to a KRW 0.6 trillion operating loss on KRW 37.7 trillion revenue[^8] | 30 Oct 2026: Q3 results; group profit KRW 107.4 trillion on memory (same source) |
 | OnePlus | Oppo sub-brand fading, India status disputed | Online-first premium value phones | Oppo's 600+ service centres absorb its service (reported)[^9] | Offline stores closed; India chief quit Mar 2026; exit by 2027 reported, denied (same source) | 16 Jul 2026: reports say a wind-down outside China by 2027; OnePlus India says no plans to leave (same source) |
-| Nothing | Small design-led brand, strained | Phones, CMF sub-brand, audio | Counterpoint: fastest-growing in India Q2 2026, up 105% from a small base[^10] | Report of 40% headcount cut and exit from 12 markets, undated <span class="badge unconfirmed">Unconfirmed</span> (same source) | 2026: no Phone (4) this year; Phone (4b) launched in India at Rs 34,999[^11] |
+| Nothing | Small design-led brand, strained | Phones, CMF sub-brand, audio | Counterpoint: fastest-growing in India Q2 2026, up 105% from a small base[^10] | Report of 40% headcount cut and exit from 12 markets, undated (same source) | 2026: no Phone (4) this year; Phone (4b) launched in India at Rs 34,999[^11] |
 | Xiaomi | Number three globally, India's number four | Cheap hardware, IoT, EVs, internet services | 43.3M phones in Q3 2025 and 13.6% global share (Omdia)[^12] | Year-old figure; memory costs weigh most on low-price phones | India Q3 2026: 4.7M units, down 28%[^7] |
 | Sony | Premium camera, audio and sensor maker; small in phones | Sensors sold to phone makers, cameras, PlayStation | Imaging and sensing sales JPY 512.7B and operating income JPY 122.2B in Apr to Jun 2026[^13] | Sensor revenue rides other firms' phone sales; Kumamoto earthquake not yet counted in forecast (same source) | 31 Jul 2026: FY26 sensor forecast JPY 2,110B sales (same source) |
 
@@ -47,9 +47,9 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Fitbit (Google) | Brand inside Google's health push | Trackers plus Google Health Premium | Pixel Watch 5 adds breathing-emergency detection (CE marked, not FDA-cleared)[^3] | Coaching needs a paid plan (same source) | 12 Aug 2026: Watch 5 launch (same source). Touches Google |
 | Garmin | Profitable premium sports and outdoor maker | Hardware with high margins, small subscription | Q3 2026 revenue $1.99B, up 12%; operating margin 30.8%[^14] | Fitness growth slowed from 42% to 16% across 2026[^15] | 28 Oct 2026: guidance raised to $8.15B, shares fell about 7% (same source) |
 | Oura | Smart-ring leader | Ring plus paid membership | 5M paid members and 3.1M rings sold in the year to 30 Jun 2026[^16] | Memberships are about a fifth of revenue (same source) | Sep 2026: IPO prospectus shared; net income $60.8M for nine months (same source) |
-| Whoop | Subscription band, no screen | Membership, hardware included | $10.1B valuation, reported $1.1B run rate, 2.5M members[^17] | Run rate is reported, not audited <span class="badge unconfirmed">Unconfirmed</span> | 31 Mar 2026: $575M Series G (same source) |
+| Whoop | Subscription band, no screen | Membership, hardware included | $10.1B valuation, reported $1.1B run rate, 2.5M members[^17] | Run rate is reported, not audited | 31 Mar 2026: $575M Series G (same source) |
 | Meta Ray-Ban and Quest | Smart-glasses leader, VR in retreat | Glasses sold with EssilorLuxottica, Quest at a loss | Over 7M glasses sold in 2025, more than triple 2024[^18] | Reality Labs loss $4.13B on $443M revenue in Q3 2026[^19] | 21 Oct 2026: Q3; 2026 loss guided $18 to 19B (same source) |
-| Ring (Amazon) | Largest video doorbell brand, now a platform | Cameras plus Ring Protect plans | New sensors on Amazon Sidewalk, car alarm, Ring Elite[^4] | Privacy trade-off unresolved (same source); no unit data <span class="badge unconfirmed">Unconfirmed</span> | Jan 2026: CES line-up (same source). Touches Amazon |
+| Ring (Amazon) | Largest video doorbell brand, now a platform | Cameras plus Ring Protect plans | New sensors on Amazon Sidewalk, car alarm, Ring Elite[^4] | Privacy trade-off unresolved (same source); no unit data | Jan 2026: CES line-up (same source). Touches Amazon |
 | Peloton | Connected-fitness subscription | Bikes and treads plus monthly plans | Gross margin 61.3%, up 975 bps[^20] | Paid subscriptions 2.475M, down 9% (same source) | 5 Nov 2026: Q1 FY27, revenue $559.2M, up 2% (same source) |
 | GoPro | Action camera maker in distress | Cameras plus subscription | Subscription revenue $27.4M, up 3.1%[^21] | Revenue down 41% to $96.2M; gross margin 12.7% (same source) | 16 Nov 2026: Q3; pending Starman Optical merger, no guidance (same source) |
 | Sonos | Premium home audio | Speakers and soundbars | FY26 revenue $1,546.9M, up 7%; adjusted EBITDA up 39%[^22] | Absorbed $56M of higher memory costs (same source) | 10 Nov 2026: FY26 results; $41.2M tariff refunds (same source) |
@@ -75,7 +75,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | India | Record quarterly revenue; FY26 India sales reportedly above $10 billion for the first time | Q4 FY26; FY to Mar 2026 |[^26][^27] |
 | India shipments (units) | 3.9 million, 10.9% share, in a market that fell 26% (Omdia); Counterpoint put the market down 20% | Q3 2026 |[^28][^1] |
 
-The transcript source says it was produced with AI help, so the margin split and installed-base figures carry a light <span class="badge unconfirmed">Unconfirmed</span> until read in the 10-K. Another report listed different segment numbers (iPhone $54.3 billion); The figures here are the ones that match two sources.
+The transcript source says it was produced with AI help, so treat the margin split and installed-base figures as rough. Another report listed different segment numbers (iPhone $54.3 billion); The figures here are the ones that match two sources.
 
 **How it makes money.** Four streams. Hardware: iPhone, Mac, iPad and Wearables. Services: App Store, iCloud, Apple Music, AppleCare, advertising, Apple Pay. Accessories and Home. Financing and trade-in, which move the price a buyer feels. Services gross profit is roughly $24 billion on $31.6 billion of revenue, about 44% of total gross profit in the quarter (calculated from the 76.0% and 47.9% margins). In India the lever is financing: no-cost EMI, trade-in and discounted older iPhones drove sales, and Apple now runs six stores plus resellers in smaller cities[^27].
 
@@ -103,13 +103,13 @@ steps:
 - 30 Sep 2026: Apple Pay launched in India with Axis Bank Visa and Mastercard credit cards, on iPhone, iPad and Apple Watch, with Razorpay, Juspay, Paytm and PayU among the partners[^32]. Touches payments ([payments and UPI](#i01-payments-upi)).
 - 9 Sep 2026: Apple said hypertension notifications on Watch Series 12 and Ultra 4 will reach India in 2027 after more regulatory clearances; the Series 12 starts at Rs 56,900[^33].
 - 21 May 2026: sleep apnea notifications on Watch and the AirPods Pro hearing test launched in India[^34]. Touches healthcare wearables ([healthcare](#i19-healthcare-pharma)).
-- Apr 2026: report that Vision Pro development had stopped, about 600,000 lifetime units, and Apple pivoting to display-free smart glasses; Apple has not confirmed[^35] <span class="badge unconfirmed">Unconfirmed</span>.
+- Apr 2026: report that Vision Pro development had stopped, about 600,000 lifetime units, and Apple pivoting to display-free smart glasses; Apple has not confirmed[^35].
 :::
 
 **Where it leaks.** India units are falling while value rises: Omdia counted about 6.4 million iPhones in H1 2026 with volumes declining since January, and Counterpoint saw the April to June quarter as the first shipment drop in nearly four years; value is still expected to grow 6% to 7%[^29]. A first-time buyer pays more for each model and the Rs 3 lakh foldable does not reach them. Indian Watch buyers pay Rs 56,900 and wait until 2027 for the headline hypertension alert. Apple Pay works only with Axis credit cards while UPI handles daily payments, so most iPhone owners get no new benefit. Supply limits on the iPhone 18 Pro, Mac and Duo mean a buyer can wait for stock at launch[^24]. Counterpoint saw early iPhone 18 Pro sales in India nearly 20% above the iPhone 17 Pro, so the dip may be a quarter, not a trend[^1].
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Foldable iPhone volume; Siri rebuilt on large AI models (which Apple says is lifting costs); display-free smart glasses in place of Vision Pro <span class="badge unconfirmed">Unconfirmed</span>; health features that need regulators, such as hypertension in India; Apple Pay beyond Axis; more India assembly and retail; App Store rules.
+**Bets to watch.** Foldable iPhone volume; Siri rebuilt on large AI models (which Apple says is lifting costs); display-free smart glasses in place of Vision Pro; health features that need regulators, such as hypertension in India; Apple Pay beyond Axis; more India assembly and retail; App Store rules.
 :::
 
 **Metric tree.**
@@ -153,7 +153,7 @@ tree: |
 | Group revenue and operating profit | KRW 195.3 trillion and KRW 107.4 trillion | Q3 2026 |[^8] |
 | Device Solutions operating profit | KRW 106.5 trillion on KRW 147.1 trillion of revenue | Q3 2026 |[^8] |
 | MX and Networks | Revenue KRW 37.7 trillion; operating loss KRW 0.6 trillion; profit fell year on year on cost pressure | Q3 2026 |[^8] |
-| MX loss as reported elsewhere | KRW 0.8 trillion loss, second straight loss; this matches the release's DX division figure, so the label may be wrong | Q3 2026 |[^36] <span class="badge unconfirmed">Unconfirmed</span> |
+| MX loss as reported elsewhere | KRW 0.8 trillion loss, second straight loss; this matches the release's DX division figure, so the label may be wrong | Q3 2026 |[^36] |
 | India shipments and share | 6.7 million, 18.7% (Omdia); Counterpoint put Samsung at 17%, No. 1 for the first time in nine quarters | Q3 2026 |[^28][^1] |
 | Samsung India revenue and profit | Rs 1,11,183 crore, up 1.2%; profit Rs 7,228 crore, down about 36% | FY26 (to 31 Mar 2026) |[^37] |
 | Handsets in India | Rs 81,472 crore, down 1.35%, about 73% of the total (calculated) | FY26 |[^37] |
@@ -215,7 +215,7 @@ tree: |
 
 **Interview hooks.**
 1. Improve: A-series buying when the sub-Rs 20,000 band shrinks. Leak: price rises push the buyer out. Idea: a certified pre-owned S-series path with Samsung Care and exchange at the same Rs 20,000 budget. Metric: first-time Samsung buyer conversion. Risk: lower margin and brand dilution.
-2. Design: a health bundle for Galaxy Watch9 owners in India. Leak: sleep apnea clearance exists in the US while Indian users may lack parity <span class="badge unconfirmed">Unconfirmed</span>. Idea: a sleep report that works in India and a doctor referral. Metric: weekly sleep-tracking use and 90-day Watch retention. Risk: medical claims and CDSCO clearance.
+2. Design: a health bundle for Galaxy Watch9 owners in India. Leak: sleep apnea clearance exists in the US while Indian users may lack parity. Idea: a sleep report that works in India and a doctor referral. Metric: weekly sleep-tracking use and 90-day Watch retention. Risk: medical claims and CDSCO clearance.
 3. Improve: foldable trade-in. Leak: $2,099 pricing limits volume. Idea: a 12-month guaranteed buyback with a screen-care plan. Metric: foldable repeat purchase rate. Risk: liability if used units fail.
 4. Strategy: "Should Samsung's phone arm buy memory at market price from its own sister unit?" Stance: yes at arm's length, because internal subsidies hide the true cost and let the phone team learn pricing discipline. The group should accept a loss in MX when memory earns this much, and use the gap to defend share in India and premium[^8].
 
@@ -224,7 +224,7 @@ tree: |
 **Google Pixel is a small phone, watch and home business that Google runs less for its own profit than as the best place to show Gemini, Android and Google Health working together.**
 
 
-**Thesis.** Alphabet reports Pixel, Fitbit, Nest, Google One and YouTube subscriptions inside one line, "subscriptions, platforms and devices", which earned $14.29 billion in Q3 2026 against $12.87 billion a year earlier, up about 11%[^39]. The release does not mention Pixel. Nikkei-sourced reporting says Google told suppliers it would grow Pixel shipments 8% to 10% in 2026 from about 12 million units in 2025, and that it sees Pixel as a gateway for Gemini users[^40] <span class="badge unconfirmed">Unconfirmed</span>. So the Pixel card is a story about distribution for AI, not about hardware profit.
+**Thesis.** Alphabet reports Pixel, Fitbit, Nest, Google One and YouTube subscriptions inside one line, "subscriptions, platforms and devices", which earned $14.29 billion in Q3 2026 against $12.87 billion a year earlier, up about 11%[^39]. The release does not mention Pixel. Nikkei-sourced reporting says Google told suppliers it would grow Pixel shipments 8% to 10% in 2026 from about 12 million units in 2025, and that it sees Pixel as a gateway for Gemini users[^40]. So the Pixel card is a story about distribution for AI, not about hardware profit.
 
 **Numbers.**
 
@@ -232,7 +232,7 @@ tree: |
 |---|---|---|---|
 | Subscriptions, platforms and devices revenue | $14,290 million, up from $12,870 million | Q3 2026 |[^39][^41] |
 | Alphabet revenue | $127,577 million, up 25%; Google Services $96,302 million | Q3 2026 |[^39] |
-| Pixel shipments (target) | About 12 million in 2025; plan to grow 8% to 10% in 2026 | 2025 and 2026 plan |[^40] <span class="badge unconfirmed">Unconfirmed</span> |
+| Pixel shipments (target) | About 12 million in 2025; plan to grow 8% to 10% in 2026 | 2025 and 2026 plan |[^40] |
 | Pixel US shipments | About 800,000, down 7%; 3% share, No. 4 (Omdia) | Q1 2026 |[^42] |
 | Pixel India growth | Up 68% year on year, fastest in the over Rs 45,000 band; Google over 50% in Q3 | Q2 and Q3 2026 |[^43][^1] |
 | Pixel 11 launch prices | $899 to $1,299 for Pixel 11, Pro and Pro XL; Pro Fold $1,899; Watch 5 from $399 | 12 Aug 2026 |[^44] |
@@ -258,12 +258,12 @@ steps:
   - Return | The next Pixel keeps the same data and settings.
 ```
 
-**Moat.** Real: Gemini and Android integration that a third-party Android maker cannot get first, and Google's own cloud and data. Weak: share is small in every large market (3% in the US in Q1), manufacturing sits in China until a 2027 shift, and every phone maker can ship Gemini. Hardware costs rise with memory prices, and Google reportedly bundles chip orders with cloud to bargain[^40] <span class="badge unconfirmed">Unconfirmed</span>.
+**Moat.** Real: Gemini and Android integration that a third-party Android maker cannot get first, and Google's own cloud and data. Weak: share is small in every large market (3% in the US in Q1), manufacturing sits in China until a 2027 shift, and every phone maker can ship Gemini. Hardware costs rise with memory prices, and Google reportedly bundles chip orders with cloud to bargain[^40].
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 28 Oct 2026: Alphabet Q3 results showed 25% revenue growth and 103% Cloud growth; Pichai said agentic experiences will extend to Chrome and Android[^47]. Touches Google ([Google ecosystem](#i07-google-ecosystem)) and [consumer AI](#i10-consumer-ai).
-- 18 Aug 2026: Nikkei reported Google will build all Pixel phones, watches and earbuds outside China from 2027, using India and Vietnam[^40] <span class="badge unconfirmed">Unconfirmed</span>. Touches Apple, India manufacturing and PLI policy.
+- 18 Aug 2026: Nikkei reported Google will build all Pixel phones, watches and earbuds outside China from 2027, using India and Vietnam[^40]. Touches Apple, India manufacturing and PLI policy.
 - 12 Aug 2026: Pixel 11 series, Pixel 11 Pro Fold and Pixel Watch 5 with Tensor G6 (AI engine 50% faster, on-device models up to 3.5 times faster)[^44].
 - 25 Jun 2026: Google Home Speaker on sale at $99.99, with Gemini for Home[^46].
 - 19 May 2026: Fitbit app became the Google Health app, with a Gemini-built Health Coach that needs Premium; medical records sync is US only[^48]. Touches healthcare wearables ([healthcare](#i19-healthcare-pharma)).
@@ -313,7 +313,7 @@ tree: |
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
-| India share | 2.4%, down from 3.9% in 2024 | 2025 |[^49] <span class="badge unconfirmed">Unconfirmed</span> |
+| India share | 2.4%, down from 3.9% in 2024 | 2025 |[^49] |
 | Oppo India shipments and share | 4.9 million, 13.7% (Omdia); Counterpoint put Oppo at 12% with triple-digit growth above Rs 20,000 | Q3 2026 |[^28][^1] |
 | India market | 35.8 million units, down 26% (Omdia); Counterpoint down 20%, sub-Rs 20,000 down 47% | Q3 2026 |[^28][^1] |
 | Service network | From 400 to over 600 touchpoints in 500 cities (company statement); a later interview says 400 to 500 | Mar to Jul 2026 |[^51][^52] |
@@ -343,14 +343,14 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 20 to 21 Jul 2026: a tipster leak said OnePlus 16 and Oppo Find X10 Ultra would not launch in India this year; unconfirmed, OnePlus says it is operating as usual[^53] <span class="badge unconfirmed">Unconfirmed</span>.
+- 20 to 21 Jul 2026: a tipster leak said OnePlus 16 and Oppo Find X10 Ultra would not launch in India this year; unconfirmed, OnePlus says it is operating as usual[^53].
 - 16 Jul 2026: Bloomberg reported OnePlus may leave the US and Europe first and India by 2027; OnePlus India replied it is "operating as usual" and said India is "one of OnePlus' most important markets globally"; Oppo and OnePlus had not confirmed[^54][^50].
 - Jul 2026: OxygenOS is moving to ColorOS on Android 17; existing users can upgrade by choice[^50].
-- 30 Apr 2026: tipster reports that OnePlus and Realme operations were being combined under one unit; neither brand confirmed[^55] <span class="badge unconfirmed">Unconfirmed</span>.
+- 30 Apr 2026: tipster reports that OnePlus and Realme operations were being combined under one unit; neither brand confirmed[^55].
 - 25 to 31 Mar 2026: India CEO Robin Liu's exit confirmed; offline partner billing ended 31 March; service expanded onto Oppo's network from April[^49][^56].
 :::
 
-**Where it leaks.** Buyers who bought from a store lose the place they could walk into; they now go to an Oppo service centre, and the numbers from the company disagree (500 or over 600 touchpoints). OxygenOS fans face a platform change they may not want. Launch risk hurts planners: a tipster claims OnePlus 16 may skip India, and another said a 15s was cancelled for India, so a flagship buyer cannot trust a roadmap[^53] <span class="badge unconfirmed">Unconfirmed</span>. In a market that fell 20% to 26% in Q3 and lost almost half its sub-Rs 20,000 volume, a brand with no stores and a 2.4% share struggles to reach the first-time buyer the N series targets.
+**Where it leaks.** Buyers who bought from a store lose the place they could walk into; they now go to an Oppo service centre, and the numbers from the company disagree (500 or over 600 touchpoints). OxygenOS fans face a platform change they may not want. Launch risk hurts planners: a tipster claims OnePlus 16 may skip India, and another said a 15s was cancelled for India, so a flagship buyer cannot trust a roadmap[^53]. In a market that fell 20% to 26% in Q3 and lost almost half its sub-Rs 20,000 volume, a brand with no stores and a 2.4% share struggles to reach the first-time buyer the N series targets.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** The N series (N6x) as the mass-market entry; Nord on Amazon; the ColorOS move and update speed; whether OnePlus 16 reaches India; any official word on Realme and Oppo integration; whether the 600-touchpoint service network holds its rating.
@@ -418,7 +418,7 @@ steps:
   - Upgrade | The next A-series or CMF launch pulls the same buyer back.
 ```
 
-**Moat.** Real: brand identity with a young audience, and community investors and fans who market for it (about 8 million dollars raised from community in a round reported in Dec 2025 <span class="badge unconfirmed">Unconfirmed</span>). Weak: design copies fast, the chip is bought from Qualcomm and MediaTek, and component cost swings hit a small buyer harder than Samsung. A Qualcomm Ventures stake helps on supply, not on price[^59].
+**Moat.** Real: brand identity with a young audience, and community investors and fans who market for it (about 8 million dollars raised from community in a round reported in Dec 2025). Weak: design copies fast, the chip is bought from Qualcomm and MediaTek, and component cost swings hit a small buyer harder than Samsung. A Qualcomm Ventures stake helps on supply, not on price[^59].
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
@@ -480,12 +480,12 @@ tree: |
 | Alexa devices sold | More than 600 million, cumulative since 2014 | Feb 2025, reconfirmed per a secondary source |[^65] |
 | Alexa+ reach | "Tens of millions" could opt in; 97% of devices ever shipped can support it | Jan 2026 |[^69] |
 | Alexa for Shopping (was Rufus) | More than 400 million customers in 12 months, up from 350 million at end July; users spend 50% more per Jassy | Oct 2026 |[^68] |
-| Alexa+ in India | Early access from 16 Sep 2026, free for all users at first; included with Prime; standalone price listed as Rs 2,000 a month <span class="badge unconfirmed">Unconfirmed</span> | Sep 2026 |[^70] |
+| Alexa+ in India | Early access from 16 Sep 2026, free for all users at first; included with Prime; standalone price listed as Rs 2,000 a month | Sep 2026 |[^70] |
 | Kindle price move | US Kindle 16GB from US$ 109.99 to US$ 149.99 and Paperwhite from US$ 159.99 to US$ 199.99; Scribe not raised | Aug 2026 |[^71] |
 
-**How it makes money.** Amazon does not report devices as a segment, so margin and loss are not public. A secondary source cites Wall Street Journal reporting of "tens of billions" of cumulative losses, which the research could not check <span class="badge unconfirmed">Unconfirmed</span>[^65]. The model is indirect: Echo and Fire TV sell near cost; Kindle earns hardware margin plus e-book sales; Ring and eero earn hardware margin and subscriptions; the real payback is Prime engagement, shopping, ads on Fire TV and now Alexa for Shopping. In the US, Alexa+ is free with Prime, so it is a retention tool and not a new line[^65]. Outside the US, non-Prime users pay CA$ 27.99 in Canada, £19.99 in the UK and €22.99 in Germany, France, Italy and Spain, while Prime members get it free in several markets[^70].
+**How it makes money.** Amazon does not report devices as a segment, so margin and loss are not public. A secondary source cites Wall Street Journal reporting of "tens of billions" of cumulative losses, which the research could not check[^65]. The model is indirect: Echo and Fire TV sell near cost; Kindle earns hardware margin plus e-book sales; Ring and eero earn hardware margin and subscriptions; the real payback is Prime engagement, shopping, ads on Fire TV and now Alexa for Shopping. In the US, Alexa+ is free with Prime, so it is a retention tool and not a new line[^65]. Outside the US, non-Prime users pay CA$ 27.99 in Canada, £19.99 in the UK and €22.99 in Germany, France, Italy and Spain, while Prime members get it free in several markets[^70].
 
-**Users and jobs.** Households want timers, music, lights and now a helper that remembers and acts. Prime members want benefits that feel included. Readers want a long-battery screen without distraction. In India, the buyer is often a first-time smart home user on a Rs 5,000 to Rs 12,000 budget, who also sees Fire TV Stick as the way to get Prime Video on an old TV; launch coverage says Alexa+ supports Hindi and Hinglish <span class="badge unconfirmed">Unconfirmed</span>.
+**Users and jobs.** Households want timers, music, lights and now a helper that remembers and acts. Prime members want benefits that feel included. Readers want a long-battery screen without distraction. In India, the buyer is often a first-time smart home user on a Rs 5,000 to Rs 12,000 budget, who also sees Fire TV Stick as the way to get Prime Video on an old TV; launch coverage says Alexa+ supports Hindi and Hinglish.
 
 **Core loop and flows.**
 
@@ -561,7 +561,7 @@ tree: |
 | Paid members | 5.0 million, up from 2.5 million a year earlier; 5.7 million by late September; 12-month retention about 85% | 30 Jun 2026 and 29 Sep 2026 |[^73][^74] |
 | Rings sold | 3.6 million in the trailing 12 months, about 2% of global wearable shipments (IDC) | 12 months to 30 Jun 2026 |[^73] |
 | Valuation | US$ 11 billion (Series E, US$ 900 million, Oct 2025); IPO range US$ 40 to 44 a share, up to US$ 15 billion at midpoint (TechCrunch) or above US$ 16 billion (Bloomberg via the5krunner) | Oct 2025 and Sep 2026 |[^74][^73] |
-| Price | Oura Ring 4 US$ 349 to US$ 499; membership US$ 5.99 a month or US$ 69.99 a year (Ring 5 is now the latest, price <span class="badge unconfirmed">Unconfirmed</span>) | Sep 2026 |[^75][^74] |
+| Price | Oura Ring 4 US$ 349 to US$ 499; membership US$ 5.99 a month or US$ 69.99 a year (Ring 5 is now the latest, price) | Sep 2026 |[^75][^74] |
 
 **How it makes money.** Hardware sales cover the cost of getting the customer; the membership brings recurring income. Over 94% of ring activations convert to paid membership, which is why a blended gross margin of 55% can sit beside an 89% membership margin[^75][^74]. Other channels: Cigna offers the ring and membership as a benefit; Essence Healthcare (Medicare Advantage) gives some members a ring free, with about a third opting in; employers and clinics are named, and partners include Dexcom, Natural Cycles and Strava with over 1,200 integrations[^76]. Only about 20% of hardware sales are outside the US, so India is a small market today[^76].
 
@@ -589,7 +589,7 @@ steps:
 - Mid-Sep 2026: Ultrahuman's patent dispute with Oura reported as resolved, clearing US shipping (terms not given)[^77].
 - 22 Oct 2025: RingConn and Omate sign multi-year licences and pay royalties; the ITC had found that Ultrahuman and RingConn infringed[^78]. Ultrahuman rings were barred from US import and sale from 21 Oct 2025[^79].
 - Oct 2025: Series E of US$ 900 million at about US$ 11 billion, led by Fidelity[^74].
-- Samsung sued Oura pre-emptively in June 2024 over the Galaxy Ring; current status not found <span class="badge unconfirmed">Unconfirmed</span>[^79].
+- Samsung sued Oura pre-emptively in June 2024 over the Galaxy Ring; current status not found[^79].
 :::
 
 **Where it leaks.** The first leak is value for money. A ring costs US$ 349 or more, then US$ 5.99 a month, about US$ 559 over three years, against rivals with no fee[^75]. Price-sensitive buyers, and nearly every buyer in India, compare it with Indian smartwatch and band brands such as Noise and boAt, which cost far less (assumption on the price band, no source here) though they are not comparable on accuracy. The second is trust in accuracy: the S-1 lists a sleep-accuracy class action and patent suits as risks[^73]. The third is lock-in that feels unfair: a lapsed membership leaves a member with a ring that shows little.
@@ -756,7 +756,7 @@ steps:
 **Where it leaks.** The leak is growth fade and cost, not churn. Fitness growth fell from 42% to 16% in three quarters, so the 2026 surge from new watches is cooling[^15]. A Barclays analyst expects 2027 gross margin of 58% to 59%, down from 61% (same source), and the CEO called price "one of the tools", so buyers may see price rises. Auto OEM fell 20% into a loss, which hurts the car-maker relationships. APAC grew only 4%, which the CFO tied to China (same source). Hurt: price-sensitive first-time buyers.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Connect+ as a recurring-revenue line; the CIRQA band against Whoop; the new factory in early 2027; marine and aviation as steady, high-margin segments (aviation up 5%, income $66M)[^14]. India is not broken out in the release; treat any India claim as unverified <span class="badge unconfirmed">Unconfirmed</span>.
+**Bets to watch.** Connect+ as a recurring-revenue line; the CIRQA band against Whoop; the new factory in early 2027; marine and aviation as steady, high-margin segments (aviation up 5%, income $66M)[^14]. India is not broken out in the release; treat any India claim as unverified.
 :::
 
 **Metric tree.**
@@ -781,7 +781,7 @@ tree: |
 
 **Interview hooks.**
 1. Improve: onboarding for a first-time runner who bought an entry watch. Leak: the data is rich but beginners drop off. Idea: a four-week plan that reads the first runs and explains one metric a day. Metric: week-8 active use. Risk: feels like Whoop and Strava, so keep it free.
-2. Design: a lower-cost band for India. Leak: APAC grew only 4% and entry buyers move to boAt, Noise or Fire-Boltt (Indian brands, not researched here) <span class="badge unconfirmed">Unconfirmed</span>. Idea: a Rs 10,000 to 15,000 band with 10-day battery and Hindi coaching. Metric: share of sub-Rs 15,000 sales. Risk: cannibalising Forerunner.
+2. Design: a lower-cost band for India. Leak: APAC grew only 4% and entry buyers move to boAt, Noise or Fire-Boltt (Indian brands, not researched here). Idea: a Rs 10,000 to 15,000 band with 10-day battery and Hindi coaching. Metric: share of sub-Rs 15,000 sales. Risk: cannibalising Forerunner.
 3. Improve: Connect+ conversion. Leak: the paid tier is invisible next to free features. Idea: offer a trial after the first race or long ride, tied to a visible benefit. Metric: trial-to-paid. Risk: Garmin's brand is "no subscription".
 4. Strategy: "Should Garmin raise prices to protect margin?" Stance: raise on fēnix and aviation where buyers pay for trust, hold entry prices to keep new users. Weigh that Outdoor's income already exceeds Fitness's and demand is firm[^15].
 
@@ -796,13 +796,13 @@ tree: |
 | Metric | Figure | As of | Source |
 |---|---|---|---|
 | Reality Labs revenue | $443M, down 6% (from $470M) | Q3 2026 |[^84][^19] |
-| Reality Labs operating loss | $4.13B (from $4.43B); the prepared remarks do not state it, so this rests on one report | Q3 2026 |[^19] <span class="badge unconfirmed">Unconfirmed</span> |
+| Reality Labs operating loss | $4.13B (from $4.43B); the prepared remarks do not state it, so this rests on one report | Q3 2026 |[^19] |
 | Reality Labs loss outlook | $18B to $19B for 2026; about $15B for 2027 | 21 Oct 2026 |[^84] |
 | Nine-month RL revenue | $1.28B, slightly above 2025 | Jan to Sep 2026 |[^19] |
 | EssilorLuxottica Wearables revenue | EUR 486M, up 20% at constant rates; EUR 1.26B for nine months | Q3 2026 |[^85][^86] |
 | EssilorLuxottica group revenue | EUR 7.49B, up 9% (7.2% constant rates) | Q3 2026 |[^85] |
 | Smart glasses sold | More than 7M in 2025, more than triple 2024 | CY2025 |[^18] |
-| Planned glasses capacity | 10M a year by end 2026; a Bloomberg report, cited by UploadVR, says 20M to 30M was discussed | Feb 2026 |[^18] <span class="badge unconfirmed">Unconfirmed</span> |
+| Planned glasses capacity | 10M a year by end 2026; a Bloomberg report, cited by UploadVR, says 20M to 30M was discussed | Feb 2026 |[^18] |
 
 Wearables is about 6.5% of EssilorLuxottica revenue (486 divided by 7,486, calculated). Wearables also holds Nuance Audio hearing glasses, so it is not all Meta. No source checked gives Meta Ray-Ban Display unit sales, and EssilorLuxottica gives no unit counts for Q3[^86].
 
@@ -834,10 +834,10 @@ steps:
 - 6 Jan 2026: international rollout of Ray-Ban Display paused (same Seeking Alpha source above).
 :::
 
-**Where it leaks.** The loss is the leak: $4.13B in a quarter on $443M of revenue means each revenue dollar costs about $9 of loss (calculated from one-source figures)[^19] <span class="badge unconfirmed">Unconfirmed</span>. Quest headset sales are falling and Meta will not launch new VR without a breakthrough, so the VR developer base and the store shrink. Glasses supply is tight, so shoppers outside the US wait. Privacy is an open trust issue for camera glasses worn near other people (an inference; no source opened). For Indian buyers the leak is availability: the Display model's rollout was paused and a search turned up no India launch details <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** The loss is the leak: $4.13B in a quarter on $443M of revenue means each revenue dollar costs about $9 of loss (calculated from one-source figures)[^19]. Quest headset sales are falling and Meta will not launch new VR without a breakthrough, so the VR developer base and the store shrink. Glasses supply is tight, so shoppers outside the US wait. Privacy is an open trust issue for camera glasses worn near other people (an inference; no source opened). For Indian buyers the leak is availability: the Display model's rollout was paused and a search turned up no India launch details.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Display glasses abroad; the 100-gram VR Glasses; capacity above 10M a year; a developer platform for glasses apps; Meta AI as the reason people wear them; and the narrowing loss toward about $15B in 2027[^84]. Google (Android XR) and Apple are the rivals to watch, which links to the [Google ecosystem](#i07-google-ecosystem) brief <span class="badge unconfirmed">Unconfirmed</span>.
+**Bets to watch.** Display glasses abroad; the 100-gram VR Glasses; capacity above 10M a year; a developer platform for glasses apps; Meta AI as the reason people wear them; and the narrowing loss toward about $15B in 2027[^84]. Google (Android XR) and Apple are the rivals to watch, which links to the [Google ecosystem](#i07-google-ecosystem) brief.
 :::
 
 **Metric tree.**
@@ -863,7 +863,7 @@ tree: |
 
 **Interview hooks.**
 1. Improve: the first week after purchase. Leak: owners buy for the camera and music, then fall back to the phone. Idea: a seven-day guided challenge (translate a sign, identify a plant, send a voice note) shown in the app. Metric: share of owners active on day 30. Risk: feels gimmicky.
-2. Design: a prescription-first purchase flow for India. Leak: opticians fit lenses but the Display model's rollout was paused and India availability is unclear <span class="badge unconfirmed">Unconfirmed</span>. Idea: opticians sell the glasses with a one-visit fitting and a Hindi and English assistant. Metric: purchase-to-fit completion. Risk: price and warranty service.
+2. Design: a prescription-first purchase flow for India. Leak: opticians fit lenses but the Display model's rollout was paused and India availability is unclear. Idea: opticians sell the glasses with a one-visit fitting and a Hindi and English assistant. Metric: purchase-to-fit completion. Risk: price and warranty service.
 3. Improve: social trust of camera glasses. Leak: bystanders cannot tell when recording. Idea: a hardware light that cannot be disabled plus on-device blurring of faces in shared clips. Metric: privacy complaints per 1,000 units. Risk: lowers video quality.
 4. Strategy: "Should Meta keep investing in Quest?" Stance: no big new bets until a breakthrough; run Quest at low cost and move spend to glasses. Weigh that Quest sales are falling while glasses grow 20% at EssilorLuxottica, and Meta already says new VR waits for a breakthrough[^19][^86].
 
@@ -871,15 +871,15 @@ tree: |
 
 **Fitbit.** Fitbit is Google's fitness-tracker brand, now folded into the Pixel Watch and a paid Google Health Premium plan, which adds the coaching. The Pixel Watch 5 launched on 12 Aug 2026 from $399 and adds breathing-emergency detection that is CE marked for some EU markets and not FDA-cleared[^3]. Its blood-pressure and insulin-resistance trends are described as wellness information, not diagnosis (same source). Leak: coaching needs a paid plan, and the hardware lead is small against Apple and Garmin. Why it matters: it is how Google gets health data and a Gemini coach onto a wrist, and it sets the bar for the [healthcare](#i19-healthcare-pharma) brief health data questions.
 
-**Xiaomi.** Xiaomi is a Chinese maker of cheap phones, smart-home gear, EVs and services, and India's number four brand. It earns from hardware volume and a smaller internet-services margin. The latest global figure the research could open is a year old: 43.3 million phones in the quarter to Sep 2025, 13.6% global share (Omdia), with the president warning that memory costs would force price rises in 2026[^12] <span class="badge unconfirmed">Unconfirmed</span>. In India, Omdia has it at 4.7 million units in Q3 2026, down 28%[^7]. Leak: thin-margin phones suffer first when memory rises. Why it matters: it shows what a memory squeeze does to the cheap end that Samsung, Pixel and Nothing share.
+**Xiaomi.** Xiaomi is a Chinese maker of cheap phones, smart-home gear, EVs and services, and India's number four brand. It earns from hardware volume and a smaller internet-services margin. The latest global figure the research could open is a year old: 43.3 million phones in the quarter to Sep 2025, 13.6% global share (Omdia), with the president warning that memory costs would force price rises in 2026[^12]. In India, Omdia has it at 4.7 million units in Q3 2026, down 28%[^7]. Leak: thin-margin phones suffer first when memory rises. Why it matters: it shows what a memory squeeze does to the cheap end that Samsung, Pixel and Nothing share.
 
-**Sony.** Sony earns from PlayStation, music, film, and a large imaging-sensor business whose chips sit in many phones, so it is a hardware winner that rarely sells a phone. In Apr to Jun 2026 imaging and sensing sales were JPY 512.7 billion with operating income of JPY 122.2 billion, and the full-year sales forecast is JPY 2,110 billion, before the effect of a Kumamoto earthquake it could not yet size[^13]. The research did not open the Jul to Sep 2026 results <span class="badge unconfirmed">Unconfirmed</span>. Leak: its sensor sales depend on how many flagship phones Apple and Android sell. Why it matters: it supplies cameras to phones from Apple and Samsung, so a flagship cycle lifts Sony too (an inference).
+**Sony.** Sony earns from PlayStation, music, film, and a large imaging-sensor business whose chips sit in many phones, so it is a hardware winner that rarely sells a phone. In Apr to Jun 2026 imaging and sensing sales were JPY 512.7 billion with operating income of JPY 122.2 billion, and the full-year sales forecast is JPY 2,110 billion, before the effect of a Kumamoto earthquake it could not yet size[^13]. The research did not open the Jul to Sep 2026 results. Leak: its sensor sales depend on how many flagship phones Apple and Android sell. Why it matters: it supplies cameras to phones from Apple and Samsung, so a flagship cycle lifts Sony too (an inference).
 
 **Peloton.** Peloton sells connected bikes and treadmills plus a monthly subscription for classes. In Q1 FY27 (reported 5 Nov 2026) revenue was $559.2 million, up 2%, gross margin 61.3% (up 975 basis points) and adjusted EBITDA $168 million, up 42%[^20]. Paid connected-fitness subscriptions were 2.475 million, down 9% (same source). Leak: profit is improving while the base shrinks, so growth has to come from price or new products. Why it matters: it is the test of whether a subscription-first fitness brand can survive next to Apple Fitness and Garmin, which sell no class plan.
 
 **GoPro.** GoPro makes action cameras and sells a subscription for cloud storage and editing. Q3 2026 (announced 16 Nov 2026) revenue fell 41% to $96.2 million, hardware fell 49.5% to $68.8 million, gross margin was 12.7%, and the GAAP net loss was $85.8 million; subscription and services edged up 3.1% to $27.4 million[^21]. It is in a pending merger with Starman Optical and gave no guidance (same source). Leak: hardware demand collapsed while the subscription cannot cover costs. Why it matters: it shows how a single-purpose camera loses to the phone camera, the same pressure on Sony and Garmin's action gear (an inference).
 
-**Ring.** Ring is Amazon's video-doorbell and home-security brand, earning from cameras and the Ring Protect subscription. At CES 2026 it added AI alerts, Fire Watch with Watch Duty, sensors that run on Amazon Sidewalk, a car alarm and Ring Elite[^4]. A search turned up no unit or revenue figure for Ring in Amazon's Q3 2026 release[^5] <span class="badge unconfirmed">Unconfirmed</span>. Leak: the analyst says the privacy trade-off for AI features is unresolved (Futurum, same first source). Why it matters: it gives Amazon a security network that Alexa+ can use, and a privacy story that Google Nest competes against.
+**Ring.** Ring is Amazon's video-doorbell and home-security brand, earning from cameras and the Ring Protect subscription. At CES 2026 it added AI alerts, Fire Watch with Watch Duty, sensors that run on Amazon Sidewalk, a car alarm and Ring Elite[^4]. A search turned up no unit or revenue figure for Ring in Amazon's Q3 2026 release[^5]. Leak: the analyst says the privacy trade-off for AI features is unresolved (Futurum, same first source). Why it matters: it gives Amazon a security network that Alexa+ can use, and a privacy story that Google Nest competes against.
 
 **Sonos.** Sonos makes premium wireless speakers and soundbars. FY26 (to 3 Oct 2026, reported 10 Nov 2026) revenue was $1,546.9 million, up 7%, and adjusted EBITDA $183.8 million, up 39%; Q4 revenue rose 20% to $344.4 million[^22]. It absorbed $56 million of higher memory costs and booked $41.2 million of IEEPA tariff refunds, excluded from adjusted figures (same source). Leak: component costs and tariffs swing margin more than demand does. Why it matters: it is the small-company case of the memory squeeze that Garmin, Apple and Samsung face, and it competes with Amazon Echo and Google Nest in the smart-home speaker.
 
@@ -892,7 +892,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 87 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 34 items in this module
 As of: 20 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

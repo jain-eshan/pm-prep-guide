@@ -20,7 +20,7 @@ tags: [industry-playbook, wealth-insurance-and-crypto]
 Part of the [Wealth, insurance and crypto](#i18-wealth-insurance-crypto) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -32,7 +32,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
 | PhonePe Invest (was Share.Market) | Wealth arm of PhonePe, far behind the leaders | Broking, MF and a portfolio tool inside a payments app | Payments reach: PhonePe wealth broking revenue Rs 108 crore, insurance revenue Rs 191 crore in FY26[^1] | PhonePe's FY26 loss was Rs 2,792 crore (same source); no client count published | 19 Oct 2026: renamed, Portfolio Optimiser added, fees unchanged[^2]. Affects PhonePe |
-| Paytm Money | Small Paytm unit | Stocks, F&O, MF, NPS (not checked against a source <span class="badge unconfirmed">Unconfirmed</span>) | Paytm's user base (assumption) | 7.30 lakh active clients, down 32,501 in Oct 2026[^3] | 21 Jul 2026: parent to put up to Rs 100 crore by rights issue[^4]. Affects Paytm |
+| Paytm Money | Small Paytm unit | Stocks, F&O, MF, NPS (not checked against a source) | Paytm's user base (assumption) | 7.30 lakh active clients, down 32,501 in Oct 2026[^3] | 21 Jul 2026: parent to put up to Rs 100 crore by rights issue[^4]. Affects Paytm |
 | Groww | Number one by active clients | Broking, MF, MTF, own AMC, IPO apps | 1.37 crore actives, 29% share, Oct 2026[^3]; Q2 FY27 profit Rs 724.7 crore[^5] | Equity derivatives were still 44.8% of Q2 income (same source) | 14 Oct 2026: Q2 FY27 results (same source). The template Navi and PhonePe copy |
 | Zerodha | Number three by actives; most profitable | Flat-fee broking, Coin direct MF, Kite, no marketing | FY26 net profit Rs 4,283 crore[^6] | Brokerage income fell 10.7% to Rs 2,738 crore (same source); actives 67.59 lakh, down 32,435 in Oct 2026[^3] | 26 Aug 2026: FY26 results (first source) |
 | Angel One | Number two by actives | Full-stack discount broker, F&O heavy | 22.1% of retail equity derivatives turnover; Q2 FY27 profit Rs 335 crore[^7] | Actives fell to 67.62 lakh in FY26 from 75.77 lakh[^8] | 16 Oct 2026: Q2 results; passed Zerodha in Oct (second source) |
@@ -42,20 +42,20 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Smallcase | Basket layer on top of brokers | Fees from brokers on basket trades | FY25 revenue Rs 106 crore[^12] | FY25 loss Rs 34 crore (same source) | 14 Jul 2025: FY25 numbers (same source) |
 | Jar | Digital gold savings app | Gold sales through UPI autopay | Over 35 million claimed users[^13] | SEBI warned on digital gold[^14] | 29 Nov 2025: FY25 loss Rs 50.5 crore (first source). Affects Google Pay, Paytm, PhonePe |
 | ICICI Direct (ICICI Securities) and Kotak Securities | Bank-linked full-service brokers | Brokerage, margin funding, bank cross-sell | 21.64 lakh and 14.05 lakh actives, Oct 2026[^3] | Slower digital product cycle (assumption) | 20 Apr 2026: FY26 report said ICICI Securities gained retail clients and Kotak fell[^8] |
-| HDFC Securities | Bank-linked full-service broker | Brokerage, margin funding, bank cross-sell | Parent bank base (assumption) | Active clients declined in FY26 (same source as above); no figure found <span class="badge unconfirmed">Unconfirmed</span> | 20 Apr 2026: FY26 decline reported (same source) |
+| HDFC Securities | Bank-linked full-service broker | Brokerage, margin funding, bank cross-sell | Parent bank base (assumption) | Active clients declined in FY26 (same source as above); no figure found | 20 Apr 2026: FY26 decline reported (same source) |
 | 5paisa | Small listed discount broker | Brokerage, F&O | 53.4 lakh registered clients[^15] | Q2 FY27 profit after tax Rs 7.1 crore, down 26% (same source) | 16 Oct 2026: Q2 FY27 income Rs 86.5 crore (same source) |
 
 ### Mutual fund and distribution
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Navi Mutual Fund | Small direct-first AMC owned by Navi | Low-cost index funds, app distribution | Only 9% of AUM in regular plans, so cost is the pitch[^16] | No 2026 AUM figure opened <span class="badge unconfirmed">Unconfirmed</span> | Sep 2026: regular share as above (same source). Affects Navi |
+| Navi Mutual Fund | Small direct-first AMC owned by Navi | Low-cost index funds, app distribution | Only 9% of AUM in regular plans, so cost is the pitch[^16] | No 2026 AUM figure opened | Sep 2026: regular share as above (same source). Affects Navi |
 | Groww AMC | Platform-owned AMC, small but fast | Direct funds sold on its own app | AUM Rs 7,179 crore, up 145%[^5] | Net loss Rs 8.3 crore (same source) | 14 Oct 2026: Q2 FY27 results (same source) |
 | Zerodha Fund House | Zerodha's AMC, ETF-led | Index funds and ETFs, zero regular-plan share | Average AUM Rs 14,448 crore, up about 196% in a year, Mar 2026[^17] | FY26 loss Rs 5.1 crore (same source) | 26 Aug 2026: FY26 numbers (same source) |
 | SBI Mutual Fund | Largest AMC | Wide shelf through branches and distributors | 15% of average AUM, Rs 13.1 lakh crore, to 30 Sep 2026[^18] | Scale does not equal app love (assumption) | 29 Oct 2026: H1 results (same source) |
 | Industry (AMFI) | The market all of them share | SIP-led flows | SIP Rs 32,160 crore in Oct 2026, up about 9% on Oct 2025[^19] | Equity inflows fell 13.87% in the month[^20] | 11 Nov 2026: Oct data. Affects Navi, PhonePe, Paytm Money, Google |
 | Kuvera (CRED) | CRED's affluent wealth app | Direct MF with behaviour tools | CRED says average monthly SIP is twice the industry average[^21] | No user or AUM figure published (same source) | Apr 2026: relaunch (same source) |
-| CAMS | Registrar behind the funds | Fees per folio for AMCs | About 68% of registrar share, unconfirmed[^22] <span class="badge unconfirmed">Unconfirmed</span> | Concentration risk (assumption) | Q1 results call 4 Aug (year not confirmed) <span class="badge unconfirmed">Unconfirmed</span> |
+| CAMS | Registrar behind the funds | Fees per folio for AMCs | About 68% of registrar share, unconfirmed[^22] | Concentration risk (assumption) | Q1 results call 4 Aug (year not confirmed) |
 
 ### Insurers and marketplaces
 
@@ -64,8 +64,8 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | PB Fintech (Policybazaar) | Largest online insurance marketplace | Commissions on premium, renewal book, Paisabazaar | Q2 FY27 profit Rs 192.4 crore, premium sold Rs 9,385 crore up 38%[^23] | Draft IRDAI distribution paper; shares at Rs 926, down 48% since 23 Sep[^24] | 30 Oct 2026: Q2 results; 2 Nov 2026: share low. Affects Paytm, PhonePe |
 | Amazon Pay insurance | Embedded seller on a big platform | Sells HDFC ERGO, ACKO, ICICI Lombard cover | Distribution inside shopping | Insurer-dependent | 14 Sep 2026: added health insurance with HDFC ERGO[^25]. Affects Amazon, Acko, Flipkart |
 | Acko | Digital general insurer, embedded in apps | Motor and health, partner distribution | FY26 profit Rs 43.6 crore against a Rs 193.4 crore loss[^26] | Net claims ratio 66.3% (same source) | 11 May 2026: FY26 results; IPO targeted H1 2027 (same source) |
-| Go Digit | Listed digital general insurer | Motor and health, Fairfax-backed | Q2 FY27 profit Rs 142.4 crore[^27] | Combined ratio 99.8%, gross premium down 3.6% to Rs 2,571 crore[^28] | Q2 FY27 results, date not confirmed <span class="badge unconfirmed">Unconfirmed</span> |
-| ICICI Lombard | Largest private general insurer | Motor, health, commercial | 8.55% of FY26 non-life premium[^29] | Combined ratio 104.5%, profit carried by Rs 1,554 crore investment income[^30] | Q2 FY27 results, date not confirmed <span class="badge unconfirmed">Unconfirmed</span> |
+| Go Digit | Listed digital general insurer | Motor and health, Fairfax-backed | Q2 FY27 profit Rs 142.4 crore[^27] | Combined ratio 99.8%, gross premium down 3.6% to Rs 2,571 crore[^28] | Q2 FY27 results, date not confirmed |
+| ICICI Lombard | Largest private general insurer | Motor, health, commercial | 8.55% of FY26 non-life premium[^29] | Combined ratio 104.5%, profit carried by Rs 1,554 crore investment income[^30] | Q2 FY27 results, date not confirmed |
 | Star Health | Largest standalone health insurer | Retail health through agents | Q2 FY27 gross premium Rs 5,275 crore, up 19%[^31] | Combined ratio 98.0% means thin underwriting margin (same source) | 29 Oct 2026: normalised profit Rs 390 crore, up 70% (same source). Affects Tata 1mg health cover |
 | LIC | India's state life insurer | Agency-led life cover, large investment book | 58.77% first-year premium share in H1[^32] | Digital self-serve is not its strength (assumption) | 5 Nov 2026: Q2 profit Rs 12,076 crore (same source) |
 | HDFC Life | Private life leader via bank channel | Protection, savings, bancassurance | VNB margin 24.7% in H1 FY27[^33] | Margin only up 0.2 points on 24.5% (same source) | 16 Oct 2026: H1 results (same source) |
@@ -79,7 +79,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | CoinDCX | Largest Indian exchange by repute; Coinbase-backed | Spot, futures, institutional | Coinbase invested at about $2.45 billion[^37] | Lost about $44 million in a July 2025 breach (same source) | 6 Apr 2026: two senior exits; Rs 100 crore Digital Suraksha Network[^38] |
 | CoinSwitch | Beginner app; profitable on adjusted EBITDA | Aggregates exchange liquidity | FY26 revenue Rs 324.19 crore, up 150%[^39] | Adjusted, not net, profit (same source) | 1 Oct 2026: FY26 numbers; over 2 crore users (same source) |
 | WazirX | Restarted after its hack | Spot and futures, fixed-fee plan | Over 82% of verified users outside metros[^40] | Trust rebuilt on returning users only (same source) | 23 Jul 2026: H1 2026 report; futures value up 300% Mar to Jun (same source) |
-| ZebPay, Giottus and Mudrex | Smaller Indian venues | Spot, baskets (Mudrex) | The research opened no sourced figures for the three | Same gap <span class="badge unconfirmed">Unconfirmed</span> | 5 Jun 2026: positioning only, promotional source[^41] <span class="badge unconfirmed">Unconfirmed</span> |
+| ZebPay, Giottus and Mudrex | Smaller Indian venues | Spot, baskets (Mudrex) | The research opened no sourced figures for the three | Same gap | 5 Jun 2026: positioning only, promotional source[^41] |
 | Binance (offshore) | Global leader that Indians use | Spot, derivatives, earn | 28.5% of centralised spot volume, Sep 2026[^42] | FIU fine of Rs 18.82 crore[^43] | 15 Aug 2024: FIU-IND registration[^44] |
 | Market rules | Law, not a company | 30% tax and 1% TDS | Budget 2026 kept the current crypto tax[^45] | About 73% of volume offshore, FY25[^46] | 2026: about 50 exchanges registered with FIU (same source) |
 
@@ -93,7 +93,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Schwab | Giant of US wealth | Asset fees, margin interest | Client assets $13.33 trillion[^50] | Slow product change (assumption) | 15 Oct 2026: Q3 results, revenue $7.171 billion (same source) |
 | Webull | Global app, expanding abroad | Commissions, margin, crypto | 2025 revenue $571 million, up 46%; funded accounts just over 5 million[^51] | Q4 marketing up 128% on thin profit (same source) | 5 Mar 2026: 2025 results (same source) |
 | Kraken (Payward) | Private US exchange, IPO paused | Trading, custody, staking, tokenised stocks | Valued at $20 billion after 2025 rounds[^52] | IPO paused March 2026 (same source) | 14 Aug 2026: investor call (same source) |
-| Vested (India to US) | Indian app for US stocks | Brokerage via a US broker-dealer | Access to over 5,000 US stocks and ETFs[^53] | No customer or AUM figure published (same source) | Licence date not given <span class="badge unconfirmed">Unconfirmed</span> |
+| Vested (India to US) | Indian app for US stocks | Brokerage via a US broker-dealer | Access to over 5,000 US stocks and ETFs[^53] | No customer or AUM figure published (same source) | Licence date not given |
 
 ## Product breakdowns
 
@@ -101,7 +101,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Zerodha is India's most profitable retail broker run by under 100 people, and its job now is to defend a flat per-order business that leans on F&O and on interest income while Groww takes the client count.**
 
-**Thesis.** Zerodha sells low cost and trust: delivery is free, options cost a flat Rs 20 per order, and the company says it does little paid marketing[^54] <span class="badge unconfirmed">Unconfirmed</span>. It was founded in 2010 by Nithin and Nikhil Kamath[^55]. The cost is that revenue follows trader activity, so SEBI curbs and the STT rise hit it directly.
+**Thesis.** Zerodha sells low cost and trust: delivery is free, options cost a flat Rs 20 per order, and the company says it does little paid marketing[^54]. It was founded in 2010 by Nithin and Nikhil Kamath[^55]. The cost is that revenue follows trader activity, so SEBI curbs and the STT rise hit it directly.
 
 **Numbers.**
 
@@ -113,7 +113,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Margin book (MTF) | About Rs 9,000 crore, about 10% of revenue | FY26 |[^57] |
 | Assets under management | Rs 9.05 lakh crore | FY26 |[^56] |
 | NSE active clients | 67.59 lakh, 14.46% share, down 32,435 in the month | Oct 2026 |[^58] |
-| Brokerage share of revenue | 44%, from 70% in FY21; F&O 85% of broking <span class="badge unconfirmed">Unconfirmed</span> | FY26 |[^59] |
+| Brokerage share of revenue | 44%, from 70% in FY21; F&O 85% of broking | FY26 |[^59] |
 
 Revenue was not disclosed in exact form; about Rs 8,500 crore is a rounded report[^59]. Sources differ on interest as a share of revenue (32% in that report against Rs 2,269 crore in the Inc42 line).
 
@@ -238,7 +238,7 @@ A search turned up no FY26 figures; one aggregator page conflicts with the Entra
 
 **How it makes money.** Flat brokerage (free delivery, up to Rs 20 per order elsewhere), depository fees, management services and insurance distribution[^69]. Operating profit is near zero, so treasury income carries the bottom line.
 
-**Users and jobs.** Active traders and mobile-first investors in smaller cities want cheap orders and a simple app. Co-founder Kavitha Subramanian has spoken of reaching the next billion investors[^69] <span class="badge unconfirmed">Unconfirmed</span>.
+**Users and jobs.** Active traders and mobile-first investors in smaller cities want cheap orders and a simple app. Co-founder Kavitha Subramanian has spoken of reaching the next billion investors[^69].
 
 **Core loop and flows.**
 
@@ -257,8 +257,8 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 30 Oct 2026 (headline only): SEBI licence for a bond platform[^69] <span class="badge unconfirmed">Unconfirmed</span>.
-- 21 Aug 2026 (headline only): 2 crore users reported, target 10 crore in five years[^69] <span class="badge unconfirmed">Unconfirmed</span>.
+- 30 Oct 2026 (headline only): SEBI licence for a bond platform[^69].
+- 21 Aug 2026 (headline only): 2 crore users reported, target 10 crore in five years[^69].
 - 19 Aug 2026: early IPO talks with banks for about $400 million[^72].
 - Sep 2026: US stocks in the app, more than 8,000 stocks and 2,000 ETFs from $1 under LRS[^73]. Affects PhonePe and Paytm Money.
 :::
@@ -385,7 +385,7 @@ steps:
 Affects: Amazon and Flipkart (embedded insurance), Ola and Paytm (distribution), Navi (rival digital insurer).
 :::
 
-**Where it leaks.** Claims are the product: a 2% repudiation rate still means about 7,000 rejected claims on 4.99 lakh registrations (calculated)[^79]; the report's two claim counts do not match (4,92,694 against 4,57,450) <span class="badge unconfirmed">Unconfirmed</span>. Embedded sales leak at renewal because the buyer never chose Acko. The 23 Sep 2026 draft (not law) cuts corporate-agent commission and lets a PoSP serve one insurer only[^76].
+**Where it leaks.** Claims are the product: a 2% repudiation rate still means about 7,000 rejected claims on 4.99 lakh registrations (calculated)[^79]; the report's two claim counts do not match (4,92,694 against 4,57,450). Embedded sales leak at renewal because the buyer never chose Acko. The 23 Sep 2026 draft (not law) cuts corporate-agent commission and lets a PoSP serve one insurer only[^76].
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Retail health (up 55%), Acko Life, automated claims with fraud detection and OCR, and the IPO[^79].
@@ -620,7 +620,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 25 Oct 2026: CoinDCX reportedly confirmed a loss of about $15.99M in USDT from legacy wallet addresses after first denying a new breach; it says users were credited and cold storage was untouched. One secondary source, not verified[^101] <span class="badge unconfirmed">Unconfirmed</span>.
+- 25 Oct 2026: CoinDCX reportedly confirmed a loss of about $15.99M in USDT from legacy wallet addresses after first denying a new breach; it says users were credited and cold storage was untouched. One secondary source, not verified[^101].
 - 24 Mar 2026: a Thane court granted bail to Gupta and Khandelwal, arrested 21 Mar over a complaint of Rs 71.6 lakh lost to a scheme linked to the brand; the court said no case was prima facie made out[^102]. CoinDCX said impostors ran the scheme and reported over 1,200 fake sites since April 2024[^103].
 - 1 Jun 2026: Coinbase launched direct INR rails in India, a new competitor in the same market[^96].
 - 14 Oct 2025: Coinbase investment announced[^98].
@@ -648,19 +648,19 @@ Affects: PhonePe and Paytm (UPI rails for crypto), Razorpay (payouts and KYC), a
 
 **INDmoney.** INDmoney is a Gurugram wealth super-app: tracking of Indian and US holdings, mutual funds, Indian stocks (INDstocks), US stocks, and in-house lending. Operating revenue rose to Rs 164 crore in FY25 from Rs 70 crore, while the loss widened from Rs 32 crore to Rs 76 crore; about 85% of income came from steadier sources such as long-term asset holdings, reported 2 Jan 2026[^11]. Leak: its "3 million Indians invest in US stocks" claim is unverified marketing; its own stocks CEO puts Indian participation at about 2.0 to 2.5 million, 14 Aug 2026[^105]. Why it matters: it shows how far a US-stocks wedge goes against Groww and Zerodha, and it is the closest model for Google Finance or PhonePe wealth.
 
-**Angel One.** Angel One is the listed full-stack discount broker, now second in India by NSE active clients. It earns brokerage (mostly F&O), interest on margin funding and distribution fees. Its SmartAPI (free trading API) and ARQ (rules-based advice engine) are product features not checked against a source <span class="badge unconfirmed">Unconfirmed</span>. In the September 2026 quarter revenue was Rs 1,431.5 crore, profit Rs 335 crore (up 58.2%), total users 4 crore and share of retail equity derivatives turnover 22.1%, reported 16 Oct 2026[^7]. It had 69.98 lakh NSE active clients in Oct 2026, ahead of Zerodha at 67.59 lakh[^3]. Leak: its FY26 active clients fell to 67.62 lakh from 75.77 lakh[^8]. Why it matters: it is the Tier 2 and 3 broker PhonePe and Paytm Money chase.
+**Angel One.** Angel One is the listed full-stack discount broker, now second in India by NSE active clients. It earns brokerage (mostly F&O), interest on margin funding and distribution fees. Its SmartAPI (free trading API) and ARQ (rules-based advice engine) are product features not checked against a source. In the September 2026 quarter revenue was Rs 1,431.5 crore, profit Rs 335 crore (up 58.2%), total users 4 crore and share of retail equity derivatives turnover 22.1%, reported 16 Oct 2026[^7]. It had 69.98 lakh NSE active clients in Oct 2026, ahead of Zerodha at 67.59 lakh[^3]. Leak: its FY26 active clients fell to 67.62 lakh from 75.77 lakh[^8]. Why it matters: it is the Tier 2 and 3 broker PhonePe and Paytm Money chase.
 
-**Jar.** Jar is a Bengaluru savings app, founded in 2021 by Nishchay AG and Misbah Ashraf, where a user sets a small UPI autopay (from Rs 10) that buys digital gold. After it became the principal in FY25 it books the full value of gold sold as revenue, so Rs 2,447.8 crore of revenue is largely an accounting change, with a net loss of Rs 50.5 crore and over 35 million claimed users, reported 29 Nov 2025[^13]. Another outlet reported a different, smaller revenue base <span class="badge unconfirmed">Unconfirmed</span>. Leak: SEBI warned on 8 Nov 2025 that digital gold is neither a security nor regulated[^14]. Why it matters: Google Pay, Paytm and PhonePe all sell digital gold, and Jar shows the habit loop they borrow.
+**Jar.** Jar is a Bengaluru savings app, founded in 2021 by Nishchay AG and Misbah Ashraf, where a user sets a small UPI autopay (from Rs 10) that buys digital gold. After it became the principal in FY25 it books the full value of gold sold as revenue, so Rs 2,447.8 crore of revenue is largely an accounting change, with a net loss of Rs 50.5 crore and over 35 million claimed users, reported 29 Nov 2025[^13]. Another outlet reported a different, smaller revenue base. Leak: SEBI warned on 8 Nov 2025 that digital gold is neither a security nor regulated[^14]. Why it matters: Google Pay, Paytm and PhonePe all sell digital gold, and Jar shows the habit loop they borrow.
 
-**Kuvera.** Kuvera is a direct mutual fund and family-wealth app that CRED bought in Feb 2024, and in April 2026 CRED relaunched it for affluent users around three jobs: discipline, asset allocation and performance versus custom benchmarks[^21]. The page does not say how it earns; direct plans pay no trail commission, so the assumption here is that revenue comes from CRED-funded cross-sell or fees <span class="badge unconfirmed">Unconfirmed</span>. The one number is a CRED claim that average monthly SIP on Kuvera is twice the industry average (same source), with no user count or AUM given. Leak: the claim cannot be checked. Why it matters: it is a direct competitor to Navi Mutual Fund and PhonePe in the affluent segment, and CRED's route is trust and behaviour, not free trading.
+**Kuvera.** Kuvera is a direct mutual fund and family-wealth app that CRED bought in Feb 2024, and in April 2026 CRED relaunched it for affluent users around three jobs: discipline, asset allocation and performance versus custom benchmarks[^21]. The page does not say how it earns; direct plans pay no trail commission, so the assumption here is that revenue comes from CRED-funded cross-sell or fees. The one number is a CRED claim that average monthly SIP on Kuvera is twice the industry average (same source), with no user count or AUM given. Leak: the claim cannot be checked. Why it matters: it is a direct competitor to Navi Mutual Fund and PhonePe in the affluent segment, and CRED's route is trust and behaviour, not free trading.
 
-**LIC.** LIC is India's state life insurer and still the price-setter: it earns premium and investment income and sells through a huge agent force (Bima Sakhi is its women-agent scheme, which the research did not source <span class="badge unconfirmed">Unconfirmed</span>). In the September 2026 quarter it posted profit of Rs 12,076 crore (up 20.1%), first-year premium share of 58.77% in H1 and solvency of 2.35, reported 5 Nov 2026[^32]. October 2026 new business was Rs 25,316 crore, up 31%, against 20% for 26 private insurers[^106]. Leak: it depends on agents and trust more than on a self-serve app (assumption). Why it matters: every private insurer and aggregator, including PolicyBazaar and PhonePe, sells against this share.
+**LIC.** LIC is India's state life insurer and still the price-setter: it earns premium and investment income and sells through a huge agent force (Bima Sakhi is its women-agent scheme, which the research did not source). In the September 2026 quarter it posted profit of Rs 12,076 crore (up 20.1%), first-year premium share of 58.77% in H1 and solvency of 2.35, reported 5 Nov 2026[^32]. October 2026 new business was Rs 25,316 crore, up 31%, against 20% for 26 private insurers[^106]. Leak: it depends on agents and trust more than on a self-serve app (assumption). Why it matters: every private insurer and aggregator, including PolicyBazaar and PhonePe, sells against this share.
 
-**HDFC Life.** HDFC Life is a private life insurer with bancassurance reach through HDFC Bank (an inference). It earns premium margin, measured as value of new business (VNB), plus investment income. For H1 FY27 it reported profit of Rs 1,119 crore (up 12.7%), VNB of Rs 2,037 crore (up 12.1%), VNB margin of 24.7% (24.5% a year earlier) and new business premium of Rs 19,126 crore (up 18%), updated 16 Oct 2026[^33]. The research opened no source on the Exide Life deal or Sanlam <span class="badge unconfirmed">Unconfirmed</span>. Leak: margin is flat despite growth. Why it matters: bank-led distribution is the model that online marketplaces and Navi must beat.
+**HDFC Life.** HDFC Life is a private life insurer with bancassurance reach through HDFC Bank (an inference). It earns premium margin, measured as value of new business (VNB), plus investment income. For H1 FY27 it reported profit of Rs 1,119 crore (up 12.7%), VNB of Rs 2,037 crore (up 12.1%), VNB margin of 24.7% (24.5% a year earlier) and new business premium of Rs 19,126 crore (up 18%), updated 16 Oct 2026[^33]. The research opened no source on the Exide Life deal or Sanlam. Leak: margin is flat despite growth. Why it matters: bank-led distribution is the model that online marketplaces and Navi must beat.
 
-**Binance.** Binance is the world's largest crypto exchange: spot, futures, earn and custody, run offshore. It earns trading fees and a share of derivatives and stablecoin flows. It held 28.5% of centralised spot volume and 45.3% of derivatives volume ($1.78 trillion) in Sep 2026[^42], and passed 300 million registered users in Jan 2026[^107]. In India it registered with FIU-IND on 15 Aug 2024 after a Rs 18.82 crore fine[^44][^43]. The page checked on the Trump pardon of founder Changpeng Zhao gave no date[^108]; Binance US status is unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. Leak: US law-enforcement history and offshore trust. Why it matters: about 73% of Indian volume sits offshore[^46], so Binance sets the price CoinDCX and WazirX are compared with.
+**Binance.** Binance is the world's largest crypto exchange: spot, futures, earn and custody, run offshore. It earns trading fees and a share of derivatives and stablecoin flows. It held 28.5% of centralised spot volume and 45.3% of derivatives volume ($1.78 trillion) in Sep 2026[^42], and passed 300 million registered users in Jan 2026[^107]. In India it registered with FIU-IND on 15 Aug 2024 after a Rs 18.82 crore fine[^44][^43]. The page checked on the Trump pardon of founder Changpeng Zhao gave no date[^108]; Binance US status is unconfirmed. Leak: US law-enforcement history and offshore trust. Why it matters: about 73% of Indian volume sits offshore[^46], so Binance sets the price CoinDCX and WazirX are compared with.
 
-**Paytm Money.** Paytm Money is the investing arm of Paytm (One 97 Communications): stocks, F&O, mutual funds and NPS in one app (not checked against a source <span class="badge unconfirmed">Unconfirmed</span>). It earns brokerage, mutual fund and NPS distribution and interest. The parent's board approved up to Rs 100 crore by rights issue into Paytm Money, reported 21 Jul 2026[^4]. It had 7.30 lakh NSE active clients in Oct 2026, down 32,501 in the month[^3]. Leak: it is shrinking while Groww and Angel One grow, and a search turned up no revenue or loss figure for the unit. Why it matters: it is the live Paytm wealth bet, and a Rs 100 crore top-up is small next to PhonePe Invest or Groww.
+**Paytm Money.** Paytm Money is the investing arm of Paytm (One 97 Communications): stocks, F&O, mutual funds and NPS in one app (not checked against a source). It earns brokerage, mutual fund and NPS distribution and interest. The parent's board approved up to Rs 100 crore by rights issue into Paytm Money, reported 21 Jul 2026[^4]. It had 7.30 lakh NSE active clients in Oct 2026, down 32,501 in the month[^3]. Leak: it is shrinking while Groww and Angel One grow, and a search turned up no revenue or loss figure for the unit. Why it matters: it is the live Paytm wealth bet, and a Rs 100 crore top-up is small next to PhonePe Invest or Groww.
 
 
 ::: sources
@@ -670,7 +670,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 99 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 24 items in this module
 As of: 17 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

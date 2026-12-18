@@ -22,8 +22,7 @@ Part of the [Food delivery and restaurants](#i05-food-delivery-restaurants) brie
 Full breakdowns: [Zomato](#i05-food-delivery-restaurants-companies~zomato-eternal), [Swiggy](#i05-food-delivery-restaurants-companies~swiggy), [DoorDash](#i05-food-delivery-restaurants-companies~doordash) and [Uber Eats](#i05-food-delivery-restaurants-companies~uber-eats). [Short cards](#i05-food-delivery-restaurants-companies~short-cards) for 11 more.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers on this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Test yourself first
@@ -304,19 +303,19 @@ Sources:[^3][^4][^5][^6][^44][^2][^45] Retired products teach as much: Zomato Ev
 
 **Customers.** The core group is 22 to 40, urban, on UPI, with a repeat habit. Eternal's monthly transacting customers rose 16% to 28.0 million; Swiggy's rose 15.2% to 19.8 million.[^3][^4] Toing says two in three new users are new to Swiggy or long dormant, the clearest data point that affordable meals bring in new people.[^4]
 
-**Gen Z and students** drive the cheap-meal products; a search turned up no public data on their frequency or churn. **Kids and teens:** out of scope (adult-account apps, no data). **Seniors:** no public data; the interview angle is large type, voice ordering and a human to call, with fraud in mind. **Women:** night delivery and rider safety is a live angle but a search turned up no 2026 data <span class="badge unconfirmed">Unconfirmed</span>.
+**Gen Z and students** drive the cheap-meal products; a search turned up no public data on their frequency or churn. **Kids and teens:** out of scope (adult-account apps, no data). **Seniors:** no public data; the interview angle is large type, voice ordering and a human to call, with fraud in mind. **Women:** night delivery and rider safety is a live angle but a search turned up no 2026 data.
 
 **Tier 2 and 3.** Metro online-food transactions are estimated at about 30 crore in FY21 and 106 crore in FY26, and Toing runs in 50+ cities. Flipkart's pilot on ONDC in Bengaluru was reported at about 10% commission against 24 to 25% at the incumbents.[^11][^4][^45]
 
 **Restaurants by size.** A cloud kitchen such as Rebel Foods (45+ brands) depends on platforms for everything. A chain such as Domino's or McDonald's runs its own app and uses aggregators as an add-on. An independent depends on the app and fights over terms. The Bengaluru associations' July 2026 demands: no auto-deductions after complaints, no loss on cancellations after prep, no promotions or ads without written consent, itemised monthly settlements and a relationship manager.[^26]
 
-**Riders.** Eternal reports 736,000 average monthly active delivery partners in Q2 FY27 (638,000 in Q1); whether that is food-only is unclear <span class="badge unconfirmed">Unconfirmed</span>. Swiggy says over 50,000 riders filed tax returns through its app, with ₹6.5 crore refunded.[^3][^4]
+**Riders.** Eternal reports 736,000 average monthly active delivery partners in Q2 FY27 (638,000 in Q1); whether that is food-only is unclear. Swiggy says over 50,000 riders filed tax returns through its app, with ₹6.5 crore refunded.[^3][^4]
 
 ### Model P&Ls {fold}
 
 **Four models share one dinner: the aggregator that delivers it, the restaurant that cooks it, the cloud kitchen with no front door, and the chain that does both. Each table is a representative unit P&L, not company accounts.**
 
-Lines marked `assumption` are the guide's; sourced lines carry a chip and a date. Neither Eternal nor Swiggy now discloses food AOV, so the ₹450 base is an assumption: Swiggy's last public AOV was ₹428 in FY24 and ₹436 in Q1 FY25, and AOV has grown about 3% a year at most.[^47]
+Lines marked `assumption` are the guide's; sourced lines have a footnote and a date. Neither Eternal nor Swiggy now discloses food AOV, so the ₹450 base is an assumption: Swiggy's last public AOV was ₹428 in FY24 and ₹436 in Q1 FY25, and AOV has grown about 3% a year at most.[^47]
 
 #### Delivery aggregator (Zomato and Swiggy)
 
@@ -370,7 +369,7 @@ Unit: one ₹450 bill before GST, same menu price in both channels. Shares are %
 | Food cost | ₹144 | ₹144 | 32.0% | Recipe cost x wastage; price of paneer, tomato, oil | 28 to 35% band for Indian kitchens, 2026[^49] |
 | Packaging | ₹0 | ₹22 | 4.9% | Containers and bags per order; more for gravies and drinks | assumption: ₹20 to ₹25 a meal |
 | Commission | ₹0 | ₹112 | 24.9% | Contract rate x bill | About 25% in a trade example, Jun 2026[^50]; NRAI cites 25 to 35%[^1] |
-| GST on commission | ₹0 | ₹20 | 4.4% | 18% on the commission; a cost if the restaurant gets no input credit | assumption: 18% of ₹112; no-credit treatment <span class="badge unconfirmed">Unconfirmed</span> |
+| GST on commission | ₹0 | ₹20 | 4.4% | 18% on the commission; a cost if the restaurant gets no input credit | assumption: 18% of ₹112; no-credit treatment |
 | Restaurant-funded discount and ads | ₹0 | ₹27 | 6.0% | Discount share the restaurant funds + cost per click to stay visible | assumption |
 | **Kept after food and platform** | **₹306** | **₹125** | **27.8%** | Bill minus the lines above | Calculated |
 | Staff | ₹99 | ₹54 | 12.0% | Dine-in: kitchen and floor; delivery: kitchen time only | Employee cost 18 to 25% of revenue, Jul 2026[^51]; delivery split is assumption |
@@ -409,7 +408,7 @@ Unit: one order. Base: revenue per order of ₹450 (assumption). Shares are % of
 | Revenue per order | ₹450 | 100% | Orders x AOV across brands | Revenue[^52]; ₹450 AOV is assumption |
 | Food and packing | ₹181 | 40.2% | Recipe cost + packaging; shared prep across brands lowers it | ₹784.4 crore raw materials and packing, FY26 (calculated from revenue)[^52] |
 | **Gross profit** | **₹269** | **59.8%** | Revenue minus food and packing | Calculated |
-| Brokerage and commission | ₹73 | 16.3% | Aggregator share of orders x commission rate | ₹317.7 crore, +30.6%, FY26[^52]; low versus headline rates, likely from own-app and international sales and negotiated terms <span class="badge unconfirmed">Unconfirmed</span> |
+| Brokerage and commission | ₹73 | 16.3% | Aggregator share of orders x commission rate | ₹317.7 crore, +30.6%, FY26[^52]; low versus headline rates, likely from own-app and international sales and negotiated terms |
 | Kitchen and corporate staff | ₹95 | 21.1% | Cooks per kitchen x shifts, plus brand and tech teams | ₹412.3 crore, FY26[^52] |
 | Rent, marketing, utilities, other | ₹115 | 25.6% | Kitchen leases (cheap, off-street), brand marketing, power | Calculated here: the balance that reconciles to reported EBITDA |
 | **EBITDA** | **minus ₹14** | **minus 3.1%** | What is left | EBITDA loss ₹62.4 crore, 3.2% of revenue, FY26; margin up 475 bps[^52][^53] |
@@ -442,11 +441,11 @@ Unit: one order. Base: revenue per order of ₹500 (assumption). Shares follow J
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
 | Revenue per order | ₹500 | 100% | Orders per store per day x ticket; delivery is 74.9% of Domino's India sales (Q3 FY26) | Delivery share[^55]; ₹500 ticket is assumption |
-| Food and packing | ₹122 | 24.4% | Cheese, flour, toppings, boxes; central commissaries | Gross margin 75.5%, Q1 FY27[^56]; another broker shows 71.6% for Q3 FY26, likely a different base[^55] <span class="badge unconfirmed">Unconfirmed</span> |
+| Food and packing | ₹122 | 24.4% | Cheese, flour, toppings, boxes; central commissaries | Gross margin 75.5%, Q1 FY27[^56]; another broker shows 71.6% for Q3 FY26, likely a different base[^55] |
 | **Gross profit** | **₹378** | **75.6%** | Revenue minus food | Calculated |
-| Staff, including riders | ₹85 | 17.0% | Crew per shift + riders per peak hour | Employee cost 16.4 to 17.4% of revenue, Q1 to Q3 FY26[^55]; whether all riders sit in this line <span class="badge unconfirmed">Unconfirmed</span> |
+| Staff, including riders | ₹85 | 17.0% | Crew per shift + riders per peak hour | Employee cost 16.4 to 17.4% of revenue, Q1 to Q3 FY26[^55]; whether all riders sit in this line |
 | Store running (power, fuel, repairs) | ₹60 | 12.0% | Ovens, bikes, upkeep per store | assumption |
-| Ads and royalty | ₹40 | 8.0% | National ads + royalty to the franchisor as % of sales | assumption; royalty rate <span class="badge unconfirmed">Unconfirmed</span> |
+| Ads and royalty | ₹40 | 8.0% | National ads + royalty to the franchisor as % of sales | assumption; royalty rate |
 | Aggregator fees and payments | ₹30 | 6.0% | Share of orders on Swiggy and Zomato x commission, plus MDR | assumption |
 | Commissary, IT, corporate, other | ₹65 | 13.0% | Supply chain, app, head office | assumption: balance to the reported margin |
 | **EBITDA (post Ind AS 116)** | **₹98** | **19.6%** | Before rent, as reported | 19.5%, Q1 FY27[^56] |
@@ -457,7 +456,7 @@ Unit: one order. Base: revenue per order of ₹500 (assumption). Shares follow J
 
 
 **Cost and revenue functions.**
-- Store EBITDA = orders per day x (gross profit per order minus rider and variable cost per order) minus fixed store cost (rent, base crew, power). Rent and base crew are fixed per store, riders are a step cost per peak hour, food is variable. Average daily sales per like-for-like store were about ₹85,500 in Q3 FY26 (units read as rupees <span class="badge unconfirmed">Unconfirmed</span>).[^55]
+- Store EBITDA = orders per day x (gross profit per order minus rider and variable cost per order) minus fixed store cost (rent, base crew, power). Rent and base crew are fixed per store, riders are a step cost per peak hour, food is variable. Average daily sales per like-for-like store were about ₹85,500 in Q3 FY26 (units read as rupees).[^55]
 - Own-channel saving per order = aggregator commission avoided minus own rider cost minus app marketing. Positive only when riders stay busy.
 
 **Where it leaks.**
@@ -502,7 +501,7 @@ Take a ₹400 order. Say the restaurant pays 22% (₹88), the customer pays a �
 
 #### 2. Social security for gig workers (Code in force 21 November 2025, central rules 8 May 2026)
 
-**What it says.** Gig workers become eligible for benefits after 90 days with one aggregator or 120 days across several in the prior year; aggregators register workers within 45 days and contribute a notified share of turnover. The exact percentage and the cap (the source page says 5% of payouts; headlines say 1 to 2% of turnover) are unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. **Who gains and loses.** Riders gain cover; platforms add a cost per order. **Status.** Rules notified; contribution rate and start date not confirmed.[^23]
+**What it says.** Gig workers become eligible for benefits after 90 days with one aggregator or 120 days across several in the prior year; aggregators register workers within 45 days and contribute a notified share of turnover. The exact percentage and the cap (the source page says 5% of payouts; headlines say 1 to 2% of turnover) are unconfirmed. **Who gains and loses.** Riders gain cover; platforms add a cost per order. **Status.** Rules notified; contribution rate and start date not confirmed.[^23]
 
 #### 3. State gig-worker acts (Karnataka first)
 
@@ -510,7 +509,7 @@ Take a ₹400 order. Say the restaurant pays 22% (₹88), the customer pays a �
 
 #### 4. Food-safety display and e-commerce rules
 
-**What it says.** A December 2024 FSSAI advisory asked platforms to show each restaurant's licence number and hygiene rating, train last-mile staff and show shelf life; a July 2025 meeting with over 70 e-commerce firms added licence on receipts and training. **Status.** Advisory and enforcement push; the research did not find cloud-kitchen-specific or veg-marker rules <span class="badge unconfirmed">Unconfirmed</span>.[^14]
+**What it says.** A December 2024 FSSAI advisory asked platforms to show each restaurant's licence number and hygiene rating, train last-mile staff and show shelf life; a July 2025 meeting with over 70 e-commerce firms added licence on receipts and training. **Status.** Advisory and enforcement push; the research did not find cloud-kitchen-specific or veg-marker rules.[^14]
 
 #### 5. Competition law: parity, exclusivity and fees
 
@@ -526,7 +525,7 @@ Take a ₹400 order. Say the restaurant pays 22% (₹88), the customer pays a �
 
 #### 8. Still pending or unconfirmed
 
-Final CCI order on parity; contribution rate under the central gig code; rules in states other than Karnataka; cloud-kitchen licensing detail; any rider minimum-pay rule. The research did not find a verified per-order rider pay figure. <span class="badge unconfirmed">Unconfirmed</span>
+Final CCI order on parity; contribution rate under the central gig code; rules in states other than Karnataka; cloud-kitchen licensing detail; any rider minimum-pay rule. The research did not find a verified per-order rider pay figure.
 
 ### Technology and infrastructure stack {ref}
 
@@ -541,7 +540,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 52 web sources, 1 podcast moment, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 11 items in this module
 As of: 4 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

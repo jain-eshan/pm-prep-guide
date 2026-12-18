@@ -20,7 +20,7 @@ tags: [industry-playbook, b2b-saas]
 Part of the [B2B SaaS: collaboration, CRM and productivity](#i11-b2b-saas-collaboration-crm) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -40,7 +40,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 0 web sources, 4 podcast moments, 3 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 10 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

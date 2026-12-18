@@ -20,7 +20,7 @@ tags: [industry-playbook, social-and-creator]
 Part of the [Social, messaging and creator platforms](#i08-social-messaging-creator) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -33,11 +33,11 @@ Each row names the company it affects. YouTube belongs to the [Google ecosystem]
 |---|---|---|---|---|---|
 | Instagram | Meta's youth and creator engine, 3 billion monthly users | Ads, creator tools, shopping | Reels, Stories, DMs | Pressure from TikTok and YouTube Shorts | 26 Oct 2026: "Features" lets creators upload videos up to 90 minutes, aimed at TV and YouTube[^1]. Affects Google (YouTube). 3 billion users as of 30 Sep 2025[^2] |
 | WhatsApp | Default messenger in India, over 3 billion monthly users | Business messaging, now ads in Updates | Phone-number graph, groups, Business API | Little ad inventory, privacy and antitrust friction | 28 Feb 2026: Status ads and promoted Channels roll out globally[^3]. Affects Meta revenue and Google Pay and PhonePe (WhatsApp Pay, the [payments and UPI](#i01-payments-upi) brief). 3 billion users as of May 2025[^4] |
-| LinkedIn | Professional network inside Microsoft | Talent, Marketing, Premium, Sales | Identity, jobs and B2B data | Feed time and creators lag video rivals | 28 Oct 2026: Microsoft's first 10-Q with no standalone LinkedIn revenue line; call cited more than 1.4 billion members[^5] <span class="badge unconfirmed">Unconfirmed</span>. Affects Microsoft |
+| LinkedIn | Professional network inside Microsoft | Talent, Marketing, Premium, Sales | Identity, jobs and B2B data | Feed time and creators lag video rivals | 28 Oct 2026: Microsoft's first 10-Q with no standalone LinkedIn revenue line; call cited more than 1.4 billion members[^5]. Affects Microsoft |
 | X | Real-time text network, now inside the SpaceX and xAI group | Ads, Premium subscriptions, Grok | News speed, Grok integration | Ad revenue far below 2021 levels, India legal fights | 20 May 2026: SpaceX S-1 gives 550 million monthly users across X and Grok (March 2026)[^6]. 10 Mar 2026: Karnataka High Court asked the Centre to respond to X's Sahyog appeal[^7]. Affects Meta (Threads) |
 | Snapchat | Messaging and camera app for teens | Ads, Snapchat+ and other subscriptions, Specs | Close-friend graph, AR lenses | Slow user growth, low ARPU outside North America | 4 Nov 2026: Q3 revenue $1,722.5 million (+14%), 495 million daily users (+4%), net income $56.5 million[^8]. Affects Meta and Google |
 | TikTok | Global short-video leader, banned in India since June 2020 | Ads, shopping, live gifts | Recommender, creator supply | Regulation, US ownership split | 22 Jan 2026: TikTok USDS joint venture signed, ByteDance holds 19.9%, Oracle, Silver Lake and MGX 15% each[^9]. India ban unchanged as of 31 Aug 2025[^10]. Affects Meta, YouTube |
-| ShareChat and Moj | Indian-language social and short video, now pivoting to microdramas | Ads, subscription microdrama app | Regional language reach | Moj never matched Reels or Shorts; ad stress | Jul 2026: plans an IPO of up to $400 million in FY28; revenue crossed Rs 1,000 crore in FY26, operationally profitable in Q1 FY27 (company claim)[^11] <span class="badge unconfirmed">Unconfirmed</span>. Affects Meta and Google (YouTube Shorts) |
+| ShareChat and Moj | Indian-language social and short video, now pivoting to microdramas | Ads, subscription microdrama app | Regional language reach | Moj never matched Reels or Shorts; ad stress | Jul 2026: plans an IPO of up to $400 million in FY28; revenue crossed Rs 1,000 crore in FY26, operationally profitable in Q1 FY27 (company claim)[^11]. Affects Meta and Google (YouTube Shorts) |
 
 **Table 2. Short-card players**
 
@@ -46,10 +46,10 @@ Each row names the company it affects. YouTube belongs to the [Google ecosystem]
 | Facebook | Meta's oldest network, now groups, Marketplace and video | Ads | Groups, Marketplace, scale | Aging users | 24 Jul 2026: video-first Facebook test announced[^12]. Affects Google (YouTube) |
 | Threads | Meta's text network, tied to Instagram | Ads | Instagram sign-up funnel | Thin US daily habit vs X | 16 Jun 2026: 500 million monthly users[^13]. Affects X, LinkedIn |
 | Telegram | Channel and bot messenger, over 1 billion users | Ads, Premium, crypto deals | Channels, mini apps, no ad load on chats | Founder legal risk, moderation | 29 Jul 2026: Russia charges Durov and issues a warrant[^14]. Affects WhatsApp |
-| Discord | Community chat for gamers and creators | Nitro, ads, Quests | Server communities, voice | Trust if ads grow | 29 Sep 2026: Ads Manager and video Quests launch; confidential IPO filing Jan 2026, no public S-1 as of 15 Oct 2026[^15] <span class="badge unconfirmed">Unconfirmed</span>. Affects Microsoft (Teams, Xbox) |
+| Discord | Community chat for gamers and creators | Nitro, ads, Quests | Server communities, voice | Trust if ads grow | 29 Sep 2026: Ads Manager and video Quests launch; confidential IPO filing Jan 2026, no public S-1 as of 15 Oct 2026[^15]. Affects Microsoft (Teams, Xbox) |
 | Reddit | Topic communities and AI data source | Ads, data licensing | Search-visible discussion, human answers | Reliance on Google and AI traffic | 29 Oct 2026: Q3 revenue $895 million (+53%), 130.3 million daily uniques[^16]. Affects Google, OpenAI |
 | Pinterest | Visual discovery and shopping | Ads | Intent and planning signals | Low ARPU outside US | 29 Oct 2026: Q3 revenue $1,173.9 million (+12%), 661 million users[^17]. Affects Google (Lens, Shopping), Meta |
-| Quora | Q&A site plus Poe AI hub | Ads, Poe subscriptions | Long-tail answers | AI answers replace its traffic | Apr 2026: layoffs on Poe teams[^18] <span class="badge unconfirmed">Unconfirmed</span>. Affects Google, OpenAI |
+| Quora | Q&A site plus Poe AI hub | Ads, Poe subscriptions | Long-tail answers | AI answers replace its traffic | Apr 2026: layoffs on Poe teams[^18]. Affects Google, OpenAI |
 | Substack | Newsletter and podcast creator platform | Cut of paid subscriptions | Creator-owned lists | Discovery for small writers | 9 May 2026: more than 5 million paid subscriptions[^19]. Affects LinkedIn, X |
 | Truecaller | Caller ID and spam blocker, India-heavy | Ads, Premium, Business | Phone-number database | Operator caller-name display (CNAP), ad dip | 19 Oct 2026: preliminary Q3 revenue SEK 469.3 million, Premium +32%, ads -12%[^20]. Affects Google (Phone app) |
 | Tinder | World's largest dating app | Subscriptions | Scale, brand | Falling payers | 3 Nov 2026: Q3 Tinder revenue $480 million (-2%), daily users back to growth in September[^21]. Affects Meta, Snap |
@@ -306,7 +306,7 @@ steps:
 - **Legal exposure.** Grok misuse put India safe harbour at risk.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Grok inside the feed; AI-written Community Notes; creator payouts; X Money is unconfirmed. <span class="badge unconfirmed">Unconfirmed</span>
+**Bets to watch.** Grok inside the feed; AI-written Community Notes; creator payouts; X Money is unconfirmed.
 :::
 
 **Metric tree.** North star: daily active users who read or post on live topics. Inputs: new and returning users, posts per user, time on feed, Premium subscribers, ad load. Guardrails: notes shown per false-viral post, reports per million views, advertiser churn.
@@ -400,7 +400,7 @@ steps:
 | TikTok Shop GMV | $64.3 billion in 2025; $50.3 billion in H1 2026, +92% (Momentum Works) | 2025; H1 2026 |[^79] |
 | TikTok Shop US GMV | $11.8 billion, +103% | H1 2026 |[^79] |
 
-GMV counts orders including refunds, so it is not revenue. The Shop figures come from one reseller page that relays Momentum Works. <span class="badge unconfirmed">Unconfirmed</span>
+GMV counts orders including refunds, so it is not revenue. The Shop figures come from one reseller page that relays Momentum Works.
 
 **How it makes money.** Ads in the feed, creator tools and live gifts, and commission on TikTok Shop sales. ByteDance also earns from Douyin in China and from AI. The recommendation engine, not the social graph, is the product.
 
@@ -428,7 +428,7 @@ steps:
 - 23 Jan 2026: US joint venture closed; the algorithm is retrained on US data under Oracle as security partner. Affects Meta and YouTube, who compete for the same US time.[^76]
 - 22 Aug 2025: TikTok's website loaded briefly in India; the government said the ban stood.[^80]
 
-**India since the ban.** On 29 June 2020 India blocked 59 Chinese apps including TikTok, citing national security, two weeks after the Galwan clash.[^80] Moj launched 1 July 2020, Instagram began testing Reels in July 2020 and YouTube Shorts started in beta in September 2020.[^81] By April 2021 RedSeer said Indian apps (Josh, Moj, MX TakaTak, Roposo) had won back 97 percent of the user base, mostly in smaller cities.[^82] Moj and Josh later logged about 360 million and 308 million downloads by Jan 2025 (Sensor Tower, via Reuters), against 160 and 150 million monthly users in early 2022.[^81] A search turned up no share split for Reels and Shorts, so treat their capture as unquantified. <span class="badge unconfirmed">Unconfirmed</span>
+**India since the ban.** On 29 June 2020 India blocked 59 Chinese apps including TikTok, citing national security, two weeks after the Galwan clash.[^80] Moj launched 1 July 2020, Instagram began testing Reels in July 2020 and YouTube Shorts started in beta in September 2020.[^81] By April 2021 RedSeer said Indian apps (Josh, Moj, MX TakaTak, Roposo) had won back 97 percent of the user base, mostly in smaller cities.[^82] Moj and Josh later logged about 360 million and 308 million downloads by Jan 2025 (Sensor Tower, via Reuters), against 160 and 150 million monthly users in early 2022.[^81] A search turned up no share split for Reels and Shorts, so treat their capture as unquantified.
 :::
 
 **Where it leaks.**
@@ -502,7 +502,7 @@ steps:
 - **Hard-to-sell subscriptions.** Only 3 million paid on QuickTV against 65 million viewers (calculated here: about 5 percent). Hurts revenue growth.
 - **Ad concentration.** Gaming advertisers left in FY25. Hurts the ad line.
 - **Big losses below EBITDA.** Pretax loss Rs 1,978 crore. Hurts listing story.
-- **Quality and safety.** A search turned up no data on content moderation. <span class="badge unconfirmed">Unconfirmed</span>
+- **Quality and safety.** A search turned up no data on content moderation.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Micro-drama pricing; Moj live; the IPO; AI-made episodes.
@@ -524,17 +524,17 @@ steps:
 
 **Telegram.** A cloud messaging app with channels, bots, mini apps and a crypto link through TON. It earns from ads in channels, Premium subscriptions and crypto deals. Telegram reported H1 2025 revenue of $870 million, up 65%, with a net loss of $222 million after a Toncoin write-down[^95] (FT report, 6 Jan 2026). Leak: founder risk. France is investigating Pavel Durov, and on 29 Jul 2026 Russia charged him with facilitating terrorist activity and issued an arrest warrant[^14]. It matters to WhatsApp, because Telegram shows how far channels, bots and payments can go inside a chat app, and how moderation duty follows.
 
-**Discord.** A chat and voice platform built around invite-only servers, first for gamers, now for general communities. It earns from Nitro subscriptions and, since 29 Sep 2026, an Ads Manager and video Quests[^15]. Discord filed confidentially for a US IPO in Jan 2026 and had no public S-1 on EDGAR as of 15 Oct 2026 (single secondary source)[^15] <span class="badge unconfirmed">Unconfirmed</span>. Revenue of about $561 million for 2025 is a third-party estimate <span class="badge unconfirmed">Unconfirmed</span>. Leak: ads and Quests risk the trust of users who chose Discord to avoid feeds. It matters to Meta (WhatsApp communities), Microsoft (Teams and Xbox) and Roblox, since group chat is where young users now spend time.
+**Discord.** A chat and voice platform built around invite-only servers, first for gamers, now for general communities. It earns from Nitro subscriptions and, since 29 Sep 2026, an Ads Manager and video Quests[^15]. Discord filed confidentially for a US IPO in Jan 2026 and had no public S-1 on EDGAR as of 15 Oct 2026 (single secondary source)[^15]. Revenue of about $561 million for 2025 is a third-party estimate. Leak: ads and Quests risk the trust of users who chose Discord to avoid feeds. It matters to Meta (WhatsApp communities), Microsoft (Teams and Xbox) and Roblox, since group chat is where young users now spend time.
 
 **Reddit.** A network of topic communities, now also a data source for AI search. It earns about 95% of revenue from ads, and the rest from data licensing and other deals. Q3 2026 revenue was $895 million, up 53%, with 130.3 million daily active uniques (US down 2% to 50.7 million)[^16] (29 Oct 2026). Leak: US logged-in growth is flat at 23.4 million, and logged-out visitors, who arrive from search, grew faster at 17%, so Reddit depends on Google and AI answers sending traffic. It matters to Google and OpenAI, both Reddit data customers and rivals for the same answer.
 
 **Pinterest.** A visual discovery and shopping board used for planning. It earns from ads, mostly in the US and Canada. Q3 2026 revenue was $1,173.9 million, up 12%, with 661 million monthly users, and net income fell 77% to $21.5 million[^17] (29 Oct 2026). Leak: rest-of-world ARPU is $0.23 against $8.38 in US and Canada, so growth in users is cheap and in revenue is slow. It matters to Google (Lens and Shopping) and Meta, as the weaker rival for shopping intent.
 
-**Quora.** A question-and-answer site that also runs Poe, a hub for AI chatbots. It earns from ads and Poe subscriptions. In Apr 2026 CEO Adam D'Angelo cut staff on Poe teams and said Poe must fund its own growth; the core Q&A product is profitable[^18] <span class="badge unconfirmed">Unconfirmed</span>. No sourced 2026 user or revenue figure found. Leak: AI chatbots answer the exact questions Quora built its traffic on. It matters to Google and OpenAI: Quora shows what happens to a Q&A network when the answer box moves into search and chat.
+**Quora.** A question-and-answer site that also runs Poe, a hub for AI chatbots. It earns from ads and Poe subscriptions. In Apr 2026 CEO Adam D'Angelo cut staff on Poe teams and said Poe must fund its own growth; the core Q&A product is profitable[^18]. No sourced 2026 user or revenue figure found. Leak: AI chatbots answer the exact questions Quora built its traffic on. It matters to Google and OpenAI: Quora shows what happens to a Q&A network when the answer box moves into search and chat.
 
-**Substack.** A newsletter and podcast platform where writers own their email lists. It earns a 10% cut of paid subscriptions (company fee, check its pricing page) <span class="badge unconfirmed">Unconfirmed</span>. It passed 5 million paid subscriptions, with more than 50 creators earning over $1 million a year, per a 9 May 2026 report[^19]. Leak: discovery depends on writers' own lists and a few recommendation features, so small writers rarely grow. It matters to LinkedIn and X, which want creator attention without sharing the subscription cut, and to YouTube, which pays creators differently.
+**Substack.** A newsletter and podcast platform where writers own their email lists. It earns a 10% cut of paid subscriptions (company fee, check its pricing page). It passed 5 million paid subscriptions, with more than 50 creators earning over $1 million a year, per a 9 May 2026 report[^19]. Leak: discovery depends on writers' own lists and a few recommendation features, so small writers rarely grow. It matters to LinkedIn and X, which want creator attention without sharing the subscription cut, and to YouTube, which pays creators differently.
 
-**Truecaller.** A caller ID and spam-blocking app, with India as its biggest market. It earns from ads, Premium subscriptions and Truecaller for Business. Preliminary Q3 2026 total revenue was SEK 469.3 million (SEK 476.7 million a year earlier), with ads down 12% and Premium up 32%[^20] (19 Oct 2026). It had 500 million monthly users in Apr 2026, about 70% in India (one secondary source)[^96] <span class="badge unconfirmed">Unconfirmed</span>. Leak: telecom operators' network caller name display (CNAP) and phone makers' built-in spam filters remove the reason to install. It matters to Google (Phone app) and Apple.
+**Truecaller.** A caller ID and spam-blocking app, with India as its biggest market. It earns from ads, Premium subscriptions and Truecaller for Business. Preliminary Q3 2026 total revenue was SEK 469.3 million (SEK 476.7 million a year earlier), with ads down 12% and Premium up 32%[^20] (19 Oct 2026). It had 500 million monthly users in Apr 2026, about 70% in India (one secondary source)[^96]. Leak: telecom operators' network caller name display (CNAP) and phone makers' built-in spam filters remove the reason to install. It matters to Google (Phone app) and Apple.
 
 **Tinder.** The largest dating app, owned by Match Group. It earns from subscriptions and paid add-ons. Q3 2026 Tinder revenue was $480 million, down 2%, and daily active users returned to year-on-year growth in September for the first time in about three and a half years[^21] (3 Nov 2026). Leak: match quality, which is why Match says it is rebuilding recommendations and pushing group features such as Double Date. It matters to Meta and Snap as the rival for young people's social time, and to Google and Apple, whose store fees take a cut of every subscription.
 
@@ -552,7 +552,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 83 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 13 items in this module
 As of: 7 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

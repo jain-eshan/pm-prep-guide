@@ -19,8 +19,7 @@ tags: [industry-playbook, food-delivery]
 Read this before any interview at a food delivery or restaurant tech company, or any case about an order, a rider or a restaurant. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers on this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -66,18 +65,18 @@ From the restaurant's side, an illustrative ₹450 bill earns about ₹54 at the
 |---|---|---|---|---|
 | [Zomato](#i05-food-delivery-restaurants-companies~zomato-eternal) (Eternal) | Commission, fees, ads; Hyperpure and District | ₹11,445 crore net order value and 28.0 million monthly customers, Jul to Sep 2026[^2] | Order habit and restaurant catalogue | Commission fights; dine-out still losing |
 | [Swiggy](#i05-food-delivery-restaurants-companies~swiggy) | Same, plus Toing, Dineout | ₹10,054 crore gross order value and 19.8 million monthly users, Jul to Sep 2026[^3] | Cheap-meal brands bring new users | Thinner margin than Eternal |
-| [Rapido Ownly](#i05-food-delivery-restaurants-companies~short-cards) | No commission, flat customer fee | Claims close to 10% of Bengaluru, about 50,000 orders a day, Aug 2026[^4] <span class="badge unconfirmed">Unconfirmed</span> | Restaurants prefer the price | No method given for the share; needs riders and volume |
+| [Rapido Ownly](#i05-food-delivery-restaurants-companies~short-cards) | No commission, flat customer fee | Claims close to 10% of Bengaluru, about 50,000 orders a day, Aug 2026[^4] | Restaurants prefer the price | No method given for the share; needs riders and volume |
 | [Magicpin](#i05-food-delivery-restaurants-companies~short-cards) | Orders on ONDC, the government-backed open network | About 150,000 daily food and logistics orders, company figure, Oct 2024[^5] | Restaurant base in Delhi and Bengaluru | An old, self-reported number |
 | [DoorDash](#i05-food-delivery-restaurants-companies~doordash) | US leader with memberships | Net revenue margin 13.6% of order value, Q3 2026[^6] | Membership habit and acquisitions | Labour settlements and rules |
 | [Uber Eats](#i05-food-delivery-restaurants-companies~uber-eats) | Rides and delivery in one app | Members are over 70% of delivery bookings[^7] | Cross-selling | DoorDash leads in the US |
 
 Full breakdowns: [Zomato](#i05-food-delivery-restaurants-companies~zomato-eternal), [Swiggy](#i05-food-delivery-restaurants-companies~swiggy), [DoorDash](#i05-food-delivery-restaurants-companies~doordash) and [Uber Eats](#i05-food-delivery-restaurants-companies~uber-eats). [Short cards](#i05-food-delivery-restaurants-companies~short-cards) for 11 more.
 
-No current independent India share figure exists. The last one the research found was a brokerage note putting Zomato at 58% and Swiggy at 42% for April to June 2024, and the outlet that reported it had not seen the note.[^8] <span class="badge unconfirmed">Unconfirmed</span>
+No current independent India share figure exists. The last one the research found was a brokerage note putting Zomato at 58% and Swiggy at 42% for April to June 2024, and the outlet that reported it had not seen the note.[^8]
 
 ## What PMs here worry about
 
-- **A restaurant leaving or boycotting.** Selection is the product. Bengaluru associations threatened a boycott from 15 August 2026 and asked for no automatic refund deductions and no ads without written consent.[^9] <span class="badge unconfirmed">Unconfirmed</span>
+- **A restaurant leaving or boycotting.** Selection is the product. Bengaluru associations threatened a boycott from 15 August 2026 and asked for no automatic refund deductions and no ads without written consent.[^9]
 - **Riders at the peak.** Delivery is the highest variable cost. Strikes on 25 and 31 December 2025 pushed peak payouts up.[^10] Eternal reports 736,000 average monthly delivery partners in the September 2026 quarter, though it is unclear whether that is food only.[^2]
 - **Fee backlash.** Zomato's platform fee rose to ₹14.90 before GST in March 2026.[^11] A fee shown late also raises consumer-protection risk.
 - **Rules that change unit economics overnight.** 18% GST on delivery services from September 2025,[^12] labour codes, state gig laws and food-safety display rules.
@@ -137,7 +136,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 13 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 4 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

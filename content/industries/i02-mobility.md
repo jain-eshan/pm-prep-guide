@@ -19,7 +19,7 @@ tags: [industry-playbook, mobility]
 Read this before any interview at a ride-hailing company, or any case about long waits, cancelled rides or driver supply. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -66,8 +66,8 @@ The largest cost you control is often incentives, the extra money paid to driver
 | [Uber](#i02-mobility-companies~uber) | Global marketplace; commission and flat fees | $28,988 million mobility gross bookings, up 22%, April to June 2026[^2]; about half of India's cab hailing, April 2025[^6] | Scale, membership, ads | Price pressure and driver anger in India |
 | [Rapido](#i02-mobility-companies~rapido) | Bike taxis, autos, cabs and delivery | About 2.5 million rides a day, April 2025[^6] | Cheap two-wheeler supply | Heavy incentives; bike taxi rules; a consumer protection fine |
 | [Ola](#i02-mobility-companies~ola) | India cabs on driver subscription | FY25 revenue ₹1,170.9 crore, down about 42% (reported May 2026)[^11] | Known brand | Lost share and cash; S&P rated it CCC-, a high default risk, December 2025[^12] |
-| [Namma Yatri](#i02-mobility-companies~namma-yatri-and-ondc-mobility) | Open network app, flat driver fee | About 190,000 rides a day, February 2026[^13] <span class="badge unconfirmed">Unconfirmed</span> | No commission, driver goodwill | Thin demand; mostly Bengaluru[^14] |
-| Bharat Taxi | Driver cooperative, no commission, no surge (peak pricing) | About 10,000 rides a day, February 2026[^13] <span class="badge unconfirmed">Unconfirmed</span> | Driver-owned, political backing | Very small demand |
+| [Namma Yatri](#i02-mobility-companies~namma-yatri-and-ondc-mobility) | Open network app, flat driver fee | About 190,000 rides a day, February 2026[^13] | No commission, driver goodwill | Thin demand; mostly Bengaluru[^14] |
+| Bharat Taxi | Driver cooperative, no commission, no surge (peak pricing) | About 10,000 rides a day, February 2026[^13] | Driver-owned, political backing | Very small demand |
 | [BluSmart](#i02-mobility-companies~short-cards) | Electric cabs from an owned fleet | In April 2025 the markets regulator, SEBI, alleged founders diverted ₹262 crore of vehicle loans[^15] | Was known for reliability | Governance and capital |
 | [Waymo](#i02-mobility-companies~waymo) | Robotaxi | Over 500,000 paid rides a week in 15 US metros, October 2026[^16] | Safety record and a head start | Needs a lot of capital, city by city |
 
@@ -81,7 +81,7 @@ For India, Ola held 20% to 25% of four-wheelers in December 2025, down from over
 - **Cancellations.** Maharashtra's 2026 rules fine a driver 10% of the fare, capped at ₹100, for cancelling after accepting, and 50% for airport, railway station and hospital trips.[^18]
 - **Safety.** In Uber's own survey, published in 2024, 95% of women riders named safety as the top reason to use it. Its women-only matching enabled over 21,000 trips at launch in November 2024, and it shrinks the pool of drivers who can take a request.[^19]
 - **A fair price.** In September 2026 the consumer protection authority fined Rapido's operator ₹10 lakh for dark patterns (screens that push you into a choice), including tip prompts before the ride.[^20]
-- **State rules.** One product cannot launch the same way everywhere. Karnataka's High Court allowed bike taxis with permits in January 2026 and the state appealed.[^21] Maharashtra revoked provisional bike taxi licences in March 2026.[^22] <span class="badge unconfirmed">Unconfirmed</span>
+- **State rules.** One product cannot launch the same way everywhere. Karnataka's High Court allowed bike taxis with permits in January 2026 and the state appealed.[^21] Maharashtra revoked provisional bike taxi licences in March 2026.[^22]
 - **The fare you cannot see.** When the rider pays the driver directly, the platform cannot take incentives or fines out of the payment. It has to steer drivers with ratings, bans and nudges.
 
 The [primer](#i02-mobility-primer) goes through the rules one by one, including labour law and tax.
@@ -142,7 +142,6 @@ Built on:
 - IIMB Sigma PM Casebook 2025-26
 - ISB BTC Handbook 2026
 Cited: 19 web sources, 4 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 1 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, payments-and-fintech, upi, npci, payment-aggregators]
 Part of the [Payments and UPI](#i01-payments-upi) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators
@@ -74,7 +74,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 3 web sources, 4 podcast moments, 19 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 31 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -50,7 +50,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 | Testing (only if they ask) | Customer-level A/B tests are standard. Repeat orders are read over 30 days |
 | What the restaurant sees | The photo in its partner app. It can accept or contest within 48 hours; a support agent decides contested cases |
 | Photo-step drop-off (only during push 3) | Up a fair bit, spread evenly across light and heavy claimers. Too early to read repeat orders |
-| Recent news (only if they ask about the market) | Around 17 Oct 2026, Swiggy was reported to have launched ordering from up to five restaurants in one payment.[^2][^3] <span class="badge unconfirmed">Unconfirmed</span> |
+| Recent news (only if they ask about the market) | Around 17 Oct 2026, Swiggy was reported to have launched ordering from up to five restaurants in one payment.[^2][^3] |
 
 **Follow-up questions, one at a time.**
 
@@ -68,7 +68,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ::: guide
 ::: banner
-Draft. Written with AI and not yet reviewed by a person. It shows the shape of a good answer, not an answer to recite.
+This shows the shape of a good answer. Use it to check your own, not to recite.
 :::
 
 ### 1. What this case is really testing
@@ -141,7 +141,6 @@ This is an analytical and execution case. Score each row from 1 to 5 using the [
 Built on:
 - ISB Business Technology Club (BTC) Handbook 2026
 Cited: 2 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 17 Dec 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

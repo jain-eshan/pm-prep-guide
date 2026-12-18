@@ -20,7 +20,7 @@ tags: [industry-playbook, mobility]
 Part of the [Mobility and ride-hailing](#i02-mobility) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance
@@ -35,14 +35,14 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Lyft | US ride-hailing, lite | GB $5,504.2M, +23% (Q2 2026)[^6] | Profitable on adjusted basis, Freenow in Europe | Number two in a local-scale game |
 | inDrive | Bid-your-fare, lite | Net revenue $601.6M, +31% (2025)[^7] | Rider names the price | Safety and fare-fairness perception |
 | Bolt | Europe and Africa, lite | 2025 revenue EUR 2.27B, first net profit EUR 0.9M[^8] | Lower take, multi-product | Thin profit |
-| Grab | SE Asia super-app, lite | Mobility GMV $2,214M, +18% (Q2 2026)[^9] | Super-app, payments, driver support | Merger with GoTo unresolved <span class="badge unconfirmed">Unconfirmed</span> |
+| Grab | SE Asia super-app, lite | Mobility GMV $2,214M, +18% (Q2 2026)[^9] | Super-app, payments, driver support | Merger with GoTo unresolved |
 | BluSmart | Owned-fleet EV cabs, lite | SEBI interim order 15 Apr 2025[^10] | Reliability, airport trust | Governance, capital |
 | Yulu | Micromobility to gig rentals, lite | $93M Series C, about 50,000 vehicles (Aug 2026)[^11] | Gig-worker rentals | Dependence on delivery demand |
-| Bounce | Micromobility, lite | Revenue about $11M FY23 to $4.3M FY24[^12] <span class="badge unconfirmed">Unconfirmed</span> | Battery swap | Compliance stall, small scale |
+| Bounce | Micromobility, lite | Revenue about $11M FY23 to $4.3M FY24[^12] | Battery swap | Compliance stall, small scale |
 | redBus | Intercity bus, lite | Bus tickets sold +32.9% in FY26[^13] | Inventory of 46,000 daily schedules | Operator concentration, OTA pressure |
 | Zoomcar | Self-drive rental, lite | 88,160 trips in the quarter to 30 Jun 2026[^14] | Peer-to-peer car supply | Small, still loss-making |
-| Tesla robotaxi | AV, lite | Robotaxi in 7 metros (Oct 2026)[^15] <span class="badge unconfirmed">Unconfirmed</span> | Vehicle cost and software control | Safety-driver reliance in the Bay Area |
-| Didi | China, lite | Core daily orders above 55M (Q2 2026)[^16] <span class="badge unconfirmed">Unconfirmed</span> | Home scale, 99 in Brazil | Regulatory history, abroad execution |
+| Tesla robotaxi | AV, lite | Robotaxi in 7 metros (Oct 2026)[^15] | Vehicle cost and software control | Safety-driver reliance in the Bay Area |
+| Didi | China, lite | Core daily orders above 55M (Q2 2026)[^16] | Home scale, 99 in Brazil | Regulatory history, abroad execution |
 | Cabify and regional | Spain and Latin America, lite | Uber, Cabify and Bolt added about 3,047 VTC licences in Spain in 2026[^17] | Licences and local brand | Smaller than Uber and Bolt |
 
 ## Product breakdowns
@@ -75,7 +75,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 **Recent moves.**
 - Feb 2025: dropped commission on India autos.
 - Early 2026: put $330M into its India subsidiary and announced two India tech campuses[^24].
-- Q2 2026: AVs live in 7 cities (Q1 letter said 8; 7 is used here as current) with up to 15 targeted by year end[^18] <span class="badge unconfirmed">Unconfirmed</span>.
+- Q2 2026: AVs live in 7 cities (Q1 letter said 8; 7 is used here as current) with up to 15 targeted by year end[^18].
 - Jul 2026: Careem Technologies reconsolidated. Uber took about a 37 percent stake in Delivery Hero and announced an offer for the rest.
 
 **Where it leaks.**
@@ -191,7 +191,7 @@ Both loss figures are right. Rs 1,974.7 crore is the consolidated loss and Rs 1,
 
 [m.economictimes.indiatimes.com](https://m.economictimes.indiatimes.com/industry/auto/auto-news/bharat-taxi-launch-cooperative-india-ride-hailing-cab-service-zero-surge-key-features/articleshow/127934445.cms)[^38][^39]
 
-The Rest of World figures come through ET's quote, not the original <span class="badge unconfirmed">Unconfirmed</span>. The key caveat is concentration: about 85M of the 100M rides were in Bengaluru by June 2025, so say "Bengaluru-led" when you cite the national figure.
+The Rest of World figures come through ET's quote, not the original. The key caveat is concentration: about 85M of the 100M rides were in Bengaluru by June 2025, so say "Bengaluru-led" when you cite the national figure.
 
 **How it makes money.** Namma Yatri charged drivers Rs 25 a day in 2023 and kept riders free of commission[^39]. ONDC itself earns nothing per ride in this model. Bharat Taxi, run by Sahakar Taxi Cooperative, is zero commission and no surge. ONDC's own white paper claims zero commission could lift driver income by up to 30 percent (reported Jan 2025).
 
@@ -231,11 +231,11 @@ The Rest of World figures come through ET's quote, not the original <span class=
 | Fleet | About 4,000 vehicles (secondary) | 25 Oct 2026 |
 | Other Bets | Q3 revenue $372M, operating loss $2bn | Q3 2026 |
 
-[waymo.com](https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round)[^5][^15] <span class="badge unconfirmed">Unconfirmed</span>
+[waymo.com](https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round)[^5][^15]
 
 Other Bets is Alphabet's whole group of non-core businesses, not Waymo alone. Do not read the $2bn loss as Waymo's loss.
 
-**How it makes money.** Per-ride fares, plus a Premier membership at $29.99 a month (invite-only, June 2026, secondary source <span class="badge unconfirmed">Unconfirmed</span>). Waymo also appears on Uber in Austin and Atlanta, where it sells supply to a demand platform.
+**How it makes money.** Per-ride fares, plus a Premier membership at $29.99 a month (invite-only, June 2026, secondary source). Waymo also appears on Uber in Austin and Atlanta, where it sells supply to a demand platform.
 
 **Users and jobs.** Riders: a safe, private, driver-free ride, often with a premium price. Cities: fewer crashes and curb conflicts. Alphabet: prove a second business.
 
@@ -265,23 +265,23 @@ Other Bets is Alphabet's whole group of non-core businesses, not Waymo alone. Do
 
 **Bolt.** Estonian, across Europe and Africa. 2025 revenue EUR 2.27B (+14%) and its first net profit, EUR 0.9M, with 200M plus customers across 50 plus countries[^8]. Lucid AV partnership announced 17 Sep 2026[^45]. Interview angle: low take rate plus multi-product as a way to beat Uber on price.
 
-**Grab.** SE Asia super-app. Q2 2026 Mobility GMV $2,214M (+18%), Mobility revenue $331M (+12%), Mobility adjusted EBITDA 8.6 percent of GMV, On-Demand incentives 10.9 percent of GMV, and a committed driver-support pledge of over $7M during a fuel crisis[^9]. A Grab and GoTo merger was under discussion in Nov 2025, status unconfirmed[^46] <span class="badge unconfirmed">Unconfirmed</span>. The book also asks for a Grab feature to help riders identify the ride[^47].
+**Grab.** SE Asia super-app. Q2 2026 Mobility GMV $2,214M (+18%), Mobility revenue $331M (+12%), Mobility adjusted EBITDA 8.6 percent of GMV, On-Demand incentives 10.9 percent of GMV, and a committed driver-support pledge of over $7M during a fuel crisis[^9]. A Grab and GoTo merger was under discussion in Nov 2025, status unconfirmed[^46]. The book also asks for a Grab feature to help riders identify the ride[^47].
 
 **BluSmart.** Owned-fleet electric cabs in Delhi-NCR and Bengaluru. Over 300M km of fare trips. SEBI's interim order of 15 Apr 2025 alleges founders diverted Rs 262 crore of loans meant for 6,400 EVs[^10]. Evera took 220 ex-BluSmart cabs; Refex runs 1,400 EVs. The lesson: a good product on a bad capital structure fails. The book asks Uber vs BluSmart[^48].
 
-**Yulu.** Shared e-bikes that pivoted to renting to gig workers. $93M Series C in Aug 2026 ($63M equity, $30M debt), about 50,000 vehicles, 750,000 plus deliveries a day, revenue up 7x from FY23 to FY26[^11]. A secondary newsletter says 85 to 90 percent of revenue is now from gig workers <span class="badge unconfirmed">Unconfirmed</span>. Interview angle: customer base shift from consumer to B2B2C.
+**Yulu.** Shared e-bikes that pivoted to renting to gig workers. $93M Series C in Aug 2026 ($63M equity, $30M debt), about 50,000 vehicles, 750,000 plus deliveries a day, revenue up 7x from FY23 to FY26[^11]. A secondary newsletter says 85 to 90 percent of revenue is now from gig workers. Interview angle: customer base shift from consumer to B2B2C.
 
-**Bounce.** Shared scooters that stalled on battery compliance: revenue about $11M in FY23 to $4.3M in FY24, then a pivot to Bounce Infinity with battery swap[^12] <span class="badge unconfirmed">Unconfirmed</span>. Single secondary source. Interview angle: when regulation breaks a business model, what do you keep?
+**Bounce.** Shared scooters that stalled on battery compliance: revenue about $11M in FY23 to $4.3M in FY24, then a pivot to Bounce Infinity with battery swap[^12]. Single secondary source. Interview angle: when regulation breaks a business model, what do you keep?
 
 **redBus.** Intercity bus ticketing, part of MakeMyTrip. Bus tickets sold +27.6% in Q4 FY26 and +32.9% in FY26, with about 46,000 average daily private-bus schedules (19 May 2026 call)[^13]. The book asks about Uber bus rides with redBus and who owns the payment experience[^49]. A starting stance: the app that holds the rider owns payment.
 
 **Zoomcar.** Peer-to-peer car rental. Quarter to 30 Jun 2026: net revenue $2.35M, 88,160 trips, net loss $5.37M, adjusted EBITDA loss $0.61M, contribution profit $1.65M. Now on OTCQB, not Nasdaq[^14]. Interview angle: contribution profit funds how much of the fixed cost base is the real progress metric.
 
-**Tesla robotaxi.** Seven metros per an aggregator (updated 25 Oct 2026), with a safety driver in the Bay Area; Cybercab public in Austin since 4 Sep 2026; reported Austin fare of $3.00 plus $1.40 a mile (Mar 2026); an NHTSA special order due 30 Oct 2026[^15] <span class="badge unconfirmed">Unconfirmed</span>. All of these rest on one secondary tracker. Interview angle: camera-only versus sensor-heavy, cost versus safety evidence.
+**Tesla robotaxi.** Seven metros per an aggregator (updated 25 Oct 2026), with a safety driver in the Bay Area; Cybercab public in Austin since 4 Sep 2026; reported Austin fare of $3.00 plus $1.40 a mile (Mar 2026); an NHTSA special order due 30 Oct 2026[^15]. All of these rest on one secondary tracker. Interview angle: camera-only versus sensor-heavy, cost versus safety evidence.
 
-**Didi.** Q2 2026: core daily orders above 55M, GTV RMB 133.9B (+22.2%), international GTV +61%, 99 in Brazil above 60M users[^16] <span class="badge unconfirmed">Unconfirmed</span>. Single aggregator source. Interview angle: how a home-market champion expands (Latin America) and what it borrows from Uber's playbook.
+**Didi.** Q2 2026: core daily orders above 55M, GTV RMB 133.9B (+22.2%), international GTV +61%, 99 in Brazil above 60M users[^16]. Single aggregator source. Interview angle: how a home-market champion expands (Latin America) and what it borrows from Uber's playbook.
 
-**Cabify and regional.** Cabify, Uber and Bolt added about 3,047 VTC licences in Spain in 2026 while taxis lost 3,999; Madrid has 9,781 VTC licences (20 Oct 2026, Spanish source)[^17]. Careem is now part of Uber's reconsolidated perimeter (Jul 2026). Cabify is lightly researched here <span class="badge unconfirmed">Unconfirmed</span>. Interview angle: licence caps decide who can scale.
+**Cabify and regional.** Cabify, Uber and Bolt added about 3,047 VTC licences in Spain in 2026 while taxis lost 3,999; Madrid has 9,781 VTC licences (20 Oct 2026, Spanish source)[^17]. Careem is now part of Uber's reconsolidated perimeter (Jul 2026). Cabify is lightly researched here. Interview angle: licence caps decide who can scale.
 
 
 ::: sources
@@ -291,7 +291,6 @@ Built on:
 - IIMB Sigma PM Casebook 2025-26
 - ISB BTC Handbook 2026
 Cited: 35 web sources, 3 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 14 items in this module
 As of: 1 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

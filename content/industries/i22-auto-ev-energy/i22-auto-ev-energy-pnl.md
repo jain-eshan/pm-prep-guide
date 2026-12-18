@@ -20,7 +20,7 @@ tags: [industry-playbook, auto-ev-and-energy]
 Part of the [Auto, EV and energy](#i22-auto-ev-energy) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Model P&Ls
@@ -165,7 +165,7 @@ How the retailers compare, as a share of operating revenue (or of total revenue 
 | Marketing | 1.7% | 2.1% on Rs 105 Cr[^23] | 2.7% on Rs 125 Cr[^24] | In SG&A |
 | Bottom line | Net loss 8.7% | Net loss 8.7% on Rs 441 Cr | Net loss 9.1% on Rs 424 Cr | Adjusted EBITDA 10.0%, net income 6.0%[^25][^27] |
 
-Cars24's FY26 line is from its India entity: Rs 5,092 Cr operating revenue and a Rs 441 Cr net loss[^28]; Entrackr puts stock purchases at Rs 4,212 Cr and Inc42 at Rs 4,256 Cr, so read 83.6% as approximate. The company's own, unaudited view is different: FY26 adjusted EBITDA loss of Rs 357 Cr against Rs 555 Cr, a first positive adjusted EBITDA of Rs 20 Cr in Q4 FY26, adjusted net revenue of Rs 1,411 Cr on a gross merchandise value of about Rs 8,046 Cr, and loans disbursed of Rs 3,220 Cr, up 47%[^29][^23]. Adjusted net revenue is 17.5% of that gross merchandise value (calculated), which is the margin pool the company is steering to, because it includes finance and ownership services <span class="badge unconfirmed">Unconfirmed</span>. The big contrast is Carvana: of its $6,997 gross profit per car, $2,733 (39%, calculated) comes from loan sales and warranties and $708 from wholesale[^30]. Indian players earn far less per car, and their finance arm is small: Cars24 Financial Services made Rs 21.4 Cr profit on Rs 299 Cr turnover in FY26[^23].
+Cars24's FY26 line is from its India entity: Rs 5,092 Cr operating revenue and a Rs 441 Cr net loss[^28]; Entrackr puts stock purchases at Rs 4,212 Cr and Inc42 at Rs 4,256 Cr, so read 83.6% as approximate. The company's own, unaudited view is different: FY26 adjusted EBITDA loss of Rs 357 Cr against Rs 555 Cr, a first positive adjusted EBITDA of Rs 20 Cr in Q4 FY26, adjusted net revenue of Rs 1,411 Cr on a gross merchandise value of about Rs 8,046 Cr, and loans disbursed of Rs 3,220 Cr, up 47%[^29][^23]. Adjusted net revenue is 17.5% of that gross merchandise value (calculated), which is the margin pool the company is steering to, because it includes finance and ownership services. The big contrast is Carvana: of its $6,997 gross profit per car, $2,733 (39%, calculated) comes from loan sales and warranties and $708 from wholesale[^30]. Indian players earn far less per car, and their finance arm is small: Cars24 Financial Services made Rs 21.4 Cr profit on Rs 299 Cr turnover in FY26[^23].
 
 **Cost and revenue functions.**
 - Gross spread per car = sale price less buy price less refurbishment and logistics. At Rs 5 lakh each percentage point is Rs 5,000. Spinny's spread after purchases and direct costs was about 4.5% in FY25, Inc42's own calculation, or about Rs 22,500 on this car (calculated)[^26].
@@ -177,8 +177,8 @@ Cars24's FY26 line is from its India entity: Rs 5,092 Cr operating revenue and a
 - Thin spread: the buy-price line is 89% of revenue, so a 2% pricing error on the buy side wipes out the margin. The seller feels it when a quote is cut after inspection; the buyer feels it when the price is padded.
 - Slow stock: a car unsold for 90 days instead of 45 costs another Rs 7,400 of carrying cost (assumption, other-costs line), and its price falls as the model ages. Investors in the sector flag slow-moving inventory as the main margin risk (a 2023 YourStory report quotes an unnamed investor)[^31].
 - Overhead growth: Cars24's employee line rose 33% in FY26 to Rs 806 Cr, with share-based pay up from Rs 36.5 Cr to Rs 212.3 Cr after acquisitions[^23]. The line hit is employees; the loser is the margin.
-- Tax on the spread: a registered dealer pays 18% GST on the margin (selling price less purchase price), in force from 16 Jan 2025 and unchanged by GST 2.0 on 22 Sep 2025, per Cars24's own guide[^32]. On a Rs 30,000 spread that is Rs 5,400 (calculated); this is law as the company states it, so confirm against the notification <span class="badge unconfirmed">Unconfirmed</span>.
-- Trust failures: a car with a hidden defect or an odometer rollback comes back, and the refurbishment, GST and finance cost is paid twice (an inference) <span class="badge unconfirmed">Unconfirmed</span>. The buyer loses a loan approval and a week; the retailer loses the margin on the car.
+- Tax on the spread: a registered dealer pays 18% GST on the margin (selling price less purchase price), in force from 16 Jan 2025 and unchanged by GST 2.0 on 22 Sep 2025, per Cars24's own guide[^32]. On a Rs 30,000 spread that is Rs 5,400 (calculated); this is law as the company states it, so confirm against the notification.
+- Trust failures: a car with a hidden defect or an odometer rollback comes back, and the refurbishment, GST and finance cost is paid twice (an inference). The buyer loses a loan approval and a week; the retailer loses the margin on the car.
 - Wholesale to commission: Cars24 revenue fell 18% in FY26 with gross merchandise value up 2.8%, because it now books commission instead of the car[^28]. A case that quotes "revenue fell" needs this caveat.
 
 **Probe in a case.**
@@ -193,7 +193,7 @@ Cars24's FY26 line is from its India entity: Rs 5,092 Cr operating revenue and a
 
 **A public fast charger earns Rs 8 of spread on every Rs 18 of energy it sells, but the building and upkeep cost the same whether or not cars arrive, so at 5% utilisation it barely covers its running costs (EBITDA -4.7%) and loses Rs 3.3 lakh a year after depreciation; the whole business is the climb from about 5% to above 20% utilisation.**
 
-Unit and base: one 60 kW DC fast charger over one year, shown against Rs 100 of charging revenue. India's public operators publish little per-charger economics, so the line items rest on ranges from an August 2026 sector report (Rubix, quoting Pulse Energy and SBI), and the point values are assumptions inside those ranges[^35]. Utilisation here means energy sold divided by rated power x hours (as defined for this model): 5% of 60 kW x 8,760 hours is 26,280 kWh, or 72 kWh a day. The report cites 1% to 3% utilisation across most stations (SBI, April 2026) and about 5% (S&P Global, 2024), without saying which measure <span class="badge unconfirmed">Unconfirmed</span>. Representative per-unit numbers from sector ranges, not company accounts.
+Unit and base: one 60 kW DC fast charger over one year, shown against Rs 100 of charging revenue. India's public operators publish little per-charger economics, so the line items rest on ranges from an August 2026 sector report (Rubix, quoting Pulse Energy and SBI), and the point values are assumptions inside those ranges[^35]. Utilisation here means energy sold divided by rated power x hours (as defined for this model): 5% of 60 kW x 8,760 hours is 26,280 kWh, or 72 kWh a day. The report cites 1% to 3% utilisation across most stations (SBI, April 2026) and about 5% (S&P Global, 2024), without saying which measure. Representative per-unit numbers from sector ranges, not company accounts.
 
 | Line | Per charger-year (Rs) | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -201,7 +201,7 @@ Unit and base: one 60 kW DC fast charger over one year, shown against Rs 100 of 
 | Electricity bought | 2,62,800 | 55.6% | Units bought x tariff, plus demand charges for sanctioned load; variable with kWh | Rs 10 per kWh is an assumption; sourced procurement range Rs 6 to 15[^35] |
 | Host site share | 47,304 | 10.0% | Revenue share or rent paid to the mall, hotel or fuel pump that gives the land; variable | Assumption: 10% of charging revenue; the report notes land cost is excluded from capex and host sites add billing and uptime risk[^35] |
 | Upkeep (maintenance and repairs) | 1,25,000 | 26.4% | Percentage of capex per year; fixed, rises with age | 5% of Rs 25 lakh capex (assumption); sourced range 5% to 10% of capex, DC fast capex Rs 15 to 35 lakh[^35] |
-| Software, payments and connectivity | 60,000 | 12.7% | Charger management platform, payment gateway, SIM and app; fixed per charger | Assumption: Rs 5,000 a month; the report lists Rs 2 to 5 lakh a year for DC fast software, read here as per site <span class="badge unconfirmed">Unconfirmed</span>[^35] |
+| Software, payments and connectivity | 60,000 | 12.7% | Charger management platform, payment gateway, SIM and app; fixed per charger | Assumption: Rs 5,000 a month; the report lists Rs 2 to 5 lakh a year for DC fast software, read here as per site[^35] |
 | **EBITDA** | **-22,064** | **-4.7%** | Revenue less the four lines above; gross spread before fixed costs is Rs 2,10,240 (44.4%) | Computed (calculated); EVgo's charging network gross margin was 39.0% in Q3 2026, before its other costs[^36] |
 | Depreciation | 3,12,500 | 66.1% | Capex / life; fixed, the heaviest line at low use | Rs 25 lakh over 8 years straight line (assumption) |
 | **Operating result** | **-3,34,564** | **-70.7%** | EBITDA less depreciation | Computed (calculated) |
@@ -244,7 +244,7 @@ India had 29,151 public chargers in December 2025 (8,805 fast), and 67,657 charg
 - Thin spread: a Rs 12 to 25 selling range against a Rs 6 to 15 cost means a poor tariff can leave Rs 0 to 2 of spread; the report says the narrow spread compresses margins at low-use sites. The driver feels it as a price rise when the operator reprices.
 - Downtime and failed payments: a dead or offline charger earns nothing and the driver who planned the trip loses range and time. The report flags uptime and billing risk at third-party host sites[^35]; payment failure at the charger is a payments question (see the [payments and UPI](#i01-payments-upi) brief).
 - Demand charges when idle: a sanctioned load of 120 kVA is billed even with no cars, hitting the electricity line at the worst-used sites.
-- Carmaker programmes: EVgo's throughput per stall fell 4% in Q3 2026 and rose 7% excluding OEM programmes[^36]; free or discounted charging deals lower revenue per kWh (an inference) <span class="badge unconfirmed">Unconfirmed</span>.
+- Carmaker programmes: EVgo's throughput per stall fell 4% in Q3 2026 and rose 7% excluding OEM programmes[^36]; free or discounted charging deals lower revenue per kWh (an inference).
 
 **Probe in a case.**
 - Utilisation line: ask utilisation by hour and site type; highway chargers and bus depots have different peaks, and Tata Power runs 1,200 or more e-bus points where the fleet gives guaranteed demand[^39].
@@ -261,7 +261,7 @@ India had 29,151 public chargers in December 2025 (8,805 fast), and 67,657 charg
 | Model | Margin | Biggest cost | Path to profit | Capital intensity |
 |---|---|---|---|---|
 | E-2W maker (Ather) | Gross margin 24.0%, EBITDA 4.9% including other income, about 1% without it, in Q2 FY27 (first positive profit after tax)[^5] | Materials, about 76% of revenue by the gross margin (calculated) | Volume through the plant (93,000 units wholesale in the quarter) and non-vehicle revenue at 15% of the total[^5] | High: new plant capacity to 11.4 lakh units a year by Q2 FY28[^5] |
-| Car OEM (Tata Motors PV, India) | EBITDA 4.0%, EBIT -0.3% on Rs 20,423 Cr in Q2 FY27[^3] | Parts and materials, plus R&D and depreciation in EBIT (an inference) <span class="badge unconfirmed">Unconfirmed</span> | EV mix (23% of sales, 43% EV share on Vahan) and volume[^3] | Very high: plants, platforms and a battery supply chain |
+| Car OEM (Tata Motors PV, India) | EBITDA 4.0%, EBIT -0.3% on Rs 20,423 Cr in Q2 FY27[^3] | Parts and materials, plus R&D and depreciation in EBIT (an inference) | EV mix (23% of sales, 43% EV share on Vahan) and volume[^3] | Very high: plants, platforms and a battery supply chain |
 | Used-car C2B retailer (Cars24, Spinny) | Net loss 8.7% (Cars24 FY25) and 9.1% (Spinny FY25); gross spread about 4.5% at Spinny[^22][^26] | Cars bought, 89% of revenue at Cars24 FY25 | Finance and ownership services; Carvana's other gross profit is 39% of its total[^30] | Medium: inventory and refurbishment hubs, little plant |
 | Charging operator (Tata Power, EVgo) | Network gross margin 39.0% at EVgo; EBITDA -4.7% in this model at 5% use[^36] | Electricity, 55.6% of revenue in the model; depreciation if use stays low | Utilisation above about 6% for EBITDA and 20% for payback (calculated) | High per site: Rs 15 to 35 lakh per fast charger[^35] |
 
@@ -275,7 +275,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 36 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 7 items in this module
 As of: 21 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

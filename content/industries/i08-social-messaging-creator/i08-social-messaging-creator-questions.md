@@ -20,7 +20,7 @@ tags: [industry-playbook, social-and-creator]
 Part of the [Social, messaging and creator platforms](#i08-social-messaging-creator) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -236,7 +236,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B4. Meta or Facebook enters travel (Product Strategy and Design).** BTC Handbook 2026 p.76[^13] (Darwinbox, round 2, 2026 list), p.159 and p.173 (ShareChat, round 1, "product for Facebook Travel"), as reported.[^13][^14][^15]
 - *Asked.* How would Meta enter travel and tourism, and design a product for Facebook Travel. The p.76 write-up says clarifying answers were generic, so you had to choose and defend.
 - *Structure.* Clarify the user and trip stage (inspire, plan, book, share). Ask what Meta owns that travel apps lack. Compare partner, marketplace and aggregator entry. Pick the narrowest wedge, then MVP, metric and risk.
-- *Bring.* Meta family reaches 3.64 billion daily active people[^16]. Click-to-WhatsApp ads open chats, and Marketplace has no fresh sourced number <span class="badge unconfirmed">Unconfirmed</span>. Meta AI Business Assistant gave almost 5% more conversions[^17].
+- *Bring.* Meta family reaches 3.64 billion daily active people[^16]. Click-to-WhatsApp ads open chats, and Marketplace has no fresh sourced number. Meta AI Business Assistant gave almost 5% more conversions[^17].
 - *Strong looks like.* An answer that uses social proof and chat, then states a pick. Trap: building a booking engine from scratch.
 
 **B5. Improve Instagram, your favourite product (Design and Improve). Also Q12 in the bank.** BTC Handbook 2026 p.87[^18] (Myntra, round 1), p.151 (BrowserStack, round 2, with metrics), p.163 (Atlassian, favourite product), p.170 (Nykaa, round 1); framework note p.47, as reported.[^18][^19][^20][^21][^22]
@@ -266,7 +266,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B9. Instagram native commerce: should it, and who prices, lists and ships (Strategy). Also Q25 in the bank.** BTC Handbook 2026 p.91[^33], listed under Razorpay, round 1, 2026 list (a 20 minute case inside a 1.5 hour round), as reported.[^33]
 - *Asked.* Instagram wants a native commerce flow: should it, what is the flow, who sets price, who manages catalogues, how is logistics handled, what are the trade-offs.
 - *Structure.* Decision first (yes, no, partial). Options: full checkout, DM selling with partners, links out. Criteria: seller fit, conversion, cost, trust. Describe the buyer and seller journey, then risks, then a test.
-- *Bring.* Click-to-message ads send people into DMs and WhatsApp[^7]. WhatsApp marketing messages cost Rs 0.86 in India from 1 Jul 2025[^34] (partner page, check Meta's rate card <span class="badge unconfirmed">Unconfirmed</span>).
+- *Bring.* Click-to-message ads send people into DMs and WhatsApp[^7]. WhatsApp marketing messages cost Rs 0.86 in India from 1 Jul 2025[^34] (partner page, check Meta's rate card).
 - *Strong looks like.* A clear stance and a reverse trigger. Trap: ignoring returns and fake-product risk.
 
 **B10. System design for Facebook notifications (Technical).** BTC Handbook 2026 p.93[^35], Uber, round 3, 2026 list, as reported.[^35]
@@ -374,7 +374,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B27. Build an influencer programme for Dream11 (Design).** BTC Handbook 2026 p.164[^63], Dream11, round 1, 2022 list, as reported.[^63]
 - *Asked.* Build an influencer programme for Dream11 (Manager Product role). The feedback line says experience with the app matters.
 - *Structure.* Goal (acquisition, trust or retention). Creator tiers (micro, mid, large). Mechanics: tracking links, referral reward, content briefs. Fraud checks, payout model, metric.
-- *Bring.* Meta paid nearly $3B to creators in 2025[^58]. Partnership Ads (creator ads) reached a $15 billion run rate, up 97%[^7]. Gaming ads rules in India: see the [social and messaging](#i08-social-messaging-creator) module <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Meta paid nearly $3B to creators in 2025[^58]. Partnership Ads (creator ads) reached a $15 billion run rate, up 97%[^7]. Gaming ads rules in India: see the [social and messaging](#i08-social-messaging-creator) module.
 - *Strong looks like.* Cost per paying user by creator tier. Trap: reach with no tracking.
 
 **B28. Facebook ad revenue in India (Estimation). Also Q34 in the bank.** BTC Handbook 2026 p.165[^64], Epifi, round 1, 2022 list, as reported.[^64]
@@ -386,7 +386,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B29. Metrics for Instagram Live and rapid-fire north stars (Metrics).** BTC Handbook 2026 p.166[^66], Flipkart, round 2 of two write-ups, 2022 list, as reported.[^66]
 - *Asked.* Top metrics for Instagram Live; one round ended with rapid-fire NSMs for Insta Live and Spotify Premium.
 - *Structure.* One line goal. Two-sided: viewers and live hosts. NSM, three inputs, one guardrail, one limit. Keep each answer to under a minute.
-- *Bring.* Live has no 2026 sourced numbers <span class="badge unconfirmed">Unconfirmed</span>. Use proxies: live minutes watched per viewer, hosts per week, gifting or tips if present. Time spent is not an ideal NSM; BTC asks to argue against it for LinkedIn[^67]. Live creator pay is assumption.
+- *Bring.* Live has no 2026 sourced numbers. Use proxies: live minutes watched per viewer, hosts per week, gifting or tips if present. Time spent is not an ideal NSM; BTC asks to argue against it for LinkedIn[^67]. Live creator pay is assumption.
 - *Strong looks like.* A fast, crisp NSM with a reason. Trap: concurrent viewers only.
 
 **B30. Improve Facebook for dating (Design). Also Q14 in the bank.** BTC Handbook 2026 p.166[^66], Flipkart, round 2, 2022 list, as reported.[^66]
@@ -456,11 +456,11 @@ A: Over 3 billion monthly users (Apr 2025), over 500 million in India; it earns 
 Q: What did the CCI do to WhatsApp?
 A: Fined it Rs 213.14 crore in Nov 2024 over its privacy policy data sharing; the penalty was largely upheld on appeal and the case reached the Supreme Court.[^85]
 Q: What are LinkedIn's size and revenue?
-A: Over 1.4 billion members, about $19.8 billion revenue in FY26, with Microsoft no longer reporting it on its own line from Sep 2026 (single-source <span class="badge unconfirmed">Unconfirmed</span>).[^86]
+A: Over 1.4 billion members, about $19.8 billion revenue in FY26, with Microsoft no longer reporting it on its own line from Sep 2026 (single-source).[^86]
 Q: What is LinkedIn's agentic hiring bet?
 A: The Hiring Assistant has 25,000 customers (Oct 2026) and talent revenue run rate is over $450 million (Apr 2026).[^31]
 Q: Where is X in its business?
-A: Inside the SpaceX-xAI group, with an estimated $3.3 billion annualised run rate; its ad revenue is unresolved ($1.8 billion vs $116 million in two reports) <span class="badge unconfirmed">Unconfirmed</span>.[^87]
+A: Inside the SpaceX-xAI group, with an estimated $3.3 billion annualised run rate; its ad revenue is unresolved ($1.8 billion vs $116 million in two reports).[^87]
 Q: What happened to Snap in Q3 2026?
 A: Revenue $1.72 billion (+14%), 495 million daily users, but North America daily users fell 6% to 92 million; ARPU was $11.07 in North America and $1.13 in Rest of World.[^88]
 Q: What is Snap's subscription number?
@@ -470,7 +470,7 @@ A: A US joint venture closed in Jan 2026 (ByteDance 19.9%); in India the app is 
 Q: How is ShareChat and Moj doing?
 A: Mohalla Tech's FY26 revenue was Rs 1,016 crore (+40%) with an EBITDA loss of Rs 91 crore; about 150 million monthly users across both apps and a planned IPO.[^62][^60]
 Q: Which rule changes what a teen account can be in India?
-A: The DPDP Rules (notified 13 to 14 Nov 2025) require verifiable parental consent for children's data from 13 May 2027; the under-18 cut-off is unconfirmed <span class="badge unconfirmed">Unconfirmed</span>.[^91]
+A: The DPDP Rules (notified 13 to 14 Nov 2025) require verifiable parental consent for children's data from 13 May 2027; the under-18 cut-off is unconfirmed.[^91]
 Q: Why does ARPU, not users, define the India opportunity?
 A: Pinterest earned $8.38 per user in the US and Canada against $0.23 in the rest of the world in Q3 2026; Snap's Rest of World ARPU was $1.13 against $11.07 in North America.[^92][^88]
 :::
@@ -483,7 +483,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 53 web sources, 0 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 7 items in this module
 As of: 7 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

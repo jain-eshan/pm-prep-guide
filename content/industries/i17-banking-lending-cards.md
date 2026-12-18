@@ -19,7 +19,7 @@ tags: [industry-playbook, banking-and-lending]
 Read this before any interview at a bank, a card issuer or a lending app, or any case about loans, card spend or defaults. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -144,7 +144,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 27 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 16 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

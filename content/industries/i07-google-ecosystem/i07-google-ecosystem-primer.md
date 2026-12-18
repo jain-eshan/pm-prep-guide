@@ -22,7 +22,7 @@ Part of the [Google ecosystem](#i07-google-ecosystem) brief.
 Full breakdowns: [Google Search](#i07-google-ecosystem-companies~google-search), [YouTube](#i07-google-ecosystem-companies~youtube), [Google Maps](#i07-google-ecosystem-companies~google-maps), [Gmail and Workspace](#i07-google-ecosystem-companies~gmail-and-workspace), [Google Photos](#i07-google-ecosystem-companies~google-photos), [Android](#i07-google-ecosystem-companies~android), [Chrome](#i07-google-ecosystem-companies~chrome), [Google Meet](#i07-google-ecosystem-companies~google-meet), [Google Lens](#i07-google-ecosystem-companies~google-lens) and [Assistant and Home](#i07-google-ecosystem-companies~assistant-and-home). [Short cards](#i07-google-ecosystem-companies~short-cards) for 9 more.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Test yourself first
@@ -190,7 +190,7 @@ For India, Oxford Economics found that over 18,000 Indian channels have passed o
 | Video, India | Reach among internet adults | YouTube 85, JioHotstar 73, Netflix 61 percent | Survey, Aug 2025 |[^9] |
 | Maps | Monthly users, global | Over 2 billion | Q3 2024 |[^3] |
 | UPI via Google Pay | Share of UPI transactions | Google Pay 32.23 percent, PhonePe 45.57 percent | Sep 2026 |[^34] |
-| Office suite | Workspace access | Google says 3 billion-plus users have access (undated) <span class="badge unconfirmed">Unconfirmed</span>. No seat-share source found for Workspace versus Microsoft 365 | Undated |[^35] |
+| Office suite | Workspace access | Google says 3 billion-plus users have access (undated). No seat-share source found for Workspace versus Microsoft 365 | Undated |[^35] |
 | Gen AI web traffic | ChatGPT, Gemini, Claude | About 53, 27 to 28 and 9 percent | May 2026 |[^23] |
 | AI assistant users | Gemini app; ChatGPT | Gemini app 1 billion users (Oct 2026); ChatGPT over 900 million weekly (Feb 2026) | Oct 2026, Feb 2026 |[^4][^36] |
 
@@ -269,8 +269,8 @@ India gets some launches first (Search Live outside the US) and is a pricing lab
 - **Search versus chatbots.** Search revenue still grew 12% to $63.3 billion, and query growth was the fastest in five years on Alphabet's own wording, so chatbots have not yet shrunk Search.[^40][^41] Moat: real (distribution, index, ads) but AI Mode monetises lower. ChatGPT claims 900 million weekly users.[^72]
 - **Default deals.** Real but eroding: no exclusivity from Mehta's order, choice screens in Japan, and Apple now takes Gemini for Siri.[^66]
 - **YouTube versus short video and TV.** Ad revenue $11.2 billion, up 9%, with over a third from the living room; Premium has over 150 million subscribers.[^40] Moat: real on creators and catalogue, weaker on teen attention.
-- **Maps versus Apple, Ola Maps and MapmyIndia.** Google grounds Maps in data on about 35 million places in India.[^61] The research did not open a source on Ola Maps or MapmyIndia share <span class="badge unconfirmed">Unconfirmed</span>; moat real on places data and reviews.
-- **Workspace versus Microsoft.** Gmail has over 3 billion users but enterprise seats are where Microsoft is strong; no verified current seat figure <span class="badge unconfirmed">Unconfirmed</span>. Moat: weak in enterprise, real in consumer.
+- **Maps versus Apple, Ola Maps and MapmyIndia.** Google grounds Maps in data on about 35 million places in India.[^61] The research did not open a source on Ola Maps or MapmyIndia share; moat real on places data and reviews.
+- **Workspace versus Microsoft.** Gmail has over 3 billion users but enterprise seats are where Microsoft is strong; no verified current seat figure. Moat: weak in enterprise, real in consumer.
 - **Android versus iOS in India.** 94.84% against 5.1%.[^7] Moat: real on volume; the risk is regulation, not Apple.
 - **Chrome versus AI browsers.** Chrome has about 3 billion users; Atlas and Comet are small.[^63] Moat: real.
 
@@ -318,7 +318,7 @@ tree: |
 | YouTube | Watch time that is satisfied, per viewer | Ads $11.2 billion, +9%[^40] |
 | Maps | Trips navigated successfully | 35 million India places[^61] |
 | Gmail | Mail read or sent per active user | Over 3 billion users[^50] |
-| Photos | Memories viewed per user | No 2026 figure opened <span class="badge unconfirmed">Unconfirmed</span> |
+| Photos | Memories viewed per user | No 2026 figure opened |
 | Android | Weekly active certified devices | 94.84% India share[^7] |
 | Chrome | Weekly active browsers and tasks completed | About 3 billion users[^63] |
 
@@ -399,7 +399,7 @@ Google says 13 of its products have more than one billion users each, and five (
 | Ask Maps and Gemini in Maps India | Ask about places; Gemini navigation | Data on about 35 million places in India, 6 Nov 2025[^61] | Accuracy on Indian addresses |
 | Gmail AI summaries | Thread summary at top | Extended to free accounts, 18 Jun 2026, eight languages (no Indian language)[^50] | Why no Hindi at launch? |
 | Gmail Help me write, replies | Drafting | Free in Jan 2026 update[^71] | Does it raise sent mail or just replace typing? |
-| Photos Ask Photos, Magic Editor; Meet translate | AI search and edits; live speech translation | No dated source opened <span class="badge unconfirmed">Unconfirmed</span> | Cost of running on free storage |
+| Photos Ask Photos, Magic Editor; Meet translate | AI search and edits; live speech translation | No dated source opened | Cost of running on free storage |
 
 **Table 3. Platform, devices, money and family**
 
@@ -411,23 +411,23 @@ Google says 13 of its products have more than one billion users each, and five (
 | Google AI Plus | Cheaper Gemini plan | India Rs 199 a month for six months, then Rs 399; 200 GB storage (10 Dec 2025)[^57] | Price against ChatGPT Go |
 | Google Pay | UPI app | 32.23% of UPI volume, Sep 2026[^69] | Share lost to PhonePe and new apps |
 | Gemini for under 13 on Family Link | Child-safe chatbot | From May 2025[^76] | Parent control without surveillance |
-| Wallet, Play Protect, Android Auto, Family Link controls | Wallet and safety | Not researched for dated launches <span class="badge unconfirmed">Unconfirmed</span> | See Coverage map |
+| Wallet, Play Protect, Android Auto, Family Link controls | Wallet and safety | Not researched for dated launches | See Coverage map |
 
 ### Who the platform serves {fold}
 
 **Google serves almost everyone for free, so the real question for each group is who pays, who is protected and who is left with a worse product.**
 
 - **Kids and teens.** YouTube Kids-style supervision, Family Link, Gemini for under-13s and US age estimation. Gap: Indian parental-consent proof under the DPDP Rules, and a ban in Australia that removes accounts.[^60]
-- **Gen Z.** Shorts, Circle to Search, free Gemini plans. A telecom offer gives Jio users aged 18 to 25 18 months of Google AI Pro, valued at about Rs 35,100.[^62] Gap: attention competes with Instagram and AI chat apps. Detailed usage data not sourced <span class="badge unconfirmed">Unconfirmed</span>.
-- **Seniors.** Voice search and Maps in Indian languages help; the gap is scam exposure and sideloaded apps, which verification targets. No sourced senior numbers <span class="badge unconfirmed">Unconfirmed</span>.
-- **Women.** Location sharing and safety features exist in Maps and Android; a search turned up no dated source for a specific India feature <span class="badge unconfirmed">Unconfirmed</span>.
+- **Gen Z.** Shorts, Circle to Search, free Gemini plans. A telecom offer gives Jio users aged 18 to 25 18 months of Google AI Pro, valued at about Rs 35,100.[^62] Gap: attention competes with Instagram and AI chat apps. Detailed usage data not sourced.
+- **Seniors.** Voice search and Maps in Indian languages help; the gap is scam exposure and sideloaded apps, which verification targets. No sourced senior numbers.
+- **Women.** Location sharing and safety features exist in Maps and Android; a search turned up no dated source for a specific India feature.
 - **Rural, Tier 2 and 3.** Voice and seven Indian-language AI Mode support, launched 8 Oct 2025.[^64] Gap: data cost and connectivity; Gmail summaries still lack Indian languages.[^50]
-- **Low-end Android.** Android has 94.84% of Indian mobile OS share (Oct 2026).[^7] Go editions and JioPhone apps exist but the research has no 2026 number <span class="badge unconfirmed">Unconfirmed</span>. Gap: heavy AI features on phones with little memory.
+- **Low-end Android.** Android has 94.84% of Indian mobile OS share (Oct 2026).[^7] Go editions and JioPhone apps exist but the research has no 2026 number. Gap: heavy AI features on phones with little memory.
 - **Creators.** In 2025, YouTube's ecosystem added over Rs 18,000 crore to India's GDP and supported 9.6 lakh jobs (Oxford Economics); 18,000+ channels have crossed one million subscribers, and 73% of monetising creators call it their main income.[^25] Gap: AI video could crowd small creators.
 - **Advertisers.** Small business to enterprise buy through Search, Performance Max and YouTube; Search and other ads were $63.3 billion in Q3 2026.[^40] Gap: AI Mode earns less per query today.[^41]
 - **Publishers.** Traffic from Search; complaints in the EU and a UK opt-out order (rules 5 and 12).
 - **Developers.** Play distribution; fees under pressure from Epic, Japan and the EU. Gap: verification adds friction.
-- **Enterprises and schools.** Workspace and Classroom, with Gemini in Classroom reported in all supported languages from April 2026 (search result only, not opened) <span class="badge unconfirmed">Unconfirmed</span>. Gap: Microsoft owns many enterprise contracts.
+- **Enterprises and schools.** Workspace and Classroom, with Gemini in Classroom reported in all supported languages from April 2026 (search result only, not opened). Gap: Microsoft owns many enterprise contracts.
 
 ### Model P&Ls {fold}
 
@@ -445,7 +445,7 @@ Unit: 1,000 queries. Base: $50.70 of revenue per 1,000 queries (Q3 2026 Search a
 |---|---|---|---|---|
 | Search revenue | $50.70 | 100% | Queries x ad coverage x CTR x CPC; paid clicks up 8%, CPC up 4% in Q3 2026 | $63.35 billion in Q3 2026[^1][^77] |
 | TAC to distribution partners | $9.04 | 17.8% | Partner-owned search access points x revenue share; Apple gets 36% on Safari | Total TAC $16.37 billion, Q3 2026[^1], less Network TAC at 68% (AdSense, Nov 2023)[^79]; Apple share[^16] |
-| Classic serving compute | $2.00 | 3.9% | Queries x cost per keyword search; falls with TPU and caching gains | Morgan Stanley: about a fifth of a cent a search, Feb 2023[^80]; still valid in 2026 is assumption <span class="badge unconfirmed">Unconfirmed</span> |
+| Classic serving compute | $2.00 | 3.9% | Queries x cost per keyword search; falls with TPU and caching gains | Morgan Stanley: about a fifth of a cent a search, Feb 2023[^80]; still valid in 2026 is assumption |
 | AI Overviews and AI Mode compute | $1.00 | 2.0% | AI-answer share of queries x extra cost per answer | assumption: half of queries get AI; LLM answer 10x a search (John Hennessy, Feb 2023), less an 80% cost cut (Sundar Pichai, Apr 2024)[^80][^81] |
 | Other cost of revenue | $2.50 | 4.9% | Data centre operations, licences, ad review | assumption |
 | **Gross profit** | **$36.16** | **71.3%** | Revenue minus cost of revenue | Sum of the lines above (calculated) |
@@ -474,7 +474,7 @@ How the TAC line was split. If Network publishers keep about 68 percent of adver
 - Revenue line: is growth coming from more clicks or higher CPC? Ask for both by surface: classic results, AI Overviews, AI Mode.
 - AI compute line: what does an AI answer cost now, and what share of queries get one? Ten more points of coverage adds about $0.20 per 1,000 queries here (calculated).
 - TAC line: what share of queries comes through Safari, and what if Apple's share is rebid up?
-- Revenue per query: does India's lower CPC drag the global average? No sourced Indian CPC exists in this module <span class="badge unconfirmed">Unconfirmed</span>.
+- Revenue per query: does India's lower CPC drag the global average? No sourced Indian CPC exists in this module.
 
 #### YouTube ads (closest proxy: Alphabet's YouTube ads line)
 
@@ -567,21 +567,21 @@ Unit: one Pixel 10 Pro at US list price. Base: Google's net revenue of $829 afte
 | List price | $999 | 120.5% | Price tier x storage mix; frequent discounts | Pixel 10 Pro MSRP, Aug 2025[^88] |
 | Channel margin, promotions, trade-ins | $170 | 20.5% | Carrier and retailer margin x share sold through them, plus launch deals | assumption |
 | **Net revenue to Google** | **$829** | **100%** | List price minus channel costs | Sum of the lines above (calculated) |
-| Bill of materials | $406 | 49.0% | Tensor chip ($80), display ($75), cameras ($61), memory and the rest | Pixel 9 Pro, Nikkei estimate, Nov 2024[^89][^90]; same for 10 Pro is assumption <span class="badge unconfirmed">Unconfirmed</span> |
+| Bill of materials | $406 | 49.0% | Tensor chip ($80), display ($75), cameras ($61), memory and the rest | Pixel 9 Pro, Nikkei estimate, Nov 2024[^89][^90]; same for 10 Pro is assumption |
 | Assembly, test, freight, duties | $45 | 5.4% | Contract manufacturing fee plus tariffs | assumption |
 | Warranty and returns | $25 | 3.0% | Failure rate x repair cost, plus return rate | assumption |
 | **Gross profit** | **$353** | **42.6%** | Net revenue minus device cost | Sum of the lines above (calculated) |
 | One free year of Google AI Pro | $40 | 4.8% | Cost to serve, not list value | List $199.99 a year[^88]; $40 cost is assumption |
 | Marketing | $130 | 15.7% | Launch and brand spend / units sold | assumption |
 | R&D (Tensor, camera, Android integration) | $170 | 20.5% | Fixed engineering / units sold | assumption |
-| **Operating profit** | **$13** | **1.6%** | Gross profit minus operating costs | assumption; not disclosed <span class="badge unconfirmed">Unconfirmed</span> |
+| **Operating profit** | **$13** | **1.6%** | Gross profit minus operating costs | assumption; not disclosed |
 
 <figure class="chart"><figcaption><b>Pixel 10 Pro: representative P&amp;L per phone sold at list price</b> <em>US$ per phone</em><span class="cs"> Representative unit P&L, not company accounts. List price and bundled Google AI Pro year as of Aug 2025[^88]; bill of materials is the Pixel 9 Pro estimate reported Nov 2024[^89]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Pixel 10 Pro: representative P&amp;L per phone sold at list price (US$ per phone)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="195.0" y2="195.0"/><text class="ax" x="46" y="199.0" text-anchor="end">250</text><line class="g" x1="52" x2="662" y1="136.0" y2="136.0"/><text class="ax" x="46" y="140.0" text-anchor="end">500</text><line class="g" x1="52" x2="662" y1="77.0" y2="77.0"/><text class="ax" x="46" y="81.0" text-anchor="end">750</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">1,000</text><rect class="bar s1" x="59.8" y="18.2" width="39.9" height="235.8"/><text class="vl" x="79.7" y="14.2" text-anchor="middle">999</text><text class="ax" x="83.7" y="268" text-anchor="end" transform="rotate(-35 83.7 268)">List price</text><rect class="bar s2" x="115.2" y="18.2" width="39.9" height="40.1"/><text class="vl" x="135.2" y="14.2" text-anchor="middle">-170</text><text class="ax" x="139.2" y="268" text-anchor="end" transform="rotate(-35 139.2 268)">Channel, promos</text><rect class="bar s1" x="170.7" y="58.4" width="39.9" height="195.6"/><text class="vl" x="190.6" y="54.4" text-anchor="middle">829</text><text class="ax" x="194.6" y="268" text-anchor="end" transform="rotate(-35 194.6 268)">Net revenue</text><rect class="bar s2" x="226.1" y="58.4" width="39.9" height="95.8"/><text class="vl" x="246.1" y="54.4" text-anchor="middle">-406</text><text class="ax" x="250.1" y="268" text-anchor="end" transform="rotate(-35 250.1 268)">Bill of materials</text><rect class="bar s2" x="281.6" y="154.2" width="39.9" height="10.6"/><text class="vl" x="301.5" y="150.2" text-anchor="middle">-45</text><text class="ax" x="305.5" y="268" text-anchor="end" transform="rotate(-35 305.5 268)">Assembly, freight</text><rect class="bar s2" x="337.0" y="164.8" width="39.9" height="5.9"/><text class="vl" x="357.0" y="160.8" text-anchor="middle">-25</text><text class="ax" x="361.0" y="268" text-anchor="end" transform="rotate(-35 361.0 268)">Warranty</text><rect class="bar s1" x="392.5" y="170.7" width="39.9" height="83.3"/><text class="vl" x="412.5" y="166.7" text-anchor="middle">353</text><text class="ax" x="416.5" y="268" text-anchor="end" transform="rotate(-35 416.5 268)">Gross profit</text><rect class="bar s2" x="447.9" y="170.7" width="39.9" height="9.4"/><text class="vl" x="467.9" y="166.7" text-anchor="middle">-40</text><text class="ax" x="471.9" y="268" text-anchor="end" transform="rotate(-35 471.9 268)">AI Pro year</text><rect class="bar s2" x="503.4" y="180.1" width="39.9" height="30.7"/><text class="vl" x="523.4" y="176.1" text-anchor="middle">-130</text><text class="ax" x="527.4" y="268" text-anchor="end" transform="rotate(-35 527.4 268)">Marketing</text><rect class="bar s2" x="558.9" y="210.8" width="39.9" height="40.1"/><text class="vl" x="578.8" y="206.8" text-anchor="middle">-170</text><text class="ax" x="582.8" y="268" text-anchor="end" transform="rotate(-35 582.8 268)">R&amp;D</text><rect class="bar s1" x="614.3" y="250.9" width="39.9" height="3.1"/><text class="vl" x="634.3" y="246.9" text-anchor="middle">13</text><text class="ax" x="638.3" y="268" text-anchor="end" transform="rotate(-35 638.3 268)">Op. profit</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div><div class="cn">Google does not disclose Pixel profit. Under these assumptions the phone is close to break-even.</div></figure>
 
 
 Parts are about 41 percent of list price (calculated), against $568 for the iPhone 16 Pro, but low volume spreads fixed costs over fewer phones.[^90]
 
-Contrast: YouTube Music and Premium passed 150 million subscribers including trials in Oct 2026.[^4] A music plan has no parts cost but pays labels a large share of each fee (no sourced YouTube rate <span class="badge unconfirmed">Unconfirmed</span>).
+Contrast: YouTube Music and Premium passed 150 million subscribers including trials in Oct 2026.[^4] A music plan has no parts cost but pays labels a large share of each fee (no sourced YouTube rate).
 
 **Cost and revenue functions.**
 - Net revenue per phone = list price x (1 minus channel margin) minus promotions. Device cost is variable and rises with tariffs.
@@ -597,7 +597,7 @@ Contrast: YouTube Music and Premium passed 150 million subscribers including tri
 - Lifetime line: what share of owners pay for AI Pro or Google One after the free year?
 - R&D line: what volume makes an in-house Tensor chip cheaper than buying a Qualcomm part?
 - TAC link: how much Search TAC is avoided on a Pixel user against an iPhone user?
-- India: would a cheaper Pixel win Search and Gemini users at a hardware loss? No sourced Indian price here <span class="badge unconfirmed">Unconfirmed</span>.
+- India: would a cheaper Pixel win Search and Gemini users at a hardware loss? No sourced Indian price here.
 
 #### The four models side by side
 
@@ -623,22 +623,22 @@ How the models are converging. Search now looks more like Cloud: each AI answer 
 | Apple revenue share | 36 percent of Safari search ad revenue | Trial testimony, 2023 |[^16] |
 | YouTube creator share | 55 percent long-form, 45 percent Shorts | 3 Feb 2025 |[^10] |
 | Play fees | 20 percent on new-install in-app purchases, 10 percent on subscriptions, 5 percent extra for Google billing in US, UK and EEA; old 30 and 15 percent | Announced 4 Mar 2026; US, UK, EEA by 30 Jun 2026, rest of world by 30 Sep 2027 |[^13] |
-| YouTube Premium India | ₹149 individual, ₹299 family, ₹89 student a month | Aug 2024 hike; current price <span class="badge unconfirmed">Unconfirmed</span> |[^92] |
+| YouTube Premium India | ₹149 individual, ₹299 family, ₹89 student a month | Aug 2024 hike; current price |[^92] |
 | Google AI Plus India | ₹199 a month for six months, then ₹399; 200 GB storage. AI Pro was ₹1,950 a month | Launched 10 Dec 2025 |[^57] |
-| Workspace India | Starter ₹125 and Standard ₹600 per user a month before 18 percent GST; ₹1,250 a year for Starter. Google's own page showed no INR price and a 16 percent annual saving <span class="badge unconfirmed">Unconfirmed</span> | Reseller article, 20 Sep 2024 |[^93][^94] |
+| Workspace India | Starter ₹125 and Standard ₹600 per user a month before 18 percent GST; ₹1,250 a year for Starter. Google's own page showed no INR price and a 16 percent annual saving | Reseller article, 20 Sep 2024 |[^93][^94] |
 | Cost of AI answers | No dollar figure disclosed. Median Gemini Apps text prompt used 0.24 Wh of energy, down 33 times in 12 months | May 2025 data, post of 21 Aug 2025 |[^95] |
 
-Reading the table. Advertiser demand is the main driver: Search and other grew 12 percent in Q3 2026 and Google said query growth is at a five-year high.[^4] The Play fee cut is a price cut to developers, and India sits in the last wave, so the cut reaches Indian developers later than US ones. One report puts the lag at about 15 months; it also quotes different new-install rates (15 and 20 percent) from Google's own post, so use Google's figures.[^96] Google's post does not name India, so "India falls in rest of world" is an inference <span class="badge unconfirmed">Unconfirmed</span>.
+Reading the table. Advertiser demand is the main driver: Search and other grew 12 percent in Q3 2026 and Google said query growth is at a five-year high.[^4] The Play fee cut is a price cut to developers, and India sits in the last wave, so the cut reaches Indian developers later than US ones. One report puts the lag at about 15 months; it also quotes different new-install rates (15 and 20 percent) from Google's own post, so use Google's figures.[^96] Google's post does not name India, so "India falls in rest of world" is an inference.
 
 The AI Plus price is a clue to strategy. ₹199 for six months is ₹1,194 against ₹2,394 at the full ₹399 rate (calculated), a low entry offer made against OpenAI's ChatGPT Go, which TechCrunch says launched in India in Aug 2025 at under $5.[^57]
 
 **Illustrative revenue per 1,000 queries (not a Google disclosure).** The aim is to see whether the bottom-up pieces land near a sourced top-down number.
 
-Top-down, from sourced figures. Q3 2026 Search and other revenue of $63.35 billion, times four, is about $253 billion a year (assumption: Q3 is a typical quarter). Google said in 2025 that it sees more than 5 trillion searches a year.[^1][^78] Dividing gives $0.0507 a query, or about $50.7 per 1,000 queries (calculated). Because query growth since 2025 has been strong, the true figure is likely a little lower. The number also includes ads on properties other than classic Search results <span class="badge unconfirmed">Unconfirmed</span>.
+Top-down, from sourced figures. Q3 2026 Search and other revenue of $63.35 billion, times four, is about $253 billion a year (assumption: Q3 is a typical quarter). Google said in 2025 that it sees more than 5 trillion searches a year.[^1][^78] Dividing gives $0.0507 a query, or about $50.7 per 1,000 queries (calculated). Because query growth since 2025 has been strong, the true figure is likely a little lower. The number also includes ads on properties other than classic Search results.
 
 Bottom-up, with labelled assumptions. Take 1,000 queries. Assume 15 percent show a search ad (assumption). Use the US median CTR of 6.64 percent and CPC of $5.42 from the WordStream study.[^91] Then 150 ad-bearing queries times 0.0664 clicks times $5.42 is about $54.0 per 1,000 queries (calculated).
 
-Result. The two land within about 6 percent of each other, which is a pass but a lucky one: the CPC and CTR are US-only medians, and India, a large share of queries, has far lower CPC (no sourced Indian figure found) <span class="badge unconfirmed">Unconfirmed</span>. Of the $50.7, about $10.1 goes to partners at the 20 percent TAC rate (calculated), leaving about $40.5 before serving cost. Serving cost per query is the unknown: the only disclosure is energy, 0.24 Wh for a median Gemini text prompt, or 240 Wh for 1,000 prompts (calculated), and no price.
+Result. The two land within about 6 percent of each other, which is a pass but a lucky one: the CPC and CTR are US-only medians, and India, a large share of queries, has far lower CPC (no sourced Indian figure found). Of the $50.7, about $10.1 goes to partners at the 20 percent TAC rate (calculated), leaving about $40.5 before serving cost. Serving cost per query is the unknown: the only disclosure is energy, 0.24 Wh for a median Gemini text prompt, or 240 Wh for 1,000 prompts (calculated), and no price.
 
 Bring this into an answer as a method: top-down against a sourced revenue figure, bottom-up with labelled assumptions, and a stated reason the two differ.
 
@@ -648,9 +648,9 @@ Bring this into an answer as a method: top-down against a sourced revenue figure
 
 **A federal court found Google's search distribution deals anticompetitive, but chose to police the contracts and share data rather than break up the company.**
 
-Judge Mehta found Google unlawfully kept its search monopoly (liability ruling in 2024, exact date not opened <span class="badge unconfirmed">Unconfirmed</span>). His remedies ruling of 2 September 2025 let Google keep Chrome, because a sale would be "incredibly messy and highly risky". It ended exclusive deals that make Google the default on phones and devices. It ordered some search index and user-interaction data shared with rivals, but not advertising data. Google may still pay device makers to preload Search and Gemini, as long as the deals are not exclusive. A technical committee watches compliance for six years.[^66]
+Judge Mehta found Google unlawfully kept its search monopoly (liability ruling in 2024, exact date not opened). His remedies ruling of 2 September 2025 let Google keep Chrome, because a sale would be "incredibly messy and highly risky". It ended exclusive deals that make Google the default on phones and devices. It ordered some search index and user-interaction data shared with rivals, but not advertising data. Google may still pay device makers to preload Search and Gemini, as long as the deals are not exclusive. A technical committee watches compliance for six years.[^66]
 
-**Who gains:** rivals that can use the shared data (the court names none in the sources checked), and phone makers, who can now sign more than one search deal. **Who loses:** Google loses exclusivity but keeps the money flow, so the loss is small. **Status:** Google filed a notice of appeal on 16 January 2026 and asked the D.C. Circuit on 22 May 2026 to reverse the liability finding.[^43] On 28 July 2026 the DOJ and states filed a response and cross-appeal brief asking the court to consider harsher remedies, including a ban on Google's payments to distributors, which Mehta had rejected.[^48] The date of oral argument and any ruling are not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+**Who gains:** rivals that can use the shared data (the court names none in the sources checked), and phone makers, who can now sign more than one search deal. **Who loses:** Google loses exclusivity but keeps the money flow, so the loss is small. **Status:** Google filed a notice of appeal on 16 January 2026 and asked the D.C. Circuit on 22 May 2026 to reverse the liability finding.[^43] On 28 July 2026 the DOJ and states filed a response and cross-appeal brief asking the court to consider harsher remedies, including a ban on Google's payments to distributors, which Mehta had rejected.[^48] The date of oral argument and any ruling are not confirmed.
 
 #### 2. US ad tech case (Judge Brinkema)
 
@@ -658,7 +658,7 @@ Judge Mehta found Google unlawfully kept its search monopoly (liability ruling i
 
 On 2 September 2026 Judge Brinkema rejected all three structural remedies, including divesting AdX. She adopted most behavioural remedies with changes: interoperability between AdX, the DFP publisher ad server and Prebid, AdX bids for rival publisher ad servers, per-ad documentation of DFP's auction logic, and non-discrimination rules. The judgment applies worldwide, runs six years (the plaintiffs wanted 15), and adds a monitor and a three-member technical committee that Google pays for.[^43] Her 106-page opinion was unsealed on 16 September 2026. Google said it disagrees with the liability ruling and will appeal.[^42]
 
-**Who gains:** publishers and rival ad servers; advertisers who can route bids elsewhere. **Who loses:** Google's ad tech margin, though it keeps the business. **Status:** the parties were to file a joint proposed final judgment by 2 October 2026; whether it was entered is not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+**Who gains:** publishers and rival ad servers; advertisers who can route bids elsewhere. **Who loses:** Google's ad tech margin, though it keeps the business. **Status:** the parties were to file a joint proposed final judgment by 2 October 2026; whether it was entered is not confirmed.
 
 #### 3. Epic v Google and Play changes in the US
 
@@ -666,13 +666,13 @@ On 2 September 2026 Judge Brinkema rejected all three structural remedies, inclu
 
 A permanent injunction came in October 2024. Epic and Google announced a settlement in November 2025 with tiered fees capped at 9% or 20% depending on the transaction type, and a "Registered App Stores" framework in place of hosting rival stores inside Play. Judge Donato questioned whether that helps competition, and as of April 2026 the settlement was not approved.[^97] Separately, Judge Donato gave final approval to a $700 million settlement with US states and consumers (about $630 million for consumers, $70 million for states) and Google agreed to allow alternative billing and easier sideloading for set periods. The report is dated 19 August 2026.[^46]
 
-**Who gains:** developers (lower fees, outside payment links) and consumers (payouts). **Who loses:** Play's commission take. **Status:** the Epic settlement decision after the summer 2026 hearing is not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+**Who gains:** developers (lower fees, outside payment links) and consumers (payouts). **Who loses:** Play's commission take. **Status:** the Epic settlement decision after the summer 2026 hearing is not confirmed.
 
 #### 4. EU: DMA fine and ad tech decision
 
 **Brussels has now fined Google twice in a year, once under competition law for ad tech and once under the DMA for search and Play.**
 
-In September 2025 the Commission fined Google 2.95 billion euros for ad tech abuse, under Article 102 of the EU treaty, not the DMA.[^98] On 23 July 2026 it fined Google 890 million euros under the DMA: 460 million for ranking its own shopping, hotel, transport and sports results above third parties in Search, and 430 million for stopping Play developers from steering users to cheaper channels. Google has 60 days to comply or risk penalty payments of up to 5% of worldwide turnover.[^49] The 60 days ran out around late September 2026; whether Google complied or appealed is not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+In September 2025 the Commission fined Google 2.95 billion euros for ad tech abuse, under Article 102 of the EU treaty, not the DMA.[^98] On 23 July 2026 it fined Google 890 million euros under the DMA: 460 million for ranking its own shopping, hotel, transport and sports results above third parties in Search, and 430 million for stopping Play developers from steering users to cheaper channels. Google has 60 days to comply or risk penalty payments of up to 5% of worldwide turnover.[^49] The 60 days ran out around late September 2026; whether Google complied or appealed is not confirmed.
 
 **Who gains:** comparison sites, travel and shopping rivals, and Play developers. **Who loses:** Google's own vertical results and its Play fee model in Europe. The lesson for a PM: a ranking design choice can become a fine.
 
@@ -688,9 +688,9 @@ Japan's Mobile Software Competition Act took effect on 17 December 2025. Google 
 
 **India's two big Google cases are old, reduced on appeal and still sitting in the Supreme Court.**
 
-*Android:* in October 2022 the CCI fined Google Rs 1,337.76 crore for abusing its Android position and told it to let users uninstall apps and choose a search engine. NCLAT refused a stay on 4 January 2023, and the Supreme Court agreed to hear Google's plea.[^99] The final Supreme Court outcome is not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+*Android:* in October 2022 the CCI fined Google Rs 1,337.76 crore for abusing its Android position and told it to let users uninstall apps and choose a search engine. NCLAT refused a stay on 4 January 2023, and the Supreme Court agreed to hear Google's plea.[^99] The final Supreme Court outcome is not confirmed.
 
-*Play billing:* the CCI fined Google Rs 936.44 crore in October 2022. On 28 March 2025 NCLAT upheld the abuse finding on Google Pay promotion and Play Billing, but cut the penalty to Rs 216.69 crore, a 77% cut (calculated), and set aside several "ex-ante" directions. Google appealed to the Supreme Court on 21 July 2025.[^68] Google, the CCI and the Alliance of Digital India Foundation (ADIF) all appealed, with hearing said to be listed for November 2025 before Justices Narasimha and Chandurkar.[^100] No later hearing result was found <span class="badge unconfirmed">Unconfirmed</span>.
+*Play billing:* the CCI fined Google Rs 936.44 crore in October 2022. On 28 March 2025 NCLAT upheld the abuse finding on Google Pay promotion and Play Billing, but cut the penalty to Rs 216.69 crore, a 77% cut (calculated), and set aside several "ex-ante" directions. Google appealed to the Supreme Court on 21 July 2025.[^68] Google, the CCI and the Alliance of Digital India Foundation (ADIF) all appealed, with hearing said to be listed for November 2025 before Justices Narasimha and Chandurkar.[^100] No later hearing result was found.
 
 **Who gains:** Indian app developers and UPI rivals. **Who loses:** Google Pay's bundling advantage. **Why a PM cares:** the NPCI also caps any UPI app at 30% of volume on a rolling three-month basis, with a 31 December 2026 deadline; Google Pay had 32.23% in September 2026.[^69]
 
@@ -698,7 +698,7 @@ Japan's Mobile Software Competition Act took effect on 17 December 2025. Google 
 
 **The CCI is now looking at Google's ad tech stack, including a YouTube link, while the ex-ante bill that would let it act in advance has stalled.**
 
-In January 2025 the CCI widened a probe on a complaint that Google ties its publisher ad server to its exchange and hides fees; the complaint says Ad Manager fees rose from 9% to over 30%, which are allegations, not findings.[^101] On 1 August 2025 the CCI took up an ADIF complaint that adds DV360 tying and the claim that access to YouTube ad inventory is linked to DV360, and merged it into the ongoing investigation.[^67] The draft Digital Competition Bill would add pre-set rules for large platforms. A June 2025 report said the Corporate Affairs ministry would take it up later and was "not in a big rush".[^102] A search turned up no enacted law <span class="badge unconfirmed">Unconfirmed</span>.
+In January 2025 the CCI widened a probe on a complaint that Google ties its publisher ad server to its exchange and hides fees; the complaint says Ad Manager fees rose from 9% to over 30%, which are allegations, not findings.[^101] On 1 August 2025 the CCI took up an ADIF complaint that adds DV360 tying and the claim that access to YouTube ad inventory is linked to DV360, and merged it into the ongoing investigation.[^67] The draft Digital Competition Bill would add pre-set rules for large platforms. A June 2025 report said the Corporate Affairs ministry would take it up later and was "not in a big rush".[^102] A search turned up no enacted law.
 
 **Who gains if it passes:** Indian startups that backed it. **Who loses:** large platforms such as Google.
 
@@ -706,7 +706,7 @@ In January 2025 the CCI widened a probe on a complaint that Google ties its publ
 
 **From the moment these rules bite, any service that may serve a child in India needs verifiable parental consent, which is awkward for YouTube, Family Link and Gemini.**
 
-MeitY notified the DPDP Rules 2025 on 13 November 2025. A data fiduciary must obtain verifiable consent from a parent before processing a child's data, checking the parent either through details it already holds or through government-issued details or a virtual token, which can use a DigiLocker provider.[^60] The phased dates for each duty were not confirmed in the sources checked; general knowledge suggests that the main duties arrive 18 months after notification, around May 2027 <span class="badge unconfirmed">Unconfirmed</span>.
+MeitY notified the DPDP Rules 2025 on 13 November 2025. A data fiduciary must obtain verifiable consent from a parent before processing a child's data, checking the parent either through details it already holds or through government-issued details or a virtual token, which can use a DigiLocker provider.[^60] The phased dates for each duty were not confirmed in the sources checked; general knowledge suggests that the main duties arrive 18 months after notification, around May 2027.
 
 **What it means:** YouTube would need to prove who a child's parent is, not just ask a birth year. Personalised ads to under-18s are already switched off by YouTube's age estimation in the US; India would need a consent route that works for parents without a smartphone. **Who gains:** parents and children's privacy. **Who loses:** products that rely on a birthday field and personalised ads for teens.
 
@@ -716,7 +716,7 @@ MeitY notified the DPDP Rules 2025 on 13 November 2025. A data fiduciary must ob
 
 MeitY notified the amendment on 10 February 2026 and it took effect on 20 February. AI-generated material must carry a visible label and permanent provenance metadata that nobody may strip. Significant social media intermediaries (over 5 million registered users in India) must ask users to declare synthetic content, check the declaration technically and label confirmed content. Government or court takedown orders must be acted on within three hours, down from 36.[^53]
 
-**What it means for Google:** YouTube is plainly in scope. Whether the Gemini app counts as a social media intermediary is not covered in the page checked <span class="badge unconfirmed">Unconfirmed</span>. Google said at I/O that SynthID has watermarked over 100 billion AI images and videos, a head start on the provenance duty.[^52] **Who loses:** creators who skip labels; **who pays:** moderation teams on a three-hour clock.
+**What it means for Google:** YouTube is plainly in scope. Whether the Gemini app counts as a social media intermediary is not covered in the page checked. Google said at I/O that SynthID has watermarked over 100 billion AI images and videos, a head start on the provenance duty.[^52] **Who loses:** creators who skip labels; **who pays:** moderation teams on a three-hour clock.
 
 #### 10. Android developer verification (sideloading)
 
@@ -724,7 +724,7 @@ MeitY notified the amendment on 10 February 2026 and it took effect on 20 Februa
 
 Enforcement began on 30 September 2026 in Brazil, Indonesia, Singapore and Thailand, with worldwide expansion planned for 2027. India is not named in the article. Google added a "limited distribution" account for students and hobbyists (up to 20 devices, no ID or fee).[^44] The advanced flow for installing from unverified developers started rolling out on 18 August 2026: you switch on "Allow apps from unverified developers" in Developer options, read warnings, and wait 24 hours once; you can enable it for seven days or indefinitely. ADB installs are unaffected.[^45]
 
-**Who gains:** victims of scam apps pushed by coercion. **Who loses:** open-source stores and hobbyists. Expect India questions: this is the market where sideloaded loan and betting apps are a known problem, though the research has no source here <span class="badge unconfirmed">Unconfirmed</span>.
+**Who gains:** victims of scam apps pushed by coercion. **Who loses:** open-source stores and hobbyists. Expect India questions: this is the market where sideloaded loan and betting apps are a known problem, though the research has no source here.
 
 #### 11. Children and teens: age estimation, Family Link, Australia
 
@@ -732,30 +732,30 @@ Enforcement began on 30 September 2026 in Brazil, Indonesia, Singapore and Thail
 
 On 29 July 2025 YouTube announced AI age estimation for US users: it infers under-18 from viewing behaviour, switches off personalised ads, limits repetitive views, and blocks age-restricted content; a wrong call can be fixed with ID.[^75] Gemini opened to under-13s with parent-managed Family Link accounts from May 2025, and Google said it would not use children's data to train its AI.[^76] Australia's under-16 account ban took effect at midnight on 10 December 2025 and names YouTube; children can still watch YouTube but cannot hold their own accounts.[^56]
 
-**Who gains:** parents; **who loses:** under-16 creators and signed-in personalisation. Whether age estimation has launched in India is not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+**Who gains:** parents; **who loses:** under-16 creators and signed-in personalisation. Whether age estimation has launched in India is not confirmed.
 
 #### 12. News publishers and AI Overviews
 
 **Publishers say Google takes their content for AI answers without a real opt-out, and three regulators have started to listen.**
 
-On 9 December 2025 the European Commission opened a formal investigation into whether Google used publishers' content for AI Overviews and AI Mode without payment or a real opt-out, and made creators grant AI training rights on YouTube videos while barring rival AI developers from using the same content. The complaints came from the European Publishers Council and Corint Media; there is no legal deadline.[^58] The UK CMA already ordered an opt-out (rule 5). The research did not find an Indian or US regulator case on this specific point <span class="badge unconfirmed">Unconfirmed</span>. A US publisher lawsuit and a French complaint appeared in search results but the research did not open them, so they are not relied on.
+On 9 December 2025 the European Commission opened a formal investigation into whether Google used publishers' content for AI Overviews and AI Mode without payment or a real opt-out, and made creators grant AI training rights on YouTube videos while barring rival AI developers from using the same content. The complaints came from the European Publishers Council and Corint Media; there is no legal deadline.[^58] The UK CMA already ordered an opt-out (rule 5). The research did not find an Indian or US regulator case on this specific point. A US publisher lawsuit and a French complaint appeared in search results but the research did not open them, so they are not relied on.
 
 #### 13. Privacy settlements
 
 **Texas took the biggest state privacy payment on record from Google, covering Incognito, biometrics and related claims.**
 
-Texas announced a $1.375 billion settlement (agreement in principle). The suit alleged Google misled users about Chrome Incognito and collected face and voice data without consent through Photos and Assistant. The article gives no date; a search listing places it in May 2025 <span class="badge unconfirmed">Unconfirmed</span>. It notes earlier location settlements of $391 million (multistate) and $93 million (California).[^103] A separate Incognito class case is mentioned in search results only <span class="badge unconfirmed">Unconfirmed</span>.
+Texas announced a $1.375 billion settlement (agreement in principle). The suit alleged Google misled users about Chrome Incognito and collected face and voice data without consent through Photos and Assistant. The article gives no date; a search listing places it in May 2025. It notes earlier location settlements of $391 million (multistate) and $93 million (California).[^103] A separate Incognito class case is mentioned in search results only.
 
 #### 14. Still pending or unconfirmed
 
 **The next eighteen months turn on a handful of dates; treat everything here as open until you see an order.**
 
-- D.C. Circuit appeal of the search ruling: briefs filed, argument date unknown <span class="badge unconfirmed">Unconfirmed</span>.
-- Ad tech: final judgment entry, Google appeal to the Fourth Circuit <span class="badge unconfirmed">Unconfirmed</span>.
-- Epic settlement approval after the summer 2026 hearing <span class="badge unconfirmed">Unconfirmed</span>.
-- EU DMA: Google's compliance after the 60 days, and any appeal <span class="badge unconfirmed">Unconfirmed</span>.
+- D.C. Circuit appeal of the search ruling: briefs filed, argument date unknown.
+- Ad tech: final judgment entry, Google appeal to the Fourth Circuit.
+- Epic settlement approval after the summer 2026 hearing.
+- EU DMA: Google's compliance after the 60 days, and any appeal.
 - EU AI-content investigation: no deadline.
-- India: Supreme Court on Android and Play billing; CCI ad tech report; Digital Competition Bill; DPDP phase dates <span class="badge unconfirmed">Unconfirmed</span>.
+- India: Supreme Court on Android and Play billing; CCI ad tech report; Digital Competition Bill; DPDP phase dates.
 - Android verification: global expansion in 2027; India timing unknown.
 - NPCI 30% cap: 31 December 2026 deadline for Google Pay and PhonePe.
 
@@ -767,14 +767,14 @@ Texas announced a $1.375 billion settlement (agreement in principle). The suit a
 |---|---|---|---|
 | Models | Gemini 4 Argon ramped 3.5 times faster than Gemini 3 in its first week on developer platforms; Gemini 4 Carbon is limited to selected security experts | First-party APIs process nearly 32 billion tokens a minute, up 40 percent in a quarter (Q3 2026) |[^4] |
 | Chips | Google designs TPUs. Ironwood is its latest named in the Aug 2025 post. TPU 8i was cited in Q3 2026 | Ironwood 30 times more energy-efficient than the first public TPU (Aug 2025); TPU 8i 80 percent better inference price performance than the prior generation (Q3 2026 call) |[^95][^15] |
-| Data centres | Fleet efficiency is disclosed; site detail is not | Fleet PUE 1.09 (Aug 2025). India: a $15 billion Visakhapatnam AI hub with AdaniConneX and Airtel, gigawatt-scale per press reports <span class="badge unconfirmed">Unconfirmed</span> |[^95][^104] |
+| Data centres | Fleet efficiency is disclosed; site detail is not | Fleet PUE 1.09 (Aug 2025). India: a $15 billion Visakhapatnam AI hub with AdaniConneX and Airtel, gigawatt-scale per press reports |[^95][^104] |
 | Capex | The cash cost of all of it | $51.4 billion in Q3 2026; $195 to $205 billion guided for 2026 |[^1][^15] |
 | Search index and ranking | Mehta ordered Google to share parts of its index and user-interaction data with qualified competitors at marginal cost; ads data excluded | Scope still being set at the Sep 2025 ruling |[^22] |
 | YouTube | Recommender and delivery network are not disclosed in numbers | Over 20 million videos uploaded daily (Q3 2026 call) |[^15] |
 | Android, Chrome, Play | Google says agentic features will extend to Chrome, Android and Workspace; no figures | None given in Q3 2026 call |[^15] |
-| Workspace | Sold by the Cloud business <span class="badge unconfirmed">Unconfirmed</span>; Kurian said Google has sold over 100 million seats for knowledge work across its AI services (not Workspace alone) | Q3 2026 call |[^15] |
+| Workspace | Sold by the Cloud business; Kurian said Google has sold over 100 million seats for knowledge work across its AI services (not Workspace alone) | Q3 2026 call |[^15] |
 
-What is not public: the size of the Search index, how Maps assembles and updates its map data, the YouTube recommender's inputs, and the cost per AI answer. Do not quote numbers for these; say "not disclosed" and move on. Engine facts such as Chrome being built on Chromium are widely known but were not re-checked for this primer <span class="badge unconfirmed">Unconfirmed</span>.
+What is not public: the size of the Search index, how Maps assembles and updates its map data, the YouTube recommender's inputs, and the cost per AI answer. Do not quote numbers for these; say "not disclosed" and move on. Engine facts such as Chrome being built on Chromium are widely known but were not re-checked for this primer.
 
 Two things are worth saying aloud in an interview. First, the cost structure is moving from people and bandwidth to chips and power: Q3 2026 capex was about 40 percent of that quarter's revenue (calculated). Second, the infrastructure is also a product. Cloud grew 103 percent partly because Google sells the same TPUs and models that run Search to outside customers; the Cloud backlog was $561 billion, with a little over 55 percent expected to convert to revenue in 24 months.[^15]
 
@@ -786,7 +786,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 104 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 45 items in this module
 As of: 6 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

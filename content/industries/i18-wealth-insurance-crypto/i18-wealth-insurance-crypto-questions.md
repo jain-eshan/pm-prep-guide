@@ -20,7 +20,7 @@ tags: [industry-playbook, wealth-insurance-and-crypto]
 Part of the [Wealth, insurance and crypto](#i18-wealth-insurance-crypto) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -41,7 +41,7 @@ These are prompts candidates report and the books list for wealth, insurance and
 | 10 | Strategy | Should Nium, a cross-border payments company, get into the insurance industry in India | Reported, Nium, Product Manager round 1 (with an RCA on decreased transactions) | ISB BTC Handbook 2026, p.170; ISB BTC Handbook 2025, p.101 |
 | 11 | Strategy | How should Nium venture into crypto | Reported, Nium, Product Manager round 2 | ISB BTC Handbook 2026, p.170; ISB BTC Handbook 2025, p.101 |
 | 12 | Design | Design a stage-based insurance portal for different user personas using agentic AI | Reported, Incedo, Product Manager round 2 (case given in person, done on paper before the interviews) | ISB BTC Handbook 2026, p.84 |
-| 13 | Strategy | An insurance-tech company offers four features (application monitoring for latency, cloud migration, a UI feature, a web-app UX feature): stack-rank them against business goals | Reported, InMobi, Product Manager round 4 (45 minutes, senior director of product) <span class="badge unconfirmed">Unconfirmed</span> | ISB BTC Handbook 2026, p.99; ISB BTC Handbook 2025, p.30 |
+| 13 | Strategy | An insurance-tech company offers four features (application monitoring for latency, cloud migration, a UI feature, a web-app UX feature): stack-rank them against business goals | Reported, InMobi, Product Manager round 4 (45 minutes, senior director of product) | ISB BTC Handbook 2026, p.99; ISB BTC Handbook 2025, p.30 |
 | 14 | Design | Design a product for early retirement and financial freedom for young adults | Reported, Acko, Product Manager 1 round 2 (case submission held) | ISB BTC Handbook 2026, p.69 |
 | 15 | Behavioural | Why insurance, why Acko; show a point of view on the company's strategy, not recited facts | Reported, Acko, round 3 (the book's own advice on company-specific answers also names an Acko candidate) | ISB BTC Handbook 2026, p.69; ISB BTC Handbook 2026, p.41 |
 | 16 | Design | Cross-sell insurance on Ola rides without hurting booking conversion: where in the flow, and what is the stop rule | Handbook practice list (revenue levers and expansion) | ISB BTC Handbook 2026, p.185; ISB BTC Handbook 2025, p.112 |
@@ -240,7 +240,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* Health claims have clocks: cashless decision in one hour and discharge in three[^15]. Bima Sugam's claims phase is targeted for 2026[^16].
 - *Strong looks like.* The page says the design was submitted on paper before the interviews. Trap: an agent for every stage.
 
-**B6. Insurtech: stack-rank four features (Strategy).** BTC Handbook 2026 p.99[^2], Okta, Product Strategy round 4 (45 minutes), as reported.[^2] <span class="badge unconfirmed">Unconfirmed</span>
+**B6. Insurtech: stack-rank four features (Strategy).** BTC Handbook 2026 p.99[^2], Okta, Product Strategy round 4 (45 minutes), as reported.[^2]
 - *Asked.* The senior director of product gave four features for an insurance tech company (application monitoring for latency, cloud migration, a UI feature, a web app UX feature) to stack-rank against business goals.
 - *Structure.* Ask the goal first (growth, cost, retention). Score each on user impact, business impact and effort. Rank, say what you defer, and say what would change the order.
 - *Bring.* For an insurer the business goals are conversion on a quote and claims speed: Digit's claims ratio rose 14.2 points to 62.4 percent in Q2 FY27[^17].
@@ -399,7 +399,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 30 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 2 items in this module
 As of: 17 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

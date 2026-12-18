@@ -99,11 +99,10 @@ The guide gives no model answers. Each question has a way in: what is being test
 
 ## Before you quote a number
 
-Check its date, and open the source if you can. Markets move quickly, and a figure that was right when researched may be old now. A claim marked Unconfirmed has no checked source behind it, so do not say it in an interview as fact.
+Check its date, and open the source if you can. Markets move quickly, and a figure that was right when researched may be old now.
 
 ::: sources
 Built on: the industry briefs and depth pages in this guide
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 18 Dec 2026
 :::

@@ -63,7 +63,7 @@ Give four parts: the change, the metric, the expected size and the reason. "If w
 
 ### 2. Choose what you randomise
 
-Usually it is the user, so one person sees one version for the whole test. If you randomise page views, the same person flips between versions and muddies both groups. Some changes need a bigger unit, such as a city, a store, a group of drivers or a company account. The unit decides whether your two groups are independent. <span class="badge synthesis">Guide's synthesis</span>
+Usually it is the user, so one person sees one version for the whole test. If you randomise page views, the same person flips between versions and muddies both groups. Some changes need a bigger unit, such as a city, a store, a group of drivers or a company account. The unit decides whether your two groups are independent.
 
 ::: say
 "I'll randomise by user ID, and each user stays in one group for the whole test."
@@ -73,7 +73,7 @@ Usually it is the user, so one person sees one version for the whole test. If yo
 
 Pick one **primary metric** that decides success, and a few guardrails such as complaints, payment success or page speed. The IIM Ahmedabad book calls a guardrail a counter-metric: if you test a change to raise ad clicks, watch session length and block rate.[^6] Kohavi wants one agreed overall measure, and warns when a room cannot agree which direction is good. His example is a support site that chose time on site: half the room read more time as good and half as bad.[^7]
 
-Choose the pairs before the test. One ISB course on software product management pairs daily active users with uninstalls, orders with margin per order, and tickets closed with repeat contacts.[^8] It warns that targets get gamed: a support chat that closes itself after 4 idle minutes "closes" more tickets and helps nobody. An Exponent course adds a middle tier of early signs that the main metric is moving for the right reason, and advises against star ratings as a primary metric, since few people rate and ratings measure opinion.[^9] <span class="badge unconfirmed">Unconfirmed</span> [Metrics](#b6-metrics) covers how to choose.
+Choose the pairs before the test. One ISB course on software product management pairs daily active users with uninstalls, orders with margin per order, and tickets closed with repeat contacts.[^8] It warns that targets get gamed: a support chat that closes itself after 4 idle minutes "closes" more tickets and helps nobody. An Exponent course adds a middle tier of early signs that the main metric is moving for the right reason, and advises against star ratings as a primary metric, since few people rate and ratings measure opinion.[^9] [Metrics](#b6-metrics) covers how to choose.
 
 ::: say
 "Primary metric is completed orders per user. Guardrails are complaints and payment success, and either one falling stops us."
@@ -91,7 +91,6 @@ Say 5% of visitors complete checkout today. With the standard two-group formula,
 | 5% | 5.25% | about 122,000 | about 244,000 |
 | 2% | 5.1% | about 753,000 | about 1.5 million |
 
-<span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
 
 At 8,000 eligible users a day, 62,000 takes about 8 days, and you still run two full weeks to cover weekdays and weekends. Kohavi's rule of thumb points the same way: seeing a 5% change on a retail site takes around 200,000 users, so a startup should hunt for 5 to 10% effects.[^10][^11] Check the window too: someone who arrives on Friday and buys on Wednesday must fall inside it.[^12]
 
@@ -101,7 +100,7 @@ When traffic is thin, Elena Verna has a plain rule: "if we cannot collect the sa
 "At a 5% baseline, seeing a 5% relative lift needs about 122,000 users per group. Do we have that in a few weeks?"
 :::
 
-For a rough guide to exposure, the Exponent course suggests 1 to 5% of eligible users for a global consumer app and 20 to 50% or more for a regional one, over 2 to 3 weeks.[^9] Treat these as starting points and do the arithmetic. <span class="badge unconfirmed">Unconfirmed</span>
+For a rough guide to exposure, the Exponent course suggests 1 to 5% of eligible users for a global consumer app and 20 to 50% or more for a regional one, over 2 to 3 weeks.[^9] Treat these as starting points and do the arithmetic.
 
 ### 5. Check the test was sound
 
@@ -111,7 +110,7 @@ Do this before you read the result.
 - **No peeking.** Stopping the moment the numbers turn green inflates false wins. Kohavi says watching in real time can push a 5% error rate to about 30%.[^15]
 - **Sample ratio mismatch (SRM).** You planned 50/50 and got something else. On a million users, 502,000 against 498,000 looks fine, yet the chance of that gap by luck is below 1 in 10,000. Assignment, logging or bots are broken. Kohavi's team found this in about 8% of Microsoft experiments.[^16][^17]
 - **Too many metrics.** With 20 independent metrics at 5%, the chance that at least one looks significant by luck is about 64%. Name the primary first.
-- **Novelty.** People poke at new things, so early lifts fade, and some resist change and then adapt. Run until the curve flattens. <span class="badge synthesis">Guide's synthesis</span>
+- **Novelty.** People poke at new things, so early lifts fade, and some resist change and then adapt. Run until the curve flattens.
 - **Spillover.** If treated users affect the control group, say by taking the same drivers, randomise by city or time block.[^18]
 - **Too good to be true.** Normal experiments move a metric by under 1%, Kohavi says, so a 10% jump should make you "hold the celebratory dinner" and look for a bug.[^19]
 - **Logging.** The course's warning: "You can add an event next week, never a property to last week." Tag each user's group from day one.[^8]
@@ -122,9 +121,9 @@ Do this before you read the result.
 
 ### 6. Read a range and a practical size
 
-A **p-value** is the chance of seeing a gap this large if the change did nothing. **Statistical significance** means that chance is small. It says nothing about whether the effect is worth having. Read the **interval**, the range of effect sizes the data allows, and ask whether its gloomy end still pays for the change. A test on 3,000 users can show +8% with an interval from -4% to +20%. <span class="badge synthesis">Guide's synthesis</span>
+A **p-value** is the chance of seeing a gap this large if the change did nothing. **Statistical significance** means that chance is small. It says nothing about whether the effect is worth having. Read the **interval**, the range of effect sizes the data allows, and ask whether its gloomy end still pays for the change. A test on 3,000 users can show +8% with an interval from -4% to +20%.
 
-Netflix tested next-day DVD delivery because customers said they wanted it. Gibson Biddle says retention rose by a tiny, measurable amount worth about $1 million, while the extra stock would have cost about $5 million.[^20] <span class="badge unconfirmed">Unconfirmed</span>
+Netflix tested next-day DVD delivery because customers said they wanted it. Gibson Biddle says retention rose by a tiny, measurable amount worth about $1 million, while the extra stock would have cost about $5 million.[^20]
 
 A p below 0.05 also does not mean a 95% chance the effect is real. When most ideas fail, false wins pile up. Kohavi says that in Airbnb search, where about 8% of ideas worked, such a result had a 26% chance of being false. Demand a stricter threshold for surprising claims, and rerun big wins.[^21]
 
@@ -153,7 +152,7 @@ items:
 
 Interviews live in the trade-off corner. Choose in line with the company's current objective, and ask what it is: if it needs profit this quarter, protect revenue; if it wants engagement, take engagement.[^22]
 
-A win is not yet a launch. Ramp in stages, such as 1%, 5%, 25%, 50% and 100%, checking guardrails at each. Keep a **holdout**, say 1 to 5% of users who never get the feature, for weeks or months, because two weeks cannot show long-run retention. <span class="badge synthesis">Guide's synthesis</span> Write the stop rule before you look: "If [metric] is below [x] by [date], we [action]."[^8] Then record the hypothesis, the result and what you now believe, including for a loss.[^6]
+A win is not yet a launch. Ramp in stages, such as 1%, 5%, 25%, 50% and 100%, checking guardrails at each. Keep a **holdout**, say 1 to 5% of users who never get the feature, for weeks or months, because two weeks cannot show long-run retention. Write the stop rule before you look: "If [metric] is below [x] by [date], we [action]."[^8] Then record the hypothesis, the result and what you now believe, including for a loss.[^6]
 
 If two experienced people with this data would disagree, say so, give the best case for each side, weigh which mistake is costlier and easier to undo, and commit with a condition that reverses you.[^9]
 
@@ -167,7 +166,7 @@ Check four things first. Can you reach the sample in about a month? Can users be
 
 ## Worked answer
 
-The prompt is the one you tried: a redesigned food delivery home feed, two weeks, time in app up 2%, revenue per user down 1%. Written with AI and not yet reviewed.
+The prompt is the one you tried: a redesigned food delivery home feed, two weeks, time in app up 2%, revenue per user down 1%.
 
 ::: example title="Worked answer: Engagement +2%, revenue -1%. Ship?"
 **Interviewer:** Do we ship?
@@ -242,9 +241,9 @@ Compare with your three questions. Did one ask whether the result could be trust
 ## When the question changes
 
 - **Marketplaces and delivery apps.** Buyers and suppliers share a limited pool, so splitting users leaks. Randomise by city, zone or time slice (a "switchback" flips the same area between versions), and measure both sides.[^18]
-- **B2B (business to business).** Colleagues talk, so randomise by company account. Samples are small: expect long tests, larger effects or staged rollouts with interviews. <span class="badge synthesis">Guide's synthesis</span>
-- **Thin traffic, Tier 2 and 3 India.** Compare before with after and keep a rollback, knowing that anything else that changed gets credited to you.[^13] Where you can, compare similar towns or clinics. <span class="badge synthesis">Guide's synthesis</span>
-- **Healthcare.** Never randomise care that could harm. Test what surrounds it, such as reminder timing or booking flow, with safety escalation as a hard guardrail and clinicians reviewing. <span class="badge synthesis">Guide's synthesis</span>
+- **B2B (business to business).** Colleagues talk, so randomise by company account. Samples are small: expect long tests, larger effects or staged rollouts with interviews.
+- **Thin traffic, Tier 2 and 3 India.** Compare before with after and keep a rollback, knowing that anything else that changed gets credited to you.[^13] Where you can, compare similar towns or clinics.
+- **Healthcare.** Never randomise care that could harm. Test what surrounds it, such as reminder timing or booking flow, with safety escalation as a hard guardrail and clinicians reviewing.
 - **AI features.** A test shows behaviour, and it cannot tell you whether answers are right. Check quality on a fixed set first, then test live with cost per request and response time as guardrails. The ISB course gives an example where a model that won a public benchmark raised handovers to a human from 18 to 42 percent.[^25] See the [evals lab](#t3-lab-evals).
 
 ## Practise
@@ -310,7 +309,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 1 web source, 18 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

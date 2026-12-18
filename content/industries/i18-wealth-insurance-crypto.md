@@ -19,7 +19,7 @@ tags: [industry-playbook, wealth-insurance-and-crypto]
 Read this before any interview at a broking, mutual fund, insurance or crypto company, or any case about futures and options losses, insurance claims or trading fees. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -145,7 +145,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 24 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 17 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

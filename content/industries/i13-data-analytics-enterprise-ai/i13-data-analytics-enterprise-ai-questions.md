@@ -20,7 +20,7 @@ tags: [industry-playbook, data-and-enterprise-ai]
 Part of the [Data, analytics and enterprise AI](#i13-data-analytics-enterprise-ai) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -577,7 +577,6 @@ A: The omnibus moved stand-alone high-risk duties from 2 Aug 2026 to 2 Dec 2027,
 Built on:
 - ISB BTC Handbook 2026
 Cited: 46 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 12 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

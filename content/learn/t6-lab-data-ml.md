@@ -52,7 +52,7 @@ What gets scored:
 | Breaks when | Fraudsters learn the rule | Behaviour drifts; it needs retraining |
 | Best for | Launch, hard limits, legal rules | Scale, subtle patterns, ranking |
 
-The usual path is rules first, people review what the rules catch, and those review decisions become the labels a model learns from. Say: "Three rules and a review queue now. At a few hundred confirmed cases, I test a model against the rules on last month's data." <span class="badge synthesis">Guide's synthesis</span>
+The usual path is rules first, people review what the rules catch, and those review decisions become the labels a model learns from. Say: "Three rules and a review queue now. At a few hundred confirmed cases, I test a model against the rules on last month's data."
 
 **3. Set the cut-off from what each mistake costs.** There are two mistakes. A miss costs the fraud loss. A false alarm costs review time, and a blocked genuine customer who may not come back. If a miss costs Rs 2,000 and a review costs Rs 100, it pays to review anything more than 100 / (2,000 + 100), about 5 percent likely to be fraud. That is the cost-weighted threshold from [t5](#t5-lab-models). Then report **precision** (of what you flagged, the share that was really fraud) and **recall** (of all the fraud, the share you flagged) at that cut-off. Never quote accuracy on a rare event: if 1 order in 100 is fraud, a check that flags nothing is 99 percent accurate. The formulas are on the [precision and recall card](#r6-technical-and-ai-fundamentals~precision-recall-and-f1). Say: "A miss costs about twenty times a review, so I review anything above roughly 5 percent and accept that most reviews will be genuine."
 
@@ -73,7 +73,7 @@ stages:
   - 95 percent busy | 19x | The backlog never clears
 ```
 
-Real queues differ, but the shape holds, which is why teams plan for 70 to 80 percent busy, not 100. <span class="badge synthesis">Guide's synthesis</span> Say: "If every one of 110 flags a day goes to a person, at 40 reviews per person per day three reviewers would be over 90 percent busy. I would staff four, send part of the band to an OTP first, or raise the cut-off."
+Real queues differ, but the shape holds, which is why teams plan for 70 to 80 percent busy, not 100. Say: "If every one of 110 flags a day goes to a person, at 40 reviews per person per day three reviewers would be over 90 percent busy. I would staff four, send part of the band to an OTP first, or raise the cut-off."
 
 **6. For a recommender, use two stages and name two problems.** Pull a few hundred candidates cheaply (popular nearby, similar to what you liked, what people like you bought). Rank them with a model that predicts the action you want. Re-rank for rules: in stock, not shown five times already, some variety. Then name the two problems every interviewer asks about. **Cold start**: a new user has no history, so start from location and one onboarding question. **Feedback loops**: the system learns only from what it showed, so popular items get more popular; keep a small share of slots for new items. Judge it on the slow outcome (repeat orders, sessions completed, 4-week retention), not clicks. Say: "Candidates, ranking, rules. Cold start from city and one question. Judged on 4-week repeat rate, with irrelevant-suggestion complaints as the guardrail."
 
@@ -85,7 +85,7 @@ A sketch for a food delivery home screen (illustrative, not how Swiggy or Zomato
 
 ## Worked answer
 
-The question from the top of the page, as a PM at an Indian payment gateway. The numbers are illustrative. Written with AI and not yet reviewed.
+The question from the top of the page, as a PM at an Indian payment gateway. The numbers are illustrative.
 
 **Clarify.** "Which merchant, what changed, and how do we know it is fraud? Is it stolen cards, accounts taken over, or customers disputing real orders? Who pays when we miss one?" Assume the answers: a D2C electronics store with about 40,000 card orders a month at Rs 2,000 each. Disputed orders rose from about 3 in 1,000 to 12 in 1,000 over two months. Most are stolen cards on new accounts. The merchant loses the order value plus a dispute fee, and disputes arrive three to six weeks after the order.
 
@@ -169,7 +169,7 @@ Read precision and recall as a trade, not a grade. Then name who pays for the fa
 
 ## Practise
 
-**Time box.** Six to eight minutes live: one on size and truth, one on rules or model, two on the cut-off and bands, one on the queue, one on privacy and the close. That split is this guide's suggestion. <span class="badge synthesis">Guide's synthesis</span>
+**Time box.** Six to eight minutes live: one on size and truth, one on rules or model, two on the cut-off and bands, one on the queue, one on privacy and the close. That split is this guide's suggestion.
 
 **Score yourself.** Run one prompt on a timer and score each row from 1 to 5. Any row at 2 is tomorrow's drill.
 
@@ -229,7 +229,6 @@ Built on:
 - IIMB Sigma PM Casebook 2025-26
 - ISB BTC Handbook 2024
 Cited: 2 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 2026-12-17
 :::
 

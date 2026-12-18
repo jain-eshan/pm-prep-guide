@@ -20,7 +20,7 @@ tags: [industry-playbook, quick-commerce]
 Part of the [Quick commerce and grocery](#i04-quick-commerce-grocery) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -43,7 +43,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 4 web sources, 0 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 3 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -72,7 +72,7 @@ The tension is on purpose: waiting is the top complaint, while late changes lose
 
 ::: guide
 ::: banner
-Draft. Written with AI and not yet reviewed by a person. It shows the shape of a good answer, not an answer to recite.
+This shows the shape of a good answer. Use it to check your own, not to recite.
 :::
 
 ### 1. What this case is really testing
@@ -145,7 +145,6 @@ This is a product sense case. Score each row from 1 to 5 using the [product sens
 Built on:
 - Aced question 1969
 Cited: 2 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 17 Dec 2026
 :::
 

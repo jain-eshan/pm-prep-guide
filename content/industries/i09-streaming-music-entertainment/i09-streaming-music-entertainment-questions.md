@@ -20,12 +20,12 @@ tags: [industry-playbook, media-and-entertainment]
 Part of the [Streaming, music and entertainment](#i09-streaming-music-entertainment) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
 
-These are the prompts that casebooks and handbooks report for streaming, music and entertainment products, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; the company is the heading the handbook prints above the write-up, and where that is unclear the row says so. "Handbook practice list" and "Practice case" rows are the books' own drills. Aced rows come from the question bank in `question-bank/` (questions only, no page). "Practice stand-in" rows are the guide's, built on a fact from the [streaming](#i09-streaming-music-entertainment) brief, with no page. Netflix and Spotify are favourite-product picks at many firms, so most rows were asked outside those two companies. Wynk's current status as a standalone app needs a check before you use it as a live example <span class="badge unconfirmed">Unconfirmed</span>.
+These are the prompts that casebooks and handbooks report for streaming, music and entertainment products, in this guide's wording. Rows marked "Reported" come from candidate write-ups in the book named; the company is the heading the handbook prints above the write-up, and where that is unclear the row says so. "Handbook practice list" and "Practice case" rows are the books' own drills. Aced rows come from the question bank in `question-bank/` (questions only, no page). "Practice stand-in" rows are the guide's, built on a fact from the [streaming](#i09-streaming-music-entertainment) brief, with no page. Netflix and Spotify are favourite-product picks at many firms, so most rows were asked outside those two companies. Wynk's current status as a standalone app needs a check before you use it as a live example.
 
 | # | Type | Question | Asked at | Source |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ These are the prompts that casebooks and handbooks report for streaming, music a
 | 16 | Improve | As a Spotify PM, persuade YouTube Music users to switch | Reported, Flipkart, round 2 | ISB BTC Handbook 2026, p.79 |
 | 17 | Improve | How do you increase paid users for Spotify in India | Reported, Flipkart, round 2 | ISB BTC Handbook 2026, p.166 |
 | 18 | Improve | Improve Spotify as a podcast app | Practice case | IIMA ProdMan PrepBook 2025-26, p.245 |
-| 19 | Improve | Raise BookMyShow user engagement | Practice case <span class="badge unconfirmed">Unconfirmed</span> | IIMA ProdMan PrepBook 2025-26, p.303 |
+| 19 | Improve | Raise BookMyShow user engagement | Practice case | IIMA ProdMan PrepBook 2025-26, p.303 |
 | 20 | Strategy | Should Spotify enter the audiobook market | Reported, round 2 (company not clear) | ISB BTC Handbook 2026, p.135 |
 | 21 | Strategy | Should Netflix enter the personal video uploads market | Reported, round 1 (company not clear) | ISB BTC Handbook 2026, p.171 |
 | 22 | Strategy | Should Google build a Netflix competitor; cover moats and barriers | Reported, round 2 (company not clear) | ISB BTC Handbook 2026, p.141 |
@@ -248,7 +248,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B6. What to weigh when Netflix launches in a new geography (GTM). Also Q27 in the bank.** BTC Handbook 2026 p.123[^12], Amadeus, round 1, as reported.[^12]
 - *Asked.* Factors to consider for a Netflix launch in a new geography, inside a 40-minute round with small cases. The candidate used a product growth framework.
 - *Structure.* Clarify the goal, then product, tech and content requirements, then payments, regulation, partners, pricing wedge, launch metrics.
-- *Bring.* India is the worked case: Q3 2026 was the biggest quarter for paid net additions and view hours grew 24%[^13]. India Mobile plan Rs 149[^14] <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* India is the worked case: Q3 2026 was the biggest quarter for paid net additions and view hours grew 24%[^13]. India Mobile plan Rs 149[^14].
 - *Strong looks like.* Senior interviewers wanted practical answers over a framework. Trap: market size as the only criterion.
 
 **B7. YouTube versus Netflix, long-term winner (strategy). Also Q23 in the bank.** BTC Handbook 2026 p.124 and p.148[^15], ADP, as reported (p.124 round 2, p.148 round 1).[^16][^17]
@@ -269,13 +269,13 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* Netflix recommends from a small paid slate, YouTube from creator supply that pays its own production. Both come down to who pays, who makes, who curates. Netflix weighs completion against hours[^3].
 - *Strong looks like.* A north star you can defend against time spent. Trap: treating both engines as the same problem.
 
-**B10. Should Spotify enter the audiobook market (strategy). Also Q20 in the bank.** BTC Handbook 2026 p.135[^22], Media.net, round 2, as reported.[^22] <span class="badge unconfirmed">Unconfirmed</span>
+**B10. Should Spotify enter the audiobook market (strategy). Also Q20 in the bank.** BTC Handbook 2026 p.135[^22], Media.net, round 2, as reported.[^22]
 - *Asked.* Whether Spotify should enter audiobooks. The feedback on this company said to focus on first principles.
 - *Structure.* Options (bundle hours, sell titles, stay out) x criteria (margin, retention, difference from Audible), pick, metric, risk.
 - *Bring.* Spotify is taking audiobooks from 22 markets to over 180 by end 2026[^9]. Audible sells credits at $8.99 Standard against Premium $14.95[^23].
 - *Strong looks like.* Noting the entry already happened and arguing the model. Trap: a yes or no with no margin check.
 
-**B11. Design an audiobook for Spotify (design). Also Q14 in the bank.** BTC Handbook 2026 p.135[^22], Media.net, round 2, as reported.[^22] <span class="badge unconfirmed">Unconfirmed</span>
+**B11. Design an audiobook for Spotify (design). Also Q14 in the bank.** BTC Handbook 2026 p.135[^22], Media.net, round 2, as reported.[^22]
 - *Asked.* Design an audiobook product for Spotify.
 - *Structure.* User (a Premium member who finishes a podcast with no next step), journey (discover, sample, commit, finish), find the break, three ideas, pick one, metric.
 - *Bring.* Pick a one-tap handoff from a podcast to a related book. Commit is the usual break. Guardrails: music hours and royalty cost per hour. Spotify's Q3 2026 gross margin of 33.0% limits a royalty-heavy product[^9].
@@ -302,7 +302,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B15. Improve Netflix, new features, redesign the Android home page (design). Also Q9 in the bank.** BTC Handbook 2026 p.152[^29] (Games24x7, round 2), p.154 (Housing.com, round 1), p.165 (Epifi, round 1), as reported.[^29][^30][^31]
 - *Asked.* What features would you introduce, improve Netflix, and redesign the Android home page (the last after a pre-submitted case).
 - *Structure.* Pick one user and moment, find the friction, three ideas, pick one, success metric, guardrail.
-- *Bring.* A Tier 2 user with 20 minutes who browses and plays nothing. Netflix India had its biggest paid quarter in Q3 2026[^13]. Mobile plan Rs 149[^14] <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* A Tier 2 user with 20 minutes who browses and plays nothing. Netflix India had its biggest paid quarter in Q3 2026[^13]. Mobile plan Rs 149[^14].
 - *Strong looks like.* One user, one pick. Trap: improving everything.
 
 **B16. Social experience on an OTT platform (design). Also Q13 in the bank.** BTC Handbook 2026 p.152[^29], Games24x7, round 2, as reported.[^29]
@@ -317,7 +317,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* Prime Video India now shows ads by default since 17 Jun 2025, and Lite is Rs 799 a year[^6][^5]. A viewing fall may be a Prime membership shift, not a video problem. Compare with the Q2 approach in the bank.
 - *Strong looks like.* Checking ad load and bundle effects. Trap: a framework dump before clarifying.
 
-**B18. Netflix viewership down 80% (RCA). Also Q2 in the bank.** BTC Handbook 2026 p.155[^34], Media.net, round 4, as reported.[^34] <span class="badge unconfirmed">Unconfirmed</span>
+**B18. Netflix viewership down 80% (RCA). Also Q2 in the bank.** BTC Handbook 2026 p.155[^34], Media.net, round 4, as reported.[^34]
 - *Asked.* An 80% drop in Netflix viewership. Identify the reasons. Feedback on that page: read up on digital media.
 - *Structure.* Clarify scope, suspect data, outage or block before taste, cut by country, device, plan, title, then external causes.
 - *Bring.* Viewership = members x active share x hours per active member. Netflix says churn improved and audience nears one billion, so a firm-wide cause is unlikely[^3].
@@ -353,7 +353,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* Netflix credits a Flipkart loyalty bundle for record Indian additions[^7]. Bundled members often show lower activity (assumption). Inactive share = new accounts by source x activation rate plus decay.
 - *Strong looks like.* Source before product. Trap: ending bundles and shrinking growth.
 
-**B24. Design Wynk for Tier 3 and 4 cities and monetise it (design and GTM). Also Q12 in the bank.** BTC Handbook 2026 p.162[^47], Airtel, round 1, as reported.[^47] <span class="badge unconfirmed">Unconfirmed</span>
+**B24. Design Wynk for Tier 3 and 4 cities and monetise it (design and GTM). Also Q12 in the bank.** BTC Handbook 2026 p.162[^47], Airtel, round 1, as reported.[^47]
 - *Asked.* Design a Wynk app for Tier 3 and 4 cities, and say how to monetise it.
 - *Structure.* Segment, barriers (data cost, language, willingness to pay), design for free users, ideas, monetisation (ads, passes, bundles), funnel metric.
 - *Bring.* About 178 million Indians streamed music online in 2025 and about 8% paid[^48]. Wynk shut down at the end of 2024, with users moved to Apple Music[^49]. Say so; verify whether it runs.
@@ -417,11 +417,11 @@ A: An average of 451 million monthly users in FY26 and over one billion download
 Q: What were JioStar's September 2026 quarter results?
 A: Gross revenue Rs 7,944 crore (+9.8%), profit after tax Rs 1,147 crore (-13.2%); the company said subscription and digital ad revenue led growth (30 Oct 2026).[^43]
 Q: What is JioStar's FY26 scale?
-A: Operating revenue Rs 31,048 crore and EBITDA Rs 4,885 crore, with weekly TV reach down to 741 million and pay-DTH at 51 million (26 May 2026, speaker attribution <span class="badge unconfirmed">Unconfirmed</span>).[^62]
+A: Operating revenue Rs 31,048 crore and EBITDA Rs 4,885 crore, with weekly TV reach down to 741 million and pay-DTH at 51 million (26 May 2026, speaker attribution).[^62]
 Q: How was JioHotstar formed and how big was it at the start?
 A: Reliance merged its media assets with Disney's India business in Oct 2024 into a venture valued at Rs 70,350 crore, and had over 50 million paid subscribers by Mar 2025.[^55]
 Q: What were Netflix's Q3 2026 numbers?
-A: Revenue $12.87 billion (+12%), net income $3.66 billion, operating margin 34.6%, with a 31.5% full-year margin guide (reported 21 Oct 2026, single source <span class="badge unconfirmed">Unconfirmed</span>).[^54]
+A: Revenue $12.87 billion (+12%), net income $3.66 billion, operating margin 34.6%, with a 31.5% full-year margin guide (reported 21 Oct 2026, single source).[^54]
 Q: How is Netflix's ad tier doing?
 A: The 2026 ad revenue target was cut to about $2.7 billion from $3 billion, ads still grow over 80%, and 15 more countries get the tier from March 2027 (Oct 2026).[^54]
 Q: What does Netflix cost in India?
@@ -429,15 +429,15 @@ A: Rs 149 Mobile, Rs 199 Basic, Rs 499 Standard and Rs 649 Premium a month, all 
 Q: What were Spotify's Q3 2026 numbers?
 A: 788 million monthly users (+11%), 306 million Premium subscribers (+9%), revenue EUR 4.97 billion (+16%), gross margin 33.0% (22 Oct 2026).[^64][^65]
 Q: What is Spotify's Q4 2026 guide and its audiobook plan?
-A: 316 million subscribers, 818 million users and EUR 5.2 billion revenue; audiobooks go from 22 markets to over 180 by end-2026 (single source <span class="badge unconfirmed">Unconfirmed</span>).[^65]
+A: 316 million subscribers, 818 million users and EUR 5.2 billion revenue; audiobooks go from 22 markets to over 180 by end-2026 (single source).[^65]
 Q: How does Prime Video work inside Amazon, and what did Amazon's Prime bundle add?
-A: Prime Video was run as single-threaded teams by device (TV sets, consoles, phones), and Prime grew from shipping to Video, Music and Gaming; no 2026 India figures were verified <span class="badge unconfirmed">Unconfirmed</span> (Lenny, Nov 2023 and Jan 2024).[^66][^58]
+A: Prime Video was run as single-threaded teams by device (TV sets, consoles, phones), and Prime grew from shipping to Video, Music and Gaming; no 2026 India figures were verified (Lenny, Nov 2023 and Jan 2024).[^66][^58]
 Q: What do you know about Audible?
-A: A wholly owned Amazon Entertainment subsidiary; members get monthly credits that expire after a year, and 2020 prices were $14.95 for one credit or $7.95 without credits; India launch and 2026 prices were not verified <span class="badge unconfirmed">Unconfirmed</span>.[^67]
+A: A wholly owned Amazon Entertainment subsidiary; members get monthly credits that expire after a year, and 2020 prices were $14.95 for one credit or $7.95 without credits; India launch and 2026 prices were not verified.[^67]
 Q: What went wrong with BookMyShow's Coldplay sale?
-A: Demand and bots overloaded the five-date India on-sale of Sep 2024; CEO Ashish Hemrajani said it had worked to manage the traffic fairly and denied acting as a black marketeer (29 Jan 2025, quotes via summary <span class="badge unconfirmed">Unconfirmed</span>).[^68]
+A: Demand and bots overloaded the five-date India on-sale of Sep 2024; CEO Ashish Hemrajani said it had worked to manage the traffic fairly and denied acting as a black marketeer (29 Jan 2025, quotes via summary).[^68]
 Q: How do Kuku FM and Pocket FM differ?
-A: Kuku charges Rs 399 a year, over 99% subscription, FY25 revenue Rs 242 crore; Pocket FM sells coins, or episodes opened by watching ads, with almost 80% of revenue from the US and a claimed $500 million-plus run rate (Apr and Oct 2026; Kuku FY26 revenue given as about Rs 1,400 crore does not match, <span class="badge unconfirmed">Unconfirmed</span>).[^59][^57]
+A: Kuku charges Rs 399 a year, over 99% subscription, FY25 revenue Rs 242 crore; Pocket FM sells coins, or episodes opened by watching ads, with almost 80% of revenue from the US and a claimed $500 million-plus run rate (Apr and Oct 2026; Kuku FY26 revenue given as about Rs 1,400 crore does not match).[^59][^57]
 :::
 
 
@@ -447,7 +447,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 28 web sources, 2 podcast moments, 4 subscriber articles (all in the footnotes)
-Unconfirmed: 15 items in this module
 As of: 8 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

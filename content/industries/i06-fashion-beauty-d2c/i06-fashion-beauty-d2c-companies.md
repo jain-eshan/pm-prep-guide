@@ -20,7 +20,7 @@ tags: [industry-playbook, fashion-beauty-and-d2c]
 Part of the [Fashion, beauty and D2C](#i06-fashion-beauty-d2c) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -66,12 +66,12 @@ Figures are each company's latest reported period; the date is in the last colum
 | Metric | Figure | As of | Source |
 |---|---|---|---|
 | Total revenue | ₹6,042.7 crore, +18% on ₹5,121.8 crore | FY25 |[^20] |
-| Profit after tax | ₹548.3 crore (FY24 ₹31 crore; FY23 loss ₹782 crore) <span class="badge unconfirmed">Unconfirmed</span> | FY25 |[^20][^21] |
+| Profit after tax | ₹548.3 crore (FY24 ₹31 crore; FY23 loss ₹782 crore) | FY25 |[^20][^21] |
 | Revenue lines | Logistics ₹2,918.9 crore, marketplace ₹2,051.8 crore, advertising ₹914.5 crore | FY25 |[^20] |
 | Advertising and promotion spend | ₹2,105.3 crore, +37%; 2.3 times ad income (a division) | FY25 |[^20] |
 | Annual active users | About 200 million expected; Gen Z half; record 80 million monthly in festive season (company) | End 2025 |[^22] |
 | M-Now | 10 cities, 940+ pin codes, about 100,000 styles from 1,000 brands; about 10% of orders in covered areas | Nov 2025 share, Apr 2026 footprint |[^3] |
-| Weekly active users | 60 million (third-party estimate, single source) | Late May 2026 |[^23] <span class="badge unconfirmed">Unconfirmed</span> |
+| Weekly active users | 60 million (third-party estimate, single source) | Late May 2026 |[^23] |
 
 A check on Entrackr's lines: revenue minus stated expenses is about ₹319 crore, below the ₹548 crore profit, and the article does not explain the gap. Treat ₹548 crore as the filed figure and the build-up as incomplete. Myntra's accounts are not public like a listed firm's; they come from Registrar of Companies filings.
 
@@ -103,7 +103,7 @@ steps:
 :::
 
 **Where it leaks.**
-- **Returns.** Apparel is the largest return category, and Myntra has charged high-return customers extra fees (the article is undated).[^28] <span class="badge unconfirmed">Unconfirmed</span> Hurts: honest buyers who need two sizes, and the seller who pays reverse logistics.
+- **Returns.** Apparel is the largest return category, and Myntra has charged high-return customers extra fees (the article is undated).[^28] Hurts: honest buyers who need two sizes, and the seller who pays reverse logistics.
 - **Spend above income.** Ad spend is 2.3 times ad income, so growth is bought. Hurts: the P&L if Walmart's profit rule bites.
 - **Speed is narrow.** M-Now covers select pin codes and about 100,000 styles, roughly 1 in 40 of the 4 million+ trend-first styles (rough, the sets are defined differently). Hurts: a shopper who sees M-Now on one item and not the next.
 - **Legal overhang.** The ₹1,654 crore FEMA complaint. Hurts: sentiment around Flipkart's listing.
@@ -174,7 +174,7 @@ steps:
 - **Basket growth lags orders.** Beauty orders grew close to 20% while average order value grew about 5%.[^31] An inference: growth is more orders, not richer baskets. Hurts: delivery cost per rupee.
 - **Fulfilment failure.** In a July 2024 order, a customer's prepaid order never updated or arrived, and she got a refund only after a legal notice; the Chandigarh consumer commission awarded ₹4,000.[^34] One case, not a rate. Hurts: prepaid shoppers.
 - **Missing disclosure.** Repeat and return rates were not given on the call. Hurts: anyone judging fashion quality.
-- **User trend.** A third-party tracker reported sequential weekly user declines (single source).[^23] <span class="badge unconfirmed">Unconfirmed</span>
+- **User trend.** A third-party tracker reported sequential weekly user declines (single source).[^23]
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Nykaa Now to 25+ cities by end FY27; Nike as a fashion traffic driver; House of Nykaa channel mix (online 33%, own stores 10%, B2B 19% of brand sales); Superstore at 35%+ growth ambition.
@@ -208,7 +208,7 @@ steps:
 | Gold members | 9.35 million; fees ₹66 crore in the quarter | Q1 FY27 |[^7] |
 | Net promoter score (India) | 77.6, from 79.8 in FY26 | Q1 FY27 |[^7] |
 
-Sources disagree on two items. Operating revenue is printed as ₹2,714 crore by two outlets, against a segment sum of about ₹2,734 crore in the company letter. PAT growth is 182% on a ₹81 crore base in one outlet and 273% on ₹61 crore in another.[^41][^39] <span class="badge unconfirmed">Unconfirmed</span> Q2 FY27 results were not out on 4 Nov 2026.
+Sources disagree on two items. Operating revenue is printed as ₹2,714 crore by two outlets, against a segment sum of about ₹2,734 crore in the company letter. PAT growth is 182% on a ₹81 crore base in one outlet and 273% on ₹61 crore in another.[^41][^39] Q2 FY27 results were not out on 4 Nov 2026.
 
 **How it makes money.** Frames and lenses at a 64% product margin in India, a higher margin abroad, plus Gold, a paid membership. Gold fees were up 84.7% in FY26.[^40] The edge is cost: marketing was 4.8% of India revenue.
 
@@ -275,7 +275,7 @@ steps:
 | Channel mix, company view | Online 65 to 70%, offline 25 to 30%, quick commerce under 15% | Apr 2026 |[^49] |
 | IPO | Up to ₹1,500 crore: fresh issue up to ₹500 crore, offer for sale up to ₹1,000 crore | Updated DRHP, 29 Oct 2025 |[^50] |
 
-FY25 detail from a secondary summary of the filing: EBITDA ₹105.2 crore (3.4%), 250+ products, over 34 million units sold.[^48] The research did not open the DRHP itself <span class="badge unconfirmed">Unconfirmed</span>.
+FY25 detail from a secondary summary of the filing: EBITDA ₹105.2 crore (3.4%), 250+ products, over 34 million units sold.[^48] The research did not open the DRHP itself.
 
 **How it makes money.** It designs and brands products that partners build, then sells them at thin margins through marketplaces, its own site, quick commerce and offline distributors. The Dixon joint venture (Califonix) has capacity of 30 million units a year.[^48] Charging and gaming now earn more than wearables. Revenue is one-time hardware.
 
@@ -309,7 +309,7 @@ steps:
 - **Shrinking top line.** Revenue fell about 5% in FY26 and was ₹3,376.8 crore in FY23. Hurts the IPO story.[^48][^45]
 - **Channel mismatch.** Online wearables shipments fell 8.4% in 2025 while offline rose 3.1% to a 40.7% share. Hurts a brand built online.[^47]
 - **Quality cost.** Warranty expense was ₹57.5 crore (about 2% of revenue, calculated), down from ₹82.6 crore. Hurts buyers whose unit fails.[^44]
-- **Thin international base.** About ₹45 crore (roughly 1.5% by Inc42's figures); the company said about 5% in April, so the sources disagree <span class="badge unconfirmed">Unconfirmed</span>.[^44][^49]
+- **Thin international base.** About ₹45 crore (roughly 1.5% by Inc42's figures); the company said about 5% in April, so the sources disagree.[^44][^49]
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Premium share of revenue; offline growth; whether the IPO launches; chargers and gaming as the profit engine; and smart glasses, where Lenskart held 36.2% of 2025 shipments.[^46]
@@ -340,7 +340,7 @@ steps:
 | Brand scale | The Derma Co ₹1,000 crore annualised sales; younger brands up 40%+; Mamaearth up high teens | Q1 FY27 |[^54] |
 | FY31 target | ₹5,500 crore (one report says ₹5,550 crore), EBITDA above 15%, direct outlets from about 1.2 lakh to 3 lakh+ | Investor Day, Jun 2026 |[^57][^58] |
 
-The two Q1 revenue figures differ because Flipkart changed its settlement so that logistics costs are netted before paying Honasa; management guided about 30% growth but mid-twenties as reported.[^59] The gap reads as that netting (an inference) <span class="badge unconfirmed">Unconfirmed</span>. Q2 FY27 results were not out on 4 Nov 2026.
+The two Q1 revenue figures differ because Flipkart changed its settlement so that logistics costs are netted before paying Honasa; management guided about 30% growth but mid-twenties as reported.[^59] The gap reads as that netting (an inference). Q2 FY27 results were not out on 4 Nov 2026.
 
 **How it makes money.** It sells branded products at a 70% gross margin through four channels (online marketplaces, quick commerce, modern trade, general trade) and spends about a third of revenue on advertising. Manufacturing is outsourced (assumption). Focus categories gave over 80% of Q4 FY26 contribution.[^53]
 
@@ -377,7 +377,7 @@ steps:
 - **Claim disputes.** The HUL case shows how ad claims are litigated.[^61]
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** The Derma Co to ₹1,500 crore; two more brands above ₹500 crore; 3 lakh direct outlets; quick commerce at ₹550 to 600 crore by FY31 (the article's channel figures sum to about half the target, so they may be increments) <span class="badge unconfirmed">Unconfirmed</span>; fragrance and nutraceuticals.[^57]
+**Bets to watch.** The Derma Co to ₹1,500 crore; two more brands above ₹500 crore; 3 lakh direct outlets; quick commerce at ₹550 to 600 crore by FY31 (the article's channel figures sum to about half the target, so they may be increments); fragrance and nutraceuticals.[^57]
 :::
 
 **Metric tree.** North star: contribution after advertising, as a share of revenue. Inputs: repeat-purchase rate, category share, billed outlets, quick-commerce rank, cost per first order. Guardrails: distributor stock days, marketplace discount depth, complaints about reactions, ad-claim disputes.
@@ -392,25 +392,25 @@ steps:
 
 **Ajio.** Reliance Retail's fashion and lifestyle app, built on own brands, a luxury shelf and quick delivery in some cities. It earns margin on goods it sells and fees from brands; Reliance does not publish Ajio's sales. In Q2 FY27 its catalogue grew 23% to 3.3 million options, AJIO Luxe reached 1,040 brands and Reliance Retail's own-brand contribution rose 710 basis points.[^4] AJIO Beauty launched on 22 July 2026 with 1,500+ brands.[^64] Leak: no disclosed Ajio sales or margin, while Reliance Retail's profit fell 24.5% and it closed a net 222 stores in the quarter. Matters: it is Myntra's closest rival (Flipkart).
 
-**Tira.** Reliance Retail's beauty retailer, launched in April 2023 with an app, a website and a 4,300 sq ft Mumbai flagship.[^65] It earns retail margin on brands it stocks (assumption). A search turned up no 2026 Tira revenue or store count <span class="badge unconfirmed">Unconfirmed</span>. The one dated number: at launch, India's beauty and personal care market was about $15 billion, growing about 10% a year, with online near 15% of it.[^65] Leak: Reliance now sells beauty through AJIO Beauty too, which splits focus.[^64] Matters: the only large rival to Nykaa that mixes online and stores.
+**Tira.** Reliance Retail's beauty retailer, launched in April 2023 with an app, a website and a 4,300 sq ft Mumbai flagship.[^65] It earns retail margin on brands it stocks (assumption). A search turned up no 2026 Tira revenue or store count. The one dated number: at launch, India's beauty and personal care market was about $15 billion, growing about 10% a year, with online near 15% of it.[^65] Leak: Reliance now sells beauty through AJIO Beauty too, which splits focus.[^64] Matters: the only large rival to Nykaa that mixes online and stores.
 
-**Purplle.** A beauty marketplace that moved to owning inventory and added own brands (Faces Canada, Carmesi, Good Vibes, NY Bae). FY25 operating revenue was ₹1,367.3 crore (up 101.2%) and net loss ₹69.4 crore (down 44%); product sales were ₹1,128.9 crore and platform ad income ₹173 crore.[^66] Leak: still loss-making, with advertising and marketing of ₹218.1 crore, about 16% of revenue (calculated). A search turned up no FY26 figures or listing plan <span class="badge unconfirmed">Unconfirmed</span>. Matters: it squeezes Nykaa on price and on small-city reach (assumption on positioning).
+**Purplle.** A beauty marketplace that moved to owning inventory and added own brands (Faces Canada, Carmesi, Good Vibes, NY Bae). FY25 operating revenue was ₹1,367.3 crore (up 101.2%) and net loss ₹69.4 crore (down 44%); product sales were ₹1,128.9 crore and platform ad income ₹173 crore.[^66] Leak: still loss-making, with advertising and marketing of ₹218.1 crore, about 16% of revenue (calculated). A search turned up no FY26 figures or listing plan. Matters: it squeezes Nykaa on price and on small-city reach (assumption on positioning).
 
-**Zudio (Trent).** Trent's value fashion chain, now past 1,000 stores. It earns by selling own-label clothes at low prices through fast-opening stores (assumption). Trent's standalone revenue was ₹5,788 crore in Q2 FY27, up 23%, with Zudio adding 17 net stores and 1,342 Trent stores in all at 30 September 2026.[^11] Leak: growth is store-led, and like-for-like growth was not in that source <span class="badge unconfirmed">Unconfirmed</span>. Matters: it sets the price anchor that Myntra, Ajio and Meesho have to answer for budget fashion.
+**Zudio (Trent).** Trent's value fashion chain, now past 1,000 stores. It earns by selling own-label clothes at low prices through fast-opening stores (assumption). Trent's standalone revenue was ₹5,788 crore in Q2 FY27, up 23%, with Zudio adding 17 net stores and 1,342 Trent stores in all at 30 September 2026.[^11] Leak: growth is store-led, and like-for-like growth was not in that source. Matters: it sets the price anchor that Myntra, Ajio and Meesho have to answer for budget fashion.
 
 **FirstCry (Brainbees).** A mother, baby and kids retailer with an online platform, stores, own brands, preschools and an international arm. In the June 2026 quarter, revenue from operations was ₹2,106.21 crore (up about 13%), GMV ₹2,807 crore (up 12%) and loss ₹43.96 crore (narrowed 33.9%). Gross margin fell to 36.5% from 38.5%.[^12] Leak: margin slipping while growth is only low double digits. Matters: baby care is where a brand like Mamaearth began, and marketplaces and quick commerce chase the same parents.
 
 **Wakefit.** A sleep and home brand that went from online D2C to its own stores and listed in December 2025 (₹1,288.89 crore issue).[^67] Q1 FY27 operating revenue was ₹404.9 crore (up 17%), operating EBITDA ₹36.8 crore (9.1%), with 165 company-run stores (27 added) and about 80 more planned in FY27; mattresses are 66% of revenue.[^13] It earns from mattresses and furniture sold on its site, marketplaces and own stores. Leak: growth leans on store openings, and quarterly profit swings with tax items (Q1 FY27 profit fell 81% on the quarter after a deferred tax credit in Q4). Matters: it shows the same online-to-offline move as boAt and Lenskart.
 
-**Sugar Cosmetics.** A makeup D2C brand that grew through stores and heavy advertising, and is now shrinking. Operating revenue fell 20% from ₹505 crore in FY24 to ₹404 crore in FY25, and net loss widened to ₹134 crore from ₹68 crore; the valuation is reportedly ₹500 to 600 crore against about ₹3,000 crore in May 2022.[^14] Another report gives a slightly different FY25 revenue <span class="badge unconfirmed">Unconfirmed</span>. Leak: falling sales with rising losses. Matters: it is the cautionary case for Honasa, Nykaa and Purplle on how far offline and ad spend can carry a make-up brand.
+**Sugar Cosmetics.** A makeup D2C brand that grew through stores and heavy advertising, and is now shrinking. Operating revenue fell 20% from ₹505 crore in FY24 to ₹404 crore in FY25, and net loss widened to ₹134 crore from ₹68 crore; the valuation is reportedly ₹500 to 600 crore against about ₹3,000 crore in May 2022.[^14] Another report gives a slightly different FY25 revenue. Leak: falling sales with rising losses. Matters: it is the cautionary case for Honasa, Nykaa and Purplle on how far offline and ad spend can carry a make-up brand.
 
 **Zara and H&M.** Global fast fashion. Inditex (Zara's owner) reported first-half 2026 sales of €19.76 billion (up 7.6%, 9.2% at constant currency) and net profit of €2.98 billion; sales from 1 August to 7 September rose 9%.[^15] H&M's quarter to 31 August 2026 had sales up 1% in local currencies, operating profit up 23% and gross margin of 54%, helped by a one-off tariff effect of about 1.6 points.[^16] Leak: H&M's growth is stuck near 1%. Matters: they are the benchmark for Zudio and for Myntra's private labels.
 
-**Nike.** Sports brand selling through wholesale partners and its own channels. Q1 FY27 (to 31 August 2026): revenue $11,213 million (down 4%), Greater China $1,180 million (down 22%), Nike Direct $4,142 million (down about 8%) against wholesale of $6,804 million, gross margin 42.8%.[^68] This is a single secondary summary of the release <span class="badge unconfirmed">Unconfirmed</span>. Leak: China and digital both fell. Matters: its direct-versus-wholesale choice is the template for Indian D2C brands deciding between their own site and Amazon, Flipkart and Myntra.
+**Nike.** Sports brand selling through wholesale partners and its own channels. Q1 FY27 (to 31 August 2026): revenue $11,213 million (down 4%), Greater China $1,180 million (down 22%), Nike Direct $4,142 million (down about 8%) against wholesale of $6,804 million, gross margin 42.8%.[^68] This is a single secondary summary of the release. Leak: China and digital both fell. Matters: its direct-versus-wholesale choice is the template for Indian D2C brands deciding between their own site and Amazon, Flipkart and Myntra.
 
 **Lululemon.** Premium athletic wear. Q2 FY2026 (to 2 August 2026) net revenue was $2.42 billion (down 4%); Americas down 8% with comparable sales down 12%; China Mainland up 4% reported but comparable sales down 8% at constant currency; gross margin 60.5% includes 560 basis points from tariff refunds. Full-year revenue guidance is down 5 to 7%, and the company is led by interim co-CEOs ahead of Heidi O'Neill.[^69] Leak: US demand and leadership. Matters: tests whether a premium brand can keep pricing power.
 
-**Shopify D2C stack.** The software and payments platform behind many online stores. It earns subscriptions plus payments and other merchant services. In the quarter to 30 September 2026, revenue was $3,742 million against $2,844 million (up about 31.6%, calculated): Merchant Solutions $2,906 million and Subscription Solutions $836 million.[^70] Leak: the store is the easy part; demand in India sits on marketplaces and quick commerce. The research could not confirm which Indian brands run on Shopify <span class="badge unconfirmed">Unconfirmed</span>. Matters: BTC reports an interview prompt on how Wix could beat Shopify in India.[^71]
+**Shopify D2C stack.** The software and payments platform behind many online stores. It earns subscriptions plus payments and other merchant services. In the quarter to 30 September 2026, revenue was $3,742 million against $2,844 million (up about 31.6%, calculated): Merchant Solutions $2,906 million and Subscription Solutions $836 million.[^70] Leak: the store is the easy part; demand in India sits on marketplaces and quick commerce. The research could not confirm which Indian brands run on Shopify. Matters: BTC reports an interview prompt on how Wix could beat Shopify in India.[^71]
 
 
 ::: sources
@@ -422,7 +422,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 65 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 15 items in this module
 As of: 5 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, ai-products]
 Part of the [Consumer AI](#i10-consumer-ai) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -367,7 +367,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 ## Cross-industry hooks {fold}
 
 - **[Payments and UPI](#i01-payments-upi).** ChatGPT lets Etsy and Walmart sell in-chat for a fee, so agentic checkout is a payments rails question (authorise, cap, dispute) before it is an AI question.[^60]
-- **[Quick commerce](#i04-quick-commerce-grocery).** The Ken asks whether shoppers want to find Zepto and others inside chatbots; the headline signals that brands are paying for chatbot visibility, but the text was not read. <span class="badge unconfirmed">Unconfirmed</span>[^61]
+- **[Quick commerce](#i04-quick-commerce-grocery).** The Ken asks whether shoppers want to find Zepto and others inside chatbots; the headline signals that brands are paying for chatbot visibility, but the text was not read.[^61]
 - **[Google ecosystem](#i07-google-ecosystem).** Gemini has 900 million monthly users and Search over 3 billion; Google puts ads in Search AI answers first and the Gemini app later, so distribution through Search is its moat.[^62]
 - **[Social and messaging](#i08-social-messaging-creator).** Meta uses chat insights to target ads on Facebook and Instagram while its chatbot carries no ads; the [social and messaging](#i08-social-messaging-creator) brief covers the feed side of the same data loop.[^63]
 - **[Streaming](#i09-streaming-music-entertainment).** Free-year bundles are the same playbook as telco-bundled streaming: Perplexity with Airtel gave 12 months of Pro to 360 million customers, and the test is who pays when the bundle ends.[^64]
@@ -384,7 +384,7 @@ A: A model lab that buys chips and sells intelligence by the token, and a consum
 Q: How big is ChatGPT and how far have its ads spread?
 A: More than 1.2 billion people use it each week, ChatGPT Ads reached 89 countries and over 100,000 advertisers have run campaigns (21 Oct 2026).[^66]
 Q: What did Alphabet say about the Gemini app in Q3 2026?
-A: It passed 1 billion monthly users, up from 650 million a year earlier, while Search and other revenue rose 12 percent to $63.35 billion (28 Oct 2026, single source <span class="badge unconfirmed">Unconfirmed</span>).[^31]
+A: It passed 1 billion monthly users, up from 650 million a year earlier, while Search and other revenue rose 12 percent to $63.35 billion (28 Oct 2026, single source).[^31]
 Q: What did Zuckerberg say about Meta's Muse agent?
 A: Over 10 million people in the US and Canada set one up since 8 Sep, shopping is the top use with an average purchase above $200, and Meta plans a fee on completed sales (22 Oct 2026).[^67]
 Q: What are Meta's Q3 2026 revenue and capex guidance?
@@ -398,9 +398,9 @@ A: It went live on 13 Oct 2026 for paid Gemini users and in AI Mode, with no dat
 Q: What happened to Character.AI and what does its P&L show?
 A: It filed Chapter 11 on 12 Oct 2026 with a Disney stalking-horse bid; August 2026 revenue was $5.3 million a month (subscriptions $2.8 million, ads $2.5 million) and compute sat above revenue per user (see Model 3).[^70]
 Q: What does the leaked FY2025 OpenAI P&L imply per weekly user?
-A: About $20.9 revenue and a $33.5 operating loss per weekly user, with inference at about $13.4; press-leaked accounts, treat as unconfirmed <span class="badge unconfirmed">Unconfirmed</span>.[^71]
+A: About $20.9 revenue and a $33.5 operating loss per weekly user, with inference at about $13.4; press-leaked accounts, treat as unconfirmed.[^71]
 Q: What do we know about Perplexity's scale?
-A: Reuters, citing The Information, reported annual recurring revenue above $750 million and Nvidia talks at a $30 billion-plus valuation (24 Aug 2026), unconfirmed by the company <span class="badge unconfirmed">Unconfirmed</span>.[^72]
+A: Reuters, citing The Information, reported annual recurring revenue above $750 million and Nvidia talks at a $30 billion-plus valuation (24 Aug 2026), unconfirmed by the company.[^72]
 Q: Why is a companion app harder to make profitable than a chatbot with ads?
 A: Hours of use drive GPU compute while revenue per hour is low and age rules cap the user base; Model 3 shows compute above revenue per user.
 Q: Name three rules a consumer AI PM must design for.
@@ -415,7 +415,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 25 web sources, 1 podcast moment, 4 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 9 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

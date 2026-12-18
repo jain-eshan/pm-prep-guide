@@ -20,7 +20,7 @@ tags: [industry-playbook, gaming]
 Part of the [Gaming](#i16-gaming) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -239,7 +239,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B2. FarmVille 3: engagement, day-7 retention, monetising a feature (Design, retention, pricing).** BTC Handbook 2026 p.115[^5], Zynga, Product Manager 1, rounds 2 and 3, as reported. Also Q10 and Q24 in the bank.[^5]
 - *Asked.* Improve engagement in the game from the candidate's pre-assessment, raise its D7 retention, and price a feature that was not prioritised.
 - *Structure.* User, moment, three ideas, pick one, metric, risk; then for pricing, value, price ladder, test.
-- *Bring.* The GameAnalytics median D7 retention is 4 percent against a 15 percent target[^6] <span class="badge unconfirmed">Unconfirmed</span>. Recurrent spending was 81 percent of Take-Two bookings[^3].
+- *Bring.* The GameAnalytics median D7 retention is 4 percent against a 15 percent target[^6]. Recurrent spending was 81 percent of Take-Two bookings[^3].
 - *Strong looks like.* The page advises being metric-oriented and using features from games you play. Trap: ideas without a retention number.
 
 **B3. Zynga rounds on non-game apps: Zomato revenue and Instagram decline (RCA).** BTC Handbook 2026 p.115[^5], Zynga, Product Manager 1 round 1 (two candidates), as reported.[^5]
@@ -257,7 +257,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B5. WinZo round 1: Ludo retention RCA, case, app observations (RCA, company).** BTC Handbook 2026 pp.116, 145[^10], WinZo, product and growth rounds, as reported. Also Q4 and Q13 in the bank.[^7][^11]
 - *Asked.* RCA on a 10 percent retention drop in Ludo after a feature launch (a second candidate: retention below average); observations on the WinZo app; a three-page next big game concept.
 - *Structure.* Scope the retention metric and cohort, tie the drop to the feature, probe motives; for the app, list friction by step.
-- *Bring.* Median D7 retention is 4 percent[^6] <span class="badge unconfirmed">Unconfirmed</span>. India had about 2 billion game downloads in Q2 2026[^9].
+- *Bring.* Median D7 retention is 4 percent[^6]. India had about 2 billion game downloads in Q2 2026[^9].
 - *Strong looks like.* The interviewer wanted user motives. The candidate noted the external apk download and large app size. Trap: a metric tree with no user story.
 
 **B6. WinZo round 2: Germany entry and lower-than-planned profit (GTM, strategy).** BTC Handbook 2026 p.116[^7], WinZo, as reported. Also Q28 and Q33 in the bank.[^7]
@@ -287,7 +287,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B10. Zynga: revenue down 20 percent or 10 percent (RCA).** BTC Handbook 2026 pp.146, 147[^23], Zynga, rounds 1, as reported. Also Q1 in the bank.[^1][^24]
 - *Asked.* Why did the revenue of your favourite game, or of Zynga's Harry Potter app from a case submission, fall 20 percent; you walk in and revenue is down 10 percent.
 - *Structure.* Break revenue into metrics, ask for data at each step, check external causes first, then internal, then the user journey.
-- *Bring.* Take-Two recurrent consumer spending is 81 percent of bookings[^3]. The median D7 retention is 4 percent[^6] <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Take-Two recurrent consumer spending is 81 percent of bookings[^3]. The median D7 retention is 4 percent[^6].
 - *Strong looks like.* A candidate noted they should have stuck to metrics. Trap: answering with causes, not data.
 
 **B11. Zynga: badminton app, why Zynga, why gaming, LudoKing (Design, behavioural).** BTC Handbook 2026 pp.146, 147[^23], Zynga, as reported. Also Q15 and Q39 in the bank.[^1][^24]
@@ -305,7 +305,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B13. Head Digital Works: new-game metrics, apk downloads fall (Metrics, RCA).** BTC Handbook 2026 p.153[^26], Head Digital Works, Senior Product Manager rounds 2 and 3, as reported. Also Q6 and Q8 in the bank.[^26]
 - *Asked.* How to measure the success of a new game; why apk downloads from the company website fell; a budget split between acquisition and retention; talk on credit, P2P and BNPL.
 - *Structure.* Metrics: north star, inputs, guardrails; RCA: download funnel, measurement, release, then external.
-- *Bring.* The GameAnalytics targets are 35, 15 and 5 percent retention at days 1, 7 and 30[^6] <span class="badge unconfirmed">Unconfirmed</span>. The Rules let the Authority direct banks to block payments[^17].
+- *Bring.* The GameAnalytics targets are 35, 15 and 5 percent retention at days 1, 7 and 30[^6]. The Rules let the Authority direct banks to block payments[^17].
 - *Strong looks like.* Feedback: absorb knowledge about industries and prepare on the company. Trap: skipping the download funnel.
 
 **B14. Zynga associate rounds: revenue RCA and a Poker metric (RCA, metrics).** BTC Handbook 2026 pp.161, 175, 176[^27], Zynga, Associate Product Manager rounds 1 and 2, as reported. Also Q2 and Q7 in the bank.[^28][^29][^30]
@@ -380,13 +380,13 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **Drill 2, improve, 12 minutes.** Suresh, 34, runs a hardware shop in Indore. For years he played Dream11 contests on every IPL match. Since the ban the app is free and funded by ads, and he opens it far less. Find the friction and improve the product for him.
 
 - *Think.* The paid contest was the reason to open the app before every match, so the leak is a missing reason to return, not missing features.
-- *Facts to use.* Dream Sports says it is a free-to-play ad and sponsor model with FanCode, DreamCricket and DreamSetGo as focus.[^41] An essay puts daily users near 10 million.[^42] ` <span class="badge unconfirmed">Unconfirmed</span>`
+- *Facts to use.* Dream Sports says it is a free-to-play ad and sponsor model with FanCode, DreamCricket and DreamSetGo as focus.[^41] An essay puts daily users near 10 million.[^42]
 - *Breakdown.* Match-day users = installs x match-day open rate; open rate = reason x reminder x ease.
 
 **Drill 3, metrics, 10 minutes.** You are the PM for Roblox discovery. Q3 2026 daily users were 138 million, down 9% year on year but up 12% on the quarter. Bookings were $1,697M, down 12%, and Q4 is guided 10% to 15% lower. Define the north star and the three inputs you would move, and say what would worry you.
 
 - *Think.* A year-on-year fall with a quarterly rise means the base is rebuilding, so the metric must show whether new users stay and pay.
-- *Facts to use.* Roblox daily users aged 18 plus monetise 50% or more than under-18s, per the CEO (` <span class="badge unconfirmed">Unconfirmed</span>`).[^40][^43] DevEx (creator cash-out) fees were $403M, 24% of bookings per the letter.
+- *Facts to use.* Roblox daily users aged 18 plus monetise 50% or more than under-18s, per the CEO.[^40][^43] DevEx (creator cash-out) fees were $403M, 24% of bookings per the letter.
 - *Breakdown.* Bookings = daily users x bookings per daily user; cut by age band, country and creator experience.
 
 **Drill 4, strategy, 10 minutes.** You lead Krafton India. Aman, 19, plays BGMI on a Rs 10,000 Android phone in Jaipur and has a monthly data limit. Krafton can buy more Indian studios, grow its incubator, or push its own new titles. Which first, and why?
@@ -404,7 +404,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **Cross-apply B, with [payments and UPI](#i01-payments-upi), 10 minutes.** You are the PM for in-app purchases at a mobile game sold in India. Deepa, 31, in Nagpur wants to buy a Rs 99 pass using UPI. Google Play takes a cut and now lets developers use their own payments. Should you route her to your own UPI checkout?
 
 - *Think.* A lower fee helps only if the payment succeeds as often and the player trusts it.
-- *Facts to use.* Epic says Google's games rate fell from 30% to 20% with a 5% fee if you use Play billing, and developers can use their own payments, but the change started in the US.[^47] India terms are not confirmed ` <span class="badge unconfirmed">Unconfirmed</span>`.
+- *Facts to use.* Epic says Google's games rate fell from 30% to 20% with a 5% fee if you use Play billing, and developers can use their own payments, but the change started in the US.[^47] India terms are not confirmed.
 - *Breakdown.* Net revenue per Rs 100 = payment success rate x (100 minus platform fee minus gateway fee).
 
 More reps on these players: see the Question bank.
@@ -416,7 +416,7 @@ More reps on these players: see the Question bank.
 - **[Social and messaging](#i08-social-messaging-creator).** Roblox is a social network with a game attached: chat users grew 24% on the quarter after age checks, so trust and safety features set the growth rate of the social graph.[^43]
 - **[Streaming](#i09-streaming-music-entertainment).** Dream Sports lists FanCode, a sports content product, as one of its four focus bets, so a fantasy company is turning into a sports media company; live cricket attention is the shared asset.[^41]
 - **[Consumer AI](#i10-consumer-ai).** Dream Sports moved about 500 engineers to AI and sports products, Krafton plans AI to fill India's developer gap, and Roblox Build users have published over 70,000 games, so AI is both a cost lever and a creator tool.[^49][^45][^43]
-- **[Ad tech](#i15-adtech-martech).** Free-to-play economics run on ads and user acquisition: Dream11 relaunched as an ad-funded app, and Nazara owns an ad-tech unit, Datawrkz. Rewarded video and attribution questions on the [ad tech](#i15-adtech-martech) brief apply directly.[^42][^46] ` <span class="badge unconfirmed">Unconfirmed</span>`
+- **[Ad tech](#i15-adtech-martech).** Free-to-play economics run on ads and user acquisition: Dream11 relaunched as an ad-funded app, and Nazara owns an ad-tech unit, Datawrkz. Rewarded video and attribution questions on the [ad tech](#i15-adtech-martech) brief apply directly.[^42][^46]
 - **[Devices and wearables](#i21-devices-hardware-wearables).** A BGMI player on a Rs 10,000 phone sets the size and graphics budget; Sweeney argues Android is becoming open like Windows, which matters for store fees on phones.[^47]
 - **[Telecom and super apps](#i24-telecom-super-apps).** Data cost and low-end Android decide who can play a live-service game; bundles with a telecom operator are a distribution route, though the research did not find a sourced Indian gaming bundle number (assumption).
 - **[Edtech](#i26-edtech).** Kids' safety rules shape both: Roblox now age-checks over 80% of its 13 to 17 daily users and has a separate kids system, and Nazara's Kiddopia is a children's app.[^40][^46]
@@ -461,7 +461,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 38 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 8 items in this module
 As of: 15 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

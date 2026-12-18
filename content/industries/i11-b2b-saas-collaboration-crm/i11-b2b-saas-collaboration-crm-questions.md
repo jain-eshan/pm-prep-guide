@@ -20,7 +20,7 @@ tags: [industry-playbook, b2b-saas]
 Part of the [B2B SaaS: collaboration, CRM and productivity](#i11-b2b-saas-collaboration-crm) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -215,7 +215,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 51 questions from 44 pages (72, 73, 75, 76, 90, 94, 96 to 101, 105 to 107, 109, 111 to 113, 122, 126, 127, 130, 131, 142, 143, 149, 151, 152, 154, 163, 164, 167 to 169, 172, 177, 179, 180, 182 to 186): 37 reported by candidates (BrowserStack, Darwinbox, Okta, Microsoft, Salesforce, Atlassian, Chargebee, DevRev, Sirion, Arcesium, Dream11, TBO and others) and 14 handbook practice-list drills that the bank above already cites. Types: B2B SaaS basics, design, improve, strategy, GTM, metrics, RCA, pricing, behavioural.
 
-**B1. B2B SaaS basics and a pitch case (Behavioural, GTM).** BTC Handbook 2026 p.72 and p.73[^2], BrowserStack, Sr Associate Product Strategy, round 2, as reported. <span class="badge unconfirmed">Unconfirmed</span> Also Q36 in the bank.[^3]
+**B1. B2B SaaS basics and a pitch case (Behavioural, GTM).** BTC Handbook 2026 p.72 and p.73[^2], BrowserStack, Sr Associate Product Strategy, round 2, as reported. Also Q36 in the bank.[^3]
 - *Asked.* What do you understand by B2B SaaS and which metrics judge it; then pitch one BrowserStack product to a client, keep an existing customer from switching, and a mini conversion guesstimate.
 - *Structure.* Define the model (subscription, buyer versus user, sales cycle), name metrics, then walk the lifecycle: acquire, onboard, trial, engage, renew; add competition and market at the end.
 - *Bring.* A free-to-paid median of 8 percent and card-required trials near 30 percent[^4]. Net revenue retention read with gross retention: HubSpot 101 percent NRR beside high-80s dollar retention[^5].
@@ -236,7 +236,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B4. Build a SaaS product for store management (Design, B2B).** BTC Handbook 2026 p.76[^9], Darwinbox, PM, round 2, as reported.[^9]
 - *Asked.* Build a SaaS product for store management; clarifying answers were generic, so you make and defend every choice.
 - *Structure.* Name buyer (owner) and user (store staff), pick one segment, list workflow pains, choose the first job, define MVP, pricing and metric. CIRCLES or user, moment, ideas, pick, metric, risk.
-- *Bring.* Small-business buyers churn more and pay less; one benchmark claims 75 to 85 percent NRR for Indian micro-businesses[^10] <span class="badge unconfirmed">Unconfirmed</span>. Down-market buyers are price sensitive, so a low Starter tier helps[^5].
+- *Bring.* Small-business buyers churn more and pay less; one benchmark claims 75 to 85 percent NRR for Indian micro-businesses[^10]. Down-market buyers are price sensitive, so a low Starter tier helps[^5].
 - *Strong looks like.* Defending each choice with a reason; the trap is a feature list with no segment.
 
 **B5. Fix broken IT-admin discovery in an integration network (Improve).** BTC Handbook 2026 p.90[^11], Okta, PM, round 1, as reported.[^11]
@@ -308,7 +308,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B16. MVP of a collaborative text-editing app (Design).** BTC Handbook 2026 p.101[^29], Microsoft, PM, round 3, as reported.[^29]
 - *Asked.* Design an MVP for collaborative text editing; follow personas, problems, solutions, prioritise, success.
 - *Structure.* User and moment, conflict and presence pains, MVP cut (live cursors, comments, history), later items, metric.
-- *Bring.* Notion grew from notes to team wiki; an estimated $865 million ARR[^30] <span class="badge unconfirmed">Unconfirmed</span>. Figma net dollar retention 136 percent shows multiplayer expands[^31].
+- *Bring.* Notion grew from notes to team wiki; an estimated $865 million ARR[^30]. Figma net dollar retention 136 percent shows multiplayer expands[^31].
 - *Strong looks like.* A small honest MVP; the trap is building every Docs feature.
 
 **B17. PM of Teams: one daily metric (Metrics).** BTC Handbook 2026 p.105[^32], listed under Darwinbox, PM2 round 3, as reported. Also Q1 in the bank.[^32]
@@ -326,7 +326,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B19. How can Wix beat Shopify in India (Strategy).** BTC Handbook 2026 p.109[^37], Razorpay, PM, round 3, as reported.[^37]
 - *Asked.* How can Wix beat Shopify in India; time ran short on promotion and place.
 - *Structure.* Market, segment (SMB sellers), competitor gaps, 4Ps, pick the wedge, metric, risk.
-- *Bring.* Rupee pricing and local invoicing are how Zoho and Freshworks sell in India (this guide's assumption). SMB churn runs higher[^10] <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Rupee pricing and local invoicing are how Zoho and Freshworks sell in India (this guide's assumption). SMB churn runs higher[^10].
 - *Strong looks like.* Balance across all four Ps; the trap is spending all time on solutions.
 
 **B20. Why B2B and B2B versus B2C PM (Behavioural).** BTC Handbook 2026 p.111, p.126, p.127 and p.143[^38], ThoughtSpot, Arcesium and others, as reported. Also Q36 in the bank.[^39]
@@ -368,7 +368,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B26. Canva: favourite product, monetisation, metrics (Pricing).** BTC Handbook 2026 p.142 and p.185[^51], a product role with co-founder interview (company not clear), plus practice list. Also Q24 in the bank.[^52]
 - *Asked.* Favourite product Canva, how it makes money and key metrics; premium templates a la carte, bundle or tier.
 - *Structure.* Segments, pricing metric, three options, pick, test, metric.
-- *Bring.* A la carte annoys, bundle fits creators, a Teams tier fits business; ARR $3.3 billion by one report[^53] <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* A la carte annoys, bundle fits creators, a Teams tier fits business; ARR $3.3 billion by one report[^53].
 - *Strong looks like.* Staying calm under tests, per the page; the trap is no metric.
 
 **B27. Design a B2B SaaS platform for teachers (Design).** BTC Handbook 2026 p.142[^52], TBO.com, PM, round 1, as reported.[^52]
@@ -576,7 +576,7 @@ A: Agentforce plus Data 360 ARR of about $3.9 billion, with Agentforce ARR above
 Q: What did Atlassian guide on 5 Nov 2026?
 A: Subscription ARR growth of about 18.5 percent, and the shares fell on it.[^82]
 Q: How does Figma show retention and what moved?
-A: Net dollar retention 131 percent in Q3 2026, down from 136 percent; revenue grew 43 percent to $391.4 million (4 to 5 Nov 2026) <span class="badge unconfirmed">Unconfirmed</span> (see the Figma card).
+A: Net dollar retention 131 percent in Q3 2026, down from 136 percent; revenue grew 43 percent to $391.4 million (4 to 5 Nov 2026) (see the Figma card).
 Q: What is the difference between bottom-up and top-down SaaS distribution?
 A: Bottom-up (Atlassian, Figma, Notion, Slack) lands with teams on free or cheap plans and expands; top-down (Salesforce, Microsoft) sells to executives and IT in bundles (see the trial-to-500-seat stepper).
 Q: Why does Teams beat Slack in large firms?
@@ -584,7 +584,7 @@ A: Bundling inside Microsoft 365 agreements and admin control; Slack wins on pro
 Q: What rules does a SaaS PM design for?
 A: EU Teams commitments and competition rules, GDPR and data residency, the EU AI Act for enterprise AI, India's DPDP Rules 2025, and subscription rules such as click to cancel (see The rules, step by step).
 Q: How do Adobe and Canva differ as creative businesses?
-A: Adobe sells premium professional seats at high margin; Canva sells to a huge free base and converts about 31 million paid users on a roughly $4 billion ARR, per the company's COO, press-reported <span class="badge unconfirmed">Unconfirmed</span> (see Model 3).
+A: Adobe sells premium professional seats at high margin; Canva sells to a huge free base and converts about 31 million paid users on a roughly $4 billion ARR, per the company's COO, press-reported (see Model 3).
 Q: Why was the Adobe Figma deal abandoned and what followed?
 A: Regulators in the EU and UK pushed back, the deal was called off in December 2023, and Figma listed in 2025 (see the Adobe and Figma cards).
 Q: What is Model 4 and why use an account, not a seat, as the unit?
@@ -603,7 +603,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 30 web sources, 1 podcast moment, 3 subscriber articles (all in the footnotes)
-Unconfirmed: 7 items in this module
 As of: 10 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

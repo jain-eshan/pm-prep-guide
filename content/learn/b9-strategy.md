@@ -31,7 +31,7 @@ The worked answer below returns to this question. Check whether you started with
 
 A strategy question asks you to make a business decision in front of someone with incomplete facts. No single framework covers them all, and one ISB handbook says so plainly. It also differs from a design question, where the interviewer may follow your structure for forty minutes. Here they listen to your opening, jump to the point they find interesting and push there.[^1] So give a clear map in the first minute, then be good wherever they point.
 
-What gets scored:<span class="badge synthesis">Guide's synthesis</span>
+What gets scored:
 - **Judgement.** You narrow a huge question to the few things that matter.
 - **Commitment.** You land on an answer and defend it.
 - **Business sense.** You start from how the company makes money.
@@ -63,7 +63,7 @@ Ask two or three things: what the company wants from this (revenue, retention, d
 
 Most "should we" questions have four: do it fully, do not do it, do a smaller version (one group of users or one city), or get there through a partner or a purchase. Name "do nothing" aloud, because every other option has to beat it. It shows you are choosing among paths.
 
-On an open question such as "what next?", an Exponent course suggests writing rules that cut options before you list any: one from the business model, one from the market and one that settles the biggest tension. A rule that eliminates nothing is not one. Then brainstorm for a minute or so and cut to three.[^3] <span class="badge unconfirmed">Unconfirmed</span>
+On an open question such as "what next?", an Exponent course suggests writing rules that cut options before you list any: one from the business model, one from the market and one that settles the biggest tension. A rule that eliminates nothing is not one. Then brainstorm for a minute or so and cut to three.[^3]
 
 ::: say
 "I see four paths, including staying out. I'll compare them and pick one."
@@ -102,7 +102,7 @@ The dots are judgement, so give the reason for each: "ticketing is low on abilit
 
 Three older tools are worth knowing by name.
 
-- **Porter's five forces** (rivals, new entrants, substitutes, buyer power, supplier power) asks who holds bargaining power over whom.[^5] Find the force that dominates. In ticketing it is likely suppliers, since venues and artists decide who gets seats. <span class="badge synthesis">Guide's synthesis</span>
+- **Porter's five forces** (rivals, new entrants, substitutes, buyer power, supplier power) asks who holds bargaining power over whom.[^5] Find the force that dominates. In ticketing it is likely suppliers, since venues and artists decide who gets seats.
 - **The Ansoff matrix** sorts growth by whether the product and the customers are new or existing. Risk is highest when both are new.[^5][^6]
 - **Hamilton Helmer's 7 Powers** says lasting advantage needs a benefit (lower cost or higher price than rivals) and a barrier that stops them copying it.[^7] A young company mostly cannot lean on brand yet; the realistic early ones include scale, switching costs, network effects (more users make it more useful) and counter-positioning, a model an incumbent would hurt itself by copying.[^8][^9] Running things well is no barrier, since rivals can imitate it.[^10]
 
@@ -124,7 +124,7 @@ Richard Rumelt, who wrote a well-known book on strategy, separates it from a wis
 
 ### 5. Stress test
 
-Give the top two or three risks, an early warning number for each and the single fact that would flip your answer. This shows you know the answer is a bet. Then invite the strongest counter-argument, or raise it yourself.[^3] <span class="badge unconfirmed">Unconfirmed</span>
+Give the top two or three risks, an early warning number for each and the single fact that would flip your answer. This shows you know the answer is a bet. Then invite the strongest counter-argument, or raise it yourself.[^3]
 
 ::: say
 "If cancellations haven't moved by month six, I stop. If a partner offers exclusive content, I'd go bigger."
@@ -136,7 +136,7 @@ Skip it when the question is about one feature or a screen, which is [design](#b
 
 ## Worked answer
 
-The prompt is the one you tried, which a candidate reported from a Media.net interview.[^17] The wording and reasoning here are the guide's. Written with AI and not yet reviewed.
+The prompt is the one you tried, which a candidate reported from a Media.net interview.[^17] The wording and reasoning here are the guide's.
 
 ::: example title="Worked answer: Should Spotify enter the audiobook market?"
 **Clarify.** "Is the goal more revenue per user, fewer cancellations or a new line? One market or global, and over how long?" The interviewer says: grow revenue and defend against rivals, global, you choose the period. "I'll take three years."
@@ -149,7 +149,7 @@ A subscription business wants more revenue per paying user and fewer cancellatio
 
 **Lenses.** "Three: is the prize real, does Spotify have an edge, and does the model survive publishers?"
 
-**Market.** "I don't know the size, so I'll use a stand-in: the leading audiobook company's yearly revenue. I'd put Audible at about $1.6 billion and would check that."[^17] <span class="badge unconfirmed">Unconfirmed</span>
+**Market.** "I don't know the size, so I'll use a stand-in: the leading audiobook company's yearly revenue. I'd put Audible at about $1.6 billion and would check that."[^17]
 
 ::: why
 If you cannot recall a number, call it a stand-in and say how you would check it.
@@ -157,7 +157,7 @@ If you cannot recall a number, call it a stand-in and say how you would check it
 
 **Fit.** "Spotify has a daily listening habit, a subscription relationship, recommendations and payment details on file. It lacks publisher relationships."
 
-**Economics.** "Publishers set their own terms, so content may take a bigger share of each subscription than music does. That is my hypothesis, and it could break the case. A cap limits cost per user. A store earns per book but needs a new buying habit." <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Economics.** "Publishers set their own terms, so content may take a bigger share of each subscription than music does. That is my hypothesis, and it could break the case. A cap limits cost per user. A store earns per book but needs a new buying habit."
 
 **Recommend.** "Audiobooks inside the existing plan, with capped hours, launched in all markets. It should cut cancellations. It adds revenue only if we sell extra hours above the cap or raise the price. It reuses our audience and limits content cost. Staying out leaves us exposed, a separate store needs a new habit, and buying a player spends a lot before we know our listeners want books."
 
@@ -166,7 +166,7 @@ If you cannot recall a number, call it a stand-in and say how you would check it
 **The correction.** "That risk is real, so I'll narrow my claim. We don't need to win audiobooks. We need our plan to be harder to leave. I'd stop counting on extra revenue for now, and replace the launch in all markets with a pilot in two and a stop rule."
 
 ::: why
-The argument changed the plan and the promise, while the goal of keeping subscribers stayed. A bundle may also be awkward for a pay-per-book seller to copy, which would be counter-positioning. Treat that as a hypothesis.[^9] <span class="badge synthesis">Guide's synthesis</span>
+The argument changed the plan and the promise, while the goal of keeping subscribers stayed. A bundle may also be awkward for a pay-per-book seller to copy, which would be counter-positioning. Treat that as a hypothesis.[^9]
 :::
 
 **Risks.** "Content cost eats margin, audiobook hours replace music hours, or publishers refuse good terms. I'd watch the share of paid users who use the allowance, their cancellations against similar users who don't have it, and content cost per listener. I stop if cancellations haven't improved after two quarters, or a listener costs more than the subscription money we keep. An exclusive publisher catalogue would make me go bigger."
@@ -227,9 +227,9 @@ The question shape changes where you spend time.
 - **Talk a leader out of building something.** Pick one metric, such as customer lifetime value (roughly revenue per user per period divided by churn, the share who leave), and run the talk through it: does it raise revenue per user or cut churn, and faster than a cheaper option?[^25][^26] Agree on the goal first. "I'm not saying the idea is bad, only that it isn't the best use of this quarter."
 - **B2B (business to business).** Segments are industries and company sizes, and buyer and user differ. Switching costs and integrations matter. Elena Verna notes that in product-led sales the product finds and activates customers and creates leads for sales.[^27]
 - **Marketplace.** Ask who supplies and why they would show up. Casey Winters notes that products start with one network effect and need others later.[^28]
-- **Hardware.** Add cost of goods, manufacturing, distribution and long lead times.<span class="badge synthesis">Guide's synthesis</span>
+- **Hardware.** Add cost of goods, manufacturing, distribution and long lead times.
 - **AI feature.** Ask whether the model or the data protects you. Helmer said at the time of his interview that he did not see generative AI changing the seven powers, so test benefit and barrier as usual.[^29]
-- **Healthcare and Tier 2 and 3 India.** Regulation and trust move near the top. For a diagnostics service in a small town, ask who the trusted local provider is and whether home sample collection reaches enough homes per route to pay for itself. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **Healthcare and Tier 2 and 3 India.** Regulation and trust move near the top. For a diagnostics service in a small town, ask who the trusted local provider is and whether home sample collection reaches enough homes per route to pay for itself.
 
 ## Practise
 
@@ -299,7 +299,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 10 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

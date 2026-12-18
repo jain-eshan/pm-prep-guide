@@ -132,7 +132,7 @@ One headline number tied to the goal, and at least one [guardrail](#r4-metrics-a
 
 ## Worked answer
 
-Prompt: "How would you improve Zepto?" The goal choice borrows from a Swiggy transcript[^9] and the grouping of users from the Headspace answer.[^15] The numbers are invented to show a shape; in an interview you would ask for the real ones. Written with AI and not yet reviewed.
+Prompt: "How would you improve Zepto?" The goal choice borrows from a Swiggy transcript[^9] and the grouping of users from the Headspace answer.[^15] The numbers are invented to show a shape; in an interview you would ask for the real ones.
 
 ```diagram
 type: funnel
@@ -218,14 +218,14 @@ Compare with your 60 seconds. Was your first move a feature, or a question?
 
 - **Favourite product first.** Many interviews open with "what is your favourite product" and then ask how you would improve it.[^2] Prepare one or two, and one hardware product.[^2] The follow-up is a small version of this page: ask the goal,[^19] name the leak, give one bet and its metric. Your least favourite feature is not automatically the biggest leak.[^28] Candidates report being asked about LudoKing at a gaming company and about Canva, one prepared and one answered from their own use,[^29] so pick products from the sectors you are interviewing in.
 - **Marketplaces.** Swiggy has restaurants, customers and riders; say which side you are fixing.[^9] In ride hailing, say rider or driver before you list ideas.
-- **B2B (business to business).** The goal may be getting an account using it, or expanding within it, and the buyer is not the user. <span class="badge synthesis">Guide's synthesis</span>
-- **Hardware.** Fixes arrive as software updates or the next version, and returns and warranty claims become metrics. <span class="badge synthesis">Guide's synthesis</span>
+- **B2B (business to business).** The goal may be getting an account using it, or expanding within it, and the buyer is not the user.
+- **Hardware.** Fixes arrive as software updates or the next version, and returns and warranty claims become metrics.
 - **AI features.** Asked to add AI to Instagram, one candidate grouped users by followers and age, mapped a posting journey and looked for friction in creating a post.[^30] Say what the AI does that a rule cannot, and what happens when it is wrong.
-- **Health and smaller Indian cities (Tier 2 and 3).** For a health app, time spent is a poor target; whether people follow through on treatment is closer to the point. Check the cheapest phone, the local language, a patchy network and whether a family member or shopkeeper helps.[^31] <span class="badge synthesis">Guide's synthesis</span>
+- **Health and smaller Indian cities (Tier 2 and 3).** For a health app, time spent is a poor target; whether people follow through on treatment is closer to the point. Check the cheapest phone, the local language, a patchy network and whether a family member or shopkeeper helps.[^31]
 
 ## Practise
 
-**Time box.** Eight to ten minutes live: a minute on product and goal, two on journey and leak, one on why users leave, two on bets, one on side effects, one on metrics, then the close. That split is this guide's suggestion. <span class="badge synthesis">Guide's synthesis</span>
+**Time box.** Eight to ten minutes live: a minute on product and goal, two on journey and leak, one on why users leave, two on bets, one on side effects, one on metrics, then the close. That split is this guide's suggestion.
 
 **Score yourself.** Run one product on a timer and score each row from 1 to 5. Any row at 2 is tomorrow's drill.
 
@@ -291,7 +291,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 Cited: 0 web sources, 4 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 9 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

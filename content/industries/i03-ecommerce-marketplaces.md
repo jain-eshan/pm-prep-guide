@@ -19,7 +19,7 @@ tags: [industry-playbook, e-commerce-and-marketplaces]
 Read this before any interview at an e-commerce or marketplace company, or any case about an online order that went wrong. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -66,7 +66,7 @@ As an invented example of a cash-on-delivery fashion order, the platform earns �
 | Company | Model | Scale, with date | Edge | Weak spot |
 |---|---|---|---|---|
 | [Amazon](#i03-ecommerce-marketplaces-companies~amazon) | Marketplace, own store, Prime, ads | Net sales $201.9B, Q3 2026[^2] | Logistics, Prime, the ad auction | Its own store is the slowest line; late to quick commerce in India |
-| [Flipkart](#i03-ecommerce-marketplaces-companies~flipkart) | Marketplace plus wholesale, Myntra, Minutes, Shopsy; Walmart-owned | ₹1.45 lakh crore revenue and ₹8,468 crore loss, FY26 (the year to March 2026)[^8] | Supply depth, festive sales, Walmart's capital | Losses, and a listing reported deferred[^9] <span class="badge unconfirmed">Unconfirmed</span> |
+| [Flipkart](#i03-ecommerce-marketplaces-companies~flipkart) | Marketplace plus wholesale, Myntra, Minutes, Shopsy; Walmart-owned | ₹1.45 lakh crore revenue and ₹8,468 crore loss, FY26 (the year to March 2026)[^8] | Supply depth, festive sales, Walmart's capital | Losses, and a listing reported deferred[^9] |
 | [Meesho](#i03-ecommerce-marketplaces-companies~meesho) | Zero-commission marketplace, its Valmo logistics network, ads | 819 million orders and a ₹132 crore loss in the quarter to Sep 2026[^6][^10] | Lowest cost to serve in Tier 3 and beyond | Low basket, thin loyalty, ads still small |
 | [Shopify](#i03-ecommerce-marketplaces-companies~shopify) | Subscriptions plus payments; the merchant owns the customer | $115.6B of goods sold, Q2 2026[^5] | Tools, checkout, app ecosystem | Merchants still need traffic from Google, Meta and AI assistants |
 | [Walmart](#i03-ecommerce-marketplaces-companies~walmart) | Stores, marketplace, ads, membership; owns Flipkart | E-commerce above $150B, year to Jan 2026[^11] | Stores for pickup and delivery, ads | Thin retail margin |
@@ -79,9 +79,9 @@ Who leads in India depends on what you count. Bernstein put Flipkart at 48% of I
 
 ## What PMs here worry about
 
-- **Returns and fraud.** Reverse logistics eats the margin on fashion. One vendor report puts return rates at 25 to 40% on cash on delivery against 12 to 18% prepaid, without stating its method.[^16] <span class="badge unconfirmed">Unconfirmed</span> Candidates report being asked how to cut fake products and fake reviews.[^17][^18]
+- **Returns and fraud.** Reverse logistics eats the margin on fashion. One vendor report puts return rates at 25 to 40% on cash on delivery against 12 to 18% prepaid, without stating its method.[^16] Candidates report being asked how to cut fake products and fake reviews.[^17][^18]
 - **Search and catalogue quality.** Wrong categories and broken variants cut conversion without showing up in any one dashboard.[^19]
-- **Delivery promise and cost.** A date shown at checkout is a contract: a late parcel costs more in trust than a slow date shown honestly. Cost is the other half. Meesho reportedly cut its cost per delivery from ₹66 to ₹52 over three years.[^20] <span class="badge unconfirmed">Unconfirmed</span> Its contribution margin was 6.0% of net merchandise value in the September 2026 quarter, so a rupee per parcel matters.[^6]
+- **Delivery promise and cost.** A date shown at checkout is a contract: a late parcel costs more in trust than a slow date shown honestly. Cost is the other half. Meesho reportedly cut its cost per delivery from ₹66 to ₹52 over three years.[^20] Its contribution margin was 6.0% of net merchandise value in the September 2026 quarter, so a rupee per parcel matters.[^6]
 - **Seller health and ad load.** More sponsored slots lift revenue and can lower purchase intent.[^19] A practice prompt has Meesho supplier retention falling while sign-ups grow.[^21]
 - **The 2027 rules.** From 1 January 2027 platforms must show the lowest price of the past 30 days, label sponsored results, disclose the main ranking parameters and show who the seller is.[^3] This is product work, and the [primer](#i03-ecommerce-marketplaces-primer) goes through each rule.
 
@@ -141,7 +141,6 @@ Built on:
 - XLRI Prometheus PM Casebook 2025
 - ISB BTC Handbook 2026
 Cited: 15 web sources, 1 podcast moment, 1 subscriber article (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 2 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

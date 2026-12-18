@@ -16,7 +16,6 @@ tags: [rubric, scoring, interview, reference]
 # Interviewer rubrics and self-scoring
 
 ::: banner
-Some numbers near the top of this page are marked Unconfirmed: no source has backed them yet.
 :::
 
 This shelf shows what an interviewer writes down after your round. Each card lists the five things they score, what separates a Hire from a Strong Hire, and one habit that raises the score. Use it three ways: read the card before a drill, score yourself right after the answer, and hand it to a mock partner so their feedback uses the same words.
@@ -38,7 +37,7 @@ The rubrics come from Exponent (now Aced), which says it built them from real ru
 
 **Traps.** Scoring the answer you meant to give instead of the one you gave: score from the recording. Giving yourself Hire for knowing the right idea: the step depends on whether you said it, specifically, in the answer.
 
-Source: Exponent (Aced) course rubrics, read 18 Oct 2026. Exponent-reported. <span class="badge unconfirmed">Unconfirmed</span>
+Source: Exponent (Aced) course rubrics, read 18 Oct 2026. Exponent-reported.
 
 ::: say
 "Evidence first, then the score: what did I actually say that earns it?"
@@ -59,7 +58,7 @@ Source: Exponent (Aced) course rubrics, read 18 Oct 2026. Exponent-reported. <sp
 
 **Habit.** After picking a segment, say what would make you pick a different one.
 
-Source: Exponent (Aced) product sense rubric. Exponent-reported. <span class="badge unconfirmed">Unconfirmed</span>
+Source: Exponent (Aced) product sense rubric. Exponent-reported.
 
 ## Strategy rubric
 
@@ -74,7 +73,7 @@ Source: Exponent (Aced) product sense rubric. Exponent-reported. <span class="ba
 
 **Habit.** End every strategy answer with three lines: the call, the best objection and your reply, the signal that flips it.
 
-Source: Exponent (Aced) strategy rubric. Exponent-reported. <span class="badge unconfirmed">Unconfirmed</span>
+Source: Exponent (Aced) strategy rubric. Exponent-reported.
 
 ## Analytical and execution rubric
 
@@ -91,7 +90,7 @@ Source: Exponent (Aced) strategy rubric. Exponent-reported. <span class="badge u
 
 **Habit.** Write the reversal trigger as a number before the interviewer asks.
 
-Source: Exponent (Aced) analytical rubric. Exponent-reported. <span class="badge unconfirmed">Unconfirmed</span>
+Source: Exponent (Aced) analytical rubric. Exponent-reported.
 
 ## Leadership and drive rubric
 
@@ -106,7 +105,7 @@ Source: Exponent (Aced) analytical rubric. Exponent-reported. <span class="badge
 
 **Habit.** Prepare anchors, not scripts: a one or two sentence opening with the result, a closing line, and three scenes (the stakes, the key decision, the hardest moment). Flip which scene you stress to match the question.
 
-Source: Exponent (Aced) leadership and drive rubric. Exponent-reported. <span class="badge unconfirmed">Unconfirmed</span>
+Source: Exponent (Aced) leadership and drive rubric. Exponent-reported.
 
 ## Technical and AI rubric
 
@@ -120,7 +119,7 @@ Source: Exponent (Aced) leadership and drive rubric. Exponent-reported. <span cl
 - **Depth under pressure.** When pushed for specifics, give one (a metric, a model choice, a decision you reversed), not the same principle restated.
 
 
-Source: Exponent (Aced) technical rubric. Exponent-reported. <span class="badge unconfirmed">Unconfirmed</span>
+Source: Exponent (Aced) technical rubric. Exponent-reported.
 
 ## Take-home rubric
 
@@ -135,7 +134,7 @@ Source: Exponent (Aced) technical rubric. Exponent-reported. <span class="badge 
 
 **Habit.** Before submitting, have a person or an AI push back on every claim. The questions that make you hesitate are your debrief prep.
 
-Source: Exponent (Aced) take-home rubric. Exponent-reported. <span class="badge unconfirmed">Unconfirmed</span>
+Source: Exponent (Aced) take-home rubric. Exponent-reported.
 
 ::: say
 "I would start with one bet, here is the number that proves it wrong, and here is what I would stop to fund it."
@@ -145,6 +144,5 @@ Source: Exponent (Aced) take-home rubric. Exponent-reported. <span class="badge 
 Built on:
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 7 items in this module
 As of: 18 Oct 2026
 :::

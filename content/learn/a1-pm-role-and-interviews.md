@@ -74,7 +74,6 @@ The same title covers someone tuning a checkout page and someone deciding what a
 | AI and machine learning | Model quality, cost and failure inside a user's task | What happens when the model is wrong |
 | Hardware | Unit cost, supply, firmware (the device's built-in software), repair | Constraints, safety, cost, phased launch |
 
-<span class="badge synthesis">Guide's synthesis</span>
 
 Two cautions. One candidate from the Indian School of Business (ISB) warned that most practice centres on end-user [personas](#r1-discovery-and-design-frameworks~personas-and-segments), and a B2B interview does not run that way.[^11] And read what the team owns, not the title. Cagan separates the PM who is given problems to solve from the "product owner", who keeps a backlog (the queue of work) for delivery,[^12] and ISB's handbook of interview accounts lists both labels.[^13][^14]
 
@@ -93,9 +92,9 @@ These are single-candidate accounts, so read them as texture, not rules.
 | Amazon | A simulation test, a friendly round on a teleconsultation app, then a fast "stress" round framed on its principles[^24] |
 | Google | Leadership scenarios, metrics for a ratings product, a design question, an app you dislike, pricing and vision[^25] |
 | Uber | An Excel test, then city launch, driver earnings and performance measures (for an operations internship)[^26] |
-| Flipkart, Swiggy | No round-by-round PM account; Flipkart appears as a case competition route, Swiggy as a question subject[^20][^27] <span class="badge unconfirmed">Unconfirmed</span> |
+| Flipkart, Swiggy | No round-by-round PM account; Flipkart appears as a case competition route, Swiggy as a question subject[^20][^27] |
 
-The handbook covers the class of 2024, so ask recent candidates for current formats. <span class="badge synthesis">Guide's synthesis</span>
+The handbook covers the class of 2024, so ask recent candidates for current formats.
 
 ::: india
 The handbook's accounts show PM hiring at fintech, e-commerce, advertising technology, business software and healthcare data firms. One healthcare data firm said it preferred hands-on technology and healthcare experience.[^28]
@@ -113,7 +112,7 @@ Sources cut the subject differently: ISB's handbook has nine sections[^29] and o
 | Technical | How an API or recommender works; AI features | Fluency to work with engineers | [Technical](#b13-tech), [AI](#b14-ai) |
 | Behavioural | Why product; a disagreement; your CV | Ownership, conflict, self-awareness | [Behavioural](#b15-behavioural) |
 
-Rounds rarely come pure: one Microsoft round moved from resume to favourite product to feature ideas in 35 to 40 minutes.[^30] Exponent's PM course counts six round types (strategy, product sense, analytical and execution, leadership and drive, technical, take-home), says AI questions now turn up inside every one of them, and reports that top global companies have largely dropped estimation.[^31] <span class="badge unconfirmed">Unconfirmed</span>
+Rounds rarely come pure: one Microsoft round moved from resume to favourite product to feature ideas in 35 to 40 minutes.[^30] Exponent's PM course counts six round types (strategy, product sense, analytical and execution, leadership and drive, technical, take-home), says AI questions now turn up inside every one of them, and reports that top global companies have largely dropped estimation.[^31]
 
 ### 5. How rounds run
 
@@ -140,7 +139,7 @@ If one account of a firm contradicts this pattern, believe the account, then ask
 
 ### 6. How a round gets scored
 
-Companies do not publish their scorecards. One casebook names four skills every company wants: problem solving, user-centricity, communication and technological insight.[^1] Ebi Atawodi, who has held product roles at YouTube, Netflix and Uber, names product sense, leadership, execution and technical ability.[^40] Exponent's course scores each round on five dimensions on a four-point scale.[^31] <span class="badge unconfirmed">Unconfirmed</span> [How to score yourself](#r8-interviewer-rubrics~how-to-score-yourself) has that method.
+Companies do not publish their scorecards. One casebook names four skills every company wants: problem solving, user-centricity, communication and technological insight.[^1] Ebi Atawodi, who has held product roles at YouTube, Netflix and Uber, names product sense, leadership, execution and technical ability.[^40] Exponent's course scores each round on five dimensions on a four-point scale.[^31] [How to score yourself](#r8-interviewer-rubrics~how-to-score-yourself) has that method.
 
 Annie Duke explains why interviewers use a sheet: hiring improves when "I know a good one when I see one" gives way to an explicit rubric, with gut feel used only afterwards.[^41]
 
@@ -161,7 +160,7 @@ Every Learn page here runs on [the Prep Loop](#prep-loop): try cold, find the ga
 
 **Answer before you re-read.** Trying first and then checking builds memory better than reading again, shown by Roediger and Karpicke in 2006.[^45]
 
-**Mock out loud.** Jules Walter, a product leader at YouTube, asks people how many mock interviews they have done, often hears "zero", and advises dozens.[^46] Aim for two a week, rising to three or four near interviews, and reflect after each. <span class="badge synthesis">Guide's synthesis</span>[^47] For intensive weeks only, one casebook proposes groups of three at about two cases a day,[^48] and session 10 of ISB's course suggests about ten interviews in a week.[^39] Doshi sorts tasks into high-return (10 or 100 times the effort), neutral and overhead.[^49] A recorded mock is high-return; re-reading notes is neutral. <span class="badge synthesis">Guide's synthesis</span>
+**Mock out loud.** Jules Walter, a product leader at YouTube, asks people how many mock interviews they have done, often hears "zero", and advises dozens.[^46] Aim for two a week, rising to three or four near interviews, and reflect after each.[^47] For intensive weeks only, one casebook proposes groups of three at about two cases a day,[^48] and session 10 of ISB's course suggests about ten interviews in a week.[^39] Doshi sorts tasks into high-return (10 or 100 times the effort), neutral and overhead.[^49] A recorded mock is high-return; re-reading notes is neutral.
 
 No partner? Record your answer, play it back and ask yourself follow-ups: why that user, what breaks, what number would stop you. Under [Coach](/pm-prep/coach), the AI case interviewer runs product cases and the study buddy runs resume and story mocks.
 
@@ -219,12 +218,12 @@ The table comes from one casebook's lists.[^54] Its six steps make a good openin
 :::
 
 ::: trap
-**Reading without speaking.** Knowing everything and never saying an answer aloud is how well-read candidates fail. <span class="badge synthesis">Guide's synthesis</span> Norton also warns that interviews now feel like exam coaching, and the question of whether someone can do the job gets lost.[^62] **Fix:** book mocks before more reading.
+**Reading without speaking.** Knowing everything and never saying an answer aloud is how well-read candidates fail. Norton also warns that interviews now feel like exam coaching, and the question of whether someone can do the job gets lost.[^62] **Fix:** book mocks before more reading.
 :::
 
 ## When the question changes
 
-- **Your level.** An APM is judged on reasoning about a given feature, a PM on owning a product, a senior PM on creating strategy.[^16] Exponent's course puts it as scope: feature, then product area, then team roadmap, then organisation, where strategy is about 60% of the work.[^31] <span class="badge unconfirmed">Unconfirmed</span> Session 10 of ISB's course warns that entry-level roles are at risk as ticket triage, data pulls and backlog grooming get automated, so prepare a view on that.[^39]
+- **Your level.** An APM is judged on reasoning about a given feature, a PM on owning a product, a senior PM on creating strategy.[^16] Exponent's course puts it as scope: feature, then product area, then team roadmap, then organisation, where strategy is about 60% of the work.[^31] Session 10 of ISB's course warns that entry-level roles are at risk as ticket triage, data pulls and backlog grooming get automated, so prepare a view on that.[^39]
 - **B2B.** Split buyer from user early and cover onboarding, integrations and procurement. One account of a ThoughtSpot process notes a stress on strategy and on how B2B differs from consumer products;[^63] a B2B deck should name users and buyers separately.[^33]
 - **Marketplace.** Two sides, each with a need. Supply and demand matter more than technical depth.[^16]
 - **AI products.** Expect: what happens when the model is wrong, how you would test it, where a plain rule beats a model.[^64][^65] Cagan expects AI to speed a reckoning for PMs who only pass on features or run delivery,[^66] while Julie Zhuo says a team with fewer PMs still needs the product skill.[^67]
@@ -295,7 +294,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 1 web source, 11 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 18 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

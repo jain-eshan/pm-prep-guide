@@ -19,7 +19,7 @@ tags: [industry-playbook, social-and-creator]
 Read this before any interview about Instagram, WhatsApp, LinkedIn, Snapchat, ShareChat or a dating or creator app. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -68,7 +68,7 @@ The one sentence to remember: **a feed earns when it holds a person longer, and 
 | [Reddit](#i08-social-messaging-creator-companies~short-cards) | Ads and data licences | 130.3 million daily users, $895 million revenue, Jul to Sep 2026[^7] | Communities | Small against Meta |
 | Match Group ([Tinder](#i08-social-messaging-creator-companies~short-cards), [Hinge](#i08-social-messaging-creator-companies~short-cards)) | Subscriptions | $891 million revenue, payers down 5%, Jul to Sep 2026[^5] | Hinge growing | Tinder shrinking; success loses customers |
 | [ShareChat and Moj](#i08-social-messaging-creator-companies~sharechat-and-moj) | Ads in Indian languages | About 150 million monthly users, company figure, Jul 2026[^12] | Local languages | Small next to Reels and Shorts |
-| [X](#i08-social-messaging-creator-companies~x-twitter) | Ads and Premium | About 550 million users, company figure, Mar 2026[^13] <span class="badge unconfirmed">Unconfirmed</span> | Real-time text | Ad revenue unclear and Threads is ahead on mobile |
+| [X](#i08-social-messaging-creator-companies~x-twitter) | Ads and Premium | About 550 million users, company figure, Mar 2026[^13] | Real-time text | Ad revenue unclear and Threads is ahead on mobile |
 
 Full breakdowns: [Instagram](#i08-social-messaging-creator-companies~instagram), [WhatsApp](#i08-social-messaging-creator-companies~whatsapp), [LinkedIn](#i08-social-messaging-creator-companies~linkedin), [X](#i08-social-messaging-creator-companies~x-twitter), [Snapchat](#i08-social-messaging-creator-companies~snapchat), [TikTok](#i08-social-messaging-creator-companies~tiktok) and [ShareChat and Moj](#i08-social-messaging-creator-companies~sharechat-and-moj). [Short cards](#i08-social-messaging-creator-companies~short-cards) for 13 more.
 
@@ -140,7 +140,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 19 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 7 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

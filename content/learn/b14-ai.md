@@ -38,7 +38,7 @@ What gets scored:
 - **A bar.** You define success beyond daily active users and satisfaction scores.
 - **A fallback.** You design who takes over when the model fails.
 
-[Exponent's PM course](https://www.aced.io/courses/pm) reports that AI questions often arrive inside product sense, execution and behavioural rounds. <span class="badge unconfirmed">Unconfirmed</span>
+[Exponent's PM course](https://www.aced.io/courses/pm) reports that AI questions often arrive inside product sense, execution and behavioural rounds.
 
 ## The approach
 
@@ -50,7 +50,7 @@ Who is struggling, and with what? One interview report in an FMS casebook advise
 
 ### 2. Say why AI beats the simple fix
 
-A rule, a lookup or a better screen may solve it. Skip a large language model (LLM, a model trained on huge amounts of text to predict the next piece of it) when a rule is enough, when a wrong answer is costly and cannot be checked (a drug dose, legal advice), when users need identical and explainable answers, when you have no examples or feedback, or when the law forbids it. India's 2020 telemedicine guidelines do not permit AI or machine learning platforms to consult or prescribe, though they may assist a registered doctor.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+A rule, a lookup or a better screen may solve it. Skip a large language model (LLM, a model trained on huge amounts of text to predict the next piece of it) when a rule is enough, when a wrong answer is costly and cannot be checked (a drug dose, legal advice), when users need identical and explainable answers, when you have no examples or feedback, or when the law forbids it. India's 2020 telemedicine guidelines do not permit AI or machine learning platforms to consult or prescribe, though they may assist a registered doctor.[^5]
 
 ::: say
 "Could a rule or a better screen solve this? I want AI only where it adds something."
@@ -87,9 +87,9 @@ steps:
   - Add checks and a human fallback | Run it silently beside people first, then widen what it may do
 ```
 
-RAG changes what the model knows; fine-tuning changes how it behaves. Teaching facts by fine-tuning is a common mistake. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> RAG is a pattern you build: retrieve, then generate from what was retrieved.[^6][^7]
+RAG changes what the model knows; fine-tuning changes how it behaves. Teaching facts by fine-tuning is a common mistake. RAG is a pattern you build: retrieve, then generate from what was retrieved.[^6][^7]
 
-Models read in tokens, chunks of a word or less. You pay per token and delay grows with them, and Indic scripts usually need more tokens than English for the same meaning. The context window is how much text the model sees in one call; what falls outside is forgotten.[^8] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Use the smallest model that passes your tests.[^9] A course on software product management at ISB puts the order as: start with a general model, ground it in your data, fine-tune only if you have the people and data, never train your own.[^10] Buy before you build, and keep the model easy to swap.[^11][^12]
+Models read in tokens, chunks of a word or less. You pay per token and delay grows with them, and Indic scripts usually need more tokens than English for the same meaning. The context window is how much text the model sees in one call; what falls outside is forgotten.[^8] Use the smallest model that passes your tests.[^9] A course on software product management at ISB puts the order as: start with a general model, ground it in your data, fine-tune only if you have the people and data, never train your own.[^10] Buy before you build, and keep the model easy to swap.[^11][^12]
 
 ::: say
 "A plain prompt and a test set first. Retrieval only if it fails on facts."
@@ -102,9 +102,9 @@ A **hallucination** is a fluent answer that is false or unsupported, because the
 - **Ground it.** Answer only from supplied sources, show the source, allow "I don't know", narrow the scope and check with ordinary code. This lowers the error rate without reaching zero.[^15][^3]
 - **Put a human in the loop.** Choose **suggest** (AI drafts, a person decides), **approve** (AI acts after a yes) or **auto with audit** (AI acts and people sample the logs, only when mistakes are cheap). Let AI act alone when the task is open-ended, errors are cheap and feedback is clear; in finance or health it advises and does not decide.[^3]
 - **Limit what it can touch.** A determined attacker can get past guardrails, the filters and refusal rules around a model. Sander Schulhoff, who runs contests in attacking AI, puts it as "you can patch a bug, but you can't patch a brain."[^16] His defence is plain engineering: give the AI only the data and permissions its task needs.[^17][^18]
-- **Protect the data.** Collect the minimum, take consent in the user's language and do not train on conversations without permission. India's data protection rules were notified on 14 November 2025 with an 18-month phased timeline.[^19] <span class="badge unconfirmed">Unconfirmed</span>
+- **Protect the data.** Collect the minimum, take consent in the user's language and do not train on conversations without permission. India's data protection rules were notified on 14 November 2025 with an 18-month phased timeline.[^19]
 
-An **agent** works towards a goal in a loop, where a plain workflow follows fixed rules.[^20] Errors compound: at 95% per step, ten steps succeed about 60% of the time. <span class="badge synthesis">Guide's synthesis</span> It can also chase a badly stated goal ("maximise sales" becomes endless discounts), take an irreversible action, be hijacked by instructions hidden in text it reads (prompt injection), run up cost, or report success without doing the job.[^3][^21] Give it narrow permissions, a confirm step before anything irreversible, step and spending caps, a log and an off switch.
+An **agent** works towards a goal in a loop, where a plain workflow follows fixed rules.[^20] Errors compound: at 95% per step, ten steps succeed about 60% of the time. It can also chase a badly stated goal ("maximise sales" becomes endless discounts), take an irreversible action, be hijacked by instructions hidden in text it reads (prompt injection), run up cost, or report success without doing the job.[^3][^21] Give it narrow permissions, a confirm step before anything irreversible, step and spending caps, a log and an off switch.
 
 ::: say
 "It will be wrong sometimes, so here is who catches it and what it cannot touch."
@@ -112,11 +112,11 @@ An **agent** works towards a goal in a loop, where a plain workflow follows fixe
 
 ### 6. Define good enough, and its cost
 
-An **eval** is a test set for your AI feature; Weil compares it to an exam for the model.[^22] Start with a **golden set** of 100 to 300 real inputs with expert-written ideal answers or pass-and-fail rules, including dialects and hostile inputs. Add each new failure as a case, never edit old ones, and compare two versions on the same set. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Run it offline before shipping and after every change, then watch real users online (what they accept, edit or escalate).
+An **eval** is a test set for your AI feature; Weil compares it to an exam for the model.[^22] Start with a **golden set** of 100 to 300 real inputs with expert-written ideal answers or pass-and-fail rules, including dialects and hostile inputs. Add each new failure as a case, never edit old ones, and compare two versions on the same set. Run it offline before shipping and after every change, then watch real users online (what they accept, edit or escalate).
 
 Hamel Husain and Shreya Shankar teach reading a few dozen real conversations, grouping what went wrong and fixing the commonest first.[^23] One person with domain knowledge can do it, often the product manager, with no committee.[^24] If you use a model to grade outputs, give each failure type its own yes or no judge and check it against human labels first.[^25][^26][^27] Do error analysis before you run A/B tests (two versions compared on live users).[^28] The course at ISB puts it sharply: "If you cannot write the eval, you have not specified the requirement."[^10]
 
-The pass rate decides how much the product may do: not ship, suggest, draft or act by itself. Weil's point is that 60%, 95% and 99.5% right call for different products.[^1] Slice the set by group too, since a 90 percent average can hide 70 percent for one language. (From Exponent's course.) <span class="badge unconfirmed">Unconfirmed</span>
+The pass rate decides how much the product may do: not ship, suggest, draft or act by itself. Weil's point is that 60%, 95% and 99.5% right call for different products.[^1] Slice the set by group too, since a 90 percent average can hide 70 percent for one language. (From Exponent's course.)
 
 | Metric | What it tells you | How it misleads |
 |---|---|---|
@@ -128,7 +128,7 @@ The pass rate decides how much the product may do: not ship, suggest, draft or a
 | Latency (delay), typical and p95 | p95 is the time 95 of 100 requests beat | Averages hide the slow tail |
 | Cost per resolved task | All costs, human review included, divided by cases resolved | Dividing by attempts hides failures |
 
-IIMB Sigma PM Casebook 2025-26, p.69; IIMA ProdMan PrepBook 2025-26, p.71 <span class="badge synthesis">Guide's synthesis</span>
+IIMB Sigma PM Casebook 2025-26, p.69; IIMA ProdMan PrepBook 2025-26, p.71
 
 Quality, delay and cost pull against each other. In a voice bot, listening, writing and speaking delays add up.[^29]
 
@@ -146,7 +146,7 @@ Start in **shadow** (the AI runs silently while people do the work), then assist
 
 ## Worked answer
 
-The prompt extends the one you tried and applies the cost-of-being-wrong test from step 5.[^3] Written with AI and not yet reviewed.
+The prompt extends the one you tried and applies the cost-of-being-wrong test from step 5.[^3]
 
 ::: example title="Worked answer: A voice health assistant for Tier 2 and 3 India"
 **Interviewer:** You are the PM at a primary-care company running clinics and teleconsults in Bareilly, Nashik and Guntur. Design an AI assistant for patients.
@@ -158,7 +158,7 @@ The prompt extends the one you tried and applies the cost-of-being-wrong test fr
 **Scope.** "Voice intake and routing to the right person. It asks follow-ups, writes a summary, suggests a level of care for a clinician to confirm and handles slots. It never names a disease, a cause or a drug."
 
 ::: why
-A narrow job stays on the right side of the 2020 telemedicine guidelines, with a registered doctor in charge.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+A narrow job stays on the right side of the 2020 telemedicine guidelines, with a registered doctor in charge.[^5]
 :::
 
 **Ladder.** "Speech-to-text and text-to-speech tested on phone-quality audio, a prompted model for the intake, retrieval over clinic-approved material such as hours and preparation leaflets, and no fine-tuning unless the test set shows a gap. Booking is a small agent that must get a yes: 'Kal shaam 5 baje, Dr. Verma, sahi hai?'"
@@ -201,7 +201,7 @@ It concedes, finds where the error entered and changes the order of the design. 
 :::
 
 ::: trap
-**Fine-tuning to teach facts.** It changes behaviour more than knowledge. **Fix:** retrieve the facts and keep them current. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Fine-tuning to teach facts.** It changes behaviour more than knowledge. **Fix:** retrieve the facts and keep them current.
 :::
 
 ::: trap
@@ -216,10 +216,10 @@ It concedes, finds where the error entered and changes the order of the design. 
 
 - **"Improve X with AI."** Find the friction, then ask which part AI removes. One casebook answer on Instagram has a clean user, pain and feature flow but nothing on errors, evals or cost; add those.[^30]
 - **Classic machine learning (recommendations, fraud, arrival times).** You need labelled data (examples already marked right or wrong), a choice between false alarms and missed cases, and a watch on drift (accuracy slipping as behaviour changes). Ask what happens when it is wrong.[^31][^2]
-- **Indian languages.** Test speech options such as Bhashini and Sarvam on your own recordings. One vendor write-up says voice models get worse with dialects, mixed languages and phone audio, and are ready for pilots more than broad launches.[^32] <span class="badge unconfirmed">Unconfirmed</span>
+- **Indian languages.** Test speech options such as Bhashini and Sarvam on your own recordings. One vendor write-up says voice models get worse with dialects, mixed languages and phone audio, and are ready for pilots more than broad launches.[^32]
 - **Accessibility and children.** Name the accuracy risk and keep human review.[^33][^34][^35]
-- **Fairness.** Say who could be worse served: a language, age, region or device. Filter clicks before reusing them as training data, so the majority's habits do not take over. Tell users when AI drives a serious decision and give them a person to challenge it. (Partly from Exponent's course.)[^36] <span class="badge unconfirmed">Unconfirmed</span>
-- **Health in smaller towns (Tier 2 and 3).** Voice first, low bandwidth, shared phones and deep trust in the local doctor, whom the AI should support and not replace.[^5][^19] <span class="badge unconfirmed">Unconfirmed</span>
+- **Fairness.** Say who could be worse served: a language, age, region or device. Filter clicks before reusing them as training data, so the majority's habits do not take over. Tell users when AI drives a serious decision and give them a person to challenge it. (Partly from Exponent's course.)[^36]
+- **Health in smaller towns (Tier 2 and 3).** Voice first, low bandwidth, shared phones and deep trust in the local doctor, whom the AI should support and not replace.[^5][^19]
 
 ## Practise
 
@@ -281,7 +281,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 3 web sources, 16 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 12 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

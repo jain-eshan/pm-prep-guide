@@ -20,7 +20,7 @@ tags: [industry-playbook, ai-products]
 Part of the [Consumer AI](#i10-consumer-ai) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -46,7 +46,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 1 web source, 6 podcast moments, 4 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 9 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

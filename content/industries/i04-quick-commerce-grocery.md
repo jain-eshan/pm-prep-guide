@@ -19,7 +19,7 @@ tags: [industry-playbook, quick-commerce]
 Read this before any interview at a quick commerce company, or any case about dark stores, late orders or delivery fees. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -71,7 +71,7 @@ The break-even is one line of arithmetic. With fixed cost F per store per day an
 
 Full breakdowns: [Blinkit](#i04-quick-commerce-grocery-companies~blinkit), [Swiggy Instamart](#i04-quick-commerce-grocery-companies~swiggy-instamart), [Zepto](#i04-quick-commerce-grocery-companies~zepto) and [BigBasket](#i04-quick-commerce-grocery-companies~bigbasket). [Short cards](#i04-quick-commerce-grocery-companies~short-cards) for 9 more.
 
-Blinkit is the leader on every operating measure. Splitting FY26 orders among the three specialists gives Blinkit about 47%, Zepto 33% and Instamart 21%, calculated from company figures and not a market share study.[^11] <span class="badge unconfirmed">Unconfirmed</span> No independent value share for the September 2026 quarter was found.
+Blinkit is the leader on every operating measure. Splitting FY26 orders among the three specialists gives Blinkit about 47%, Zepto 33% and Instamart 21%, calculated from company figures and not a market share study.[^11] No independent value share for the September 2026 quarter was found.
 
 ## What PMs here worry about
 
@@ -140,7 +140,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 15 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 3 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

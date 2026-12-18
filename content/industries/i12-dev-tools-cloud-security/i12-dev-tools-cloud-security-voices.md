@@ -20,8 +20,7 @@ tags: [industry-playbook, developer-tools-and-cloud]
 Part of the [Dev tools, cloud and security](#i12-dev-tools-cloud-security) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers near the top of this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -34,7 +33,7 @@ Eight people who run or build the products in this module, with what they said, 
 
 3. **Amjad Masad (Replit, 28:44 in the Nov 2024 episode) and Anton Osika (Lovable, 16:45 in the Mar 2025 episode). Lenny's Podcast.** Masad says Replit hides the cloud from users but runs on Google Cloud behind the scenes. Osika says Lovable apps deploy in one click onto Cloudflare, with the backend on Supabase. The point for a PM: vibe-coding tools are demand aggregators sitting on top of hyperscaler and edge clouds, so their growth feeds Google Cloud, Cloudflare and Supabase without those firms owning the user.[^3][^4]
 
-4. **Satya Nadella, Microsoft CEO. FY27 Q1 earnings call, 28 Oct 2026 (transcript page).** He said agents now open more than a third of pull requests on GitHub, with agent-generated PRs up 6x in six months, and that Microsoft added 24 data centres across five continents in the quarter. CFO Amy Hood said Azure grew 48% and that demand still exceeds supply. Affects: Microsoft (Azure, GitHub, Copilot). The wording of the transcript page was not cross-checked against the Microsoft IR site, so treat exact phrasing as ` <span class="badge unconfirmed">Unconfirmed</span>` and use the numbers only with a second source.[^5]
+4. **Satya Nadella, Microsoft CEO. FY27 Q1 earnings call, 28 Oct 2026 (transcript page).** He said agents now open more than a third of pull requests on GitHub, with agent-generated PRs up 6x in six months, and that Microsoft added 24 data centres across five continents in the quarter. CFO Amy Hood said Azure grew 48% and that demand still exceeds supply. Affects: Microsoft (Azure, GitHub, Copilot). The wording of the transcript page was not cross-checked against the Microsoft IR site, so treat exact phrasing as and use the numbers only with a second source.[^5]
 
 5. **Thomas Kurian, Google Cloud CEO. CNBC interview, 23 Jul 2026 (reported by Stocktwits).** Kurian said Google would rent outside capacity for a few quarters to bring customers in and bridge them until its own capacity is ready, accepting a margin hit, and that existing customers spend about 50% above their commitments. The same report gives Google Cloud Q2 revenue of $24.8 billion, up 82%, and a 2026 capex guide of $195 to $205 billion. Affects: Google Cloud. Secondary source; confirm figures against the Alphabet release.[^6]
 
@@ -56,7 +55,6 @@ Eight people who run or build the products in this module, with what they said, 
 Built on:
 - ISB BTC Handbook 2026
 Cited: 7 web sources, 6 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 11 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 Part of the [Retail, FMCG and supply chain](#i23-retail-fmcg-supply-chain) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Model P&Ls
@@ -93,7 +93,7 @@ Unit and base: Rs 100 of consolidated revenue, which was Rs 19,644 crore in the 
 |---|---|---|---|---|
 | **Revenue from operations** | **Rs 100.00** | **100.0%** | Bills x average bill; same-store growth plus new-store maturity | Consolidated Rs 19,644 crore, up 17.8%; standalone Rs 19,206 crore, up 18.4%; like-for-like growth 9.5%[^3][^4] |
 | Cost of goods sold | -Rs 85.07 | -85.1% | Purchase price from suppliers, mostly staples, FMCG and general merchandise; DMart pays vendors in about 11 days and takes a 2% to 3% price benefit | Rs 16,712 crore[^3]; 11-day payment cycle and 2% to 3% vendor price benefit[^14] |
-| **Gross profit** | **Rs 14.93** | **14.9%** | Revenue x gross margin; set by the low-price promise, so it moves in basis points | Gross margin 14.9%, down 15 bps on a year[^3]; ICICI Securities shows 14.1% for the standalone entity and the two do not reconcile[^15] <span class="badge unconfirmed">Unconfirmed</span> |
+| **Gross profit** | **Rs 14.93** | **14.9%** | Revenue x gross margin; set by the low-price promise, so it moves in basis points | Gross margin 14.9%, down 15 bps on a year[^3]; ICICI Securities shows 14.1% for the standalone entity and the two do not reconcile[^15] |
 | Employees | -Rs 2.28 | -2.3% | Store headcount x wage; a step cost per store, so it falls as a share when each store sells more | Rs 447 crore, up 18.7%[^3] |
 | Other expenses (power, repairs, logistics, store running) | -Rs 5.56 | -5.6% | Electricity, maintenance, packing, transport from distribution centres; semi-fixed per store | Rs 1,092 crore, up 18.3%[^3] |
 | **EBITDA** | **Rs 7.09** | **7.1%** | Gross profit less staff and store running cost | EBITDA Rs 1,393 crore, 7.1% (standalone 7.3% against 7.6% a year ago)[^3][^4] |
@@ -206,7 +206,7 @@ How the parcel networks compare, as a share of revenue:
 | Depreciation | In other costs | Not disclosed in the source read | 11.0% on Rs 1,456 Cr (calculated)[^25] |
 | Bottom line | Net profit 1.3% (Rs 41 Cr)[^23] | Adjusted EBITDA 5.0%, net profit 4.4%[^24] | Net loss Rs 26 Cr, 0.2% (calculated)[^25] |
 
-Ekart is a captive network whose parent is also its biggest customer, so its price is a transfer price and its small loss says little about what an open market would pay (an inference) <span class="badge unconfirmed">Unconfirmed</span>. Shadowfax's revenue per order sits close to Delhivery's per shipment, but the two count different things (an order may hold several items, a shipment is one parcel), so compare the margin and not the rupee figure (an inference) <span class="badge unconfirmed">Unconfirmed</span>.
+Ekart is a captive network whose parent is also its biggest customer, so its price is a transfer price and its small loss says little about what an open market would pay (an inference). Shadowfax's revenue per order sits close to Delhivery's per shipment, but the two count different things (an order may hold several items, a shipment is one parcel), so compare the margin and not the rupee figure (an inference).
 
 **Cost and revenue functions.**
 - Cost per parcel = (line-haul cost per trip / parcels per trip) + (hub cost per day / parcels sorted per day) + (courier cost per day / parcels delivered per courier per day). Line haul and hub costs are step costs that fall per parcel as trucks and sorters fill; the courier line is nearly linear in volume until density rises, so first and last mile fall slowest (assumption).
@@ -218,7 +218,7 @@ Ekart is a captive network whose parent is also its biggest customer, so its pri
 - Falling yield: revenue per shipment fell about 8% while shipments grew 32% (calculated), because volume came from lighter, lower-priced parcels and large accounts. The revenue line hurts and the shipper gains; a case that says "volume is up" needs the price per parcel next to it.
 - Integration cost: Delhivery booked Rs 90 Cr of temporary Ecom Express costs in Q2 FY26 and Rs 17 Cr in Q1 FY27, nil in Q2 FY27[^22]. Duplicate hubs and people sit in the employee and other-cost lines until they are closed.
 - New businesses: the new-initiatives segment lost Rs 35 Cr of adjusted EBITDA on Rs 49 Cr of revenue in the quarter[^20]. Investment in quick delivery and direct services is paid for by the parcel margin.
-- Concentration: a large marketplace that builds its own network (Ekart, Valmo) moves volume in one decision; Meesho's shift toward Valmo is an example, to be checked <span class="badge unconfirmed">Unconfirmed</span>. The line hit is revenue and fill rate.
+- Concentration: a large marketplace that builds its own network (Ekart, Valmo) moves volume in one decision; Meesho's shift toward Valmo is an example, to be checked. The line hit is revenue and fill rate.
 - Returns and cash on delivery: a parcel refused at the door pays freight twice and earns once (an inference). The seller and the courier carry it; the shipper feels it as a return-to-origin charge.
 - Peak load: festive-season parcels need temporary labour and trucks that sit idle after, which lifts cost per parcel in the quarter (assumption).
 
@@ -234,7 +234,7 @@ Ekart is a captive network whose parent is also its biggest customer, so its pri
 
 **A trucking marketplace books the whole fare as revenue and pays almost 88% of it straight back to the owner-driver, so its P&L is a 12% take rate minus the people and ads needed to find loads; Porter turned that into Rs 229 Cr of profit in FY26 because revenue grew 54% while employee cost rose 14%.**
 
-Unit and base: one trip, billed at an assumed Rs 700 (assumption, a mid-size intra-city goods trip; Porter does not disclose the average trip value[^27]). Lines are shown as a share of the billed amount, which is Porter's reported operating revenue of Rs 6,650 Cr in FY26[^28]. The accounts appear to book the gross fare because "fleet operator costs" are a large expense line; the source does not say so, so treat it as an inference <span class="badge unconfirmed">Unconfirmed</span>. Representative per-unit numbers rescaled from company filings, not their accounts.
+Unit and base: one trip, billed at an assumed Rs 700 (assumption, a mid-size intra-city goods trip; Porter does not disclose the average trip value[^27]). Lines are shown as a share of the billed amount, which is Porter's reported operating revenue of Rs 6,650 Cr in FY26[^28]. The accounts appear to book the gross fare because "fleet operator costs" are a large expense line; the source does not say so, so treat it as an inference. Representative per-unit numbers rescaled from company filings, not their accounts.
 
 | Line | Per trip (Rs) | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
@@ -245,7 +245,7 @@ Unit and base: one trip, billed at an assumed Rs 700 (assumption, a mid-size int
 | Other costs | 24.22 | 3.5% | Payment charges, insurance, cloud, rent, other overheads | Balancing figure: total expenses Rs 6,505.4 Cr less the three lines above, Rs 229.8 Cr (calculated)[^28] |
 | **Operating result** | **15.19** | **2.2%** | Revenue less the four cost lines | Rs 6,650 Cr less Rs 6,505.4 Cr (calculated)[^28] |
 | Other income | 5.11 | 0.7% | Interest on cash raised in the Series F | Rs 48.4 Cr[^28] |
-| Tax and other items | 3.78 | 0.5% | Reconciling item between the pre-tax sum and the reported profit; the source does not explain it | Rs 229 Cr reported profit less Rs 192.6 Cr by this sum, about Rs 36 Cr (calculated)[^28] <span class="badge unconfirmed">Unconfirmed</span> |
+| Tax and other items | 3.78 | 0.5% | Reconciling item between the pre-tax sum and the reported profit; the source does not explain it | Rs 229 Cr reported profit less Rs 192.6 Cr by this sum, about Rs 36 Cr (calculated)[^28] |
 | **Net profit** | **24.08** | **3.4%** | Sum of the lines above | Rs 229 Cr on Rs 6,650 Cr (calculated)[^28] |
 
 <figure class="chart"><figcaption><b>Trucking marketplace: billed amount to net profit (Rs per Rs 100 billed, one trip at an assumed Rs 700)</b> <em>Rs</em><span class="cs"> Representative unit P&L, not company accounts: Porter FY26 (year to March 2026) ratios applied to one trip at an assumed Rs 700 billed; other costs are the balancing figure and the reported revenue appears to be the gross billed amount (calculated and inference). As of 21 Nov 2026. Anchors:[^28]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Trucking marketplace: billed amount to net profit (Rs per Rs 100 billed, one trip at an assumed Rs 700) (Rs)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">0.00</text><line class="g" x1="52" x2="662" y1="195.0" y2="195.0"/><text class="ax" x="46" y="199.0" text-anchor="end">25.00</text><line class="g" x1="52" x2="662" y1="136.0" y2="136.0"/><text class="ax" x="46" y="140.0" text-anchor="end">50.00</text><line class="g" x1="52" x2="662" y1="77.0" y2="77.0"/><text class="ax" x="46" y="81.0" text-anchor="end">75.00</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">100.00</text><rect class="bar s1" x="61.5" y="18.0" width="48.8" height="236.0"/><text class="vl" x="85.9" y="14.0" text-anchor="middle">100.00</text><text class="ax" x="89.9" y="268" text-anchor="end" transform="rotate(-35 89.9 268)">Billed amount</text><rect class="bar s2" x="129.3" y="18.0" width="48.8" height="207.6"/><text class="vl" x="153.7" y="14.0" text-anchor="middle">-87.96</text><text class="ax" x="157.7" y="268" text-anchor="end" transform="rotate(-35 157.7 268)">Driver payout</text><rect class="bar s2" x="197.0" y="225.6" width="48.8" height="11.5"/><text class="vl" x="221.4" y="221.6" text-anchor="middle">-4.87</text><text class="ax" x="225.4" y="268" text-anchor="end" transform="rotate(-35 225.4 268)">Employees</text><rect class="bar s2" x="264.8" y="237.1" width="48.8" height="3.6"/><text class="vl" x="289.2" y="233.1" text-anchor="middle">-1.54</text><text class="ax" x="293.2" y="268" text-anchor="end" transform="rotate(-35 293.2 268)">Advertising</text><rect class="bar s2" x="332.6" y="240.7" width="48.8" height="8.2"/><text class="vl" x="357.0" y="236.7" text-anchor="middle">-3.46</text><text class="ax" x="361.0" y="268" text-anchor="end" transform="rotate(-35 361.0 268)">Other costs</text><rect class="bar s1" x="400.4" y="248.9" width="48.8" height="5.1"/><text class="vl" x="424.8" y="244.9" text-anchor="middle">2.17</text><text class="ax" x="428.8" y="268" text-anchor="end" transform="rotate(-35 428.8 268)">Operating result</text><rect class="bar s3" x="468.2" y="247.2" width="48.8" height="1.7"/><text class="vl" x="492.6" y="243.2" text-anchor="middle">0.73</text><text class="ax" x="496.6" y="268" text-anchor="end" transform="rotate(-35 496.6 268)">Other income</text><rect class="bar s3" x="535.9" y="245.9" width="48.8" height="1.3"/><text class="vl" x="560.3" y="241.9" text-anchor="middle">0.54</text><text class="ax" x="564.3" y="268" text-anchor="end" transform="rotate(-35 564.3 268)">Tax, other items</text><rect class="bar s1" x="603.7" y="245.9" width="48.8" height="8.1"/><text class="vl" x="628.1" y="241.9" text-anchor="middle">3.44</text><text class="ax" x="632.1" y="268" text-anchor="end" transform="rotate(-35 632.1 268)">Net profit</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
@@ -259,11 +259,11 @@ How the two trucking models compare:
 | Line | Porter (marketplace on the whole fare) | Blackbuck (software and services to truckers) |
 |---|---|---|
 | Revenue basis | Whole fare, Rs 6,650 Cr in FY26[^28] | Subscriptions and commissions, Rs 235.33 Cr in Q2 FY27[^30] |
-| Largest cost | Driver payout, 88.0% (calculated) | Employees and manpower services (Q2 FY27, the source gives Rs 160.2 Cr and Rs 153.3 Cr and does not say how they overlap)[^30] <span class="badge unconfirmed">Unconfirmed</span> |
+| Largest cost | Driver payout, 88.0% (calculated) | Employees and manpower services (Q2 FY27, the source gives Rs 160.2 Cr and Rs 153.3 Cr and does not say how they overlap)[^30] |
 | Bottom line | Net profit 3.4% (calculated) | Net profit Rs 41.4 Cr, 17.6%; adjusted EBITDA Rs 55.04 Cr, 23.4% (calculated)[^30] |
 | Growth engine | Trips and new vehicle classes | Loads classifieds, SuperLoads and vehicle finance, Rs 73.94 Cr, up 166%[^30] |
 
-The margins are not comparable: a 3.4% net margin on the whole fare and a 17.6% margin on a services-only revenue base can sit on similar rupee profit per load (an inference) <span class="badge unconfirmed">Unconfirmed</span>.
+The margins are not comparable: a 3.4% net margin on the whole fare and a 17.6% margin on a services-only revenue base can sit on similar rupee profit per load (an inference).
 
 **Cost and revenue functions.**
 - Platform revenue per trip = billed fare x (1 - driver payout share). At a 12% share, a Rs 700 trip leaves about Rs 84 before people and ads (calculated). Each point of take rate is Rs 7 a trip and about Rs 66.5 Cr a year on FY26 revenue (calculated).
@@ -274,9 +274,9 @@ The margins are not comparable: a 3.4% net margin on the whole fare and a 17.6% 
 **Where it leaks.**
 - Take-rate compression: the realised share fell from 14.6% to 12.0% in a year (calculated). The platform line shrinks when it adds incentives to keep drivers, and the driver gains.
 - Disintermediation: a repeat shipper and a driver who have met once can trade directly, so the platform loses the trip. The line hit is revenue; the shipper saves the 12%.
-- Empty returns: the truck often drives back with no load, so the owner-driver's real income per kilometre is lower than the fare suggests (an inference) <span class="badge unconfirmed">Unconfirmed</span>. The driver feels it and quits to a rival that offers return loads.
+- Empty returns: the truck often drives back with no load, so the owner-driver's real income per kilometre is lower than the fare suggests (an inference). The driver feels it and quits to a rival that offers return loads.
 - Support and disputes: damaged goods, waiting time and fare disagreements are handled by people, which sits in the employee line (Rs 324 Cr). The shipper feels a delay and the driver feels a deduction.
-- Tax on the fare: reports flagged a proposal to raise goods-transport GST on the platform's services from 5% to 18%; treat it as a proposal and check the notification[^31] <span class="badge unconfirmed">Unconfirmed</span>.
+- Tax on the fare: reports flagged a proposal to raise goods-transport GST on the platform's services from 5% to 18%; treat it as a proposal and check the notification[^31].
 
 **Probe in a case.**
 - Platform-share line: ask the take rate by city and vehicle class and how it moved in the last four quarters; a case that cuts the take rate to win drivers should show the trips needed to pay back.
@@ -319,15 +319,15 @@ The traditional chain is the benchmark that makes the model worth building. RBI'
 **Cost and revenue functions.**
 - Gross spread per kg = sell price - buy price; sell price is pinned just under the mandi price and buy price just over the farm-gate price, so the spread is the mandi layer minus what the network spends to replace it.
 - Wastage cost = wastage rate x buy price. Each percentage point of wastage on bought produce costs about Rs 0.88 per Rs 100 sold at the assumed buy price (calculated), and it falls with cold storage, sorting at the collection centre and short time from farm to retailer.
-- Logistics per kg = (trip cost / kg per trip) + (collection centre cost / kg handled). Daily fixed routes and full loads cut this; a retailer who orders on most days of the month is worth far more than one who orders weekly; one blog puts the average at 22 to 24 ordering days a month[^42] <span class="badge unconfirmed">Unconfirmed</span>.
+- Logistics per kg = (trip cost / kg per trip) + (collection centre cost / kg handled). Daily fixed routes and full loads cut this; a retailer who orders on most days of the month is worth far more than one who orders weekly; one blog puts the average at 22 to 24 ordering days a month[^42].
 - Overhead per Rs 100 = (people + technology + finance cost + depreciation) / revenue. In FY25 revenue fell while the loss was flat, so overhead as a share of sales rose. Overhead is fixed, so only volume at the same cost base moves it.
 
 **Where it leaks.**
 - Thin spread: with the assumed 12-point gross spread, a 2% buy-price error or a 2% fall in selling price removes a sixth of it (calculated). The farmer feels a lower price at the gate and the retailer feels a higher one.
 - Wastage and rejection: produce that fails the retailer's quality check is bought but not sold. The wastage line takes the loss and the retailer loses stock for the day.
-- Credit and working capital: retailers pay later than farmers are paid; the gap is financed by the company, shown in finance cost (an inference) <span class="badge unconfirmed">Unconfirmed</span>. The venture debt and interest sit in the overhead line.
+- Credit and working capital: retailers pay later than farmers are paid; the gap is financed by the company, shown in finance cost (an inference). The venture debt and interest sit in the overhead line.
 - Exiting low-margin trading: Press reports say revenue fell in FY25 after the company exited some low-margin segments[^43]; the revenue line shrank while the loss stayed near Rs 256 Cr.
-- Customer concentration: quick-commerce and organised-retail buyers negotiate on price and demand tight service windows, and the same buyers are building their own sourcing (an inference) <span class="badge unconfirmed">Unconfirmed</span>. The line hit is revenue and fill rate.
+- Customer concentration: quick-commerce and organised-retail buyers negotiate on price and demand tight service windows, and the same buyers are building their own sourcing (an inference). The line hit is revenue and fill rate.
 
 **Probe in a case.**
 - Gross spread line: ask the spread per kg by crop and by customer type; a case that wants to cut price to win a quick-commerce account should show the volume needed to cover the lost spread.
@@ -361,7 +361,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 40 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 13 items in this module
 As of: 22 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

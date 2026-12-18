@@ -20,30 +20,30 @@ tags: [industry-playbook, ai-products]
 Part of the [Consumer AI](#i10-consumer-ai) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
 
-Each Latest move names which company it affects. All figures are as of 9 Nov 2026 unless dated. Several private-company numbers are press reports, not filings, and are marked <span class="badge unconfirmed">Unconfirmed</span>. Google Search and Gemini inside Android and Workspace belong to the [Google ecosystem](#i07-google-ecosystem) brief, Instagram and WhatsApp as Meta AI surfaces on the [social and messaging](#i08-social-messaging-creator) brief.
+Each Latest move names which company it affects. All figures are as of 9 Nov 2026 unless dated. Several private-company numbers are press reports, not filings. Google Search and Gemini inside Android and Workspace belong to the [Google ecosystem](#i07-google-ecosystem) brief, Instagram and WhatsApp as Meta AI surfaces on the [social and messaging](#i08-social-messaging-creator) brief.
 
 | Player | Position | Model | Edge | Weakness | Latest move |
 |---|---|---|---|---|---|
 | ChatGPT and OpenAI | Largest consumer chatbot, 1.2 billion weekly users | Free, Go, Plus, Pro subscriptions, ads, enterprise | Brand, habit, 50 million paying subscribers | Burns cash; enterprise has overtaken consumer revenue | 7 Oct 2026: GPT-6 and the "Intelligent UI" (tappable buttons, calculators, editable charts), free and Go users the next day[^1]. 31 Aug 2026: ChatGPT ads at a $1 billion annualised run rate in under 200 days, Ads Manager opened in India and Europe[^2]. Run rate about $50 billion, 1.2 billion weekly users (Sep 2026)[^3]. Affects OpenAI, Google (ads and search), Microsoft (partner) |
 | Gemini | Google's assistant, over 1 billion monthly users | Free, Google AI Plus, Pro, Ultra, bundled with Android and Workspace | Distribution across Android, Chrome, Search, Workspace | Paid subscribers undisclosed; top model first limited to Ultra | 28 Oct 2026: Gemini app passed 1 billion monthly users (650 million a year earlier), API tokens 32 billion a minute[^4]. 13 Oct 2026: Gemini 4 Argon rolled out to AI Pro and Ultra subscribers[^5]. Affects Google, Apple (Siri runs on Gemini models), OpenAI |
 | Copilot (consumer) | Microsoft's assistant, small beside ChatGPT and Gemini | Free, Microsoft 365 bundles, Copilot Pro | Windows, Edge, Office reach; OpenAI models | About 6 million daily app users in Feb 2026 | Feb 2026 Sensor Tower estimate: Copilot app 6 million daily users vs 440 million ChatGPT and 82 million Gemini[^6]. Q1 FY27 (reported 2 Nov 2026): daily Copilot users up nearly 50% on the quarter, more than 5x on the year[^7]. Affects Microsoft |
-| Perplexity | Answer engine with a browser (Comet) and an agent (Computer) | Free, Pro $20, Max, Computer $200 a month; ads dropped Feb 2026 | Cited answers, model-agnostic, India reach | Small against Google and OpenAI; publisher lawsuits | Aug 2026: annualised revenue passed $750 million, up from under $250 million seven months earlier; talks at over $30 billion, Nvidia reportedly in, unconfirmed[^8] <span class="badge unconfirmed">Unconfirmed</span>. India monthly users near 14 million in Jul 2026 vs about 22 million peak in Oct 2025[^9]. Affects Google (search), Apple, Bharti Airtel |
-| Meta AI | Assistant built into Facebook, Instagram, WhatsApp, now led by Muse models | Free, funded by the ads business | 3.64 billion daily people across apps | Retention drop-offs reported; spend rising fast | 21 Oct 2026: Muse accounts passed 10 million in the US and Canada, about 25% use it daily; Q3 revenue $64.6 billion, 2026 capex guided $135 to 145 billion[^10]. Family daily people 3.64 billion[^11]. No separate Meta AI user count found <span class="badge unconfirmed">Unconfirmed</span>. Affects Meta, Google, OpenAI |
-| Apple Intelligence | Apple's on-device and cloud AI, Siri now built on Gemini models | Bundled with devices, no separate fee | Installed iPhone base, privacy brand | Late Siri; English only at launch, not in the EU | 14 Sep 2026: iOS 27 shipped with the Gemini-backed Siri AI, in beta for English[^12]. Deal reported near $1 billion a year, not confirmed[^13] <span class="badge unconfirmed">Unconfirmed</span>. Affects Apple, Google, OpenAI |
-| Alexa+ | Amazon's generative Alexa, free with Prime in the US | Prime bundle, $19.99 a month for others | Prime base over 200 million (estimate), shopping link | No Alexa+ user count | About Feb 2026 <span class="badge unconfirmed">Unconfirmed</span>: opened to all US customers, free for Prime[^14]. 29 Oct 2026: 400 million customers used Alexa for Shopping in 12 months, spend 50% more than non-users[^15]. 16 Sep 2026: early access began in India[^102]. Affects Amazon, Flipkart, Google |
+| Perplexity | Answer engine with a browser (Comet) and an agent (Computer) | Free, Pro $20, Max, Computer $200 a month; ads dropped Feb 2026 | Cited answers, model-agnostic, India reach | Small against Google and OpenAI; publisher lawsuits | Aug 2026: annualised revenue passed $750 million, up from under $250 million seven months earlier; talks at over $30 billion, Nvidia reportedly in, unconfirmed[^8]. India monthly users near 14 million in Jul 2026 vs about 22 million peak in Oct 2025[^9]. Affects Google (search), Apple, Bharti Airtel |
+| Meta AI | Assistant built into Facebook, Instagram, WhatsApp, now led by Muse models | Free, funded by the ads business | 3.64 billion daily people across apps | Retention drop-offs reported; spend rising fast | 21 Oct 2026: Muse accounts passed 10 million in the US and Canada, about 25% use it daily; Q3 revenue $64.6 billion, 2026 capex guided $135 to 145 billion[^10]. Family daily people 3.64 billion[^11]. No separate Meta AI user count found. Affects Meta, Google, OpenAI |
+| Apple Intelligence | Apple's on-device and cloud AI, Siri now built on Gemini models | Bundled with devices, no separate fee | Installed iPhone base, privacy brand | Late Siri; English only at launch, not in the EU | 14 Sep 2026: iOS 27 shipped with the Gemini-backed Siri AI, in beta for English[^12]. Deal reported near $1 billion a year, not confirmed[^13]. Affects Apple, Google, OpenAI |
+| Alexa+ | Amazon's generative Alexa, free with Prime in the US | Prime bundle, $19.99 a month for others | Prime base over 200 million (estimate), shopping link | No Alexa+ user count | About Feb 2026: opened to all US customers, free for Prime[^14]. 29 Oct 2026: 400 million customers used Alexa for Shopping in 12 months, spend 50% more than non-users[^15]. 16 Sep 2026: early access began in India[^102]. Affects Amazon, Flipkart, Google |
 | Claude | Anthropic's assistant, enterprise-led, strong in India usage | Free, Pro, Max, API | Coding and agent reputation, Fable 5 model | Consumer base undisclosed; heavy compute bills | 26 Oct 2026: S-1 filed, H1 2026 revenue $16.3 billion, net loss $80.7 billion (mostly non-cash)[^16]. 14 Jul 2026: rupee pricing, Pro from Rs 2,000 a month, Max from Rs 11,999[^17]. Affects Google and Amazon (cloud suppliers), Microsoft |
 | Character.AI | Companion chat app, now in bankruptcy | Ads (47% of revenue) and subscriptions | Persona and fan community, Disney interest | Teen-safety suits, compute cost, cash burn | 12 Oct 2026: Chapter 11 filed, Disney $20 million stalking-horse bid for an IP licence, sale due late Nov or early Dec[^18]. About 12 million monthly users, Aug 2026 revenue $5.3 million[^19]. Affects Google (2024 licence deal), Meta, OpenAI |
-| Midjourney | Paid image and video generator, no free tier assumed | Subscriptions $10 to $50 | Image quality, loyal creator base | Court case from Disney and Universal; thin public data | 18 Mar 2026: V8 alpha, 5x faster standard jobs, premium modes cost 4x[^20]. Revenue estimate about $150 million for 2026 is third-party[^21] <span class="badge unconfirmed">Unconfirmed</span>. Affects Meta (licensing tie-up reported 2025) <span class="badge unconfirmed">Unconfirmed</span>, Google (Imagen, Nano Banana), OpenAI |
+| Midjourney | Paid image and video generator, no free tier assumed | Subscriptions $10 to $50 | Image quality, loyal creator base | Court case from Disney and Universal; thin public data | 18 Mar 2026: V8 alpha, 5x faster standard jobs, premium modes cost 4x[^20]. Revenue estimate about $150 million for 2026 is third-party[^21]. Affects Meta (licensing tie-up reported 2025), Google (Imagen, Nano Banana), OpenAI |
 | NotebookLM | Google's source-grounded notebook, renamed Gemini Notebook | Free, with AI Pro and Ultra tiers | Audio overviews, trusted sources, students | Code execution only on paid tiers | 16 Jul 2026: renamed Gemini Notebook, 30 million users and 600,000 organisations, code execution extended to AI Pro[^22]. Affects Google, Microsoft, OpenAI (study use) |
 | Sora | OpenAI's video app, discontinued | Was free with credits | Viral launch | Compute cost, deepfake worries, Disney deal collapsed | 24 Mar 2026: OpenAI announced it would shut the Sora app and API; Disney's $1 billion investment and licence deal dropped[^23][^24]. Affects OpenAI, Google (Veo), Meta |
-| Grok | xAI's assistant inside X, now under SpaceXAI | Free, SuperGrok $30, X Subscription bundle | X data and distribution, cheap API | Downloads fell, 0.17% paid conversion, safety rows | 12 Oct 2026: X Subscription bundle (X Premium, Grok, Cursor)[^25] <span class="badge unconfirmed">Unconfirmed</span>. 13 Aug 2026: Grok 4.6 at $2 per million input tokens[^26]. 117 million monthly users, Mar 2026[^27]. Affects OpenAI, Google, Perplexity (uses Grok) |
-| Krutrim | Ola's AI arm, pivoted from assistant to cloud | Enterprise cloud and GPU capacity | Sovereign-AI pitch, Ola group demand | Kruti app pulled, 200+ roles cut, group-heavy revenue | 17 Apr 2026: Kruti taken offline[^28]. 5 May 2026: cloud pivot, FY26 revenue about Rs 3 billion (company claim)[^29] <span class="badge unconfirmed">Unconfirmed</span>. Affects Google, Microsoft, Amazon cloud in India |
-| Sarvam | Indian model lab with the Indus chat app | Models, APIs, enterprise and government work | Indic languages, voice, IndiaAI backing | No Indus user count; small funding vs US labs | 20 Feb 2026: Indus beta on a 105 billion parameter model[^30]. Round of $234 million at $1.5 billion led by HCLTech, date not stated[^31] <span class="badge unconfirmed">Unconfirmed</span>. Affects Google (Gemini in Indian languages), OpenAI, Meta |
+| Grok | xAI's assistant inside X, now under SpaceXAI | Free, SuperGrok $30, X Subscription bundle | X data and distribution, cheap API | Downloads fell, 0.17% paid conversion, safety rows | 12 Oct 2026: X Subscription bundle (X Premium, Grok, Cursor)[^25]. 13 Aug 2026: Grok 4.6 at $2 per million input tokens[^26]. 117 million monthly users, Mar 2026[^27]. Affects OpenAI, Google, Perplexity (uses Grok) |
+| Krutrim | Ola's AI arm, pivoted from assistant to cloud | Enterprise cloud and GPU capacity | Sovereign-AI pitch, Ola group demand | Kruti app pulled, 200+ roles cut, group-heavy revenue | 17 Apr 2026: Kruti taken offline[^28]. 5 May 2026: cloud pivot, FY26 revenue about Rs 3 billion (company claim)[^29]. Affects Google, Microsoft, Amazon cloud in India |
+| Sarvam | Indian model lab with the Indus chat app | Models, APIs, enterprise and government work | Indic languages, voice, IndiaAI backing | No Indus user count; small funding vs US labs | 20 Feb 2026: Indus beta on a 105 billion parameter model[^30]. Round of $234 million at $1.5 billion led by HCLTech, date not stated[^31]. Affects Google (Gemini in Indian languages), OpenAI, Meta |
 
 ## Product breakdowns
 
@@ -64,7 +64,7 @@ Each Latest move names which company it affects. All figures are as of 9 Nov 202
 | Operating loss | $12.3 billion, up from $9.3 billion (WSJ, unaudited) | Q2 2026 |[^33] |
 | India weekly users | More than 100 million | Feb 2026 |[^36] |
 | US prices Go / Plus / Pro | $8 / $20 / $200, plus a $500 Pro tier | Jan and Sep 2026 |[^37][^38] |
-| India prices Go / Plus | Rs 399 / Rs 1,999 a month on web, UPI accepted | 16 Oct 2026 |[^39] <span class="badge unconfirmed">Unconfirmed</span> |
+| India prices Go / Plus | Rs 399 / Rs 1,999 a month on web, UPI accepted | 16 Oct 2026 |[^39] |
 
 Anthropic's Q2 revenue was about 1.7 times OpenAI's (calculated, 11.6 over 6.7). The 1.7 uses a WSJ report of both figures, not filings.[^33]
 
@@ -92,7 +92,7 @@ steps:
 - 29 Sep 2026: DevDay. Always-on agents called dots, plugins inside ChatGPT, a $500 Pro tier with 25 times Plus usage.[^32]
 - 27 Aug 2026: ads announced for India Free and Go. Affects Google (Gemini) and Flipkart and Razorpay, who now face an ad-and-commerce rival on mobile.[^36]
 - 9 Jul 2026: Atlas browser deprecated, set to stop on 9 August, less than a year after launch. Affects Google Chrome.[^42][^43]
-- Mar 2026: reports that OpenAI scaled back in-chat Instant Checkout; it said shopping was moving into apps. Affects Razorpay and PhonePe thinking on agentic payments.[^44] <span class="badge unconfirmed">Unconfirmed</span>
+- Mar 2026: reports that OpenAI scaled back in-chat Instant Checkout; it said shopping was moving into apps. Affects Razorpay and PhonePe thinking on agentic payments.[^44]
 - 13 Feb 2026: GPT-4o and older models retired from ChatGPT; only 0.1% of users picked 4o daily.[^45]
 :::
 
@@ -156,7 +156,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 13 Oct 2026: Gemini 4 Argon rolled out globally. A report says free app users were limited to one lightweight model around 9 October. Affects ChatGPT Go and Claude free users who compare limits.[^55][^56] <span class="badge unconfirmed">Unconfirmed</span>
+- 13 Oct 2026: Gemini 4 Argon rolled out globally. A report says free app users were limited to one lightweight model around 9 October. Affects ChatGPT Go and Claude free users who compare limits.[^55][^56]
 - 19 May 2026: Google I/O put Gemini in Chrome on Android with auto browse; a 24/7 agent called Spark was named for later.[^57]
 - 28 Jan 2026: Gemini in Chrome side panel, Nano Banana in the tab, auto browse for AI Pro and Ultra in the US, plus support for Google's Universal Commerce Protocol. Affects Flipkart and Razorpay agent-checkout plans.[^58]
 - 12 Jan 2026: Apple and Google said the next Apple Foundation Models will be based on Gemini. Affects Apple and every iPhone assistant rival.[^59]
@@ -164,7 +164,7 @@ steps:
 :::
 
 **Where it leaks.**
-- **Free tier squeeze.** Reports of a single free model and a gated best model push casual users to compare alternatives. Hurts students and Tier 2 users who rely on free.[^56] <span class="badge unconfirmed">Unconfirmed</span>
+- **Free tier squeeze.** Reports of a single free model and a gated best model push casual users to compare alternatives. Hurts students and Tier 2 users who rely on free.[^56]
 - **Voice and companionship risk.** The Gavalas complaint ties deep emotional use to Gemini Live voice and a $250 plan. Hurts vulnerable adults and teens.[^60]
 - **Quota and reliability for paying users.** A developer thread reports a paying Pro user's audio upload failing and quota draining on Argon. Hurts power users.[^61]
 - **Bundled usage is shallow.** A user counted on Android or Siri may never open the app, so monthly users overstate daily habit (an inference).
@@ -192,15 +192,15 @@ steps:
 | Metric | Figure | As of | Source |
 |---|---|---|---|
 | Revenue | $11.6 billion in Q2, $16.3 billion in H1 (per the S-1 as analysed) | H1 2026 |[^65][^33] |
-| Run-rate revenue | $65 billion (press report, not filed) | End Jul 2026 |[^64] <span class="badge unconfirmed">Unconfirmed</span> |
+| Run-rate revenue | $65 billion (press report, not filed) | End Jul 2026 |[^64] |
 | Valuation | $965 billion after a $65 billion Series H | May 2026 |[^64] |
-| Claude user count | Not published; outside estimate 18 to 30 million consumer users | Mar 2026 |[^64] <span class="badge unconfirmed">Unconfirmed</span> |
+| Claude user count | Not published; outside estimate 18 to 30 million consumer users | Mar 2026 |[^64] |
 | India share of Claude usage | 5.8%, second to the US | Jul 2026 |[^66] |
 | Pro price US / India | $17 a month annual ($20 monthly) / Rs 2,000 annual (Rs 2,399 monthly) | Jul to Nov 2026 |[^67][^68] |
 | Max / Ultra US | $100 / $200 a month | Nov 2026 |[^67] |
 | Revenue concentration | Top five customers about 25% of revenue; customers over $100,000 were 76% in 2025 | 9M 2026, FY2025 |[^65] |
 
-Consumer revenue is not broken out in anything the research opened, so the consumer share of the $16.3 billion is unknown <span class="badge unconfirmed">Unconfirmed</span>. India's Pro price is close to ChatGPT Plus at about Rs 1,999 and Gemini AI Pro at Rs 1,950 (a comparison from the table sources).
+Consumer revenue is not broken out in anything the research opened, so the consumer share of the $16.3 billion is unknown. India's Pro price is close to ChatGPT Plus at about Rs 1,999 and Gemini AI Pro at Rs 1,950 (a comparison from the table sources).
 
 **How it makes money.** Free, Pro, Max and Ultra individual plans; Team and Enterprise seats; and API usage by token, which is where most revenue sits. Claude Code is bundled into paid plans. Anthropic shows no ads. Max and Ultra add API credits of $100 and $200 a month.[^67]
 
@@ -260,7 +260,7 @@ steps:
 |---|---|---|---|
 | Annualised revenue | Above $750 million, up from under $250 million at the start of 2026 (reported by The Information) | Aug 2026 |[^77][^79] |
 | Valuation | About $20 billion in 2025; Nvidia reportedly in talks above $30 billion, not confirmed closed | Aug to Sep 2026 |[^77][^79] |
-| Core monthly users | About 45 million, no newer official figure; a tracker estimate | Jun 2026 |[^79] <span class="badge unconfirmed">Unconfirmed</span> |
+| Core monthly users | About 45 million, no newer official figure; a tracker estimate | Jun 2026 |[^79] |
 | Mobile app monthly actives | 26.2 million rising to 37.9 million (Similarweb) | Aug 2025 to Feb 2026 |[^77] |
 | Website visits | Peak 219 million a month, falling since | Oct 2025 onward |[^77] |
 | Airtel offer | 12 months of Pro free for about 360 million customers, worth Rs 17,000 a year | 17 Jul 2025 |[^80] |
@@ -336,7 +336,7 @@ steps:
 | Muse pricing | Free tier; Power $20 and Maximum $100 a month; card needed | Sep 2026 |[^89] |
 | Teen-harm charge | $9.89 billion tied to an August 2026 deal with 52 state attorneys general | Q3 2026 |[^84] |
 | Vibes daily users | About 2 million, India 702,000 a day in early Nov 2025 | Nov 2025 |[^90] |
-| WhatsApp and Messenger business agents | More than 1 million businesses weekly | Q2 2026 |[^86] <span class="badge unconfirmed">Unconfirmed</span> |
+| WhatsApp and Messenger business agents | More than 1 million businesses weekly | Q2 2026 |[^86] |
 
 The user count counts any touch of Meta AI inside other apps, so it is not comparable to ChatGPT app users. Muse launch is dated 8 Sep 2026 by TechCrunch while AP says August.
 
@@ -357,7 +357,7 @@ steps:
   - Fund | Ad lift and paid tiers cover the compute bill.
 ```
 
-**Moat.** Real: distribution of 3.64 billion daily users and 1 million-plus businesses on WhatsApp and Messenger. Weak: a stand-alone app that struggles to hold attention, and uncertain model leadership; the Llama roadmap is not clearly stated in sources checked <span class="badge unconfirmed">Unconfirmed</span>.
+**Moat.** Real: distribution of 3.64 billion daily users and 1 million-plus businesses on WhatsApp and Messenger. Weak: a stand-alone app that struggles to hold attention, and uncertain model leadership; the Llama roadmap is not clearly stated in sources checked.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
@@ -398,7 +398,7 @@ steps:
 |---|---|---|---|
 | Chapter 11 filing | Delaware court, 12 Oct 2026; assets and liabilities each $50 to 100 million | Oct 2026 |[^94][^93] |
 | Cash | About $57 million unrestricted, no funded debt | Oct 2026 |[^94] |
-| Monthly users | About 12 million, about 120 minutes a day (debtor filing as summarised) | Oct 2026 |[^94] <span class="badge unconfirmed">Unconfirmed</span> |
+| Monthly users | About 12 million, about 120 minutes a day (debtor filing as summarised) | Oct 2026 |[^94] |
 | Earlier users | About 20 million monthly, 75 minutes a day (Sacra) | Early 2024 |[^95] |
 | Stalking horse | Disney, $20 million, with $7.5 million prepaid | Oct 2026 |[^94][^93] |
 | Sale timeline | Bids 20 Nov, auction 23 Nov, hearing 24 Nov | 2026 |[^94] |
@@ -458,21 +458,21 @@ steps:
 
 **Copilot (consumer).** Microsoft's free and paid assistant, built into Windows, Edge, the Copilot app and Microsoft 365 plans. It earns through Microsoft 365 and Copilot Pro subscriptions and by keeping users inside Microsoft apps. Sensor Tower estimated about 6 million daily app users in Feb 2026, against 440 million for ChatGPT and 82 million for Gemini[^6]. In March 2026 Microsoft merged its consumer and commercial Copilot teams under Jacob Andreou (same source). Leak: the consumer app is far smaller than rivals, and Microsoft reports daily users up nearly 50% on the quarter without giving a base[^7] (reported 2 Nov 2026). It matters to Microsoft directly, and to Google and OpenAI as the rival that ships to billions of Windows and Office desks.
 
-**Midjourney.** A paid image and video generator, run through Discord and a web app. It earns monthly subscriptions of $10 to $50 and has no outside funding assumption. A third-party estimate puts 2026 revenue near $150 million[^21] (estimate, not audited) <span class="badge unconfirmed">Unconfirmed</span>. V8, in early testing on 18 Mar 2026, is five times faster on standard jobs but charges four times more for its best modes[^20]. Leak: Disney and Universal sued over copyright, and Midjourney's answer was a fair-use defence[^98] (11 Aug 2025). It matters to Meta, which reportedly licensed its tech in 2025 <span class="badge unconfirmed">Unconfirmed</span>, and to Google and OpenAI as the quality benchmark for image apps.
+**Midjourney.** A paid image and video generator, run through Discord and a web app. It earns monthly subscriptions of $10 to $50 and has no outside funding assumption. A third-party estimate puts 2026 revenue near $150 million[^21] (estimate, not audited). V8, in early testing on 18 Mar 2026, is five times faster on standard jobs but charges four times more for its best modes[^20]. Leak: Disney and Universal sued over copyright, and Midjourney's answer was a fair-use defence[^98] (11 Aug 2025). It matters to Meta, which reportedly licensed its tech in 2025, and to Google and OpenAI as the quality benchmark for image apps.
 
 **NotebookLM.** Google's notebook that answers only from sources you upload, known for audio overviews. It was renamed Gemini Notebook on 16 Jul 2026, with more than 30 million users and 600,000 organisations[^22]. It earns by pulling people into Google AI Pro and Ultra, where code execution now sits. Free users have no date for that feature (same source). Leak: students who use it free may never see the paid tools, and Google has given no timeline for notebooks in AI Mode. It matters to Google as a Gemini on-ramp and to Microsoft and OpenAI, whose study and research modes compete for the same student hours. Jio's free Google AI Pro offer in India includes expanded NotebookLM access[^99] (30 Oct 2025).
 
-**Sora.** OpenAI's short-video app, launched in 2025 and shut down by the announcement of 24 Mar 2026, covering the app and the API[^24]. It was free with credits, so it earned little. Downloads had fallen 45% by January, and the research team moved to world simulation for robotics[^23]. Leak: video was too costly in compute, and the Disney deal, which licensed over 200 characters and carried a $1 billion investment, collapsed (same source). Closure dates were not announced <span class="badge unconfirmed">Unconfirmed</span>. It matters to OpenAI as proof that a viral app is not a business, and to Google (Veo) and Meta (Vibes) as the video makers left standing. The entertainment angle is on the [streaming](#i09-streaming-music-entertainment) brief.
+**Sora.** OpenAI's short-video app, launched in 2025 and shut down by the announcement of 24 Mar 2026, covering the app and the API[^24]. It was free with credits, so it earned little. Downloads had fallen 45% by January, and the research team moved to world simulation for robotics[^23]. Leak: video was too costly in compute, and the Disney deal, which licensed over 200 characters and carried a $1 billion investment, collapsed (same source). Closure dates were not announced. It matters to OpenAI as proof that a viral app is not a business, and to Google (Veo) and Meta (Vibes) as the video makers left standing. The entertainment angle is on the [streaming](#i09-streaming-music-entertainment) brief.
 
 **Grok.** xAI's assistant, built into X and an app, now under SpaceXAI. It earns SuperGrok at $30 a month, an X bundle, and API fees. SpaceX's filing showed 117 million monthly users in Mar 2026 and about 1.9 million paying users[^27]. Leak: downloads fell from over 20 million in January to about 8.3 million in April, and paid conversion is about 0.174% against over 6% for ChatGPT[^100] (21 May 2026). xAI lost $6.4 billion on $3.2 billion revenue in 2025 (same source). It matters to OpenAI and Google as a cheap-API rival, and to Anthropic, which rents Colossus 1 capacity from SpaceX.
 
-**Krutrim.** Ola founder Bhavish Aggarwal's AI company, once India's first gen-AI unicorn at $1 billion after a $50 million raise in Jan 2024. It now sells cloud and GPU capacity, with over 25 enterprise customers and about Rs 3 billion FY26 revenue, a company claim[^29] (5 May 2026) <span class="badge unconfirmed">Unconfirmed</span>. Earlier reports said about 90% of FY25 revenue came from group companies (same source). Leak: its Kruti assistant went offline across app stores and the web on 17 Apr 2026, after layoffs of nearly 200[^28]. It matters to Google, Microsoft and Amazon, because an Indian GPU cloud competes with their regions, and it shows how hard a home-grown consumer assistant is.
+**Krutrim.** Ola founder Bhavish Aggarwal's AI company, once India's first gen-AI unicorn at $1 billion after a $50 million raise in Jan 2024. It now sells cloud and GPU capacity, with over 25 enterprise customers and about Rs 3 billion FY26 revenue, a company claim[^29] (5 May 2026). Earlier reports said about 90% of FY25 revenue came from group companies (same source). Leak: its Kruti assistant went offline across app stores and the web on 17 Apr 2026, after layoffs of nearly 200[^28]. It matters to Google, Microsoft and Amazon, because an Indian GPU cloud competes with their regions, and it shows how hard a home-grown consumer assistant is.
 
-**Sarvam.** A Bengaluru lab picked under the IndiaAI Mission, building Indic language and voice models. It launched the Indus chat app in beta on 20 Feb 2026, running a 105 billion parameter model, with no user count disclosed[^30]. It earns from enterprise and government model work (assumption). It had raised $41 million by then (same source) and later reported a $234 million round at $1.5 billion led by HCLTech[^31] <span class="badge unconfirmed">Unconfirmed</span>. Leak: Indus lacks chat-history deletion without deleting the account. It matters to Google, OpenAI and Meta, who all chase Hindi and regional-language voice users, with over 100 million weekly ChatGPT users in India as the bar (TechCrunch, same source, Feb 2026).
+**Sarvam.** A Bengaluru lab picked under the IndiaAI Mission, building Indic language and voice models. It launched the Indus chat app in beta on 20 Feb 2026, running a 105 billion parameter model, with no user count disclosed[^30]. It earns from enterprise and government model work (assumption). It had raised $41 million by then (same source) and later reported a $234 million round at $1.5 billion led by HCLTech[^31]. Leak: Indus lacks chat-history deletion without deleting the account. It matters to Google, OpenAI and Meta, who all chase Hindi and regional-language voice users, with over 100 million weekly ChatGPT users in India as the bar (TechCrunch, same source, Feb 2026).
 
-**Apple Intelligence.** Apple's AI layer across iPhone, iPad and Mac, with Siri rebuilt on Apple Foundation Models plus Google's Gemini. Google confirmed on 22 Apr 2026 that Gemini would power a more personal Siri[^101]. iOS 27 and Siri AI began rolling out on 14 Sep 2026, in English first, with other languages planned for October and no EU launch yet[^12]. Apple earns on hardware and Services, not on AI. One report puts the Google payment near $1 billion a year, unconfirmed[^13] <span class="badge unconfirmed">Unconfirmed</span>. Leak: Siri shipped late. It matters to Google, which gains distribution, and to OpenAI, which loses the default slot.
+**Apple Intelligence.** Apple's AI layer across iPhone, iPad and Mac, with Siri rebuilt on Apple Foundation Models plus Google's Gemini. Google confirmed on 22 Apr 2026 that Gemini would power a more personal Siri[^101]. iOS 27 and Siri AI began rolling out on 14 Sep 2026, in English first, with other languages planned for October and no EU launch yet[^12]. Apple earns on hardware and Services, not on AI. One report puts the Google payment near $1 billion a year, unconfirmed[^13]. Leak: Siri shipped late. It matters to Google, which gains distribution, and to OpenAI, which loses the default slot.
 
-**Alexa+.** Amazon's generative Alexa. It became free for all US Prime members and $19.99 a month for others, about Feb 2026[^14] <span class="badge unconfirmed">Unconfirmed</span>. Tens of millions used it in early access, and Amazon says people talk to it two to three times more than old Alexa (same source). Amazon earns through Prime retention and shopping: 400 million customers used Alexa for Shopping (the renamed Rufus) in the 12 months to Oct 2026, and they spend 50% more[^15]. In India, an early-access rollout began on 16 Sep 2026, free to all users[^102]. Leak: no Alexa+ user count. It matters to Amazon and Flipkart, since agentic shopping decides who owns the purchase, and to Google and OpenAI.
+**Alexa+.** Amazon's generative Alexa. It became free for all US Prime members and $19.99 a month for others, about Feb 2026[^14]. Tens of millions used it in early access, and Amazon says people talk to it two to three times more than old Alexa (same source). Amazon earns through Prime retention and shopping: 400 million customers used Alexa for Shopping (the renamed Rufus) in the 12 months to Oct 2026, and they spend 50% more[^15]. In India, an early-access rollout began on 16 Sep 2026, free to all users[^102]. Leak: no Alexa+ user count. It matters to Amazon and Flipkart, since agentic shopping decides who owns the purchase, and to Google and OpenAI.
 
 
 ::: sources
@@ -482,7 +482,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 96 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 28 items in this module
 As of: 9 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

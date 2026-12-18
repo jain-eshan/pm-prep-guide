@@ -20,7 +20,7 @@ tags: [industry-playbook, travel]
 Part of the [Travel and hospitality](#i20-travel-hospitality) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -241,7 +241,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B6. Improve IRCTC weekly active users (Strategy).** BTC Handbook 2026 p.84[^14], Incedo, R3, as reported.[^14]
 - *Asked.* How can we improve WAU for IRCTC?
 - *Structure.* Note that rail demand is trip-driven, so segment by trip frequency, split users into booking, status and ancillary jobs, find reasons to open between trips, choose two levers, then metric and guardrail.
-- *Bring.* IRCTC earned Rs 248 crore convenience fees from 13.27 crore tickets in Q1 FY27, about Rs 19 a ticket, and UPI was 51.22 percent of bookings[^15]. Revenue from operations rose 19.5 percent to Rs 1,369.53 crore in Q2 FY27[^16]. <span class="badge unconfirmed">Unconfirmed</span>
+- *Bring.* IRCTC earned Rs 248 crore convenience fees from 13.27 crore tickets in Q1 FY27, about Rs 19 a ticket, and UPI was 51.22 percent of bookings[^15]. Revenue from operations rose 19.5 percent to Rs 1,369.53 crore in Q2 FY27[^16].
 - *Strong looks like.* Accept that frequency is low, then build a reason to return. Trap: pushing notifications.
 
 **B7. Design Facebook Travel (Design).** BTC Handbook 2026 pp.84, 159, 173[^17], InMobi R2 and ShareChat R1, as reported.[^14][^18][^19]
@@ -392,7 +392,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **Ride and route supply ([mobility](#i02-mobility)).** Rail, bus, flight and cab are one journey for the customer; Uber and Rapido compete for the airport and station leg, and MakeMyTrip's bus revenue grew 17%.[^51]
 - **Marketplace trust ([e-commerce](#i03-ecommerce-marketplaces)).** Hotel booking has the same trust problem as an e-commerce marketplace: the listing must match the room. Bajpai's refund and review stance is the playbook.[^50]
 - **AI front doors (the [Google ecosystem](#i07-google-ecosystem) brief).** Chesky and Fogel both frame AI assistants as a new first search; Google Flights and Hotels are the incumbent, so a travel brand must win on loyalty and fulfilment.[^54]
-- **Travel advertising ([ad tech](#i15-adtech-martech)).** PhocusWire's headline says Expedia is testing OpenAI ad products; ad income from travel searches is a growing line for OTAs and a threat if answers leave the app (headline only, article not opened).[^51] ` <span class="badge unconfirmed">Unconfirmed</span>`
+- **Travel advertising ([ad tech](#i15-adtech-martech)).** PhocusWire's headline says Expedia is testing OpenAI ad products; ad income from travel searches is a growing line for OTAs and a threat if answers leave the app (headline only, article not opened).[^51]
 - **Add-on products ([wealth and insurance](#i18-wealth-insurance-crypto)).** Airbnb launched guest travel insurance with a single service fee, the attach-on-checkout move that the [wealth and insurance](#i18-wealth-insurance-crypto) brief covers.[^52]
 
 ::: recall
@@ -435,7 +435,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 29 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 2 items in this module
 As of: 19 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

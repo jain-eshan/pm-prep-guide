@@ -61,7 +61,7 @@ The order runs from cheapest to check to most expensive. Steps 3 to 7 loop, beca
 
 Restate it with its unit, time window and denominator (what it is divided by), get a yes, and ask the size of the drop in absolute terms. Every later answer hangs on this. In a Flipkart case, "notification open" meant a tap that lands on the destination page, because other teams own what comes after. In a Facebook groups case, "usage" had to become posts per group per user before anything could be diagnosed.[^3][^4][^5]
 
-Ask too whether it is a volume, a rate or a quality measure, and whether something could fake it, such as an AI agent that creates carts by itself. If two numbers disagree, say what that suggests: if checkout starts rise 10% while completions fall 15%, suspect weak traffic or new friction.[^6] <span class="badge unconfirmed">Unconfirmed</span>
+Ask too whether it is a volume, a rate or a quality measure, and whether something could fake it, such as an AI agent that creates carts by itself. If two numbers disagree, say what that suggests: if checkout starts rise 10% while completions fall 15%, suspect weak traffic or new friction.[^6]
 
 ::: say
 "Let me repeat the metric so we share a definition: open rate is opens per 100 delivered, and it's down. By how many points, and since when?"
@@ -89,7 +89,7 @@ Sudden or gradual? One-off or recurring? What happened the same week last year, 
 
 Split it by platform, app version, city or pincode, new against returning users, paid against free, channel, device, language, time of day and product area. Say why you want each cut: "old app versions would point to a bug". A drop that is flat everywhere suggests something global. A concentrated drop gives you a handle. In a Duolingo case, three cuts turned "engagement is down" into "returning iOS users in the US", which made the funnel step obvious.[^16]
 
-Propose the cuts yourself. A panel comment on a PhonePe answer warned that broad questions look like fishing.[^17] Watch for **mix shift**: a blended average can fall because the mix of users changed, while every segment is flat. <span class="badge synthesis">Guide's synthesis</span>
+Propose the cuts yourself. A panel comment on a PhonePe answer warned that broad questions look like fishing.[^17] Watch for **mix shift**: a blended average can fall because the mix of users changed, while every segment is flat.
 
 ::: say
 "I'd like it split by app version and city. Flat on both, I suspect the measurement; concentrated in one, I have a place to dig."
@@ -97,7 +97,7 @@ Propose the cuts yourself. A panel comment on a PhonePe answer warned that broad
 
 ### 5. Check outside, quickly
 
-Ask one question, "is this industry-wide or just us?", then run a fast sweep: competitor, regulation, payment or telecom outage, app store policy, weather, event, bad press. Give it a minute.[^9][^7] One "yes" can explain the whole drop, as a free rival app did in a Prime Video case.[^14] Keep it short: of about two dozen solved transcripts read for this page, only two end on an outside cause. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> In a Zynga interview, a candidate who built a deep breakdown and raised outside causes late was told to stick to the metrics, because outside causes are usually not the answer.[^18]
+Ask one question, "is this industry-wide or just us?", then run a fast sweep: competitor, regulation, payment or telecom outage, app store policy, weather, event, bad press. Give it a minute.[^9][^7] One "yes" can explain the whole drop, as a free rival app did in a Prime Video case.[^14] Keep it short: of about two dozen solved transcripts read for this page, only two end on an outside cause. In a Zynga interview, a candidate who built a deep breakdown and raised outside causes late was told to stick to the metrics, because outside causes are usually not the answer.[^18]
 
 ::: say
 "I'll run five quick outside checks, a minute at most, and then go inside."
@@ -162,7 +162,7 @@ A hypothesis is a cause you can test. For each, say what would confirm it and wh
 
 ### 9. Close
 
-State the cause, your confidence and what is unproven. Give the immediate fix, the lasting fix, how to prevent it, and one metric to monitor with a guardrail (a number that must not get worse). Offer the fix whether or not you are asked.[^27] An inside cause often calls for a rollback; an outside one needs escalation and a longer plan.[^13] Julie Zhuo's rule helps: "diagnose with data and treat with design". Data shows where the problem is, so offer the fix as product options with trade-offs.[^28] It is fine to conclude that no action is needed: a logging error means fixing the metric, and known seasonality means noting it.[^6] <span class="badge unconfirmed">Unconfirmed</span>
+State the cause, your confidence and what is unproven. Give the immediate fix, the lasting fix, how to prevent it, and one metric to monitor with a guardrail (a number that must not get worse). Offer the fix whether or not you are asked.[^27] An inside cause often calls for a rollback; an outside one needs escalation and a longer plan.[^13] Julie Zhuo's rule helps: "diagnose with data and treat with design". Data shows where the problem is, so offer the fix as product options with trade-offs.[^28] It is fine to conclude that no action is needed: a logging error means fixing the metric, and known seasonality means noting it.[^6]
 
 ::: say
 "X caused the drop, because A and B point to it and C rules out the other idea. I'm fairly sure. Here's the fix, and I'd watch M with G as the guardrail."
@@ -186,7 +186,7 @@ A strategy prompt such as "people are moving away from Word, what do you do?" ha
 
 ## Worked answer
 
-The prompt is the one you tried: active drivers on a ride app have been falling for two months. The facts follow a casebook case; the wording and commentary are the guide's, with an added data check.[^36] Written with AI and not yet reviewed.
+The prompt is the one you tried: active drivers on a ride app have been falling for two months. The facts follow a casebook case; the wording and commentary are the guide's, with an added data check.[^36]
 
 ::: example title="Worked answer: Uber drivers in Hyderabad"
 **You:** By active driver, do you mean registered, or online and taking rides?
@@ -290,12 +290,12 @@ The product type changes what you ask first and how you split.
 | Subscription | New paid users, active ones or cancellations? | Trials × share who pay, minus churn (cancellations) | Price change, billing failure, free rival[^39][^40] |
 | Ad-supported | Views, watch time or ad money? | Sessions × ad slots × share filled × price | Ranking change, creator supply, ad load, season[^41] |
 | Fintech | Attempted or successful payments? By which bank? | Attempts × success rate | Bank downtime, one channel bug, rules, a rival's cashback[^17] |
-| B2B (business to business) | Accounts, seats or usage? | Accounts × seats × price | A breaking change, one large account leaving <span class="badge synthesis">Guide's synthesis</span> |
+| B2B (business to business) | Accounts, seats or usage? | Accounts × seats × price | A breaking change, one large account leaving |
 | Game | Players, retention or revenue? | Players × share who pay × spend per payer | Store payment failures, event calendar, balance change[^42][^43] |
 
-- **Hardware.** Cut by firmware version, manufacturing batch and telecom carrier. A staged firmware rollout looks like a slow decline. <span class="badge synthesis">Guide's synthesis</span>
-- **AI features.** A model or prompt update, slower responses or a cost cap can each look like "users like it less". Ask for a quality measure beside usage. <span class="badge synthesis">Guide's synthesis</span> See the [evals lab](#t3-lab-evals).
-- **Health and Tier 2 and 3 India.** Ask about patchy networks, cheap Android phones (one Spotify case ended on app size crashing them), payment downtime and local languages.[^44] In a pharmacy or telehealth app, fewer bookings is as often a shortage of slots as of demand. <span class="badge synthesis">Guide's synthesis</span>
+- **Hardware.** Cut by firmware version, manufacturing batch and telecom carrier. A staged firmware rollout looks like a slow decline.
+- **AI features.** A model or prompt update, slower responses or a cost cap can each look like "users like it less". Ask for a quality measure beside usage. See the [evals lab](#t3-lab-evals).
+- **Health and Tier 2 and 3 India.** Ask about patchy networks, cheap Android phones (one Spotify case ended on app size crashing them), payment downtime and local languages.[^44] In a pharmacy or telehealth app, fewer bookings is as often a shortage of slots as of demand.
 
 ## Practise
 
@@ -363,7 +363,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 4 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

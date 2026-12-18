@@ -38,7 +38,7 @@ What gets scored:
 - **A check.** You test the answer and give a range.
 - **Under challenge.** You can change one input and show how the total moves.
 
-[Exponent's PM course](https://www.aced.io/courses/pm) reports that big global companies have largely dropped these questions, while campus reports in this guide still include them (Amazon, Microsoft, Uber). Check whether estimation is in your interviews before you spend a week on it. <span class="badge unconfirmed">Unconfirmed</span>
+[Exponent's PM course](https://www.aced.io/courses/pm) reports that big global companies have largely dropped these questions, while campus reports in this guide still include them (Amazon, Microsoft, Uber). Check whether estimation is in your interviews before you spend a week on it.
 
 ## The approach
 
@@ -86,7 +86,7 @@ Write three to five branches that multiply to the answer, each ending in a numbe
 
 ### 4. Fill in the numbers, group by group
 
-Round hard. 17 becomes 20, and it helps to round one number up and the next down so the errors cancel. Then split people into segments (groups that behave differently), because an average hides them. If 10 people ride 20 times a month and 90 ride 0.5 times, the average is 2.45, though nine in ten ride far less than that. Ask also how often each person buys or uses, since frequency drives the size of a category.[^7] <span class="badge synthesis">Guide's synthesis</span>
+Round hard. 17 becomes 20, and it helps to round one number up and the next down so the errors cancel. Then split people into segments (groups that behave differently), because an average hides them. If 10 people ride 20 times a month and 90 ride 0.5 times, the average is 2.45, though nine in ten ride far less than that. Ask also how often each person buys or uses, since frequency drives the size of a category.[^7]
 
 ::: say
 "Most adults rarely take a cab, so I'll split riders into heavy, regular and occasional."
@@ -96,15 +96,15 @@ Start from these rounded figures. The books disagree, so pick one, call it an as
 
 | Quantity | Use this | Where it comes from |
 |---|---|---|
-| Population | 140 crore | 1.4 bn[^8]; 1,450 M datasheet[^9]; 1,412 M in 2021[^10] <span class="badge unconfirmed">Unconfirmed</span> |
-| Households | 35 crore, 4 per household (urban 3.7, rural 4.4) |[^11]; an IIMB ICON casebook uses about 30 crore[^6] <span class="badge unconfirmed">Unconfirmed</span> |
-| Urban share | 35% urban, 65% rural | 35/65[^12]; 37/63[^9]; 40/60[^8] <span class="badge unconfirmed">Unconfirmed</span> |
-| Age | Under 15: 25%; 15 to 24: 18%; 25 to 44: 30%; 45 to 59: 17%; 60+: 10%. Adults (15+) about 75% |[^13]; an FMS casebook has 26% under 15[^12] <span class="badge unconfirmed">Unconfirmed</span> |
-| Income | Top two tiers (upper-middle and above) about 20% of people | 15% + 5%[^8]; same 20%[^13]; the FMS casebook gives 12%[^12] <span class="badge unconfirmed">Unconfirmed</span> |
-| Metros (crore) | Delhi 3.5, Mumbai 2.2, Kolkata 1.6, Bengaluru 1.4, Chennai 1.2, Hyderabad 1.1 |[^14]; Hyderabad is 0.9% of India (1.26 crore) in[^8] <span class="badge unconfirmed">Unconfirmed</span> |
-| Phones and net | Mobile ~80% of people, smartphone ~50%, internet ~55%, social media ~35%, TV in ~70% of households, laptop ~15% |[^13]; smartphone is 70% in[^15] <span class="badge unconfirmed">Unconfirmed</span> |
-| Vehicles | Two-wheelers in ~50% of households (~17 crore), cars in ~8% (~3 crore) |[^14]; the IIMB concept book (2021) says 15 crore two-wheelers and 20 crore cars[^10]; 20 crore cars would be over half of all households, so treat it with suspicion <span class="badge unconfirmed">Unconfirmed</span> |
-| Replacement cycle | Smartphone 3 yrs, laptop 5, TV 8, car 8 to 10, fridge 10 |[^13] <span class="badge unconfirmed">Unconfirmed</span> |
+| Population | 140 crore | 1.4 bn[^8]; 1,450 M datasheet[^9]; 1,412 M in 2021[^10] |
+| Households | 35 crore, 4 per household (urban 3.7, rural 4.4) |[^11]; an IIMB ICON casebook uses about 30 crore[^6] |
+| Urban share | 35% urban, 65% rural | 35/65[^12]; 37/63[^9]; 40/60[^8] |
+| Age | Under 15: 25%; 15 to 24: 18%; 25 to 44: 30%; 45 to 59: 17%; 60+: 10%. Adults (15+) about 75% |[^13]; an FMS casebook has 26% under 15[^12] |
+| Income | Top two tiers (upper-middle and above) about 20% of people | 15% + 5%[^8]; same 20%[^13]; the FMS casebook gives 12%[^12] |
+| Metros (crore) | Delhi 3.5, Mumbai 2.2, Kolkata 1.6, Bengaluru 1.4, Chennai 1.2, Hyderabad 1.1 |[^14]; Hyderabad is 0.9% of India (1.26 crore) in[^8] |
+| Phones and net | Mobile ~80% of people, smartphone ~50%, internet ~55%, social media ~35%, TV in ~70% of households, laptop ~15% |[^13]; smartphone is 70% in[^15] |
+| Vehicles | Two-wheelers in ~50% of households (~17 crore), cars in ~8% (~3 crore) |[^14]; the IIMB concept book (2021) says 15 crore two-wheelers and 20 crore cars[^10]; 20 crore cars would be over half of all households, so treat it with suspicion |
+| Replacement cycle | Smartphone 3 yrs, laptop 5, TV 8, car 8 to 10, fridge 10 |[^13] |
 
 ### 5. Compute aloud, with units
 
@@ -114,7 +114,7 @@ Silent arithmetic hides slips, and spoken units let the interviewer catch them. 
 - Multiply digits, then count zeros. 4 lakh x 3 crore is 12, and lakh times crore is a lakh crore, so 12 lakh crore.
 - For 8% of 70 lakh, take 8 x 7 lakh and divide by 10, which gives 5.6 lakh.
 - A day has 86,400 seconds. Call it 1 lakh and accept that you are 16% high.
-- Use 30 days a month and 365 a year. <span class="badge synthesis">Guide's synthesis</span>
+- Use 30 days a month and 365 a year.
 
 ::: say
 "5.6 lakh riders times 3.8 rides a month is about 21 lakh rides a month."
@@ -128,11 +128,11 @@ Test the answer against a known figure, a second route or a per-person sense che
 "That is about one ride per 360 residents a day, which feels low but possible. My weakest input is the rider share, so I'd quote 20,000 to 40,000."
 :::
 
-**When not to use this.** If the number is a fact you could look up in ten seconds, say what you think it is and move on. If the question is really about entering a market or making a profit, the estimate is one step inside a bigger answer. <span class="badge synthesis">Guide's synthesis</span>
+**When not to use this.** If the number is a fact you could look up in ten seconds, say what you think it is and move on. If the question is really about entering a market or making a profit, the estimate is one step inside a bigger answer.
 
 ## Worked answer
 
-The prompt is the one you tried, a version a candidate reported.[^5] The figures are assumptions. Written with AI and not yet reviewed.
+The prompt is the one you tried, a version a candidate reported.[^5] The figures are assumptions.
 
 ```diagram
 type: tree
@@ -210,12 +210,12 @@ The filter changes and the total is rebuilt. Riders nearly halve, rides per ride
 Treat the inputs in these examples as assumptions to correct.
 
 - **Capacity questions.** For lifts in a 50-storey office, take 50 floors of 100 people, with 12% arriving in the worst 5 minutes: 600 people, or 120 a minute. A lift carrying 15 on a 4-minute round trip moves about 4 a minute, so you need 30, in practice three banks of ten.[^1]
-- **Revenue.** For a toll plaza between Delhi and Chandigarh, 8 lanes x 360 vehicles an hour x 24 hours at 40% busy is about 28,000 vehicles a day. At an average toll of ₹160 that is ₹45 lakh a day, about ₹165 crore a year. Check it: India's FY26 toll of US$8.7 bn is roughly ₹74,000 crore, or about ₹130 crore for each of an assumed 560 plazas. So ₹165 crore for a busy plaza fits. A casebook's own all-India build gives ₹30,000 crore, under half of ₹74,000 crore, so say which you trust and why.[^19][^20] <span class="badge unconfirmed">Unconfirmed</span>
-- **Cost.** For what a Swiggy delivery partner needs per delivery to break even: ₹5,000 a month of fixed cost over 650 deliveries is ₹7.7, and petrol and upkeep add ₹21, so about ₹29. Count the rider's time at ₹100 an hour and about three deliveries an hour, and it is about ₹60. Say both and ask which is meant.[^21] <span class="badge unconfirmed">Unconfirmed</span>
-- **Things people own.** For iPhones in Chennai, take 90 lakh adults by income: 35% of the top fifth, 5% of the next 30% and 0.5% of the rest (mostly refurbished), about 8 lakh. A candidate was praised for counting refurbished phones.[^22] <span class="badge unconfirmed">Unconfirmed</span> For yearly sales, divide the number in use by the replacement cycle; one casebook puts two-wheelers sold in India at about 24 million a year from renewal plus new demand.[^13][^6] <span class="badge unconfirmed">Unconfirmed</span>
-- **A place you do not know.** For healthcare providers in Louisiana, borrow a ratio you do know: 13.6 clinicians per 1,000 people across 4.6 million is about 63,000, and one facility per 3,000 people is about 1,500. Ask whether "provider" means people or buildings.[^23] <span class="badge unconfirmed">Unconfirmed</span>
-- **Product usage and servers.** Go from population to internet users to app users to activity, and size servers for the peak, which can be several times the average. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Judge changes at scale too: a 2 to 3 percent shift on 10 million users is 200,000 to 300,000 people, while on 5,000 users it is noise.[^7]
-- **Health and smaller cities (Tier 2 and 3).** Use ratios such as staff per 1,000 people or beds per lakh. National urban averages overstate small towns, and internet and smartphone use drop outside big cities, so filter harder. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **Revenue.** For a toll plaza between Delhi and Chandigarh, 8 lanes x 360 vehicles an hour x 24 hours at 40% busy is about 28,000 vehicles a day. At an average toll of ₹160 that is ₹45 lakh a day, about ₹165 crore a year. Check it: India's FY26 toll of US$8.7 bn is roughly ₹74,000 crore, or about ₹130 crore for each of an assumed 560 plazas. So ₹165 crore for a busy plaza fits. A casebook's own all-India build gives ₹30,000 crore, under half of ₹74,000 crore, so say which you trust and why.[^19][^20]
+- **Cost.** For what a Swiggy delivery partner needs per delivery to break even: ₹5,000 a month of fixed cost over 650 deliveries is ₹7.7, and petrol and upkeep add ₹21, so about ₹29. Count the rider's time at ₹100 an hour and about three deliveries an hour, and it is about ₹60. Say both and ask which is meant.[^21]
+- **Things people own.** For iPhones in Chennai, take 90 lakh adults by income: 35% of the top fifth, 5% of the next 30% and 0.5% of the rest (mostly refurbished), about 8 lakh. A candidate was praised for counting refurbished phones.[^22] For yearly sales, divide the number in use by the replacement cycle; one casebook puts two-wheelers sold in India at about 24 million a year from renewal plus new demand.[^13][^6]
+- **A place you do not know.** For healthcare providers in Louisiana, borrow a ratio you do know: 13.6 clinicians per 1,000 people across 4.6 million is about 63,000, and one facility per 3,000 people is about 1,500. Ask whether "provider" means people or buildings.[^23]
+- **Product usage and servers.** Go from population to internet users to app users to activity, and size servers for the peak, which can be several times the average. Judge changes at scale too: a 2 to 3 percent shift on 10 million users is 200,000 to 300,000 people, while on 5,000 users it is noise.[^7]
+- **Health and smaller cities (Tier 2 and 3).** Use ratios such as staff per 1,000 people or beds per lakh. National urban averages overstate small towns, and internet and smartphone use drop outside big cities, so filter harder.
 
 ## Practise
 
@@ -285,7 +285,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 2 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 17 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

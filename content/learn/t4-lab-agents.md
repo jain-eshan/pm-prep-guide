@@ -28,7 +28,7 @@ The worked answer below comes back to this exact question. Trying first is step 
 
 ## What the interviewer is testing
 
-A chatbot answers. An **agent** acts: it is given a goal, chooses its own steps, calls **tools** (look up a booking, issue a refund), reads what came back and decides what to do next until it stops[^1]. That freedom is the value and the risk, because every step can be wrong and a wrong action can move money. Think of a new clerk at a clinic desk. On day one they look up bookings. Later they move sessions. A large refund still needs a supervisor, and the clerk keeps a register. An agent needs the same arrangement, written down before launch. The model is one component, and the product is the system around it[^2]. Exponent reports that Sierra, an agent company, asks for the full design of an agentic support bot, including tool use, routing and failure states. <span class="badge unconfirmed">Unconfirmed</span>
+A chatbot answers. An **agent** acts: it is given a goal, chooses its own steps, calls **tools** (look up a booking, issue a refund), reads what came back and decides what to do next until it stops[^1]. That freedom is the value and the risk, because every step can be wrong and a wrong action can move money. Think of a new clerk at a clinic desk. On day one they look up bookings. Later they move sessions. A large refund still needs a supervisor, and the clerk keeps a register. An agent needs the same arrangement, written down before launch. The model is one component, and the product is the system around it[^2]. Exponent reports that Sierra, an agent company, asks for the full design of an agentic support bot, including tool use, routing and failure states.
 
 What gets scored:
 - Whether you first ask if fixed steps would do.
@@ -69,13 +69,13 @@ Say: "At launch every refund gets a yes. Once the drafts earn it, refunds up to 
 
 ### 5. Cap the loop and price it
 
-The loop is plan, act, look at the result, adjust, stop. Give every run a **step cap**, a time cap and a cost cap, and stop it when it repeats the same call. Cost per solved task is model cost per step times steps, plus human review for the share that needs it, divided by the share solved. Compare that with what a person costs on the same ticket. For long tasks, show progress and set a time budget up front. <span class="badge unconfirmed">Unconfirmed</span>
+The loop is plan, act, look at the result, adjust, stop. Give every run a **step cap**, a time cap and a cost cap, and stop it when it repeats the same call. Cost per solved task is model cost per step times steps, plus human review for the share that needs it, divided by the share solved. Compare that with what a person costs on the same ticket. For long tasks, show progress and set a time budget up front.
 
 Say: "About eight steps, a hard cap of twelve, a cost cap of Rs 20, and stop on a repeated call."
 
 ### 6. Log every step and keep an off switch
 
-Record each step: the tool chosen, what went in, what came back and the cost. Exponent calls this a flight recorder. <span class="badge unconfirmed">Unconfirmed</span> It lets you replay a bad run, audit a refund and build your test set from real failures. Where people accept, edit or reject an agent's work, those actions are free error analysis[^13]. Add one switch that stops all runs and one that turns off refunds alone.
+Record each step: the tool chosen, what went in, what came back and the cost. Exponent calls this a flight recorder. It lets you replay a bad run, audit a refund and build your test set from real failures. Where people accept, edit or reject an agent's work, those actions are free error analysis[^13]. Add one switch that stops all runs and one that turns off refunds alone.
 
 Say: "Every action is logged, and I can turn off one tool in a minute."
 
@@ -112,11 +112,11 @@ steps:
   - Wider freedom | Only after clean weekly samples
 ```
 
-**When not to use an agent.** A lookup, a fixed sequence, or any task where one wrong step is costly and nobody can check it. Build the narrow workflow first. <span class="badge synthesis">Guide's synthesis</span>
+**When not to use an agent.** A lookup, a fixed sequence, or any task where one wrong step is costly and nobody can check it. Build the narrow workflow first.
 
 ## Worked answer
 
-This answer was written with AI and has not yet been reviewed. Its numbers are invented and the success rates come from the simulation in step 7.
+ Its numbers are invented and the success rates come from the simulation in step 7.
 
 ::: example title="Worked answer: build us an agent for patient messages"
 **Interviewer:** A chain of physiotherapy clinics gets 3,000 messages a day: reschedule my session, refund my package, where is my invoice. The head of operations says: build us an AI agent that handles all of it. What do you say?
@@ -186,13 +186,13 @@ The correction changes the review screen, the cost and what gets measured.
 - **Coding and data agents.** Tests can check success, so coding suits agents well. Runs are long, so cap them[^3].
 - **Bank or fintech support.** Money moves, so reading is free and refunds above a limit go to a person[^2].
 - **Browsing agents.** They read untrusted pages all day, so give them read-only tools and no secrets[^15].
-- **Voice agents.** A pause of five seconds feels broken, so fewer steps and faster tools beat a bigger model. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **Voice agents.** A pause of five seconds feels broken, so fewer steps and faster tools beat a bigger model.
 
 ## Practise
 
 **Time box.** Six to eight minutes, ending in a decision.
 
-**Build it (one evening).** Take an agent you have built, or the clinic. Write a table of its tools with name, description, read, reversible or irreversible, and who approves. Set the caps, list what you log, and work out p to the power n for your step count. You can then say you designed the controls, and that the numbers are arithmetic, not measurements. <span class="badge synthesis">Guide's synthesis</span>
+**Build it (one evening).** Take an agent you have built, or the clinic. Write a table of its tools with name, description, read, reversible or irreversible, and who approves. Set the caps, list what you log, and work out p to the power n for your step count. You can then say you designed the controls, and that the numbers are arithmetic, not measurements.
 
 **Score yourself** from 1 to 5 on each row.
 
@@ -252,7 +252,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 6 web sources, 5 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -69,7 +69,7 @@ Run this as a conversation. One question at a time. Keep each message under abou
 
 Checkpoint after each completed stage (after the diagnosis, after the retrieval check, after a practice case): a short append to `session-log.md` and an update to `progress.md`, or an EXPORT block in a Project. If the chat stops abruptly, the record is still current.
 
-Module anatomy, to navigate: Test yourself first (`::: try`); What the interviewer is testing; The approach; Worked answer, with `::: why` notes and one interviewer pushback; Weak vs strong; Mistakes to avoid (`::: trap` blocks); When the question changes; Practise (a time box, a self-score table, prompts from easy to hard); Check yourself (`::: recall`); Go deeper; `::: sources`. Pages not yet rebuilt use older names for the same parts (Try it cold, The skeleton, Traps, How it bends, Practice ladder). Each module has a status (researched and unchecked, spot-checked, checked). Say so when a module is still unchecked, and treat anything marked Unconfirmed as unconfirmed.
+Module anatomy, to navigate: Test yourself first (`::: try`); What the interviewer is testing; The approach; Worked answer, with `::: why` notes and one interviewer pushback; Weak vs strong; Mistakes to avoid (`::: trap` blocks); When the question changes; Practise (a time box, a self-score table, prompts from easy to hard); Check yourself (`::: recall`); Go deeper; `::: sources`. Pages not yet rebuilt use older names for the same parts (Try it cold, The skeleton, Traps, How it bends, Practice ladder). Each module has a status (researched and unchecked, spot-checked, checked).
 
 ## 5. Tech labs
 

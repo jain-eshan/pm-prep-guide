@@ -19,7 +19,7 @@ tags: [industry-playbook, telecom-and-super-apps]
 Read this before any interview at a telecom operator or a super app, or any case about recharges, churn, tariffs or caller trust. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about and the questions you are likely to get. Five depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -51,7 +51,7 @@ steps:
 | Mobile plans | Prepaid and postpaid (monthly bill) users | Jio ARPU Rs 218.8, a blended figure that includes home broadband; Airtel India mobile Rs 271[^3][^2] |
 | Home broadband, by fibre or FWA (fixed wireless access, a 5G radio link to the home) | Households | Airtel Homes: 15.37 million customers, ARPU Rs 509, down 4.6% in a year[^2] |
 | Business services | Firms and government | Airtel Business: Rs 5,878 crore revenue, up 11.4%[^2] |
-| Tower rent | Operators | Indus Towers: 1.63 tenants per tower, in a quarter whose year label differs between reports[^10] <span class="badge unconfirmed">Unconfirmed</span> |
+| Tower rent | Operators | Indus Towers: 1.63 tenants per tower, in a quarter whose year label differs between reports[^10] |
 | Super app fees and credit | Merchants, riders, borrowers | Grab: $561 million delivery revenue on $4.5 billion of order value, about 12.5% (calculated); lending and banking had their first positive segment EBITDA, $12 million[^11] |
 
 The one sentence to remember: **the network is built first and paid for later, so a higher ARPU from the users you already have is worth more than a thin new one.** At Jio, a Rs 10 rise on 542.4 million subscribers is about Rs 6,509 crore a year before anyone leaves (calculated).[^12] The government still takes its share: licence and spectrum fees took about Rs 9 of every Rs 100 at Jio.[^5]
@@ -84,7 +84,7 @@ The [companies page](#i24-telecom-super-apps-companies) also covers Verizon, AT&
 - **Rules that break flows.** From 1 January 2027, a messaging account must stop working if its registered SIM is removed or deactivated (SIM binding).[^20] CNAP, the operator showing a caller's verified name, was ordered on by default from 1 November 2026.[^21]
 - **Capex against return.** Capex is money spent on the network. Vi spent Rs 3,946 crore on it against Rs 11,884 crore of revenue in July to September 2026, about 33% (calculated), and still lost money.[^4]
 - **Bundles that do not stick.** Airtel gave a free year of Perplexity, an AI search app, and sign-ups closed in January 2026. Perplexity's monthly users in India were about 14 million in July 2026, down from a 22 million peak in October 2025, on Sensor Tower estimates.[^22]
-- **Old dues.** AGR (adjusted gross revenue) is the base on which the government takes its share. Vi's dues on it were frozen in December 2025 and set at Rs 64,046 crore in April 2026.[^8] <span class="badge unconfirmed">Unconfirmed</span>
+- **Old dues.** AGR (adjusted gross revenue) is the base on which the government takes its share. Vi's dues on it were frozen in December 2025 and set at Rs 64,046 crore in April 2026.[^8]
 
 ## Metrics that matter
 
@@ -139,7 +139,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 23 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 2 items in this module
 As of: 23 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

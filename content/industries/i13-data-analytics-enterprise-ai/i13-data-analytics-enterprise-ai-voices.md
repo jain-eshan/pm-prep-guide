@@ -20,7 +20,7 @@ tags: [industry-playbook, data-and-enterprise-ai]
 Part of the [Data, analytics and enterprise AI](#i13-data-analytics-enterprise-ai) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -37,7 +37,7 @@ Eight people who build, sell or buy in data, analytics and enterprise AI, with w
 
 5. **Ali Ghodsi, CEO of Databricks. a16z podcast, 18 Sep 2026 (no timestamps on the page); Newcomer, 16 Jun 2026 (paywalled, opening only).** On the a16z page the summary says models could already automate far more work than firms use them for, and that the bottleneck is context: models do not sit in meetings or know how decisions get made. He proposes an organisational "ontology" and separates cyber risk from superintelligence risk. In Newcomer he says the DBRX training cluster cost about $20 million, of which about $4 million was the run itself and the rest wasted effort. Use for the lakehouse-plus-agents pitch and the "build or buy a model" question.[^6][^7]
 
-6. **Alex Karp and Shyam Sankar, Palantir. Q3 2026 results call, 3 Nov 2026, reported by Constellation Research.** Karp says customers moved from frustration to action and that time to a pilot or production fell from months or years to days or weeks. He also calls Anthropic a commercial partner whose growth widens Palantir's market. Verbatim from Sankar: "The fundamental unit of the enterprise is the workflow." Reported result: US commercial revenue of $984 million overtook US government revenue for the first time. Second-hand transcript summary, so exact wording is ` <span class="badge unconfirmed">Unconfirmed</span>` against the Palantir release.[^8]
+6. **Alex Karp and Shyam Sankar, Palantir. Q3 2026 results call, 3 Nov 2026, reported by Constellation Research.** Karp says customers moved from frustration to action and that time to a pilot or production fell from months or years to days or weeks. He also calls Anthropic a commercial partner whose growth widens Palantir's market. Roughly, in their words: "The fundamental unit of the enterprise is the workflow." Reported result: US commercial revenue of $984 million overtook US government revenue for the first time. Second-hand transcript summary, so exact wording is against the Palantir release.[^8]
 
 7. **Arvind Jain, CEO of Glean. TechCrunch, 28 May 2026.** Glean passed $300 million in run-rate revenue, about triple the figure 15 months earlier, and TechCrunch notes part of it is usage-based so "ARR" is loose. Jain says rivals from big tech now sell enterprise search, and his answer is a context graph that cuts token use and so the AI bill. Verbatim: "The first four or five years of our existence, we had no competition." Affects: Microsoft Copilot and Google Gemini Enterprise are the rivals.[^9]
 
@@ -56,7 +56,6 @@ Eight people who build, sell or buy in data, analytics and enterprise AI, with w
 Built on:
 - ISB BTC Handbook 2026
 Cited: 8 web sources, 4 podcast moments, 3 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 12 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

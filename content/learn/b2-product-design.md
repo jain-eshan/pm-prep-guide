@@ -146,7 +146,7 @@ Three beats: what you recommend, why it helps the user and the company, and why 
 
 ## Worked answer
 
-Prompt: "How would you design a fridge for the blind?" This is retold from a Microsoft PM interview, reported in a candidate write-up; the candidate got the offer.[^1] The moves are the candidate's. The wording and the notes are this guide's, written with AI and not yet reviewed.
+Prompt: "How would you design a fridge for the blind?" This is retold from a Microsoft PM interview, reported in a candidate write-up; the candidate got the offer.[^1] The moves are the candidate's.
 
 ::: example title="Worked answer: Fridge for the blind"
 **Scope.** "Is this a new physical fridge from us, and is success adoption or revenue? I'll assume a new fridge and adoption."
@@ -170,7 +170,7 @@ This is not "you are wrong, guess again". It means one of your assumptions is cr
 **The correction.** "If she lives alone, she stocks the fridge herself. She already knows roughly what is in there and where. So two of my problems do not hold. What happens without her doing anything? Food goes off. A sighted person sees that. She cannot, and a missed one makes her ill. So the real problems are: she cannot check the contents quickly, and she cannot tell what has gone bad."
 
 ::: why
-The first set came from "blind means cannot see", applied to every step. The second came from her routine. Look for needs created by change she did not cause: spoilage, expiry, leftovers. This is the teaching moment of the case.[^1] <span class="badge synthesis">Guide's synthesis</span>
+The first set came from "blind means cannot see", applied to every step. The second came from her routine. Look for needs created by change she did not cause: spoilage, expiry, leftovers. This is the teaching moment of the case.[^1]
 :::
 
 **New ideas, same filter.** "Recipe suggestions from what is inside, or sensors that detect spoilage. Sensors win on value against effort."
@@ -183,7 +183,7 @@ The candid answer worked: the interviewer liked the honesty and the willingness 
 
 **Close.** "So: spoilage-sensing shelves for blind people who live alone. They solve the one risk she cannot check by touch. I'd judge them by the share of alerts that prove correct, and watch how many she mutes."
 
-**What to add.** The reported answer leaves out two things worth saying: what each unit costs, and what happens if a sensor fails silently, since a missed spoilage is worse than a false alarm. A second idea from a different rung, such as the shop that stocks and labels to a fixed layout, would also show range. <span class="badge synthesis">Guide's synthesis</span>
+**What to add.** The reported answer leaves out two things worth saying: what each unit costs, and what happens if a sensor fails silently, since a missed spoilage is worse than a false alarm. A second idea from a different rung, such as the shop that stocks and labels to a fixed layout, would also show range.
 :::
 
 Now compare with your three lines from the start. Did your problems come from her day, or from the word "blind"?
@@ -235,13 +235,13 @@ Now compare with your three lines from the start. Did your problems come from he
 4. Protect independence, privacy and dignity. A blind ATM user should not need a stranger to read the PIN screen.[^21]
 5. For elders, split buyer from user. A senior's camera depends on grown children paying for it,[^38] and elders who live apart from their children are the ones who struggle online.[^39] Keep technology optional.[^36]
 
-**Hardware.** Each feature adds cost to every unit, repairs need a service network, a shipped sensor cannot be split-tested like a button, and the device stays in a home for years, so say how updates arrive. <span class="badge synthesis">Guide's synthesis</span> The Google fridge answer has Google supply the brain and an appliance maker the body.[^40]
+**Hardware.** Each feature adds cost to every unit, repairs need a service network, a shipped sensor cannot be split-tested like a button, and the device stays in a home for years, so say how updates arrive. The Google fridge answer has Google supply the brain and an appliance maker the body.[^40]
 
 **Smaller Indian cities (Tier 2 and 3).** Treat the constraints as the brief. A Tier 2 teaching prompt came with patchy internet, a small budget and mixed digital literacy, and the strong answer used offline content in local languages and WhatsApp-style peer groups.[^41] Plan for shared low-end phones, voice and local-language input, cash on delivery for elders,[^42] and help from family or a local shop rather than self-serve.
 
-**B2B and AI.** For business-to-business (B2B) products, name the buyer, the user and the person who signs off. One answer about software sold to schools listed teachers, students, parents and school leadership before choosing teachers.[^43] For an AI feature, say where AI beats a simple rule and what happens when it is wrong. <span class="badge synthesis">Guide's synthesis</span>
+**B2B and AI.** For business-to-business (B2B) products, name the buyer, the user and the person who signs off. One answer about software sold to schools listed teachers, students, parents and school leadership before choosing teachers.[^43] For an AI feature, say where AI beats a simple rule and what happens when it is wrong.
 
-**A live prototype.** Exponent's course says some teams at Meta, Google (Gemini) and Microsoft (AI) now ask for a rough prototype built with an AI tool in 10 to 15 minutes, with your prompts defended.[^20] <span class="badge unconfirmed">Unconfirmed</span> Practise one timed build with narration: user, problem, two screens, one failure state.
+**A live prototype.** Exponent's course says some teams at Meta, Google (Gemini) and Microsoft (AI) now ask for a rough prototype built with an AI tool in 10 to 15 minutes, with your prompts defended.[^20] Practise one timed build with narration: user, problem, two screens, one failure state.
 
 **When the interviewer pulls you off the moves.** Keep five things in your head (the goal, the one user, the problem, the options, the pick and its risk) and treat the rest as conversation.
 - They jump to solutions: the spice-rack interviewer lost patience with personas and asked for more automation.[^44] Give two or three ideas, say which need each serves, and offer to go back.
@@ -251,7 +251,7 @@ Now compare with your three lines from the start. Did your problems come from he
 
 ## Practise
 
-**Time box.** About ten minutes live: a minute each on the goal and the user, about two each on the needs, the ranking, the options and the trade-offs, and 30 seconds to close. That split is this guide's suggestion. <span class="badge synthesis">Guide's synthesis</span>
+**Time box.** About ten minutes live: a minute each on the goal and the user, about two each on the needs, the ranking, the options and the trade-offs, and 30 seconds to close. That split is this guide's suggestion.
 
 **Score yourself.** Run one prompt on a timer, record it on your phone, and score each row from 1 to 5 from the playback. Any row at 2 is tomorrow's drill.
 
@@ -317,7 +317,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 5 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 18 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

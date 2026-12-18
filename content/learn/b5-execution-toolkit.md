@@ -31,7 +31,7 @@ The worked answer below returns to this. Check whether your questions were about
 
 Execution is three jobs done in order. You write down what you are building and why, short enough that people read it. You put the work in order and tell people what to expect, without promising what you cannot know. Then you land it safely and learn from it. The interviewer wants to see whether you can hold a date, a scope and a quality bar at once.[^1][^2]
 
-What gets scored:<span class="badge synthesis">Guide's synthesis</span>
+What gets scored:
 - **Judgement under a fixed date.** You cut scope and keep quality.
 - **Respect for engineering.** You ask what is inside an estimate and do not haggle over it.
 - **Clarity on paper.** You can say what a requirements document holds and why.
@@ -126,7 +126,7 @@ Scrum is the most used Agile framework.[^25] It has a product owner who sets pri
 | Sprint | Fixed cycle of a month or less[^26][^27] | "We plan in two-week sprints and review what shipped." |
 | Sprint events | Planning, daily scrum, review, retrospective[^26] | "The retrospective is where we fix how we work." |
 | Definition of done | Shared quality bar for finished work[^27] | "Done includes tests, monitoring and a support note." |
-| Story points | Relative size, not hours; the 2020 Scrum Guide never mentions them[^27] <span class="badge synthesis">Guide's synthesis</span> | "Points tell us relative size. I won't convert them to days." |
+| Story points | Relative size, not hours; the 2020 Scrum Guide never mentions them[^27] | "Points tell us relative size. I won't convert them to days." |
 | Kanban | Board of to do, doing and done, for shifting priorities[^26] | "For support-heavy work I'd use a board over sprints." |
 
 The course also calls Kanban time-boxed with a stop-loss. Textbook Kanban is continuous flow, so use that version in interviews.[^9]
@@ -169,7 +169,7 @@ Skip the full PRD for a small change you can reverse; a paragraph in the ticket 
 
 ## Worked answer
 
-Prompt: "You are a PM at a food delivery app. Leadership wants scheduled orders live for the festival season in about seven weeks. Engineering says three months. What do you do?" It builds on the scheduled-delivery idea in a Swiggy case.[^33] The numbers are invented. Written with AI and not yet reviewed.
+Prompt: "You are a PM at a food delivery app. Leadership wants scheduled orders live for the festival season in about seven weeks. Engineering says three months. What do you do?" It builds on the scheduled-delivery idea in a Swiggy case.[^33] The numbers are invented.
 
 ::: example title="Worked answer: Engineering says three months"
 **Goal.** "First, why scheduled orders, and why this date? I'll assume we want pre-booked festival orders from existing customers, such as families ordering sweets a day or two ahead. I'd measure scheduled orders delivered on time, with cancellations and refund cost as guardrails."
@@ -201,7 +201,7 @@ Stop rules set in advance spare you a decision under pressure, and leadership le
 **The correction.** "Then there is a real gap and I'd bring options. One: move the date three weeks and keep the full build. Two: keep the date and run confirmation by hand. Customers pick a slot, the app only collects the request, and our operations team confirms with the 10 top restaurants by phone and WhatsApp. That costs people, not engineers. Three: keep the date with a waitlist of a few hundred loyal customers and 5 restaurants. I'd ask which part makes it ten weeks. If it's the confirmation flow, I'd recommend option two and build the automation straight after. If it's something else, option two doesn't save the date, and I'd move it. Adding engineers is a tempting fourth option, but I wouldn't promise it works, because new people slow a late project at first."
 
 ::: why
-The recommendation depends on a fact the candidate asks for. Running a step by hand proves demand before the system exists, much like the WhatsApp week on the [prioritisation](#b4-prioritisation) page. <span class="badge synthesis">Guide's synthesis</span>
+The recommendation depends on a fact the candidate asks for. Running a step by hand proves demand before the system exists, much like the WhatsApp week on the [prioritisation](#b4-prioritisation) page.
 :::
 
 **Close.** "So, if confirmation is the slow part: the festival date holds, with a narrow first version partly run by hand. I'd write the plan down, name three risks (restaurant confirmation, partner supply, refunds) and review weekly. If a stop rule trips, we fix before widening."
@@ -254,8 +254,8 @@ Compare with your 60 seconds. Did your questions ask what sits inside the three 
 - **B2B (business to business).** Customers see your roadmap, so call it direction. Contracts can force dates, which makes scope cuts matter more.
 - **Marketplaces.** Both sides must be ready. A 10-minute food delivery question turns on kitchens having meals ready in time, which no app code solves.[^34]
 - **Hardware.** You cannot patch a shipped part, so testing and supplier lead times matter more. One model answer on a smart refrigerator uses phases measured in years.[^35]
-- **AI features.** Quality is unknown until you test outputs on real cases. Add that test to "done" and release to a small group with human review. <span class="badge synthesis">Guide's synthesis</span>
-- **Healthcare and Tier 2 and 3 India.** Privacy and compliance approvals gate the launch. Pilot with a few clinics, train staff and staff a local-language support line. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **AI features.** Quality is unknown until you test outputs on real cases. Add that test to "done" and release to a small group with human review.
+- **Healthcare and Tier 2 and 3 India.** Privacy and compliance approvals gate the launch. Pilot with a few clinics, train staff and staff a local-language support line.
 
 ## Practise
 
@@ -323,7 +323,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 Cited: 1 web source, 11 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 9 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

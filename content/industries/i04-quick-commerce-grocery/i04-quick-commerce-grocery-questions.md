@@ -20,7 +20,7 @@ tags: [industry-playbook, quick-commerce]
 Part of the [Quick commerce and grocery](#i04-quick-commerce-grocery) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -52,9 +52,9 @@ These are the prompts your books report for this industry, in this guide's wordi
 | 21 | Pricing | Instamart wants to introduce a delivery fee on a service that has been free | Handbook practice list | ISB BTC Handbook 2026, p.185 |
 | 22 | Strategy | Product strategy round with a Blinkit director; first principles and stakeholder understanding stressed | Reported round 2 | ISB BTC Handbook 2026, p.106 |
 | 23 | Strategy | Which quick commerce segment Swiggy should push among food, Instamart and Genie | IIMB Sigma casebook | IIMB Sigma PM Casebook 2025-26, p.86 |
-| 24 | Strategy | Should Flipkart build or partner for dark stores in smaller towns | Practice, this guide |  <span class="badge unconfirmed">Unconfirmed</span> |
-| 25 | Strategy | Should Instamart move to inventory | Practice, this guide |  <span class="badge unconfirmed">Unconfirmed</span> |
-| 26 | AI | How could demand forecasting and AI improve on-shelf availability in a dark store | Practice, this guide |  <span class="badge unconfirmed">Unconfirmed</span> |
+| 24 | Strategy | Should Flipkart build or partner for dark stores in smaller towns | Practice, this guide | |
+| 25 | Strategy | Should Instamart move to inventory | Practice, this guide | |
+| 26 | AI | How could demand forecasting and AI improve on-shelf availability in a dark store | Practice, this guide | |
 
 ### A way into each question
 
@@ -273,7 +273,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 20 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 3 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -19,7 +19,7 @@ tags: [industry-playbook, hr-tech-and-vertical-saas]
 Read this before any interview at Darwinbox, Keka, ADP or a company that sells software to one profession, or any case about payroll, hiring tools or restaurant billing. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -57,7 +57,7 @@ The one sentence to remember: **the record keeps the customer, and the money flo
 
 The second income has its own risk. ADP earned $1.35 billion of interest on client money in FY26 (its year to June 2026), and a one-point move in yield is worth about $0.4 billion a year (calculated).[^6] That depends on interest rates, not on the product.
 
-India is different. UPI (the instant bank payment system) carried no merchant fee for years. A 0.4% fee on merchant payments above ₹2,000 is reported from 15 Oct 2026 <span class="badge unconfirmed">Unconfirmed</span>, and whether any of it reaches a software company is not confirmed.[^7][^8] So billing apps here have had to earn from software, cards and lending.
+India is different. UPI (the instant bank payment system) carried no merchant fee for years. A 0.4% fee on merchant payments above ₹2,000 is reported from 15 Oct 2026, and whether any of it reaches a software company is not confirmed.[^7][^8] So billing apps here have had to earn from software, cards and lending.
 
 ## The players
 
@@ -134,7 +134,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 22 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 13 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

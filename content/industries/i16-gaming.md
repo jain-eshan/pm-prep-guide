@@ -19,7 +19,7 @@ tags: [industry-playbook, gaming]
 Read this before any interview at a gaming company or app store, or any case about retention, a fall in game revenue or what to charge players. In 15 minutes you will know who pays, who takes a cut, what PMs here worry about and what you are likely to be asked. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -46,7 +46,7 @@ steps:
   - Studio is paid | It receives what is left after tax and fee
 ```
 
-A worked example with invented assumptions: if the Rs 99 includes 18% GST (goods and services tax), the pre-tax amount is Rs 83.90. A 15% store fee leaves the studio Rs 71.31 and a 30% fee leaves Rs 58.73. Whether India price points include GST, and the order in which tax and fee apply, is not confirmed. <span class="badge unconfirmed">Unconfirmed</span>
+A worked example with invented assumptions: if the Rs 99 includes 18% GST (goods and services tax), the pre-tax amount is Rs 83.90. A 15% store fee leaves the studio Rs 71.31 and a 30% fee leaves Rs 58.73. Whether India price points include GST, and the order in which tax and fee apply, is not confirmed.
 
 | Revenue line | Who pays | What the research shows |
 |---|---|---|
@@ -139,7 +139,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 24 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 15 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

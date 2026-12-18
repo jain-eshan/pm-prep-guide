@@ -385,7 +385,7 @@ Overall conversion is 410 / 10,000 = 4.1%. The top step loses the most people (4
 - **Hila Qu** says learn both funnels: in product-led growth product usage leads, in sales-led pipeline stages lead.[^105]
 - **SWPM** tells the PM to own the tracking spec; dashboards disagree because of unowned definitions, bots and silently broken events.[^43]
 
-**Where sources disagree.** Benchmarks. The IIMB-S datasheet shows e-commerce conversion 2.5% and cart abandonment 70% (undated, India); Baymard averages 70.22% across 50 studies but does not say how abandonment was counted. Treat both as sanity checks, not norms.[^106][^100] <span class="badge unconfirmed">Unconfirmed</span>
+**Where sources disagree.** Benchmarks. The IIMB-S datasheet shows e-commerce conversion 2.5% and cart abandonment 70% (undated, India); Baymard averages 70.22% across 50 studies but does not say how abandonment was counted. Treat both as sanity checks, not norms.[^106][^100]
 
 **In the interview.** Use the funnel in diagnosis and in feature metrics, in two minutes. Expect "conversion fell, what do you do". Answer: check measurement, then segment, then find the step ([Metric trees and RCA](#r4-metrics-and-formulas~metric-trees-and-rca)). A fix at one step needs a [counter metric](#r4-metrics-and-formulas~guardrail-and-counter-metrics), and the first step after sign-up is [Activation](#r4-metrics-and-formulas~activation).
 
@@ -512,7 +512,7 @@ Blended D30 is (150 + 180) / 4,000 = 8.25%. The product did not worsen. The mix 
 - **IIMA** says to pick a window the product can produce (a grocery app asks whether the user returns within two weeks) and to compare year on year before reading a drop as real: a 15% fall is set against a usual 3 to 5% seasonal swing.[^126][^127]
 - **D&C** looks at returns within 1, 7 and 30 days.[^128]
 - **Sarah Tavel**: read cohorts of weekly users completing the core action, and look inside each cohort at activity level. Good retention means the core action makes the product better over time.[^129][^130]
-- **Jackson Shuttleworth**: Duolingo's most effective lever on daily users is current user retention, users who are neither new nor resurrected returning the next day. As a ratio: returning existing users over existing users at the start of the period.[^75] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **Jackson Shuttleworth**: Duolingo's most effective lever on daily users is current user retention, users who are neither new nor resurrected returning the next day. As a ratio: returning existing users over existing users at the start of the period.[^75]
 
 **Where sources disagree.** IIMB-CB prints retention as period-2 users over period-1 users, which new joiners inflate, and prints churn as the flipped fraction, which gives a number above 1. Do not copy it; use the same cohort and 1 minus retention. XLRI turns 20% churn into a 5 year lifetime, true only if churn is yearly.  Chen's older essay treats a plateau as the sign of love while his 2025 piece stresses half-life decay.[^99][^131][^132]
 
@@ -777,7 +777,7 @@ Per order (quick commerce, invented): basket Rs 600 with 22% platform margin is 
 | Monetisation | MRR, ARPU, CLTV, revenue growth, net revenue churn, expansion revenue, customer profitability |
 | Referral | Virality coefficient, referral rate, referral conversion rate |
 
-XLRI Prometheus PM Casebook 2025, p.78-81: Virality coefficient is new users brought in per existing user; XLRI reads 1.2 as each user bringing 1.2 users. Split it as invites per user x invite conversion.[^146] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+XLRI Prometheus PM Casebook 2025, p.78-81: Virality coefficient is new users brought in per existing user; XLRI reads 1.2 as each user bringing 1.2 users. Split it as invites per user x invite conversion.[^146]
 
 One metric that matters by company stage (class notes): problem fit, confirming interviews; early product, week-1 repeat rate; product-market fit, the retention curve flattens; growth, activated users per rupee; scale, contribution margin per order.[^43]
 
@@ -825,7 +825,7 @@ One metric that matters by company stage (class notes): problem fit, confirming 
 **What each source adds.**
 - **IIMC** says REAN helps senior management test ideas (a splash page can be A/B tested), gives marketing a plan per phase, and gives tech teams a logical path for conversion work.[^169]
 
-**Where sources disagree.** My mapping to AARRR, not a book's: Reach is Awareness and Acquisition, Engage is Engagement, Activate is Activation and conversion, Nurture is Retention and Referral. <span class="badge synthesis">Guide's synthesis</span>
+**Where sources disagree.** My mapping to AARRR, not a book's: Reach is Awareness and Acquisition, Engage is Engagement, Activate is Activation and conversion, Nurture is Retention and Referral.
 
 **In the interview.** Rare. Use it only if the interviewer is from marketing or the case is a campaign. Name it in one line, then switch to metrics.
 
@@ -1042,7 +1042,7 @@ Proxy = users in a defined group who take a minimum action within a set period /
 4. Survey both again with the same questions.
 5. Compare the changes and compute the lift.[^177]
 
-**Formula or scale.** The book's example calls it a 20-point lift when 20% of the control group knew the feature before and 40% of the exposed group knew it after. That compares different groups at different times. Net out the gap that existed before the campaign.[^177] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Formula or scale.** The book's example calls it a 20-point lift when 20% of the control group knew the feature before and 40% of the exposed group knew it after. That compares different groups at different times. Net out the gap that existed before the campaign.[^177]
 
 ```
 Lift = (exposed share after - exposed share before) - (control share after - control share before)
@@ -1140,7 +1140,7 @@ Concentration       | GMV from top X sellers / total GMV                       |
 Leakage             | transactions moved off-platform / total                  | %   | down
 Suppliers needed    | peak demand per hour / throughput per supplier per hour  | count |
 ```
-Utilisation and acceptance are named but not defined in IIMA, so those two lines are my reading.[^85][^193][^137][^194] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+Utilisation and acceptance are named but not defined in IIMA, so those two lines are my reading.[^85][^193][^137][^194]
 
 **Mini example (numbers invented).** A bike taxi app in a Tier 2 town gets 20,000 requests a day. 15,000 match within five minutes: demand liquidity 75%. 12,000 trips finish at Rs 150 average, so GMV is Rs 18 lakh. Net revenue is Rs 2.7 lakh, a 15% take rate. Riders are online 3,000 hours and carry passengers for 1,200: utilisation 40%.
 
@@ -1269,12 +1269,12 @@ Chargeback rate      | disputed transactions / transactions                    |
 KYC drop-off         | users who start KYC and do not finish / users starting  | %    | down
 Downtime per year    | (1 - availability) x 8,760 hours                        | hours| down
 ```
-Razorpay defines success rate as above and notes retries count as separate attempts, so it does not map straight onto revenue. It calls 95% or higher good.[^217] The technical success line is my restatement. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Uptime arithmetic is mine: 99.95% allows about 4.4 hours a year, 99.9% about 8.8 hours, 99.999% about 5 minutes.[^218] <span class="badge synthesis">Guide's synthesis</span>
+Razorpay defines success rate as above and notes retries count as separate attempts, so it does not map straight onto revenue. It calls 95% or higher good.[^217] The technical success line is my restatement. Uptime arithmetic is mine: 99.95% allows about 4.4 hours a year, 99.9% about 8.8 hours, 99.999% about 5 minutes.[^218]
 
 **Mini example (numbers invented).** A UPI app logs 1,00,000 attempts and 93,000 succeed: 93%. Of the 7,000 failures, 2,000 were the user's (wrong PIN, low balance). Technical success = 93,000 / 98,000 = 94.9%. Against a 95% target the definition decides whether the team passes.
 
 **What each source adds.**
-- **IIMA** adds merchant-side measures: time to integrate, settlement time (T+2 to T+1 is the named upgrade), dispute handling. It names the pitfalls: long KYC, compliance as an afterthought, shallow rule-only fraud detection instead of layers (models, velocity checks, manual review), negative unit economics.[^148][^219][^159] Authorization rate is the bank-approval step; success rate is the user-level result. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **IIMA** adds merchant-side measures: time to integrate, settlement time (T+2 to T+1 is the named upgrade), dispute handling. It names the pitfalls: long KYC, compliance as an afterthought, shallow rule-only fraud detection instead of layers (models, velocity checks, manual review), negative unit economics.[^148][^219][^159] Authorization rate is the bank-approval step; success rate is the user-level result.
 - **XLRI** names a north star for a payments app: successful transactions per user per month, with success rate, CSAT and feature use under it.[^220] When failure rises, check each payment mode and any mode that was removed.[^101]
 - **BTC-HB** shows failure rates as RCA answers: a game's revenue fall traced to app-store payment failures, and a login failure traced to OTPs not reaching other networks.[^49][^221] Razorpay candidates were told the company is very particular about metrics.[^222]
 - **FMS** reports fintech asks (list KPIs for a new app, define engagement) and a blockchain set: throughput, gas fees, latency, wallet activation.[^133][^223]
@@ -1352,7 +1352,7 @@ All targets in these sheets are the book's claims, undated.
 2. Split failures into BD and TD. Then split TD by bank, app version and time.
 3. For BD, fix the checkout: show limits before payment, auto-format inputs, let users retry or switch method without restarting.
 4. For TD, add methods, retry on another route, schedule campaigns away from known bank maintenance, and tell users when a debit has failed and when the refund lands.[^235]
-5. Check scale: at about 24 billion UPI transactions a month, 0.1% is about 24 million payments.[^226] <span class="badge synthesis">Guide's synthesis</span>
+5. Check scale: at about 24 billion UPI transactions a month, 0.1% is about 24 million payments.[^226]
 
 **Formula or scale.**
 ```
@@ -1360,7 +1360,7 @@ Success rate        | successful / initiated x 100                             |
 Technical success   | successful / (initiated minus business declines) x 100   | %
 TD trend            | about 8 to 10% in 2016, about 0.7 to 0.8% in 2024 to 2025 | %
 ```
-The second line is my restatement of the split. NPCI's own BD and TD statistics page returned an error when the research brief was written, so the official formula is unconfirmed. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> The trend figure is from NPCI's CEO on 19 Nov 2024, relayed by Inc42.[^236]
+The second line is my restatement of the split. NPCI's own BD and TD statistics page returned an error when the research brief was written, so the official formula is unconfirmed. The trend figure is from NPCI's CEO on 19 Nov 2024, relayed by Inc42.[^236]
 
 **Mini example (numbers invented).** A merchant checkout logs 1,00,000 UPI attempts: 95,300 succeed, 4,000 are BD (wrong PIN 2,000, limit exceeded 1,000, user cancelled 1,000), 700 are TD. Success rate 95.3%. Technical success = 95,300 / 96,000 = 99.3%. The merchant can lift the first number through checkout design and can do little about the 700 beyond routing and retry.
 
@@ -1410,7 +1410,7 @@ Perfect order rate   | on time, complete and undamaged / orders placed    | %  |
 Contribution margin  | order margin + income - variable costs             | Rs | up
 Orders per user      | sum over usage segments of (share x orders/month)  | orders | up
 ```
-Fill rate can be counted per order or per item, so say which. Perfect order is named without a formula in IIMA, so that line is mine.[^84][^149][^239] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+Fill rate can be counted per order or per item, so say which. Perfect order is named without a formula in IIMA, so that line is mine.[^84][^149][^239]
 
 | | E-commerce | Quick commerce |
 |---|---|---|
@@ -1425,7 +1425,7 @@ FMS's figures and IIMA's norms are the books' own and undated.[^240][^241]
 
 **What each source adds.**
 - **IIMA** gives the sector sets: quick commerce adds retail-media share, speed-promise accuracy, cold-chain breach rate; e-commerce adds sell-through, perfect order, ad CTR, CPC and ROAS, counterfeit complaints.[^84][^149] Its pitfalls: scaling into low-density areas dilutes orders per hour, overpromised ETAs, a narrow assortment, cluttered ads.[^158][^228]
-- **IIMB-S** lists ten metrics with an investor reason each for a food-delivery IPO answer (MAU, DAU to MAU, retention, orders, AOV, delivery time, NPS, churn, efficiency).[^242] It also warns to check post-delivery metrics early in a revenue RCA.[^70] Its datasheet lists conversion 2.5%, AOV Rs 1,500 and abandonment 70%, undated.[^106] <span class="badge unconfirmed">Unconfirmed</span>
+- **IIMB-S** lists ten metrics with an investor reason each for a food-delivery IPO answer (MAU, DAU to MAU, retention, orders, AOV, delivery time, NPS, churn, efficiency).[^242] It also warns to check post-delivery metrics early in a revenue RCA.[^70] Its datasheet lists conversion 2.5%, AOV Rs 1,500 and abandonment 70%, undated.[^106]
 - **XLRI** adds cut-lists for a cancellation diagnosis (age of issue, trend, rivals, product type, region, channel) and says to watch cart abandonment while optimising revenue per user.[^243][^101][^82]
 - **FMS** has a grocery candidate who chose repeat monthly orders per household as the north star, with fill rate and out-of-stock cancellations beneath.[^244]
 - **Baymard** puts documented cart abandonment near 70% across 50 studies and says 42% of US shoppers abandoned while only browsing. Reasons given: extra costs (40%), slow delivery (20%), distrust (19%), forced account creation (18%). Definitions vary, so do not quote 70% as a norm for an Indian quick-commerce app.[^100]
@@ -1477,7 +1477,7 @@ Consult completion rate    | consults completed / consults booked               
 Follow-up rate             | patients completing advised follow-up in window / advised | % | up
 Cost per consult           | total cost of running consults / completed consults   | Rs   | down
 ```
-IIMA names no-show, turnaround, completion and care-plan adherence without formulas.[^231] The Pharmacy Quality Alliance counts a patient as adherent at PDC of 80% or more, and its denominator is adults with at least two fills of the drug class on different dates, after exclusions.[^248] The days-covered over days-in-period arithmetic is mine. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> CMS counts an unplanned return to an acute hospital within 30 days of discharge, to the same or another hospital, and tracks six conditions; it is US Medicare context, so say so in an India answer.[^249]
+IIMA names no-show, turnaround, completion and care-plan adherence without formulas.[^231] The Pharmacy Quality Alliance counts a patient as adherent at PDC of 80% or more, and its denominator is adults with at least two fills of the drug class on different dates, after exclusions.[^248] The days-covered over days-in-period arithmetic is mine. CMS counts an unplanned return to an acute hospital within 30 days of discharge, to the same or another hospital, and tracks six conditions; it is US Medicare context, so say so in an India answer.[^249]
 
 **Mini example (numbers invented).** A Tier 3 teleconsult service books 5,000 consults. 3,900 start and 3,600 finish: completion is 72% of booked and 92.3% of started. Monthly cost Rs 9,00,000 gives Rs 250 per consult. Of 2,400 patients advised a follow-up, 1,200 return within 14 days: 50%. Cutting cost to Rs 200 with shorter calls would look good and may hide the follow-up miss.
 
@@ -1516,7 +1516,7 @@ IIMA names no-show, turnaround, completion and care-plan adherence without formu
 **Use it when.** The prompt is about a hospital chain, a Tier 2 hospital product or a pharma-adjacent business. **Skip it when.** The product is a consumer health app. Use [Healthcare metrics](#r4-metrics-and-formulas~healthcare-metrics).
 
 **How, step by step.**
-1. Write the revenue identity: revenue = beds x occupancy x days x ARPOB (per occupied bed day). <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+1. Write the revenue identity: revenue = beds x occupancy x days x ARPOB (per occupied bed day).
 2. Read ALOS with readmission rate. A shorter stay is not automatically better.
 3. Read ARPOB with case mix and payer mix. Specialty and government-scheme share move it a lot.
 4. Pair ARPOB with ALOS and occupancy: ARPOB can rise from higher-priced cases while access falls.
@@ -1527,7 +1527,7 @@ ALOS      | total patient days / total admissions                 | days   | con
 ARPOB     | revenue / occupied bed days (check the company's own definition) | Rs per bed per day | up, with care
 Occupancy | occupied bed days / available bed days                | %      | up, to a ceiling
 ```
-ALOS is from the source: 10,000 patient days over 2,000 admissions is 5 days. The ARPOB denominator and occupancy are my definitions.[^255] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+ALOS is from the source: 10,000 patient days over 2,000 admissions is 5 days. The ARPOB denominator and occupancy are my definitions.[^255]
 
 **Mini example (numbers invented).** A 200-bed Tier 2 hospital at 70% occupancy and Rs 40,000 ARPOB: 140 occupied beds x Rs 40,000 = Rs 56 lakh a day, about Rs 16.8 crore in 30 days. If new ICU cases lift ARPOB to Rs 44,000 but occupancy falls to 62%, daily revenue is Rs 54.6 lakh, so the price mix gain did not pay for the lost access.
 
@@ -1580,12 +1580,12 @@ Failure-mode rate | traces with the failure / traces reviewed        | %      | 
 Agent success     | p^n for n steps (95% a step gives about 60% in 10) | %    | up
 pass@k, pass^k    | at least one of k succeeds; all k succeed       | %      | context
 ```
-[developers.google.com](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall); [lennysnewsletter.com](https://lennysnewsletter.com/p/building-eval-systems-that-improve); [huyenchip.com](https://huyenchip.com/2025/01/07/agents.html); [anthropic.com](https://anthropic.com/engineering/demystifying-evals-for-ai-agents): Failure-mode rate is my restatement of the error-analysis count. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+[developers.google.com](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall); [lennysnewsletter.com](https://lennysnewsletter.com/p/building-eval-systems-that-improve); [huyenchip.com](https://huyenchip.com/2025/01/07/agents.html); [anthropic.com](https://anthropic.com/engineering/demystifying-evals-for-ai-agents): Failure-mode rate is my restatement of the error-analysis count.
 
 **Mini example (numbers invented).** A TB screen in 1,000 camp attendees, 20 truly positive. The model flags 30 and 15 are right. Precision 50%, recall 75%, F1 0.6. Accuracy is 98%, and a model that flags nobody also scores 98%. Cost: at Rs 40 and Rs 250 per million input and output tokens, 1,400 in and 800 out cost Rs 0.056 + Rs 0.20 = Rs 0.26 a request. Real prices vary: Anthropic's page, fetched 11 Oct 2026, lists output at 5x input for every model shown, cached reads at a fraction, and a 50% batch discount.[^259]
 
 **What each source adds.**
-- **IIMA** groups AI metrics into model performance (groundedness or hallucination rate, p95 latency, accuracy, F1, eval coverage), engagement (task success, feature adoption) and business (cost per resolved task, API uptime, customer ROI). It defines none of them.[^233] It ties pitfalls to numbers: high inference cost makes every action loss-making, shallow evals give untrustworthy products, a demo can fail in production on latency or cost.[^234] I read eval coverage as the share of use cases and known failure modes with a test. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **IIMA** groups AI metrics into model performance (groundedness or hallucination rate, p95 latency, accuracy, F1, eval coverage), engagement (task success, feature adoption) and business (cost per resolved task, API uptime, customer ROI). It defines none of them.[^233] It ties pitfalls to numbers: high inference cost makes every action loss-making, shallow evals give untrustworthy products, a demo can fail in production on latency or cost.[^234] I read eval coverage as the share of use cases and known failure modes with a test.
 - **BTC-HB** records a head of product asking about precision, recall and confidence. Expect it outside ML roles.[^86] **IIMB-S** lists AI feature KPIs: time saved per creation, adoption, ad impressions per user.[^63] **XLRI** adds user time saved, cognitive load and fairness with audit trails.[^260][^261]
 - **SWPM S10** says a better benchmark model can break your product: human handover went from 18% to 42% after a model swap in his example, so re-run your eval on every model change. Success signals he lists: prompt edit distance, escalation, retry.[^262]
 - **Nick Turley**: ChatGPT's team looks at retention and has no incentive for time spent, and after a sycophancy problem it measures that in every release.[^139][^91]
@@ -1628,11 +1628,11 @@ pass@k, pass^k    | at least one of k succeeds; all k succeed       | %      | c
 1. Start from the user need. A payer cares that a payment completes quickly.
 2. Pick one SLI per need: success rate of technical failures, p95 latency. Use percentiles, not averages.
 3. Set the SLO loose and tighten later. Avoid 100%.
-4. Compute the budget: allowed failure = 1 minus the SLO. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+4. Compute the budget: allowed failure = 1 minus the SLO.
 5. Govern speed with it: while budget remains, ship; when it burns, slow risky launches.
 6. Watch the four golden signals: latency, traffic, errors, saturation.[^94]
 
-**Formula or scale.** Downtime per year = (1 minus availability) x 8,760 hours. My arithmetic: 99.9% is about 8.8 hours, 99.95% about 4.4 hours, 99.99% about 53 minutes, 99.999% about 5 minutes. Per 30 days, 99.9% is about 43 minutes and 99.95% about 22 minutes. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Formula or scale.** Downtime per year = (1 minus availability) x 8,760 hours. My arithmetic: 99.9% is about 8.8 hours, 99.95% about 4.4 hours, 99.99% about 53 minutes, 99.999% about 5 minutes. Per 30 days, 99.9% is about 43 minutes and 99.95% about 22 minutes.
 
 **Mini example (numbers invented).** A payments API promises 99.95% technical success over 30 days and handles 1 crore calls. The budget is 0.05% of 1 crore, or 5,000 failed calls. A bad release burns 3,000 on day 4. With 2,000 left for 26 days, the team pauses risky launches and fixes first. Failures caused by users do not count in the SLI. See [UPI decline types](#r4-metrics-and-formulas~upi-decline-types).
 
@@ -1681,7 +1681,7 @@ SRM check                            | chi-squared on observed vs designed split
 False positive risk                  | a x pi / (a x pi + (1 - b) x (1 - pi))                  | %
 Heavy-tailed metric (Kohavi 2014)    | n about 355 x s^2 per variant when skewness s > 1       | users
 ```
-The 16 rule is Evan Miller's, the per-arm size for about 80% power at the 5% level; the exact form is standard and mine. For p = 4% and delta = 0.4 points the rule gives 38,400 against about 37,700 exact.[^277][^278] <span class="badge synthesis">Guide's synthesis</span> For false positive risk, pi is the prior chance the change has no effect and b is the type II error.
+The 16 rule is Evan Miller's, the per-arm size for about 80% power at the 5% level; the exact form is standard and mine. For p = 4% and delta = 0.4 points the rule gives 38,400 against about 37,700 exact.[^277][^278] For false positive risk, pi is the prior chance the change has no effect and b is the type II error.
 
 | Term | Plain meaning |
 |---|---|
@@ -1700,7 +1700,7 @@ The 16 rule is Evan Miller's, the per-arm size for about 80% power at the 5% lev
 
 **Peeking, with numbers.** Evan Miller's simulation at a 50% conversion rate, stopping at the first 5% significant reading while checking after every observation, gave a 26.1% false-positive rate. To keep a true 5% the threshold would have to be about 2.9% after one peek and 1.0% after ten.[^277] Kohavi, describing early Optimizely's live p-values, put the real error rate near 30% against the 5% people expected. That is a spoken round figure.[^280] Fixes: a fixed horizon, or a sequential design. Miller's rule: fix a success count N, stop when treatment successes minus control successes reach about 2 x sqrt(N).[^281]
 
-**SRM, with arithmetic.** On 1,000,000 users planned 50/50, a 502,000 to 498,000 split gives chi-squared 16 on one degree of freedom, p about 0.00006, roughly 1 in 16,000. That is my arithmetic. Kohavi said a 50.2 to 49.8 split on a million users could be a one-in-half-a-million event, which does not reproduce at those numbers, so use the calculation, not the spoken figure. Bots are the most common cause, then pipeline errors, and about 8% of Microsoft experiments had SRM in a 2018 paper.[^282][^283][^284] <span class="badge synthesis">Guide's synthesis</span>
+**SRM, with arithmetic.** On 1,000,000 users planned 50/50, a 502,000 to 498,000 split gives chi-squared 16 on one degree of freedom, p about 0.00006, roughly 1 in 16,000. That is my arithmetic. Kohavi said a 50.2 to 49.8 split on a million users could be a one-in-half-a-million event, which does not reproduce at those numbers, so use the calculation, not the spoken figure. Bots are the most common cause, then pipeline errors, and about 8% of Microsoft experiments had SRM in a 2018 paper.[^282][^283][^284]
 
 **False positive risk: what is and is not verified.** A p below 0.05 does not mean a 5% chance the win is false. It also depends on how often ideas work. Kohavi, Deng and Vermeer (KDD 2022, Table 2) give the formula above, assume 80% power, and plug in alpha 0.025 "because only statistically significant improvements are considered successful in two-tailed t-tests". Their table: success rate 33% gives 5.9%, 20% gives 11.1%, 15% gives 15.0%, 10% gives 22.0%, and Airbnb search at 8% gives 26.4%.[^285] I reproduced the 26.4%: 0.025 x 0.92 / (0.025 x 0.92 + 0.8 x 0.08) = 0.264. With alpha 0.05 the same inputs give about 42%, which is the textbook number the Lenny research brief computed, so the two figures do not conflict, they count different things. Kohavi gave 26% aloud on the podcast.[^286]
 - **Verified:** the formula, the 26.4% and its assumptions, the table values above.
@@ -1708,7 +1708,7 @@ The 16 rule is Evan Miller's, the per-arm size for about 80% power at the 5% lev
 - **Not the same number:** Miller's 26.1% (peeking) and Kohavi's 26.4% (false positive risk) are unrelated.
 - The paper adds that multiple variants, repeated iteration and flexible data processing raise the risk further, and that results near the threshold are riskier than results far below it.
 
-**Mini example (numbers invented).** A pharmacy app tests checkout with 40,000 users per arm: 4.00% against 4.24%. The gap is 0.24 points, SE 0.14, interval -0.04 to +0.52: not significant. A 10% lift on a 4% baseline needs about 38,400 per arm, a 6% lift about 1,07,000. The test was too small, not proof of no effect. For scale, Kohavi's rough figure of 200,000 users to detect a 5% change on retail conversion fits a baseline near 6% by this rule if 200,000 is the total across both arms (my arithmetic).[^290] <span class="badge synthesis">Guide's synthesis</span>
+**Mini example (numbers invented).** A pharmacy app tests checkout with 40,000 users per arm: 4.00% against 4.24%. The gap is 0.24 points, SE 0.14, interval -0.04 to +0.52: not significant. A 10% lift on a 4% baseline needs about 38,400 per arm, a 6% lift about 1,07,000. The test was too small, not proof of no effect. For scale, Kohavi's rough figure of 200,000 users to detect a 5% change on retail conversion fits a baseline near 6% by this rule if 200,000 is the total across both arms (my arithmetic).[^290]
 
 **What each source adds.**
 - **IIMA** supplies the PM routine: a hypothesis with change, metric, size and reason; a counter metric chosen first; three outcomes; one variable at a time; a sample-size calculator beforehand.[^81] Its own example on p.49 declares a 14% higher completion a win with no sample size or interval. Do not copy that shortcut.[^276]
@@ -1880,7 +1880,7 @@ Readout: signup completion fell 9%, the biggest and a significant mover. Invites
 6. **Test each hypothesis** with the data that would confirm or kill it. Find the smallest, worst-hit group and talk to them.[^96][^321]
 7. **Conclude.** Name the cause, the metric to watch, the fix and how you will verify it. Add mitigation: roll back or hotfix, tell affected users, add QA and an anomaly alert.[^322][^323]
 
-**Mix or rate.** Before you hunt a cause, test whether segment rates changed or only their mix. A site converts Android at 2% and iOS at 4%. Overall conversion drops from 3.0% (50/50 traffic) to 2.6% (70% Android). Neither rate moved. The cause is a traffic mix shift, so the fix sits in acquisition, not checkout. Aggregate rate = sum of (segment share x segment rate). <span class="badge synthesis">Guide's synthesis</span>
+**Mix or rate.** Before you hunt a cause, test whether segment rates changed or only their mix. A site converts Android at 2% and iOS at 4%. Overall conversion drops from 3.0% (50/50 traffic) to 2.6% (70% Android). Neither rate moved. The cause is a traffic mix shift, so the fix sits in acquisition, not checkout. Aggregate rate = sum of (segment share x segment rate).
 
 **Mini example (numbers invented).** Orders on a Tier 2 grocery app fall 12% week on week. Revenue = active users x orders per user x AOV. Actives are flat, AOV is flat, orders per user fell. Cut by city: one pin-code cluster accounts for most of it, and a rider payout change went live there on Monday. Hypothesis: fewer riders accept orders in that cluster, so fill rate fell. Test: acceptance rate by cluster before and after. Fix: restore the payout, watch acceptance daily.
 
@@ -2057,7 +2057,7 @@ Subscribers needed  | target ARR / (monthly price x 12)
 Growth              | CAGR = (end / start)^(1/years) - 1; CMGR the same with months
 Doubling time       | about 72 / growth rate in percent
 ```
-XLRI Prometheus PM Casebook 2025, p.218; IIMB Sigma PM Casebook 2025-26, p.97; IIMC PM Casebook 2023-24, p.75; Decode and Conquer, Lewis C. Lin, p.115; [Lenny's Podcast, Rahul Vohra, 01:08:27](https://www.youtube.com/watch?v=0igjSRZyX-w&t=4107s); [a16z.com](https://a16z.com/16-startup-metrics): The 72 rule is general knowledge, not from a book. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+XLRI Prometheus PM Casebook 2025, p.218; IIMB Sigma PM Casebook 2025-26, p.97; IIMC PM Casebook 2023-24, p.75; Decode and Conquer, Lewis C. Lin, p.115; [Lenny's Podcast, Rahul Vohra, 01:08:27](https://www.youtube.com/watch?v=0igjSRZyX-w&t=4107s); [a16z.com](https://a16z.com/16-startup-metrics): The 72 rule is general knowledge, not from a book.
 
 **Unit and arithmetic hygiene.**
 - **Powers of ten.** 1 lakh = 10^5; 10 lakh = 1 million = 10^6; 1 crore = 10^7; 100 crore = 1 billion = 10^9. Write the exponent, then convert back at the end.[^341]
@@ -2162,7 +2162,7 @@ The IIMB-S datasheet does not add up: 55% of 1.4 billion is 770 million, and its
 
 ## Metric picks by product
 
-**What it is.** A quick table of defensible north stars, inputs, guardrails and traps by product type, so you can pick fast and defend. The picks are my synthesis, anchored on the chips. Books and practitioners print other valid picks. <span class="badge synthesis">Guide's synthesis</span>
+**What it is.** A quick table of defensible north stars, inputs, guardrails and traps by product type, so you can pick fast and defend. The picks are my synthesis, anchored on the chips. Books and practitioners print other valid picks.
 
 **Use it when.** An interviewer says "what metrics for X" or "what is the north star". **Skip it when.** You have not yet stated the goal. Goal first, then metric. See [North Star](#r4-metrics-and-formulas~north-star) and [Guardrail and counter metrics](#r4-metrics-and-formulas~guardrail-and-counter-metrics).
 
@@ -2284,7 +2284,7 @@ SOURCES (r4a)
 Books relied on: IIMA (p.8, 11, 39-46, 104-107, 153, 162, 168, 178, 205, 207-210, 271-278, 287), IIMB-S (p.9, 21, 24, 27, 43, 50, 55, 70, 73, 85, 108, 113-119), IIMB-CB (p.35-39, 58-59, 71, 79), IIMC (p.15-17, 19), XLRI (p.41-42, 51, 53, 75-83, 90), FMS (p.44-46, 58-61, 164), BTC-HB (p.22-24, 60, 65, 69, 81, 91-92, 104, 134, 137-139, 141), D&C (p.126-137), Google PM Q&A q.1[^167], SWPM S6, S7 and S9. Pages spot-checked with tools/pg.py: IIMA 40, 43, 44, 46, 104 to 107, 205, 208, 210; IIMC 17, 19; XLRI 75, 77 to 81, 83; IIMB-CB 37, 71; IIMB-S 114, 117, 118; BTC-HB 22 to 24, 137, 138; FMS 45, 60; D&C 130, 133. The rest rely on the research briefs.
 Web: Google CHI 2010 HEART paper and Google Research record, Amplitude (north star, vanity metrics, retention guide, N-day article), Lenny's Newsletter (activation benchmarks, cohort retention, good retention), Andrew Chen (three essays), Holistics (Amazon inputs), Mixpanel, Baymard, a16z (16 metrics, marketplace metrics), Stripe, David Skok, Bessemer, Product Compass, Lean Analytics ch.5 preview, Eppo, Superhuman (Vohra), Biddle on proxy metrics, Aakash Gupta (frameworks, retention, onboarding, north star, A/B practices, metrics interview preview), Aced, IGotAnOffer, MAD Interview, Mode (Stancil), Vermeer on SRM, Google SRE, Cambridge excerpt of Kohavi.
 Lenny: Naomi Gleit, Jackson Shuttleworth, Lauryn Isford, Hila Qu, Sarah Tavel, Itamar Gilad, Tim Holley, Archie Abrams, Tobi Lutke, Ronny Kohavi, Nick Turley, Gibson Biddle, Dan Hockenmaier, Elena Verna 4.0, Rahul Vohra, Sean Ellis, Kunal Shah, Ben Williams. Timestamps are paragraph starts from the briefs; I re-read Abrams 28:23 and 29:05, Lutke 14:39, Shuttleworth 36:15, Gilad 26:34, Ellis 03:19 to 17:53, Vohra 55:30 to 59:04 and 01:08:27, Kohavi 28:53 and 29:13, Gleit 28:48, Hockenmaier 16:00 and 28:54, Verna 12:22, Isford 15:53 and 25:23, Tavel 04:48, 05:45, 12:10 and 28:00, Holley 09:29, Turley 57:25, Biddle 13:13 against the transcripts.
-Synth and verify items left: virality coefficient as invites per user x invite conversion (Metric menu); current user retention rate as a ratio (Retention and cohorts); brand lift as difference in differences (Brand lift study); the AARRR mapping of REAN (REAN, Synth only); IIMB Sigma casebook p.119[^106] conversion and abandonment benchmarks are undated ( <span class="badge unconfirmed">Unconfirmed</span> in Funnel metrics). All worked numbers are invented and labelled illustrative.
+Synth and verify items left: virality coefficient as invites per user x invite conversion (Metric menu); current user retention rate as a ratio (Retention and cohorts); brand lift as difference in differences (Brand lift study); the AARRR mapping of REAN (REAN, Synth only); IIMB Sigma casebook p.119[^106] conversion and abandonment benchmarks are undated (in Funnel metrics). All worked numbers are invented and labelled illustrative.
 Definition disagreements recorded in the cards:
 - Activation: lazy to full registration (Decode and Conquer p.130[^16]), sign-up (IIMC casebook p.15[^111]), onboarding completion or key feature in session one (IIMA PrepBook p.43[^3]), key action or milestone (FMS casebook p.60[^23], XLRI casebook p.79[^112]), content engagement on a feature (IIMB Sigma casebook p.85[^6]), Lenny and Timen denominator is users who finished sign-up not sign-ups; SWPM S7 separates onboarding from activation and gives acquisition quality to marketing; Isford wants a strict event, Gleit says any point on the curve works.
 - LTV minus CAC (XLRI casebook p.81[^146]) against LTV over CAC (FMS casebook p.46[^155], IIMA, Skok, Bessemer); IIMA PrepBook p.178[^34] inverts the ratio as CAC over LTV below 1:3; LTV on revenue (IIMB ConceptBook p.37[^99], XLRI casebook p.80[^132]), margin (card), contribution margin (a16z); CAC marketing only (IIMB-CB) against marketing plus sales (FMS, XLRI, Stripe); payback targets: IIMA under 12 to 18, Skok best 5 to 7, Bessemer 12, 18, 24 by segment; Skok divides by revenue, Bessemer by margin-adjusted ARR; class said payback is LTV minus cost to serve (SWPM S9).
@@ -2340,7 +2340,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 Cited: 84 web sources, 89 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 19 items in this module
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

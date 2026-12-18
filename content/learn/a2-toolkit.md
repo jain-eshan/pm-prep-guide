@@ -163,7 +163,7 @@ An illustration with invented figures: a town of 3 lakh people (a lakh is 100,00
 
 ### 11. Watch the clock
 
-Round lengths in ISB's handbook of interview accounts run from 15 to 90 minutes,[^33][^34] so ask at the start how long you have. The split above is this guide's own, for 30 minutes. <span class="badge synthesis">Guide's synthesis</span> It borrows one anchor: a Razorpay account says to spend about 40% of the time on the problem.[^29] For 45 minutes, widen the options and metrics blocks, not the clarifying one.
+Round lengths in ISB's handbook of interview accounts run from 15 to 90 minutes,[^33][^34] so ask at the start how long you have. The split above is this guide's own, for 30 minutes. It borrows one anchor: a Razorpay account says to spend about 40% of the time on the problem.[^29] For 45 minutes, widen the options and metrics blocks, not the clarifying one.
 
 ::: say
 "How long do we have? I'd like to keep two minutes for a recommendation."
@@ -306,7 +306,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 Cited: 0 web sources, 4 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 9 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

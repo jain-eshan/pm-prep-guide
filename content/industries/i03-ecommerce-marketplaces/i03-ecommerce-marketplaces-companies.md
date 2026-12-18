@@ -20,7 +20,7 @@ tags: [industry-playbook, e-commerce-and-marketplaces]
 Part of the [E-commerce and marketplaces](#i03-ecommerce-marketplaces) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance
@@ -111,7 +111,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Shopsy | 450M-plus downloads; about 60% of orders from Tier 3 and 4+ | 2 Apr 2026 |[^15] |
 | Flipkart Ads | Drove Walmart International ad growth of 20% | Quarter to 31 Jul 2026 |[^8] |
 
-The group figure is mostly buy-and-sell: purchases of traded goods were ₹1.17 lakh crore against ₹1.45 lakh crore of revenue, so the consolidated group is not a pure marketplace even though the consumer app is.[^3] <span class="badge unconfirmed">Unconfirmed</span>
+The group figure is mostly buy-and-sell: purchases of traded goods were ₹1.17 lakh crore against ₹1.45 lakh crore of revenue, so the consolidated group is not a pure marketplace even though the consumer app is.[^3]
 
 **How it makes money.** A percentage cut when a seller sells, fees for Ekart shipping, the Plus membership, and ads.[^39] The group also earns trade margin on goods it buys and sells. The consumer app's revenue fell in FY26 on a restated base, so read the group and consumer-arm lines separately.
 
@@ -123,7 +123,7 @@ The group figure is mostly buy-and-sell: purchases of traded goods were ₹1.17 
 
 **Recent moves.**
 - Mar 2026: reverse flip from Singapore to India.[^3]
-- 15 May 2026: reported IPO deferral and an EBITDA breakeven target for FY27 (unconfirmed by Flipkart).[^41] <span class="badge unconfirmed">Unconfirmed</span>
+- 15 May 2026: reported IPO deferral and an EBITDA breakeven target for FY27 (unconfirmed by Flipkart).[^41]
 - 21 Aug 2026: Walmart says Big Billion Days timing moves between quarters and will cost it more than 100 basis points of Q3 growth.[^42]
 - 9 Oct 2026: Big Billion Days begins, with Myntra and Cleartrip running parallel sales.
 
@@ -222,7 +222,7 @@ Two items sit on a single primary source: the festive-aligned growth view and th
 - **Traffic dependence.** Merchants buy visitors from Google and Meta; when costs rise, small merchants fold first. Hurts: merchants with thin margins.
 - **Disintermediation.** When checkout happens inside an AI chat, the merchant may lose the brand moment and the data it relied on.
 - **Payments concentration.** Payments carry more of the revenue every year (64% to 68% of GMV in a year), which ties Shopify to chargeback and processor risk.
-- **India fit.** Its payments and trust stack was built for card markets; whether it handles UPI and cash on delivery as a first-class flow in India is something the research could not confirm. <span class="badge unconfirmed">Unconfirmed</span>
+- **India fit.** Its payments and trust stack was built for card markets; whether it handles UPI and cash on delivery as a first-class flow in India is something the research could not confirm.
 
 **Bets to watch.** Agentic Storefronts and UCP adoption, Shop app discovery, payments penetration, and enterprise merchants.
 
@@ -251,7 +251,7 @@ Two items sit on a single primary source: the festive-aligned growth view and th
 | Footprint | 4,611 U.S. stores, 5,743 international, 601 Sam's Clubs; about 2.1M associates | 31 Jan 2026 |[^53] |
 | FY27 outlook | Net sales up 4.0% to 5.0% (raised) | 20 Aug 2026 |[^8] |
 
-The one Walmart ad-growth figure for FY26 as a whole is inconsistent in the article checked (two different growth rates for the same line), so it was left out.[^54] <span class="badge unconfirmed">Unconfirmed</span>
+The one Walmart ad-growth figure for FY26 as a whole is inconsistent in the article checked (two different growth rates for the same line), so it was left out.[^54]
 
 **How it makes money.** Retail margin on goods remains the bulk. On top: marketplace fees, advertising (Walmart Connect), membership (Walmart+ and Sam's Club, above $4.3B of fees in FY26) and fulfilment services for marketplace sellers.[^54][^53]
 
@@ -267,7 +267,7 @@ The one Walmart ad-growth figure for FY26 as a whole is inconsistent in the arti
 - 2026: Walmart says it has partnerships with OpenAI and Alphabet for AI shopping.[^54]
 
 **Where it leaks.**
-- **Flipkart drag.** Flipkart Group lost ₹8,468 crore in FY26, and reported pressure from Walmart to reach EBITDA breakeven in FY27 shows the tension.[^41] <span class="badge unconfirmed">Unconfirmed</span>
+- **Flipkart drag.** Flipkart Group lost ₹8,468 crore in FY26, and reported pressure from Walmart to reach EBITDA breakeven in FY27 shows the tension.[^41]
 - **Reporting noise.** A festival that moves between quarters distorts International growth, as the Q3 headwind shows.
 - **App sales swings.** A reported prompt asks why Walmart app sales for a console fell after Christmas, which is a pull-forward question as much as a leak.[^55]
 - **Store tools.** A reported prompt asks for a dashboard for store managers to monitor the store.[^56]
@@ -316,7 +316,6 @@ Built on:
 - XLRI Prometheus PM Casebook 2025
 - ISB BTC Handbook 2026
 Cited: 40 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 2 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

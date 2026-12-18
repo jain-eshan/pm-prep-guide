@@ -20,8 +20,7 @@ tags: [industry-playbook, developer-tools-and-cloud]
 Part of the [Dev tools, cloud and security](#i12-dev-tools-cloud-security) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers near the top of this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -236,7 +235,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B5. New API vulnerability found during a sale (Incident, Technical).** BTC Handbook 2026 p.90[^1], Okta, PM, round 2 (Engineering Manager), as reported.[^1]
 - *Asked.* A new API vulnerability appears during the Big Billion Days sale; what do you do.
 - *Structure.* Severity and exposure first (is it exploited, what data). Contain (patch, block route, rotate keys). Decide freeze or keep selling with the business owner. Communicate, report, then run a blameless postmortem. Name who owns each step.
-- *Bring.* The incident path is detect, triage, contain, report, recover, postmortem. CERT-In expects a report within six hours, and DPDP adds a breach notice[^21]. The 2024 CrowdStrike outage shows a fix can be the incident <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* The incident path is detect, triage, contain, report, recover, postmortem. CERT-In expects a report within six hours, and DPDP adds a breach notice[^21]. The 2024 CrowdStrike outage shows a fix can be the incident.
 - *Strong looks like.* Ordering containment before root cause; the trap is a pure engineering answer with no customer or legal step.
 
 **B6. Stack-rank features against strategy (Prioritisation).** BTC Handbook 2026 p.90, p.96, p.99[^22], Okta rounds with a VP and a senior director, as reported.[^1][^18][^5]
@@ -416,9 +415,9 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 Q: What are the three things to say about the [developer tools](#i12-dev-tools-cloud-security) brief and what were the Q3 2026 headline numbers?
 A: Cloud is a capacity business, AI coding sells seats that cost real inference money, and security and reliability decide trust. AWS sales were $45.98 billion at a 38.7% operating margin (calculated), Azure grew 48% and Google Cloud grew 103% to $30.7 billion.[^79][^20][^75]
 Q: What were the cloud market shares in Q3 2026 and why is that figure contested?
-A: Synergy, via TechInsights, shows Amazon 26, Microsoft 19 and Google 16 percent of US$167.7 billion, up 55 percent. Q2 2026 showed 28, 20 and 15, so the series is not easy to compare.[^80] <span class="badge unconfirmed">Unconfirmed</span>[^81]
+A: Synergy, via TechInsights, shows Amazon 26, Microsoft 19 and Google 16 percent of US$167.7 billion, up 55 percent. Q2 2026 showed 28, 20 and 15, so the series is not easy to compare.[^80][^81]
 Q: Who spent what on capex in July to September 2026?
-A: Amazon spent $75.9B, Microsoft $45.2B and Alphabet about $51.4B <span class="badge unconfirmed">Unconfirmed</span>; Microsoft cut its calendar 2026 outlook to about $170 billion from $175 billion on 28 Oct.[^82][^83]
+A: Amazon spent $75.9B, Microsoft $45.2B and Alphabet about $51.4B; Microsoft cut its calendar 2026 outlook to about $170 billion from $175 billion on 28 Oct.[^82][^83]
 Q: What is AWS's position and what is its main leak?
 A: AWS had $46.0B in sales, up 39.3%, with a $578B backlog; Bedrock token volume rose nearly 17x. The leak is concentration: the DynamoDB DNS fault took us-east-1 down for about 14.5 hours in Oct 2025.[^79][^71][^42]
 Q: What changed at Azure in FY27 Q1 and what sets its pace?
@@ -448,7 +447,6 @@ A: GitHub counts 21.9 million Indian developers (57.5 million projected by 2030)
 Built on:
 - ISB BTC Handbook 2026
 Cited: 48 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 11 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

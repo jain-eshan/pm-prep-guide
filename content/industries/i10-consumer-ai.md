@@ -19,7 +19,7 @@ tags: [industry-playbook, ai-products]
 Read this before any interview at an AI assistant company, or any case about chatbots, AI features, free trials or AI safety. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -55,7 +55,7 @@ The 33% gross margin (revenue left after the cost of serving it) behind the last
 | Shopping | Merchants and shoppers | 400 million customers used Amazon's AI shopping assistant in 12 months, to October 2026[^9] |
 | Business and API sales (developers pay to use the model in their own products) | Businesses | Over 40% of OpenAI revenue, March 2026[^10] |
 | Bundles | A telecom firm or the AI company; the user sees "free" | Jio gave 18 months of Google AI Pro, Airtel 12 months of Perplexity Pro[^11] |
-| Devices | Phone maker pays the AI company | Apple is reported to pay Google about US$1 billion a year, terms undisclosed, January 2026[^12] <span class="badge unconfirmed">Unconfirmed</span> |
+| Devices | Phone maker pays the AI company | Apple is reported to pay Google about US$1 billion a year, terms undisclosed, January 2026[^12] |
 
 The paying base is thin. About 6 in 100 ChatGPT weekly users paid in early 2026 (calculated from over 50 million subscribers and over 900 million weekly users).[^10] That is why ads reached Free and Go users in India from August 2026.[^13]
 
@@ -143,7 +143,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 32 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 9 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

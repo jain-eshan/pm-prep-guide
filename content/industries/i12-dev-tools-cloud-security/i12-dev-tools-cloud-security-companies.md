@@ -20,8 +20,7 @@ tags: [industry-playbook, developer-tools-and-cloud]
 Part of the [Dev tools, cloud and security](#i12-dev-tools-cloud-security) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers near the top of this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -43,11 +42,11 @@ Some numbers near the top of this page are marked Unconfirmed: no source has bac
 | Vercel | Frontend cloud, v0 | Usage plus seats | Next.js control, v0 prompt entry | Runs on hyperscalers | CEO signals IPO readiness, 13 Apr 2026, $340M run rate[^18]. Affects Amazon, Microsoft |
 | Cloudflare | Edge network and security | Subscription plus usage | One edge for CDN, security, Workers | GAAP loss, outage trust | Q3, 5 Nov 2026: $782.5M, up 39%[^19]. Affects Amazon, Microsoft, Google (edge rivals) |
 | Okta | Independent identity | Per user | Neutral across clouds | Entra bundling, 11% growth | Q2 FY27, 26 Aug 2026: $805M, up 11%[^20]. Affects Microsoft (Entra) |
-| CrowdStrike | Leading endpoint security | Modular subscription, Flex | Single agent, threat data | July 2024 outage legacy <span class="badge unconfirmed">Unconfirmed</span> | Q2 FY27, 27 Aug 2026: ARR $5.84B, record $333M net new[^21]. Affects Microsoft, Google |
+| CrowdStrike | Leading endpoint security | Modular subscription, Flex | Single agent, threat data | July 2024 outage legacy | Q2 FY27, 27 Aug 2026: ARR $5.84B, record $333M net new[^21]. Affects Microsoft, Google |
 | Palo Alto Networks | Platform security consolidator | Subscription bundles | Network base plus CyberArk identity | Integration load, bought growth | Q4 FY26, 1 Sep 2026: NGS ARR $9.10B, up 63%[^22]; CyberArk closed by 12 Feb 2026[^23]. Affects Microsoft, Google |
 | Atlassian dev stack | Work tracking plus code and agents | Per seat, cloud | Jira owns the backlog | Bitbucket trails GitHub (observed) | Q1 FY27, 5 Nov 2026: cloud up 31%, shares fell 17% on slower ARR guide[^24]. Affects Microsoft (GitHub) |
 | Sentry | Developer-first error monitoring | Tiers plus Seer at $40 per contributor | Code-level context | Narrow scope vs full suites | Seer GA with flat pricing, 27 Jan 2026[^25]. Affects Microsoft (GitHub), Amazon |
-| Claude Code (Anthropic) | Leading terminal coding agent | Subscription plus API usage | Strong models, agent craft | Usage caps, source leak | Source map leak 31 Mar 2026[^26]; run rate about $8B May 2026[^27] <span class="badge unconfirmed">Unconfirmed</span>. Affects Microsoft, Amazon (Bedrock), Google |
+| Claude Code (Anthropic) | Leading terminal coding agent | Subscription plus API usage | Strong models, agent craft | Usage caps, source leak | Source map leak 31 Mar 2026[^26]; run rate about $8B May 2026[^27]. Affects Microsoft, Amazon (Bedrock), Google |
 | OpenAI Codex | Coding agent in ChatGPT | Usage-based for business | ChatGPT distribution | Owner also supplies Copilot | Usage pricing 3 Apr 2026[^28]; Codex plus ChatGPT Work 10M weekly users, 21 Jul 2026[^29]. Affects Microsoft |
 | GitLab | DevSecOps platform, self-host option | Per seat plus Flex credits | Single platform, sovereignty | GAAP loss | Q2 FY27, 1 Sep 2026: $286.3M, up 21%[^30]. Affects Microsoft (GitHub) |
 
@@ -74,7 +73,7 @@ Some numbers near the top of this page are marked Unconfirmed: no source has bac
 | AWS backlog | $578 billion, up triple digits year on year | 30 Sep 2026 |[^37][^38] |
 | Bedrock | Token volume up nearly 17x; Fortune 500 spend up nearly 7x | Q3 2026 |[^35][^37] |
 | Amazon 2026 capex | About $220 billion | Q3 2026 call |[^34][^36] |
-| Share of cloud infrastructure spend | 26% (Microsoft 19%, Google 16%) | Q3 2026 |[^39] <span class="badge unconfirmed">Unconfirmed</span> |
+| Share of cloud infrastructure spend | 26% (Microsoft 19%, Google 16%) | Q3 2026 |[^39] |
 
 AWS made about 63% of Amazon's operating income on 23% of sales (calculated here: 17.8 over 28.1). Share fell from 29% a year earlier on Synergy's older series.[^40]
 
@@ -102,7 +101,7 @@ steps:
 **Recent moves.**
 - Oct 2026: Jassy said Bedrock "could be a service as large as EC2" and Amazon sees capacity deals into 2029. Affects Microsoft Foundry and Google.[^35]
 - Apr 2026: Anthropic and Amazon expanded to up to 5 GW; Amazon puts in $5 billion now and up to $20 billion more.[^41]
-- Feb to Apr 2026: Amazon agreed to invest up to $50 billion in OpenAI and OpenAI models reached Bedrock; Microsoft then dropped its exclusive licence.[^42] <span class="badge unconfirmed">Unconfirmed</span>[^43]
+- Feb to Apr 2026: Amazon agreed to invest up to $50 billion in OpenAI and OpenAI models reached Bedrock; Microsoft then dropped its exclusive licence.[^42][^43]
 - Jul 2026: a networking fault hit us-west-2 for about 20 minutes for most customers.[^44]
 - Oct 2025: us-east-1 failed for about 15 hours after a DynamoDB DNS race condition.[^45]
 - India: $12.7 billion by 2030, of which $8.3 billion for Maharashtra (Mumbai region, live since 2016).[^46]
@@ -134,11 +133,11 @@ steps:
 |---|---|---|---|
 | Azure revenue | $33.2 billion, up 48% (22.4 billion a year earlier) | FY27 Q1, quarter to 30 Sep 2026 |[^48][^50] |
 | Microsoft Cloud revenue | $63.9 billion, up 30% | FY27 Q1 |[^48][^51] |
-| Agents and Infra segment (formerly Intelligent Cloud) | $76.8 billion, up 25% | FY27 Q1 |[^49][^51] <span class="badge unconfirmed">Unconfirmed</span> |
+| Agents and Infra segment (formerly Intelligent Cloud) | $76.8 billion, up 25% | FY27 Q1 |[^49][^51] |
 | Commercial RPO | $677 billion, up 73% | 30 Sep 2026 |[^49][^51] |
 | Foundry | More than 120,000 customers, revenue more than tripled | FY27 Q1 |[^49] |
 | Capex outlook | About $170 billion for calendar 2026, cut from $175 billion | 28 Oct 2026 |[^50][^49] |
-| Share of cloud infrastructure spend | 19% | Q3 2026 |[^39] <span class="badge unconfirmed">Unconfirmed</span> |
+| Share of cloud infrastructure spend | 19% | Q3 2026 |[^39] |
 
 **How it makes money.** Consumption (VMs, databases, AI tokens) billed monthly; committed contracts that build RPO; Foundry model and agent usage; and OpenAI's payments to Microsoft, which run through 2030 under a cap.[^43] Seats (Microsoft 365, GitHub) pull Azure usage along.
 
@@ -199,7 +198,7 @@ steps:
 | Alphabet capex | $51.4 billion in Q3; 2026 guide $195 to $205 billion | Q3 2026 |[^57] |
 | Gemini Enterprise reach | Nearly 90% of the Fortune 100; 2,600-plus customers above 100 billion tokens | Trailing 12 months to Q3 2026 |[^57] |
 | First-party model API volume | About 32 billion tokens a minute, up 40% on the quarter | Q3 2026 |[^62][^57] |
-| Share of cloud infrastructure spend | 16% | Q3 2026 |[^39] <span class="badge unconfirmed">Unconfirmed</span> |
+| Share of cloud infrastructure spend | 16% | Q3 2026 |[^39] |
 
 Cloud sales were almost exactly twice the year-earlier figure (calculated here: 30.7 over 15.2). TPU system sales contributed meaningfully, so the 103% is not all like-for-like cloud rental; Google did not give growth excluding TPU systems.[^57]
 
@@ -510,7 +509,7 @@ Bitbar is not a BrowserStack deal: SmartBear bought Bitbar on 29 August 2019[^11
 | Free cash flow | $251M | Q3 2026 |[^117] |
 | FY2026 guide | $4.515B to $4.525B | 4 Nov 2026 |[^118] |
 | Q4 guide | $1.19B to $1.20B, flat on Q3 (calculated) | 4 Nov 2026 |[^118] |
-| Total customers, RPO | about 33,500 and $3.85B <span class="badge unconfirmed">Unconfirmed</span> | Q3 2026 |[^119] |
+| Total customers, RPO | about 33,500 and $3.85B | Q3 2026 |[^119] |
 
 The $100k+ group holds about 91% of ARR per the same analysis, so a handful of large accounts decide the quarter[^119].
 
@@ -620,11 +619,11 @@ steps:
 
 **Vercel.** A frontend cloud that hosts Next.js apps and sells v0, an agent that builds full-stack apps from prompts. It earns usage-based hosting and seat plans, and Teams and Enterprise accounts make up over half of v0 revenue[^138]. Its run rate reached $340 million by end of February 2026, and about 30% of apps on the platform came from agents, per the CEO[^18] (13 Apr 2026). Leak: the CEO gave no IPO timeline, and a bill that scales with agent-generated traffic is a common developer worry (observed, no source). It matters to AWS Amplify, Cloudflare Pages and Azure Static Web Apps, and to GitHub Copilot, because v0 competes for the first prompt of a new app.
 
-**Cloudflare.** A network that sells security, CDN, Workers compute and AI inference from one global edge. It earns subscriptions plus usage. Q3 2026 revenue was $782.5 million, up 39%, and the CEO said annualised revenue crossed $3 billion[^19] (5 Nov 2026). Leak: it still posts a GAAP operating loss of $67.9 million, and it booked $161.7 million of restructuring year to date (same source). Its outage in November 2025 showed how much of the web sits behind one provider <span class="badge unconfirmed">Unconfirmed</span>. It matters to AWS CloudFront, Azure Front Door and Google Cloud CDN, and to any BrowserStack-style tester that needs reliable edge traffic.
+**Cloudflare.** A network that sells security, CDN, Workers compute and AI inference from one global edge. It earns subscriptions plus usage. Q3 2026 revenue was $782.5 million, up 39%, and the CEO said annualised revenue crossed $3 billion[^19] (5 Nov 2026). Leak: it still posts a GAAP operating loss of $67.9 million, and it booked $161.7 million of restructuring year to date (same source). Its outage in November 2025 showed how much of the web sits behind one provider. It matters to AWS CloudFront, Azure Front Door and Google Cloud CDN, and to any BrowserStack-style tester that needs reliable edge traffic.
 
 **Okta.** An independent identity vendor selling single sign-on, multi-factor, lifecycle and customer identity. It earns per-user subscriptions. Q2 FY27 revenue was $805 million, up 11%, with remaining performance obligations of $4.858 billion, up 17%[^20] (26 Aug 2026). Leak: growth of 11% is slow for a security name, and management flagged a one-point headwind from moving services work to partners (same source). Microsoft Entra is bundled into Microsoft 365, which is the main pricing pressure. It matters to Microsoft and Google because agent identity, meaning who may let an AI agent act, is the next fight.
 
-**CrowdStrike.** An endpoint and cloud security company selling the Falcon platform in modules. It earns subscriptions, and customers increasingly buy a pooled Falcon Flex commitment. Ending ARR was $5.84 billion, up 25%, and net new ARR of $333 million was a record[^21] (27 Aug 2026). Flex ARR passed $2.29 billion, and 51% of customers use six or more modules (same source). Leak: the July 2024 faulty update that crashed Windows machines remains the trust story every buyer cites <span class="badge unconfirmed">Unconfirmed</span>. It matters to Microsoft Defender, Google with Wiz, and every cloud that resells security.
+**CrowdStrike.** An endpoint and cloud security company selling the Falcon platform in modules. It earns subscriptions, and customers increasingly buy a pooled Falcon Flex commitment. Ending ARR was $5.84 billion, up 25%, and net new ARR of $333 million was a record[^21] (27 Aug 2026). Flex ARR passed $2.29 billion, and 51% of customers use six or more modules (same source). Leak: the July 2024 faulty update that crashed Windows machines remains the trust story every buyer cites. It matters to Microsoft Defender, Google with Wiz, and every cloud that resells security.
 
 **Palo Alto Networks.** A network and cloud security vendor now widening into identity and observability. It earns subscriptions and platform bundles. Q4 FY26 revenue rose 34% to $3.41 billion and next-generation security ARR rose 63% to $9.10 billion[^22] (1 Sep 2026). It closed CyberArk (about $25 billion) by 12 Feb 2026 and Chronosphere ($3.35 billion)[^23]. Leak: FY27 ARR guidance of $11.075 billion to $11.175 billion implies about 22% growth (calculated), so the 63% is mostly bought. It matters to Google and Wiz, and to Datadog through Chronosphere.
 
@@ -632,11 +631,11 @@ steps:
 
 **Sentry.** An error and performance monitoring tool that developers install in code, now with Seer, an AI agent that finds root causes and proposes fixes. It earns tiered subscriptions, and Seer costs $40 per active contributor per month, counted at two or more pull requests[^25] (27 Jan 2026). The company cites over 4 million developers and 150,000 organisations (same source). Leak: per-contributor pricing makes a large team pay for people who rarely touch production code (an inference). It matters to Datadog and to GitHub, since Seer reviews pull requests and hands fixes to coding agents through MCP.
 
-**Anthropic Claude Code.** A terminal-based coding agent from Anthropic, sold in Claude subscriptions and by API usage. Sacra-based estimates put its run rate near $2.5 billion in February 2026 and $8 billion in May 2026[^27] <span class="badge unconfirmed">Unconfirmed</span>. Anthropic as a whole passed a $100 billion run rate, per a September 2026 report[^139] <span class="badge unconfirmed">Unconfirmed</span>. Leaks: peak-hour usage caps drew a user backlash in late March 2026[^140], and v2.1.88 shipped a source map exposing about 512,000 lines on 31 Mar 2026[^26]. It matters to Cursor, which buys its models, and to GitHub and AWS, which resell them.
+**Anthropic Claude Code.** A terminal-based coding agent from Anthropic, sold in Claude subscriptions and by API usage. Sacra-based estimates put its run rate near $2.5 billion in February 2026 and $8 billion in May 2026[^27]. Anthropic as a whole passed a $100 billion run rate, per a September 2026 report[^139]. Leaks: peak-hour usage caps drew a user backlash in late March 2026[^140], and v2.1.88 shipped a source map exposing about 512,000 lines on 31 Mar 2026[^26]. It matters to Cursor, which buys its models, and to GitHub and AWS, which resell them.
 
 **OpenAI Codex.** OpenAI's coding agent across the CLI, IDE and cloud, bundled in ChatGPT plans. In Business and Enterprise it moved to usage-based pricing on 3 Apr 2026, against per-seat Copilot and Cursor[^28]. OpenAI said Codex and ChatGPT Work together passed 10 million weekly users in July 2026, which counts activity, not paying seats[^29] (21 Jul 2026). Leak: a branch-name injection could expose a GitHub token, fixed by 5 Feb 2026, with no exploitation found[^26]. It matters to Microsoft, because OpenAI both powers Copilot and competes with it.
 
-**Wiz.** A cloud security platform that maps risk across AWS, Azure, Google Cloud and Oracle without agents. It earns subscriptions and reported about $1 billion of ARR in 2025[^141] <span class="badge unconfirmed">Unconfirmed</span>. Google closed the $32 billion all-cash deal on 11 Mar 2026, and Wiz keeps its brand and multi-cloud support[^7]. Leak: an AWS or Azure customer must now trust a Google-owned vendor with a map of its own estate (an inference). It matters most to Google Cloud, which gets a security wedge into rival clouds, and to Microsoft Defender and CrowdStrike.
+**Wiz.** A cloud security platform that maps risk across AWS, Azure, Google Cloud and Oracle without agents. It earns subscriptions and reported about $1 billion of ARR in 2025[^141]. Google closed the $32 billion all-cash deal on 11 Mar 2026, and Wiz keeps its brand and multi-cloud support[^7]. Leak: an AWS or Azure customer must now trust a Google-owned vendor with a map of its own estate (an inference). It matters most to Google Cloud, which gets a security wedge into rival clouds, and to Microsoft Defender and CrowdStrike.
 
 **GitLab.** A single DevSecOps platform for code, CI and security, sold per seat with Duo AI and a new Flex credits model. Q2 FY27 revenue was $286.3 million, up 21%, with net retention of 117%[^30] (1 Sep 2026). Leak: GAAP operating margin was minus 20% and operating cash flow was slightly negative at minus $3.1 million (same source). It is the self-hosting and sovereignty alternative to GitHub, which matters to Microsoft and to Indian banks that cannot send code offshore (assumption).
 
@@ -645,7 +644,6 @@ steps:
 Built on:
 - ISB BTC Handbook 2026
 Cited: 129 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 13 items in this module
 As of: 11 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

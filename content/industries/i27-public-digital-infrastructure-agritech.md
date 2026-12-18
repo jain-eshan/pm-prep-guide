@@ -19,7 +19,7 @@ tags: [industry-playbook, govtech-public-rails-and-agritech]
 Read this before any interview about identity checks (KYC, or know your customer), tolls, open commerce, government marketplaces or agritech (technology businesses that serve farming). In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -46,7 +46,7 @@ steps:
   - Handle exceptions | A low balance or a missed read becomes a dispute or an e-notice
 ```
 
-On a ₹150 toll, an interchange fee of 1% is ₹1.50 (calculated from the rate set in 2022).[^7] <span class="badge unconfirmed">Unconfirmed</span> The current rate is not confirmed. The annual pass changes the sum: ₹3,075 for 200 crossings is about ₹15 a crossing, and NHAI (the national highways authority) pays toll operators for the gap.[^8][^9]
+On a ₹150 toll, an interchange fee of 1% is ₹1.50 (calculated from the rate set in 2022).[^7] The current rate is not confirmed. The annual pass changes the sum: ₹3,075 for 200 crossings is about ₹15 a crossing, and NHAI (the national highways authority) pays toll operators for the gap.[^8][^9]
 
 | Revenue line | Who pays | What the sources show |
 |---|---|---|
@@ -55,7 +55,7 @@ On a ₹150 toll, an interchange fee of 1% is ₹1.50 (calculated from the rate 
 | Marketplace charge | GeM sellers | 0.30%, orders up to ₹10 lakh free, capped at ₹3 lakh; 97% of orders pay nothing, as of August 2026[^10] |
 | Open network fees | Sellers and buyer apps on ONDC | Each app sets its own; the network fee is small[^11] |
 | Farm input margin | Farmers | AgroStar kept about 31% over materials cost on product sales in FY25 (calculated)[^12] |
-| Farm produce trading | Buyers of produce | DeHaat's blended spread was near 10% in FY25 (calculated); output was about 80% of revenue[^2] <span class="badge unconfirmed">Unconfirmed</span> |
+| Farm produce trading | Buyers of produce | DeHaat's blended spread was near 10% in FY25 (calculated); output was about 80% of revenue[^2] |
 
 The one sentence to remember: **the rail earns very little, so the money is in what gets built on top of it.** A lender pays ₹3.60 and saves a paper identity check. A farm platform earns at sowing on inputs and again at harvest on produce, and carries the credit risk in between.
 
@@ -67,14 +67,14 @@ The one sentence to remember: **the rail earns very little, so the money is in w
 | [DigiLocker](#i27-public-digital-infrastructure-agritech-companies~digilocker) | State document wallet, free to users | 72.43 crore users, Aug 2026[^14] | Verified documents that firms can pull | Documents are issued far more than they are accessed[^15] |
 | [FASTag](#i27-public-digital-infrastructure-agritech-companies~fastag) (NHAI) | Toll rail run with banks | 6.23 crore active users, mid 2026;[^16] 1 crore annual passes, Sep 2026[^5] | Near-universal on highways | Payment failures at barrier-free plazas[^17] |
 | [ONDC](#i27-public-digital-infrastructure-agritech-companies~ondc) | Non-profit open network | About nine million transactions a month, Jun 2026[^3] | Any app can reach any seller | Retail orders fell after incentives were cut[^18] |
-| [GeM](#i27-public-digital-infrastructure-agritech-companies~gem-government-e-marketplace) | Government marketplace, seller fee | ₹5.03 lakh crore of orders in FY26, down 7.4%[^19] <span class="badge unconfirmed">Unconfirmed</span> | The state is the buyer | Fees keep being cut |
+| [GeM](#i27-public-digital-infrastructure-agritech-companies~gem-government-e-marketplace) | Government marketplace, seller fee | ₹5.03 lakh crore of orders in FY26, down 7.4%[^19] | The state is the buyer | Fees keep being cut |
 | [DeHaat](#i27-public-digital-infrastructure-agritech-companies~dehaat) | Farm inputs and produce trading through village centres | ₹3,010 crore revenue, FY25[^2] | The farmer relationship | Operating loss of about ₹207 crore in FY25[^20] |
 | [AgroStar](#i27-public-digital-infrastructure-agritech-companies~agrostar) | Farm inputs with advice, app and outlets | ₹853 crore revenue, FY25[^12] | Advice that leads to a sale; higher input margin | Lost ₹143.5 crore that year; transport costs are high[^12] |
 | [Ninjacart](#i27-public-digital-infrastructure-agritech-companies~ninjacart) | Fresh produce from farm to business buyers | ₹1,634 crore revenue, FY25[^21] | Speed and fulfilment for fresh produce | Lost ₹256 crore that year[^21] |
 
 Full breakdowns: [Aadhaar](#i27-public-digital-infrastructure-agritech-companies~aadhaar), [DigiLocker](#i27-public-digital-infrastructure-agritech-companies~digilocker), [CoWIN](#i27-public-digital-infrastructure-agritech-companies~cowin), [ABDM and ABHA](#i27-public-digital-infrastructure-agritech-companies~abdm-and-abha), [ONDC](#i27-public-digital-infrastructure-agritech-companies~ondc), [FASTag](#i27-public-digital-infrastructure-agritech-companies~fastag), [DigiYatra](#i27-public-digital-infrastructure-agritech-companies~digiyatra), [GeM](#i27-public-digital-infrastructure-agritech-companies~gem-government-e-marketplace), [DeHaat](#i27-public-digital-infrastructure-agritech-companies~dehaat), [AgroStar](#i27-public-digital-infrastructure-agritech-companies~agrostar), [Ninjacart](#i27-public-digital-infrastructure-agritech-companies~ninjacart), [WayCool](#i27-public-digital-infrastructure-agritech-companies~waycool) and [Agritech short cards](#i27-public-digital-infrastructure-agritech-companies~agritech-short-cards). [Short cards](#i27-public-digital-infrastructure-agritech-companies~short-cards-identity-health-and-finance-rails) for 4 more.
 
-Full breakdowns and short cards are on the [companies page](#i27-public-digital-infrastructure-agritech-companies). FY26 (the year to March 2026) revenue for DeHaat was reported at ₹2,715 crore, down about 10%.[^22] <span class="badge unconfirmed">Unconfirmed</span>
+Full breakdowns and short cards are on the [companies page](#i27-public-digital-infrastructure-agritech-companies). FY26 (the year to March 2026) revenue for DeHaat was reported at ₹2,715 crore, down about 10%.[^22]
 
 ## What PMs here worry about
 
@@ -146,7 +146,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 26 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 26 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

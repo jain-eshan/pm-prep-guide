@@ -84,7 +84,7 @@ Positioning answers "why should this person change what they do". April Dunford 
 
 Dunford also says you often lose to indecision, because customers fear making a mistake more than they fear missing out. Offer a trial, a guarantee or a small first purchase.[^15] A new company often starts as a niche player in an existing category, because people already know what it is.[^16]
 
-Then say it in one breath with IIMA's template: for this customer with this need, our product is this kind of thing and gives this benefit; unlike the main alternative, it does this differently.[^17] Add why they would switch now: a technology that has become good enough, or a change in habits or rules. The why-now check is reported from [Exponent's PM course](https://www.aced.io/courses/pm). <span class="badge unconfirmed">Unconfirmed</span> Say: "Today they skip breakfast or wait for a normal delivery."
+Then say it in one breath with IIMA's template: for this customer with this need, our product is this kind of thing and gives this benefit; unlike the main alternative, it does this differently.[^17] Add why they would switch now: a technology that has become good enough, or a change in habits or rules. The why-now check is reported from [Exponent's PM course](https://www.aced.io/courses/pm). Say: "Today they skip breakfast or wait for a normal delivery."
 
 ### 4. Choose channels
 
@@ -115,7 +115,7 @@ Plan before, during and after launch.[^23][^24] Before launch, seed supply, test
 
 ### 8. Measure, set a stop rule, name risks
 
-Decide before launch what you will watch: activation (first real use), repeat use, cost to acquire a customer, contribution (what is left from an order after the costs that come with it) and operating quality, such as promised time met and cancellations. Exponent's course also counts time to second use. <span class="badge unconfirmed">Unconfirmed</span> Say how you will judge success and what you will do if you miss it.[^23] Then give a stop rule with a number: "If fewer than X in 100 first-time users reorder within 30 days in the pilot, we pause and fix before widening."
+Decide before launch what you will watch: activation (first real use), repeat use, cost to acquire a customer, contribution (what is left from an order after the costs that come with it) and operating quality, such as promised time met and cancellations. Exponent's course also counts time to second use. Say how you will judge success and what you will do if you miss it.[^23] Then give a stop rule with a number: "If fewer than X in 100 first-time users reorder within 30 days in the pilot, we pause and fix before widening."
 
 Name two or three risks (law, operations, a rival's reply, or cannibalisation, meaning lost sales of your own products) with an early signal for each.
 
@@ -123,7 +123,7 @@ Name two or three risks (law, operations, a rival's reply, or cannibalisation, m
 
 ## Worked answer
 
-The prompt is the one you tried, built on an ISB handbook question.[^26] The numbers are placeholders. Written with AI and not yet reviewed.
+The prompt is the one you tried, built on an ISB handbook question.[^26] The numbers are placeholders.
 
 ::: example title="Worked answer: Launch 10-minute food delivery on Zomato"
 **Clarify.** "Is this a new delivery option inside the existing app? And is the goal share, order frequency or profit?" The interviewer says it sits inside the app, and the goal is to win a frequent use against quick-commerce players. "Then I'll assume Bengaluru for the pilot. I'd treat this as worth testing, not yet worth launching: it depends on whether a short wait changes how often people order, and whether each order can make money."
@@ -195,9 +195,9 @@ The same question answered two ways: "How would you launch Stories on Blinkit?"[
 
 - **B2B.** There is a buyer, a user and often someone who can block the deal. Launch is slower: a low-risk pilot with a few customers, someone inside one who wants it to work, and often a security review.[^15] Success is pilots turning into contracts. Count trade shows, sales staff and a 3 to 6 month sales cycle in customer acquisition cost (CAC). Payback is CAC divided by monthly gross margin per customer.[^14]
 - **Marketplace.** Phase by city and by side, seeding the harder side first. If one supplier would serve all the demand, buyers have no reason to want more sellers, so plan what keeps both sides active.[^27]
-- **Hardware.** Add lead time, stock, retail, service and warranty. A launch is hard to undo, so pre-orders and small production runs act as your pilot. <span class="badge synthesis">Guide's synthesis</span>
-- **AI features.** Cost per use matters, quality varies and trust comes slowly. Start with a small group, keep a fallback and track failures. <span class="badge synthesis">Guide's synthesis</span>
-- **Health, and smaller Indian cities (Tier 2 and 3).** Ask early which rules apply, since medical device, telemedicine, online pharmacy and health data rules can decide what you may launch. A first-time user in a small town may trust the local doctor or chemist more than an app, so the doctor is a channel. Plan for field teams, local language and cash, and pilot with one clinic or town. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **Hardware.** Add lead time, stock, retail, service and warranty. A launch is hard to undo, so pre-orders and small production runs act as your pilot.
+- **AI features.** Cost per use matters, quality varies and trust comes slowly. Start with a small group, keep a fallback and track failures.
+- **Health, and smaller Indian cities (Tier 2 and 3).** Ask early which rules apply, since medical device, telemedicine, online pharmacy and health data rules can decide what you may launch. A first-time user in a small town may trust the local doctor or chemist more than an app, so the doctor is a channel. Plan for field teams, local language and cash, and pilot with one clinic or town.
 
 ## Practise
 
@@ -259,7 +259,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 8 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

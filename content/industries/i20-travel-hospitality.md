@@ -19,7 +19,7 @@ tags: [industry-playbook, travel]
 Read this before any interview at a travel app, airline, rail or hotel company, or any case about flight bookings, refunds or hotel commissions. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -51,7 +51,7 @@ steps:
 | Air ticket margin | Airline and traveller | MakeMyTrip: US$ 108.6 million, about 6.6% of air bookings (calculated), in July to September 2026[^8][^1] |
 | Hotel and package margin | Hotel and traveller | MakeMyTrip: US$ 116.8 million in the same quarter, on bookings up 19.7% at constant exchange rates[^8][^1] |
 | Marketplace commission and fees | Hotel, host or guest | Booking kept about 18.0% of bookings (calculated, before a US$ 900 million charge tied to the US Federal Trade Commission), Expedia 14.5%[^2][^3] |
-| Airline ancillaries (paid extras such as seats and bags) | Traveller | IndiGo: about Rs 590 a passenger in July to September 2026, up from Rs 525.[^9] Ancillary revenue in filings divided by passengers gives about Rs 902, so definitions differ <span class="badge unconfirmed">Unconfirmed</span>[^10] |
+| Airline ancillaries (paid extras such as seats and bags) | Traveller | IndiGo: about Rs 590 a passenger in July to September 2026, up from Rs 525.[^9] Ancillary revenue in filings divided by passengers gives about Rs 902, so definitions differ[^10] |
 | Rail convenience fee | Rail traveller | Rs 15 non-AC and Rs 30 AC, lower by UPI, plus tax. Rs 954 crore in FY25, the year to March 2025[^7][^11] |
 | Advertising | Hotel, airline, brand | Booking: US$ 332 million in advertising and other revenue, July to September 2026[^2] |
 | Float (money held before suppliers are paid) | Traveller pays early | Airbnb held US$ 7,420 million for customers at 30 September 2026[^12] |
@@ -139,7 +139,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 28 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 19 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

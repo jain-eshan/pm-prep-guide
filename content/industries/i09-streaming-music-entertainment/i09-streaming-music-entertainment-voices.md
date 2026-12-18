@@ -20,7 +20,7 @@ tags: [industry-playbook, media-and-entertainment]
 Part of the [Streaming, music and entertainment](#i09-streaming-music-entertainment) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -45,7 +45,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 1 web source, 7 podcast moments, 3 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 8 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

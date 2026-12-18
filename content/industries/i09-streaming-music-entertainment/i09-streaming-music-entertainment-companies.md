@@ -20,7 +20,7 @@ tags: [industry-playbook, media-and-entertainment]
 Part of the [Streaming, music and entertainment](#i09-streaming-music-entertainment) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -51,7 +51,7 @@ Each row names who the latest move affects. YouTube's main card belongs to the [
 | Wynk Music | Airtel's music app, shut down end of 2024 | Was Premium and Airtel bundles | Airtel base | Could not match Spotify or YouTube Music | Shutdown announced Aug 2024; Airtel steered users to Apple Music, up to 6 months free then Rs 119 on the bill[^19]. Affects Apple, Airtel |
 | Disney+ | Disney's global streaming service | Subscriptions, ads, bundles with Hulu and ESPN | Disney, Pixar, Marvel, ESPN access | Stopped reporting subscribers in FY26 | 5 Aug 2026 (fiscal Q3): SVOD revenue $5,532 million (+11%), operating income $712 million vs $329 million[^20]. In India its content runs on JioHotstar. Affects Netflix, Amazon, JioHotstar |
 | Hulu | Disney's US service, being folded into the Disney+ app | Subscriptions, ads, Live TV | Next-day TV, ad sales | Standalone app being retired | Q3 FY26: Hulu Standalone and Bundle subscribers can now link profiles and manage subscriptions in Disney+; unified app is a stated priority[^20]. Affects Netflix, Amazon |
-| SonyLIV | Sony's India streaming service (Culver Max / Sony Pictures Networks India) | Subscriptions, ads, sports | Sony sports, TV library | Merger with Zee collapsed; no fresh subscriber figure | 13 Aug 2026: cricket multi-screen campaign; last public paid base 33.3 million (May 2023, company claim)[^21] <span class="badge unconfirmed">Unconfirmed</span>. Affects JioHotstar, Zee5 |
+| SonyLIV | Sony's India streaming service (Culver Max / Sony Pictures Networks India) | Subscriptions, ads, sports | Sony sports, TV library | Merger with Zee collapsed; no fresh subscriber figure | 13 Aug 2026: cricket multi-screen campaign; last public paid base 33.3 million (May 2023, company claim)[^21]. Affects JioHotstar, Zee5 |
 | Zee5 | Zee Entertainment's streaming service | Subscriptions, ads | Regional-language packs | Group ad revenue falling | 10 Aug 2026: Zee Q1 FY27 revenue Rs 1,907.3 crore (+5%), profit after tax Rs 74.3 crore (-48%), domestic ads -11%[^22]. Affects JioHotstar, SonyLIV |
 | Gaana | Times Group's music app, folded into Radio Mirchi's parent | Subscription only | Local catalogue | Lost scale to Spotify and YouTube Music | Aug 2024 report: sold to ENIL for Rs 25 lakh; FY24 revenue Rs 12.5 crore[^23]. Affects Spotify, Apple Music |
 | Pratilipi | Indian-language stories and audio platform | Subscriptions, microtransactions, IP | 720,000 active writers | Still loss-making | 22 May 2026: FY26 revenue about Rs 186 crore (+125%), loss Rs 45 crore[^24]. Affects Kuku FM, Pocket FM |
@@ -75,7 +75,7 @@ Each row names who the latest move affects. YouTube's main card belongs to the [
 | Audience | Approaching one billion people (not subscribers) | Q3 2026 |[^25] |
 | View hours | More than 97 billion, a record half; over a third non-English | Jan to Jun 2026 |[^26] |
 | US price, ad tier / Standard / Premium | $8.99 / $19.99 / $26.99 | Mar 2026 |[^27] |
-| India plans (Mobile / Basic / Standard / Premium) | Rs 149 / 199 / 499 / 649 per month | Aug 2026 |[^28] <span class="badge unconfirmed">Unconfirmed</span> |
+| India plans (Mobile / Basic / Standard / Premium) | Rs 149 / 199 / 499 / 649 per month | Aug 2026 |[^28] |
 
 Operating income is about $4.5 billion in Q3 (calculated, 12.874 x 0.346). The India prices come from one third-party page; Netflix's help page does not list them.
 
@@ -275,7 +275,7 @@ steps:
 | NBA on Prime season 2 | More than 2 million US viewers for the opener, in 200+ countries | Oct 2026 |[^61] |
 | Most-streamed NFL game | 31.6 million (Prime wild card game); 2025 TNF averaged 15.3 million | 2025 season |[^62] |
 
-Amazon does not publish Prime Video subscribers in India. A search turned up no figure. <span class="badge unconfirmed">Unconfirmed</span>
+Amazon does not publish Prime Video subscribers in India. A search turned up no figure.
 
 **How it makes money.** Three streams: the Prime fee (bundled with delivery and shopping), the ad-free upgrade, and advertising on video, which Amazon sells through its own DSP with shoppable formats such as QR-code add to cart.[^63]
 
@@ -321,7 +321,7 @@ steps:
 - *Win back lapsed Prime viewers.* Leak: ad-free costs Rs 428 a month all-in. Offer an ad-free weekend pass at Rs 29 (assumption); metric: weekly active viewers; risk: trains users to wait for passes.
 - *Fix the MX redirect.* Leak: iOS and TV users are redirected. Carry watch history and show a one-tap sign-in; metric: redirect-to-watch rate; risk: engineering cost for little gain.
 - *Make Lite worth keeping.* Leak: one device, 720p. Add a second device for Rs 100 a year (assumption); metric: Lite-to-Prime upgrade; risk: cannibalises full Prime.
-- *Strategy: should Amazon bid for IPL digital rights in the next cycle (2028 <span class="badge unconfirmed">Unconfirmed</span>)?* Stance: only if bundled with Prime shopping events, because cricket alone will not pay back. Walk away if the price needs more than ad revenue plus Prime renewals can cover.
+- *Strategy: should Amazon bid for IPL digital rights in the next cycle (2028)?* Stance: only if bundled with Prime shopping events, because cricket alone will not pay back. Walk away if the price needs more than ad revenue plus Prime renewals can cover.
 
 
 ### BookMyShow
@@ -344,7 +344,7 @@ steps:
 | PVR INOX | Revenue Rs 2,132.7 crore (+17%), occupancy 30.4%, average ticket Rs 298 (+14%), 1,797 screens | Q2 FY27 |[^70] |
 | Paytm Insider sale to Zomato | Rs 2,048 crore; Insider FY24 revenue Rs 297 crore | Aug 2024 |[^71] |
 
-The FY25 figures rest on one report quoting company filings. <span class="badge unconfirmed">Unconfirmed</span>
+The FY25 figures rest on one report quoting company filings.
 
 **How it makes money.** A convenience fee on each cinema ticket, shared with the exhibitor; commission and fees on event tickets; and direct revenue from events it produces or co-promotes, such as Lollapalooza India and Sunburn shows.[^10] The Bombay High Court held in July 2025 that the state could not bar these fees.[^72]
 
@@ -373,12 +373,12 @@ steps:
 - 13 Feb 2025: Maharashtra Cyber directs BookMyShow and Zomato to print buyer names on tickets and check ID at entry for big events.[^74]
 - 27 Sep 2024: Mumbai EOW summons the CEO over the Coldplay resale complaint.[^69]
 
-BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more than 125,000 fans over two dates.[^67] A search turned up no source on any equity link with Live Nation. <span class="badge unconfirmed">Unconfirmed</span> The current status of BookMyShow Stream is also not confirmed. <span class="badge unconfirmed">Unconfirmed</span>
+BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more than 125,000 fans over two dates.[^67] A search turned up no source on any equity link with Live Nation. The current status of BookMyShow Stream is also not confirmed.
 :::
 
 **Where it leaks.**
 - **Scalping and trust.** A complainant alleged resale at up to Rs 3 lakh against Rs 2,500 face value; the platform says it has no link to resale sites. Hurts fans and the brand.[^69]
-- **Mega-drop queues.** 13 million logins against a four-ticket cap and a small number of shows (seat count not confirmed <span class="badge unconfirmed">Unconfirmed</span>) means most users fail by design. Hurts goodwill.
+- **Mega-drop queues.** 13 million logins against a four-ticket cap and a small number of shows (seat count not confirmed) means most users fail by design. Hurts goodwill.
 - **Fee visibility.** The fee appears late in the flow. Hurts conversion and invites price-cap rules.
 - **Live-event concentration.** Income swings with a few headline tours.
 
@@ -388,7 +388,7 @@ BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more
 
 **Metric tree.** North star: tickets booked (IIMB Sigma casebook p.117 lists it). Inputs: active bookers, booking frequency, tickets per booking, live-event share. Guardrails: checkout success on big drops, complaint rate, refund rate.
 
-**Interview hooks.** Reported: design live-event discovery and ticketing inside a music app for a payments company[^76]; <span class="badge unconfirmed">Unconfirmed</span> improve BookMyShow engagement (IIMA casebook p.303, reported); weekend bookings down 70 percent (IIMC casebook p.42, reported).
+**Interview hooks.** Reported: design live-event discovery and ticketing inside a music app for a payments company[^76]; improve BookMyShow engagement (IIMA casebook p.303, reported); weekend bookings down 70 percent (IIMC casebook p.42, reported).
 - *Verified resale.* Leak: scalping. Official resale at face value plus a capped fee; metric: share of resold tickets on platform; risk: name-on-ticket friction at gates.
 - *Fair queues.* Leak: 13 million logins. Pre-register with ID and draw a lottery; metric: unique buyers per ticket, checkout success; risk: bots and registration fatigue.
 - *All-in price.* Leak: late fee display. Show the final price on the listing; metric: drop at payment step; risk: lower headline conversion on cheaper rivals.
@@ -416,7 +416,7 @@ BookMyShow co-promoted Travis Scott's India shows with Live Nation, drawing more
 | Kuku IPO | Rs 2,500 to 3,500 crore issue; SEBI observation letter 11 Sep 2026; valuation up to Rs 15,000 crore; 10 million paying subscribers | Sep 2026 |[^79] |
 | Pratilipi (rival) | Revenue Rs 185 crore (company claim), net loss about Rs 45 crore; about 17% of monthly users pay | FY26 |[^80] |
 
-Do not compare Pocket FM's global figure with Kuku's standalone one. The two firms report on different bases, and the research could not confirm Pocket FM's FY25 or FY26 loss. <span class="badge unconfirmed">Unconfirmed</span>
+Do not compare Pocket FM's global figure with Kuku's standalone one. The two firms report on different bases, and the research could not confirm Pocket FM's FY25 or FY26 loss.
 
 **How it makes money.** Pocket FM: users pay to listen to later episodes of a series, plus ads. Kuku: mostly subscriptions, a little pay-per-piece, tiny ads.
 
@@ -484,7 +484,7 @@ steps:
 | Spotify India | Launch 12 Nov 2026 through Audiobooks+, 15 hours a month; price not announced | Nov 2026 |[^86] |
 | Indian audio OTT size | Projected $3.2 billion by 2030 | Jun 2026 |[^78] |
 
-Amazon does not report Audible revenue or members separately. A search turned up no figure. <span class="badge unconfirmed">Unconfirmed</span> The India price and offer come from a live page fetch and can change.
+Amazon does not report Audible revenue or members separately. A search turned up no figure. The India price and offer come from a live page fetch and can change.
 
 **How it makes money.** Monthly membership fees; extra credits and cash purchases; and, in the US, the Plus Catalog as a retention hook. AI narration lets publishers add titles cheaply and widens supply.[^81]
 
@@ -533,7 +533,7 @@ steps:
 
 ### Short cards
 
-**SonyLIV.** Sony Pictures Networks India's streaming service, run by Culver Max Entertainment and built on Sony's cricket, WWE and TV library. It earns from subscriptions and ads. Sony said in May 2023 that it had 33.3 million paid subscribers worldwide at an average Rs 573 a year, a company claim and now old[^21] <span class="badge unconfirmed">Unconfirmed</span>. The planned $10 billion merger with Zee was terminated in Jan 2024 and all disputes were settled in Aug 2024[^87]. Leak: with no fresh subscriber figure and a smaller content budget than JioStar, SonyLIV is hard to size from outside. It matters to Reliance Jio, because it is the cricket and WWE rival to JioHotstar, and to Amazon.
+**SonyLIV.** Sony Pictures Networks India's streaming service, run by Culver Max Entertainment and built on Sony's cricket, WWE and TV library. It earns from subscriptions and ads. Sony said in May 2023 that it had 33.3 million paid subscribers worldwide at an average Rs 573 a year, a company claim and now old[^21]. The planned $10 billion merger with Zee was terminated in Jan 2024 and all disputes were settled in Aug 2024[^87]. Leak: with no fresh subscriber figure and a smaller content budget than JioStar, SonyLIV is hard to size from outside. It matters to Reliance Jio, because it is the cricket and WWE rival to JioHotstar, and to Amazon.
 
 **Zee5.** Zee Entertainment's streaming service. It earns from subscriptions and ads. Zee5 revenue rose 53% in FY26 and reached adjusted EBITDA breakeven for the year[^88] (21 May 2026, company claim). Leak: the group around it is weak. Q4 FY26 brought a Rs 104 crore loss, and in Q1 FY27 domestic ad revenue fell 11% and profit fell 48%[^22] (10 Aug 2026). It matters to Reliance Jio, since regional-language depth is where JioHotstar and Zee5 compete for the same Tier 2 and 3 households, and to Google (YouTube).
 
@@ -562,7 +562,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 79 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 13 items in this module
 As of: 8 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

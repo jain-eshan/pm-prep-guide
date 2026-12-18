@@ -13,7 +13,7 @@ tags: [credits, sources, about]
 group: about
 question_type: []
 industry: []
-related: [how-it-was-built, reading-the-labels]
+related: [how-it-was-built]
 ---
 
 # Credits
@@ -25,7 +25,6 @@ This guide stands on other people's work. Here is whose, and how each source is 
 - Every module ends with a **Built on** line naming the books, casebooks, handbooks and courses that shaped it.
 - Every web fact, podcast moment and subscriber article is a numbered footnote with a link.
 - Casebooks and handbooks are cited as plain text with the page. The books are not hosted here. One exception: the case interviewer skill carries the interview experiences chapter of the BTC Handbook 2026, credited to the club. Need a casebook or handbook cited here? Ask me through the [contact section](/#contact).
-- Anything the guide could not confirm carries an Unconfirmed badge. Anything that is the guide's own reasoning carries a Guide's synthesis badge.
 
 ## Campus prep books and casebooks
 
@@ -96,7 +95,6 @@ Spotted a missing or wrong credit? Tell me through the [contact section](/#conta
 ::: sources
 Built on: the footnotes and Built on lines of every module, counted on 17 Dec 2026
 Cited: 3 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 2026-12-17
 :::
 

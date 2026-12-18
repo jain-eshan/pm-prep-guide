@@ -20,7 +20,7 @@ tags: [industry-playbook, jobs-real-estate-and-services]
 Part of the [Jobs, real estate and home services](#i25-jobs-realestate-home-services) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -41,7 +41,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 6 web sources, 1 podcast moment, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 24 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

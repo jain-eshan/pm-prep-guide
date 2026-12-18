@@ -100,7 +100,7 @@ Each tool exposes a different doubt. Pick the one your decision hangs on.[^11][^
 | You can survey users on the results they want | [Opportunity scoring](#r2-prioritisation-and-delivery-frameworks~opportunity-scoring) | Stated importance runs high |
 | A date or a running loss decides | [Cost of delay](#r2-prioritisation-and-delivery-frameworks~cost-of-delay-and-wsjf), what each month of waiting loses you | The estimate is invented, so give a range |
 
-With few numbers, use two passes: sketch the grid to cut the list to three to five, then score the shortlist on what you have. Say in one clause why you skipped a tool: "I skipped Kano because I'm not surveying anyone." <span class="badge synthesis">Guide's synthesis</span>
+With few numbers, use two passes: sketch the grid to cut the list to three to five, then score the shortlist on what you have. Say in one clause why you skipped a tool: "I skipped Kano because I'm not surveying anyone."
 
 ```diagram
 type: matrix
@@ -159,7 +159,7 @@ Interviewers push on the method, the numbers and the cut. For the method, name t
 
 "Why is my feature not on the list?" needs four beats. State the goal behind the request. Show the trade: what moves down if this moves up. Offer a smaller step, a later date or a test. Name the evidence that would change your mind. The IIM Ahmedabad book says openness builds trust "even when you have to say no".[^6]
 
-Size up the person first: a [stakeholder map](#r2-prioritisation-and-delivery-frameworks~stakeholder-map) shows who has power and interest. When the fight is about who decides, suggest a [RACI or DACI](#r2-prioritisation-and-delivery-frameworks~raci-and-daci) chart of roles. <span class="badge synthesis">Guide's synthesis</span> For sales requests, Jason Lemkin suggests giving the head of sales a fixed quarterly budget to spend as they choose.[^31]
+Size up the person first: a [stakeholder map](#r2-prioritisation-and-delivery-frameworks~stakeholder-map) shows who has power and interest. When the fight is about who decides, suggest a [RACI or DACI](#r2-prioritisation-and-delivery-frameworks~raci-and-daci) chart of roles. For sales requests, Jason Lemkin suggests giving the head of sales a fixed quarterly budget to spend as they choose.[^31]
 
 ::: say
 "Video consultation is a strong idea, and I see why you want it. Our goal this quarter is completed visits. Video helps a small group, about 3,000 bookings a month, and costs six person-months, or six months of one engineer's time, which is the whole quarter. Let's have three doctors try phone calls next month and see whether patients want it. If they do, it moves up."
@@ -171,7 +171,7 @@ Skip scoring when one option clearly wins, when a choice is cheap to reverse and
 
 ## Worked answer
 
-Prompt: "You are the PM of an appointment app used by clinics in Tier 2 and 3 towns. You have two engineers for one quarter, about 6 person-months. Here are eight ideas. What do you build first?" The shape follows a casebook answer that scores ideas on RICE and picks three.[^34] The numbers are invented; in an interview you would ask for real ones. Written with AI and not yet reviewed.
+Prompt: "You are the PM of an appointment app used by clinics in Tier 2 and 3 towns. You have two engineers for one quarter, about 6 person-months. Here are eight ideas. What do you build first?" The shape follows a casebook answer that scores ideas on RICE and picks three.[^34] The numbers are invented; in an interview you would ask for real ones.
 
 ::: example title="Worked answer: Which features first for a clinic-appointment app"
 **Goal.** "What is the team measured on this quarter? My call? Then I'll aim for completed visits, meaning appointments where the patient actually meets the doctor. A no-show leaves a slot empty, and clinics leave when slots sit empty. I'm setting aside new clinics and revenue per booking, and I'll watch cancellations and what patients pay."
@@ -258,9 +258,9 @@ Compare with your 60 seconds. Did you ask about the goal? Did you say what you w
 - **"What would you cut?"** Rank by how little each item serves the goal, check what depends on it, and trim scope before quality. Name one thing you will not cut, such as safety or a legal requirement.
 - **Trade-off questions.** Decode and Conquer asks you to argue one side on whether Amazon should show display ads, then the other, without getting defensive.[^35] Give each side an argument with a metric, then say which you back and what would reverse you. For a booking deposit: it cuts no-shows but may keep out the poorest patients, so try one town.
 - **B2B (business to business).** Requests arrive attached to sales deals and the buyer is not the user. Use budgets and a visible roadmap.[^31]
-- **Marketplaces.** Score the effect on each side. <span class="badge synthesis">Guide's synthesis</span>
+- **Marketplaces.** Score the effect on each side.
 - **AI features.** Effort stays uncertain until you have tested how good the model's output is, so question confidence hardest.[^24]
-- **Healthcare and Tier 2 and 3 India.** Safety and legal rules are Musts whatever they score. Count people your data cannot see, and expect cheap phones and patchy networks to raise effort. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **Healthcare and Tier 2 and 3 India.** Safety and legal rules are Musts whatever they score. Count people your data cannot see, and expect cheap phones and patchy networks to raise effort.
 - **Early or mature product.** ICE suits early ideas and RICE a mature product with data.[^36] The ISB course is simpler for very early ideas: rate each 1 to 5 on whether it solves the top problem.[^37]
 
 ## Practise
@@ -324,7 +324,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 Cited: 1 web source, 9 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 9 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

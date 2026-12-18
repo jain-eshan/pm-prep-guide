@@ -20,7 +20,7 @@ tags: [industry-playbook, mobility]
 Part of the [Mobility and ride-hailing](#i02-mobility) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators
@@ -43,7 +43,6 @@ Built on:
 - IIMB Sigma PM Casebook 2025-26
 - ISB BTC Handbook 2026
 Cited: 2 web sources, 7 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 1 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

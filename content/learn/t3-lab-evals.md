@@ -86,13 +86,13 @@ Say: "I would report a field number, a critical-field number and a report number
 
 The **launch bar** is the number you must reach in each slice. It is a product decision, written before the run[^14]. For the reader: at most 1 percent of reports with a wrong critical value, and no slice above 2 percent.
 
-Then ask what your set size can show. A rate measured on a sample has a likely range around it, the 95 percent interval. If you see zero failures in n cases, the true rate could still be about 3/n (the rule of three). Halving the range needs four times the cases. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> So 6 bad reports in 300 is 2.0 percent, with a range of about 0.9 to 4.3 percent (the Wilson method, which holds up for rates near zero). Zero in 300 still allows about 1.0 to 1.3 percent. To pin a rate near 0.5 percent to within half a point takes about 765 reports.
+Then ask what your set size can show. A rate measured on a sample has a likely range around it, the 95 percent interval. If you see zero failures in n cases, the true rate could still be about 3/n (the rule of three). Halving the range needs four times the cases. So 6 bad reports in 300 is 2.0 percent, with a range of about 0.9 to 4.3 percent (the Wilson method, which holds up for rates near zero). Zero in 300 still allows about 1.0 to 1.3 percent. To pin a rate near 0.5 percent to within half a point takes about 765 reports.
 
 Say: "A hundred cases shows where it breaks. It does not prove a one percent bar."
 
 ### 7. Run it before launch, before every change and after
 
-**Offline** is the first run on the golden set. The **gate** is a **regression suite**, a set that used to pass and is re-run after every prompt, retrieval or model change to catch backsliding[^15]. **Online** means reading a sample of live outputs every week, counting failure modes by slice and adding failed cases back to the set[^16]. New labs and silent model updates make a good score decay, which is called drift. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> A model that wins a benchmark can still break your product: in the ISB course's example, hand-overs to a human rose from 18 to 42 percent after a swap[^3]. <span class="badge unconfirmed">Unconfirmed</span>
+**Offline** is the first run on the golden set. The **gate** is a **regression suite**, a set that used to pass and is re-run after every prompt, retrieval or model change to catch backsliding[^15]. **Online** means reading a sample of live outputs every week, counting failure modes by slice and adding failed cases back to the set[^16]. New labs and silent model updates make a good score decay, which is called drift. A model that wins a benchmark can still break your product: in the ISB course's example, hand-overs to a human rose from 18 to 42 percent after a swap[^3].
 
 An **A/B test** shows two versions to different users and compares what they do. It can reward a wrong answer that people click, so it sits beside the eval.
 
@@ -100,7 +100,7 @@ Say: "Every model change goes through the same suite, slice by slice."
 
 ### 8. Turn the number into a decision
 
-The score sets the product's shape: suggest only, draft for a person to check, act on its own, or do not ship. Kevin Weil calls evals a quiz for the model and ties the pass rate to what you can responsibly build[^4]. Name the **reversal condition**: the metric, the threshold and the time window that would make you pause. Exponent's PM course adds that you should say what you give up between speed, cost and quality[^17]. <span class="badge unconfirmed">Unconfirmed</span>
+The score sets the product's shape: suggest only, draft for a person to check, act on its own, or do not ship. Kevin Weil calls evals a quiz for the model and ties the pass rate to what you can responsibly build[^4]. Name the **reversal condition**: the metric, the threshold and the time window that would make you pause. Exponent's PM course adds that you should say what you give up between speed, cost and quality[^17].
 
 Say: "I ship it as a draft, and I pause if critical-field errors pass 1 percent in any week."
 
@@ -117,11 +117,11 @@ steps:
   - Watch live | Sample real use and feed failures back
 ```
 
-**When you do not need all this.** For a throwaway prototype, read twenty outputs and decide. The full loop is for a feature real users rely on. <span class="badge synthesis">Guide's synthesis</span>
+**When you do not need all this.** For a throwaway prototype, read twenty outputs and decide. The full loop is for a feature real users rely on.
 
 ## Worked answer
 
-This answer was written with AI and has not yet been reviewed. Every number in it is invented to show the arithmetic.
+ Every number in it is invented to show the arithmetic.
 
 ::: example title="Worked answer: how would you evaluate a lab-report reader?"
 **Interviewer:** An insurer's app lets members upload any lab's report and get a plain-language summary. It is live. How would you evaluate it?
@@ -199,7 +199,7 @@ The correction changes the launch decision and the size of the set.
 
 **Time box.** Six to eight minutes, ending in a decision.
 
-**Build it (three evenings).** If you claim AI evals on your CV, an interviewer can ask for the data, the metric and the decision it changed. Collect 60 to 100 reports you may use, names removed or made up, with at least ten phone photos, and write the right value for ten fields in a spreadsheet. Run them through any model, mark each field right, wrong or missed, and count. Precision is right / (right + wrong) and recall is right / all fields. Read the errors, change one thing and run the same set again. Claim only what you counted, with the sample size. <span class="badge synthesis">Guide's synthesis</span>
+**Build it (three evenings).** If you claim AI evals on your CV, an interviewer can ask for the data, the metric and the decision it changed. Collect 60 to 100 reports you may use, names removed or made up, with at least ten phone photos, and write the right value for ten fields in a spreadsheet. Run them through any model, mark each field right, wrong or missed, and count. Precision is right / (right + wrong) and recall is right / all fields. Read the errors, change one thing and run the same set again. Claim only what you counted, with the sample size.
 
 **Score yourself** from 1 to 5 on each row.
 
@@ -259,7 +259,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 6 web sources, 8 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

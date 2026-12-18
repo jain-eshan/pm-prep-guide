@@ -19,7 +19,7 @@ tags: [industry-playbook, auto-ev-and-energy]
 Read this before any interview at an electric vehicle (EV) maker, a used-car marketplace or a charging company, or any case about cars, scooters or chargers. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about and the questions you are likely to get. Five depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -58,7 +58,7 @@ steps:
 
 The one sentence to remember: **the sale is thin, so look for profit in what happens around the car and after it.**
 
-Try the rental arithmetic. Assume 1,000 km a month, an invented figure: the battery bill is Rs 3,990. The product question is whether the lower sticker price survives the first bill. Subsidy changes the sum too. Under PM E-DRIVE, the central EV subsidy scheme, an electric two-wheeler gets Rs 2,500 per kWh, capped at Rs 5,000.[^11] One report says the two-wheeler incentive now runs to March 2028, and sources differ on the end date.[^12] <span class="badge unconfirmed">Unconfirmed</span>
+Try the rental arithmetic. Assume 1,000 km a month, an invented figure: the battery bill is Rs 3,990. The product question is whether the lower sticker price survives the first bill. Subsidy changes the sum too. Under PM E-DRIVE, the central EV subsidy scheme, an electric two-wheeler gets Rs 2,500 per kWh, capped at Rs 5,000.[^11] One report says the two-wheeler incentive now runs to March 2028, and sources differ on the end date.[^12]
 
 ## The players
 
@@ -141,7 +141,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 24 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 21 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

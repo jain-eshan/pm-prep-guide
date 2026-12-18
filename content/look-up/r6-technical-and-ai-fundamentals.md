@@ -105,7 +105,7 @@ Invented example. The headers say who is asking and which attempt this is. The b
 - **AWS** lists four sign-in methods: basic, bearer token, API key (it calls this less secure because the key travels with every call), and OAuth (scoped, expiring tokens).[^13]
 - **MentorCruise** says PM rounds may ask you to sketch endpoints for a feature and may probe REST conventions, auth, rate limiting and versioning.[^9]
 
-**In the interview.** "Explain an API to a five-year-old" appears in XLRI's interview reports, and a Paytm-style candidate explained it through the movie-booking feature they use most.[^18][^19] Another report asks whether an API or an SDK is better for a KYC product.[^20] Short answer: the API is the contract. An SDK is a packaged code library that wraps that contract for one platform, so it speeds partners up and costs you a library to maintain per platform. <span class="badge synthesis">Guide's synthesis</span> Next probe: "What if the client retries a POST?" See [Idempotency and reliability](#r6-technical-and-ai-fundamentals~idempotency-and-reliability). Practice in [Tech lab 1](#t1-lab-integrations).
+**In the interview.** "Explain an API to a five-year-old" appears in XLRI's interview reports, and a Paytm-style candidate explained it through the movie-booking feature they use most.[^18][^19] Another report asks whether an API or an SDK is better for a KYC product.[^20] Short answer: the API is the contract. An SDK is a packaged code library that wraps that contract for one platform, so it speeds partners up and costs you a library to maintain per platform. Next probe: "What if the client retries a POST?" See [Idempotency and reliability](#r6-technical-and-ai-fundamentals~idempotency-and-reliability). Practice in [Tech lab 1](#t1-lab-integrations).
 
 **Product decision it changes.** What you expose to partners, how you version it, and what happens to the partners built on the old version when you change it. A rate limit caps calls per key per minute; decide it with the partner's peak in mind.
 
@@ -132,7 +132,7 @@ Invented example. The headers say who is asking and which attempt this is. The b
 
 **Read latency with percentiles, not averages.** Google's SRE book gives the case: an average of 100 ms can hide 1% of requests taking near 5 seconds.[^23] Those slow requests are real users. Nielsen's perception limits give you a target: about 0.1 second feels instant, about 1 second keeps the flow, about 10 seconds loses attention.[^24]
 
-**Where the time goes.** D&C's server-bottleneck question splits a slow response into network, server, storage, database and application, then goes layer by layer.[^5] Levers: a CDN serves static files from a copy near the user[^25], a [cache](#r6-technical-and-ai-fundamentals~caching) answers repeat reads, fewer round trips, smaller payloads, servers nearer users. <span class="badge synthesis">Guide's synthesis</span>
+**Where the time goes.** D&C's server-bottleneck question splits a slow response into network, server, storage, database and application, then goes layer by layer.[^5] Levers: a CDN serves static files from a copy near the user[^25], a [cache](#r6-technical-and-ai-fundamentals~caching) answers repeat reads, fewer round trips, smaller payloads, servers nearer users.
 
 **Mini example.** A booking screen on a weak 4G connection makes 12 calls one after another. At 400 ms each (invented) that is 4.8 seconds before the patient sees anything. Merge them into 3 calls and it is about 1.2 seconds. The fix is a product and API decision, not a faster server.
 
@@ -182,7 +182,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 **What each source adds.**
 - **PostgreSQL docs**: an index is a side structure that lets the database find rows without scanning the whole table. It speeds filters and joins, adds work to every insert, update and delete, and unused indexes should go.[^30]
 - **IIMA** adds in-memory databases (Redis, Memcached) that keep data mainly in RAM for fast reads, used for caching and sessions.[^27]
-- **MentorCruise** lists read replicas and sharding as scaling steps. A read replica is an extra copy used for reading; sharding splits the data across machines.[^9] <span class="badge synthesis">Guide's synthesis</span>
+- **MentorCruise** lists read replicas and sharding as scaling steps. A read replica is an extra copy used for reading; sharding splits the data across machines.[^9]
 
 **In the interview.** The interviewer checks that you pick a store by the data's job, not by fashion, and can read a simple query. Expect "A page that lists a doctor's slots got slow. Why?" Short answer: the filtered column has no index, the table grew a lot, the code makes many small trips, many writers fight for one row, or reports run on the live database. Practice the plain-words test: explain a database to a child.[^2]
 
@@ -190,7 +190,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 
 **Traps.**
 - **SQL against NoSQL as a fight.** Fix: match the store to the job and say what you give up.
-- **Joining a one-to-many table and counting.** Rows multiply and totals inflate. Fix: count distinct IDs, or aggregate before joining. <span class="badge synthesis">Guide's synthesis</span>
+- **Joining a one-to-many table and counting.** Rows multiply and totals inflate. Fix: count distinct IDs, or aggregate before joining.
 
 **Say it simply.**
 ::: say
@@ -224,7 +224,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 - **BTC-HB** records a real question: what is the difference between a cookie and a cache. A cookie is a small note a site stores in your browser to remember you; a cache stores copies of content to load faster.[^32]
 - **LLM caches** come in three kinds: a prompt cache reuses a shared prompt prefix, an exact cache returns a stored answer to an identical request, and a semantic cache answers a similar request, which is the riskiest because similar questions can need different answers.[^33][^34] Vendor pricing pages bill cache reads at a fraction of normal input price; check the current page.[^35]
 
-**In the interview.** The interviewer checks that you state the cost, which is staleness, and say why it is acceptable here. A sentence to reuse: "I would cache X for Y because it changes about Z; the risk is stale data, which is fine here because the booking re-checks." <span class="badge synthesis">Guide's synthesis</span> Expect "What happens when the cached value is wrong?" Short answer: the final write re-checks the source of truth, and a short TTL bounds the error.
+**In the interview.** The interviewer checks that you state the cost, which is staleness, and say why it is acceptable here. A sentence to reuse: "I would cache X for Y because it changes about Z; the risk is stale data, which is fine here because the booking re-checks." Expect "What happens when the cached value is wrong?" Short answer: the final write re-checks the source of truth, and a short TTL bounds the error.
 
 **Product decision it changes.** How stale you let a screen be, and which action re-checks the truth. That is a product call about trust, not only an engineering one.
 
@@ -253,7 +253,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 **What each source adds.**
 - **IIMB-S** shows what to measure on a notification system: delivery failure rate against the SLA, plus system health such as queue backlog, delivery latency and email bounce rate, alongside opt-out rate.[^37]
 - **IIMA** places queues, streams and WebSockets in one "async and real-time" layer that answers how spikes and events are handled.[^38]
-- **Failed jobs** need somewhere to wait for inspection. That holding area is called a dead-letter queue. <span class="badge synthesis">Guide's synthesis</span>
+- **Failed jobs** need somewhere to wait for inspection. That holding area is called a dead-letter queue.
 
 **In the interview.** The interviewer checks that you name what the queue costs. Results arrive "soon", not "now", a job can run twice so the worker must be [idempotent](#r6-technical-and-ai-fundamentals~idempotency-and-reliability), and failed jobs need an owner. Expect "An OTP is stuck behind a promotional blast. Fix it." Short answer: separate lanes with their own workers and limits, OTP at top priority, promotions capped per user. The full notifications walk-through is in [Technical fluency](#b13-tech).
 
@@ -287,7 +287,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 | Failure | One bug can take everything down | Calls between services fail and need fallbacks |
 | Debugging | One log | Trace across services |
 
-[martinfowler.com](https://martinfowler.com/articles/microservices.html) <span class="badge synthesis">Guide's synthesis</span>
+[martinfowler.com](https://martinfowler.com/articles/microservices.html)
 
 **What each source adds.**
 - **Fowler** lists the costs of microservices: remote calls are slower, refactoring across services is harder, and complexity moves into the connections. His "microservice premium" says the overhead pays off only for complex systems, so start as a monolith unless the team has real microservice experience. He calls that advice tentative.[^39][^40]
@@ -296,7 +296,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 
 **Where sources disagree.** Monolith-first is Fowler's default. He also concedes that microservices from day one suit replacing an existing system whose boundaries are already known.[^40]
 
-**In the interview.** The interviewer checks that you ask before answering. Three questions: how big is the team, how often do you need to release, and how well do you understand the domain. <span class="badge synthesis">Guide's synthesis</span> Expect "We are a 10-person start-up. Microservices?" Short answer: no; one deployable, clear internal modules, extract a service when one part needs its own scale or its own team.
+**In the interview.** The interviewer checks that you ask before answering. Three questions: how big is the team, how often do you need to release, and how well do you understand the domain. Expect "We are a 10-person start-up. Microservices?" Short answer: no; one deployable, clear internal modules, extract a service when one part needs its own scale or its own team.
 
 **Product decision it changes.** Who owns an outage, how fast one team can ship without another, and how much of the roadmap goes to platform work instead of features.
 
@@ -321,7 +321,7 @@ Read it aloud: from rides, link each ride to its driver, keep completed rides fr
 
 **Use it when.** You are asked "what is CAP" or how a feature behaves when part of the system is unreachable. **Skip it when.** You run one database on one machine.
 
-**Mini example.** A payment ledger must be strongly consistent: two screens must never show different balances, so under a split it may say "try again" and refuse. A like count can be eventually consistent: showing 1,203 on one phone and 1,207 on another for a few seconds hurts nobody. A doctor's open slots sit in between: show them from a copy, but let the booking step decide. <span class="badge synthesis">Guide's synthesis</span>
+**Mini example.** A payment ledger must be strongly consistent: two screens must never show different balances, so under a split it may say "try again" and refuse. A like count can be eventually consistent: showing 1,203 on one phone and 1,207 on another for a few seconds hurts nobody. A doctor's open slots sit in between: show them from a copy, but let the booking step decide.
 
 **What each source adds.**
 - **Vogels** (23 Dec 2008): many apps tolerate stale data if the inconsistency window is shorter than a user's next page load.[^43]
@@ -379,7 +379,7 @@ An **SLI** is the measurement, an **SLO** the internal target, an **SLA** the pr
 - **IIMA** (fintech tips): plan the fallback when a UPI payment fails, say how errors are communicated, and be ready to whiteboard the money flow from user action to settlement and reconciliation.[^45]
 - **BTC-HB** shows the interview angle: a Pine Labs round asked what non-functional requirements are and how to optimise through SQL. Reliability is the obvious non-functional requirement to raise for a payments company.[^46]
 - **Will Larson** on Stripe's incident work: "If the API is down, you lose money." Reliability at a payments company is the product.[^47]
-- **Retries** should wait longer each time, or a failure becomes a retry storm. <span class="badge synthesis">Guide's synthesis</span>
+- **Retries** should wait longer each time, or a failure becomes a retry storm.
 
 **In the interview.** The interviewer checks that you treat a timeout as an unknown. Expect "The bank debited the user but your call timed out. What now?" Short answer: show pending, reuse the same order on retry, resolve by webhook and status poll, reconcile daily, then confirm, refund or release. The full flow is in [Technical fluency](#b13-tech).
 
@@ -936,7 +936,6 @@ Built on:
 - IIMB Sigma PM Casebook 2025-26
 - ISB BTC Handbook 2024
 Cited: 46 web sources, 18 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

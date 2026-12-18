@@ -156,6 +156,5 @@ Run one case each way. Being the interviewer teaches you what the interviewer he
 ::: sources
 Built on: the guide's own case interviewer skill (pm-case-interviewer) and the [interviewer rubrics](#r8-interviewer-rubrics), which rest on Exponent's PM course (now Aced)
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles
-Unconfirmed: 0 items. The timings and the 1 to 5 score sheet are the guide's own practice convention, not any company's form
 As of: 2026-12-17
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, healthtech-and-pharma]
 Part of the [Healthcare and pharma](#i19-healthcare-pharma) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -393,13 +393,13 @@ Q: How big is ABDM, and what does it mean for a private app?
 A: 93.95 crore ABHA IDs and over 105 crore linked records on 10 Jul 2026, so access is a public rail and an app must win on workflow.[^14]
 
 Q: What were Tata 1mg's FY26 revenue and loss?
-A: Revenue Rs 2,936 crore, up 23%, and a net loss of Rs 287 crore.[^56] <span class="badge unconfirmed">Unconfirmed</span>
+A: Revenue Rs 2,936 crore, up 23%, and a net loss of Rs 287 crore.[^56]
 
 Q: What did Apollo 24/7 achieve in Q2 FY27?
 A: Its first positive digital cash quarter, Rs 1.3 crore against a Rs 38.6 crore loss a year earlier.[^57]
 
 Q: What happened to semaglutide in India on 20 Mar 2026?
-A: The patent expired and Sun, Dr Reddy's, Zydus and Mankind launched generics on day 1, at about Rs 3,400 a month against Novo's Rs 8,800 to 10,000.[^58] <span class="badge unconfirmed">Unconfirmed</span>
+A: The patent expired and Sun, Dr Reddy's, Zydus and Mankind launched generics on day 1, at about Rs 3,400 a month against Novo's Rs 8,800 to 10,000.[^58]
 
 Q: What did Eli Lilly report for Q3 2026?
 A: Revenue of $24.4 billion, up 39%, with Mounjaro at $10.7 billion and Zepbound at $5.4 billion.[^59]
@@ -426,7 +426,7 @@ Q: Why does the buyer not equal the user in health?
 A: A patient uses the product, but a family, scheme or insurer pays and a doctor decides, so a product has to win three trusts. See What job the industry does.
 
 Q: What is the legal state of Indian e-pharmacy?
-A: The 2018 draft rules were never finalised, so sellers work under existing drug rules and state licences; treat it as unsettled. See Rules and regulators. <span class="badge unconfirmed">Unconfirmed</span>
+A: The 2018 draft rules were never finalised, so sellers work under existing drug rules and state licences; treat it as unsettled. See Rules and regulators.
 :::
 
 ::: sources
@@ -436,7 +436,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 35 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 18 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

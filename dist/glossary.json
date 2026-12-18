@@ -404,7 +404,6 @@
     "i10-consumer-ai-questions",
     "i11-b2b-saas-collaboration-crm-questions",
     "i14-hr-tech-vertical-saas-voices",
-    "i15-adtech-martech-primer",
     "i16-gaming-companies",
     "i16-gaming-primer",
     "i17-banking-lending-cards-primer",
@@ -7422,7 +7421,6 @@
    "definition": "The Insurance Regulatory and Development Authority of India, which regulates insurers and intermediaries.",
    "theme": "Healthcare and fintech",
    "used_on": [
-    "how-it-was-built",
     "i17-banking-lending-cards-companies",
     "i18-wealth-insurance-crypto",
     "i18-wealth-insurance-crypto-companies",
@@ -7542,7 +7540,6 @@
    "definition": "National Payments Corporation of India: the body that runs retail payment systems such as UPI.",
    "theme": "Healthcare and fintech",
    "used_on": [
-    "how-it-was-built",
     "i01-payments-upi",
     "i01-payments-upi-companies",
     "i01-payments-upi-primer",
@@ -7864,7 +7861,6 @@
     "r3-strategy-growth-and-pricing-frameworks",
     "r4-metrics-and-formulas",
     "r6-technical-and-ai-fundamentals",
-    "reading-the-labels",
     "agoda-upi-wallet-failures",
     "google-pay-upi-share-cap",
     "navi-delivery-rider-bike-insurance",

@@ -35,8 +35,8 @@
    "terms": [
     "upi"
    ],
-   "words": 1149,
-   "bytes": 10476,
+   "words": 1143,
+   "bytes": 10434,
    "headings": [
     {
      "level": 2,
@@ -138,8 +138,8 @@
     "product-sense",
     "success-metrics"
    ],
-   "words": 3851,
-   "bytes": 49686,
+   "words": 3826,
+   "bytes": 49159,
    "headings": [
     {
      "level": 2,
@@ -329,8 +329,8 @@
     "mece",
     "structure"
    ],
-   "words": 3538,
-   "bytes": 37540,
+   "words": 3529,
+   "bytes": 37443,
    "headings": [
     {
      "level": 2,
@@ -557,8 +557,8 @@
     "prompt",
     "upi"
    ],
-   "words": 4002,
-   "bytes": 39273,
+   "words": 3970,
+   "bytes": 38922,
    "headings": [
     {
      "level": 2,
@@ -739,8 +739,8 @@
     "packaging",
     "prompt"
    ],
-   "words": 4306,
-   "bytes": 44750,
+   "words": 4268,
+   "bytes": 44301,
    "headings": [
     {
      "level": 2,
@@ -944,8 +944,8 @@
     "prompt",
     "retention"
    ],
-   "words": 3515,
-   "bytes": 37056,
+   "words": 3490,
+   "bytes": 36756,
    "headings": [
     {
      "level": 2,
@@ -1144,8 +1144,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 4040,
-   "bytes": 41101,
+   "words": 4014,
+   "bytes": 40751,
    "headings": [
     {
      "level": 2,
@@ -1351,8 +1351,8 @@
     "sprint",
     "story-points"
    ],
-   "words": 3955,
-   "bytes": 40948,
+   "words": 3926,
+   "bytes": 40544,
    "headings": [
     {
      "level": 2,
@@ -1568,8 +1568,8 @@
     "stickiness",
     "upi"
    ],
-   "words": 3463,
-   "bytes": 36768,
+   "words": 3444,
+   "bytes": 36480,
    "headings": [
     {
      "level": 2,
@@ -1759,8 +1759,8 @@
     "statistical-significance",
     "trade-off"
    ],
-   "words": 3641,
-   "bytes": 36869,
+   "words": 3600,
+   "bytes": 36139,
    "headings": [
     {
      "level": 2,
@@ -1968,8 +1968,8 @@
     "subscription",
     "twyman-s-law"
    ],
-   "words": 4045,
-   "bytes": 43037,
+   "words": 4011,
+   "bytes": 42474,
    "headings": [
     {
      "level": 2,
@@ -2203,8 +2203,8 @@
     "switching-costs",
     "trade-off"
    ],
-   "words": 3368,
-   "bytes": 36386,
+   "words": 3332,
+   "bytes": 35723,
    "headings": [
     {
      "level": 2,
@@ -2396,8 +2396,8 @@
     "marketplace",
     "positioning"
    ],
-   "words": 3750,
-   "bytes": 36019,
+   "words": 3725,
+   "bytes": 35621,
    "headings": [
     {
      "level": 2,
@@ -2601,8 +2601,8 @@
     "upi",
     "willingness-to-pay-wtp"
    ],
-   "words": 3706,
-   "bytes": 36569,
+   "words": 3676,
+   "bytes": 36014,
    "headings": [
     {
      "level": 2,
@@ -2792,8 +2792,8 @@
     "clarify",
     "structure"
    ],
-   "words": 3388,
-   "bytes": 34242,
+   "words": 3343,
+   "bytes": 33019,
    "headings": [
     {
      "level": 2,
@@ -2993,8 +2993,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 3703,
-   "bytes": 37743,
+   "words": 3642,
+   "bytes": 36581,
    "headings": [
     {
      "level": 2,
@@ -3189,8 +3189,8 @@
     "latency",
     "prompt"
    ],
-   "words": 3700,
-   "bytes": 39584,
+   "words": 3657,
+   "bytes": 38561,
    "headings": [
     {
      "level": 2,
@@ -3388,8 +3388,8 @@
     "star",
     "structure"
    ],
-   "words": 3855,
-   "bytes": 44000,
+   "words": 3812,
+   "bytes": 43064,
    "headings": [
     {
      "level": 2,
@@ -3604,8 +3604,8 @@
     "sdk",
     "upi"
    ],
-   "words": 3751,
-   "bytes": 33757,
+   "words": 3706,
+   "bytes": 33157,
    "headings": [
     {
      "level": 2,
@@ -3820,8 +3820,8 @@
     "recall",
     "temperature"
    ],
-   "words": 3755,
-   "bytes": 34801,
+   "words": 3721,
+   "bytes": 34371,
    "headings": [
     {
      "level": 2,
@@ -4029,8 +4029,8 @@
     "model",
     "precision"
    ],
-   "words": 3338,
-   "bytes": 31449,
+   "words": 3304,
+   "bytes": 30920,
    "headings": [
     {
      "level": 2,
@@ -4232,8 +4232,8 @@
     "model",
     "prompt"
    ],
-   "words": 3263,
-   "bytes": 30354,
+   "words": 3232,
+   "bytes": 29880,
    "headings": [
     {
      "level": 2,
@@ -4441,8 +4441,8 @@
     "prompt",
     "recall"
    ],
-   "words": 3177,
-   "bytes": 29223,
+   "words": 3135,
+   "bytes": 28482,
    "headings": [
     {
      "level": 2,
@@ -4662,8 +4662,8 @@
     "waypointing",
     "wireframe"
    ],
-   "words": 14105,
-   "bytes": 171929,
+   "words": 14099,
+   "bytes": 171887,
    "headings": [
     {
      "level": 2,
@@ -4925,8 +4925,8 @@
     "precision",
     "recall"
    ],
-   "words": 3716,
-   "bytes": 28117,
+   "words": 3694,
+   "bytes": 27872,
    "headings": [
     {
      "level": 2,
@@ -5049,8 +5049,8 @@
     "rca",
     "structure"
    ],
-   "words": 2044,
-   "bytes": 61313,
+   "words": 2038,
+   "bytes": 61271,
    "headings": [
     {
      "level": 2,
@@ -5197,8 +5197,8 @@
     "wireframe",
     "working-backwards"
    ],
-   "words": 23902,
-   "bytes": 293845,
+   "words": 23857,
+   "bytes": 292695,
    "headings": [
     {
      "level": 2,
@@ -5627,8 +5627,8 @@
     "waterfall",
     "weighted-scoring"
    ],
-   "words": 26991,
-   "bytes": 335636,
+   "words": 26974,
+   "bytes": 335229,
    "headings": [
     {
      "level": 2,
@@ -6080,8 +6080,8 @@
     "upi",
     "viral-coefficient"
    ],
-   "words": 44552,
-   "bytes": 554426,
+   "words": 44470,
+   "bytes": 552565,
    "headings": [
     {
      "level": 2,
@@ -6755,8 +6755,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 33580,
-   "bytes": 419227,
+   "words": 33483,
+   "bytes": 416894,
    "headings": [
     {
      "level": 2,
@@ -7134,8 +7134,8 @@
     "r5-glossary~r10"
    ],
    "terms": [],
-   "words": 24801,
-   "bytes": 348102,
+   "words": 24218,
+   "bytes": 336664,
    "headings": [
     {
      "level": 2,
@@ -7306,8 +7306,8 @@
     "upi",
     "websockets"
    ],
-   "words": 13501,
-   "bytes": 150221,
+   "words": 13465,
+   "bytes": 149629,
    "headings": [
     {
      "level": 2,
@@ -7512,8 +7512,8 @@
     "prompt",
     "stakeholder"
    ],
-   "words": 1825,
-   "bytes": 14001,
+   "words": 1795,
+   "bytes": 13502,
    "headings": [
     {
      "level": 2,
@@ -7606,8 +7606,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 476,
-   "bytes": 3932,
+   "words": 465,
+   "bytes": 3856,
    "headings": [
     {
      "level": 2,
@@ -7666,14 +7666,14 @@
     "spaced-review"
    ],
    "prev": "case-spine",
-   "next": "reading-the-labels",
+   "next": null,
    "in_paths": [],
    "cards": [],
    "terms": [
     "recall"
    ],
-   "words": 456,
-   "bytes": 3900,
+   "words": 453,
+   "bytes": 3873,
    "headings": [
     {
      "level": 2,
@@ -7699,86 +7699,6 @@
     "the-seven-steps",
     "top",
     "when-to-cut-steps"
-   ]
-  },
-  {
-   "id": "reading-the-labels",
-   "route": "look-up/reading-the-labels",
-   "url": "/pm-prep/look-up/reading-the-labels",
-   "file": "pages/look-up/reading-the-labels.html",
-   "title": "How to read the labels",
-   "description": "What each label and date on a page means, and what to do before you quote a number from it in an interview.",
-   "section": "look-up",
-   "page_type": "reference",
-   "parent": "look-up",
-   "order": 11,
-   "status": "researched-unchecked",
-   "as_of": "2026-12-17",
-   "level": "reference",
-   "minutes": 3,
-   "group": "shelf",
-   "question_type": "",
-   "industry": "",
-   "prereqs": [],
-   "related": [
-    "credits",
-    "how-it-was-built",
-    "i01-payments-upi"
-   ],
-   "tags": [
-    "labels",
-    "status",
-    "sources",
-    "trust"
-   ],
-   "prev": "prep-loop",
-   "next": null,
-   "in_paths": [],
-   "cards": [],
-   "terms": [
-    "upi"
-   ],
-   "words": 369,
-   "bytes": 3715,
-   "headings": [
-    {
-     "level": 2,
-     "id": "what-a-label-looks-like-on-a-page",
-     "text": "What a label looks like on a page",
-     "tier": ""
-    },
-    {
-     "level": 2,
-     "id": "on-a-worked-answer-or-a-case",
-     "text": "On a worked answer or a case",
-     "tier": ""
-    },
-    {
-     "level": 2,
-     "id": "badges-on-a-sentence",
-     "text": "Badges on a sentence",
-     "tier": ""
-    },
-    {
-     "level": 2,
-     "id": "the-as-of-date",
-     "text": "The as-of date",
-     "tier": ""
-    },
-    {
-     "level": 2,
-     "id": "found-something-wrong",
-     "text": "Found something wrong?",
-     "tier": ""
-    }
-   ],
-   "anchors": [
-    "badges-on-a-sentence",
-    "found-something-wrong",
-    "on-a-worked-answer-or-a-case",
-    "the-as-of-date",
-    "top",
-    "what-a-label-looks-like-on-a-page"
    ]
   },
   {
@@ -7816,8 +7736,8 @@
     "structure",
     "upi"
    ],
-   "words": 916,
-   "bytes": 7429,
+   "words": 890,
+   "bytes": 7285,
    "headings": [
     {
      "level": 2,
@@ -7928,8 +7848,8 @@
     "npci",
     "upi"
    ],
-   "words": 2161,
-   "bytes": 28357,
+   "words": 2133,
+   "bytes": 28075,
    "headings": [
     {
      "level": 2,
@@ -8025,8 +7945,8 @@
     "subscription",
     "upi"
    ],
-   "words": 1827,
-   "bytes": 26425,
+   "words": 1805,
+   "bytes": 26155,
    "headings": [
     {
      "level": 2,
@@ -8119,8 +8039,8 @@
     "model",
     "upi"
    ],
-   "words": 1933,
-   "bytes": 26023,
+   "words": 1911,
+   "bytes": 25753,
    "headings": [
     {
      "level": 2,
@@ -8215,8 +8135,8 @@
     "platform",
     "upi"
    ],
-   "words": 1714,
-   "bytes": 22740,
+   "words": 1694,
+   "bytes": 22573,
    "headings": [
     {
      "level": 2,
@@ -8311,8 +8231,8 @@
     "ondc",
     "platform"
    ],
-   "words": 1668,
-   "bytes": 22312,
+   "words": 1632,
+   "bytes": 21961,
    "headings": [
     {
      "level": 2,
@@ -8408,8 +8328,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 1858,
-   "bytes": 27368,
+   "words": 1834,
+   "bytes": 26996,
    "headings": [
     {
      "level": 2,
@@ -8501,8 +8421,8 @@
     "model",
     "upi"
    ],
-   "words": 1575,
-   "bytes": 23983,
+   "words": 1556,
+   "bytes": 23866,
    "headings": [
     {
      "level": 2,
@@ -8595,8 +8515,8 @@
     "retention",
     "success-metrics"
    ],
-   "words": 1475,
-   "bytes": 23207,
+   "words": 1455,
+   "bytes": 23040,
    "headings": [
     {
      "level": 2,
@@ -8689,8 +8609,8 @@
     "platform",
     "upi"
    ],
-   "words": 1813,
-   "bytes": 25943,
+   "words": 1792,
+   "bytes": 25724,
    "headings": [
     {
      "level": 2,
@@ -8784,8 +8704,8 @@
     "model",
     "upi"
    ],
-   "words": 1884,
-   "bytes": 27577,
+   "words": 1864,
+   "bytes": 27410,
    "headings": [
     {
      "level": 2,
@@ -8877,8 +8797,8 @@
     "model",
     "saas"
    ],
-   "words": 2101,
-   "bytes": 28880,
+   "words": 2081,
+   "bytes": 28713,
    "headings": [
     {
      "level": 2,
@@ -8973,8 +8893,8 @@
     "model",
     "observability"
    ],
-   "words": 2092,
-   "bytes": 30506,
+   "words": 2055,
+   "bytes": 30245,
    "headings": [
     {
      "level": 2,
@@ -9068,8 +8988,8 @@
     "platform",
     "power"
    ],
-   "words": 2081,
-   "bytes": 27076,
+   "words": 2062,
+   "bytes": 26959,
    "headings": [
     {
      "level": 2,
@@ -9162,8 +9082,8 @@
     "saas",
     "upi"
    ],
-   "words": 2005,
-   "bytes": 26342,
+   "words": 1985,
+   "bytes": 26175,
    "headings": [
     {
      "level": 2,
@@ -9257,8 +9177,8 @@
     "retail-media",
     "retention"
    ],
-   "words": 1939,
-   "bytes": 29711,
+   "words": 1919,
+   "bytes": 29544,
    "headings": [
     {
      "level": 2,
@@ -9350,8 +9270,8 @@
     "model",
     "upi"
    ],
-   "words": 1952,
-   "bytes": 27252,
+   "words": 1932,
+   "bytes": 27085,
    "headings": [
     {
      "level": 2,
@@ -9446,8 +9366,8 @@
     "nbfc",
     "upi"
    ],
-   "words": 1992,
-   "bytes": 28486,
+   "words": 1973,
+   "bytes": 28369,
    "headings": [
     {
      "level": 2,
@@ -9541,8 +9461,8 @@
     "underwriting",
     "upi"
    ],
-   "words": 2105,
-   "bytes": 28730,
+   "words": 2086,
+   "bytes": 28613,
    "headings": [
     {
      "level": 2,
@@ -9635,8 +9555,8 @@
     "guesstimate",
     "model"
    ],
-   "words": 1812,
-   "bytes": 28672,
+   "words": 1790,
+   "bytes": 28402,
    "headings": [
     {
      "level": 2,
@@ -9728,8 +9648,8 @@
     "model",
     "upi"
    ],
-   "words": 2079,
-   "bytes": 30600,
+   "words": 2059,
+   "bytes": 30433,
    "headings": [
     {
      "level": 2,
@@ -9821,8 +9741,8 @@
     "model",
     "shortlist"
    ],
-   "words": 1976,
-   "bytes": 28460,
+   "words": 1957,
+   "bytes": 28343,
    "headings": [
     {
      "level": 2,
@@ -9917,8 +9837,8 @@
     "power",
     "subsidy"
    ],
-   "words": 1883,
-   "bytes": 26683,
+   "words": 1863,
+   "bytes": 26516,
    "headings": [
     {
      "level": 2,
@@ -10012,8 +9932,8 @@
     "model",
     "upi"
    ],
-   "words": 2043,
-   "bytes": 28780,
+   "words": 2023,
+   "bytes": 28613,
    "headings": [
     {
      "level": 2,
@@ -10112,8 +10032,8 @@
     "super-app",
     "upi"
    ],
-   "words": 2053,
-   "bytes": 29701,
+   "words": 2032,
+   "bytes": 29482,
    "headings": [
     {
      "level": 2,
@@ -10206,8 +10126,8 @@
     "property",
     "rca"
    ],
-   "words": 2038,
-   "bytes": 26919,
+   "words": 2015,
+   "bytes": 26598,
    "headings": [
     {
      "level": 2,
@@ -10303,8 +10223,8 @@
     "saas",
     "upi"
    ],
-   "words": 1980,
-   "bytes": 29352,
+   "words": 1959,
+   "bytes": 29133,
    "headings": [
     {
      "level": 2,
@@ -10405,8 +10325,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 2039,
-   "bytes": 30981,
+   "words": 2016,
+   "bytes": 30660,
    "headings": [
     {
      "level": 2,
@@ -10518,8 +10438,8 @@
     "upi",
     "value-based-pricing"
    ],
-   "words": 9417,
-   "bytes": 130702,
+   "words": 9359,
+   "bytes": 129099,
    "headings": [
     {
      "level": 2,
@@ -10723,8 +10643,8 @@
     "upi",
     "valuation"
    ],
-   "words": 8795,
-   "bytes": 107477,
+   "words": 8748,
+   "bytes": 105931,
    "headings": [
     {
      "level": 2,
@@ -10898,8 +10818,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 4099,
-   "bytes": 36452,
+   "words": 4080,
+   "bytes": 36335,
    "headings": [
     {
      "level": 2,
@@ -10998,8 +10918,8 @@
     "ondc",
     "upi"
    ],
-   "words": 1545,
-   "bytes": 18774,
+   "words": 1526,
+   "bytes": 18657,
    "headings": [
     {
      "level": 2,
@@ -11069,8 +10989,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 6220,
-   "bytes": 73679,
+   "words": 6176,
+   "bytes": 72424,
    "headings": [
     {
      "level": 2,
@@ -11267,8 +11187,8 @@
     "subscription",
     "valuation"
    ],
-   "words": 3931,
-   "bytes": 47334,
+   "words": 3898,
+   "bytes": 46502,
    "headings": [
     {
      "level": 2,
@@ -11398,8 +11318,8 @@
     "triangulate",
     "upi"
    ],
-   "words": 3280,
-   "bytes": 29691,
+   "words": 3260,
+   "bytes": 29524,
    "headings": [
     {
      "level": 2,
@@ -11488,8 +11408,8 @@
    "terms": [
     "referral"
    ],
-   "words": 369,
-   "bytes": 6009,
+   "words": 350,
+   "bytes": 5892,
    "headings": [
     {
      "level": 2,
@@ -11563,8 +11483,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 8487,
-   "bytes": 116303,
+   "words": 8456,
+   "bytes": 115573,
    "headings": [
     {
      "level": 2,
@@ -11782,8 +11702,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 5401,
-   "bytes": 67599,
+   "words": 5377,
+   "bytes": 67227,
    "headings": [
     {
      "level": 2,
@@ -11907,8 +11827,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 3723,
-   "bytes": 35009,
+   "words": 3704,
+   "bytes": 34892,
    "headings": [
     {
      "level": 2,
@@ -11994,8 +11914,8 @@
    "terms": [
     "marketplace"
    ],
-   "words": 521,
-   "bytes": 7251,
+   "words": 502,
+   "bytes": 7134,
    "headings": [
     {
      "level": 2,
@@ -12056,8 +11976,8 @@
     "platform",
     "upi"
    ],
-   "words": 9143,
-   "bytes": 114983,
+   "words": 9106,
+   "bytes": 114004,
    "headings": [
     {
      "level": 2,
@@ -12274,8 +12194,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 3720,
-   "bytes": 51244,
+   "words": 3696,
+   "bytes": 50873,
    "headings": [
     {
      "level": 2,
@@ -12397,8 +12317,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 3736,
-   "bytes": 41212,
+   "words": 3714,
+   "bytes": 40945,
    "headings": [
     {
      "level": 2,
@@ -12489,8 +12409,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 351,
-   "bytes": 4654,
+   "words": 332,
+   "bytes": 4537,
    "headings": [
     {
      "level": 2,
@@ -12557,8 +12477,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 7950,
-   "bytes": 116453,
+   "words": 7906,
+   "bytes": 115696,
    "headings": [
     {
      "level": 2,
@@ -12775,8 +12695,8 @@
     "take-rate",
     "trade-off"
    ],
-   "words": 3086,
-   "bytes": 49216,
+   "words": 3050,
+   "bytes": 48865,
    "headings": [
     {
      "level": 2,
@@ -12908,8 +12828,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 7195,
-   "bytes": 84002,
+   "words": 7158,
+   "bytes": 83600,
    "headings": [
     {
      "level": 2,
@@ -13000,8 +12920,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 289,
-   "bytes": 4508,
+   "words": 256,
+   "bytes": 4310,
    "headings": [
     {
      "level": 2,
@@ -13070,8 +12990,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 10439,
-   "bytes": 144217,
+   "words": 10390,
+   "bytes": 142517,
    "headings": [
     {
      "level": 2,
@@ -13296,8 +13216,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 6385,
-   "bytes": 81205,
+   "words": 6351,
+   "bytes": 80322,
    "headings": [
     {
      "level": 2,
@@ -13426,8 +13346,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 6694,
-   "bytes": 82785,
+   "words": 6664,
+   "bytes": 82106,
    "headings": [
     {
      "level": 2,
@@ -13520,8 +13440,8 @@
    "terms": [
     "d2c"
    ],
-   "words": 491,
-   "bytes": 6286,
+   "words": 472,
+   "bytes": 6169,
    "headings": [
     {
      "level": 2,
@@ -13590,8 +13510,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 12672,
-   "bytes": 179831,
+   "words": 12608,
+   "bytes": 177418,
    "headings": [
     {
      "level": 2,
@@ -13822,8 +13742,8 @@
     "sandbox",
     "upi"
    ],
-   "words": 8844,
-   "bytes": 125197,
+   "words": 8811,
+   "bytes": 124365,
    "headings": [
     {
      "level": 2,
@@ -13990,8 +13910,8 @@
     "trade-off",
     "upi"
    ],
-   "words": 8852,
-   "bytes": 106077,
+   "words": 8833,
+   "bytes": 105960,
    "headings": [
     {
      "level": 2,
@@ -14086,8 +14006,8 @@
     "d2c",
     "model"
    ],
-   "words": 578,
-   "bytes": 6884,
+   "words": 557,
+   "bytes": 6665,
    "headings": [
     {
      "level": 2,
@@ -14158,8 +14078,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 14724,
-   "bytes": 196869,
+   "words": 14656,
+   "bytes": 194565,
    "headings": [
     {
      "level": 2,
@@ -14408,8 +14328,8 @@
     "upi",
     "valuation"
    ],
-   "words": 7953,
-   "bytes": 99934,
+   "words": 7921,
+   "bytes": 99153,
    "headings": [
     {
      "level": 2,
@@ -14561,8 +14481,8 @@
     "success-metrics",
     "upi"
    ],
-   "words": 7989,
-   "bytes": 97824,
+   "words": 7963,
+   "bytes": 97350,
    "headings": [
     {
      "level": 2,
@@ -14654,8 +14574,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 734,
-   "bytes": 8282,
+   "words": 713,
+   "bytes": 8063,
    "headings": [
     {
      "level": 2,
@@ -14724,8 +14644,8 @@
     "subscription",
     "upi"
    ],
-   "words": 18944,
-   "bytes": 238041,
+   "words": 18854,
+   "bytes": 235338,
    "headings": [
     {
      "level": 2,
@@ -14978,8 +14898,8 @@
     "subscription",
     "upi"
    ],
-   "words": 8693,
-   "bytes": 105542,
+   "words": 8662,
+   "bytes": 104812,
    "headings": [
     {
      "level": 2,
@@ -15124,8 +15044,8 @@
     "success-metrics",
     "upi"
    ],
-   "words": 7194,
-   "bytes": 82138,
+   "words": 7160,
+   "bytes": 81254,
    "headings": [
     {
      "level": 2,
@@ -15216,8 +15136,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 944,
-   "bytes": 9708,
+   "words": 925,
+   "bytes": 9591,
    "headings": [
     {
      "level": 2,
@@ -15293,8 +15213,8 @@
     "upi",
     "valuation"
    ],
-   "words": 15453,
-   "bytes": 212160,
+   "words": 15384,
+   "bytes": 209913,
    "headings": [
     {
      "level": 2,
@@ -15530,8 +15450,8 @@
     "upi",
     "valuation"
    ],
-   "words": 8095,
-   "bytes": 107570,
+   "words": 8045,
+   "bytes": 106008,
    "headings": [
     {
      "level": 2,
@@ -15666,8 +15586,8 @@
     "upi",
     "value-metric"
    ],
-   "words": 6734,
-   "bytes": 78046,
+   "words": 6711,
+   "bytes": 77725,
    "headings": [
     {
      "level": 2,
@@ -15758,8 +15678,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 1029,
-   "bytes": 10355,
+   "words": 1010,
+   "bytes": 10238,
    "headings": [
     {
      "level": 2,
@@ -15833,8 +15753,8 @@
     "soc-2",
     "upi"
    ],
-   "words": 18338,
-   "bytes": 238756,
+   "words": 18277,
+   "bytes": 236768,
    "headings": [
     {
      "level": 2,
@@ -16080,8 +16000,8 @@
     "subscription",
     "valuation"
    ],
-   "words": 9947,
-   "bytes": 131444,
+   "words": 9895,
+   "bytes": 129781,
    "headings": [
     {
      "level": 2,
@@ -16250,8 +16170,8 @@
     "subscription",
     "token"
    ],
-   "words": 8271,
-   "bytes": 99485,
+   "words": 8245,
+   "bytes": 99011,
    "headings": [
     {
      "level": 2,
@@ -16345,8 +16265,8 @@
     "copilot",
     "saas"
    ],
-   "words": 739,
-   "bytes": 7479,
+   "words": 720,
+   "bytes": 7362,
    "headings": [
     {
      "level": 2,
@@ -16430,8 +16350,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 21615,
-   "bytes": 282827,
+   "words": 21523,
+   "bytes": 280703,
    "headings": [
     {
      "level": 2,
@@ -16689,8 +16609,8 @@
     "token",
     "valuation"
    ],
-   "words": 9095,
-   "bytes": 125397,
+   "words": 9046,
+   "bytes": 124522,
    "headings": [
     {
      "level": 2,
@@ -16860,8 +16780,8 @@
     "success-metrics",
     "token"
    ],
-   "words": 7469,
-   "bytes": 92681,
+   "words": 7430,
+   "bytes": 92317,
    "headings": [
     {
      "level": 2,
@@ -16954,8 +16874,8 @@
    "terms": [
     "copilot"
    ],
-   "words": 1065,
-   "bytes": 11538,
+   "words": 1023,
+   "bytes": 11242,
    "headings": [
     {
      "level": 2,
@@ -17042,8 +16962,8 @@
     "subscription",
     "token"
    ],
-   "words": 16110,
-   "bytes": 204182,
+   "words": 16062,
+   "bytes": 202585,
    "headings": [
     {
      "level": 2,
@@ -17280,8 +17200,8 @@
     "token",
     "valuation"
    ],
-   "words": 7065,
-   "bytes": 93801,
+   "words": 7032,
+   "bytes": 92969,
    "headings": [
     {
      "level": 2,
@@ -17438,8 +17358,8 @@
     "token",
     "value-metric"
    ],
-   "words": 9642,
-   "bytes": 116382,
+   "words": 9623,
+   "bytes": 116265,
    "headings": [
     {
      "level": 2,
@@ -17535,8 +17455,8 @@
     "ebitda",
     "saas"
    ],
-   "words": 1138,
-   "bytes": 12720,
+   "words": 1114,
+   "bytes": 12521,
    "headings": [
     {
      "level": 2,
@@ -17616,8 +17536,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 16927,
-   "bytes": 225636,
+   "words": 16876,
+   "bytes": 223886,
    "headings": [
     {
      "level": 2,
@@ -17862,8 +17782,8 @@
     "upi",
     "valuation"
    ],
-   "words": 9774,
-   "bytes": 121203,
+   "words": 9739,
+   "bytes": 120269,
    "headings": [
     {
      "level": 2,
@@ -18036,8 +17956,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 7243,
-   "bytes": 84231,
+   "words": 7224,
+   "bytes": 84114,
    "headings": [
     {
      "level": 2,
@@ -18134,8 +18054,8 @@
     "launch",
     "saas"
    ],
-   "words": 1441,
-   "bytes": 15467,
+   "words": 1362,
+   "bytes": 14465,
    "headings": [
     {
      "level": 2,
@@ -18208,7 +18128,6 @@
     "gross-margin",
     "guardrails",
     "incrementality",
-    "launch",
     "lift",
     "model",
     "platform",
@@ -18224,8 +18143,8 @@
     "success-metrics",
     "take-rate"
    ],
-   "words": 19426,
-   "bytes": 249488,
+   "words": 19366,
+   "bytes": 247869,
    "headings": [
     {
      "level": 2,
@@ -18482,8 +18401,8 @@
     "upi",
     "valuation"
    ],
-   "words": 12447,
-   "bytes": 153991,
+   "words": 12402,
+   "bytes": 152547,
    "headings": [
     {
      "level": 2,
@@ -18670,8 +18589,8 @@
     "structure",
     "success-metrics"
    ],
-   "words": 7454,
-   "bytes": 91918,
+   "words": 7434,
+   "bytes": 91751,
    "headings": [
     {
      "level": 2,
@@ -18765,8 +18684,8 @@
     "a-b-test",
     "d2c"
    ],
-   "words": 1338,
-   "bytes": 12242,
+   "words": 1290,
+   "bytes": 11694,
    "headings": [
     {
      "level": 2,
@@ -18837,8 +18756,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 19423,
-   "bytes": 260407,
+   "words": 19374,
+   "bytes": 258759,
    "headings": [
     {
      "level": 2,
@@ -19083,8 +19002,8 @@
     "upi",
     "valuation"
    ],
-   "words": 10513,
-   "bytes": 137192,
+   "words": 10459,
+   "bytes": 135289,
    "headings": [
     {
      "level": 2,
@@ -19272,8 +19191,8 @@
     "structure",
     "upi"
    ],
-   "words": 7596,
-   "bytes": 83365,
+   "words": 7549,
+   "bytes": 82698,
    "headings": [
     {
      "level": 2,
@@ -19368,8 +19287,8 @@
     "kyc",
     "monetisation"
    ],
-   "words": 1391,
-   "bytes": 14336,
+   "words": 1328,
+   "bytes": 13603,
    "headings": [
     {
      "level": 2,
@@ -19444,8 +19363,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 20725,
-   "bytes": 278277,
+   "words": 20627,
+   "bytes": 274668,
    "headings": [
     {
      "level": 2,
@@ -19707,8 +19626,8 @@
     "upi",
     "valuation"
    ],
-   "words": 15710,
-   "bytes": 188146,
+   "words": 15648,
+   "bytes": 185794,
    "headings": [
     {
      "level": 2,
@@ -19940,8 +19859,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 7241,
-   "bytes": 81100,
+   "words": 7217,
+   "bytes": 80728,
    "headings": [
     {
      "level": 2,
@@ -20040,8 +19959,8 @@
     "npci",
     "upi"
    ],
-   "words": 1633,
-   "bytes": 15269,
+   "words": 1563,
+   "bytes": 14499,
    "headings": [
     {
      "level": 2,
@@ -20122,8 +20041,8 @@
     "unit-economics",
     "upi"
    ],
-   "words": 21438,
-   "bytes": 296150,
+   "words": 21354,
+   "bytes": 293209,
    "headings": [
     {
      "level": 2,
@@ -20390,8 +20309,8 @@
     "upi",
     "valuation"
    ],
-   "words": 9881,
-   "bytes": 132010,
+   "words": 9838,
+   "bytes": 130668,
    "headings": [
     {
      "level": 2,
@@ -20586,8 +20505,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 5957,
-   "bytes": 63932,
+   "words": 5936,
+   "bytes": 63713,
    "headings": [
     {
      "level": 2,
@@ -20687,8 +20606,8 @@
     "kyc",
     "rca"
    ],
-   "words": 1675,
-   "bytes": 16839,
+   "words": 1592,
+   "bytes": 15829,
    "headings": [
     {
      "level": 2,
@@ -20768,8 +20687,8 @@
     "saas",
     "telemedicine"
    ],
-   "words": 21846,
-   "bytes": 297064,
+   "words": 21719,
+   "bytes": 292298,
    "headings": [
     {
      "level": 2,
@@ -21049,8 +20968,8 @@
     "retention",
     "subscription"
    ],
-   "words": 13769,
-   "bytes": 174190,
+   "words": 13716,
+   "bytes": 172256,
    "headings": [
     {
      "level": 2,
@@ -21297,8 +21216,8 @@
     "subscription",
     "upi"
    ],
-   "words": 6588,
-   "bytes": 77277,
+   "words": 6566,
+   "bytes": 77007,
    "headings": [
     {
      "level": 2,
@@ -21395,8 +21314,8 @@
     "ebitda",
     "epic"
    ],
-   "words": 1927,
-   "bytes": 18623,
+   "words": 1856,
+   "bytes": 17667,
    "headings": [
     {
      "level": 2,
@@ -21471,8 +21390,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 20295,
-   "bytes": 261483,
+   "words": 20166,
+   "bytes": 257343,
    "headings": [
     {
      "level": 2,
@@ -21717,8 +21636,8 @@
     "throughput",
     "upi"
    ],
-   "words": 11448,
-   "bytes": 138088,
+   "words": 11396,
+   "bytes": 136286,
    "headings": [
     {
      "level": 2,
@@ -21875,8 +21794,8 @@
     "upi",
     "value-proposition"
    ],
-   "words": 6671,
-   "bytes": 74952,
+   "words": 6645,
+   "bytes": 74698,
    "headings": [
     {
      "level": 2,
@@ -21971,8 +21890,8 @@
     "ebitda",
     "upi"
    ],
-   "words": 1622,
-   "bytes": 17503,
+   "words": 1567,
+   "bytes": 16866,
    "headings": [
     {
      "level": 2,
@@ -22052,8 +21971,8 @@
     "subscription",
     "upi"
    ],
-   "words": 20917,
-   "bytes": 253947,
+   "words": 20728,
+   "bytes": 247847,
    "headings": [
     {
      "level": 2,
@@ -22334,8 +22253,8 @@
     "upi",
     "valuation"
    ],
-   "words": 14101,
-   "bytes": 156990,
+   "words": 14042,
+   "bytes": 155116,
    "headings": [
     {
      "level": 2,
@@ -22502,8 +22421,8 @@
     "structure",
     "upi"
    ],
-   "words": 6223,
-   "bytes": 70337,
+   "words": 6195,
+   "bytes": 69981,
    "headings": [
     {
      "level": 2,
@@ -22596,8 +22515,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 1520,
-   "bytes": 14350,
+   "words": 1462,
+   "bytes": 13646,
    "headings": [
     {
      "level": 2,
@@ -22663,8 +22582,8 @@
     "retention",
     "subscription"
    ],
-   "words": 4680,
-   "bytes": 60637,
+   "words": 4652,
+   "bytes": 60061,
    "headings": [
     {
      "level": 2,
@@ -22739,8 +22658,8 @@
     "utilisation",
     "variant"
    ],
-   "words": 23089,
-   "bytes": 268474,
+   "words": 22968,
+   "bytes": 264341,
    "headings": [
     {
      "level": 2,
@@ -23020,8 +22939,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 12319,
-   "bytes": 145599,
+   "words": 12267,
+   "bytes": 143798,
    "headings": [
     {
      "level": 2,
@@ -23229,8 +23148,8 @@
     "upi",
     "utilisation"
    ],
-   "words": 6137,
-   "bytes": 67865,
+   "words": 6115,
+   "bytes": 67595,
    "headings": [
     {
      "level": 2,
@@ -23327,8 +23246,8 @@
     "power",
     "rca"
    ],
-   "words": 1773,
-   "bytes": 17091,
+   "words": 1690,
+   "bytes": 16125,
    "headings": [
     {
      "level": 2,
@@ -23393,8 +23312,8 @@
     "power",
     "utilisation"
    ],
-   "words": 7050,
-   "bytes": 90338,
+   "words": 7024,
+   "bytes": 89864,
    "headings": [
     {
      "level": 2,
@@ -23474,8 +23393,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 20835,
-   "bytes": 263241,
+   "words": 20756,
+   "bytes": 260513,
    "headings": [
     {
      "level": 2,
@@ -23750,8 +23669,8 @@
     "utilisation",
     "valuation"
    ],
-   "words": 16665,
-   "bytes": 199888,
+   "words": 16602,
+   "bytes": 197526,
    "headings": [
     {
      "level": 2,
@@ -23979,8 +23898,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 8428,
-   "bytes": 104358,
+   "words": 8406,
+   "bytes": 104088,
    "headings": [
     {
      "level": 2,
@@ -24075,8 +23994,8 @@
    "terms": [
     "ebitda"
    ],
-   "words": 1324,
-   "bytes": 12700,
+   "words": 1249,
+   "bytes": 11784,
    "headings": [
     {
      "level": 2,
@@ -24135,8 +24054,8 @@
     "utilisation",
     "working-capital"
    ],
-   "words": 9094,
-   "bytes": 119561,
+   "words": 9062,
+   "bytes": 118780,
    "headings": [
     {
      "level": 2,
@@ -24211,8 +24130,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 20149,
-   "bytes": 236024,
+   "words": 20028,
+   "bytes": 231030,
    "headings": [
     {
      "level": 2,
@@ -24499,8 +24418,8 @@
     "rca",
     "upi"
    ],
-   "words": 13723,
-   "bytes": 171824,
+   "words": 13658,
+   "bytes": 169360,
    "headings": [
     {
      "level": 2,
@@ -24706,8 +24625,8 @@
     "structure",
     "upi"
    ],
-   "words": 7291,
-   "bytes": 83907,
+   "words": 7267,
+   "bytes": 83535,
    "headings": [
     {
      "level": 2,
@@ -24799,8 +24718,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 440,
-   "bytes": 4984,
+   "words": 420,
+   "bytes": 4817,
    "headings": [
     {
      "level": 2,
@@ -24859,8 +24778,8 @@
     "take-rate",
     "upi"
    ],
-   "words": 7972,
-   "bytes": 96841,
+   "words": 7942,
+   "bytes": 96162,
    "headings": [
     {
      "level": 2,
@@ -24927,8 +24846,8 @@
     "seasonality",
     "unit-economics"
    ],
-   "words": 6234,
-   "bytes": 95975,
+   "words": 6196,
+   "bytes": 94888,
    "headings": [
     {
      "level": 2,
@@ -25145,8 +25064,8 @@
     "monetisation",
     "rca"
    ],
-   "words": 5069,
-   "bytes": 68132,
+   "words": 5031,
+   "bytes": 67004,
    "headings": [
     {
      "level": 2,
@@ -25328,8 +25247,8 @@
     "structure",
     "upi"
    ],
-   "words": 2619,
-   "bytes": 32561,
+   "words": 2599,
+   "bytes": 32394,
    "headings": [
     {
      "level": 2,
@@ -25421,8 +25340,8 @@
    "in_paths": [],
    "cards": [],
    "terms": [],
-   "words": 381,
-   "bytes": 5520,
+   "words": 362,
+   "bytes": 5403,
    "headings": [
     {
      "level": 2,
@@ -25497,8 +25416,8 @@
     "subscription",
     "upi"
    ],
-   "words": 19019,
-   "bytes": 223717,
+   "words": 18934,
+   "bytes": 220233,
    "headings": [
     {
      "level": 2,
@@ -25742,8 +25661,8 @@
     "subscription",
     "valuation"
    ],
-   "words": 10926,
-   "bytes": 137327,
+   "words": 10878,
+   "bytes": 135689,
    "headings": [
     {
      "level": 2,
@@ -25914,8 +25833,8 @@
     "structure",
     "upi"
    ],
-   "words": 4580,
-   "bytes": 47445,
+   "words": 4561,
+   "bytes": 47328,
    "headings": [
     {
      "level": 2,
@@ -26009,8 +25928,8 @@
    "terms": [
     "ebitda"
    ],
-   "words": 956,
-   "bytes": 9625,
+   "words": 937,
+   "bytes": 9508,
    "headings": [
     {
      "level": 2,
@@ -26085,8 +26004,8 @@
     "upi",
     "working-capital"
    ],
-   "words": 15019,
-   "bytes": 172907,
+   "words": 14952,
+   "bytes": 170341,
    "headings": [
     {
      "level": 2,
@@ -26332,8 +26251,8 @@
     "upi",
     "valuation"
    ],
-   "words": 11846,
-   "bytes": 141528,
+   "words": 11786,
+   "bytes": 139278,
    "headings": [
     {
      "level": 2,
@@ -26549,8 +26468,8 @@
     "structure",
     "upi"
    ],
-   "words": 3714,
-   "bytes": 44429,
+   "words": 3693,
+   "bytes": 44210,
    "headings": [
     {
      "level": 2,
@@ -26646,8 +26565,8 @@
     "ondc",
     "upi"
    ],
-   "words": 595,
-   "bytes": 6996,
+   "words": 576,
+   "bytes": 6879,
    "headings": [
     {
      "level": 2,
@@ -26705,8 +26624,8 @@
     "prompt",
     "structure"
    ],
-   "words": 1977,
-   "bytes": 13395,
+   "words": 1953,
+   "bytes": 13264,
    "headings": [
     {
      "level": 2,
@@ -26825,8 +26744,8 @@
     "dimension",
     "star"
    ],
-   "words": 1361,
-   "bytes": 10359,
+   "words": 1348,
+   "bytes": 10278,
    "headings": [
     {
      "level": 2,
@@ -26956,8 +26875,8 @@
     "dimension",
     "evals"
    ],
-   "words": 1379,
-   "bytes": 10853,
+   "words": 1366,
+   "bytes": 10772,
    "headings": [
     {
      "level": 2,
@@ -27087,8 +27006,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1502,
-   "bytes": 11912,
+   "words": 1489,
+   "bytes": 11831,
    "headings": [
     {
      "level": 2,
@@ -27216,8 +27135,8 @@
     "dimension",
     "launch"
    ],
-   "words": 1319,
-   "bytes": 10460,
+   "words": 1306,
+   "bytes": 10379,
    "headings": [
     {
      "level": 2,
@@ -27344,8 +27263,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1753,
-   "bytes": 13484,
+   "words": 1740,
+   "bytes": 13403,
    "headings": [
     {
      "level": 2,
@@ -27472,8 +27391,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1500,
-   "bytes": 11262,
+   "words": 1487,
+   "bytes": 11181,
    "headings": [
     {
      "level": 2,
@@ -27600,8 +27519,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1347,
-   "bytes": 10999,
+   "words": 1334,
+   "bytes": 10918,
    "headings": [
     {
      "level": 2,
@@ -27728,8 +27647,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1367,
-   "bytes": 10242,
+   "words": 1354,
+   "bytes": 10161,
    "headings": [
     {
      "level": 2,
@@ -27858,8 +27777,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1573,
-   "bytes": 12051,
+   "words": 1560,
+   "bytes": 11970,
    "headings": [
     {
      "level": 2,
@@ -27986,8 +27905,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1275,
-   "bytes": 9797,
+   "words": 1262,
+   "bytes": 9716,
    "headings": [
     {
      "level": 2,
@@ -28113,8 +28032,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1482,
-   "bytes": 11782,
+   "words": 1469,
+   "bytes": 11701,
    "headings": [
     {
      "level": 2,
@@ -28242,8 +28161,8 @@
     "dimension",
     "underwriting"
    ],
-   "words": 1440,
-   "bytes": 10946,
+   "words": 1427,
+   "bytes": 10865,
    "headings": [
     {
      "level": 2,
@@ -28370,8 +28289,8 @@
     "dimension",
     "lift"
    ],
-   "words": 1246,
-   "bytes": 9801,
+   "words": 1233,
+   "bytes": 9720,
    "headings": [
     {
      "level": 2,
@@ -28503,8 +28422,8 @@
     "dimension",
     "model"
    ],
-   "words": 1396,
-   "bytes": 10620,
+   "words": 1383,
+   "bytes": 10539,
    "headings": [
     {
      "level": 2,
@@ -28634,8 +28553,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1481,
-   "bytes": 11192,
+   "words": 1468,
+   "bytes": 11111,
    "headings": [
     {
      "level": 2,
@@ -28765,8 +28684,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1611,
-   "bytes": 12362,
+   "words": 1598,
+   "bytes": 12281,
    "headings": [
     {
      "level": 2,
@@ -28895,8 +28814,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1747,
-   "bytes": 13605,
+   "words": 1734,
+   "bytes": 13524,
    "headings": [
     {
      "level": 2,
@@ -29027,8 +28946,8 @@
     "dimension",
     "model"
    ],
-   "words": 1533,
-   "bytes": 12422,
+   "words": 1520,
+   "bytes": 12341,
    "headings": [
     {
      "level": 2,
@@ -29158,8 +29077,8 @@
     "guardrails",
     "upi"
    ],
-   "words": 1395,
-   "bytes": 10640,
+   "words": 1382,
+   "bytes": 10559,
    "headings": [
     {
      "level": 2,
@@ -29287,8 +29206,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1437,
-   "bytes": 11888,
+   "words": 1424,
+   "bytes": 11807,
    "headings": [
     {
      "level": 2,
@@ -29416,8 +29335,8 @@
     "dimension",
     "utilisation"
    ],
-   "words": 1546,
-   "bytes": 11989,
+   "words": 1533,
+   "bytes": 11908,
    "headings": [
     {
      "level": 2,
@@ -29544,8 +29463,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1559,
-   "bytes": 11354,
+   "words": 1546,
+   "bytes": 11273,
    "headings": [
     {
      "level": 2,
@@ -29676,8 +29595,8 @@
     "underwriting",
     "upi"
    ],
-   "words": 1361,
-   "bytes": 10456,
+   "words": 1348,
+   "bytes": 10375,
    "headings": [
     {
      "level": 2,
@@ -29805,8 +29724,8 @@
     "cost-to-serve",
     "dimension"
    ],
-   "words": 1327,
-   "bytes": 10227,
+   "words": 1314,
+   "bytes": 10146,
    "headings": [
     {
      "level": 2,
@@ -29933,8 +29852,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1428,
-   "bytes": 11211,
+   "words": 1415,
+   "bytes": 11130,
    "headings": [
     {
      "level": 2,
@@ -30064,8 +29983,8 @@
     "launch",
     "upi"
    ],
-   "words": 1362,
-   "bytes": 10591,
+   "words": 1349,
+   "bytes": 10510,
    "headings": [
     {
      "level": 2,
@@ -30196,8 +30115,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1450,
-   "bytes": 11815,
+   "words": 1437,
+   "bytes": 11734,
    "headings": [
     {
      "level": 2,
@@ -30327,8 +30246,8 @@
     "dimension",
     "model"
    ],
-   "words": 1449,
-   "bytes": 10860,
+   "words": 1436,
+   "bytes": 10779,
    "headings": [
     {
      "level": 2,
@@ -30455,8 +30374,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1563,
-   "bytes": 12253,
+   "words": 1550,
+   "bytes": 12172,
    "headings": [
     {
      "level": 2,
@@ -30586,8 +30505,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1375,
-   "bytes": 10851,
+   "words": 1362,
+   "bytes": 10770,
    "headings": [
     {
      "level": 2,
@@ -30714,8 +30633,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1488,
-   "bytes": 11870,
+   "words": 1474,
+   "bytes": 11739,
    "headings": [
     {
      "level": 2,
@@ -30842,8 +30761,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1294,
-   "bytes": 9857,
+   "words": 1281,
+   "bytes": 9776,
    "headings": [
     {
      "level": 2,
@@ -30970,8 +30889,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1688,
-   "bytes": 13193,
+   "words": 1675,
+   "bytes": 13112,
    "headings": [
     {
      "level": 2,
@@ -31098,8 +31017,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1687,
-   "bytes": 13015,
+   "words": 1674,
+   "bytes": 12934,
    "headings": [
     {
      "level": 2,
@@ -31229,8 +31148,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1320,
-   "bytes": 10569,
+   "words": 1307,
+   "bytes": 10488,
    "headings": [
     {
      "level": 2,
@@ -31360,8 +31279,8 @@
     "dimension",
     "roadmap"
    ],
-   "words": 1441,
-   "bytes": 10925,
+   "words": 1428,
+   "bytes": 10844,
    "headings": [
     {
      "level": 2,
@@ -31490,8 +31409,8 @@
     "delivery",
     "dimension"
    ],
-   "words": 1274,
-   "bytes": 9942,
+   "words": 1261,
+   "bytes": 9861,
    "headings": [
     {
      "level": 2,
@@ -31621,8 +31540,8 @@
     "dimension",
     "launch"
    ],
-   "words": 1435,
-   "bytes": 12144,
+   "words": 1421,
+   "bytes": 12013,
    "headings": [
     {
      "level": 2,
@@ -31750,8 +31669,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1434,
-   "bytes": 11244,
+   "words": 1421,
+   "bytes": 11163,
    "headings": [
     {
      "level": 2,
@@ -31880,8 +31799,8 @@
     "dimension",
     "retention"
    ],
-   "words": 1449,
-   "bytes": 11190,
+   "words": 1436,
+   "bytes": 11109,
    "headings": [
     {
      "level": 2,
@@ -32009,8 +31928,8 @@
     "dimension",
     "subscription"
    ],
-   "words": 1590,
-   "bytes": 12639,
+   "words": 1577,
+   "bytes": 12558,
    "headings": [
     {
      "level": 2,
@@ -32143,8 +32062,8 @@
     "platform",
     "upi"
    ],
-   "words": 1693,
-   "bytes": 12856,
+   "words": 1680,
+   "bytes": 12775,
    "headings": [
     {
      "level": 2,
@@ -32272,8 +32191,8 @@
     "dimension",
     "funnel"
    ],
-   "words": 1487,
-   "bytes": 11480,
+   "words": 1474,
+   "bytes": 11399,
    "headings": [
     {
      "level": 2,
@@ -32401,8 +32320,8 @@
     "dimension",
     "platform"
    ],
-   "words": 1515,
-   "bytes": 11296,
+   "words": 1502,
+   "bytes": 11215,
    "headings": [
     {
      "level": 2,
@@ -32529,8 +32448,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1408,
-   "bytes": 10697,
+   "words": 1395,
+   "bytes": 10616,
    "headings": [
     {
      "level": 2,
@@ -32659,8 +32578,8 @@
     "dimension",
     "marketplace"
    ],
-   "words": 1429,
-   "bytes": 11633,
+   "words": 1416,
+   "bytes": 11552,
    "headings": [
     {
      "level": 2,
@@ -32789,8 +32708,8 @@
     "dimension",
     "upi"
    ],
-   "words": 1484,
-   "bytes": 11200,
+   "words": 1471,
+   "bytes": 11119,
    "headings": [
     {
      "level": 2,
@@ -32924,8 +32843,8 @@
     "onboarding",
     "regression"
    ],
-   "words": 1562,
-   "bytes": 12304,
+   "words": 1549,
+   "bytes": 12223,
    "headings": [
     {
      "level": 2,
@@ -33053,8 +32972,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1350,
-   "bytes": 10690,
+   "words": 1337,
+   "bytes": 10609,
    "headings": [
     {
      "level": 2,
@@ -33181,8 +33100,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1417,
-   "bytes": 11313,
+   "words": 1404,
+   "bytes": 11232,
    "headings": [
     {
      "level": 2,
@@ -33311,8 +33230,8 @@
     "npci",
     "upi"
    ],
-   "words": 1427,
-   "bytes": 10650,
+   "words": 1412,
+   "bytes": 10467,
    "headings": [
     {
      "level": 2,
@@ -33442,8 +33361,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1384,
-   "bytes": 10517,
+   "words": 1371,
+   "bytes": 10436,
    "headings": [
     {
      "level": 2,
@@ -33570,8 +33489,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1365,
-   "bytes": 10324,
+   "words": 1352,
+   "bytes": 10243,
    "headings": [
     {
      "level": 2,
@@ -33700,8 +33619,8 @@
     "delivery",
     "dimension"
    ],
-   "words": 1384,
-   "bytes": 10980,
+   "words": 1371,
+   "bytes": 10899,
    "headings": [
     {
      "level": 2,
@@ -33831,8 +33750,8 @@
     "dimension",
     "model"
    ],
-   "words": 1389,
-   "bytes": 10324,
+   "words": 1376,
+   "bytes": 10243,
    "headings": [
     {
      "level": 2,
@@ -33959,8 +33878,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1310,
-   "bytes": 10488,
+   "words": 1297,
+   "bytes": 10407,
    "headings": [
     {
      "level": 2,
@@ -34089,8 +34008,8 @@
     "launch",
     "structure"
    ],
-   "words": 1467,
-   "bytes": 11451,
+   "words": 1454,
+   "bytes": 11370,
    "headings": [
     {
      "level": 2,
@@ -34219,8 +34138,8 @@
     "dimension",
     "retention"
    ],
-   "words": 1517,
-   "bytes": 11742,
+   "words": 1504,
+   "bytes": 11661,
    "headings": [
     {
      "level": 2,
@@ -34348,8 +34267,8 @@
     "clarify",
     "dimension"
    ],
-   "words": 1392,
-   "bytes": 10378,
+   "words": 1377,
+   "bytes": 10195,
    "headings": [
     {
      "level": 2,
@@ -34470,8 +34389,8 @@
    "terms": [
     "agent"
    ],
-   "words": 1356,
-   "bytes": 10533,
+   "words": 1334,
+   "bytes": 10393,
    "headings": [
     {
      "level": 2,
@@ -34568,22 +34487,21 @@
    "url": "/pm-prep/about/how-it-was-built",
    "file": "pages/about/how-it-was-built.html",
    "title": "How this guide was built",
-   "description": "The system behind the guide (one module shape, sourced numbers, automatic checks, two Claude skills, spaced review), what worked, what did not, and four lessons.",
+   "description": "Why I built this guide for my own PM interviews, how it works, what helped me, what didn't, and what I'd tell you before you start.",
    "section": "about",
    "page_type": "about",
    "parent": "about",
    "order": 2,
    "status": "researched-unchecked",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "level": "reference",
-   "minutes": 10,
+   "minutes": 4,
    "group": "about",
    "question_type": "",
    "industry": "",
    "prereqs": [],
    "related": [
     "credits",
-    "reading-the-labels",
     "prep-loop",
     "case-spine",
     "mock-partner"
@@ -34600,93 +34518,49 @@
    "in_paths": [],
    "cards": [],
    "terms": [
-    "irdai",
-    "npci",
     "rice"
    ],
-   "words": 1286,
-   "bytes": 9179,
+   "words": 634,
+   "bytes": 4575,
    "headings": [
     {
      "level": 2,
-     "id": "the-system",
-     "text": "The system",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "one-shape-for-every-module",
-     "text": "One shape for every module",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "a-shelf-instead-of-repetition",
-     "text": "A shelf instead of repetition",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "a-source-on-every-claim",
-     "text": "A source on every claim",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "how-the-industry-playbooks-were-researched",
-     "text": "How the industry playbooks were researched",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "automatic-checks",
-     "text": "Automatic checks",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "two-claude-skills",
-     "text": "Two Claude skills",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "spaced-review",
-     "text": "Spaced review",
+     "id": "how-it-s-put-together",
+     "text": "How it's put together",
      "tier": ""
     },
     {
      "level": 2,
-     "id": "what-worked",
-     "text": "What worked",
+     "id": "what-helped-me",
+     "text": "What helped me",
      "tier": ""
     },
     {
      "level": 2,
-     "id": "what-did-not",
-     "text": "What did not",
+     "id": "what-didn-t-work",
+     "text": "What didn't work",
      "tier": ""
     },
     {
      "level": 2,
-     "id": "four-things-i-learned",
-     "text": "Four things I learned",
+     "id": "what-i-d-tell-you-before-you-start",
+     "text": "What I'd tell you before you start",
+     "tier": ""
+    },
+    {
+     "level": 2,
+     "id": "about-the-figures",
+     "text": "About the figures",
      "tier": ""
     }
    ],
    "anchors": [
-    "a-shelf-instead-of-repetition",
-    "a-source-on-every-claim",
-    "automatic-checks",
-    "four-things-i-learned",
-    "how-the-industry-playbooks-were-researched",
-    "one-shape-for-every-module",
-    "spaced-review",
-    "the-system",
+    "about-the-figures",
+    "how-it-s-put-together",
     "top",
-    "two-claude-skills",
-    "what-did-not",
-    "what-worked"
+    "what-didn-t-work",
+    "what-helped-me",
+    "what-i-d-tell-you-before-you-start"
    ]
   },
   {
@@ -34709,8 +34583,7 @@
    "industry": "",
    "prereqs": [],
    "related": [
-    "how-it-was-built",
-    "reading-the-labels"
+    "how-it-was-built"
    ],
    "tags": [
     "credits",
@@ -34732,8 +34605,8 @@
     "positioning",
     "rice"
    ],
-   "words": 934,
-   "bytes": 9622,
+   "words": 904,
+   "bytes": 9427,
    "headings": [
     {
      "level": 2,

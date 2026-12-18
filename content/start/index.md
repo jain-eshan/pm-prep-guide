@@ -102,6 +102,5 @@ If your interview comes sooner than your path allows, use the two-week plan anyw
 ::: sources
 Built on: the Learn, Industries and Practise pages linked above
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 17 Dec 2026
 :::

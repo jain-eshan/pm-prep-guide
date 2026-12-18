@@ -20,7 +20,7 @@ tags: [industry-playbook, banking-and-lending]
 Part of the [Banking, lending and cards](#i17-banking-lending-cards) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -31,7 +31,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Axis Bank | Large private bank; took over Citi's India consumer business <span class="badge unconfirmed">Unconfirmed</span> | Net interest income plus card and fee income | Q2 FY27 profit ₹7,003 crore, up 38%; advances up 23%[^1] | NIM 3.36%, funded partly by FCNR(B) deposits (same source) | 17 Oct 2026: Q2 results (same source). Affects Flipkart, which runs a co-brand card with Axis[^2] <span class="badge unconfirmed">Unconfirmed</span> |
+| Axis Bank | Large private bank; took over Citi's India consumer business | Net interest income plus card and fee income | Q2 FY27 profit ₹7,003 crore, up 38%; advances up 23%[^1] | NIM 3.36%, funded partly by FCNR(B) deposits (same source) | 17 Oct 2026: Q2 results (same source). Affects Flipkart, which runs a co-brand card with Axis[^2] |
 | HDFC Bank | India's largest bank by loan book | Net interest income, CASA deposits, cards | Advances ₹32,19,500 crore, up 16.3%; deposits ₹33,27,400 crore, up 18.8%; GNPA 1.11%[^3] | NIM 3.16% of assets, down from 3.26%; CASA ratio 31.6% (same source) | 17 Oct 2026: Q2 profit ₹19,510 crore, up 4.7% (same source). Sets the bar for Navi and PhonePe lending partners |
 | ICICI Bank (iMobile) | Private bank with the strongest app franchise (an inference) | Net interest income, fees, retail and business banking | Q2 FY27 profit ₹14,843 crore, up 20.1%; GNPA 1.20%[^4] | NIM fell to 4.18% from 4.36% (same source) | 17 Oct 2026: Q2 results (same source). BTC Handbook 2026 p.132[^5] asks about iMobilePay |
 | SBI (YONO) | Largest public bank | Net interest income; YONO as digital front end | YONO has over 4.5 crore active users, about 2 crore daily logins[^6] | Q2 profit included a one-time gain of ₹7,288 crore; domestic NIM 3.11%[^7] | 3 Nov 2026: Q2 profit ₹23,038 crore, up 14.3% (same source). 9 Jun 2026: YONO 3.0 planned (YONO source) |
@@ -42,10 +42,10 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Jupiter | Bank-partner money app with its own NBFC and a CSB co-brand card | Interchange, lending, cards | Over 150,000 CSB co-brand cards; over 3 million customers (company claim)[^11] | No loan book size disclosed (same source) | 30 Oct 2025: ₹115 crore from existing investors for lending (same source). Newer news not found <span class="badge unconfirmed">Unconfirmed</span>. Affects PhonePe |
+| Jupiter | Bank-partner money app with its own NBFC and a CSB co-brand card | Interchange, lending, cards | Over 150,000 CSB co-brand cards; over 3 million customers (company claim)[^11] | No loan book size disclosed (same source) | 30 Oct 2025: ₹115 crore from existing investors for lending (same source). Newer news not found. Affects PhonePe |
 | Slice | Became Slice Small Finance Bank after the North East SFB merger | Deposits and loans as a bank | FY26 profit ₹48.4 crore, its first; total income ₹1,402.7 crore[^12] | CASA 39.8% of deposits, so most funding is still term money (same source) | 27 May 2026: FY26 results (same source) |
 | OneCard | Metal card for first-time users, with IDFC First, Federal and SBM banks | Interchange, fees, interest share (assumption) | FY25 operating revenue ₹1,878 crore, up 32%[^13] | Loss ₹297.5 crore; RBI reportedly halted new co-brand issuance (same source) | 25 Apr 2026: report that issuance may restart after a unified audit[^14]. Affects every co-brand card |
-| Uni Cards | Pay 1/3rd card with RBL and SBM banks | Merchant and interchange fees, lender revenue | Over 40,000 cards a month, per its CEO[^15] <span class="badge unconfirmed">Unconfirmed</span> | Reported valuation cut of over 70% to about $95 million (same source) | Mar 2026: talks to raise about $18 million (same source) |
+| Uni Cards | Pay 1/3rd card with RBL and SBM banks | Merchant and interchange fees, lender revenue | Over 40,000 cards a month, per its CEO[^15] | Reported valuation cut of over 70% to about $95 million (same source) | Mar 2026: talks to raise about $18 million (same source) |
 | Niyo | Travel-money app for students and travellers | Network partner fees, forex | FY26 revenue ₹158 crore, up 80.1%[^16] | Loss ₹32.6 crore; marketing up 215.5% (same source) | 2 Oct 2026: FY26 results and RemitX deal for ₹11.4 crore (same source) |
 | Fi | Neobank that stopped banking | Interchange and referrals (assumption) | Over 3.5 million customers at wind-down[^17] | Could not scale to profit; Federal Bank partnership ended (same source) | 11 Mar 2026: banking wound down, pivot to AI and deep tech (same source). Affects Jupiter and Slice |
 
@@ -58,7 +58,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | KreditBee | Instant personal loan app | Interest and fees on small loans | $1.5 billion valuation; over 30 million registered users[^21] | No profit or loan book figure in source | 8 Apr 2026: $280 million raised; FY27 IPO targeted (same source) |
 | Paisabazaar (PB Fintech) | Loan and card marketplace | Commission from lenders (assumption) | Disbursals ₹4,739 crore in Sep 2026 quarter[^22] | Down from ₹8,570 crore a year earlier (same source) | 30 Oct 2026: PB Fintech Q2 profit ₹192.4 crore (same source) |
 | Lendingkart | MSME lender, now Fullerton-controlled | Interest on business loans | Loss cut 62% to ₹32.4 crore in June 2026 quarter[^23] | Operating revenue down 55% to ₹52.7 crore (same source) | 16 Sep 2026: Q1 FY27 results, stressed loans sold for ₹2 crore (same source). Affects Razorpay Capital and PhonePe merchant loans |
-| Zest (ZestMoney) | Shut down BNPL lender, an inference of the shell | Instalment lending | Peak valuation about $450 million[^24] | FY22 loss ₹398.8 crore on ₹145 crore revenue (same source) | 5 Dec 2023: shutdown announced (same source). Zest AI not researched <span class="badge unconfirmed">Unconfirmed</span> |
+| Zest (ZestMoney) | Shut down BNPL lender, an inference of the shell | Instalment lending | Peak valuation about $450 million[^24] | FY22 loss ₹398.8 crore on ₹145 crore revenue (same source) | 5 Dec 2023: shutdown announced (same source). Zest AI not researched |
 
 ### Global neobanks and card issuers
 
@@ -66,7 +66,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |-|-|-|-|-|-|
 | Capital One | US card issuer that now owns the Discover network | Card interest, interchange, network fees | Q3 2026 net income $3.5 billion; revenue $16.3 billion[^25] | Card segment profit down 2%; net charge-off rate 2.73% (same source) | 20 Oct 2026: Q3 results; debit reissuance onto its network substantially complete (same source) |
 | Chime | US neobank | Interchange, MyPay and loans, enterprise paycards | Revenue $718 million, up 32%; 10.9 million active members[^26] | Net margin 6%; bank licence still via partners (an inference) | 4 Nov 2026: Q3 results, Stride Bank deal to close in 1H 2027 (same source) |
-| Revolut | UK-based global app, now a UK bank | Cards, FX, subscriptions, credit | 65 million customers; $75 billion valuation (Nov 2025)[^27] | UK deposit migration phased over months[^28] | 11 Mar 2026: full UK banking licence (second source). India launch not found <span class="badge unconfirmed">Unconfirmed</span> |
+| Revolut | UK-based global app, now a UK bank | Cards, FX, subscriptions, credit | 65 million customers; $75 billion valuation (Nov 2025)[^27] | UK deposit migration phased over months[^28] | 11 Mar 2026: full UK banking licence (second source). India launch not found |
 | Nubank | Brazil, Mexico, Colombia digital bank | Card and loan interest, interchange | 142.6 million customers; net income $1.1 billion, up 31%[^29] | Mexico and Colombia still far smaller than Brazil (same source) | 12 Nov 2026: Q3 results; Nu US launched 10 Sep (same source) |
 | Wells Fargo | Big US bank, card issuer | Net interest income, fees | Q3 2026 net income $5.95 billion; 660,000 new card accounts[^30] | Revenue grew only 2% (same source) | 13 Oct 2026: Q3 results. 3 Jun 2025: asset cap lifted[^31] |
 
@@ -76,7 +76,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |-|-|-|-|-|-|
 | PayU Finance | Lending partner behind Flipkart Pay Later | Interest and fees on pay-later credit | Runs Flipkart's 30-day, pay-in-3 and 3 to 12 month EMI plans[^2] | Limits and interest not disclosed in source (same source) | 30 Jul 2026: Flipkart Pay Later launched (same source). Directly affects Flipkart and Amazon Pay Later |
 | PhonePe (lending rail) | Marketplace for 56 lenders | Commission and lending income | Merchant loan disbursals ₹4,507 crore in FY25; lending income ₹328.04 crore[^32] | Depends on partner appetite for risk (an inference) | 10 Mar 2026: lending focus ahead of IPO (same source). Navi is the nearest rival |
-| Razorpay Capital | Loan marketplace on merchant data | Referral and loan facilitation | Alternative credit scoring from transaction records[^33] | Only a 2018 source found; current scale unverified <span class="badge unconfirmed">Unconfirmed</span> | 7 Dec 2018: launch (same source). Lendingkart's slide is the warning for it |
+| Razorpay Capital | Loan marketplace on merchant data | Referral and loan facilitation | Alternative credit scoring from transaction records[^33] | Only a 2018 source found; current scale unverified | 7 Dec 2018: launch (same source). Lendingkart's slide is the warning for it |
 | Discover network (Capital One) | Card network, now Capital One-owned | Network and interchange fees | Discount and interchange fees up 29% to $2,335 million[^25] | Smaller acceptance than Visa and Mastercard (assumption) | 20 Oct 2026: Q3 results (same source) |
 
 Bureaus (CIBIL, CRIF, Experian), NPCI rails and core-banking vendors are not in this table: research time ran out before the research could source them.
@@ -101,7 +101,7 @@ Bureaus (CIBIL, CRIF, Experian), NPCI rails and core-banking vendors are not in 
 | Credit cards | 22% of cards in force, 29.2% of spends; about 1.4 lakh cards added in the month | May 2026 |[^39] |
 | Network | 9,706 branches, 14,365 business correspondents | 30 Sep 2026 |[^37] |
 
-The bank's own cards and digital metrics were absent from the coverage the research read, so no Q2 card-base or app-user figure is given. One blog claims 78 million active app users and 20 million PayZapp monthly users[^40] <span class="badge unconfirmed">Unconfirmed</span>.
+The bank's own cards and digital metrics were absent from the coverage the research read, so no Q2 card-base or app-user figure is given. One blog claims 78 million active app users and 20 million PayZapp monthly users[^40].
 
 **How it makes money.** Spread income dominates: NII is about 71% of net revenue of INR 48,450 Cr (calculated from the Q2 figures above). Fees come from cards (interchange, annual fees, revolve interest), merchant acquiring and wealth products; UPI itself earns nothing for the bank. Treasury gains fell to INR 780 Cr from INR 2,390 Cr[^37].
 
@@ -281,7 +281,7 @@ Affects: HDFC and ICICI (SBI is the main public-sector rival for salary accounts
 
 **Kotak is the case study in what a tech-governance failure costs: RBI stopped its digital onboarding and new cards for about ten months in 2024-25, and Q2 FY27 shows a bank growing loans fast again while its CASA share and margin are diluted by foreign-currency deposits.**
 
-**Thesis.** Kotak competes on a premium retail and wealth franchise plus a digital account, Kotak811, aimed at the mass market <span class="badge unconfirmed">Unconfirmed</span>. Its digital growth was cut off on 24 April 2024, when RBI used Section 35A of the Banking Regulation Act to bar new online and mobile customer onboarding and new credit cards[^72]. RBI cited two years of deficient IT risk and information security governance[^73]. It lifted the order on 12 February 2025.
+**Thesis.** Kotak competes on a premium retail and wealth franchise plus a digital account, Kotak811, aimed at the mass market. Its digital growth was cut off on 24 April 2024, when RBI used Section 35A of the Banking Regulation Act to bar new online and mobile customer onboarding and new credit cards[^72]. RBI cited two years of deficient IT risk and information security governance[^73]. It lifted the order on 12 February 2025.
 
 **Numbers.**
 
@@ -295,7 +295,7 @@ Affects: HDFC and ICICI (SBI is the main public-sector rival for salary accounts
 | Gross and net NPA; credit cost | 1.04% and 0.24%; 0.35% annualised | Q2 FY27 |[^75][^76] |
 | Credit cards outstanding | 5.02 million in Dec 2024, down 978,860 from about 6 million in April 2024 | Dec 2024 |[^73] |
 
-None of the Q2 coverage the research read gave Kotak811 customer counts or digital metrics, and the research could not confirm current 811 figures <span class="badge unconfirmed">Unconfirmed</span>.
+None of the Q2 coverage the research read gave Kotak811 customer counts or digital metrics, and the research could not confirm current 811 figures.
 
 **How it makes money.** Net interest income on retail, business and corporate loans, plus fees (INR 2,926 Cr in Q2, up 21%[^74]) from cards, distribution, wealth and its group companies. A zero-balance digital account earns little by itself; it is a cheap way to find customers for cards, loans and fixed deposits.
 
@@ -325,7 +325,7 @@ steps:
 Affects: HDFC and ICICI (they gain share while a rival is shut out), Navi and Bajaj (card and loan customers moved to other lenders), Razorpay and PhonePe (partner-bank risk).
 :::
 
-**Where it leaks.** A regulator can stop growth overnight: the card base fell by almost a million in eight months and NIM dropped from 5.28% in Q4 FY24 to 4.93% in Q3 FY25[^73]. Funding quality leaks: CASA fell 4.1 points in a year, and the article asks whether FCNR(B) money can be deployed profitably[^76]. The 811 slowdown is a known story the research could not source for 2026 <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** A regulator can stop growth overnight: the card base fell by almost a million in eight months and NIM dropped from 5.28% in Q4 FY24 to 4.93% in Q3 FY25[^73]. Funding quality leaks: CASA fell 4.1 points in a year, and the article asks whether FCNR(B) money can be deployed profitably[^76]. The 811 slowdown is a known story the research could not source for 2026.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Whether FCNR(B) lending is repriced as the deposits roll off; card base rebuild after the curbs; 811 reactivation; CASA recovery toward 42%.
@@ -343,7 +343,7 @@ Affects: HDFC and ICICI (they gain share while a rival is shut out), Navi and Ba
 
 **Slice stopped being a card-and-credit fintech in October 2024, when it merged into North East Small Finance Bank, and it now earns from deposits and loans as a regulated bank that posted its first profitable full year in FY26.**
 
-**Thesis.** Slice began as a student and young-professional credit product, then built a credit card, UPI and loans <span class="badge unconfirmed">Unconfirmed</span>. It could not take deposits, and the 2022 tightening on unsecured lending and partner funding hurt a model that lent at about 18% while borrowing at 12 to 15%, per one opinion piece[^78] <span class="badge unconfirmed">Unconfirmed</span>. Slice completed its merger with North East Small Finance Bank on 28 October 2024, after buying a 5% stake in September 2022 for $3.4 million[^79].
+**Thesis.** Slice began as a student and young-professional credit product, then built a credit card, UPI and loans. It could not take deposits, and the 2022 tightening on unsecured lending and partner funding hurt a model that lent at about 18% while borrowing at 12 to 15%, per one opinion piece[^78]. Slice completed its merger with North East Small Finance Bank on 28 October 2024, after buying a 5% stake in September 2022 for $3.4 million[^79].
 
 **Numbers.**
 
@@ -387,7 +387,7 @@ steps:
 Affects: Navi, Jupiter and Fi (fintechs with partner banks now face a rival that owns the licence), HDFC and ICICI (savings and card for young users), PhonePe and Paytm (UPI user competition).
 :::
 
-**Where it leaks.** Asset quality is the leak: 4.36% gross NPA on a loan book up 55% means a seasoned book has not yet been tested[^80]. Cost is another: one opinion piece reports a cost-to-income ratio of 83.43% for nine months of FY26[^78] <span class="badge unconfirmed">Unconfirmed</span>. The research could not find RBI actions on Slice beyond CEO approval and the merger approval.
+**Where it leaks.** Asset quality is the leak: 4.36% gross NPA on a loan book up 55% means a seasoned book has not yet been tested[^80]. Cost is another: one opinion piece reports a cost-to-income ratio of 83.43% for nine months of FY26[^78]. The research could not find RBI actions on Slice beyond CEO approval and the merger approval.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Deposit growth against the 94.7% share held in CASA and retail term deposits[^80]; NPA trend; card growth under RBI card rules; any listing or new funding (nothing confirmed).
@@ -422,7 +422,7 @@ Affects: Navi, Jupiter and Fi (fintechs with partner banks now face a rival that
 | Navi General Insurance gross premium | INR 129.13 Cr, 0.04% share | FY26 |[^90] |
 | Prosus investment | USD 100M, first institutional round; CCI cleared | 19 Aug 2026; 31 Oct 2026 |[^91][^92] |
 
-Sources differ on several lines. Inc42 puts the FY26 lending book at INR 13,138 Cr and total AUM at INR 19,740 Cr, while the Jun 2026 group AUM above is INR 23,440 Cr; these are different dates and bases <span class="badge unconfirmed">Unconfirmed</span>. Navi's UPI share was 3.5% in the Inc42 piece (Sep 2026) and about 4.8% by calculation on the NPCI-based tally for Sep 2026 <span class="badge unconfirmed">Unconfirmed</span>. An aggregator page shows Navi Mutual Fund at INR 9,944 Cr AUM on 30 Sep 2026 and has internal errors, so treat it as unconfirmed[^93] <span class="badge unconfirmed">Unconfirmed</span>.
+Sources differ on several lines. Inc42 puts the FY26 lending book at INR 13,138 Cr and total AUM at INR 19,740 Cr, while the Jun 2026 group AUM above is INR 23,440 Cr; these are different dates and bases. Navi's UPI share was 3.5% in the Inc42 piece (Sep 2026) and about 4.8% by calculation on the NPCI-based tally for Sep 2026. An aggregator page shows Navi Mutual Fund at INR 9,944 Cr AUM on 30 Sep 2026 and has internal errors, so treat it as unconfirmed[^93].
 
 **How it makes money.** Interest and fees on personal loans, mostly unsecured and digital, carry the P&L. Finance cost was INR 1,123 Cr and impairment INR 408 Cr in FY26, so lending margin is what pays for everything else[^18]. UPI itself earns no merchant fee, so it is a cost of acquiring borrowers, paid in cashback and rewards. A credit line on UPI with Karnataka Bank went live for select users in Aug 2024; interchange on it was expected at 1% to 1.2% but was not yet set then[^94]. Insurance premium and fund fees are small beside lending.
 
@@ -461,7 +461,7 @@ Leadership: Sachin Bansal is executive chairman since Feb 2025, Rajiv Naresh is 
 **Where it leaks.** Profit sits in one product: loans are 92% of AUM, and the group still lost INR 466 Cr in FY26 while Navi Finserv alone made INR 199 Cr in a single quarter, which implies UPI, insurance and the fund cost more than they earn (an inference)[^18]. The Oct 2024 curb shows that a pricing complaint can halt disbursals for six weeks. Insurance is small, at 0.04% of premium[^90]. Borrowers who see a loan push inside a payments app may read it as bait, and collections quality hurts trust.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** The IPO filing; UPI credit line and Reserve Pay; share of borrowers who first came through UPI; and whether the group stays profitable once the Prosus money lets it grow faster. No public source checked shows a Navi credit card or an ads platform, so treat both as interview scenarios, not products <span class="badge unconfirmed">Unconfirmed</span>.
+**Bets to watch.** The IPO filing; UPI credit line and Reserve Pay; share of borrowers who first came through UPI; and whether the group stays profitable once the Prosus money lets it grow faster. No public source checked shows a Navi credit card or an ads platform, so treat both as interview scenarios, not products.
 :::
 
 **Metric tree.** North star: monthly active borrowers repaying on time. Inputs: UPI monthly transacting users, share of users shown an offer, offer-to-disbursal conversion, average ticket, repeat-loan rate. Guardrails: 30+ days past due, credit cost, complaint rate to the RBI, and APR spread against cost of funds.
@@ -490,7 +490,7 @@ Leadership: Sachin Bansal is executive chairman since Feb 2025, Rajiv Naresh is 
 | Average ticket; unsecured share | INR 60,000; about 90% unsecured | 2026 |[^105] |
 | Repayment on time; collectors | 93.5% on time; 1,800 in-house collections staff | FY26 |[^105] |
 
-The two FY25 profit lines disagree by a factor of two, and revenue differs by four times. One is probably a standalone entity and the other a group view, but neither article says so <span class="badge unconfirmed">Unconfirmed</span>. Ask for the filing before quoting profit in a room.
+The two FY25 profit lines disagree by a factor of two, and revenue differs by four times. One is probably a standalone entity and the other a group view, but neither article says so uncertain. Ask for the filing before quoting profit in a room.
 
 **How it makes money.** Interest and processing fees on short, small loans; the co-lending banks and NBFCs hold part of the book, which lowers capital use and shares risk. About 70% of users are salaried[^105]. Marketing is partly free: about 70,000 daily downloads, nearly half from word of mouth, plus partnerships with PhonePe, Paytm, Airtel and Tata Digital.
 
@@ -519,10 +519,10 @@ steps:
 - 1 Nov 2025: RBI rules for lending service providers working with several lenders took effect[^106].
 - 15 Jun 2025: the directory of digital lending apps (DLA) on the RBI portal became live; 8 May 2025 is the date the Directions were issued[^107].
 
-No DRHP filing was found as of 15 Nov 2026, and the Inc42 IPO tracker view the research read did not list KreditBee <span class="badge unconfirmed">Unconfirmed</span>. Affects: Navi, Bajaj Finance, Fibe, Moneyview and Kissht in personal loans.
+No DRHP filing was found as of 15 Nov 2026, and the Inc42 IPO tracker view the research read did not list KreditBee. Affects: Navi, Bajaj Finance, Fibe, Moneyview and Kissht in personal loans.
 :::
 
-**Where it leaks.** The digital lending rules mean the lender, not the app, owns the loan, the Key Fact Statement and the money flow. Under the 2025 Directions, loans are paid straight into the borrower's bank account, repayments go to the lender, and the app must be listed with the RBI[^106][^107]. A default guarantee from an app partner is capped at 5% of the covered portfolio (a law-firm summary; verify against the RBI text) <span class="badge unconfirmed">Unconfirmed</span>. Cooling-off is set by the lender's board, with a minimum of one day[^139]. For KreditBee that means thin margin on small tickets, collections cost, and a gap between "93.5% on time" and the 6.5% who are not. The research could not verify "FS Corp" as an entity; the sources checked name only KrazyBee Services <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** The digital lending rules mean the lender, not the app, owns the loan, the Key Fact Statement and the money flow. Under the 2025 Directions, loans are paid straight into the borrower's bank account, repayments go to the lender, and the app must be listed with the RBI[^106][^107]. A default guarantee from an app partner is capped at 5% of the covered portfolio (a law-firm summary; verify against the RBI text). Cooling-off is set by the lender's board, with a minimum of one day[^139]. For KreditBee that means thin margin on small tickets, collections cost, and a gap between "93.5% on time" and the 6.5% who are not. The research could not verify "FS Corp" as an entity; the sources checked name only KrazyBee Services.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** The IPO filing, the NBFC-tech merger approval, secured lending share, and the stated goal of a small finance bank licence within five years[^105].
@@ -540,7 +540,7 @@ No DRHP filing was found as of 15 Nov 2026, and the Inc42 IPO tracker view the r
 
 **Bajaj Finserv is a holding company whose value is Bajaj Finance, India's largest consumer-EMI lender, with insurance now fully its own after the Allianz exit and a regulator ban in 2023 that showed how much of its growth sits in one product.**
 
-**Thesis.** Bajaj Finserv (Pune) owns about 52.49% of Bajaj Finance, plus Bajaj Life and Bajaj General insurance, Bajaj Finserv Direct (Bajaj Markets), an AMC and a health arm[^109][^110]. Bajaj Finance sells EMI at the shop counter and online, then cross-sells loans, deposits and cards to those customers. Second-source note: the figures here come from a Wikipedia summary and one news report, not the company filing, which the research could not open <span class="badge unconfirmed">Unconfirmed</span>.
+**Thesis.** Bajaj Finserv (Pune) owns about 52.49% of Bajaj Finance, plus Bajaj Life and Bajaj General insurance, Bajaj Finserv Direct (Bajaj Markets), an AMC and a health arm[^109][^110]. Bajaj Finance sells EMI at the shop counter and online, then cross-sells loans, deposits and cards to those customers. Second-source note: the figures here come from a Wikipedia summary and one news report, not the company filing, which the research could not open.
 
 **Numbers.**
 
@@ -548,12 +548,12 @@ No DRHP filing was found as of 15 Nov 2026, and the Inc42 IPO tracker view the r
 |---|---|---|---|
 | Bajaj Finance AUM | INR 5.47 lakh Cr, up 24% | Jun 2026 |[^109] |
 | Bajaj Finance customers | about 124M | Jun 2026 |[^109] |
-| Bajaj Finance Q1 FY27 net profit | INR 6,081 Cr (up 28%); the page also cites INR 5,346 Cr (up 29%) | Q1 FY27 |[^109] <span class="badge unconfirmed">Unconfirmed</span> |
+| Bajaj Finance Q1 FY27 net profit | INR 6,081 Cr (up 28%); the page also cites INR 5,346 Cr (up 29%) | Q1 FY27 |[^109] |
 | Bajaj Finserv Q2 FY26 consolidated profit and income | INR 2,244 Cr (up 8%); INR 37,403 Cr (up 11%) | Q2 FY26 (11 Nov 2025) |[^111] |
 | Allianz stake purchase | INR 10,400 Cr (life); INR 13,780 Cr (general) | 2025 |[^110] |
 | AI use cases planned; AI-led loans | about 300 in FY27; INR 517 Cr incremental loans in the Jun quarter | Jul 2026 |[^109] |
 
-The research could not find Bajaj Finance or Bajaj Finserv Q2 FY27 (Jul to Sep 2026) results in any source checked; Q2 FY26 was reported on 11 Nov 2025, so FY27 may be out or due within days <span class="badge unconfirmed">Unconfirmed</span>. The Wikipedia page itself conflicts on the date of the Allianz exit (Jan 2026 versus 12 Mar 2026) <span class="badge unconfirmed">Unconfirmed</span>.
+The research could not find Bajaj Finance or Bajaj Finserv Q2 FY27 (Jul to Sep 2026) results in any source checked; Q2 FY26 was reported on 11 Nov 2025, so FY27 may be out or due within days. The Wikipedia page itself conflicts on the date of the Allianz exit (Jan 2026 versus 12 Mar 2026).
 
 **How it makes money.** Net interest margin on consumer, SME and rural loans, fees and commissions, and in the group, insurance premium (INR 15,936 Cr in Q2 FY26 alongside INR 19,599 Cr of interest income)[^111]. Merchants and brands subsidise part of the EMI cost, a common structure for no-cost EMI (assumption, not sourced here).
 
@@ -577,7 +577,7 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - Jul 2026: plan for about 300 AI use cases in FY27; INR 517 Cr of incremental loans in Q1 from AI outputs[^109].
-- 12 Mar 2026 or Jan 2026: Allianz fully exited Bajaj Life and Bajaj General; the sources conflict[^110] <span class="badge unconfirmed">Unconfirmed</span>.
+- 12 Mar 2026 or Jan 2026: Allianz fully exited Bajaj Life and Bajaj General; the sources conflict[^110].
 - 2025: Bajaj Finance launched an Airtel co-branded Insta EMI card, after ending earlier partnerships in Dec 2024[^109].
 - May 2024: Bajaj Finance disclosed that the RBI had lifted its Nov 2023 curb on sanctioning and distributing loans through eCOM and Insta EMI Card[^109].
 - Nov 2023: RBI barred Bajaj Finance from sanctioning loans under those two products, for not issuing Key Fact Statements on them and for deficient statements on its other digital loans[^140].
@@ -585,7 +585,7 @@ steps:
 Affects: Flipkart and Amazon (EMI and Pay Later at checkout), Paytm and PhonePe (distribution), Myntra and Nykaa (BNPL).
 :::
 
-**Where it leaks.** Concentration is the weak point: the 2023 ban showed that two products can halt growth at a stroke. Another leak is the EMI itself: a user buying at the counter sees a limit, not the total cost, and rejected offers drive complaints. Insurance and wealth sit behind the app but are not what customers open it for. The Bajaj Finserv site lists loans, fixed deposits, credit card, Insta EMI Card and insurance on its page, but the research could not verify a wallet or app usage figure <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** Concentration is the weak point: the 2023 ban showed that two products can halt growth at a stroke. Another leak is the EMI itself: a user buying at the counter sees a limit, not the total cost, and rejected offers drive complaints. Insurance and wealth sit behind the app but are not what customers open it for. The Bajaj Finserv site lists loans, fixed deposits, credit card, Insta EMI Card and insurance on its page, but the research could not verify a wallet or app usage figure.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Q2 FY27 numbers, AI-driven underwriting claims, the Airtel card, Bajaj Finserv AMC (SEBI registration March 2023) and Bajaj Housing Finance, which listed in 2024[^110][^109].
@@ -615,7 +615,7 @@ Affects: Flipkart and Amazon (EMI and Pay Later at checkout), Paytm and PhonePe 
 | Fees | debit card INR 299 + GST; annual fee INR 299 + GST; forex 3.5% | undated, site |[^113] |
 | Health Super Top-Up | up to INR 25 lakh cover, from about INR 498 a month | undated, site |[^113] |
 
-These are the company's own claims on its homepage and FAQ; the page is internally inconsistent on cashback (shopping cashback shown as 50% and 25% on one line and up to 10% in the FAQ)[^113]. A search turned up no dated funding, revenue or loss figure in a source checked, so this page gives none <span class="badge unconfirmed">Unconfirmed</span>. Anything dated about Jupiter (funding rounds, Fi's closure, layoffs) is not verified in this build; do not quote it.
+These are the company's own claims on its homepage and FAQ; the page is internally inconsistent on cashback (shopping cashback shown as 50% and 25% on one line and up to 10% in the FAQ)[^113]. A search turned up no dated funding, revenue or loss figure in a source checked, so this page gives none. Anything dated about Jupiter (funding rounds, Fi's closure, layoffs) is not verified in this build; do not quote it.
 
 **How it makes money.** Nearly all through partners: a revenue share on deposits and cards, interchange on spend (assumption), lending fees from the NBFCs Amica Finance and Kisetsu Saison Finance, insurance and fund commissions, and fee income (the card and maintenance fees above)[^113]. Digital gold is sold with MMTC-PAMP.
 
@@ -675,7 +675,7 @@ Affects: Federal Bank (distribution), CSB Bank (cards), RuPay (credit on UPI), a
 | FY2026 revenue guidance | USD 2.792B to 2.802B | raised 4 Nov 2026 |[^26] |
 | Year-ago members; ARPAM | 9.1M; USD 245 | Q3 2025 (5 Nov 2025) |[^116] |
 
-Payments revenue was about 62% of revenue (calculated, 444 over 718). The release says payments revenue rests on interchange fees but does not label the whole line as interchange[^26]. The share was about 67% a year earlier (calculated, 363 over 543.5), so the mix is moving toward lending[^116]. IPO net proceeds were USD 771.2M for the nine months to September 2025 (the IPO was in June 2025 <span class="badge unconfirmed">Unconfirmed</span>)[^116].
+Payments revenue was about 62% of revenue (calculated, 444 over 718). The release says payments revenue rests on interchange fees but does not label the whole line as interchange[^26]. The share was about 67% a year earlier (calculated, 363 over 543.5), so the mix is moving toward lending[^116]. IPO net proceeds were USD 771.2M for the nine months to September 2025 (the IPO was in June 2025)[^116].
 
 **How it makes money.** Interchange is a small percentage of each card purchase, paid by the merchant side, which is why spend per member matters. Platform-related revenue is led by MyPay (a paycheck advance, with annualised revenue above USD 500M) and Instant Loans (annualised revenue above USD 115M)[^26]. SpotMe, Chime's fee-free overdraft style feature, is grouped with these in lending volume: Chime says SpotMe, MyPay and Instant Loans together originated USD 50B annualised in Q3[^114]. Chime does not split SpotMe revenue in anything the research opened.
 
@@ -730,13 +730,13 @@ steps:
 | Retail customers; business customers | 68.3M, up 30%; 767,000, up 33% | end 2025 |[^119][^120] |
 | Customer balances | GBP 50.2B, up 66% | end 2025 |[^119] |
 | Loan book | GBP 2.2B, up 120% | end 2025 |[^119] |
-| Retail customers (latest) | more than 80M in over 40 countries | 5 Nov 2026 |[^121] <span class="badge unconfirmed">Unconfirmed</span> |
-| Valuation | USD 115B (secondary), up about 53% from USD 75B | 4 Nov 2026 |[^121] <span class="badge unconfirmed">Unconfirmed</span> |
-| Business share of gross profit | about 20% | Nov 2026 |[^121] <span class="badge unconfirmed">Unconfirmed</span> |
+| Retail customers (latest) | more than 80M in over 40 countries | 5 Nov 2026 |[^121] |
+| Valuation | USD 115B (secondary), up about 53% from USD 75B | 4 Nov 2026 |[^121] |
+| Business share of gross profit | about 20% | Nov 2026 |[^121] |
 
 Customer counts differ by date and page: 70M plus in the 5 March 2026 release, 75M plus on the 2025 report page, and 80M plus in November[^122][^123]. The report page shows a lending figure in USD (2.9B) that is an illustrative conversion of the GBP number, per the page.
 
-**How it makes money.** Revenue comes from customer fees (paid plans, card, FX, trading and wealth), interchange, and a growing lending book; Euronews credits higher customer fees and new lending products for the 46% growth[^119]. Paid-plan customers grew 42% and Revolut Business has over 750K companies[^123]. The research did not find a line-by-line revenue split in a page checked <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** Revenue comes from customer fees (paid plans, card, FX, trading and wealth), interchange, and a growing lending book; Euronews credits higher customer fees and new lending products for the 46% growth[^119]. Paid-plan customers grew 42% and Revolut Business has over 750K companies[^123]. The research did not find a line-by-line revenue split in a page checked.
 
 **Users and jobs.** A traveller wants no-markup FX and a card that works abroad. A young professional wants saving, investing and splitting bills in one app. A small business wants invoices, cards and multi-currency accounts. An expat wants a local account in a new country before the move.
 
@@ -757,9 +757,9 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 4 Nov 2026: secondary share sale at USD 115B with Glade Brook, Coatue, Durable, T. Rowe Price and Baillie Gifford; conditional OCC approval for a US national bank, with launch planned for the first half of 2027 pending final approval[^121] <span class="badge unconfirmed">Unconfirmed</span>.
+- 4 Nov 2026: secondary share sale at USD 115B with Glade Brook, Coatue, Durable, T. Rowe Price and Baillie Gifford; conditional OCC approval for a US national bank, with launch planned for the first half of 2027 pending final approval[^121].
 - 28 Jul 2026: S&P says Revolut must grow its balance sheet to compete with banks, with a GBP 10B five-year investment plan[^124].
-- 21 Apr 2026: India beta for 450,000 wait-list users, a goal of 20M Indian customers by 2030, and an IPO not before 2028 (CEO view)[^125] <span class="badge unconfirmed">Unconfirmed</span>. India regulatory status was not stated in that article.
+- 21 Apr 2026: India beta for 450,000 wait-list users, a goal of 20M Indian customers by 2030, and an IPO not before 2028 (CEO view)[^125]. India regulatory status was not stated in that article.
 - 5 Mar 2026: applied to the OCC and FDIC for "Revolut Bank US, N.A."; named Cetin Duransoy US CEO[^122].
 - Mar 2026: full UK banking licence from the PRA, with current accounts rolling to a small number of UK customers first[^120].
 :::
@@ -797,7 +797,7 @@ steps:
 | NPL 15 to 90 days; over 90 days | 4.9%; 7.3% | Q3 2026 |[^29] |
 | Year-ago: customers; net income; NPL over 90 days | 127M; USD 782.7M; 6.8% | Q3 2025 |[^126][^127] |
 
-ARPAC over cost to serve is about 16 times (calculated, 17.7 over 1.1). Growth rates in the release are FX neutral, so they will not match a straight reading of reported dollars[^29]. The only second source checked for Q3 2026 scale is Nubank's own newsletter, which says over 140M customers and USD 1B quarterly profit[^128] <span class="badge unconfirmed">Unconfirmed</span>.
+ARPAC over cost to serve is about 16 times (calculated, 17.7 over 1.1). Growth rates in the release are FX neutral, so they will not match a straight reading of reported dollars[^29]. The only second source checked for Q3 2026 scale is Nubank's own newsletter, which says over 140M customers and USD 1B quarterly profit[^128].
 
 **How it makes money.** Net interest income from cards and unsecured loans is the largest line: cards were USD 27.2B of the USD 41.6B book. Customer deposits (USD 47.5B) fund lending cheaply. Fees come from interchange, investments and insurance. The efficiency ratio of 19.3% and FY2026 guidance of 19% to 19.5% show how little it spends to run the business[^29].
 
@@ -822,7 +822,7 @@ steps:
 **Recent moves.**
 - 12 Nov 2026: Q3 results. First quarter as a bank in Mexico added 870K customers; Croma launched in late July for Super Core customers; NuCoin relaunched with 6.7M sign-ups[^29].
 - 15 Oct 2026: Nu Global went live, a stablecoin-based multi-currency account serving customers in 37 countries[^29].
-- 10 Sep 2026: Nu US launched with a 3.5% APY account, through partner Lead Bank (Nu says in the US it is not a bank)[^29][^129]. The research could not confirm the US national bank charter status from a page checked <span class="badge unconfirmed">Unconfirmed</span>.
+- 10 Sep 2026: Nu US launched with a 3.5% APY account, through partner Lead Bank (Nu says in the US it is not a bank)[^29][^129]. The research could not confirm the US national bank charter status from a page checked.
 - 2026 to 2030: USD 1.5B planned investment in Colombia, per the CEO in Nu's newsletter[^128]. Affects Navi and Slice as a template for a low-cost card-and-loan stack.
 :::
 
@@ -861,7 +861,7 @@ steps:
 
 Domestic Card now includes Brex and the legacy corporate card product from Q2 2026, so year-on-year comparisons mix two sets of businesses[^132]. Card net interest income was about 78% of card revenue (calculated, 9,005 over 11,480).
 
-**How it makes money.** Interest on balances carried by cardholders is the main profit, which is why a 8.41% NIM is so high. Interchange and, with Discover, network fees add fee income, and deposits (USD 480.7B) fund much of the lending cheaply. Credit cost sits between the two: the 3.98% charge-off rate and reserve releases swing profit. Marketing was USD 1,594M in the quarter, a measure of how much it spends to find customers[^25] <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** Interest on balances carried by cardholders is the main profit, which is why a 8.41% NIM is so high. Interchange and, with Discover, network fees add fee income, and deposits (USD 480.7B) fund much of the lending cheaply. Credit cost sits between the two: the 3.98% charge-off rate and reserve releases swing profit. Marketing was USD 1,594M in the quarter, a measure of how much it spends to find customers[^25].
 
 **Users and jobs.** A first-time card user wants a card that approves them and builds credit. A frequent traveller wants a premium card (Venture X). A small firm wants a corporate card, which Brex now adds. A car buyer wants a pre-approved rate before visiting a dealer.
 
@@ -884,7 +884,7 @@ steps:
 **Recent moves.**
 - 20 Oct 2026: Q3 results. CEO Richard Fairbank said the Discover integration "continues to go well" and synergies are being delivered[^131].
 - 22 Jul 2026: about 25M debit cards moved to the Discover network, credit card tests under way, and the Discover back book converting in waves from July, October and January; USD 2.5B synergy target by the second half of 2027[^134].
-- 7 Apr 2026: Brex acquisition closed for USD 4.5B per a third-party analysis[^25] <span class="badge unconfirmed">Unconfirmed</span>.
+- 7 Apr 2026: Brex acquisition closed for USD 4.5B per a third-party analysis[^25].
 - May 2025: the Discover merger closed[^134].
 :::
 
@@ -906,13 +906,13 @@ steps:
 
 **Niyo.** Niyo is a Bengaluru travel-money app for students and international travellers: a zero forex markup card built with DCB Bank, SBM Bank and Visa, plus remittances, forex cash, eSIMs and travel insurance[^16]. It earns mostly from network partner services, ₹132.4 crore of ₹187.6 crore gross service revenue in FY26 (same source). Revenue from operations rose 80.1% to ₹158 crore and the net loss narrowed 58.1% to ₹32.6 crore, reported 2 Oct 2026 (same source). Leak: marketing spend rose 215.5% (same source), so growth is still bought, and no customer count is disclosed. Why it matters: Niyo shows the neobank survivor path, a narrow niche with partner banks. Compare it with Fi, which shut its banking in 2026, and with Jupiter and Slice.
 
-**Paisabazaar.** Paisabazaar is the loan and card marketplace inside PB Fintech, the Policybazaar parent. It earns distribution commission from lenders and card issuers (assumption on mix) and is not a lender itself. In the September 2026 quarter its loan disbursals were ₹4,739 crore against ₹8,570 crore a year earlier[^22]. The article calls that a fall of about 80%; the two numbers imply about 45% (calculated), so treat the headline as unreconciled <span class="badge unconfirmed">Unconfirmed</span>. Leak: marketplace volume depends on lenders' appetite for unsecured loans, and that appetite has shrunk. Why it matters: Paisabazaar is the lead source for banks, NBFCs and Bajaj, and it competes with KreditBee-style apps for the same borrower.
+**Paisabazaar.** Paisabazaar is the loan and card marketplace inside PB Fintech, the Policybazaar parent. It earns distribution commission from lenders and card issuers (assumption on mix) and is not a lender itself. In the September 2026 quarter its loan disbursals were ₹4,739 crore against ₹8,570 crore a year earlier[^22]. The article calls that a fall of about 80%; the two numbers imply about 45% (calculated), so treat the headline as unreconciled. Leak: marketplace volume depends on lenders' appetite for unsecured loans, and that appetite has shrunk. Why it matters: Paisabazaar is the lead source for banks, NBFCs and Bajaj, and it competes with KreditBee-style apps for the same borrower.
 
 **Lendingkart.** Lendingkart is an MSME lender, now under Fullerton Financial Holdings, which took it over and replaced leadership; the CEO is Prashant Prakash Joshi[^23]. It earns interest and fees on short-term business loans, using cash-flow and GST-style data for underwriting (assumption). In the June 2026 quarter, operating revenue fell 55% to ₹52.7 crore and the loss narrowed 62% to ₹32.4 crore (same source). Leak: it moved stressed loans of ₹94.7 crore principal to an asset reconstruction company for ₹2 crore (same source), a sign of how bad the small-business book went. Why it matters: it is the cautionary case for fintech MSME lending, relevant to Razorpay Capital and PhonePe merchant loans.
 
 **OneCard.** OneCard is a metal credit card from FPL Technologies, issued with partner banks IDFC First, Federal Bank and SBM Bank, aimed at first-time card users[^13]. It earns interchange, fees and interest share (assumption on split). FY25 operating revenue was ₹1,878 crore, up 32%, with a loss of ₹297.5 crore, down 26% (same source). Leak: the RBI reportedly asked partner banks to halt new co-branded issuance (same source); an April 2026 report says an RBI-appointed firm is running a unified audit and issuance may restart[^14]. Why it matters: it is the live test of the co-brand model that Uni, Jupiter and Swiggy or Flipkart cards use.
 
-**Axis Bank.** Axis is a large Indian private bank that took over Citi's India consumer business, which made it a bigger card issuer <span class="badge unconfirmed">Unconfirmed</span>. It earns net interest income plus card and fee income. Q2 FY27 (reported 17 Oct 2026): net profit ₹7,003 crore, up 38%; NII ₹15,371 crore; NIM 3.36%; advances up 23%[^1]. Its CFO said Citi integration is complete, but the report mislabels some periods[^138] <span class="badge unconfirmed">Unconfirmed</span>. Leak: NIM is falling as it borrows through FCNR(B) deposits. Why it matters: Axis issues the Flipkart co-brand card, so its card rules and rewards decide how Flipkart's checkout credit works.
+**Axis Bank.** Axis is a large Indian private bank that took over Citi's India consumer business, which made it a bigger card issuer. It earns net interest income plus card and fee income. Q2 FY27 (reported 17 Oct 2026): net profit ₹7,003 crore, up 38%; NII ₹15,371 crore; NIM 3.36%; advances up 23%[^1]. Its CFO said Citi integration is complete, but the report mislabels some periods[^138]. Leak: NIM is falling as it borrows through FCNR(B) deposits. Why it matters: Axis issues the Flipkart co-brand card, so its card rules and rewards decide how Flipkart's checkout credit works.
 
 **IDFC First.** IDFC First is a private bank that grew from infrastructure lending into consumer banking, with over 40 million customers at 30 Sep 2026[^9]. It earns net interest income on retail loans and cards, and is one of the issuing banks behind OneCard[^13]. Q2 FY27 profit was ₹1,045 crore, up 196.5%; deposits ₹3,48,583 crore, up 25.9%; S&P assigned BBB- (same source). Leak: its gross NPA of 1.32% is higher than HDFC Bank's 1.11%[^10][^3]. Why it matters: it is the bank that fintechs use as a card partner, so its RBI risk is theirs.
 
@@ -922,7 +922,7 @@ steps:
 
 **Zest.** ZestMoney was a BNPL lender, valued at about $450 million at peak. It announced its shutdown on 5 Dec 2023 and laid off all 150 staff[^24]. It split bills into three 0% instalments and earned from lender and merchant fees (assumption); FY22 loss was ₹398.8 crore on ₹145 crore revenue (same source). Why it matters: ZestMoney's failure after a failed PhonePe deal is the BNPL default-risk case, the same shape as the Flipkart BNPL question in BTC-HB26.
 
-**Uni Cards.** Uni sells the Pay 1/3rd card: each purchase splits into three monthly parts with no interest if paid on time, issued with RBL Bank and SBM Bank[^15]. It earns merchant and interchange fees and lender revenue (same source). A March 2026 report says it was raising about $18 million at about $95 million post-money, a fall of over 70%, and issued over 40,000 cards a month (same source) <span class="badge unconfirmed">Unconfirmed</span>. Revenue and loss figures differ across sources (same source). Leak: low-ticket, new-to-credit users carry default risk, and RBI scrutiny of co-brand cards (see OneCard) hits its issuing model. Why it matters: it is the live BNPL-on-a-card rival to Flipkart Pay Later and Slice.
+**Uni Cards.** Uni sells the Pay 1/3rd card: each purchase splits into three monthly parts with no interest if paid on time, issued with RBL Bank and SBM Bank[^15]. It earns merchant and interchange fees and lender revenue (same source). A March 2026 report says it was raising about $18 million at about $95 million post-money, a fall of over 70%, and issued over 40,000 cards a month (same source). Revenue and loss figures differ across sources (same source). Leak: low-ticket, new-to-credit users carry default risk, and RBI scrutiny of co-brand cards (see OneCard) hits its issuing model. Why it matters: it is the live BNPL-on-a-card rival to Flipkart Pay Later and Slice.
 
 
 ::: sources
@@ -934,7 +934,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 126 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 45 items in this module
 As of: 16 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, devices]
 Part of the [Devices, hardware and wearables](#i21-devices-hardware-wearables) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -233,7 +233,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* Samsung's mobile and networks unit lost KRW 0.6 trillion in Q3 2026, so it has a reason to look for revenue per phone.[^16] India fell about 26 percent to 35.8 million units, with Samsung first at 6.7 million.[^17] India's pre-install order for a state app was withdrawn on 3 Dec 2025 after a backlash.[^18]
 - *Strong looks like.* A clear stance on where not to bundle. Trap: ignoring the trust cost of bloatware.
 
-**B5. Design Alexa for housewives (Design).** BTC Handbook 2026 p.129[^19], BrowserStack, APM, R2, as reported.[^19] <span class="badge unconfirmed">Unconfirmed</span>
+**B5. Design Alexa for housewives (Design).** BTC Handbook 2026 p.129[^19], BrowserStack, APM, R2, as reported.[^19]
 - *Asked.* Design Alexa for housewives. The interviewer wanted the thinking process and pushed for "something crazy for moonshot" solutions.
 - *Structure.* Drop the label and pick a real user (a homemaker running a joint household in a Tier 2 city), map the day, find a voice-friendly pain (hands busy, many tasks), choose one core feature, then a moonshot, then metric and risk.
 - *Bring.* Amazon says 97 percent of devices it has ever shipped can run Alexa+ and users doubled conversation activity.[^20][^21] Assumption: Hindi and a shared-device voice profile matter most in India.
@@ -251,7 +251,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* India phone shipments fell about 20 to 26 percent in Q3 2026 and sub-Rs 20,000 phones fell 47 percent.[^26][^17] Offline share was 57 percent of 2025 units, so online is the smaller channel.[^27]
 - *Strong looks like.* Separate a market fall from a share loss first. Trap: blaming the app.
 
-**B8. Guesstimate: iPhones in Chennai (Guesstimate).** BTC Handbook 2026 p.135[^25], Media.net, APM, R1, as reported.[^25] <span class="badge unconfirmed">Unconfirmed</span>
+**B8. Guesstimate: iPhones in Chennai (Guesstimate).** BTC Handbook 2026 p.135[^25], Media.net, APM, R1, as reported.[^25]
 - *Asked.* Estimate the number of iPhones in Chennai. The page does not say whether this meant owned or sold in a year; ask.
 - *Structure.* Clarify stock or yearly sales, then population, share who own a smartphone, share on iPhone, tier by income, and sanity check against India's total.
 - *Bring.* Apple shipped about 14 million iPhones in India in 2025, about 10 percent of units and 29 percent of value, so the iPhone share by value is far above the share by units.[^27] Assumption: Chennai skews above the India average in affluence.
@@ -317,7 +317,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **Drill 4, strategy, 10 minutes.** Dev, 31, in Hyderabad, is choosing between a Pixel 11 at Rs 89,999 and an iPhone. Pixel India shipments rose 68% from a small base. Should Google push Pixel hard in India?
 
 - *Think.* Pixel is a Gemini channel, not a profit line, and India is a premium market where Apple holds about 29% of value (IDC, 2025)[^27].
-- *Facts to use.* Pixel is growing fastest above Rs 45,000, but Alphabet reports no Pixel line. Nikkei says Pixel production moves outside China by 2027, using India.[^41][^42] <span class="badge unconfirmed">Unconfirmed</span>
+- *Facts to use.* Pixel is growing fastest above Rs 45,000, but Alphabet reports no Pixel line. Nikkei says Pixel production moves outside China by 2027, using India.[^41][^42]
 - *Breakdown.* Value = Gemini users gained + Google One attach + Android loyalty, minus channel cost.
 
 **Cross-apply 1, with [healthcare](#i19-healthcare-pharma).** Apple says hypertension alerts on Watch Series 12 and Ultra 4 reach India in 2027 after more clearances, while Whoop's blood-pressure feature drew an FDA warning that closed in June 2026 (17 Jun in one report, 24 Jun in another). What should a wearable PM do about a health feature that regulators have not cleared? India's medical devices rules follow declared medical purpose, so an alert or an ECG claim needs a licence (the [healthcare](#i19-healthcare-pharma) brief has the health-data rules).[^43][^37][^44]
@@ -332,7 +332,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **E-commerce marketplaces ([e-commerce](#i03-ecommerce-marketplaces)).** Amazon wants Alexa for Shopping to be the main shopping agent, and its users spend 50% more, which pressures Flipkart; online was 43% of India phone units in 2025.[^47][^27]
 - **Consumer AI ([consumer AI](#i10-consumer-ai)).** Evans's view that the model is a commodity under the feature fits Apple renting Gemini and Alexa+ built on Amazon's own models.[^48]
 - **Google ([Google ecosystem](#i07-google-ecosystem)).** Pixel is a Gemini and Android channel inside a reporting line that does not name it; Pichai framed agents as a layer across products.[^49]
-- **Telecom ([telecom and super apps](#i24-telecom-super-apps)).** 5G was 88% of 2025 India smartphone shipments, so operators' upgrade pool is mostly 5G handsets; a dated 2026 Jio feature-phone figure was not opened.[^50] ` <span class="badge unconfirmed">Unconfirmed</span>`
+- **Telecom ([telecom and super apps](#i24-telecom-super-apps)).** 5G was 88% of 2025 India smartphone shipments, so operators' upgrade pool is mostly 5G handsets; a dated 2026 Jio feature-phone figure was not opened.[^50]
 - **Retail and supply chain ([retail and FMCG](#i23-retail-fmcg-supply-chain)).** Memory is the shared shock: Garmin stockpiles and prepays, Kalinowski advises pre-buying, and Counterpoint puts memory at 43% of a sub-US$ 200 phone's bill of materials.[^51][^52]
 - **Refurbished and resale ([retail and FMCG](#i23-retail-fmcg-supply-chain)).** Refurbished volumes rose 13% in H1 2026 while new phones fell about 11%, a trade-in and certified-pre-owned lever for any premium brand.[^35]
 
@@ -378,7 +378,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 43 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 20 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

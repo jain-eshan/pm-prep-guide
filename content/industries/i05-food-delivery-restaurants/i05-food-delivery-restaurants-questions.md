@@ -20,8 +20,7 @@ tags: [industry-playbook, food-delivery]
 Part of the [Food delivery and restaurants](#i05-food-delivery-restaurants) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers on this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -246,7 +245,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B5. A labelling system for Uber Eats items (design, taxonomy). Also Q17 in the bank.** BTC Handbook 2026 p.94[^15], listed in the Uber block, round 2, as reported.[^15]
 - *Asked.* Design the label taxonomy, the fields captured and the rules, with a vegan burger at McDonald's as the example.
 - *Structure.* Goal and users (diner, restaurant, search team). Entity model: item, variant, add-on. Label layers: dietary, allergen, cuisine, dish type, spice, portion. Source of truth: restaurant input with validation, plus model suggestions. Conflict rules (a vegan burger with cheese add-on). Metrics: search success, filter use, complaints on wrong labels.
-- *Bring.* Menu data is an onboarding problem more than an AI problem. Veg-marker rules not confirmed <span class="badge unconfirmed">Unconfirmed</span>. FSSAI licence and hygiene display advisory.[^16]
+- *Bring.* Menu data is an onboarding problem more than an AI problem. Veg-marker rules not confirmed. FSSAI licence and hygiene display advisory.[^16]
 - *Strong looks like.* Clear fields and rules for edge cases. Trap: a flat tag list with no precedence.
 
 **B6. A photo-evidence feature in Swiggy disputes (metrics, strategy). Also Q36 in the bank.** BTC Handbook 2026 p.94[^15], listed in the Uber block, round 2, as reported.[^15]
@@ -300,7 +299,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B14. Break-even pay for a Swiggy delivery agent (estimation). Also Q33 in the bank.** BTC Handbook 2026 p.131[^27], eGovernment Foundations, round 1 (APM), as reported.[^27]
 - *Asked.* How much must a delivery agent be paid to break even on costs?
 - *Structure.* Costs per day: fuel, vehicle wear, phone and data, insurance, platform and tax items. Convert to cost per hour. Hours worked and orders per hour. Break-even pay per order is cost per hour divided by orders per hour; add a living wage on top.
-- *Bring.* A search turned up no verified per-order rider pay figure <span class="badge unconfirmed">Unconfirmed</span>; label all numbers assumption. Rider time is the scarce resource at peak.[^1] GST of 18% applies to the delivery service.[^28]
+- *Bring.* A search turned up no verified per-order rider pay figure; label all numbers assumption. Rider time is the scarce resource at peak.[^1] GST of 18% applies to the delivery service.[^28]
 - *Strong looks like.* Bottom-up on one unit. Trap: ignoring idle time.
 
 **B15. Drop in Swiggy's ARPDAU (RCA). Also Q7 in the bank.** BTC Handbook 2026 p.135[^29], Media.net, round 3, as reported.[^29]
@@ -348,7 +347,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B22. Starbucks coffees sold in India per day (estimation).** BTC Handbook 2026 p.157[^38], Nium, round 2, as reported.[^38]
 - *Asked.* Estimate the number of coffees Starbucks sells in India per day.
 - *Structure.* Bottom-up: stores, customers per store per day, coffee share of orders. Cross-check top-down: urban café-goers times visit frequency times share. Peak versus average, weekday versus weekend.
-- *Bring.* Starbucks global base: 41,607 stores, comparable sales up 7.2% (Q4 FY26).[^39] India figures not found <span class="badge unconfirmed">Unconfirmed</span>; all India inputs are assumptions. Mobile ordering is a channel.
+- *Bring.* Starbucks global base: 41,607 stores, comparable sales up 7.2% (Q4 FY26).[^39] India figures not found; all India inputs are assumptions. Mobile ordering is a channel.
 - *Strong looks like.* The note on this round: be foolproof with clarifying questions. Trap: skipping the cross-check.
 
 **B23. PM at Zomato: "What should you do?" (design, open).** BTC Handbook 2026 p.158[^40], Razorpay, round 3, as reported.[^40]
@@ -360,7 +359,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B24. Swiggy delivery partners in Bangalore (estimation). Also Q32 in the bank.** BTC Handbook 2026 p.159, p.173[^42], Rupeek, round 1, as reported.[^43][^44]
 - *Asked.* How many Swiggy delivery partners are in Bangalore?
 - *Structure.* Demand side: city population to app users to orders a day (see B12), peak share, orders per rider per hour, hours worked. Riders needed at peak, then add part-timers and bench. Cross-check with Swiggy's national rider count.
-- *Bring.* Eternal reports 736,000 average monthly active partners, whether food only is unclear <span class="badge unconfirmed">Unconfirmed</span>.[^3] Evening is the binding constraint. City inputs are assumptions.
+- *Bring.* Eternal reports 736,000 average monthly active partners, whether food only is unclear.[^3] Evening is the binding constraint. City inputs are assumptions.
 - *Strong looks like.* The panel gave thinking time and listened. Trap: forgetting that riders work shifts, so active count is larger than concurrent count.
 
 **B25. Launch Zomato in a tier-2 city (GTM). Also Q28 in the bank.** BTC Handbook 2026 p.159, p.173[^42], Rupeek, round 1, as reported.[^43][^44]
@@ -482,7 +481,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 28 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 4 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

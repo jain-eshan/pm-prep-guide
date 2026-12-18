@@ -20,7 +20,7 @@ tags: [industry-playbook, fashion-beauty-and-d2c]
 Part of the [Fashion, beauty and D2C](#i06-fashion-beauty-d2c) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -218,7 +218,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B1. Quick-fashion profitability fell (RCA).** Also Q1 in the bank. BTC Handbook 2026 p.69[^1], Acko, round 1, as reported.[^1]
 - *Asked.* Profitability of a quick-fashion company has dropped in recent months. Why?
 - *Structure.* Clarify window, profit definition, cities. Build a per-order profit tree (revenue, product cost, last-mile, returns, store cost). Cut by city and store. Test fixed-cost absorption against margin. Name the likely leak, then the fix.
-- *Bring.* A fashion return costs about ₹200 to 280.[^2] Apparel returns run 25% to 35%, fit about half.[^3] <span class="badge unconfirmed">Unconfirmed</span>
+- *Bring.* A fashion return costs about ₹200 to 280.[^2] Apparel returns run 25% to 35%, fit about half.[^3]
 - *Strong looks like.* A tree before any guess. Trap: blaming discounts without checking orders per store.
 
 **B2. What you like about Myntra and what you would improve (Improve).** Also Q18 in the bank. BTC Handbook 2026 p.87[^4], Myntra, round 2, as reported.[^4]
@@ -260,7 +260,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B8. Why Myntra, and why fashion e-commerce (Behavioural).** Also Q36 in the bank. BTC Handbook 2026 pp.88 and 102[^8], Myntra, rounds 1 and 2, as reported.[^9][^10]
 - *Asked.* Intro, why Myntra, why PM.
 - *Structure.* Three parts: a product you use and can critique, a business at an inflection, a role that fits your work. Close with a question for them.
-- *Bring.* FY26 revenue ₹5,242.5 crore and a ₹581.8 crore loss after a profit year.[^7] <span class="badge unconfirmed">Unconfirmed</span> A quick-commerce bet at about 10% of orders where live.[^5][^6]
+- *Bring.* FY26 revenue ₹5,242.5 crore and a ₹581.8 crore loss after a profit year.[^7] A quick-commerce bet at about 10% of orders where live.[^5][^6]
 - *Strong looks like.* Knowing the app and the business, honestly. Trap: a generic "I love fashion" answer.
 
 **B9. Favourite Myntra feature, build it, write the spec (Product design and strategy).** BTC Handbook 2026 p.102[^10], Myntra, round 1, as reported.[^10]
@@ -272,13 +272,13 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B10. Reduce fake products on the platform (Strategy).** BTC Handbook 2026 p.102[^10], Myntra, round 1, as reported.[^10]
 - *Asked.* How do you reduce fake products on an e-commerce platform?
 - *Structure.* Map the whole chain (supplier, warehouse, delivery partner, customer); the tip was that each can be the cause. Detect (brand verification, complaint signals, test buys), prevent (seller onboarding checks), penalise, and tell buyers. Metrics: fake-complaint rate, return reason share.
-- *Bring.* Beauty sells on an authenticity promise; Nykaa's moat is built on it.[^15] Public counterfeit data is thin <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Beauty sells on an authenticity promise; Nykaa's moat is built on it.[^15] Public counterfeit data is thin.
 - *Strong looks like.* Covering every link in the chain. Trap: only a customer-side report button.
 
 **B11. Reviews and ratings on apparel pages are broken (RCA, metrics).** Also Q3 in the bank. BTC Handbook 2026 p.102[^10], Myntra, round 1, as reported.[^10]
 - *Asked.* Support says reviews and ratings (UGC) are broken. Why, and what now?
 - *Structure.* Define broken: not trusted, too few, hard to use. Confirm with metrics that it is a problem. Two journeys: writers and readers. Cut by category, listing age, new and old users. Fix, then measure.
-- *Bring.* Fit is the likely centre: 25% to 40% of online clothing is returned.[^16] <span class="badge unconfirmed">Unconfirmed</span>
+- *Bring.* Fit is the likely centre: 25% to 40% of online clothing is returned.[^16]
 - *Strong looks like.* The interviewer wanted metrics first to prove the problem; the round was described as metrics heavy. Trap: jumping to features.
 
 **B12. Reduce the return rate on Myntra (Improve).** Related to Q20 (practice) in the bank. BTC Handbook 2026 p.102[^10], Myntra, round 1, as reported.[^10]
@@ -322,10 +322,10 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* Myntra charged heavy returners ₹199 to ₹299 in 2023.[^22] A ₹50 to 100 fee cut bracketing by up to 25%.[^13]
 - *Strong looks like.* Pattern-based detection. Trap: punishing honest two-size buyers.
 
-**B19. One metric to ask the CFO of a D2C fashion brand (Metrics).** Also Q10 in the bank. BTC Handbook 2026 p.144[^23], ThoughtSpot, round 2, as reported.[^23] <span class="badge unconfirmed">Unconfirmed</span>
+**B19. One metric to ask the CFO of a D2C fashion brand (Metrics).** Also Q10 in the bank. BTC Handbook 2026 p.144[^23], ThoughtSpot, round 2, as reported.[^23]
 - *Asked.* Which single metric would you ask for to know the business is doing well?
 - *Structure.* Say the stance first: contribution per delivered order after returns. Define it, name its inputs, add one guardrail (repeat rate), say what it hides.
-- *Bring.* Myntra spent ₹2,326.5 crore on ads and promotion on ₹5,242.5 crore revenue and lost ₹581.8 crore in FY26.[^7] <span class="badge unconfirmed">Unconfirmed</span> boAt's FY26 margin was about 2.9% (calculated).[^24]
+- *Bring.* Myntra spent ₹2,326.5 crore on ads and promotion on ₹5,242.5 crore revenue and lost ₹581.8 crore in FY26.[^7] boAt's FY26 margin was about 2.9% (calculated).[^24]
 - *Strong looks like.* The feedback prized fundamental, business-owner thinking over frameworks. Trap: naming revenue.
 
 **B20. A supply-chain situation about Myntra's delivery (Problem solving).** BTC Handbook 2026 p.154[^25], Jio, round 1, as reported (the page gives no further detail).[^25]
@@ -370,7 +370,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* COD over 60% in Tier 2 and 3, so offer cash with a small commitment fee.[^13] Zudio reached over 300 cities through stores.[^32][^33]
 - *Strong looks like.* Sequenced expansion. Trap: all cities at once.
 
-**B27. Design sunglasses for kids (Product design).** Also Q15 in the bank. BTC Handbook 2026 pp.161 and 175[^34], Zeta, round 2, as reported.[^35][^36] <span class="badge unconfirmed">Unconfirmed</span>
+**B27. Design sunglasses for kids (Product design).** Also Q15 in the bank. BTC Handbook 2026 pp.161 and 175[^34], Zeta, round 2, as reported.[^35][^36]
 - *Asked.* Design sunglasses for kids.
 - *Structure.* Buyer (parent) versus wearer (child). Moments and pains: breaks, falls off, UV doubt. Three ideas, pick sizing plus trade-in, metric, risk.
 - *Bring.* Lenskart's 3,459 stores give a place to fit children.[^37] UV claims need lab proof (assumption).
@@ -400,7 +400,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* Clear size and colour information also helps all users, since fit and colour mismatch cause returns.[^2]
 - *Strong looks like.* Real pain points, not a generic accessibility list. Trap: assuming the product.
 
-**B32. Improve Nykaa for Tier 2 cities (Improve).** Also Q19 in the bank. <span class="badge unconfirmed">Unconfirmed</span> BTC Handbook 2026 p.171[^40], Nykaa, round 2, as reported.[^40]
+**B32. Improve Nykaa for Tier 2 cities (Improve).** Also Q19 in the bank. BTC Handbook 2026 p.171[^40], Nykaa, round 2, as reported.[^40]
 - *Asked.* Improve Nykaa for Tier 2 cities.
 - *Structure.* A Tier 2 beauty buyer. Pains: fear of fakes, cash on delivery, shade choice. Ideas: authenticity promise that works with cash orders, vernacular shade help, pickup points or stores. Pick, metric, risk.
 - *Bring.* COD over 60% in Tier 2 and 3.[^13] Nykaa opened 11 stores in Q1 FY27.[^19][^20]
@@ -430,14 +430,14 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - **[Retail and FMCG](#i23-retail-fmcg-supply-chain).** Honasa removed the super-stockist layer under Project Neev and now reaches over 3 lakh retail outlets; offline leads its growth. Trent's Zudio crossed 999 stores at 30 Sep 2026 with Tier 2 and 3 expansion.[^43][^44]
 - **[Devices and wearables](#i21-devices-hardware-wearables).** boAt's wearables turned to about ₹7 crore profit in FY26 from a ₹54 crore loss, and its charging, cables and gaming line made ₹46 crore.[^45]
 - **[Healthcare](#i19-healthcare-pharma).** Lenskart is an optical retailer with 3,459 stores at 30 Jun 2026, and Honasa's Derma Co plus Nykaa's Aminu deal show derma-led beauty moving toward clinical positioning.[^46][^47]
-- **[Payments and UPI](#i01-payments-upi).** Returns and refunds in fashion are a payments-flow problem (refund timing, cash on delivery), and checkout fees are a design choice; The Ken mentions a ₹29 flat platform charge at Nykaa Fashion (partial read, unconfirmed <span class="badge unconfirmed">Unconfirmed</span>).[^48]
+- **[Payments and UPI](#i01-payments-upi).** Returns and refunds in fashion are a payments-flow problem (refund timing, cash on delivery), and checkout fees are a design choice; The Ken mentions a ₹29 flat platform charge at Nykaa Fashion (partial read, unconfirmed).[^48]
 - **the [retail and FMCG](#i23-retail-fmcg-supply-chain) brief again, supply chain and trade.** US tariff on Indian apparel is set to fall to 18% from 50% under the Feb 2026 framework, and Tiruppur reached a record ₹46,000 crore of exports in FY26; this is supply-side context for Zudio, Snitch and every private label.[^49][^50]
 
 ::: recall
 Q: What happened to Myntra's revenue and profit in FY26?
-A: Revenue fell 13.5% to ₹5,242.5 crore and it lost ₹581.8 crore, after a ₹548.3 crore profit in FY25.[^7][^51] <span class="badge unconfirmed">Unconfirmed</span>
+A: Revenue fell 13.5% to ₹5,242.5 crore and it lost ₹581.8 crore, after a ₹548.3 crore profit in FY25.[^7][^51]
 Q: What are Myntra's three revenue lines, and which is shrinking?
-A: Logistics, marketplace and advertising (FY25: ₹2,918.9 crore, ₹2,051.8 crore, ₹914.5 crore); logistics fell about 53% in FY26 for a reason the source does not give.[^51] <span class="badge unconfirmed">Unconfirmed</span>
+A: Logistics, marketplace and advertising (FY25: ₹2,918.9 crore, ₹2,051.8 crore, ₹914.5 crore); logistics fell about 53% in FY26 for a reason the source does not give.[^51]
 Q: What is M-Now?
 A: Myntra's quick-fashion service: 10 cities, 940+ pin codes, about 100,000 styles from 1,000 brands, about 10% of orders in covered areas.[^52]
 Q: How big is Nykaa and how is it doing?
@@ -474,7 +474,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 35 web sources, 0 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 11 items in this module
 As of: 5 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

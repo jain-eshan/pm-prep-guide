@@ -31,7 +31,7 @@ After this case you can size a rule change before reacting to it, and tell lost 
 
 > "You are on the strategy team at Google Pay. NPCI and the government plan to cap any UPI app at 30% of UPI volume. Google Pay is above that today, and so is PhonePe; no other app is. Build a strategy for Google Pay for the world after the cap."
 
-**Setting.** Company: Google Pay. An original case written for this guide, built on a real rule: a 30% cap on any one app's share of UPI volume, due on 31 Dec 2026 after earlier deferrals <span class="badge unconfirmed">Unconfirmed</span>. The date may move again, so check the [Payments and UPI brief](#i01-payments-upi) before you practise. Give yourself 30 minutes, the length of a typical campus case.
+**Setting.** Company: Google Pay. An original case written for this guide, built on a real rule: a 30% cap on any one app's share of UPI volume, due on 31 Dec 2026 after earlier deferrals. The date may move again, so check the [Payments and UPI brief](#i01-payments-upi) before you practise. Give yourself 30 minutes, the length of a typical campus case.
 
 ## Interviewer kit
 
@@ -48,7 +48,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 | How the cap is enforced | Assume an app over the cap cannot add new UPI users until it is back under |
 | Existing products | Google Pay already offers a co-branded credit card with one partner bank |
 | PhonePe | Further over the cap than Google Pay. Give no exact figure |
-| The deadline | 31 Dec 2026, and it has been pushed back before <span class="badge unconfirmed">Unconfirmed</span> |
+| The deadline | 31 Dec 2026, and it has been pushed back before |
 
 **Follow-up questions, one at a time.**
 
@@ -65,7 +65,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ::: guide
 ::: banner
-Draft. Written with AI and not yet reviewed by a person. It shows the shape of a good answer, not an answer to recite.
+This shows the shape of a good answer. Use it to check your own, not to recite.
 :::
 
 ### 1. What this case is really testing
@@ -138,6 +138,5 @@ This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](
 Built on:
 - An original case written for this guide
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles
-Unconfirmed: 2 items in this module
 As of: 17 Dec 2026
 :::

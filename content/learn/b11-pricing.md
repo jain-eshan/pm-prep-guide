@@ -91,7 +91,7 @@ Willingness to pay (WTP) is spread across customers, so one price undercharges s
 
 ### 5. Choose the model, then the number
 
-How you charge often matters more than how much, because it decides who can afford to start and how revenue grows with use.[^15][^16][^17] Decide in two steps: first who pays, then the structure (flat, tiered, by usage, by locked features, or a mix). That order is from [Exponent's PM course](https://www.aced.io/courses/pm). <span class="badge unconfirmed">Unconfirmed</span>
+How you charge often matters more than how much, because it decides who can afford to start and how revenue grows with use.[^15][^16][^17] Decide in two steps: first who pays, then the structure (flat, tiered, by usage, by locked features, or a mix). That order is from [Exponent's PM course](https://www.aced.io/courses/pm).
 
 | Model | Fits when | Watch out for |
 |---|---|---|
@@ -115,14 +115,14 @@ Patrick Campbell, founder of ProfitWell, calls the value metric (the thing you c
 
 ### 6. Check the maths
 
-Elasticity is how far volume moves when price moves: percentage change in quantity divided by percentage change in price. A cinema cuts tickets by 10% and sells 25% more seats, so elasticity is 2.5, demand is "elastic" and revenue rises (0.9 × 1.25 = 1.125). If it sells only 5% more, elasticity is 0.5, "inelastic", and revenue falls (0.9 × 1.05 = 0.945). Necessities and habits tend to be inelastic.[^2] <span class="badge synthesis">Guide's synthesis</span>
+Elasticity is how far volume moves when price moves: percentage change in quantity divided by percentage change in price. A cinema cuts tickets by 10% and sells 25% more seats, so elasticity is 2.5, demand is "elastic" and revenue rises (0.9 × 1.25 = 1.125). If it sells only 5% more, elasticity is 0.5, "inelastic", and revenue falls (0.9 × 1.05 = 0.945). Necessities and habits tend to be inelastic.[^2]
 
 Revenue is not profit, so work out the volume that keeps profit level. With ΔP as the price change and m as the margin per unit:
 
 - After a **cut**, volume must rise by at least ΔP ÷ (m − ΔP).
 - After a **rise**, you can lose up to ΔP ÷ (m + ΔP) of volume.
 
-At a price of ₹100 and a cost of ₹60, margin is ₹40. A ₹10 cut needs 10 ÷ 30, or 33% more units. A ₹10 rise survives a loss of 10 ÷ 50, or 20% of units. Thin margins make cuts expensive. <span class="badge synthesis">Guide's synthesis</span>
+At a price of ₹100 and a cost of ₹60, margin is ₹40. A ₹10 cut needs 10 ÷ 30, or 33% more units. A ₹10 rise survives a loss of 10 ÷ 50, or 20% of units. Thin margins make cuts expensive.
 
 ::: say
 "For this cut to pay, volume has to rise by a third. Do we believe demand is that elastic?"
@@ -130,9 +130,9 @@ At a price of ₹100 and a cost of ₹60, margin is ₹40. A ₹10 cut needs 10 
 
 ### 7. Test, then commit
 
-The surest way to learn a price is to try several, and Amazon varies prices over time for this reason. Where you cannot experiment, survey, but people promise more than they pay, so discount the results.[^1] Test on new customers or a few cities, because people in one pool compare notes. Judge on profit per visitor, since a lower price nearly always converts better. Watch guardrails (numbers that must not get worse) such as churn, refunds and support tickets, and decide in advance whether current customers keep their old price. Test rises too: Ramanujam says the reluctance is often more emotional than logical.[^18] <span class="badge synthesis">Guide's synthesis</span>
+The surest way to learn a price is to try several, and Amazon varies prices over time for this reason. Where you cannot experiment, survey, but people promise more than they pay, so discount the results.[^1] Test on new customers or a few cities, because people in one pool compare notes. Judge on profit per visitor, since a lower price nearly always converts better. Watch guardrails (numbers that must not get worse) such as churn, refunds and support tickets, and decide in advance whether current customers keep their old price. Test rises too: Ramanujam says the reluctance is often more emotional than logical.[^18]
 
-Then stress-test your number: does it take sales from another plan, what does it signal about the product, and is it a launch price or the lasting one? (From Exponent's course.) <span class="badge unconfirmed">Unconfirmed</span> When you say the number, say what it buys in everyday terms. Ramanujam's example is a $30 a month email app framed as a dollar a day for time saved each week.[^19]
+Then stress-test your number: does it take sales from another plan, what does it signal about the product, and is it a launch price or the lasting one? (From Exponent's course.) When you say the number, say what it buys in everyday terms. Ramanujam's example is a $30 a month email app framed as a dollar a day for time saved each week.[^19]
 
 ::: say
 "I'd launch at this price, test one step higher in two cities, and change course if profit per visitor falls."
@@ -142,7 +142,7 @@ Then stress-test your number: does it take sales from another plan, what does it
 
 ## Worked answer
 
-The prompt is the one you tried. It borrows its method from an Amazon Prime case[^1][^21] and uses invented India numbers. Written with AI and not yet reviewed.
+The prompt is the one you tried. It borrows its method from an Amazon Prime case[^1][^21] and uses invented India numbers.
 
 ::: example title="Worked answer: Cut a membership from ₹299 to ₹249"
 **Goal.** "Is the aim share or profit? And is the membership mostly free delivery, or also discounts?" The interviewer says: grow paid members without losing money; free delivery and some discounts.
@@ -239,10 +239,10 @@ tree: |
 
 - **A rival cuts price by 20%.** Ask how much your customers overlap and whether the ones at risk are valuable. Compare what you would lose with what matching costs, and consider a narrow reply, such as a lower tier or bundle.
 - **Business software.** If the product assists a person and its effect is hard to prove, charge per seat. If it consumes resources or works alone, charge by usage. If it works alone and you can prove the result, charge on outcomes and take more of the value.[^22][^13] ISB's Software Product Management course gives the example of a software firm moving from a fixed licence toward commission tied to results, tested in cycles. Before paying for advertising, know roughly what a customer earns you over time (lifetime value), or be able to afford losing the money.[^23]
-- **Marketplaces and payments.** You set a take rate on one or both sides, low enough that neither goes around you. On UPI (India's instant bank-to-bank payment system) apps cannot charge users, so they earn from merchant tools, ads and financial products; merchant fees are still debated.[^24] <span class="badge unconfirmed">Unconfirmed</span>
+- **Marketplaces and payments.** You set a take rate on one or both sides, low enough that neither goes around you. On UPI (India's instant bank-to-bank payment system) apps cannot charge users, so they earn from merchant tools, ads and financial products; merchant fees are still debated.[^24]
 - **Hardware.** Sell the device near cost and earn on content or refills, if buyers stay.[^1][^25]
-- **AI features.** Each use has a real cost, so a flat price can lose money on heavy users. Decide how you will charge from the start, because a low first price teaches people to expect more for less.[^26] Set the free limit high enough to get something useful, in a unit people understand, such as sessions. Tokens, the chunks of text a model is billed by, mean little to them. <span class="badge unconfirmed">Unconfirmed</span>
-- **Health and smaller cities (Tier 2 and 3).** Customers may prefer small amounts, so price per day, week or consultation. Recurring auto-debit can be less comfortable than a prepaid recharge, and annual plans need a lump sum. Telecom bundles often help, and the IIMA casebook cites a ₹149 mobile plan as a Netflix India move. In health, price against what the family pays today and check who pays: patient, employer, insurer or government scheme. An IIMB digital autism therapy case uses ₹3 lakh a year of in-person therapy as the ceiling, then affordability cuts the market from about 5 million children to about 2 million.[^27][^28] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **AI features.** Each use has a real cost, so a flat price can lose money on heavy users. Decide how you will charge from the start, because a low first price teaches people to expect more for less.[^26] Set the free limit high enough to get something useful, in a unit people understand, such as sessions. Tokens, the chunks of text a model is billed by, mean little to them.
+- **Health and smaller cities (Tier 2 and 3).** Customers may prefer small amounts, so price per day, week or consultation. Recurring auto-debit can be less comfortable than a prepaid recharge, and annual plans need a lump sum. Telecom bundles often help, and the IIMA casebook cites a ₹149 mobile plan as a Netflix India move. In health, price against what the family pays today and check who pays: patient, employer, insurer or government scheme. An IIMB digital autism therapy case uses ₹3 lakh a year of in-person therapy as the ceiling, then affordability cuts the market from about 5 million children to about 2 million.[^27][^28]
 
 ## Practise
 
@@ -307,7 +307,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 6 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

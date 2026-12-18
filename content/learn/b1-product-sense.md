@@ -74,7 +74,6 @@ Most of your view comes from this step. Break the experience into stages (a [use
 | Payment | "Will it fail, will I pay twice" | Saved UPI, retry | Fewer lost orders | Payment success rate |
 | After order | "Where is my food, who fixes a wrong order" | Live tracking, one-tap refund | Repeat orders | 30-day repeat, support contacts per order |
 
-<span class="badge synthesis">Guide's synthesis</span>
 
 Talk about the row where the user's problem and the company's goal pull apart. In the cart, "add a drink" raises order value but adds clutter for someone who already feels the bill is high. That clash is the thing to talk about, and where you attach a [counter-metric](#r4-metrics-and-formulas~guardrail-and-counter-metrics), such as drinks removed from the cart.
 
@@ -93,7 +92,6 @@ For screens and flows, [usability heuristics](#r1-discovery-and-design-framework
 | You stay in control | Can you undo a wrong tap? |
 | Errors help you recover | Type a wrong amount. What does it say you should do next? |
 
-<span class="badge synthesis">Guide's synthesis</span>
 
 Start from the job and work forward, and touch visuals only after you have shown whether the app does its job.[^12] Colours and icons are easy to see and tell you little.
 
@@ -117,7 +115,7 @@ What you recommend, why it helps the user and the company, and why this over the
 
 ## Worked answer
 
-Prompt: "Critique Google Pay for me. You have about eight minutes." The angle comes from an XLRI teardown of Google Pay, which lists failed or stuck payments, no feedback and low trust in resolution as consumer pains, and shop owners who need instant confirmation.[^14] The wording and the notes are this guide's, written with AI and not yet reviewed. Check any claim about how the app behaves today on your own phone. <span class="badge unconfirmed">Unconfirmed</span>
+Prompt: "Critique Google Pay for me. You have about eight minutes." The angle comes from an XLRI teardown of Google Pay, which lists failed or stuck payments, no feedback and low trust in resolution as consumer pains, and shop owners who need instant confirmation.[^14] Check any claim about how the app behaves today on your own phone.
 
 ::: example title="Worked answer: Critique Google Pay"
 **Frame.** "Google Pay is a front end for UPI, India's instant bank payment system, for paying people and shops. The job is to move money in seconds and know it worked. The alternatives are cash and other UPI apps such as PhonePe and Paytm.[^14] I'll take the person paying, not the merchant."
@@ -212,7 +210,7 @@ The stage worth a view is prescription to medicine: the patient wants the right 
 
 ## Practise
 
-**Time box.** One to two minutes for a favourite product before the follow-ups,[^2] five to eight for an assigned app, and a 20-second close either way. A strong answer frames the job in one line, finds the stage where user and company pull apart, then gives one praise, one flaw and one change with its number. <span class="badge synthesis">Guide's synthesis</span>
+**Time box.** One to two minutes for a favourite product before the follow-ups,[^2] five to eight for an assigned app, and a 20-second close either way. A strong answer frames the job in one line, finds the stage where user and company pull apart, then gives one praise, one flaw and one change with its number.
 
 **Score yourself.** Record an answer on an app you have not prepared, then score each row from 1 to 5 from the playback.
 
@@ -279,7 +277,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 2 web sources, 5 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 18 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

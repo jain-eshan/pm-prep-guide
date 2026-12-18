@@ -20,7 +20,7 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 Part of the [Retail, FMCG and supply chain](#i23-retail-fmcg-supply-chain) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -366,7 +366,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B24. Shopping app for the in-store experience (Design).** BTC Handbook 2026 p.158[^51], Razorpay, PM, R3, as reported.[^51]
 - *Asked.* Design a shopping app to improve the in-store shopping experience.
 - *Structure.* Pick the shopper (assumption: a supermarket family). Moments: enter, find, check price, queue, pay. Pains: finding items, stock-outs, queues. Ideas: aisle search with stock, scan-and-go, digital receipt. Pick one, then metric and risk.
-- *Bring.* Stores still dominate: online is 7% of retail in 2024 against about 14% by 2030, with about 1.4 crore kiranas[^52]. <span class="badge unconfirmed">Unconfirmed</span> Reliance Retail runs 19,947 stores[^53].
+- *Bring.* Stores still dominate: online is 7% of retail in 2024 against about 14% by 2030, with about 1.4 crore kiranas[^52]. Reliance Retail runs 19,947 stores[^53].
 - *Strong looks like.* The page gives no feedback. Trap: app screens with no store operations or theft risk.
 
 **B25. Myntra into premium categories (Strategy, GTM).** BTC Handbook 2026 p.158[^51], Razorpay, PM, R4, as reported.[^51]
@@ -461,7 +461,7 @@ Q: What did ITC report for Q2 FY27, and who leads it?
 A: Net revenue Rs 20,454 crore (+5.1%), EBITDA down 15.7% to Rs 5,645 crore, cigarette PBIT down 27.2%, FMCG-others revenue +19% at a 10.4% margin; Sanjiv Puri has been chairman since May 2019.[^80][^81]
  
 Q: What did Nestle India report for Q2 FY27?
-A: Sales Rs 6,782.2 crore (+20.5%), EBITDA margin 23.8% (+200 bps), advertising up 46%, profit about Rs 1,027 crore (Rs 1,009.6 crore in another report), and a commodity-inflation warning from CMD Manish Tiwary.[^82][^83][^84] <span class="badge unconfirmed">Unconfirmed</span>
+A: Sales Rs 6,782.2 crore (+20.5%), EBITDA margin 23.8% (+200 bps), advertising up 46%, profit about Rs 1,027 crore (Rs 1,009.6 crore in another report), and a commodity-inflation warning from CMD Manish Tiwary.[^82][^83][^84]
 
 Q: What did P&G report for Jul to Sep 2026?
 A: Net sales $23.3 billion, organic +4% (volume +2.4%, price +0.4%), a $1.4 billion commodity headwind for FY27 and FY27 organic guidance of 1 to 3% under CEO Shailesh Jejurikar.[^85][^86]
@@ -470,7 +470,7 @@ Q: What did Reliance Retail report for Q2 FY27?
 A: Gross revenue Rs 91,716 crore (+6.4%), EBITDA margin 7.8% against 9.0%, PAT about Rs 2,619 crore (down 24%), 19,947 stores (net down 222) and JioMart revenue +42%.[^53][^87]
 
 Q: What did DMart report for Q2 FY27, and how does it make money?
-A: Standalone revenue Rs 19,206 crore (+18.4%), EBITDA 7.3% against 7.6%, 518 stores, same-store growth 9.5%; it owns its land and pays vendors in about 11 days. CEO is Anshul Asawa per Angel One.[^88][^17][^69] <span class="badge unconfirmed">Unconfirmed</span>
+A: Standalone revenue Rs 19,206 crore (+18.4%), EBITDA 7.3% against 7.6%, 518 stores, same-store growth 9.5%; it owns its land and pays vendors in about 11 days. CEO is Anshul Asawa per Angel One.[^88][^17][^69]
 
 Q: Where does Costco make its profit?
 A: In fees: $5.9 billion, about 51% of operating income (calculated), on FY26 net sales of $297.2 billion; renewal is 92.3% in the US and Canada and 89.8% worldwide, and it ran 939 warehouses.[^89][^90]
@@ -507,7 +507,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 67 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 22 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

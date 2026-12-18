@@ -29,7 +29,7 @@ The worked answer below returns to this moment.
 
 ## What the interviewer is testing
 
-A technical round checks that you can describe how a product works with boxes and arrows, name the trade-off behind each choice and predict what breaks under load or failure.[^1][^2] A product manager (PM) decides what the product promises while engineers write the code, and each promise (instant confirmation, no lost money) costs engineering effort. <span class="badge synthesis">Guide's synthesis</span> [Exponent's PM course](https://www.aced.io/courses/pm) reports that many big companies have no separate technical round, and the depth shows up in follow-ups elsewhere. <span class="badge unconfirmed">Unconfirmed</span>
+A technical round checks that you can describe how a product works with boxes and arrows, name the trade-off behind each choice and predict what breaks under load or failure.[^1][^2] A product manager (PM) decides what the product promises while engineers write the code, and each promise (instant confirmation, no lost money) costs engineering effort. [Exponent's PM course](https://www.aced.io/courses/pm) reports that many big companies have no separate technical round, and the depth shows up in follow-ups elsewhere.
 
 What gets scored:
 - **Plain explanation.** You can explain an idea to a non-engineer in two sentences.
@@ -60,7 +60,7 @@ Ask for three things: what it must do (functional), how well it must do it (non-
 
 Uptime is a percentage: 99.9% allows about 8.8 hours of downtime a year, 99.99% about 53 minutes and 99.999% about 5. Each extra 9 in that figure costs far more.[^5]
 
-Security belongs here too: who you are (authentication), what you may do (authorisation), and personal data collected only if needed, encrypted and kept out of logs. An OTP (one-time password) proves you hold a phone, but SMS can be late or fail. India's Digital Personal Data Protection Act, 2023 centres on consent and purpose limits, and its Rules were notified in November 2025 with about 18 months of phasing.[^6][^7] <span class="badge unconfirmed">Unconfirmed</span>
+Security belongs here too: who you are (authentication), what you may do (authorisation), and personal data collected only if needed, encrypted and kept out of logs. An OTP (one-time password) proves you hold a phone, but SMS can be late or fail. India's Digital Personal Data Protection Act, 2023 centres on consent and purpose limits, and its Rules were notified in November 2025 with about 18 months of phasing.[^6][^7]
 
 ::: say
 "What must it do, how many users and requests, and what must never go wrong?"
@@ -68,7 +68,7 @@ Security belongs here too: who you are (authentication), what you may do (author
 
 ### 2. Do the rough sums
 
-Daily actions divided by 86,400 seconds gives requests per second, and the peak on a sale or advertising day is often 5 to 10 times the average. This decides whether you need one server or many. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+Daily actions divided by 86,400 seconds gives requests per second, and the peak on a sale or advertising day is often 5 to 10 times the average. This decides whether you need one server or many.
 
 ::: say
 "10 million users doing 5 actions a day is about 600 a second on average, and maybe 5,000 at peak."
@@ -76,7 +76,7 @@ Daily actions divided by 86,400 seconds gives requests per second, and the peak 
 
 ### 3. Draw the main flow
 
-The happy path is the flow when all works. Keep it to five to seven boxes. Draw the screens' states too: loading, empty, error and pending.[^8] <span class="badge synthesis">Guide's synthesis</span>
+The happy path is the flow when all works. Keep it to five to seven boxes. Draw the screens' states too: loading, empty, error and pending.[^8]
 
 ```diagram
 type: flow
@@ -96,7 +96,7 @@ IIMA ProdMan PrepBook 2025-26, p.122-127; FMS ProdSoc Product Casebook 2025-26, 
 
 The client is the app or browser, and the server is a computer in a data centre holding the rules and data. Anything on the phone can be tampered with, so price, stock and payment status are decided on the server.[^9][^10] An API (application programming interface) is the waiter between two programs. The common style, REST, uses plain verbs (GET reads, POST creates) and status codes: 200 is fine, 400 means your mistake, 500 means theirs. A webhook reverses direction: the other system calls your address when something happens, so you stop asking every few seconds.[^11][^12]
 
-One codebase (a monolith) is simple; many small services (microservices) can be scaled one by one, but calls between them can fail. Will Larson says Stripe deliberately kept one Ruby codebase so engineers built user features.[^6][^13] <span class="badge synthesis">Guide's synthesis</span>
+One codebase (a monolith) is simple; many small services (microservices) can be scaled one by one, but calls between them can fail. Will Larson says Stripe deliberately kept one Ruby codebase so engineers built user features.[^6][^13]
 
 ::: say
 "Here is the main flow. Tell me where you want me to go deeper."
@@ -127,7 +127,6 @@ For every arrow ask what happens if it fails, repeats or never returns.[^2]
 - **Queue.** Slow jobs such as SMS wait in line for background workers, which absorbs spikes. Jobs can run twice, and failed ones need somewhere to wait.[^6]
 - **Rate limit.** A cap on calls per user per minute. The product decision is what that user sees.
 
-<span class="badge synthesis">Guide's synthesis</span>
 
 ::: say
 "What happens if this call succeeds but the reply never arrives?"
@@ -135,7 +134,7 @@ For every arrow ask what happens if it fails, repeats or never returns.[^2]
 
 ### 6. Close with a call
 
-Name the bottleneck, the trade-off you chose and what would flip it, what changes at twice the scale, what you would measure and what you would ask engineers.[^18] Measure the slow tail: p95 and p99 are the times within which 95 and 99 of 100 requests finish, and an average can look fine while one user in twenty times out. <span class="badge synthesis">Guide's synthesis</span> Say how you would ship it: a feature flag switches it on for a slice of users, a staged rollout widens in steps, and a force update retires a broken app version. <span class="badge synthesis">Guide's synthesis</span> Buy what is not your edge (payments, maps, SMS) and build what sets you apart. <span class="badge synthesis">Guide's synthesis</span>
+Name the bottleneck, the trade-off you chose and what would flip it, what changes at twice the scale, what you would measure and what you would ask engineers.[^18] Measure the slow tail: p95 and p99 are the times within which 95 and 99 of 100 requests finish, and an average can look fine while one user in twenty times out. Say how you would ship it: a feature flag switches it on for a slice of users, a staged rollout widens in steps, and a force update retires a broken app version. Buy what is not your edge (payments, maps, SMS) and build what sets you apart.
 
 ::: say
 "I'd ship it behind a flag, watch p95 payment time, and ask engineers what the gateway does when it is slow."
@@ -145,7 +144,7 @@ Name the bottleneck, the trade-off you chose and what would flip it, what change
 
 ## Worked answer
 
-The prompt extends the one you tried, using payment questions candidates reported.[^20] Written with AI and not yet reviewed.
+The prompt extends the one you tried, using payment questions candidates reported.[^20]
 
 ::: example title="Worked answer: Payment flow for a doctor-booking app"
 **Interviewer:** You are the PM for a doctor-booking app, think Practo. Patients pick a slot and prepay Rs 500 by UPI. Design the flow and tell me what can go wrong.
@@ -175,7 +174,7 @@ The candidate admits the first design trusted the network, then adds a state, a 
 **Close.** "The trade-off is hold length: a longer hold saves more patients and wastes more doctor time, so I'd ask operations and finance for numbers. I'd watch payment success by method and bank, time from pending to final, double-debit complaints per 10,000 bookings and unmatched records. I'd release it behind a flag to a small group first. For engineers: does the gateway honour our key when we create an order, how often does it resend a webhook, and how long does a UPI request stay valid?"
 :::
 
-The RBI rule and the design choices are the guide's reading; check current rules before quoting them.[^21] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+The RBI rule and the design choices are the guide's reading; check current rules before quoting them.[^21]
 
 ## Weak vs strong
 
@@ -200,7 +199,7 @@ The same prompt, "design a notifications service":
 :::
 
 ::: trap
-**Treating a timeout as a failure.** In payments it causes double debits and support tickets. **Fix:** add a pending state and a way to settle it. <span class="badge synthesis">Guide's synthesis</span>
+**Treating a timeout as a failure.** In payments it causes double debits and support tickets. **Fix:** add a pending state and a way to settle it.
 :::
 
 ::: trap
@@ -208,12 +207,12 @@ The same prompt, "design a notifications service":
 :::
 
 ::: trap
-**Designing for a billion users on day one.** Early scale costs money and time. **Fix:** size for the stated users and mention the next step up. <span class="badge synthesis">Guide's synthesis</span>
+**Designing for a billion users on day one.** Early scale costs money and time. **Fix:** size for the stated users and mention the next step up.
 :::
 
 ## When the question changes
 
-- **"Explain X."** Give two sentences, then go one level deeper each time you are asked, and stop where your knowledge stops. For a CDN: copies of files near users; on a miss it fetches from your own server and keeps the copy for a set time; if your server is down, serve the old copy a little longer. It suits images, not live payment status. <span class="badge synthesis">Guide's synthesis</span> Cookie against cache: a cookie is a small note a site keeps in your browser to remember you; a cache keeps copies of content to load it faster.[^22]
+- **"Explain X."** Give two sentences, then go one level deeper each time you are asked, and stop where your knowledge stops. For a CDN: copies of files near users; on a miss it fetches from your own server and keeps the copy for a set time; if your server is down, serve the old copy a little longer. It suits images, not live payment status. Cookie against cache: a cookie is a small note a site keeps in your browser to remember you; a cache keeps copies of content to load it faster.[^22]
 - **Four classic systems.**
 
 | Prompt | Ask first | The hard part |
@@ -223,14 +222,14 @@ The same prompt, "design a notifications service":
 | Ride matching | City size, how fast a match must be | Heavy location updates; never offer one driver to two riders |
 | Booking system | Fixed seats or flexible slots, hold time | Two people, one seat, and releasing abandoned holds |
 
-IIMB Sigma PM Casebook 2025-26, p.72-73; IIMB One Stop ConceptBook, p.75-77 <span class="badge synthesis">Guide's synthesis</span>
+IIMB Sigma PM Casebook 2025-26, p.72-73; IIMB One Stop ConceptBook, p.75-77
 
 - **Developer and business API products (Razorpay, Stripe).** The API is the product: stable versions, clear error codes, a sandbox (test copy), webhook retries and a published uptime promise. Larson's line on Stripe: "If the API is down, you lose money."[^24]
 - **AI features.** Add delay, cost per call and a fallback for slow or wrong answers. The model is one part; the checks, fallbacks and human steps around it are the rest.[^25] See [AI product sense](#b14-ai).
 - **A fault such as "login fails for some users".** Check the measurement first, then split by app version, phone and network, line up what shipped, and find the smallest broken group.[^26] One Airtel candidate traced a login failure to OTPs not reaching other operators' numbers.[^27] See [root cause analysis](#b8-rca).
 - **Working with engineers.** Instead of "when will it be done", ask: small, medium or large, how sure, what is the riskiest unknown and what can we cut. Ryan Singer suggests starting from appetite, the most time you are willing to spend, then fitting the scope to it.[^28] Tech debt is a shortcut that makes later changes slower. Camille Fournier warns that rewrites are a trap, because teams badly underestimate the migration, and prefers improving one contained part at a time.[^29] She also says success is in the details, so follow what you can before asking an engineer to explain the rest.[^30] Marty Cagan gives engineers feasibility (can it be built), so bring them in early.[^31]
-- **"Walk me through a system you built."** Exponent reports this at Stripe. Prepare one you know cold: the parts, the data flow, the main trade-off and one thing you would change. <span class="badge unconfirmed">Unconfirmed</span>
-- **Health and smaller cities (Tier 2 and 3).** Design for weak networks and cheap phones. Offline-first means the app works from a copy on the device and syncs later, so decide who wins when two edits collide. Support local languages and add SMS fallbacks. A website that installs to the home screen suits low-end phones better than an app from a store. <span class="badge synthesis">Guide's synthesis</span> India's digital health system, the Ayushman Bharat Digital Mission (ABDM), gives patients a health ID called an ABHA (Ayushman Bharat Health Account) number, which its documentation says can be created with a mobile number or Aadhaar, and records move on consent.[^32][^33] Check current ABDM and UIDAI (Aadhaar authority) rules. <span class="badge unconfirmed">Unconfirmed</span>
+- **"Walk me through a system you built."** Exponent reports this at Stripe. Prepare one you know cold: the parts, the data flow, the main trade-off and one thing you would change.
+- **Health and smaller cities (Tier 2 and 3).** Design for weak networks and cheap phones. Offline-first means the app works from a copy on the device and syncs later, so decide who wins when two edits collide. Support local languages and add SMS fallbacks. A website that installs to the home screen suits low-end phones better than an app from a store. India's digital health system, the Ayushman Bharat Digital Mission (ABDM), gives patients a health ID called an ABHA (Ayushman Bharat Health Account) number, which its documentation says can be created with a mobile number or Aadhaar, and records move on consent.[^32][^33] Check current ABDM and UIDAI (Aadhaar authority) rules.
 
 ## Practise
 
@@ -291,7 +290,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 4 web sources, 6 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 6 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

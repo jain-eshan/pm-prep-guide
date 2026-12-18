@@ -20,7 +20,7 @@ tags: [industry-playbook, quick-commerce]
 Part of the [Quick commerce and grocery](#i04-quick-commerce-grocery) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -38,7 +38,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | JioMart | Store-based, under 30 minutes | Reliance stores | Store network | Slower promise | 3,000-plus stores, 1,000-plus cities (Oct 2025).[^7] |
 | DMart Ready | Online arm of a value retailer | Delivery from DMart stores and hubs | Price and trust | Small online share, no figures | 518 stores at 30 Sep 2026 (parent).[^8] |
 | Licious | Meat and fish specialist | Own supply chain, dark stores | Cold chain, repeat | EBITDA burn ₹187 crore | FY26 revenue ₹1,166 crore (company).[^9] |
-| FreshToHome, Milkbasket | Fresh and subscription niches | Cold chain; morning delivery | Not researched this run | Not researched | <span class="badge unconfirmed">Unconfirmed</span> |
+| FreshToHome, Milkbasket | Fresh and subscription niches | Cold chain; morning delivery | Not researched this run | Not researched | |
 | Dunzo | Shut down | Dark stores, local delivery | None left | Ran out of cash | Jan 2025.[^10] |
 | Instacart | US marketplace | Store pick-up and delivery | Retail partners, ads | Slower growth | 29 Oct 2026: DoorDash deal.[^11] |
 
@@ -209,7 +209,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Footprint | Over 700 dark stores; narrowing to about 40 cities from 76 markets | Jul 2026 |[^6] |
 | Business-to-business unit | Revenue ₹2,298 crore, loss ₹102 crore | FY26 |[^6] |
 
-The research could not open any page with BB Now order counts, delivery share or profit by service, so those parts of the card are unconfirmed. <span class="badge unconfirmed">Unconfirmed</span>
+The research could not open any page with BB Now order counts, delivery share or profit by service, so those parts of the card are unconfirmed.
 
 **How it makes money.** Margin on the staples and fresh basket it has sold for years, plus ads and fees; the scheduled-delivery side is cheaper to run per order than a dark store.
 
@@ -222,7 +222,7 @@ The research could not open any page with BB Now order counts, delivery share or
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - Jul 2026: annual report shows the loss and the retreat to about 40 cities.[^6]
-- A search result the research did not open reports Tata Sons pushing BigBasket for outside funding. <span class="badge unconfirmed">Unconfirmed</span>
+- A search result the research did not open reports Tata Sons pushing BigBasket for outside funding.
 :::
 
 **Where it leaks.**
@@ -248,7 +248,7 @@ The research could not open any page with BB Now order counts, delivery share or
 
 **Amazon Now and Fresh.** Amazon's fast service, launched in Bengaluru in June 2025, then Delhi and Mumbai. Amazon announced ₹2,800 crore on 23 April 2026 and said it runs about 300 micro-fulfilment centres in three metros, to more than double by end 2026; TechCrunch's June count was over 500 centres in over 15 cities.[^2][^1] It earns goods margin, ads and Prime fees. Leak: no disclosed numbers. Why it matters: it can fund losses longer than anyone.
 
-**DMart Ready.** The online arm of Avenue Supermarts, a value retailer with 518 stores at 30 September 2026.[^8] The page checked gives no DMart Ready revenue or orders. <span class="badge unconfirmed">Unconfirmed</span> It earns the store's low-price margin on delivered baskets. Leak: speed. Why it matters: it shows the low-price, scheduled route that quick commerce does not take.
+**DMart Ready.** The online arm of Avenue Supermarts, a value retailer with 518 stores at 30 September 2026.[^8] The page checked gives no DMart Ready revenue or orders. It earns the store's low-price margin on delivered baskets. Leak: speed. Why it matters: it shows the low-price, scheduled route that quick commerce does not take.
 
 **JioMart.** Reliance Retail's grocery delivery, running from over 3,000 stores across over 1,000 cities and promising under 30 minutes; daily orders on the 30-minute service were up 42% on the quarter and more than 200% on the year as of Reliance's Q2 FY26 statement, with 58 lakh new customers added.[^7] Leak: a slower promise than 10 minutes. Why it matters: it can add speed on stores it already owns.
 
@@ -258,7 +258,7 @@ The research could not open any page with BB Now order counts, delivery share or
 
 **FreshToHome.** Online fresh fish and meat seller. FY25 gross revenue was ₹421 crore (up 14%) with a net loss of ₹146 crore and an EBITDA margin of minus 36.6%.[^41] Leak: cost of materials above 83% of spending. Why it matters: it shows that a fresh specialist's problem is the same cost structure.
 
-**Milkbasket.** Subscription grocery with morning delivery, founded in 2015; in 2021 Reliance was reported to be buying it for over $40 million, and it then served 130,000-plus households in seven cities.[^42] The deal outcome and current size are not in the page checked. <span class="badge unconfirmed">Unconfirmed</span> Why it matters: it is the subscription counter-model to on-demand.
+**Milkbasket.** Subscription grocery with morning delivery, founded in 2015; in 2021 Reliance was reported to be buying it for over $40 million, and it then served 130,000-plus households in seven cities.[^42] The deal outcome and current size are not in the page checked. Why it matters: it is the subscription counter-model to on-demand.
 
 **Instacart.** The US grocery marketplace. Q3 2026: gross transaction value $10.5 billion (up 15%), 91.4 million orders (up 10%), ads and other revenue $331 million (up 23%), net income $147 million. DoorDash agreed to buy it at $65 a share, about $17 billion, with at least 75% in cash.[^43][^11] Why it matters: the profitable global model earns from ads on other people's stores.
 
@@ -273,7 +273,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 29 web sources, 0 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 3 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, fashion-beauty-and-d2c]
 Part of the [Fashion, beauty and D2C](#i06-fashion-beauty-d2c) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Voices and operators {ref}
@@ -44,7 +44,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 3 web sources, 3 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 5 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

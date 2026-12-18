@@ -19,7 +19,7 @@ tags: [industry-playbook, jobs-real-estate-and-services]
 Read this before any interview at Naukri, 99acres, Urban Company, NoBroker or a similar company, or any case about job sign-ups, fake listings or home bookings. In 15 minutes you will know who pays, where each model leaks, what PMs here worry about and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -53,7 +53,7 @@ A home booking runs differently: the customer pays in the app, the platform pick
 | Pay per click or apply (Indeed) | Employers | Recruit's HR Technology revenue of US$3.07 billion, July to September 2026, up 27.5%[^6] |
 | Listings and leads (99acres) | Developers and brokers | Revenue of ₹134.3 crore and a segment loss of ₹1.6 crore, July to September 2026[^7][^8] |
 | Cut of the booking (Urban Company) | Households; partners are paid from it | India core revenue of about 35% of net transaction value, same quarter[^2] |
-| Success fee on a closed deal (Zillow) | Property agents | 15 to 40% of the agent's commission, from one source[^9] <span class="badge unconfirmed">Unconfirmed</span> |
+| Success fee on a closed deal (Zillow) | Property agents | 15 to 40% of the agent's commission, from one source[^9] |
 
 Three terms to get right. Billings is the value of plans sold in a period; revenue is the part counted as the plan runs. Net transaction value (NTV) is the value of services booked after discounts and cancellations. FY27 is the year to March 2027, so its second quarter is July to September 2026.
 
@@ -68,7 +68,7 @@ The operator's problem shows up in instant home help, a booking for a worker wit
 | [Naukri](#i25-jobs-realestate-home-services-companies~naukri-info-edge) (Info Edge) | Prepaid recruiter plans | 120 million resumes, Sep 2026[^10] | Resume base and renewals | Fake job calls and low job-seeker trust |
 | [Indeed](#i25-jobs-realestate-home-services-companies~indeed) (Recruit) | Pay per click or apply | 20.6% of global online job ads in 2026, behind LinkedIn at 29.2%[^11] | Traffic and results-based pricing data | Floods of applications |
 | [Apna](#i25-jobs-realestate-home-services-companies~apna) | Employer plans for blue and grey-collar (entry-level service and office) hiring | Revenue ₹144.1 crore, loss ₹50.2 crore, FY25[^12] | Reach and voice calls in Indian languages | Employers pay little per hire |
-| [99acres](#i25-jobs-realestate-home-services-companies~99acres) (Info Edge) | Developer and broker listings | Billings ₹148.3 crore, July to September 2026[^7] | Traffic and brand | Management said it lags on making money from them[^13] <span class="badge unconfirmed">Unconfirmed</span> |
+| [99acres](#i25-jobs-realestate-home-services-companies~99acres) (Info Edge) | Developer and broker listings | Billings ₹148.3 crore, July to September 2026[^7] | Traffic and brand | Management said it lags on making money from them[^13] |
 | [NoBroker](#i25-jobs-realestate-home-services-companies~nobroker) | Paid plans for direct owner contact, plus moving and home services | FY26 revenue above ₹1,000 crore, company statement, unaudited[^14] | The no-brokerage promise | Customers rarely renew premium plans |
 | [Urban Company](#i25-jobs-realestate-home-services-companies~urban-company) | Home-services operator | 57,455 monthly active India partners, Sep 2026[^2] | Training, ratings and repeat customers | Instant help loses money |
 | [Zillow](#i25-jobs-realestate-home-services-companies~zillow) | Success fees, rental ads and mortgages (home loans) | 215 million average monthly unique visitors, July to September 2026[^15] | 77% of category visitors | Traffic down 3%, legal costs |
@@ -79,9 +79,9 @@ Full cards are on the [companies page](#i25-jobs-realestate-home-services-compan
 
 ## What PMs here worry about
 
-- **Fake supply.** Fake jobs, leads and stale listings break trust. In an Indeed survey, 93% of Indian job seekers reported suspicious offers; the sample size was not stated.[^16] <span class="badge unconfirmed">Unconfirmed</span>
+- **Fake supply.** Fake jobs, leads and stale listings break trust. In an Indeed survey, 93% of Indian job seekers reported suspicious offers; the sample size was not stated.[^16]
 - **Replies, not volume.** A job with no recruiter call, or a property enquiry with no site visit, is a failed product. Recruit's [company card](#i25-jobs-realestate-home-services-companies~indeed) notes enterprise clients saying AI agents send 100 to 1,000 applications per role.
-- **The payer going direct.** Management at Info Edge said developers spend on Facebook and Google and send little to 99acres.[^13] <span class="badge unconfirmed">Unconfirmed</span> Elsewhere the leak is a deal that closes on WhatsApp after the app has made the match.
+- **The payer going direct.** Management at Info Edge said developers spend on Facebook and Google and send little to 99acres.[^13] Elsewhere the leak is a deal that closes on WhatsApp after the app has made the match.
 - **Instant help.** InstaHelp lost ₹174 crore on ₹71 crore of NTV in July to September 2026, while management calls the category winner-takes-most.[^2]
 - **Workers.** An average Urban Company partner took home ₹30,708 a month on about 97 hours in April to September 2026.[^2] Women workers on instant-service apps have reported harassment.[^17]
 - **Rules.** The labour codes that took effect on 21 Nov 2025 make aggregators (platforms that connect workers and customers) pay about 1 to 2% of turnover, capped at 5% of worker payouts.[^18] Karnataka set a 1% welfare fee on each payout from 13 Feb 2026.[^19] Also know DPDP (India's data protection law) for resume and lead data, and RERA (the property regulator law) for registered projects and agents. The [primer](#i25-jobs-realestate-home-services-primer) goes through them.
@@ -140,7 +140,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 19 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 4 items in this module
 As of: 24 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -22,7 +22,7 @@ Part of the [Quick commerce and grocery](#i04-quick-commerce-grocery) brief.
 Full breakdowns: [Blinkit](#i04-quick-commerce-grocery-companies~blinkit), [Swiggy Instamart](#i04-quick-commerce-grocery-companies~swiggy-instamart), [Zepto](#i04-quick-commerce-grocery-companies~zepto) and [BigBasket](#i04-quick-commerce-grocery-companies~bigbasket). [Short cards](#i04-quick-commerce-grocery-companies~short-cards) for 9 more.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Test yourself first
@@ -115,7 +115,7 @@ IIMB's casebook works through a Zepto delivery-time breach in Bengaluru by break
 
 **Blinkit is the clear leader on every operating measure, Zepto and Instamart fight for second, and the two giants now add stores faster than anyone.**
 
-The research could not find an independent, dated value-share figure for the September 2026 quarter, and one widely shared report with city-wise shares cites no source for its method, so it is left out. <span class="badge unconfirmed">Unconfirmed</span> What the companies and the Zepto prospectus do give is orders, stores and order value, which is enough to see the shape.
+The research could not find an independent, dated value-share figure for the September 2026 quarter, and one widely shared report with city-wise shares cites no source for its method, so it is left out. What the companies and the Zepto prospectus do give is orders, stores and order value, which is enough to see the shape.
 
 | Player | Orders, FY26 | Stores | Latest order value | Adjusted EBITDA, latest | Source |
 |---|---|---|---|---|---|
@@ -126,7 +126,7 @@ The research could not find an independent, dated value-share figure for the Sep
 | Flipkart Minutes | not reported | over 1,000 (Jun 2026) | not reported | not reported |[^14] |
 | Amazon Now | not reported | over 500 (Jun 2026) | not reported | not reported |[^14] |
 
-Orders in the FY26 column come from an Outlook Business table built on Eternal's June-quarter letter; Instamart's and Zepto's figures reconcile to the prospectus. If you split FY26 orders among the three specialists, Blinkit has about 47%, Zepto about 33% and Instamart about 21% (calculated, not a market-share study). Zepto's NRV and Blinkit's NOV are different definitions, so do not divide one by the other. <span class="badge unconfirmed">Unconfirmed</span>
+Orders in the FY26 column come from an Outlook Business table built on Eternal's June-quarter letter; Instamart's and Zepto's figures reconcile to the prospectus. If you split FY26 orders among the three specialists, Blinkit has about 47%, Zepto about 33% and Instamart about 21% (calculated, not a market-share study). Zepto's NRV and Blinkit's NOV are different definitions, so do not divide one by the other.
 
 <figure class="chart"><figcaption><b>Blinkit net order value by quarter (Rs crore)</b> <em>Rs crore</em><span class="cs"> Quarters shown are the ones with a figure the research could source; Q1 and Q3 of FY26 are left out. Q2 FY26 is back-solved from the reported 79.3% year-on-year growth.[^15][^9] As of the quarter to 30 Sep 2026.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Blinkit net order value by quarter (Rs crore) (Rs crore)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">6,250</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">12,500</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">18,750</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">25,000</text><text class="ax" x="128.2" y="264" text-anchor="middle">Q2 FY26 (derived)</text><rect class="bar s1" x="74.9" y="140.6" width="105.2" height="107.4"/><text class="vl" x="127.5" y="136.6" text-anchor="middle">11,679</text><text class="ax" x="280.8" y="264" text-anchor="middle">Q4 FY26</text><rect class="bar s1" x="227.4" y="115.6" width="105.2" height="132.4"/><text class="vl" x="280.0" y="111.6" text-anchor="middle">14,386</text><text class="ax" x="433.2" y="264" text-anchor="middle">Q1 FY27</text><rect class="bar s1" x="379.9" y="90.4" width="105.2" height="157.6"/><text class="vl" x="432.5" y="86.4" text-anchor="middle">17,132</text><text class="ax" x="585.8" y="264" text-anchor="middle">Q2 FY27</text><rect class="bar s1" x="532.4" y="55.4" width="105.2" height="192.6"/><text class="vl" x="585.0" y="51.4" text-anchor="middle">20,940</text></svg></figure>
 
@@ -184,7 +184,7 @@ The ProdMan primer notes global players retrenching to home markets, such as Get
 
 **A quick-commerce PM worries about five things in this order: the promise (late orders), the shelf (stock-outs and expiry), the fee (trust), the rider (welfare and safety) and the margin (ad load).**
 
-A late order is a rider and a store problem before it is an app problem. A stock-out costs the sale and teaches the customer to open the competitor. A fee shown late costs trust and, as the Zepto fine shows, can cost a penalty. Rider safety is now a policy issue. And an ad slot that pays well can still push the basket down. Add the data-protection and consent rules, because the app holds addresses, phone numbers and order history. <span class="badge unconfirmed">Unconfirmed</span>
+A late order is a rider and a store problem before it is an app problem. A stock-out costs the sale and teaches the customer to open the competitor. A fee shown late costs trust and, as the Zepto fine shows, can cost a penalty. Rider safety is now a policy issue. And an ad slot that pays well can still push the basket down. Add the data-protection and consent rules, because the app holds addresses, phone numbers and order history.
 
 ### Metrics that matter
 
@@ -276,7 +276,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 | Private label | House brands in staples and fresh | Zepto: Relish, Daily Good, Basics | Zepto does not disclose its share; Blinkit prefers ad income | Is a house brand a margin lever or a trust risk? |
 | Smaller-city launch | Stores in towns of 1 to 5 lakh | Blinkit: new stores reach about 1,000 orders a day, AOV 85 to 90% of metro | 5,000-store target by March 2028 | How small can a town be before a store loses money? |
 | Rider safety and welfare | Insurance, rest points, speed alerts | Amazon: Project Ashray; Zepto: about 222,000 riders a month | Central fund has no inflow yet | What is the rider's side of the product? |
-[techcrunch.com](https://techcrunch.com/2026/01/13/india-reportedly-tells-quick-commerce-firms-to-drop-10-minute-delivery-promise); [openthemagazine.com](https://openthemagazine.com/business/blinkit-wants-your-whole-shopping-list-can-its-economics-keep-up); [inc42.com](https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs); [businesstoday.in](https://businesstoday.in/amp/tech-today/news/story/zepto-halves-free-delivery-threshold-and-scraps-surge-charges-in-major-pricing-overhaul-500675-2025-11-03); [inc42.com](https://inc42.com/buzz/amazon-india-plans-%e2%82%b92800-cr-investment-to-scale-quick-commerce-operations); [deccanherald.com](https://deccanherald.com/amp/story/business%2Fcompanies%2Fzomato-swiggy-zepto-face-antitrust-case-over-alleged-deep-discounting-3435149): Swiggy One is named in the XLRI book as delivery plus Instamart access.[^35] Blinkit Bistro's current scope and Zepto Pass pricing come from general knowledge and the dark-pattern order; the research did not confirm them in 2026 pages. <span class="badge unconfirmed">Unconfirmed</span>
+[techcrunch.com](https://techcrunch.com/2026/01/13/india-reportedly-tells-quick-commerce-firms-to-drop-10-minute-delivery-promise); [openthemagazine.com](https://openthemagazine.com/business/blinkit-wants-your-whole-shopping-list-can-its-economics-keep-up); [inc42.com](https://inc42.com/features/zepto-revenue-engine-outrun-quick-commerce-costs); [businesstoday.in](https://businesstoday.in/amp/tech-today/news/story/zepto-halves-free-delivery-threshold-and-scraps-surge-charges-in-major-pricing-overhaul-500675-2025-11-03); [inc42.com](https://inc42.com/buzz/amazon-india-plans-%e2%82%b92800-cr-investment-to-scale-quick-commerce-operations); [deccanherald.com](https://deccanherald.com/amp/story/business%2Fcompanies%2Fzomato-swiggy-zepto-face-antitrust-case-over-alleged-deep-discounting-3435149): Swiggy One is named in the XLRI book as delivery plus Instamart access.[^35] Blinkit Bistro's current scope and Zepto Pass pricing come from general knowledge and the dark-pattern order; the research did not confirm them in 2026 pages.
 
 ### Customers, riders and sellers: who the platform serves {fold}
 
@@ -284,11 +284,11 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Metro working households.** The core. The ProdMan primer lists use cases of top-up grocery, impulse snacks, forgotten items and emergencies.[^1] A reported XLRI guesstimate on daily Instamart orders assumes low-income families do not order, which fixes the addressable base.[^36]
 
-**Smaller cities.** Blinkit says its new smaller-city stores reach about 1,000 orders per day on a timeline like metro stores, net order values are 85 to 90 percent of metro, and retention is comparable. It also says some small markets will remain too small.[^17] Flipkart reports that its 90 added small cities grew more than 4,000% year on year, a company figure from a small base.[^14] Amazon says 70% of its new Prime members come from smaller markets.[^14] Healthcare and pharmacy-lite items in these towns are an opening worth a look, but no source checked gives a number for it. <span class="badge unconfirmed">Unconfirmed</span>
+**Smaller cities.** Blinkit says its new smaller-city stores reach about 1,000 orders per day on a timeline like metro stores, net order values are 85 to 90 percent of metro, and retention is comparable. It also says some small markets will remain too small.[^17] Flipkart reports that its 90 added small cities grew more than 4,000% year on year, a company figure from a small base.[^14] Amazon says 70% of its new Prime members come from smaller markets.[^14] Healthcare and pharmacy-lite items in these towns are an opening worth a look, but no source checked gives a number for it.
 
-**Teenagers and children.** A search turned up no 2026 data on under-18 users or on age checks for age-restricted goods in a page checked, so this is a coverage gap and not a finding. The risk is easy to state: a platform that delivers anything in minutes to a phone number can deliver tobacco, energy drinks or alcohol where legal to a minor unless the app or the rider checks age. Search results show older reports of cigarette sales through these apps and a rider arrested for delivering cigarettes to students; the research did not open them. <span class="badge unconfirmed">Unconfirmed</span>
+**Teenagers and children.** A search turned up no 2026 data on under-18 users or on age checks for age-restricted goods in a page checked, so this is a coverage gap and not a finding. The risk is easy to state: a platform that delivers anything in minutes to a phone number can deliver tobacco, energy drinks or alcohol where legal to a minor unless the app or the rider checks age. Search results show older reports of cigarette sales through these apps and a rider arrested for delivering cigarettes to students; the research did not open them.
 
-**Older users and women.** A search turned up no sourced data on seniors or women as quick-commerce segments in 2026. Product reasoning only: seniors need large type, voice ordering and a person to call; women shoppers and women riders raise safety and night-delivery questions. Mark as unsourced. <span class="badge unconfirmed">Unconfirmed</span>
+**Older users and women.** A search turned up no sourced data on seniors or women as quick-commerce segments in 2026. Product reasoning only: seniors need large type, voice ordering and a person to call; women shoppers and women riders raise safety and night-delivery questions. Mark as unsourced.
 
 **Merchants and brands.** Large FMCG brands buy ads and warehousing services; small brands need distribution without a distributor, which is the platform's pitch. Kirana stores and distributors are the losers in the price complaint above.[^6]
 
@@ -431,10 +431,10 @@ Unit: one order. Base: GTV $115.19 per order, Q3 2026 (September quarter). Share
 
 | Line | Per unit | Share | What drives it (cost or revenue function) | Basis |
 |---|---|---|---|---|
-| Transaction revenue | $8.36 | 7.3% | Customer and retailer fees, shopper pay netted out <span class="badge unconfirmed">Unconfirmed</span> |[^32] ($764 million) |
+| Transaction revenue | $8.36 | 7.3% | Customer and retailer fees, shopper pay netted out |[^32] ($764 million) |
 | Ads and other | plus $3.62 | 3.1% | Brand ads plus retailer software; up 23% a year |[^32] ($331 million) |
 | **Revenue** | **$11.98** | **10.4%** | |[^32] ($1,095 million) |
-| Cost of revenue | minus $3.38 | 2.9% | Payments, insurance, hosting <span class="badge unconfirmed">Unconfirmed</span> |[^32] ($309 million) |
+| Cost of revenue | minus $3.38 | 2.9% | Payments, insurance, hosting |[^32] ($309 million) |
 | **Gross profit** | **$8.60** | **7.5%** | | reported $786 million |
 | Operations and support | minus $0.77 | 0.7% | Shopper and customer support | reported $70 million |
 | Research and development | minus $2.12 | 1.8% | Fixed; falls per order with scale | reported $194 million |
@@ -448,7 +448,7 @@ On 29 October 2026 DoorDash agreed to buy Instacart at $65 a share, about $17 bi
 
 **Cost and revenue functions.**
 - Revenue per order = GTV per order × (transaction take + ad rate). Ads grow faster than orders (23% against 10%), so mix improves.
-- Net take per order = customer fees + retailer fees minus shopper pay per batch <span class="badge unconfirmed">Unconfirmed</span>. Batching is the main cost lever.
+- Net take per order = customer fees + retailer fees minus shopper pay per batch. Batching is the main cost lever.
 - R&D and G&A are fixed: about $3.28 an order today and falling as orders grow (calculated).
 
 **Where it leaks.**
@@ -487,7 +487,7 @@ Read the bars with care. Zepto shows the most orders per store, and it is also t
 
 #### Illustrative break-even (made-up numbers, for method only)
 
-Take a store with ₹2.5 lakh of fixed cost a day (rent, staff, power) and a contribution of ₹20 per order after goods margin, ads, rider pay, packaging and discounts. Break-even is 12,500 orders a day, far above any figure in the filings, so reality must be a larger c or a lower F. If ads and mix lift contribution to ₹60, break-even falls to about 4,200 orders. If the store also does 1,100 orders a day, it still falls short and needs c near ₹227. These numbers are invented to show the method and are not any company's. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> In an interview, state the assumptions, say which one you would check first, and then pick the lever.
+Take a store with ₹2.5 lakh of fixed cost a day (rent, staff, power) and a contribution of ₹20 per order after goods margin, ads, rider pay, packaging and discounts. Break-even is 12,500 orders a day, far above any figure in the filings, so reality must be a larger c or a lower F. If ads and mix lift contribution to ₹60, break-even falls to about 4,200 orders. If the store also does 1,100 orders a day, it still falls short and needs c near ₹227. These numbers are invented to show the method and are not any company's. In an interview, state the assumptions, say which one you would check first, and then pick the lever.
 
 Three supply-side facts shape the curve. **Store setup cost is rising**: an article on Eternal's June 2026 letter says it rose from ₹1 crore to ₹2.5 crore per store.[^33] **Shrink is a real line**, about 1.8% of net order value at Blinkit in Q1 FY27. **Cash is tied up in stock** under the inventory model: Eternal's cash balance fell ₹1,813 crore to ₹16,475 crore in the quarter, mainly from seasonal working capital.[^3] The demand side is lumpy too: a festive spike fills stores for days, and a rainy evening fills them for hours.
 
@@ -495,11 +495,11 @@ Three supply-side facts shape the curve. **Store setup cost is rising**: an arti
 
 #### 1. Drop the "10-minute" promise (January 2026)
 
-On 13 January 2026 Bloomberg reported, and TechCrunch relayed, that the labour minister met Blinkit, Instamart and Zepto and asked them to drop marketing that promises delivery within 10 minutes and to discuss rider safety. Blinkit had reportedly already removed the messaging; the report does not confirm Zepto or Instamart had.[^28] The trigger was a New Year's Eve protest by more than 200,000 app-based workers, per a report quoted by TechCrunch, over penalties for late delivery and a lack of social security. Who gains: riders, who face less time pressure. Who loses: brand claims built on a number. Status: a request reported through anonymous sources, not a notified rule. The research have not confirmed what each app shows today <span class="badge unconfirmed">Unconfirmed</span>.
+On 13 January 2026 Bloomberg reported, and TechCrunch relayed, that the labour minister met Blinkit, Instamart and Zepto and asked them to drop marketing that promises delivery within 10 minutes and to discuss rider safety. Blinkit had reportedly already removed the messaging; the report does not confirm Zepto or Instamart had.[^28] The trigger was a New Year's Eve protest by more than 200,000 app-based workers, per a report quoted by TechCrunch, over penalties for late delivery and a lack of social security. Who gains: riders, who face less time pressure. Who loses: brand claims built on a number. Status: a request reported through anonymous sources, not a notified rule. The research have not confirmed what each app shows today.
 
 #### 2. Social security for gig workers (Code in force 21 November 2025, Rules 8 May 2026)
 
-Aggregators must contribute 1% to 2% of annual turnover, capped at 5% of what they pay gig workers, whichever is lower. A worker qualifies after 90 days with one aggregator or 120 days across several in the previous year. Aggregators had to register on the portal and upload workers within 45 days, by 21 June 2026. The Rules do not fix the exact contribution rate or a start date, no benefit schemes had been notified by mid-2026, and the fund has no inflow yet.[^26] Who gains: riders, in time. Who loses: platforms, whose margin is thin enough that a 1 to 2 percent charge on turnover is large; for a business running at 0.9% adjusted EBITDA of net order value, a charge near that size would erase it unless costs or prices move. <span class="badge unconfirmed">Unconfirmed</span> The sentence about the size of the charge is calculated, not a company statement.
+Aggregators must contribute 1% to 2% of annual turnover, capped at 5% of what they pay gig workers, whichever is lower. A worker qualifies after 90 days with one aggregator or 120 days across several in the previous year. Aggregators had to register on the portal and upload workers within 45 days, by 21 June 2026. The Rules do not fix the exact contribution rate or a start date, no benefit schemes had been notified by mid-2026, and the fund has no inflow yet.[^26] Who gains: riders, in time. Who loses: platforms, whose margin is thin enough that a 1 to 2 percent charge on turnover is large; for a business running at 0.9% adjusted EBITDA of net order value, a charge near that size would erase it unless costs or prices move. The sentence about the size of the charge is calculated, not a company statement.
 
 #### 3. Karnataka's gig workers Act (2025, court order July 2026)
 
@@ -507,7 +507,7 @@ Karnataka's Act charges a welfare fee on platform payouts: 1% for food and groce
 
 #### 4. Food safety and dark store inspections (August and October 2026)
 
-A Maharashtra inspection drive covered 86 food business establishments, issued 60 improvement notices and suspended 14 licences: five Blinkit, five Zepto and two Instamart outlets named in the report (the count shown adds to twelve against the headline of fourteen, which the research could not reconcile <span class="badge unconfirmed">Unconfirmed</span>).[^22] The same report says a Blinkit facility in Malad West had its licence suspended after a cockroach infestation and that Karnataka sealed a Zepto warehouse in Hoskote. On 13 October 2026 the food regulator's chief said it is planning to require manufacturing date, expiry date and batch number on online listings, to hold platforms answerable for misleading manufacturer claims, and to tighten dark store checks. It is under consideration, with no effective date. Prosecutions of e-commerce firms are up at least five to six times in a year, he said.[^21] Who gains: customers, who can see shelf life before paying. Who loses: platforms whose catalogue pages carry no dates today.
+A Maharashtra inspection drive covered 86 food business establishments, issued 60 improvement notices and suspended 14 licences: five Blinkit, five Zepto and two Instamart outlets named in the report (the count shown adds to twelve against the headline of fourteen, which the research could not reconcile).[^22] The same report says a Blinkit facility in Malad West had its licence suspended after a cockroach infestation and that Karnataka sealed a Zepto warehouse in Hoskote. On 13 October 2026 the food regulator's chief said it is planning to require manufacturing date, expiry date and batch number on online listings, to hold platforms answerable for misleading manufacturer claims, and to tighten dark store checks. It is under consideration, with no effective date. Prosecutions of e-commerce firms are up at least five to six times in a year, he said.[^21] Who gains: customers, who can see shelf life before paying. Who loses: platforms whose catalogue pages carry no dates today.
 
 #### 5. Dark patterns and fees (consumer authority, December 2025)
 
@@ -515,7 +515,7 @@ The consumer protection authority fined Zepto ₹7 lakh for drip pricing (mandat
 
 #### 6. Competition: discounting and exclusive deals (open)
 
-The distributor federation filed a complaint on 20 February 2025 alleging predatory pricing and exclusive supply deals by Zomato (Blinkit), Swiggy and Zepto. The competition commission asked for market share data, evidence of exclusive deals, price discrimination by location or device and below-cost sales.[^44] The restaurant association has separately complained about Blinkit's and Instamart's private-label cafe brands entering the business.[^6] A search turned up no order or decision in the pages checked, and a headline the research saw in search suggests a preliminary look in June 2025 that the research did not open <span class="badge unconfirmed">Unconfirmed</span>. Treat the status as unconfirmed.
+The distributor federation filed a complaint on 20 February 2025 alleging predatory pricing and exclusive supply deals by Zomato (Blinkit), Swiggy and Zepto. The competition commission asked for market share data, evidence of exclusive deals, price discrimination by location or device and below-cost sales.[^44] The restaurant association has separately complained about Blinkit's and Instamart's private-label cafe brands entering the business.[^6] A search turned up no order or decision in the pages checked, and a headline the research saw in search suggests a preliminary look in June 2025 that the research did not open. Treat the status as unconfirmed.
 
 #### 7. Who may hold stock: ownership rules for the inventory model
 
@@ -523,7 +523,7 @@ Foreign-controlled firms may run a marketplace but not hold inventory sold to In
 
 #### 8. Still pending
 
-The contribution rate and start date under the central code; the food regulator's listing rule; the competition commission's view on discounting; whether the Karnataka fee survives the final hearing; and age-restricted goods. On that last one a search turned up only older reports of cigarette sales through quick-commerce apps and a rider arrested for delivering cigarettes to students, none opened in full, so treat the age-check gap as <span class="badge unconfirmed">Unconfirmed</span>.
+The contribution rate and start date under the central code; the food regulator's listing rule; the competition commission's view on discounting; whether the Karnataka fee survives the final hearing; and age-restricted goods. On that last one a search turned up only older reports of cigarette sales through quick-commerce apps and a rider arrested for delivering cigarettes to students, none opened in full, so treat the age-check gap as uncertain.
 
 ### Technology and infrastructure stack {ref}
 
@@ -542,7 +542,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 36 web sources, 0 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 16 items in this module
 As of: 3 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

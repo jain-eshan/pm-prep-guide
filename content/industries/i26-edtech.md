@@ -19,14 +19,14 @@ tags: [industry-playbook, edtech]
 Read this before any interview at an edtech (education technology) company, or any case about course completion, refunds, free tiers or AI tutors. In 15 minutes you will know how the money moves, who pays and who uses, what PMs (product managers) here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
 
 - **The job:** sell a result (an exam rank, a degree), a skill (a job skill, a language) or a tool (software for tutors and schools).[^1] The buyer often is not the user: a parent pays for a teenager's NEET batch (NEET is the national medical entrance exam), an employer pays for a course licence.
 - **The money:** course fees paid up front, subscriptions, and shares of fees with universities or tutors. PhysicsWallah (PW), the listed leader in test prep, booked Rs 1,242 crore in Q2 FY27 (July to September 2026) with an 18.8% margin before interest, tax and wear on assets, counting rent as a cost (the 28% PW reports also includes income from its cash).[^2]
-- **The fight now:** consolidation and free AI. upGrad bought Unacademy, Coursera combined with Udemy in May 2026, Byju's is in insolvency, and Google gives students free AI study tools.[^3][^4][^5][^6] <span class="badge unconfirmed">Unconfirmed</span> Money is scarce: Indian edtech raised $214 million in the first eight months of 2026, against $4.3 billion in 2021.[^7]
+- **The fight now:** consolidation and free AI. upGrad bought Unacademy, Coursera combined with Udemy in May 2026, Byju's is in insolvency, and Google gives students free AI study tools.[^3][^4][^5][^6] Money is scarce: Indian edtech raised $214 million in the first eight months of 2026, against $4.3 billion in 2021.[^7]
 - **Say in an interview:** name who pays and who uses before you design anything. Trust, refunds and the exam calendar move the numbers. If a free AI tool already does the job, a paid product is selling accountability, not content.
 - **Anchors:** PhysicsWallah, upGrad, Byju's, Coursera and Duolingo. Fee payments and loans are in the [payments](#i01-payments-upi) and [banking and lending](#i17-banking-lending-cards) briefs; free study modes are in [consumer AI](#i10-consumer-ai).
 
@@ -65,7 +65,7 @@ At PW the big costs are people and, for classrooms, centres. Employee cost was R
 |---|---|---|---|---|
 | [PhysicsWallah](#i26-edtech-companies~physicswallah) | Online batches plus classroom centres | Rs 3,900 crore revenue, FY26[^13] | Teacher brand built on free lectures; low prices | Teachers can leave; it pays bonuses to hire teachers who bring students[^14] |
 | [upGrad](#i26-edtech-companies~upgrad), with [Unacademy](#i26-edtech-companies~unacademy) | Degrees, executive courses, test prep | Rs 2,070 crore gross revenue, FY26[^8] | University partners, and now an exam-prep audience | Still loss-making; Unacademy's revenue fell 16% in FY25[^15] |
-| [Eruditus](#i26-edtech-companies~eruditus) | Executive courses with universities | Rs 3,733 crore revenue, year to March 2024; later results not checked <span class="badge unconfirmed">Unconfirmed</span>[^16] | Premium university brands | Adjusted EBITDA loss (profit measure with some costs removed) of Rs 69 crore that year[^16] |
+| [Eruditus](#i26-edtech-companies~eruditus) | Executive courses with universities | Rs 3,733 crore revenue, year to March 2024; later results not checked[^16] | Premium university brands | Adjusted EBITDA loss (profit measure with some costs removed) of Rs 69 crore that year[^16] |
 | [Byju's](#i26-edtech-companies~byju-s) | Test prep and school learning, now in insolvency | Valued at $22 billion in March 2022, later marked near $1 billion[^17] | What remains of value sits in Aakash, a coaching chain it partly owns[^18] | Sales-led growth, refund complaints and debt[^17] |
 | [Coursera](#i26-edtech-companies~coursera), with Udemy | Course marketplace and enterprise subscriptions | $376.7 million revenue, July to September 2026[^10] | Very large catalogue and employer customers | Consumer revenue down 9% after adjusting for the Udemy merger[^10] |
 | [Duolingo](#i26-edtech-companies~duolingo) | Freemium language app | 64.9 million daily users, 13.1 million paid subscribers, July to September 2026[^19] | A daily habit built on streaks | Paid subscribers grew 14% while daily users grew 29%[^9] |
@@ -143,7 +143,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 27 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 2 items in this module
 As of: 25 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

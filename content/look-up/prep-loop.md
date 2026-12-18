@@ -65,6 +65,5 @@ The [Start page](#index) has a sample week for each path; this is what one page 
 ::: sources
 Built on: the guide's own study method and the pm-prep-buddy coach skill
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles
-Unconfirmed: 0 items
 As of: 2026-12-17
 :::

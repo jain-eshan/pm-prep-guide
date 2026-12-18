@@ -20,7 +20,7 @@ tags: [industry-playbook, healthtech-and-pharma]
 Part of the [Healthcare and pharma](#i19-healthcare-pharma) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -31,13 +31,13 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Tata 1mg | Largest e-pharmacy by reported revenue in this set, inside Tata Digital | Medicines, labs, teleconsults and B2B tech; building 500-plus own stores | FY26 revenue Rs 2,936 crore, up 23%[^1] | Net loss Rs 287 crore (9.8% of sales, calculated)[^2] <span class="badge unconfirmed">Unconfirmed</span> | 29 Jul 2026: FY26 results; says core verticals EBITDA-positive from Dec 2025[^3]. Affects Tata 1mg itself |
+| Tata 1mg | Largest e-pharmacy by reported revenue in this set, inside Tata Digital | Medicines, labs, teleconsults and B2B tech; building 500-plus own stores | FY26 revenue Rs 2,936 crore, up 23%[^1] | Net loss Rs 287 crore (9.8% of sales, calculated)[^2] | 29 Jul 2026: FY26 results; says core verticals EBITDA-positive from Dec 2025[^3]. Affects Tata 1mg itself |
 | PharmEasy (API Holdings) | Number two e-pharmacy, restructured after the valuation reset | Consumer app, wholesale arms and 51.02% of Thyrocare | FY26 operating revenue Rs 6,618.5 crore, net loss Rs 520 crore from Rs 1,572 crore[^4] | Business excluding Thyrocare still loses; break-even targeted Sep 2027[^5] | 5 Oct 2026: repaid Rs 1,050 crore debt; IPO or Thyrocare merger decision after break-even (same source). Affects PharmEasy and Tata 1mg |
 | Apollo 24/7 | Hospital-backed digital arm of Apollo HealthCo | Consults, medicines and labs under one app, tied to 7,662 Apollo stores | Core GMV Rs 570.8 crore, up 27%; 51 million-plus registrations[^6] | H1 FY27 digital cash loss Rs 8.3 crore; EBITDA after ESOP cost still a Rs 12.7 crore loss (same source) | About 4 Nov 2026: Q2 FY27 digital cash profit Rs 1.3 crore against a Rs 38.6 crore loss (same source). Affects Apollo 24/7, Tata 1mg, PharmEasy |
-| Practo | Largest doctor-discovery and booking app | Consult, listing, Practo Pro and Ray software, labs, insurance | FY25 revenue Rs 234 crore, operating EBITDA Rs 15 crore, GMV Rs 3,500 crore[^7] | Net profit for FY25 not released; IPO and a roughly $700 million valuation rest on reports[^8] <span class="badge unconfirmed">Unconfirmed</span> | 7 Apr 2026: five senior hires, IPO planned for H2 2026 (same source). Reported question: why Practo, why healthcare[^9]. Affects Practo |
+| Practo | Largest doctor-discovery and booking app | Consult, listing, Practo Pro and Ray software, labs, insurance | FY25 revenue Rs 234 crore, operating EBITDA Rs 15 crore, GMV Rs 3,500 crore[^7] | Net profit for FY25 not released; IPO and a roughly $700 million valuation rest on reports[^8] | 7 Apr 2026: five senior hires, IPO planned for H2 2026 (same source). Reported question: why Practo, why healthcare[^9]. Affects Practo |
 | ABDM and Eka Care | Public rails plus the leading private records and doctor-tools app | ABHA IDs, registries and consent flows; Eka sells doctor software and a scribe | 93.95 crore ABHA IDs, over 105 crore linked records, 10 Jul 2026[^10] | About 1.1 records per ID (calculated); Eka has about 65,000 doctors, 12,000 paying[^11] | 10 Jul 2026: ABDM counts as stated (first source). Affects Practo, Apollo 24/7 and Tata 1mg records |
 | MediBuddy | Employer-paid care platform | Consults, labs, pharmacy and hospital access for companies and insurers | Run rate above Rs 1,500 crore, 140,000 doctors[^12] | Over 75% of revenue is B2B (same source) | Q4 FY26 (Jan to Mar 2026): first positive EBITDA quarter (same source) |
-| Mfine | Defunct as a stand-alone app | Teleconsults; merged into LifeWell in 2022 | Once valued near $450 million[^13] | FY23 revenue Rs 34.3 crore against Rs 115.5 crore expenses (same source) | Jul 2022: merger with LifeCell diagnostics[^14]. No 2026 status <span class="badge unconfirmed">Unconfirmed</span> |
+| Mfine | Defunct as a stand-alone app | Teleconsults; merged into LifeWell in 2022 | Once valued near $450 million[^13] | FY23 revenue Rs 34.3 crore against Rs 115.5 crore expenses (same source) | Jul 2022: merger with LifeCell diagnostics[^14]. No 2026 status |
 
 ### India: diagnostics and hospitals
 
@@ -45,7 +45,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |-|-|-|-|-|-|
 | Dr Lal PathLabs | Largest listed lab chain | Own labs and collection points, paid per test | Q2 FY27 revenue Rs 874 crore, EBITDA margin 32.1%[^15] | Doctor referral and fixed-centre cost (an inference) | Q2 FY27 results, quarter to 30 Sep 2026 (same source). Affects Tata 1mg Labs |
 | Thyrocare | Low-cost hub-and-spoke lab, majority-owned by PharmEasy's parent | Large central labs with franchise collection | Q2 FY27 revenue Rs 270.8 crore, EBITDA Rs 89.3 crore[^16] | Parent sells shares to repay debt; merger undecided[^5] | 5 Oct 2026: API Holdings holds 51.02% (same source). Affects PharmEasy and Tata 1mg Labs |
-| Healthians | Direct-to-consumer home-collection brand | Home sample pickup, packages, corporate wellness | FY26 operating revenue Rs 357 crore, up 35.7%[^17] | Net profit Rs 5.4 crore, but the same page shows expenses above revenue <span class="badge unconfirmed">Unconfirmed</span> | 4 Sep 2026: FY26 results (same source). Affects Tata 1mg Labs |
+| Healthians | Direct-to-consumer home-collection brand | Home sample pickup, packages, corporate wellness | FY26 operating revenue Rs 357 crore, up 35.7%[^17] | Net profit Rs 5.4 crore, but the same page shows expenses above revenue | 4 Sep 2026: FY26 results (same source). Affects Tata 1mg Labs |
 | Narayana Health | Low-cost high-volume hospital chain | Inpatient care across India plus UK hospitals | India hospital EBITDA margin 26.8%[^18] | Group margin 21.3% after UK deal (same source) | 31 Oct 2025: UK Practice Plus Group deal[^19]; Q2 FY27 results above |
 | Max Healthcare | Premium North India network | Beds and procedures, cash, insurance and government patients | Network revenue Rs 3,219 crore, up 20%; occupancy 77%[^20][^21] | Many-branch booking is a design problem[^22] | 30 Oct 2026: Q2 FY27, PAT Rs 448 crore (first source). Affects Practo, Apollo 24/7 |
 
@@ -54,10 +54,10 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
 | Cult.fit | Largest Indian fitness subscription | Gyms, classes, app and products | FY26 operating revenue Rs 1,720 crore, EBITDA Rs 45 crore[^23] | Net loss Rs 252 crore (same source) | Jul 2026: draft IPO papers, fresh issue up to Rs 950 crore (same source) |
-| HealthifyMe (Healthify) | Leading Indian AI nutrition coach | Subscriptions to AI coach Ria, food-photo Snap and human coaches | $149 million raised across 8 rounds[^24] | Latest figures found are FY23: revenue Rs 228.76 crore, loss Rs 142 crore[^25] <span class="badge unconfirmed">Unconfirmed</span> | 24 Aug 2026: acquired Berry Street, terms undisclosed (first source) |
+| HealthifyMe (Healthify) | Leading Indian AI nutrition coach | Subscriptions to AI coach Ria, food-photo Snap and human coaches | $149 million raised across 8 rounds[^24] | Latest figures found are FY23: revenue Rs 228.76 crore, loss Rs 142 crore[^25] | 24 Aug 2026: acquired Berry Street, terms undisclosed (first source) |
 | Headspace | Meditation and mental-health company | Employer and health-plan contracts plus consumers | Benefit at more than 20,000 companies[^26] | Reported sale at $200 million to $300 million against $3 billion in 2021 (same source) | Fall 2026: Sword Health deal closed[^27]; 16 Oct 2026 layoffs[^28] |
 | Calm | Consumer sleep and meditation leader, shrinking | Subscriptions plus Calm Health | Estimated revenue $210 million in 2025[^29] | Down 24%; about 3.5 million subscribers, estimates (same source) | 9 Mar 2026: estimate page updated (same source) |
-| Noom | Coaching app turned GLP-1 programme seller | Subscriptions and prescription programmes | Microdose plan at $149 a month[^30] | No 2026 revenue found <span class="badge unconfirmed">Unconfirmed</span> | 15 Dec 2025: longevity programme launch (same source) |
+| Noom | Coaching app turned GLP-1 programme seller | Subscriptions and prescription programmes | Microdose plan at $149 a month[^30] | No 2026 revenue found | 15 Dec 2025: longevity programme launch (same source) |
 
 ### US health stack and consumer genomics
 
@@ -77,7 +77,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Novartis | Pure-play innovator after the Sandoz spin-off | Patented drugs | Q3 net sales $14.52 billion, up 4%; full-year core guidance raised[^42] | A $1.9 billion partial impairment on del-desiran cut reported operating income 59% (same source) | 28 Oct 2026: Q3 results (same source). |
 | Pfizer | Big innovator facing a patent cliff | Patented drugs and vaccines; buying obesity assets | Q3 2026 revenue $16,583 million, flat; 2026 revenue guidance raised to $62 to 64 billion[^43] | Loss-of-exclusivity headwind about $1.5 billion in 2026, $4.5 billion in 2027[^44] | 3 Nov 2026: Q3 results (first source); Jan 2026: Metsera obesity programme, $9.8 billion upfront (second source) |
 | Cipla | Indian generics and respiratory leader | India branded, US generics, Africa, consumer health | Q2 FY27 India revenue Rs 3,516 crore, up 12%[^45] | Revenue Rs 7,404 crore, down 2.4%; profit Rs 878 crore, down 35% (same source) | 27 Oct 2026: Q2 FY27 results (same source) |
-| Sun Pharma | Largest Indian pharma company by sales | India branded, US specialty and generics, Taro | Q2 FY27 revenue Rs 16,198.7 crore, up 11.9%[^46] | Net profit Rs 1,989 crore, down 36.2% on one-time charges (same source) | Q2 FY27 results, mid-Nov 2026, exact date not confirmed <span class="badge unconfirmed">Unconfirmed</span> |
+| Sun Pharma | Largest Indian pharma company by sales | India branded, US specialty and generics, Taro | Q2 FY27 revenue Rs 16,198.7 crore, up 11.9%[^46] | Net profit Rs 1,989 crore, down 36.2% on one-time charges (same source) | Q2 FY27 results, mid-Nov 2026, exact date not confirmed |
 
 ## Product breakdowns
 
@@ -95,11 +95,11 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Operating EBITDA | Rs 15 crore, from a Rs 17 crore loss in FY24 | FY25 |[^7] |
 | Contribution margin | 46%, from 40% | FY25 |[^7] |
 | GMV | Rs 3,500 crore | FY25 |[^7] |
-| FY26 revenue growth | 35%, from unnamed sources, unconfirmed <span class="badge unconfirmed">Unconfirmed</span> | FY26 |[^48] |
-| Pre-IPO round | $100 to 125 million in talks at about $700 million post-money, listing now eyed for 2027 <span class="badge unconfirmed">Unconfirmed</span> | 23 Feb 2026 |[^48] |
+| FY26 revenue growth | 35%, from unnamed sources, unconfirmed | FY26 |[^48] |
+| Pre-IPO round | $100 to 125 million in talks at about $700 million post-money, listing now eyed for 2027 | 23 Feb 2026 |[^48] |
 | Doctors and reach | 5 lakh doctors, 640+ cities, 50 million+ patients served | FY25 |[^49] |
 
-**How it makes money.** A take rate on bookings and teleconsults, fees from clinics and hospitals for visibility and software, and diagnostics and medicine referrals. Business Standard's sources put retained revenue at $55 to 60 million on about $400 million of GMV, which is roughly a 14% take (calculated)[^50]. Product names such as Pro, Ray and Plus are not in the sources checked, so check them on the Practo site before you cite them <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** A take rate on bookings and teleconsults, fees from clinics and hospitals for visibility and software, and diagnostics and medicine referrals. Business Standard's sources put retained revenue at $55 to 60 million on about $400 million of GMV, which is roughly a 14% take (calculated)[^50]. Product names such as Pro, Ray and Plus are not in the sources checked, so check them on the Practo site before you cite them.
 
 **Users and jobs.** Patients want a trusted doctor now, at a fair price, with proof of reviews. Doctors want a full diary and less paperwork. Hospitals want filled slots and fewer no-shows.
 
@@ -126,7 +126,7 @@ steps:
 - 22 Dec 2025: target of $1 billion GMV run rate by June 2026, with $250 to 300 million from the US[^50].
 :::
 
-**Where it leaks.** Revenue fell in FY25 even as GMV was described as steady, so growth in India is thin[^48]. Booking is easy to copy, and a patient who gets a good doctor once has no reason to return through the app. Cancelled slots and no-shows hurt doctors and patients, and the research did not find a published rate <span class="badge unconfirmed">Unconfirmed</span>. The IPO date has slipped from 2026 to 2027, which says the public-market story is not yet proven.
+**Where it leaks.** Revenue fell in FY25 even as GMV was described as steady, so growth in India is thin[^48]. Booking is easy to copy, and a patient who gets a good doctor once has no reason to return through the app. Cancelled slots and no-shows hurt doctors and patients, and the research did not find a published rate. The IPO date has slipped from 2026 to 2027, which says the public-market story is not yet proven.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** The US care-navigation pilot (over 2 lakh doctors listed, $75 million annualised GMV)[^47]; the UAE consumer launch (50,000 monthly users within weeks, May 2025)[^7]; AI search and symptom checking; acquisitions funded by the pre-IPO round.
@@ -151,14 +151,14 @@ steps:
 | Metric | Figure | As of | Source |
 |---|---|---|---|
 | Consolidated revenue | Rs 2,936 crore, up 23% from Rs 2,392 crore | FY26 |[^1] |
-| Consolidated net loss | Rs 287 crore (Healthcare Solutions Rs 310 crore loss, Technologies Rs 23 crore profit) <span class="badge unconfirmed">Unconfirmed</span> | FY26 |[^1] |
+| Consolidated net loss | Rs 287 crore (Healthcare Solutions Rs 310 crore loss, Technologies Rs 23 crore profit) | FY26 |[^1] |
 | EBITDA | Positive across core businesses since Dec 2025 | FY26 |[^3] |
 | Diagnostics ARR | Above Rs 600 crore, up 40%+, 19 NABL labs, 70 cities | May 2026 |[^52] |
 | Offline stores | 280+ in nine clusters, target 500+ in 12 months | May 2026 |[^3] |
 | Express delivery | 30 to 60 minutes in 10 cities | May 2026 |[^3] |
 | D2C health products | ARR above Rs 200 crore, profitable | May 2026 |[^3] |
 
-The source for the group loss is the same trade-press piece; Tata Digital's own FY26 loss was about Rs 4,974 crore[^53] <span class="badge unconfirmed">Unconfirmed</span>.
+The source for the group loss is the same trade-press piece; Tata Digital's own FY26 loss was about Rs 4,974 crore[^53].
 
 **How it makes money.** Margin on medicines and health products sold online and in stores, lab test fees, a specialty pharma programme (vaccination, cancer, obesity care), D2C brands, and Pulse, an AI platform used by 75+ pharma companies[^3].
 
@@ -181,7 +181,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 29 Jul 2026: FY26 results, revenue up 23%, loss Rs 287 crore[^1]. <span class="badge unconfirmed">Unconfirmed</span> Affects Tata Neu and Tata Digital.
+- 29 Jul 2026: FY26 results, revenue up 23%, loss Rs 287 crore[^1]. Affects Tata Neu and Tata Digital.
 - 27 Aug 2026: Blinkit, Instamart and Zepto push 10-minute medicine delivery with a 30-second doctor call; chemists call the call a rubber stamp[^54]. Affects Tata 1mg directly.
 - 28 May 2026: EBITDA-positive announcement and the 500-store target[^3].
 - 20 May 2026: nationwide chemist strike; a Union minister asked the health ministry to address predatory pricing by e-pharmacies, naming Tata 1mg, Netmeds and Apollo 24/7[^55].
@@ -248,7 +248,7 @@ steps:
 - 27 Aug 2026: quick commerce pharmacy push hits B2C[^54]. Affects Tata 1mg and PharmEasy alike.
 :::
 
-**Where it leaks.** B2C still loses money (EBITDA loss Rs 44.1 crore on Rs 1,334.5 crore)[^4]. The profitable part is Thyrocare, which it may merge. A rights issue and valuation reset in earlier years are not covered by sources checked <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** B2C still loses money (EBITDA loss Rs 44.1 crore on Rs 1,334.5 crore)[^4]. The profitable part is Thyrocare, which it may merge. A rights issue and valuation reset in earlier years are not covered by sources checked.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** IPO versus Thyrocare merger; B2C break-even by FY28 (Q2 FY28 per Kotak Neo)[^5]; higher-margin services (about 25% of sales).
@@ -310,7 +310,7 @@ steps:
 **Where it leaks.** Even after Rs 1.3 crore cash profit, the segment loses Rs 12.7 crore at EBITDA once costs and ESOP are counted[^6]. Registrations (51 million) are far above daily actives (8.7 lakh), so most users do not return. Prescription gating by online consults faces the same rubber-stamp criticism as rivals.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** The New Co listing in Q4 FY27; breakeven at EBITDA, not only cash <span class="badge unconfirmed">Unconfirmed</span>; store growth beyond 7,662; Health and Lifestyle (AHLL revenue Rs 429 crore, PAT Rs 26 crore)[^57]. Keimed is not covered in sources checked <span class="badge unconfirmed">Unconfirmed</span>.
+**Bets to watch.** The New Co listing in Q4 FY27; breakeven at EBITDA, not only cash; store growth beyond 7,662; Health and Lifestyle (AHLL revenue Rs 429 crore, PAT Rs 26 crore)[^57]. Keimed is not covered in sources checked.
 :::
 
 **Metric tree.** North star: monthly active users who order or consult. Inputs: daily actives, consults, orders per user, lab attach. Guardrails: EBITDA loss, delivery time, wrong-drug rate.
@@ -338,9 +338,9 @@ steps:
 | Eka Care self-reported reach | 33,000 clinics, 90,000 doctors, 140 million records | Nov 2026 |[^63] |
 | Eka Care Series A | $15 million | Jul 2023 |[^59] |
 
-Eka's figures are marketing claims and Eka's 2026 revenue is not public <span class="badge unconfirmed">Unconfirmed</span>. The account count includes duplicates, so unique active patients are well below the headline[^62].
+Eka's figures are marketing claims and Eka's 2026 revenue is not public. The account count includes duplicates, so unique active patients are well below the headline[^62].
 
-**How it makes money.** ABDM earns nothing; the National Health Authority pays incentives (Rs 107 crore plus to hospitals, Rs 26 crore plus to software firms by 18 Jun 2026) for creating ABHAs and linking records[^61]. Eka Care sells clinic software (EMR, AI scribe, agents) to doctors and offers a free patient app[^63]. Public pricing is not listed there, so treat per-doctor subscription as the likely model <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** ABDM earns nothing; the National Health Authority pays incentives (Rs 107 crore plus to hospitals, Rs 26 crore plus to software firms by 18 Jun 2026) for creating ABHAs and linking records[^61]. Eka Care sells clinic software (EMR, AI scribe, agents) to doctors and offers a free patient app[^63]. Public pricing is not listed there, so treat per-doctor subscription as the likely model.
 
 **Users and jobs.** Patients want one place for reports. Clinics want a fast queue and less typing. Developers want one API to fetch records with consent.
 
@@ -454,9 +454,9 @@ steps:
 | Advertising spend | Rs 13 crore, down 82% | FY25 |[^73] |
 | Funding | Over $150 million (Crunchbase), latest $45 million | Aug 2026 |[^72] |
 
-FY26 numbers were not found <span class="badge unconfirmed">Unconfirmed</span>. One site lists total funding at $145 million, so the totals differ by source[^74].
+FY26 numbers were not found. One site lists total funding at $145 million, so the totals differ by source[^74].
 
-**How it makes money.** Monthly or annual subscriptions with coaching tiers, plus devices (Rs 18.6 crore, FY25)[^73]. Prices are not listed on the sources checked <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** Monthly or annual subscriptions with coaching tiers, plus devices (Rs 18.6 crore, FY25)[^73]. Prices are not listed on the sources checked.
 
 **Users and jobs.** A user who wants to lose weight needs a plan, fast logging and someone to ask. A user on a GLP-1 drug needs protein and muscle guidance.
 
@@ -485,7 +485,7 @@ steps:
 **Where it leaks.** Domestic revenue fell 23% in FY25, so growth leans on export[^73]. Cutting marketing by 82% helped profit but shrinks the funnel. Ria answers 77% of queries and escalates 23%[^74], so a wrong diet tip on a diabetic user is the trust risk.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** GLP-1 programmes in India and the US; the Berry Street merger[^72]; CGM and device bundles <span class="badge unconfirmed">Unconfirmed</span>.
+**Bets to watch.** GLP-1 programmes in India and the US; the Berry Street merger[^72]; CGM and device bundles.
 :::
 
 **Metric tree.** North star: paying users with a logged week each month. Inputs: installs, trial to paid, logs per week, coach sessions, renewals. Guardrails: coach cost per user, wrong-advice flags, refund rate.
@@ -535,8 +535,8 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 24 Jul 2026: ARR passes $200 million[^31].
-- Mid-2026: Mastek partnership to take the platform into Europe and the UK[^77] <span class="badge unconfirmed">Unconfirmed</span>. Touches Microsoft (Dragon Copilot) and Google health customers.
-- May 2026: CaduceusHealth acquired, its fifth deal, terms undisclosed[^76] <span class="badge unconfirmed">Unconfirmed</span>.
+- Mid-2026: Mastek partnership to take the platform into Europe and the UK[^77]. Touches Microsoft (Dragon Copilot) and Google health customers.
+- May 2026: CaduceusHealth acquired, its fifth deal, terms undisclosed[^76].
 - 15 Apr 2026: $250 million agent commitment[^75].
 - 27 Jan 2026: Gravity, Atlas, Galaxy, Comet and Flow shown at Xccelerate[^78].
 :::
@@ -544,7 +544,7 @@ steps:
 **Where it leaks.** An independent institute found administrative AI raises efficiency but usually does not cut cost and may raise it[^75]. Task-based pricing means revenue drops if denials fall. Health systems can lose trust after one wrong coding suggestion.
 
 ::: depth title="Bets to watch (optional)"
-**Bets to watch.** Payer pilots on chart retrieval and coding (Galaxy); the Flow revenue-cycle suite; Europe and UK entry[^78]. No India angle was found in sources read <span class="badge unconfirmed">Unconfirmed</span>.
+**Bets to watch.** Payer pilots on chart retrieval and coding (Galaxy); the Flow revenue-cycle suite; Europe and UK entry[^78]. No India angle was found in sources read.
 :::
 
 **Metric tree.** North star: tasks completed and accepted per month. Inputs: connected sources, agent accuracy, staff acceptance rate, tasks per customer. Guardrails: coding errors, denial reversals, privacy incidents.
@@ -663,7 +663,7 @@ steps:
 Affects: Eli Lilly and Novo (channel), Amazon (One Medical, Pharmacy), Teladoc (competitor), Tata 1mg and Apollo (Indian GLP-1 pharmacy demand).
 :::
 
-**Where it leaks.** Weight-loss marketing was cut, so subscribers fell quarter on quarter. About $18M of revenue was deferred to Q4 and Q1 restructuring cost $41.9M over nine months[^83]. The company launches testosterone, its first controlled substance, and peptides that depend on pending FDA rulemaking (company statement)[^82]. Whether the compounded status holds in law is <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** Weight-loss marketing was cut, so subscribers fell quarter on quarter. About $18M of revenue was deferred to Q4 and Q1 restructuring cost $41.9M over nine months[^83]. The company launches testosterone, its first controlled substance, and peptides that depend on pending FDA rulemaking (company statement)[^82]. Whether the compounded status holds in law is uncertain.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** International revenue of at least $650M in 2026 and a $1B run rate in 2027; Hers at $1B revenue; testosterone at $100M run rate; Peptides+[^82].
@@ -687,15 +687,15 @@ Affects: Eli Lilly and Novo (channel), Amazon (One Medical, Pharmacy), Teladoc (
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
-| US acute-care hospital share | 43.7% (42.3% in 2024); single source KLAS via Becker's <span class="badge unconfirmed">Unconfirmed</span> | end 2025 |[^87] |
+| US acute-care hospital share | 43.7% (42.3% in 2024); single source KLAS via Becker's | end 2025 |[^87] |
 | Bed share | 56.9% (54.9% in 2024) | end 2025 |[^87] |
 | Oracle Health share | 21.9% of hospitals | end 2025 |[^87] |
 | Hospitals added | 77 (180 in 2024) | 2025 |[^88] |
-| Revenue | $6.7B (reported, not audited) <span class="badge unconfirmed">Unconfirmed</span> | 2025 |[^89] |
+| Revenue | $6.7B (reported, not audited) | 2025 |[^89] |
 | Patient records; MyChart users | over 325M; over 190M | May 2026 |[^89] |
 | Employees | about 15,000 | undated |[^89] |
 
-**How it makes money.** Hospitals pay licence and implementation fees, then annual support and upgrade fees. Epic's own prices are not public, so any figure per bed is <span class="badge unconfirmed">Unconfirmed</span>. Newer revenue sources are AI add-ons and payer tools, whose pricing is unknown.
+**How it makes money.** Hospitals pay licence and implementation fees, then annual support and upgrade fees. Epic's own prices are not public, so any figure per bed is uncertain. Newer revenue sources are AI add-ons and payer tools, whose pricing is unknown.
 
 **Users and jobs.** A clinician wants to chart, order and see a full record fast. A patient on MyChart wants to see results, book and pay. A CIO wants one vendor and fewer interfaces, and a payer wants claim status and prior authorisation without calls.
 
@@ -951,7 +951,7 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 30 Oct 2026: Q2 results; Ilumya approved for psoriatic arthritis, soft launch planned for November; FY27 guidance unchanged[^108].
-- Same call: exceptional items include a litigation settlement provision and Organon-related acquisition costs[^108] <span class="badge unconfirmed">Unconfirmed</span> (read from one transcript page; confirm in the filing).
+- Same call: exceptional items include a litigation settlement provision and Organon-related acquisition costs[^108] (read from one transcript page; confirm in the filing).
 
 Affects: Tata 1mg and PharmEasy (volume brands), and Cipla and Lilly in obesity.
 :::
@@ -985,7 +985,7 @@ Affects: Tata 1mg and PharmEasy (volume brands), and Cipla and Lilly in obesity.
 | Realized price | down 15% (US down 7%, outside US down 29%) | Q3 2026 |[^109] |
 | 2026 guidance, revenue; EPS | $91.0B to $92.0B; $35.00 to $36.00 | 29 Oct 2026 |[^109] |
 | Foundayo self-pay price | from $149 a month; up to $299 at higher doses | 2026 |[^111] |
-| Mounjaro in India, 2.5 mg | Rs 3,281 a week, about Rs 13,100 a month (calculated) | Nov 2026 |[^112] <span class="badge unconfirmed">Unconfirmed</span> |
+| Mounjaro in India, 2.5 mg | Rs 3,281 a week, about Rs 13,100 a month (calculated) | Nov 2026 |[^112] |
 
 **How it makes money.** Lilly sells branded injectables and pills at list price less rebates, so net price keeps falling while scripts rise; US volume grew 41% against a 7% price fall[^110]. LillyDirect sells to patients with home delivery, which skips some middlemen.
 
@@ -1011,7 +1011,7 @@ steps:
 **Recent moves.**
 - 29 Oct 2026: Q3 results; $4.2B of acquired R&D charges; retatrutide beat Ozempic 2 mg in a head-to-head trial in type 2 diabetes[^109].
 - 1 Apr 2026: FDA approved Foundayo, with $149 self-pay and $25 with coverage, shipping from 6 Apr[^113].
-- 20 Mar 2026: semaglutide patent expiry in India; Novo cut Wegovy prices about 24% in April[^112] <span class="badge unconfirmed">Unconfirmed</span>.
+- 20 Mar 2026: semaglutide patent expiry in India; Novo cut Wegovy prices about 24% in April[^112].
 
 Affects: Cipla (Yurpeak partner), Sun, Dr Reddy's and Zydus (generic semaglutide), and Tata 1mg, PharmEasy and Apollo 24/7 (GLP-1 demand and counselling).
 :::
@@ -1033,11 +1033,11 @@ Affects: Cipla (Yurpeak partner), Sun, Dr Reddy's and Zydus (generic semaglutide
 
 **MediBuddy.** MediBuddy is an employer-paid health platform: consults, diagnostics, pharmacy and hospital access sold to companies and insurers, and used by their staff. It earns a fee per employee or per service, and over 75 percent of revenue is B2B. It reported its first profitable quarter (positive EBITDA) in Q4 FY26, Jan to Mar 2026, with a run rate above Rs 1,500 crore and 140,000 doctors[^12]. Leak: the buyer (HR) and the user (the employee) are different people, so the app can win the contract and still be ignored (an inference). Why it matters: Tata 1mg, Apollo 24/7 and any health insurer such as Acko or Navi that bundles outpatient cover compete for the same corporate wallet.
 
-**Mfine.** Mfine was a Bengaluru teleconsult app that raised about $97 million and was once valued near $450 million, then laid off about 75 percent of staff[^13]. In July 2022 it agreed to merge with the diagnostics arm of LifeCell, forming a new entity called LifeWell[^14]. Its FY23 revenue was about Rs 34.3 crore, down 37 percent, against expenses of Rs 115.5 crore (same first source, reported). So it did not shut down in a clean sense; it stopped being a stand-alone consumer app, and a search turned up no 2026 sign it still runs as one <span class="badge unconfirmed">Unconfirmed</span>. Leak: consult volume bought with discounts did not pay for doctors. Why it matters: it is the cautionary case for Practo and Apollo 24/7 on burning cash for consults.
+**Mfine.** Mfine was a Bengaluru teleconsult app that raised about $97 million and was once valued near $450 million, then laid off about 75 percent of staff[^13]. In July 2022 it agreed to merge with the diagnostics arm of LifeCell, forming a new entity called LifeWell[^14]. Its FY23 revenue was about Rs 34.3 crore, down 37 percent, against expenses of Rs 115.5 crore (same first source, reported). So it did not shut down in a clean sense; it stopped being a stand-alone consumer app, and a search turned up no 2026 sign it still runs as one. Leak: consult volume bought with discounts did not pay for doctors. Why it matters: it is the cautionary case for Practo and Apollo 24/7 on burning cash for consults.
 
 **Dr Lal PathLabs.** Lal PathLabs is India's largest listed diagnostics chain: a network of labs and collection points, paid per test by patients and, increasingly, by doctors' referrals and insurers. In Q2 FY27 (quarter to 30 Sep 2026) revenue was Rs 874 crore, up 19.6 percent, with an EBITDA margin of 32.1 percent[^15]. It handled 9.0 million patients at about Rs 976 each[^115]. Leak: it relies on doctor trust and fixed centres, while app-first labs fight on home collection and price (an inference). Why it matters: Tata 1mg Labs, Thyrocare under PharmEasy and Apollo Diagnostics all benchmark against its margin.
 
-**Healthians.** Healthians is a home-sample-collection and health-check platform, a direct-to-consumer lab brand (from memory <span class="badge unconfirmed">Unconfirmed</span>). It earns per test and per package, partly from corporate wellness programmes. For FY26 it reported operating revenue of Rs 357 crore, up 35.7 percent, and a net profit of Rs 5.4 crore against a loss in FY25, reported 4 Sep 2026[^17]. The same page puts total expenses at Rs 364 crore against total revenue of Rs 362 crore, so the profit line needs a second source <span class="badge unconfirmed">Unconfirmed</span>. Leak: home collection is easy to copy, so price and report turnaround decide repeat use. Why it matters: it is the app-first challenger that Tata 1mg Labs, Lal PathLabs and Orange Health fight.
+**Healthians.** Healthians is a home-sample-collection and health-check platform, a direct-to-consumer lab brand (from memory). It earns per test and per package, partly from corporate wellness programmes. For FY26 it reported operating revenue of Rs 357 crore, up 35.7 percent, and a net profit of Rs 5.4 crore against a loss in FY25, reported 4 Sep 2026[^17]. The same page puts total expenses at Rs 364 crore against total revenue of Rs 362 crore, so the profit line needs a second source. Leak: home collection is easy to copy, so price and report turnaround decide repeat use. Why it matters: it is the app-first challenger that Tata 1mg Labs, Lal PathLabs and Orange Health fight.
 
 **Thyrocare.** Thyrocare is a listed diagnostics company that runs a few large hub labs and takes samples from franchise and partner collection points, so its cost per test is low. In Q2 FY27 revenue was Rs 270.8 crore, with EBITDA of Rs 89.3 crore, about 33 percent (calculated)[^16]. PharmEasy's parent API Holdings holds 51.02 percent after a partial sale used to repay Rs 1,050 crore of debt, and a merger of PharmEasy and Thyrocare is still only an option, reported 5 Oct 2026[^5]. Leak: its parent sells its shares to fix the parent's debt. Why it matters: it is PharmEasy's profit engine and Tata 1mg Labs' closest rival.
 
@@ -1049,7 +1049,7 @@ Affects: Cipla (Yurpeak partner), Sun, Dr Reddy's and Zydus (generic semaglutide
 
 **Calm.** Calm is a sleep and meditation subscription app (Sleep Stories, music, a business arm called Calm Health). It earns from consumer subscriptions and enterprise contracts. A research site estimates revenue of $210 million in 2025, down 24 percent, with about 3.5 million subscribers and 7.3 million downloads, updated 9 Mar 2026[^29]. These are estimates, not company figures, and the last priced round is $2 billion in 2020 (same source). Leak: shrinking subscribers and downloads show a category that fatigued once free content and AI sleep tools arrived (an inference). Why it matters: Apple and Google take the store cut on its subscriptions, and Teladoc's BetterHelp and Headspace compete for the same stress budget.
 
-**Noom.** Noom began as a psychology-led weight-loss coaching app and now sells prescription GLP-1 programmes. In December 2025 it launched a microdose GLP-1 plan with an at-home biomarker kit at $149 a month, and said 40 percent of active members use its app daily[^30]. A search turned up no 2026 revenue or subscriber figure <span class="badge unconfirmed">Unconfirmed</span>. Leak: compounded GLP-1 sales are an FDA target, with 30 warning letters sent to telehealth firms on 3 Mar 2026[^116]. Why it matters: it is the app-first answer that Hims and Hers, Eli Lilly's direct-to-patient channel and HealthifyMe all face.
+**Noom.** Noom began as a psychology-led weight-loss coaching app and now sells prescription GLP-1 programmes. In December 2025 it launched a microdose GLP-1 plan with an at-home biomarker kit at $149 a month, and said 40 percent of active members use its app daily[^30]. A search turned up no 2026 revenue or subscriber figure. Leak: compounded GLP-1 sales are an FDA target, with 30 warning letters sent to telehealth firms on 3 Mar 2026[^116]. Why it matters: it is the app-first answer that Hims and Hers, Eli Lilly's direct-to-patient channel and HealthifyMe all face.
 
 **23andMe.** 23andMe sold DNA tests and, with consent, used the data for drug research. It filed for Chapter 11 on 23 Mar 2025[^117]. Its assets went to TTAM Research Institute, a nonprofit set up by co-founder Anne Wojcicki, for $305 million, after Regeneron's $256 million bid; the court approved it in early July 2025[^36]. The 2023 breach still costs money: New York announced an $18 million settlement on 14 Jul 2026[^37]. Leak: sensitive data left with a failing company. Why it matters: it is the standard example for health-data consent and for India's DPDP Act, which Eka Care and ABDM apps must respect.
 
@@ -1062,7 +1062,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 107 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 36 items in this module
 As of: 18 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

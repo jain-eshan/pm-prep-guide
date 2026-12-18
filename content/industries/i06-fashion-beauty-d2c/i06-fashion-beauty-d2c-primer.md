@@ -22,7 +22,7 @@ Part of the [Fashion, beauty and D2C](#i06-fashion-beauty-d2c) brief.
 Full breakdowns: [Myntra](#i06-fashion-beauty-d2c-companies~myntra), [Nykaa](#i06-fashion-beauty-d2c-companies~nykaa), [Lenskart](#i06-fashion-beauty-d2c-companies~lenskart), [boAt](#i06-fashion-beauty-d2c-companies~boat) and [Mamaearth](#i06-fashion-beauty-d2c-companies~mamaearth-honasa). [Short cards](#i06-fashion-beauty-d2c-companies~short-cards) for 11 more.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Test yourself first
@@ -59,14 +59,14 @@ Scale shows the pull. Myntra reached nearly 60 million weekly active users in th
 |---|---|---|---|
 | Marketplace commission | Seller or brand | Myntra: ₹2,657 crore in FY26 (+3%), 50.7% of operating revenue. New D2C brands in its Rising Stars programme pay no commission (Jan 2026) |[^4][^5] |
 | Advertising | Brand | Myntra: ₹1,236 crore in FY26 (+35.2%), about 24% of operating revenue (calculated) |[^4] |
-| Logistics and shipping | Seller | Myntra: ₹1,119 crore, down 53.2% from ₹2,391 crore. The reason is not stated in the source <span class="badge unconfirmed">Unconfirmed</span> |[^4] |
+| Logistics and shipping | Seller | Myntra: ₹1,119 crore, down 53.2% from ₹2,391 crore. The reason is not stated in the source |[^4] |
 | Retail margin on owned inventory | Shopper | Nykaa gross margin about 45.9% of revenue in Q1 FY27 (derived from gross profit ₹1,276 crore on revenue ₹2,782 crore) |[^6] |
 | Vertically integrated product margin | Shopper | Lenskart: 70.3% consolidated in Q1 FY27; India 64.2%, international 77.1% |[^7] |
 | Brand profit | Shopper | Honasa: like-for-like EBITDA margin 14.1% in Q1 FY27. boAt: FY26 profit ₹84.5 crore on revenue ₹2,931 crore, about 2.9% (calculated) |[^8][^9] |
 | Paid membership | Shopper | Lenskart Gold: ₹500 for one year, 8.8 million active members, FY26 fees ₹1,995 million (₹199.5 crore) |[^10][^3] |
 | Return charges | Repeat returners | Myntra charged high-return customers a ₹199 to ₹299 fee in 2023 and tested ₹15 to ₹30 per return |[^11] |
 
-The weak spot in the table is the first three rows read together. Myntra's operating revenue fell 13.5% to ₹5,242.5 crore in FY26 and it swung to a ₹581.8 crore loss from a ₹546.3 crore profit, because the logistics line halved while advertising and promotion rose 10.5% to ₹2,326.5 crore, about 44% of operating revenue (calculated).[^4] <span class="badge unconfirmed">Unconfirmed</span> A fashion marketplace therefore earns most of its money from brands that want to be seen, and spends most of it getting shoppers to look.
+The weak spot in the table is the first three rows read together. Myntra's operating revenue fell 13.5% to ₹5,242.5 crore in FY26 and it swung to a ₹581.8 crore loss from a ₹546.3 crore profit, because the logistics line halved while advertising and promotion rose 10.5% to ₹2,326.5 crore, about 44% of operating revenue (calculated).[^4] A fashion marketplace therefore earns most of its money from brands that want to be seen, and spends most of it getting shoppers to look.
 
 <figure class="chart"><figcaption><b>Myntra operating revenue by line, FY25 and FY26 (Rs crore)</b> <em>Rs crore</em><span class="cs"> Ads grew 35.2 percent while logistics income fell 53.2 percent. FY25 other income is derived by subtracting the three lines from reported operating revenue of 6,063.8 crore.[^4] Years to 31 Mar 2026.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Myntra operating revenue by line, FY25 and FY26 (Rs crore) (Rs crore)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">750</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">1,500</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">2,250</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">3,000</text><text class="ax" x="128.2" y="264" text-anchor="middle">Marketplace</text><rect class="bar s1" x="74.9" y="50.2" width="51.9" height="197.8"/><text class="vl" x="100.8" y="46.2" text-anchor="middle">2,580</text><rect class="bar s2" x="128.2" y="44.3" width="51.9" height="203.7"/><text class="vl" x="154.2" y="40.3" text-anchor="middle">2,657</text><text class="ax" x="280.8" y="264" text-anchor="middle">Advertising</text><rect class="bar s1" x="227.4" y="177.9" width="51.9" height="70.1"/><text class="vl" x="253.3" y="173.9" text-anchor="middle">914</text><rect class="bar s2" x="280.8" y="153.2" width="51.9" height="94.8"/><text class="vl" x="306.7" y="149.2" text-anchor="middle">1,236</text><text class="ax" x="433.2" y="264" text-anchor="middle">Logistics</text><rect class="bar s1" x="379.9" y="64.7" width="51.9" height="183.3"/><text class="vl" x="405.8" y="60.7" text-anchor="middle">2,390</text><rect class="bar s2" x="433.2" y="162.2" width="51.9" height="85.8"/><text class="vl" x="459.2" y="158.2" text-anchor="middle">1,119</text><text class="ax" x="585.8" y="264" text-anchor="middle">Other</text><rect class="bar s1" x="532.4" y="234.3" width="51.9" height="13.7"/><text class="vl" x="558.3" y="230.3" text-anchor="middle">179</text><rect class="bar s2" x="585.8" y="230.4" width="51.9" height="17.6"/><text class="vl" x="611.7" y="226.4" text-anchor="middle">230</text></svg><div class="lg"><span><i class="sw s1"></i>FY25</span><span><i class="sw s2"></i>FY26</span></div></figure>
 
@@ -122,9 +122,9 @@ steps:
   - Item is restocked or sold off | A clean piece goes back on the shelf, while a worn or damaged one is liquidated at a discount.
 ```
 
-Returns are not a rounding error. Trade estimates put online apparel returns at 25% to 40%, footwear at 20% to 30% and accessories at 15% to 25%, but no filing backs the ranges.[^13] <span class="badge unconfirmed">Unconfirmed</span> Myntra itself has said fit and size mismatch and photos that differ from the product drive returns, and it has tried to price repeat returners.[^11]
+Returns are not a rounding error. Trade estimates put online apparel returns at 25% to 40%, footwear at 20% to 30% and accessories at 15% to 25%, but no filing backs the ranges.[^13] Myntra itself has said fit and size mismatch and photos that differ from the product drive returns, and it has tried to price repeat returners.[^11]
 
-<figure class="chart"><figcaption><b>Estimated online return rate by fashion category, India (percent of orders)</b> <em>percent</em><span class="cs"> Trade-press ranges, not company disclosures; the article names no underlying report. Treat as indicative only.[^13][^11] Published 23 May 2025 and 19 Sep 2023 <span class="badge unconfirmed">Unconfirmed</span>.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Estimated online return rate by fashion category, India (percent of orders) (percent)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">12</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">25</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">38</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">50</text><text class="ax" x="113.0" y="264" text-anchor="middle">Accessories</text><rect class="bar s1" x="70.3" y="179.0" width="41.2" height="69.0"/><text class="vl" x="90.9" y="175.0" text-anchor="middle">15</text><rect class="bar s2" x="113.0" y="133.0" width="41.2" height="115.0"/><text class="vl" x="133.6" y="129.0" text-anchor="middle">25</text><text class="ax" x="235.0" y="264" text-anchor="middle">Footwear</text><rect class="bar s1" x="192.3" y="156.0" width="41.2" height="92.0"/><text class="vl" x="212.9" y="152.0" text-anchor="middle">20</text><rect class="bar s2" x="235.0" y="110.0" width="41.2" height="138.0"/><text class="vl" x="255.6" y="106.0" text-anchor="middle">30</text><text class="ax" x="357.0" y="264" text-anchor="middle">Apparel</text><rect class="bar s1" x="314.3" y="133.0" width="41.2" height="115.0"/><text class="vl" x="334.9" y="129.0" text-anchor="middle">25</text><rect class="bar s2" x="357.0" y="64.0" width="41.2" height="184.0"/><text class="vl" x="377.6" y="60.0" text-anchor="middle">40</text><text class="ax" x="479.0" y="264" text-anchor="middle">Premium apparel</text><rect class="bar s1" x="436.3" y="110.0" width="41.2" height="138.0"/><text class="vl" x="456.9" y="106.0" text-anchor="middle">30</text><rect class="bar s2" x="479.0" y="41.0" width="41.2" height="207.0"/><text class="vl" x="499.6" y="37.0" text-anchor="middle">45</text><text class="ax" x="601.0" y="264" text-anchor="middle">Fast fashion</text><rect class="bar s1" x="558.3" y="87.0" width="41.2" height="161.0"/><text class="vl" x="578.9" y="83.0" text-anchor="middle">35</text><rect class="bar s2" x="601.0" y="18.0" width="41.2" height="230.0"/><text class="vl" x="621.6" y="14.0" text-anchor="middle">50</text></svg><div class="lg"><span><i class="sw s1"></i>Low estimate</span><span><i class="sw s2"></i>High estimate</span></div></figure>
+<figure class="chart"><figcaption><b>Estimated online return rate by fashion category, India (percent of orders)</b> <em>percent</em><span class="cs"> Trade-press ranges, not company disclosures; the article names no underlying report. Treat as indicative only.[^13][^11] Published 23 May 2025 and 19 Sep 2023.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Estimated online return rate by fashion category, India (percent of orders) (percent)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">12</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">25</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">38</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">50</text><text class="ax" x="113.0" y="264" text-anchor="middle">Accessories</text><rect class="bar s1" x="70.3" y="179.0" width="41.2" height="69.0"/><text class="vl" x="90.9" y="175.0" text-anchor="middle">15</text><rect class="bar s2" x="113.0" y="133.0" width="41.2" height="115.0"/><text class="vl" x="133.6" y="129.0" text-anchor="middle">25</text><text class="ax" x="235.0" y="264" text-anchor="middle">Footwear</text><rect class="bar s1" x="192.3" y="156.0" width="41.2" height="92.0"/><text class="vl" x="212.9" y="152.0" text-anchor="middle">20</text><rect class="bar s2" x="235.0" y="110.0" width="41.2" height="138.0"/><text class="vl" x="255.6" y="106.0" text-anchor="middle">30</text><text class="ax" x="357.0" y="264" text-anchor="middle">Apparel</text><rect class="bar s1" x="314.3" y="133.0" width="41.2" height="115.0"/><text class="vl" x="334.9" y="129.0" text-anchor="middle">25</text><rect class="bar s2" x="357.0" y="64.0" width="41.2" height="184.0"/><text class="vl" x="377.6" y="60.0" text-anchor="middle">40</text><text class="ax" x="479.0" y="264" text-anchor="middle">Premium apparel</text><rect class="bar s1" x="436.3" y="110.0" width="41.2" height="138.0"/><text class="vl" x="456.9" y="106.0" text-anchor="middle">30</text><rect class="bar s2" x="479.0" y="41.0" width="41.2" height="207.0"/><text class="vl" x="499.6" y="37.0" text-anchor="middle">45</text><text class="ax" x="601.0" y="264" text-anchor="middle">Fast fashion</text><rect class="bar s1" x="558.3" y="87.0" width="41.2" height="161.0"/><text class="vl" x="578.9" y="83.0" text-anchor="middle">35</text><rect class="bar s2" x="601.0" y="18.0" width="41.2" height="230.0"/><text class="vl" x="621.6" y="14.0" text-anchor="middle">50</text></svg><div class="lg"><span><i class="sw s1"></i>Low estimate</span><span><i class="sw s2"></i>High estimate</span></div></figure>
 
 The ₹1,499 kurta also shows the speed trade-off. M-Now, Myntra's quick service, started as a Bengaluru pilot in late 2024 and had more than 80 dark stores a year later, about 10% of orders where it is live.[^14] Faster delivery shortens step four but does nothing for step five.
 
@@ -135,7 +135,7 @@ The ₹1,499 kurta also shows the speed trade-off. M-Now, Myntra's quick service
 | Segment | Size and online share | As of | Source |
 |---|---|---|---|
 | Apparel retail | ₹9.30 lakh crore ($112 billion) in FY25, heading to nearly ₹16 lakh crore by FY30. Organised retail about 41%; e-commerce about 22% of organised (so about 9% of all apparel, calculated) | Jan 2026 |[^15] |
-| Online fashion (disagreeing figure) | A trade report projects $39.09 billion by end 2026. It cannot be reconciled with the line above and is unverified <span class="badge unconfirmed">Unconfirmed</span> | Mar 2026 |[^1] |
+| Online fashion (disagreeing figure) | A trade report projects $39.09 billion by end 2026. It cannot be reconciled with the line above and is unverified | Mar 2026 |[^1] |
 | Beauty and personal care | About $23 billion in FY25, about $40 billion by 2030. Online about one fifth, over one third by 2030; quick commerce about 15% of online beauty, nearly 40% by 2030 | Feb 2026 |[^16] |
 | Eyewear | ₹78,800 crore ($9.2 billion) in FY25, ₹148,300 crore by FY30. Organised 24% of sales, 11% to 13% of prescription glasses. Lenskart 4% to 6% of prescription eyewear | Oct 2025 |[^17] |
 | Wearables (units) | 24.7 million in Q2 2026, down 7.4%. Online 56.2% of units but shrinking 13.7%; offline 43.8% and growing 2.1% | Q2 2026 |[^18] |
@@ -147,7 +147,7 @@ In wearables, boAt holds 29.2% of units overall, 34.7% of earwear and 15.2% of s
 
 | Player | Latest scale | As of | Source |
 |---|---|---|---|
-| Myntra (Flipkart) | Revenue ₹5,242.5 crore, loss ₹581.8 crore; nearly 60 million weekly users <span class="badge unconfirmed">Unconfirmed</span> | FY26; May 2026 |[^4][^2] |
+| Myntra (Flipkart) | Revenue ₹5,242.5 crore, loss ₹581.8 crore; nearly 60 million weekly users | FY26; May 2026 |[^4][^2] |
 | Nykaa | GMV ₹5,590 crore (+34%) in Q1 FY27: beauty ₹4,105 crore, fashion ₹1,471 crore (+53%); 324 stores; 338 by 30 Sep 2026 | Q1 and Q2 FY27 |[^6][^20] |
 | Lenskart | Revenue ₹9,002 crore (+32.3%); 3,327 stores | FY26 |[^3] |
 | Honasa | Operating revenue ₹755.9 crore (+27%); distribution past 3 lakh retail outlets | Q1 FY27 |[^8] |
@@ -173,7 +173,7 @@ The regulators differ by product. The Consumer Affairs ministry and the Central 
 
 - **Mar 2026. Touches Flipkart.** Flipkart completes its reverse flip from Singapore to India; Myntra's FY26 numbers are filed inside Flipkart Internet.[^28]
 - **13 Apr 2026. Touches Flipkart.** Flipkart names insider Sharon Pais as head of Myntra, effective immediately; Nandita Sinha steps down.[^29][^28]
-- **15 to 22 Oct 2026. Touches Flipkart.** Myntra's filings show a ₹579.4 crore net loss in FY26 against a ₹548.5 crore profit, and revenue down 13.5% to ₹5,242.5 crore.[^30] <span class="badge unconfirmed">Unconfirmed</span>
+- **15 to 22 Oct 2026. Touches Flipkart.** Myntra's filings show a ₹579.4 crore net loss in FY26 against a ₹548.5 crore profit, and revenue down 13.5% to ₹5,242.5 crore.[^30]
 - **Jul 2025 to Mar 2026. Touches Reliance.** AJIO Rush grows from 6 cities to 600+ using Reliance stores as dispatch points.[^31]
 - **22 Jul 2026. Touches Reliance.** Reliance launches AJIO Beauty, joining AJIO with Tira (1,500 brands, 19,000+ pin codes).[^32]
 - **30 Oct 2026. Touches Reliance.** Reliance Retail reports Q2 FY27 gross revenue of ₹91,716 crore, up 6.4%; a late festive season and digital spends weigh on profit.[^27]
@@ -184,12 +184,12 @@ The regulators differ by product. The Consumer Affairs ministry and the Central 
 - **Late Jan 2026.** India and the EU agree a trade pact that removes the roughly 12% duty on textiles and apparel once it takes effect, about a year later.[^36]
 - **5 Jun 2025.** The consumer regulator asks e-commerce platforms to audit themselves for dark patterns within three months.[^38]
 - **10 Nov 2025.** Lenskart lists on NSE and BSE at a 1.7% discount to the ₹402 issue price, after a $828 million IPO that drew over $13 billion of bids.[^39]
-- **Oct 2025.** boAt (Imagine Marketing) files an updated draft prospectus for a ₹1,500 crore IPO (₹500 crore fresh, ₹1,000 crore sale) after SEBI approval in August 2025. A search turned up no listing date as of 4 Nov 2026; one page dated April 2026 says no refiling, which conflicts with this <span class="badge unconfirmed">Unconfirmed</span>.[^40]
+- **Oct 2025.** boAt (Imagine Marketing) files an updated draft prospectus for a ₹1,500 crore IPO (₹500 crore fresh, ₹1,000 crore sale) after SEBI approval in August 2025. A search turned up no listing date as of 4 Nov 2026; one page dated April 2026 says no refiling, which conflicts with this.[^40]
 - **4 Aug 2026.** Nykaa reports Q1 FY27: GMV ₹5,590 crore (up 34%), net revenue ₹2,782 crore (up 29%), EBITDA ₹236 crore, and the first near-breakeven quarter for Fashion.[^25]
 - **4 Oct 2026.** Nykaa's Q2 update: Fashion NSV up late forties percent, a Nike partnership with exclusive drops, 338 stores.[^41]
 - **12 and 14 Aug 2026.** Lenskart Q1 FY27: revenue up 34%, PAT ₹228 crore; Honasa Q1 FY27: revenue ₹785 crore, The Derma Co passes ₹1,000 crore annual run-rate.[^23][^24]
 - **End Oct 2026.** Trent opens its 1,000th Zudio store; Q2 standalone revenue ₹5,788 crore, up 23%.[^26]
-- **9 Sep 2026.** Amended e-commerce rules notified; from 1 Jan 2027 dark-pattern compliance, an annual self-audit and a displayed certificate become binding. Single secondary source <span class="badge unconfirmed">Unconfirmed</span>.[^42]
+- **9 Sep 2026.** Amended e-commerce rules notified; from 1 Jan 2027 dark-pattern compliance, an annual self-audit and a displayed certificate become binding. Single secondary source.[^42]
 - **21 Oct 2026.** Redseer: quick and value commerce together were 35% of online retail in H1 2026, against 13% in H1 2023.[^43]
 
 ### India versus global
@@ -200,7 +200,7 @@ Four differences matter in an interview. First, payment: India still has COD and
 
 Lenskart is the one Indian name that exports its model: international revenue was ₹1,203 crore (up 38%) in the June 2026 quarter, and its EBITDA margin crossed 10% for the first time, in markets such as Japan, Singapore, Thailand and the Middle East.[^23] Nike now sells through Nykaa with exclusive drops, a sign that a global brand sees an Indian platform as a channel.[^41]
 
-Gap: the research did not source current numbers for Zara, H&M, Nike, Lululemon or Shopify; compare them through the short cards and treat any global figure as unconfirmed <span class="badge unconfirmed">Unconfirmed</span>.
+Gap: the research did not source current numbers for Zara, H&M, Nike, Lululemon or Shopify; compare them through the short cards and treat any global figure as unconfirmed.
 
 ### Open fights and where moats are real or weak
 
@@ -221,8 +221,8 @@ Gap: the research did not source current numbers for Zara, H&M, Nike, Lululemon 
 - **Delivery promise accuracy.** Fashion quick commerce stocks one or two units per size, so a stale feed means a cancelled order.[^31]
 - **Ad load versus experience.** Myntra's ad line grew 35.2%; every added ad slot has a cost in trust and conversion.[^30]
 - **Quality of service as stores scale.** Lenskart's same-store growth and NPS eased in Q1 FY27 as it added 116 stores.[^23]
-- **Dark patterns.** From 1 Jan 2027 an annual audit and a public certificate apply (single source) <span class="badge unconfirmed">Unconfirmed</span>.[^42]
-- **Counterfeits and product authenticity (beauty).** Likely concern; a search turned up no 2026 data <span class="badge unconfirmed">Unconfirmed</span>.
+- **Dark patterns.** From 1 Jan 2027 an annual audit and a public certificate apply (single source).[^42]
+- **Counterfeits and product authenticity (beauty).** Likely concern; a search turned up no 2026 data.
 
 ### Metrics that matter
 
@@ -314,7 +314,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 | Zero-commission seller plans | Waive the platform cut | Meesho first. Amazon: zero referral fee under ₹300 (Mar 2025). Flipkart: zero under ₹1,000 (Nov 2025). Myntra: new D2C brands (Jan 2026) | Who pays when commission goes to zero? |
 | Brand-run storefronts | A retailer operates a global brand's local site | Nykaa runs nike.com India from February 2026; 1.5 million+ app installs in six months; a top three brand on Nykaa | Does outsourcing lose the customer data? |
 | Smart eyewear | Camera and assistant in prescription frames | B by Lenskart, with Google Gemini; 30,000+ waitlisted; phased rollout | Is this a product or a brand halo? |
-| Social commerce, pay-later, pre-owned | Creator links, EMI and credit, resale | A search turned up no sourced figures or a current Myntra or Ajio pre-owned programme; treat as unconfirmed <span class="badge unconfirmed">Unconfirmed</span> | Which would you test first, and what proves it? |
+| Social commerce, pay-later, pre-owned | Creator links, EMI and credit, resale | A search turned up no sourced figures or a current Myntra or Ajio pre-owned programme; treat as unconfirmed | Which would you test first, and what proves it? |
 
 Sources:[^45][^6][^46][^1][^14][^47][^48][^10][^3][^11][^49][^5]
 
@@ -326,11 +326,11 @@ Sources:[^45][^6][^46][^1][^14][^47][^48][^10][^3][^11][^49][^5]
 
 **Gen Z and first-time online buyers.** They buy on price and trend, often on a value platform, and many pay cash on delivery. Meesho's December 2025 listing at about $8.78 billion shows investors back this group.[^33] Honasa says its younger brands grew over 40% in the June 2026 quarter, with traction in Gen Z products, serums, men's skincare and sunscreen.[^24]
 
-**Women and men.** A search turned up no public gender split for Myntra or Nykaa buyers <span class="badge unconfirmed">Unconfirmed</span>. Nykaa added more than 250 brands in the September 2026 quarter and runs 338 stores.[^41] Men's grooming appears only as a Honasa growth line (above); no market size found. Safety of a rider arriving for try-and-buy at a woman's door is a plausible design issue, but a search turned up no data.
+**Women and men.** A search turned up no public gender split for Myntra or Nykaa buyers. Nykaa added more than 250 brands in the September 2026 quarter and runs 338 stores.[^41] Men's grooming appears only as a Honasa growth line (above); no market size found. Safety of a rider arriving for try-and-buy at a woman's door is a plausible design issue, but a search turned up no data.
 
 **Tier 2 and 3, rural and vernacular.** Lenskart grew remote optometry from 168 to 786 stores to serve small towns and built an air, train and bus logistics chain because air-only does not reach Tier 2.[^23] Trent says response in Tier 2 and 3 markets encouraged it to move Zudio into smaller cities.[^26] AJIO Beauty ships to over 19,000 pin codes.[^32] Rural shoppers and feature-phone users: no data found; out of scope.
 
-**Kids, teens and seniors.** Kids' apparel is covered in the FirstCry short card; teens under 18 raise a data-consent question under the DPDP Act (verifiable parental consent) whose commencement date the research did not confirm <span class="badge unconfirmed">Unconfirmed</span>. Seniors: no data; the likely interview angle is large type, easy returns and fewer dark patterns.
+**Kids, teens and seniors.** Kids' apparel is covered in the FirstCry short card; teens under 18 raise a data-consent question under the DPDP Act (verifiable parental consent) whose commencement date the research did not confirm. Seniors: no data; the likely interview angle is large type, easy returns and fewer dark patterns.
 
 **Plus-size, ethnic and wedding shoppers.** Apparel return rates rise toward 40% in festive seasons, and fit and sizing cause roughly half of returns (vendor figure).[^31] A search turned up no sourced size of plus-size or wedding wear online; gap.
 
@@ -366,7 +366,7 @@ Unit: one kept order with GMV of ₹1,500 (assumption). Shares are of net operat
 
 **Cost and revenue functions.**
 - Net revenue per order = GMV kept x (commission rate + ad yield + logistics fee rate). Commission is variable but falling, because Myntra waives it to win new brands; ad yield rises with traffic and seller count, so ads are the scale line.
-- Freight per kept order = (forward cost + return rate x reverse cost) / (1 minus return rate). Variable, and it rises steeply with returns: trade estimates put online apparel returns at 25% to 40%, with no filing behind the range.[^13] <span class="badge unconfirmed">Unconfirmed</span>
+- Freight per kept order = (forward cost + return rate x reverse cost) / (1 minus return rate). Variable, and it rises steeply with returns: trade estimates put online apparel returns at 25% to 40%, with no filing behind the range.[^13]
 - Marketing per order = paid traffic cost / orders, semi-variable and spiking in festive weeks. Employees and tech are fixed, so they shrink per order only with volume.
 - Returns sensitivity: in the illustrative sum under Demand and supply dynamics, returns falling from 30% to 20% lift contribution from about ₹12 to about ₹51 per order shipped (assumptions).
 
@@ -385,7 +385,7 @@ Unit: one kept order with GMV of ₹1,500 (assumption). Shares are of net operat
 
 **An inventory beauty retailer wins on gross margin it earns from brand funding and its own labels, then protects it by keeping fulfilment and marketing near a quarter of revenue.**
 
-Unit: one beauty order with net revenue of ₹1,370: Q1 FY27 beauty NSV of ₹2,371 crore over about 17.3 million orders, a count an analyst cited on the call and management did not confirm <span class="badge unconfirmed">Unconfirmed</span>.[^25] Shares are of net revenue. Nykaa gives no beauty-only cost ratios, so consolidated Q1 FY27 ratios are applied (a simplification).
+Unit: one beauty order with net revenue of ₹1,370: Q1 FY27 beauty NSV of ₹2,371 crore over about 17.3 million orders, a count an analyst cited on the call and management did not confirm.[^25] Shares are of net revenue. Nykaa gives no beauty-only cost ratios, so consolidated Q1 FY27 ratios are applied (a simplification).
 
 | Line | Per order (₹) | Share of net revenue | What drives it | Basis |
 |---|---|---|---|---|
@@ -459,7 +459,7 @@ Sanity check against the filing. Honasa spent ₹241 crore on ads in Q1 FY27, 31
 
 **A value chain wins by owning the label and the store: it gives up online reach but keeps a gross margin near 45% and pays no CAC, so rent and store productivity decide profit.**
 
-Unit: ₹100 of store sales (shares of net revenue). Ratios are Motilal Oswal's estimates for Trent standalone FY26 from its per sq ft model, report dated 22 April 2026.[^57] It blends Zudio and Westside; Zudio alone likely has a lower gross margin <span class="badge unconfirmed">Unconfirmed</span>.
+Unit: ₹100 of store sales (shares of net revenue). Ratios are Motilal Oswal's estimates for Trent standalone FY26 from its per sq ft model, report dated 22 April 2026.[^57] It blends Zudio and Westside; Zudio alone likely has a lower gross margin.
 
 | Line | Per ₹100 of sales | Share | What drives it | Basis |
 |---|---|---|---|---|
@@ -489,7 +489,7 @@ Unit: ₹100 of store sales (shares of net revenue). Ratios are Motilal Oswal's 
 - Ask for sales per sq ft for mature stores versus stores under two years old; the gap is the cannibalisation test.
 - Ask for the fixed versus variable rent split by city tier before you approve a new cluster.
 - If asked to take the chain online, add shipping, returns and CAC lines to this P&L and check that EBITDA stays positive.
-- Compare store payback (capex / annual store EBITDA) across tiers; Trent does not disclose Zudio capex <span class="badge unconfirmed">Unconfirmed</span>.
+- Compare store payback (capex / annual store EBITDA) across tiers; Trent does not disclose Zudio capex.
 
 #### The four models side by side
 
@@ -513,7 +513,7 @@ Look at the margin ladder first. Nykaa's consolidated EBITDA was 8.5% in the Jun
 
 <figure class="chart"><figcaption><b>Myntra operating revenue by line, FY25 and FY26</b> <em>Rs crore</em><span class="cs"> Rs crore. FY25 marketplace is derived from the reported FY26 figure and 3% growth, so it is approximate. Total FY26 operating revenue is Rs 5,242.5 crore, down 13.5%.[^30][^28] Year to 31 Mar 2026, filed with the RoC; filings reported 22 Oct 2026.</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Myntra operating revenue by line, FY25 and FY26 (Rs crore)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">750</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">1,500</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">2,250</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">3,000</text><text class="ax" x="128.2" y="264" text-anchor="middle">Marketplace</text><rect class="bar s1" x="74.9" y="50.2" width="51.9" height="197.8"/><text class="vl" x="100.8" y="46.2" text-anchor="middle">2,580</text><rect class="bar s2" x="128.2" y="44.3" width="51.9" height="203.7"/><text class="vl" x="154.2" y="40.3" text-anchor="middle">2,657</text><text class="ax" x="280.8" y="264" text-anchor="middle">Logistics</text><rect class="bar s1" x="227.4" y="64.7" width="51.9" height="183.3"/><text class="vl" x="253.3" y="60.7" text-anchor="middle">2,390</text><rect class="bar s2" x="280.8" y="162.2" width="51.9" height="85.8"/><text class="vl" x="306.7" y="158.2" text-anchor="middle">1,119</text><text class="ax" x="433.2" y="264" text-anchor="middle">Advertising</text><rect class="bar s1" x="379.9" y="177.9" width="51.9" height="70.1"/><text class="vl" x="405.8" y="173.9" text-anchor="middle">914</text><rect class="bar s2" x="433.2" y="153.2" width="51.9" height="94.8"/><text class="vl" x="459.2" y="149.2" text-anchor="middle">1,236</text><text class="ax" x="585.8" y="264" text-anchor="middle">Other</text><rect class="bar s1" x="532.4" y="234.3" width="51.9" height="13.7"/><text class="vl" x="558.3" y="230.3" text-anchor="middle">179</text><rect class="bar s2" x="585.8" y="230.4" width="51.9" height="17.6"/><text class="vl" x="611.7" y="226.4" text-anchor="middle">230</text></svg><div class="lg"><span><i class="sw s1"></i>FY25</span><span><i class="sw s2"></i>FY26</span></div></figure>
 
-**Returns and RTO.** Apparel returns in India run 25 to 35% of orders, near 40% in festive seasons (vendor figure).[^31] <span class="badge unconfirmed">Unconfirmed</span> Vendor data puts the cash-on-delivery return rate at about 24% against about 10% for prepaid, and the FY25 refusal rate (RTO) at about 26% for COD against under 2% for prepaid.[^50] Treat these as ranges: they come from logistics and software vendors, not regulators.
+**Returns and RTO.** Apparel returns in India run 25 to 35% of orders, near 40% in festive seasons (vendor figure).[^31] Vendor data puts the cash-on-delivery return rate at about 24% against about 10% for prepaid, and the FY25 refusal rate (RTO) at about 26% for COD against under 2% for prepaid.[^50] Treat these as ranges: they come from logistics and software vendors, not regulators.
 
 **CAC and repeat.** A D2C brand that pays Meta and Google for every order has a CAC that rises with every sale season; a brand with repeat buyers, offline shelves or stores pays less per order. Honasa's reach of about 3 lakh retail outlets and Nykaa's 338 stores are repeat-and-reach assets.[^24][^41] Lenskart says same-pin-code sales rose 24% even as store density rose, which suggests added stores created demand rather than splitting it.[^23]
 
@@ -542,19 +542,19 @@ Now cut the return rate to 20% and nothing else. Value kept rises to ₹1,440, f
 
 #### 1. GST slabs on apparel, footwear, beauty and eyewear (22 September 2025)
 
-**What it says.** Garments and made-up textile articles priced above ₹2,500 a piece moved from 12% to 18%; those up to ₹2,500 are at 5%. Footwear up to ₹2,500 a pair fell from 12% to 5%; above that stays at 18%. Hair oil, shampoo, toilet soap and toothpaste fell from 18% to 5%, and corrective spectacles from 12% to 5%. The research did not confirm rates for cosmetics products or earphones <span class="badge unconfirmed">Unconfirmed</span>. **Who gains and loses.** Value fashion and mass personal care gain. The retailers' and clothing makers' associations said the ₹2,500 line hurts middle-class occasion wear and handloom. **Status.** In force.[^59][^60][^61]
+**What it says.** Garments and made-up textile articles priced above ₹2,500 a piece moved from 12% to 18%; those up to ₹2,500 are at 5%. Footwear up to ₹2,500 a pair fell from 12% to 5%; above that stays at 18%. Hair oil, shampoo, toilet soap and toothpaste fell from 18% to 5%, and corrective spectacles from 12% to 5%. The research did not confirm rates for cosmetics products or earphones. **Who gains and loses.** Value fashion and mass personal care gain. The retailers' and clothing makers' associations said the ₹2,500 line hurts middle-class occasion wear and handloom. **Status.** In force.[^59][^60][^61]
 
 #### 2. BIS quality control orders for footwear and other goods
 
-**What it says.** Two 2024 orders make BIS certification mandatory for leather and for rubber and polymer footwear. New production has had to comply since 1 August 2024. A June 2026 amendment lets declared old stock be sold until 31 July 2027, and allows uncertified imports only for research with end-use declarations (a compliance firm's summary, so check the notification). Separately, a Transition Facilitation (Quality Control) Order took effect on 25 June 2026 for goods already under quality orders, naming toys, footwear and electrical appliances; the research could not read its provisions <span class="badge unconfirmed">Unconfirmed</span>. **Who gains and loses.** Certified makers gain; small makers carry the certification cost. A search turned up no eyewear or audio-accessory quality order and did not confirm one <span class="badge unconfirmed">Unconfirmed</span>. **Status.** Footwear in force with a stock deadline.[^62][^63]
+**What it says.** Two 2024 orders make BIS certification mandatory for leather and for rubber and polymer footwear. New production has had to comply since 1 August 2024. A June 2026 amendment lets declared old stock be sold until 31 July 2027, and allows uncertified imports only for research with end-use declarations (a compliance firm's summary, so check the notification). Separately, a Transition Facilitation (Quality Control) Order took effect on 25 June 2026 for goods already under quality orders, naming toys, footwear and electrical appliances; the research could not read its provisions. **Who gains and loses.** Certified makers gain; small makers carry the certification cost. A search turned up no eyewear or audio-accessory quality order and did not confirm one. **Status.** Footwear in force with a stock deadline.[^62][^63]
 
 #### 3. Cosmetics law (Drugs and Cosmetics Act, Cosmetics Rules 2020)
 
-**What it says.** The Drugs and Cosmetics Act 1940 and the Cosmetics Rules 2020 govern making, importing and labelling. State authorities license factories. CDSCO registers imported products through an Indian agent. Animal testing is banned. India has no dedicated rule for efficacy claims. Amendments followed on 31 July 2025, and a BIS ingredient standard (IS 4707 Part 2, 2025) was due to replace the 2017 version on 9 February 2026 <span class="badge unconfirmed">Unconfirmed</span>. A CDSCO circular of 10 June 2026 told hair colour makers and importers to report label, formula or specification changes. **Who gains and loses.** Compliant brands gain; small importers face registration fees and delay. **Status.** In force; the claims gap is open.[^64][^65]
+**What it says.** The Drugs and Cosmetics Act 1940 and the Cosmetics Rules 2020 govern making, importing and labelling. State authorities license factories. CDSCO registers imported products through an Indian agent. Animal testing is banned. India has no dedicated rule for efficacy claims. Amendments followed on 31 July 2025, and a BIS ingredient standard (IS 4707 Part 2, 2025) was due to replace the 2017 version on 9 February 2026. A CDSCO circular of 10 June 2026 told hair colour makers and importers to report label, formula or specification changes. **Who gains and loses.** Compliant brands gain; small importers face registration fees and delay. **Status.** In force; the claims gap is open.[^64][^65]
 
 #### 4. Legal Metrology: country of origin online (in force 1 July 2026)
 
-**What it says.** The Legal Metrology (Packaged Commodities) Amendment Rules 2026, notified on 13 February 2026, add Rule 6(10A). Platforms selling imported goods must show a country-of-origin field and offer a searchable, sortable filter, and keep backend data consistent with it. It covers marketplaces, inventory sellers and D2C brands. **Who gains and loses.** Shoppers and domestic makers gain; platforms rebuild listings. A second source dates a different packaged-goods revision to 2 December 2025, so check which rule applies to your category <span class="badge unconfirmed">Unconfirmed</span>. **Status.** In force.[^66][^64]
+**What it says.** The Legal Metrology (Packaged Commodities) Amendment Rules 2026, notified on 13 February 2026, add Rule 6(10A). Platforms selling imported goods must show a country-of-origin field and offer a searchable, sortable filter, and keep backend data consistent with it. It covers marketplaces, inventory sellers and D2C brands. **Who gains and loses.** Shoppers and domestic makers gain; platforms rebuild listings. A second source dates a different packaged-goods revision to 2 December 2025, so check which rule applies to your category. **Status.** In force.[^66][^64]
 
 #### 5. Dark patterns and the amended E-commerce Rules (effective 1 January 2027)
 
@@ -562,7 +562,7 @@ Now cut the return rate to 20% and nothing else. Value kept rises to ₹1,440, f
 
 #### 6. Returns and refunds
 
-**What it says.** The amended rules require a marketplace to disclose return, refund, warranty and delivery terms. A search turned up no statutory refund deadline or cap on return fees in them, so fees like Myntra's 2023 return charge remain a business decision. **Who gains and loses.** Shoppers gain clarity, not a right. **Status.** Disclosure only; a fee cap is unconfirmed <span class="badge unconfirmed">Unconfirmed</span>.[^68][^11]
+**What it says.** The amended rules require a marketplace to disclose return, refund, warranty and delivery terms. A search turned up no statutory refund deadline or cap on return fees in them, so fees like Myntra's 2023 return charge remain a business decision. **Who gains and loses.** Shoppers gain clarity, not a right. **Status.** Disclosure only; a fee cap is unconfirmed.[^68][^11]
 
 #### 7. FDI: marketplace versus inventory
 
@@ -570,15 +570,15 @@ Now cut the return rate to 20% and nothing else. Value kept rises to ₹1,440, f
 
 #### 8. US tariffs and customs
 
-**What it says.** The US agreed in early February 2026 to cut tariffs on Indian goods to 18%. Textile and apparel exports to the US were about $11 billion in FY25, and Tiruppur lost about ₹15,000 crore in 2025 on higher duties. **Who gains and loses.** Exporters gain. An assumption: fewer surplus export pieces then reach Indian discount channels. A search turned up no source on tariff effects for audio and wearables brands such as boAt, so that is left unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. **Status.** Deal announced; apparel-specific rate not stated in the source.[^70]
+**What it says.** The US agreed in early February 2026 to cut tariffs on Indian goods to 18%. Textile and apparel exports to the US were about $11 billion in FY25, and Tiruppur lost about ₹15,000 crore in 2025 on higher duties. **Who gains and loses.** Exporters gain. An assumption: fewer surplus export pieces then reach Indian discount channels. A search turned up no source on tariff effects for audio and wearables brands such as boAt, so that is left unconfirmed. **Status.** Deal announced; apparel-specific rate not stated in the source.[^70]
 
 #### 9. Plastic packaging EPR
 
-**What it says.** Producers, importers and brand owners must register on the central pollution board's portal and meet recycling and recycled-content targets by packaging category, with environmental compensation for shortfalls (₹5,000 a tonne on first default). **Who gains and loses.** Recyclers gain; beauty and electronics brands with plastic-heavy packs pay for certificates. **Status.** In force. One source says no 2026 amendment exists; another headline suggests one <span class="badge unconfirmed">Unconfirmed</span>.[^71]
+**What it says.** Producers, importers and brand owners must register on the central pollution board's portal and meet recycling and recycled-content targets by packaging category, with environmental compensation for shortfalls (₹5,000 a tonne on first default). **Who gains and loses.** Recyclers gain; beauty and electronics brands with plastic-heavy packs pay for certificates. **Status.** In force. One source says no 2026 amendment exists; another headline suggests one.[^71]
 
 #### 10. Influencer and claims disclosure (ASCI)
 
-**What it says.** ASCI expects labels such as "Ad", "Sponsored" or "Partnership" on paid posts and flags unsubstantiated claims on fairness, anti-ageing and "natural". It flagged over 500 beauty and personal care brands from 2025 to January 2026. Honasa had 23 ads flagged and 17 disclosure cases; Nykaa's Dot & Key had 15 violations, 12 on disclosure. **Who gains and loses.** Shoppers gain; creator-led D2C brands lose their cheapest channel if posts need review. **Status.** Self-regulatory code; a search turned up no source on statutory penalties for breaches <span class="badge unconfirmed">Unconfirmed</span>.[^72]
+**What it says.** ASCI expects labels such as "Ad", "Sponsored" or "Partnership" on paid posts and flags unsubstantiated claims on fairness, anti-ageing and "natural". It flagged over 500 beauty and personal care brands from 2025 to January 2026. Honasa had 23 ads flagged and 17 disclosure cases; Nykaa's Dot & Key had 15 violations, 12 on disclosure. **Who gains and loses.** Shoppers gain; creator-led D2C brands lose their cheapest channel if posts need review. **Status.** Self-regulatory code; a search turned up no source on statutory penalties for breaches.[^72]
 
 #### 11. Data protection (DPDP Rules 2025)
 
@@ -586,7 +586,7 @@ Now cut the return rate to 20% and nothing else. Value kept rises to ₹1,440, f
 
 #### 12. Still pending or unconfirmed
 
-E-commerce amendment starts 1 January 2027; DPDP main duties around May 2027; footwear old-stock deadline 31 July 2027. Unconfirmed: eyewear and audio quality orders, a cap on return fees, the cosmetics-claims rule, and a 2026 plastic EPR amendment.
+E-commerce amendment starts 1 January 2027; DPDP main duties around May 2027; footwear old-stock deadline 31 July 2027. Still open: eyewear and audio quality orders, a cap on return fees, the cosmetics-claims rule, and a 2026 plastic EPR amendment.
 
 ### Technology and infrastructure stack {ref}
 
@@ -594,11 +594,11 @@ E-commerce amendment starts 1 January 2027; DPDP main duties around May 2027; fo
 
 **Catalog and ML.** Fashion catalogs are messy: many sizes, colours and sellers per style. Attribute tagging, image quality checks and duplicate detection decide whether search works. Fynd lists a product master that is mapped once and re-formatted per platform as the fix for catalog drift.[^31]
 
-**Recommendation and search.** Ranking blends relevance, price, delivery promise, return risk and paid placement. Myntra's ad income was ₹1,236.4 crore in FY26 (up 35.2%), so ranking is also a revenue system.[^30] Nykaa now has an assistant called Ask Nykaa; the research could not confirm its scope <span class="badge unconfirmed">Unconfirmed</span>.[^25]
+**Recommendation and search.** Ranking blends relevance, price, delivery promise, return risk and paid placement. Myntra's ad income was ₹1,236.4 crore in FY26 (up 35.2%), so ranking is also a revenue system.[^30] Nykaa now has an assistant called Ask Nykaa; the research could not confirm its scope.[^25]
 
 **Size, fit and AR try-on.** Fit is the main return cause, so size recommendation and try-before-you-buy at the door matter. Lenskart's AI self-eye test and remote optometry are the clearest sourced example of try-on style tech at scale; its CEO says a computer-vision tool (Tango Eye) scores whether test steps were followed.[^23] A search turned up no sourced numbers on AR try-on for apparel or makeup; gap.
 
-**Logistics, warehouses and returns.** Three models exist: dark stores (Myntra M-Now, 90+ stores in 10+ cities), store-fulfilled (AJIO Rush from Reliance stores, 600+ cities by March 2026), and brand-owned rapid delivery (NEWME Zip, Snitch).[^31] Myntra's logistics revenue fell 53.2% to ₹1,119.2 crore while logistics cost fell 16.6% to ₹1,666.6 crore.[^30] Why revenue fell faster than cost is unconfirmed <span class="badge unconfirmed">Unconfirmed</span>.
+**Logistics, warehouses and returns.** Three models exist: dark stores (Myntra M-Now, 90+ stores in 10+ cities), store-fulfilled (AJIO Rush from Reliance stores, 600+ cities by March 2026), and brand-owned rapid delivery (NEWME Zip, Snitch).[^31] Myntra's logistics revenue fell 53.2% to ₹1,119.2 crore while logistics cost fell 16.6% to ₹1,666.6 crore.[^30] Why revenue fell faster than cost is unconfirmed.
 
 **Payments and COD.** UPI and cards sit behind most prepaid orders; Myntra paid ₹174.4 crore in payment gateway charges in FY26.[^30] COD stays important for Tier 2+ and costs more: vendor data says COD orders come back about 24% against about 10% for prepaid.[^50]
 
@@ -616,7 +616,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 73 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 31 items in this module
 As of: 5 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

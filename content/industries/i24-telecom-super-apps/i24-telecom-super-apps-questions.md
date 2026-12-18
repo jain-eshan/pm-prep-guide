@@ -20,7 +20,7 @@ tags: [industry-playbook, telecom-and-super-apps]
 Part of the [Telecom and super apps](#i24-telecom-super-apps) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -322,7 +322,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B18. Airtel and a real-money game partnership (GTM).** BTC Handbook 2026 pp.126, 149[^19], Airtel, Product Manager, R1, as reported.[^11][^13]
 - *Asked.* Launch a partnership between Airtel and a real-money game. The candidate gave benefits, products and a GTM framework.
 - *Structure.* Why partner: acquisition, data packs, ARPU. Which product, which users. Then wedge, supply, demand, expand, measure. Today add the law before step one.
-- *Bring.* India's Promotion and Regulation of Online Gaming Act 2025 bans real-money online games, with assent reported 22 Aug 2025[^20]. The effective date was to be notified <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* India's Promotion and Regulation of Online Gaming Act 2025 bans real-money online games, with assent reported 22 Aug 2025[^20]. The effective date was to be notified.
 - *Strong looks like.* The page records the framework answer. Trap: pitching real-money play now. Pivot to skill, social or esports.
 
 **B19. 2050 driverless cars: Uber's future problems (Strategy).** BTC Handbook 2026 p.148[^12], Airtel, Product Manager, R1, as reported.[^12]
@@ -358,7 +358,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B24. Why Jio, why MBA, a difficult situation (Behavioural).** BTC Handbook 2026 pp.154, 168[^27], Jio, Product Manager, R3 and R2, as reported.[^21][^28]
 - *Asked.* Tell me about yourself, why PM, why MBA, why Jio or Reliance Jio, a difficult situation, how friends describe you.
 - *Structure.* Pitch in 60 seconds. One story for why PM. Why Jio with two facts. A difficult situation in STAR form with the result.
-- *Bring.* Jio Platforms closed a Rs 30,213 crore IPO, oversubscribed 22.19 times, before its Sep 2026 results[^22]. <span class="badge unconfirmed">Unconfirmed</span>
+- *Bring.* Jio Platforms closed a Rs 30,213 crore IPO, oversubscribed 22.19 times, before its Sep 2026 results[^22].
 - *Strong looks like.* Page 167 says get clarity on the role from the actual interviewer. Trap: praise with no view.
 
 **B25. Design a next-gen OTT app (Design).** BTC Handbook 2026 pp.159, 174[^29], Tata Digital, Product Management, R2, as reported.[^24][^26]
@@ -427,7 +427,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Think.* One drop across three verticals points to the shared layer: app, payments, login or regulation.
 - *Breakdown.* MAU = new + retained - lapsed, cut by market and vertical.
 
-**Drill 4, strategy, 10 minutes.** Vodafone Idea has about 194.4 million subscribers, a Rs 5,975 crore quarterly loss and AGR frozen at Rs 87,695 crore. <span class="badge unconfirmed">Unconfirmed</span> Give it a one-minute plan. Way in: Question bank 18.[^37]
+**Drill 4, strategy, 10 minutes.** Vodafone Idea has about 194.4 million subscribers, a Rs 5,975 crore quarterly loss and AGR frozen at Rs 87,695 crore. Give it a one-minute plan. Way in: Question bank 18.[^37]
 
 - *Think.* Survival is a funding and capex question first, product second.
 - *Breakdown.* Cash survival: ARPU x subs - network cost - dues repayment.
@@ -455,13 +455,13 @@ Q: What were Jio, Airtel and Vi ARPU in Q2 FY27?
 A: Jio Rs 218.8, Airtel India mobile Rs 271, Vi Rs 178 (one source shows Rs 198).[^41][^2][^37]
 
 Q: When did Jio Platforms list, and at what price?
-A: 28 Oct 2026, issue price Rs 1,119, listing Rs 1,358, issue about Rs 30,213 crore (another source Rs 30,188 crore), market cap about $137 billion at first close.[^42] <span class="badge unconfirmed">Unconfirmed</span>
+A: 28 Oct 2026, issue price Rs 1,119, listing Rs 1,358, issue about Rs 30,213 crore (another source Rs 30,188 crore), market cap about $137 billion at first close.[^42]
 
 Q: What is Airtel's monthly mobile churn in Q2 FY27?
 A: 2.9% against 2.6% in June 2026.[^2]
 
 Q: What is the state of the Vi AGR relief?
-A: Cabinet froze about Rs 87,695 crore of AGR dues on 31 Dec 2025, with the government holding nearly 49% (conversion date unclear).[^43] <span class="badge unconfirmed">Unconfirmed</span>
+A: Cabinet froze about Rs 87,695 crore of AGR dues on 31 Dec 2025, with the government holding nearly 49% (conversion date unclear).[^43]
 
 Q: What did the DCC decide on satcom spectrum on 9 Sep 2026?
 A: 5% of AGR, 4% for rural and remote operators, no urban per-subscriber levy; Cabinet sign-off pending.[^44]
@@ -498,7 +498,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 26 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 23 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -51,6 +51,5 @@ Each sentence is one move. If an interviewer cut you off after any of them, they
 ::: sources
 Built on: the guide's own case practice; scored against the [interviewer rubrics](#r8-interviewer-rubrics)
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles
-Unconfirmed: 0 items. The numbers in the worked line are illustrative
 As of: 2026-12-17
 :::

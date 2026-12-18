@@ -114,7 +114,7 @@ Leading or lagging, the time window, the segments, and the result that would sto
 | Stickiness | daily users / monthly users | 0.4 means a typical user shows up on about 12 days of 30 |
 | Lifetime value (LTV) | revenue per user x margin / churn | Without margin you overstate it |
 
-The formulas and more of them are in [metrics and formulas](#r4-metrics-and-formulas). One casebook prints churn as users in the first period divided by users in the second, which is retention turned upside down; churn is 1 minus retention.[^16] <span class="badge unconfirmed">Unconfirmed</span>
+The formulas and more of them are in [metrics and formulas](#r4-metrics-and-formulas). One casebook prints churn as users in the first period divided by users in the second, which is retention turned upside down; churn is 1 minus retention.[^16]
 
 **Reading a retention curve.** Look for the steepest drop (usually the first session), whether the line flattens into a habitual core or slides to zero, and whether each newer group sits above the last.
 
@@ -135,7 +135,7 @@ A curve that reads 100, 25, 9, 3, 1 never flattens, so every rupee spent on acqu
 
 ## Worked answer
 
-Written with AI and not yet reviewed. The thresholds are illustrative.
+ The thresholds are illustrative.
 
 ::: example title="Worked answer: Success metrics for a Reorder button"
 **Interviewer:** You are launching a "Reorder last basket" button on the home screen of a quick-commerce app. Define success metrics.
@@ -220,14 +220,14 @@ Now compare with your note. Did your main metric count a tap or an order, and di
 
 - **A dashboard for a chief executive.** Candidates have been asked to design one for Uber and for Strava.[^24][^25] Say who reads it and how often, the three to five decisions it must support, then four to six tiles: the north star, its biggest drivers and one trust number. Add the cuts below it, alert thresholds and what you left off. For Uber that could be completed trips, rider wait time and driver hours, margin per trip, and cancellations and safety incidents.
 - **Two-sided and quick commerce.** After orders, watch liquidity: how often someone can do what they came to do. Dan Hockenmaier, who has worked on marketplaces, puts it right after total order value: wait time for Uber, search failure or conversion for commerce.[^26] For Zepto, that is stock and delivery time.
-- **B2B (business to business).** The users are teams, so measure accounts. Elena Verna describes a product-qualified account as usage added up across a company, team or workspace.[^27] One casebook offers a set called SUPER (system health, sentiment, productivity, engagement, revenue) for business products.[^28] <span class="badge unconfirmed">Unconfirmed</span>
+- **B2B (business to business).** The users are teams, so measure accounts. Elena Verna describes a product-qualified account as usage added up across a company, team or workspace.[^27] One casebook offers a set called SUPER (system health, sentiment, productivity, engagement, revenue) for business products.[^28]
 - **Payments (PhonePe, Razorpay).** Start with the payment success rate. Split it by method, bank and cause, and say whether failures the user caused count. Expect depth here: Razorpay candidates report being told the company cares a great deal about metrics.[^29]
 - **AI features.** Clicks and time mislead. Add output quality (tasks completed, made-up answers), trust (overrides, repeat queries), speed and cost per request.[^7] See the [evals lab](#t3-lab-evals).
-- **Healthcare in smaller Indian towns.** Count outcomes: consultations completed, follow-ups kept. Guardrails are safety escalations and success on weak networks. <span class="badge synthesis">Guide's synthesis</span> In a diagnostics funnel, people drop over price comparison, fasting and slot availability, tax that makes the price look higher, and no pay-later option for a costly test.[^18]
+- **Healthcare in smaller Indian towns.** Count outcomes: consultations completed, follow-ups kept. Guardrails are safety escalations and success on weak networks. In a diagnostics funnel, people drop over price comparison, fasting and slot availability, tax that makes the price look higher, and no pay-later option for a costly test.[^18]
 
 ## Practise
 
-**Time box.** Ninety seconds for the first answer, then a two-minute defence when the interviewer asks "why not daily users?". One course reports the round as 20 to 25 minutes on the main question and 5 to 10 of follow-ups: a metric fell, two metrics conflict, or the ship decision.[^7] <span class="badge unconfirmed">Unconfirmed</span>
+**Time box.** Ninety seconds for the first answer, then a two-minute defence when the interviewer asks "why not daily users?". One course reports the round as 20 to 25 minutes on the main question and 5 to 10 of follow-ups: a metric fell, two metrics conflict, or the ship decision.[^7]
 
 **Score yourself.** Record an answer and score each row from 1 to 5.
 
@@ -290,7 +290,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 1 web source, 9 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

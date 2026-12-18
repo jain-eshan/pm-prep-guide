@@ -414,7 +414,7 @@ Use the cow's cash to back one question mark, not all of them.
 **What each source adds.**
 - **Strategic Management Insight** splits diversification into related (shares resources or know-how) and unrelated (financial logic), and product development into follower and pioneer. It also states the limits: direction not steps, no test of capability to execute.[^49]
 - **BTC-HB** lists Ansoff with segmentation for white space and Five Forces as the toolkit for product strategy, and says none fits every question.[^52]
-- **IIMB-CB and XLRI** name three launch situations (new product in an existing market, existing product in a new market, testing a market) that read like Ansoff cells. That mapping is my reading.[^53][^37] <span class="badge unconfirmed">Unconfirmed</span>
+- **IIMB-CB and XLRI** name three launch situations (new product in an existing market, existing product in a new market, testing a market) that read like Ansoff cells. That mapping is my reading.[^53][^37]
 - **Rahul Vohra** separates deepening the solution for current users from widening the market, and spent his early years deepening.[^54]
 
 **Where sources disagree.** Aced writes market expansion where Ansoff wrote market development. Same cell. Some authors rank market development above product development on risk, others the reverse, so say "medium".
@@ -634,7 +634,7 @@ Lists in Ed Biden's strategy doc and in a secondary summary agree.[^84][^85] Con
 4. Form four to six testable hypotheses for the next one to two years.[^94]
 5. Balance delight against margin with numbers. A price cut delights customers but may not pay. Measure delight through retention in A/B tests.[^103][^104]
 
-**GEM and the SMT lockup.** Define one proxy metric each for growth (year-over-year customer growth), engagement (product quality) and monetisation (long-term economic efficiency). Force-rank the three and have the executive team agree. The lockup then gives each strategy a metric and a list of projects that will prove or disprove it.[^94] The Lenny transcript spells GEM as "JAM", an apparent transcription slip.[^105] <span class="badge unconfirmed">Unconfirmed</span>
+**GEM and the SMT lockup.** Define one proxy metric each for growth (year-over-year customer growth), engagement (product quality) and monetisation (long-term economic efficiency). Force-rank the three and have the executive team agree. The lockup then gives each strategy a metric and a list of projects that will prove or disprove it.[^94] The Lenny transcript spells GEM as "JAM", an apparent transcription slip.[^105]
 
 **Mini example (illustrative).** A medicine-refill app. Delight: the refill arrives before the strip runs out. Hard to copy: a person's refill history plus a chemist network. Margin: fewer lost orders and larger baskets. A rival can copy a discount in a week but not the refill history. Hypotheses to test: reminder timing, a chemist-confirmed substitution flow, a 30-day pack.
 
@@ -839,7 +839,7 @@ Lists in Ed Biden's strategy doc and in a secondary summary agree.[^84][^85] Con
 - **LogRocket** notes one product often holds several domains at once. Engagement experiments are complex, fixing a recurring incident is complicated. Choose a response per part. It also names the pitfalls: treating it as static, over-analysing complex problems, and expecting it to align teams or measure results.[^135]
 - **IIMA** gives the nearest rule in its agent chapter: close-ended simple tasks use rules, open-ended complex ones may use agents.[^137]
 - **Marty Cagan** says product work has no fixed template, so teams size evidence and documentation case by case.[^138]
-- **Ronny Kohavi** and **Ramesh Johari** note that not every decision suits a controlled experiment. That fits the complex versus complicated split (my mapping).[^139][^140] <span class="badge unconfirmed">Unconfirmed</span>
+- **Ronny Kohavi** and **Ramesh Johari** note that not every decision suits a controlled experiment. That fits the complex versus complicated split (my mapping).[^139][^140]
 
 **Where sources disagree.** HBR 2007 says Simple and Disorder, later material says Clear and Confusion. Use Clear and Confusion in speech, and Simple if the interviewer does.
 
@@ -1898,7 +1898,7 @@ Balfour's advice is to be early and plan the exit as you go. In August 2025 he p
 
 **What each source adds.**
 - **IIMA** SaaS targets (book claims): LTV to CAC above 3, payback under 12 to 18 months, net revenue retention above 120% for the best, gross revenue retention above 90%; devtools aim above 130% NRR. First ask whether the motion is product-led or sales-led, and whether the focus is the buyer (ROI) or the user (workflow).[^286][^312][^265] See [SaaS metrics](#r4-metrics-and-formulas~saas-metrics).
-- **SWPM** says about 120% net retention makes B2B viable and counts trade shows, reps and a 3 to 6 month cycle in CAC. His payback definition (lifetime value minus cost to serve) differs from the standard (CAC divided by monthly gross margin per customer). Use the standard form.[^73] <span class="badge synthesis">Guide's synthesis</span>
+- **SWPM** says about 120% net retention makes B2B viable and counts trade shows, reps and a 3 to 6 month cycle in CAC. His payback definition (lifetime value minus cost to serve) differs from the standard (CAC divided by monthly gross margin per customer). Use the standard form.[^73]
 - **BTC-HB** says you cannot cover everything: announce the parts you will address so the interviewer can steer.[^308] For a partnership launch, first say whether it is good for both firms.[^313]
 - **IIMC** says depth varies by case, so name the factors you skip. For "what should the company do next", start from strengths, then gaps, then threats.[^314][^315]
 - **Jeanne Grosser** says founder-led selling continues until you can write the ideal customer profile, then hand over with a playbook of content, discovery questions and objection handling.[^316][^317]
@@ -2160,7 +2160,7 @@ IIMB One Stop ConceptBook, p.87
 **How to use it, step by step.**
 1. Ask which phase the company is in and say so.
 2. Pick the phase's priorities: depth with one customer, then repeatability, then scale and data.
-3. Set the roadmap mix. Read the percentages as the share of the roadmap given to long-term bets, rising with scale (my reading of the label). <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+3. Set the roadmap mix. Read the percentages as the share of the roadmap given to long-term bets, rising with scale (my reading of the label).
 4. Say what changes in the team: generalists first, process specialists later.
 
 **Mini example (illustrative).** A clinic-software start-up with 6 clinics. It sits in phase 1: pick one core problem (appointments and billing), serve the best clinic deeply, keep the roadmap mostly short-term. At 60 clinics: add customer success, case studies, a self-serve onboarding path. At 300: SOPs, regional rollout, data dashboards.
@@ -2194,7 +2194,7 @@ IIMB One Stop ConceptBook, p.87
 6. Shorten the loop. Andrew Chen stresses two or three pages, testing drop-off at each step. Cutting drop-off from 80% to 50% compounds hugely over many loops.[^361]
 7. Keep one or two major loops. The fastest growers run few, and prefer an initiative that compounds at 10% a week over a single burst.[^359]
 
-**Formula or scale.** Viral coefficient K = invites per user x conversion rate of invites. K above 1 compounds. XLRI defines a virality coefficient and gives 1.2 as an example (each user brings 1.2 new users) but does not state the formula.[^362] The formula is standard usage and none of the fetched pages states it. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> For a costed version see [Referral economics](#r3-strategy-growth-and-pricing-frameworks~referral-economics).
+**Formula or scale.** Viral coefficient K = invites per user x conversion rate of invites. K above 1 compounds. XLRI defines a virality coefficient and gives 1.2 as an example (each user brings 1.2 new users) but does not state the formula.[^362] The formula is standard usage and none of the fetched pages states it. For a costed version see [Referral economics](#r3-strategy-growth-and-pricing-frameworks~referral-economics).
 
 **Mini example (illustrative, invented numbers).** A reseller app. A seller shares a catalogue on WhatsApp to 20 contacts, 5% order, and 4% of those buyers become sellers. 20 x 0.05 x 0.04 = 0.04 new sellers per seller. Far below 1, so fix the weakest step, share to order.
 
@@ -2242,7 +2242,7 @@ IIMB One Stop ConceptBook, p.87
 **Mini example (illustrative).** A Tier 2 diagnostics aggregator. More labs listed brings more slots and test types, which brings more patients. More patients mean volume for each lab, which buys better prices, which bring more patients. Weak arrow: lab supply in small towns. Seed labs first, then spend on demand.
 
 **What each source adds.**
-- **Amazon, as one prep source tells it.** Lower prices bring customers and traffic, more customers attract third-party sellers, volume spreads fixed cost, which funds lower prices. Selection and customer experience sit in the loop, and profit is reinvested.[^371] Retellings differ on the year Collins met Bezos. Do not state a year. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Collins's own page does not mention Amazon.
+- **Amazon, as one prep source tells it.** Lower prices bring customers and traffic, more customers attract third-party sellers, volume spreads fixed cost, which funds lower prices. Selection and customer experience sit in the loop, and profit is reinvested.[^371] Retellings differ on the year Collins met Bezos. Do not state a year. Collins's own page does not mention Amazon.
 - **Same source:** a flywheel describes growth mechanics, not strategy. Strategy (customer obsession) turns the wheel. A good line to borrow.[^371]
 - **IIMA** wants you to explain how a product and its community feed low-cost acquisition and expansion (the PLG flywheel), shows a food-tech version (restaurants, riders and consumers reinforcing each other) and ends its platform pages with self-reinforcing scale, network effects and differentiation.[^266][^372][^92]
 - **Sarah Tavel** frames the marketplace flywheel as happiness: reward good suppliers, let weak ones churn.[^373] See [Happiness loops and tipping](#r3-strategy-growth-and-pricing-frameworks~happiness-loops-and-tipping).
@@ -2285,7 +2285,7 @@ IIMB One Stop ConceptBook, p.87
 6. Measure incrementality with a holdout, not just attributed sign-ups.
 7. Say why it pays: lower CAC, better retention among referred users, and more users attract more users.[^216]
 
-**Formula or scale.** Referred users = referrers x invites each x conversion x activation. Net benefit = users x payoff x (1 minus cannibalisation share) minus rewards minus fraud losses. K-factor = invites per user x conversion. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Benchmarks in Google PM Q&A q.6[^216] are the author's claims, not facts: referred conversion 5 to 10% against 1 to 2% for ads, referred six-month retention 60% against 40%, referred LTV 20 to 30% higher, K 0.1 to 0.3 for most apps.[^216] <span class="badge unconfirmed">Unconfirmed</span>
+**Formula or scale.** Referred users = referrers x invites each x conversion x activation. Net benefit = users x payoff x (1 minus cannibalisation share) minus rewards minus fraud losses. K-factor = invites per user x conversion. Benchmarks in Google PM Q&A q.6[^216] are the author's claims, not facts: referred conversion 5 to 10% against 1 to 2% for ads, referred six-month retention 60% against 40%, referred LTV 20 to 30% higher, K 0.1 to 0.3 for most apps.[^216]
 
 **Mini example (illustrative, invented numbers).** A grocery app with 100,000 active users. 20% refer (20,000), 5 invites each (100,000), 8% convert (8,000), 70% activate (5,600). Gross profit per activated user over 12 months is Rs 600, so the reward cap at 20% is Rs 120. Gross benefit 5,600 x 600 = Rs 33.6 lakh. After a 30% cannibalisation haircut: Rs 23.52 lakh. Rewards: 5,600 x 120 = Rs 6.72 lakh. Fraud losses: Rs 1 lakh. Net: about Rs 15.8 lakh. ROI on reward 23.52 / 6.72 = 3.5 to 1. K = 1.0 x 0.08 x 0.7 = 0.056, so it is a cost-effective channel, not a loop.
 
@@ -2355,7 +2355,7 @@ IIMB One Stop ConceptBook, p.87
 4. Find which bucket moved most. Growth is more sensitive to retention than intuition suggests.[^388]
 5. Then go to the cause: marketing for new, reactivation for resurrected, product for churned.
 
-**Formula or scale.** Active(t) = Active(t-1) + New + Resurrected - Churned. Current user retention rate (Duolingo) tracks existing users who are neither new nor resurrected and who return. Shuttleworth describes the idea, not a formula. The ratio, returning existing users divided by existing users at the start of the period, is my reading.[^389] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Formula or scale.** Active(t) = Active(t-1) + New + Resurrected - Churned. Current user retention rate (Duolingo) tracks existing users who are neither new nor resurrected and who return. Shuttleworth describes the idea, not a formula. The ratio, returning existing users divided by existing users at the start of the period, is my reading.[^389]
 
 **Mini example (illustrative, invented numbers).** A quick-commerce app. Last week: 1,000,000 weekly actives. This week: new 80,000, resurrected 30,000, churned 90,000. Active now = 1,000,000 + 80,000 + 30,000 - 90,000 = 1,020,000. If the target was 1,050,000 and churn was the largest bucket, work on retention before more acquisition spend.
 
@@ -2400,8 +2400,8 @@ IIMB One Stop ConceptBook, p.87
 | Value-based | Customer's gain, or what they pay today to solve the problem, plus a premium |[^402] |
 | Competitor-based | Average rival price, plus or minus a percentage |[^403] |
 | Cost-plus | Total cost times (1 + markup) |[^404] |
-| Break-even on a cut | Volume must rise by at least ΔP ÷ (m − ΔP), where m is unit margin | Own algebra, <span class="badge synthesis">Guide's synthesis</span> |
-| Break-even on a rise | Volume can fall by up to ΔP ÷ (m + ΔP) before profit drops | Own algebra, <span class="badge synthesis">Guide's synthesis</span> |
+| Break-even on a cut | Volume must rise by at least ΔP ÷ (m − ΔP), where m is unit margin | Own algebra, |
+| Break-even on a rise | Volume can fall by up to ΔP ÷ (m + ΔP) before profit drops | Own algebra, |
 | Value capture share | Price ÷ value delivered. IIMB-S says about one third |[^405] |
 
 XLRI names eleven strategies: cost-plus, competitive, penetration, dynamic, price discrimination, economy, premium, loss leader, value-based, skimming and bundle. Read each for its failure mode: cost-plus ignores the customer, penetration is hard to raise later, skimming irritates early buyers if prices fall fast, a loss leader needs repeat buying, and a bundle makes people pay for parts they do not use.[^406]
@@ -2443,12 +2443,12 @@ XLRI names eleven strategies: cost-plus, competitive, penetration, dynamic, pric
 **Use it when.** The category is one people already understand and you need a range quickly. **Skip it when.** You need volume or a demand curve (use [Gabor-Granger](#r3-strategy-growth-and-pricing-frameworks~gabor-granger)), or the buyers have no reference price at all.[^412]
 
 **How, step by step.**
-1. Survey people who could actually buy. Screen out non-buyers. About 100 is a common rule of thumb for a first pass, not a standard.[^412] <span class="badge synthesis">Guide's synthesis</span>
+1. Survey people who could actually buy. Screen out non-buyers. About 100 is a common rule of thumb for a first pass, not a standard.[^412]
 2. For each price point, count the share who say it is too cheap or cheap at that price or higher, and expensive or too expensive at that price or lower.
 3. Plot four curves. Too cheap and cheap fall as price rises. Expensive and too expensive rise.
 4. Read the crossings. State your convention out loud.
 
-**Formula or scale.** One common reading, with the cheap curves inverted so they fall as price rises. Vendors label the crossings differently, so treat the pairings as a convention.[^413] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Formula or scale.** One common reading, with the cheap curves inverted so they fall as price rises. Vendors label the crossings differently, so treat the pairings as a convention.[^413]
 
 | Point | Crossing | Reads as |
 |---|---|---|
@@ -2495,7 +2495,7 @@ Interpolating between rows gives a range of about Rs 660 to Rs 1,150, an optimal
 
 ## Gabor-Granger
 
-**What it is.** A survey that builds a demand curve for one product. You show each respondent a price, ask "would you buy at this price", and step the price up or down. The share saying yes at each price is the curve. It is named for André Gabor and Clive Granger. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**What it is.** A survey that builds a demand curve for one product. You show each respondent a price, ask "would you buy at this price", and step the price up or down. The share saying yes at each price is the curve. It is named for André Gabor and Clive Granger.
 
 **Use it when.** There is one defined product, the other features stay fixed, the category is familiar, and you want the price that earns the most. **Skip it when.** Features must be traded off (use [Conjoint](#r3-strategy-growth-and-pricing-frameworks~conjoint)) or you need a range first (use [Van Westendorp](#r3-strategy-growth-and-pricing-frameworks~van-westendorp)).[^419]
 
@@ -2507,7 +2507,7 @@ Interpolating between rows gives a range of about Rs 660 to Rs 1,150, an optimal
 5. Multiply price by cumulative share for a revenue index, and (price minus unit cost) by share for a profit index. The peak is your pick.
 6. Haircut the shares and confirm in a live test.
 
-**Formula or scale.** Cumulative demand at price p = respondents whose highest accepted price ≥ p, divided by N. Revenue index = p × cumulative demand. Profit index = (p − unit cost) × cumulative demand (my extension).[^420] <span class="badge synthesis">Guide's synthesis</span>
+**Formula or scale.** Cumulative demand at price p = respondents whose highest accepted price ≥ p, divided by N. Revenue index = p × cumulative demand. Profit index = (p − unit cost) × cumulative demand (my extension).[^420]
 
 **Mini example (invented numbers).** A monthly plan with Rs 100 cost to serve.
 
@@ -2599,7 +2599,7 @@ Ranges sum to 5.1. Price loses 2.0 utils across Rs 400, so one util is worth Rs 
 3. If the draw is at or below their maximum, they buy at the draw. If above, no purchase.
 4. Collect the maximums and read the distribution as a demand curve.
 
-**Mini example (invented numbers).** A pulse-oximeter sold by a health app. You state Rs 380. The draw is Rs 250, so you pay Rs 250. A different draw of Rs 450 means no sale. You pay the draw, not your answer. Understating only risks missing a deal you wanted. Overstating risks paying more than it is worth. So the honest answer is the best one. <span class="badge synthesis">Guide's synthesis</span>
+**Mini example (invented numbers).** A pulse-oximeter sold by a health app. You state Rs 380. The draw is Rs 250, so you pay Rs 250. A different draw of Rs 450 means no sale. You pay the draw, not your answer. Understating only risks missing a deal you wanted. Overstating risks paying more than it is worth. So the honest answer is the best one.
 
 **In the interview.** Mention it in one line as the incentive-compatible option when asked how you would measure willingness to pay without trusting what people say. Expect "why not just ask?". Answer: stated prices are cheap talk, a binding draw makes the answer cost something.
 
@@ -2803,7 +2803,7 @@ Madhavan Ramanujam's grid for AI and B2B, with the axes attribution (can you pro
 5. Net the parts and compare with the break-even.
 6. Recommend, name the one assumption the result hangs on, and say how you would test it.[^458]
 
-**Formula or scale.** Net impact = −ΔP × N_existing + N_new × (P_new − c + g), where c is extra cost to serve and g is margin on the extra purchases. Break-even new customers = ΔP × N_existing ÷ (P_new − c + g). Implied demand response = % lift in customers ÷ % cut in price. These are my formulations of the method in the books. <span class="badge synthesis">Guide's synthesis</span>
+**Formula or scale.** Net impact = −ΔP × N_existing + N_new × (P_new − c + g), where c is extra cost to serve and g is margin on the extra purchases. Break-even new customers = ΔP × N_existing ÷ (P_new − c + g). Implied demand response = % lift in customers ÷ % cut in price. These are my formulations of the method in the books.
 
 **Mini example (invented numbers).** A food-delivery membership with 2,000,000 members at Rs 600 a year. The VP proposes Rs 500, a cut of Rs 100 (16.7%). Existing loss: 2,000,000 × 100 = Rs 20 crore. Assume the cut adds 15%, or 300,000 members. Each new member pays Rs 500, costs Rs 220 a year in extra delivery subsidy, and brings Rs 150 of margin from extra orders: Rs 430 net. Gain: 300,000 × 430 = Rs 12.9 crore. Net: −Rs 7.1 crore. Break-even needs 200,000,000 ÷ 430 = 465,000 new members, a 23% lift, an implied response of 1.4. Recommend no, unless you can show a lift above 23%, or limit the cut to lapsed users.
 
@@ -2945,8 +2945,8 @@ Agent reliability compounds: success over n steps = p to the power n. At 95% per
 8. Keep humans reviewing samples. Chip Huyen suggests daily review of about 30 to 1,000 outputs to check that human and AI judgments agree.[^474]
 
 **Formula or scale.**
-- Cost per resolved task = (model + speech + human review cost) ÷ cases resolved.[^502] <span class="badge synthesis">Guide's synthesis</span> See [AI product metrics](#r4-metrics-and-formulas~ai-product-metrics) and [Precision recall and F1](#r6-technical-and-ai-fundamentals~precision-recall-and-f1).
-- Approximate 95% interval for a defect rate p over n samples: p ± 1.96 × √(p(1−p)/n). With a 5% limit, 200 samples at 3% give about 0.6% to 5.4%, which is inconclusive. 400 samples narrow the top to about 4.7%, which passes. Halving the margin needs four times the samples.[^503] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- Cost per resolved task = (model + speech + human review cost) ÷ cases resolved.[^502] See [AI product metrics](#r4-metrics-and-formulas~ai-product-metrics) and [Precision recall and F1](#r6-technical-and-ai-fundamentals~precision-recall-and-f1).
+- Approximate 95% interval for a defect rate p over n samples: p ± 1.96 × √(p(1−p)/n). With a 5% limit, 200 samples at 3% give about 0.6% to 5.4%, which is inconclusive. 400 samples narrow the top to about 4.7%, which passes. Halving the margin needs four times the samples.[^503]
 - Capability evals start at low pass rates, regression evals sit near 100% and catch backsliding. pass@k is the chance of at least one success in k tries. pass^k is the chance all k succeed, so use it for customer-facing consistency.[^504]
 
 **Mini example (invented numbers).** Per 100 voice sessions: AI cost Rs 6 each is Rs 600. 30 escalate to a human at Rs 40, Rs 1,200. Total Rs 1,800. With 80 resolved, that is Rs 22.5 per resolved case, against about Rs 47 all-human (Rs 40 a session, 85 resolved).
@@ -3019,7 +3019,7 @@ Agent reliability compounds: success over n steps = p to the power n. At 95% per
 
 ## Human in the loop
 
-**What it is.** The decision on how much a person checks an AI's work. Three settings, which are this guide's own scheme. Suggest: the AI drafts, a human decides (the default for risky work). Approve: the AI acts after a human yes. Auto with audit: the AI acts and humans sample the logs (only when mistakes are cheap). XLRI separates assistants, where the final decision stays with the user, from agents, which act with more independence.[^481][^522] <span class="badge synthesis">Guide's synthesis</span>
+**What it is.** The decision on how much a person checks an AI's work. Three settings, which are this guide's own scheme. Suggest: the AI drafts, a human decides (the default for risky work). Approve: the AI acts after a human yes. Auto with audit: the AI acts and humans sample the logs (only when mistakes are cheap). XLRI separates assistants, where the final decision stays with the user, from agents, which act with more independence.[^481][^522]
 
 **Use it when.** You set the autonomy of any AI feature. **Skip it when.** The task is a rule with no uncertainty.
 
@@ -3082,7 +3082,7 @@ Agent reliability compounds: success over n steps = p to the power n. At 95% per
 | 3. Act, sampled | Handles low-risk cases | Samples and audits | Audit error rate under the gate |
 | 4. End to end | Resolves the case | Handles exceptions | Stays inside the gate over time |
 
-The rungs follow the customer-support walk-through in the episode. The promotion gates are the guide's own and need your numbers.[^530] <span class="badge synthesis">Guide's synthesis</span>
+The rungs follow the customer-support walk-through in the episode. The promotion gates are the guide's own and need your numbers.[^530]
 
 **Mini example (invented numbers).** A health-insurance claims desk in India. Rung 1: the AI routes claims to the right queue. Rung 2: it drafts a pre-authorisation recommendation for the adjuster. Rung 3: it auto-approves routine diagnostics such as blood tests under a set amount, while surgery stays with a human. Gate for rung 3: over 4 weeks and 500 cases, edit rate under 10% and no severe misses. The guest used the same pre-authorisation example.[^535]
 
@@ -3125,7 +3125,7 @@ The rungs follow the customer-support walk-through in the episode. The promotion
 - **Chip Huyen** places guardrails on input (private data leaks, jailbreaks, off-topic) and output (empty, malformed, toxic, hallucinated or brand-risk replies). Failure handling is retry, parallel calls or human escalation. Guardrails add latency, and streaming makes output checks hard because partial text may reach the user first.[^542]
 - **Sander Schulhoff** claims guardrails do not work against determined attackers, because attackers split requests into small, legitimate-looking parts. That is his claim from running red-teaming competitions, so weigh it as one expert view.[^544][^545]
 
-**Where sources disagree.** OpenAI and Huyen recommend layered guardrails. Schulhoff says a model-based guardrail is not a lock. They fit together if you add a deterministic layer (permissions, code validation, approvals) beneath the model-based checks. The framing that a model-based guardrail alone is not a lock is my synthesis. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Where sources disagree.** OpenAI and Huyen recommend layered guardrails. Schulhoff says a model-based guardrail is not a lock. They fit together if you add a deterministic layer (permissions, code validation, approvals) beneath the model-based checks. The framing that a model-based guardrail alone is not a lock is my synthesis.
 
 **In the interview.** The interviewer checks that you think about attackers and about blast radius, not only content moderation. Spend 2 minutes. Expect "how do you stop prompt injection?". Answer: you cannot fully, so you limit what the AI can reach and require approval for risky actions. Link to [Trust lens](#r6-technical-and-ai-fundamentals~trust-lens).
 
@@ -3185,13 +3185,13 @@ A: Acquisition: the product brings in new users. PLG: self-serve activation and 
 Q: What is kindle versus fire, and when do you hire growth?
 A: Kindle is non-scalable founder hacks, fire is scalable channels. Hire full-time growth after fire is lit.[^356][^357]
 Q: A seller shares a catalogue with 20 contacts, 5% order, 4% of those become sellers. What is K?
-A: 20 x 0.05 x 0.04 = 0.04, so fix share-to-order. The formula is standard usage, tagged Synth.[^362] <span class="badge synthesis">Guide's synthesis</span>
+A: 20 x 0.05 x 0.04 = 0.04, so fix share-to-order. The formula is standard usage, tagged Synth.[^362]
 Q: Active users last week 1,000,000. New 80,000, resurrected 30,000, churned 90,000. What now?
 A: 1,020,000. Growth accounting: new plus resurrected minus churned.[^386]
 Q: What three anchors make a price range, and what picks the point inside it?
 A: Floor is cost, reference is the closest rival, ceiling is the customer's best alternative. The company's goal (share or profit) picks the point.[^393][^394]
 Q: Break-even volume on a price cut of ΔP with unit margin m?
-A: Volume must rise by at least ΔP ÷ (m − ΔP). A Rs 10 cut on Rs 40 margin needs 33% more units. <span class="badge synthesis">Guide's synthesis</span>
+A: Volume must rise by at least ΔP ÷ (m − ΔP). A Rs 10 cut on Rs 40 margin needs 33% more units.
 Q: Which four Van Westendorp questions do you ask, and which answer did Superhuman anchor on?
 A: Too cheap, bargain, getting expensive, too expensive. Superhuman anchored on "getting expensive", a median near $30 a month.[^414][^415]
 Q: How is free-to-paid conversion measured, and what is a good self-serve freemium band?
@@ -3230,7 +3230,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 116 web sources, 254 podcast moments, 1 subscriber articles (all in the footnotes)
-Unconfirmed: 13 items in this module
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

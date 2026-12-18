@@ -22,7 +22,7 @@ Part of the [Jobs, real estate and home services](#i25-jobs-realestate-home-serv
 Full breakdowns: [Naukri](#i25-jobs-realestate-home-services-companies~naukri-info-edge), [Indeed](#i25-jobs-realestate-home-services-companies~indeed), [Apna](#i25-jobs-realestate-home-services-companies~apna), [Urban Company](#i25-jobs-realestate-home-services-companies~urban-company), [NoBroker](#i25-jobs-realestate-home-services-companies~nobroker), [99acres](#i25-jobs-realestate-home-services-companies~99acres), [MagicBricks](#i25-jobs-realestate-home-services-companies~magicbricks), [Housing.com](#i25-jobs-realestate-home-services-companies~housing-com), [Zillow](#i25-jobs-realestate-home-services-companies~zillow), [Redfin](#i25-jobs-realestate-home-services-companies~redfin), [Taskrabbit](#i25-jobs-realestate-home-services-companies~taskrabbit), [Thumbtack](#i25-jobs-realestate-home-services-companies~thumbtack) and [Justdial](#i25-jobs-realestate-home-services-companies~justdial). [Short cards](#i25-jobs-realestate-home-services-companies~short-cards) for 7 more.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Test yourself first
@@ -86,7 +86,7 @@ The model P&Ls for four of these businesses sit in the second-pass block below (
 | Services around it | Assessments, ATS, background checks | Loans, registration, interiors | Products, insurance, training |
 | Rule maker | Labour codes, DPDP Act | RERA, NAR and FTC in the US | Platform-worker welfare laws |
 
-The platform captures most value where it owns the buyer's first search and the pay-to-be-seen position. It loses value where a large paying customer can go direct (developers advertising on Facebook and Google and sending little to the portal)[^8] <span class="badge unconfirmed">Unconfirmed</span>.
+The platform captures most value where it owns the buyer's first search and the pay-to-be-seen position. It loses value where a large paying customer can go direct (developers advertising on Facebook and Google and sending little to the portal)[^8].
 
 ### Path of a Naukri recruiter hire, from posting to joined
 
@@ -129,8 +129,8 @@ The partner bridge matters: on average gross earnings of Rs 62,349 a month, a pa
 | Segment | Leaders and figures | As of | Source |
 |---|---|---|---|
 | Global online job ads | LinkedIn 29.2%, Recruit (Indeed) 20.6%, StepStone 3.8% | 2026 |[^9] |
-| India jobs (Naukri) | 120 million resumes, 699 thousand live jobs, 46 thousand billed customers in the quarter; management said it does not know its job-seeker share | Sep 2026 |[^7][^8] <span class="badge unconfirmed">Unconfirmed</span> |
-| India property portals | MagicBricks claims 8.0 million monthly visitors, 99acres 7.6 million, NoBroker 6.1 million, Housing.com 5.6 million (a MagicBricks claim on comScore, May 2026); 99acres claims 49% web share on SimilarWeb | May to Aug 2026 |[^10] <span class="badge unconfirmed">Unconfirmed</span> |
+| India jobs (Naukri) | 120 million resumes, 699 thousand live jobs, 46 thousand billed customers in the quarter; management said it does not know its job-seeker share | Sep 2026 |[^7][^8] |
+| India property portals | MagicBricks claims 8.0 million monthly visitors, 99acres 7.6 million, NoBroker 6.1 million, Housing.com 5.6 million (a MagicBricks claim on comScore, May 2026); 99acres claims 49% web share on SimilarWeb | May to Aug 2026 |[^10] |
 | US property portals | Zillow 77% of category uniques (Comscore), 215 million average monthly uniques | Q3 2026 |[^11] |
 | India home services | Urban Company 57,455 monthly active India partners; quick-service sector over 5 million bookings a month in July 2026 | Sep and Jul 2026 |[^2][^12] |
 | India local search | Justdial 5.74 crore listings, 6.57 lakh paid campaigns, 19.84 crore visitors | Q2 FY27 |[^6] |
@@ -148,10 +148,10 @@ Full breakdowns: [Naukri](#i25-jobs-realestate-home-services-companies~naukri-in
 | Rule | What it says | Who gains or loses | Status |
 |---|---|---|---|
 | DPDP Act and Rules 2025 | Consent, breach notice, penalties up to Rs 250 crore for security failures; 18-month phase-in from 14 Nov 2025[^17] | Resume databases and lead data carry consent and erasure duties | LAW, phased; no recruitment-specific clause found |
-| Labour codes | In force 21 Nov 2025; aggregators pay about 1 to 2% of turnover, capped at 5% of worker payouts[^18][^19] | Urban Company and quick-service players pay; job boards likely do not <span class="badge unconfirmed">Unconfirmed</span> | LAW |
-| State platform-worker laws | Karnataka fixed a 1% fee on each payout from 13 Feb 2026[^20]; Telangana first draft rules (TOI, 2 May 2026) set a fee of up to 2% of payouts, paid by the platform and not deducted from workers[^21]; final rate not confirmed <span class="badge unconfirmed">Unconfirmed</span> | Worker welfare funds gain, platform margin falls a point or less | LAW, by state |
+| Labour codes | In force 21 Nov 2025; aggregators pay about 1 to 2% of turnover, capped at 5% of worker payouts[^18][^19] | Urban Company and quick-service players pay; job boards likely do not | LAW |
+| State platform-worker laws | Karnataka fixed a 1% fee on each payout from 13 Feb 2026[^20]; Telangana first draft rules (TOI, 2 May 2026) set a fee of up to 2% of payouts, paid by the platform and not deducted from workers[^21]; final rate not confirmed | Worker welfare funds gain, platform margin falls a point or less | LAW, by state |
 | RERA | Registration of projects and agents; MahaRERA had 54,215 projects and 55,714 agents at 30 Apr 2026[^22] | Portals can show registered projects and verify agents | LAW |
-| Fake job listings | No enacted rule found; a Nov 2025 press report (Hindustan Times, via Magzter) said the Centre planned a placement-agency regulator[^23] <span class="badge unconfirmed">Unconfirmed</span> | Job boards bear the trust cost | DRAFT or REPORT only |
+| Fake job listings | No enacted rule found; a Nov 2025 press report (Hindustan Times, via Magzter) said the Centre planned a placement-agency regulator[^23] | Job boards bear the trust cost | DRAFT or REPORT only |
 | US commission and listing rules | The 8th Circuit affirmed the NAR $418 million settlement on 19 Aug 2026[^24]; the FTC announced a 10-year order on the Zillow and Redfin rental deal on 24 Aug 2026[^25] | Buyers' agents negotiate commission openly; Zillow loses exclusivity | LAW |
 
 The pending items to watch: DPDP compliance dates inside the 18 months, any rule on fake listings, and how states copy Karnataka's levy. The step-by-step version sits in the reference block below.
@@ -164,9 +164,9 @@ The pending items to watch: DPDP compliance dates inside the 18 months, any rule
 - 28 Oct 2026: Info Edge Q2 FY27, standalone billings Rs 822.3 crore (up 12.8%), recruitment billings Rs 613.8 crore (up 12.6%)[^27].
 - 16 Oct 2026: Urban Company Q2 FY27, NTV Rs 1,432 crore (up 39%), net loss Rs 182 crore, board approves a raise of up to Rs 2,500 crore[^2].
 - 11 Nov 2026: Recruit Q2, HR Technology revenue US$3.07 billion (up 27.5%) with US job postings down about 2% and revenue per posting up 39%[^28].
-- 14 Nov 2026: Telangana is reported to implement gig-worker rules (single summary source, final levy not confirmed; the May 2026 draft said up to 2% of payouts)[^21] <span class="badge unconfirmed">Unconfirmed</span>.
+- 14 Nov 2026: Telangana is reported to implement gig-worker rules (single summary source, final levy not confirmed; the May 2026 draft said up to 2% of payouts)[^21].
 - 4 Nov 2026: Zillow Q3 revenue $724 million misses consensus; preferred-agent model heads to 100% of connections by H1 2027[^29].
-- 16 Jul 2026: REA agrees to sell Housing.com to Aurum PropTech at an enterprise value of about Rs 458 crore in all stock; completion unconfirmed[^30] <span class="badge unconfirmed">Unconfirmed</span>.
+- 16 Jul 2026: REA agrees to sell Housing.com to Aurum PropTech at an enterprise value of about Rs 458 crore in all stock; completion unconfirmed[^30].
 - 30 Apr 2026: Thumbtack launches its AI experience for homeowners[^31].
 - 27 Apr 2026: Snabbit raises $56 million (Series D)[^32].
 - 18 Mar 2026: Compass drops its suit against Zillow after Zillow loosens listing rules[^33].
@@ -190,14 +190,14 @@ The pending items to watch: DPDP compliance dates inside the 18 months, any rule
 **Moats are real in data and habit (Naukri's resume base, Zillow's 77% of uniques) and weak where the paying customer can go direct or the product is a search box an agent can replace.**
 
 - **Real.** Naukri's 120 million resumes and prepaid renewal cycle; Zillow's traffic (about 80% direct)[^11]; Urban Company's 86% repeat share of NTV[^38] (Q1 FY26, ICICI Direct).
-- **Weak.** 99acres: management said "I think we are lagging on monetization if you ask me"[^8] <span class="badge unconfirmed">Unconfirmed</span>. Housing.com was sold at about Rs 458 crore after REA spent about US$120 million in India[^30]. Homes.com (CoStar) has about 36,000 members after heavy spend and cut its inside sales team from 655 to 267 reps[^39].
+- **Weak.** 99acres: management said "I think we are lagging on monetization if you ask me"[^8]. Housing.com was sold at about Rs 458 crore after REA spent about US$120 million in India[^30]. Homes.com (CoStar) has about 36,000 members after heavy spend and cut its inside sales team from 655 to 267 reps[^39].
 - **Contested.** Instant home help: Urban Company InstaHelp lost Rs 174 crore in a quarter on Rs 71 crore NTV while management calls it "winner-takes-most"[^2].
 
 ### What PMs in this industry worry about
 
 **The recurring worries are fake supply (listings, jobs, leads), the cost of getting a response (not an impression), and platform leakage (the match moves to WhatsApp and the platform is cut out).**
 
-1. Response rate, not volume: a job posted that gets no recruiter call, or a listing that gets enquiries but no site visit. 2. Leakage: contact details are shared and the deal closes off platform, which is why Urban Company keeps payment in app and NoBroker sells plans rather than take a brokerage cut. 3. Fraud: 93% of Indian job seekers reported meeting suspicious offers in an Indeed survey (sample size not stated)[^40] <span class="badge unconfirmed">Unconfirmed</span>. 4. Supply welfare: harassment of women workers and pay disputes on instant services[^12]. 5. Seasonality and housing cycles that swing portal revenue.
+1. Response rate, not volume: a job posted that gets no recruiter call, or a listing that gets enquiries but no site visit. 2. Leakage: contact details are shared and the deal closes off platform, which is why Urban Company keeps payment in app and NoBroker sells plans rather than take a brokerage cut. 3. Fraud: 93% of Indian job seekers reported meeting suspicious offers in an Indeed survey (sample size not stated)[^40]. 4. Supply welfare: harassment of women workers and pay disputes on instant services[^12]. 5. Seasonality and housing cycles that swing portal revenue.
 
 ### Metrics that matter
 
@@ -238,7 +238,7 @@ Each entry gives the way in and the idea that breaks the question down.
 
 **Q1. Naukri pricing power against AI agents (strategy).**
 - *Way in.* The interviewer tests whether you separate what an agent replaces (search) from what it cannot (verified supply, recruiter workflow and the employer's budget).
-- *Breaks down with.* Price, volume and mix: management splits growth roughly one-third each[^8] <span class="badge unconfirmed">Unconfirmed</span>.
+- *Breaks down with.* Price, volume and mix: management splits growth roughly one-third each[^8].
 
 **Q2. Property portals beyond developers (strategy).**
 - *Way in.* Test: do you see that the scarce resource is owner-listed supply and verified leads, not traffic?
@@ -281,7 +281,7 @@ Each entry gives the way in and the idea that breaks the question down.
 | LinkedIn Hiring Assistant | AI recruiter agent | LinkedIn | Recruiters at over 20,000 companies use LinkedIn AI tools (Nadella, 29 Jul 2026)[^9] | Candidates without a digital footprint are invisible[^41] |
 | Apna AI Calling Agent | Voice interviews in Indian languages | Apna | Claims 50% faster hiring, over 80% connection rate (company claim)[^42] | Do candidates trust a bot caller? |
 | Zillow AI Mode, Preview, Home Loans, ShowingTime+ | Conversational search, pre-marketing, mortgage, scheduling | Zillow | AI Mode to 100% of signed-in users; home loan purchase volume up 55%[^43] | Does AI search lift transactions or only time spent? |
-| Housing.com in ChatGPT | Conversational property search | Housing.com | Announced Jun 2026, single source[^44] <span class="badge unconfirmed">Unconfirmed</span> | Who owns the lead? |
+| Housing.com in ChatGPT | Conversational property search | Housing.com | Announced Jun 2026, single source[^44] | Who owns the lead? |
 | NoBrokerHood, Packers and Movers, home loans | Society app, moving, loans | NoBroker | NoBrokerHood in 11 cities, 25,000+ societies[^45] | Is the adjacent revenue stickier than rentals? |
 | Urban Company InstaHelp, Native, Udaan | Instant maid, water purifiers and locks, scooter programme for women | Urban Company | Native NTV Rs 132 crore; Udaan about 153 scooters booked in Q2[^2] | Does hardware dilute the service brand? |
 | Thumbtack AI experience | Text, photo or voice intake and pro matching | Thumbtack | 300,000+ businesses[^31] | Does intake cut wasted leads? |
@@ -295,7 +295,7 @@ Each entry gives the way in and the idea that breaks the question down.
 - **Seniors and premium.** Hiring for 13 to 15 and 16-plus years of experience grew 22% in Oct 2026[^48]; iimjobs and TopTier serve this.
 - **Women.** 27% of the flexi workforce[^49]; Urban Company's Udaan scooter programme targets women partners.
 - **Renters and first-time buyers.** Sub-Rs 1 crore homes fell about 10% in sales while above-Rs 1 crore rose to 55% of sales[^16]. Leak: brokerage of one to three months of rent.
-- **NRIs and Gulf migrants.** NaukriGulf grew 9% in Q2 FY27 with margin above 35%[^7]. Tier 2 and 3 share of NRI buyers: not found <span class="badge unconfirmed">Unconfirmed</span>.
+- **NRIs and Gulf migrants.** NaukriGulf grew 9% in Q2 FY27 with margin above 35%[^7]. Tier 2 and 3 share of NRI buyers: not found.
 - **Merchants of each size.** Justdial: 6.57 lakh paid campaigns; Indeed: small businesses are the growth engine (Recruit says an unfilled job is "a matter of life and death" for them)[^28].
 - **Kids and teens.** Out of scope: no product in these industries is built for under-18 users, and job and property portals require adult accounts.
 
@@ -318,7 +318,7 @@ Each entry gives the way in and the idea that breaks the question down.
 
 <figure class="chart"><figcaption><b>Representative job-board P&amp;L per Rs 100 of revenue (Info Edge standalone proxy)</b> <em>Rs</em><span class="cs"> Representative unit P&L, not company accounts. Standalone Q2 FY27, quarter to 30 Sep 2026; mix includes 99acres, Jeevansathi and Shiksha.[^7][^1]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Representative job-board P&amp;L per Rs 100 of revenue (Info Edge standalone proxy) (Rs)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="195.0" y2="195.0"/><text class="ax" x="46" y="199.0" text-anchor="end">25.0</text><line class="g" x1="52" x2="662" y1="136.0" y2="136.0"/><text class="ax" x="46" y="140.0" text-anchor="end">50.0</text><line class="g" x1="52" x2="662" y1="77.0" y2="77.0"/><text class="ax" x="46" y="81.0" text-anchor="end">75.0</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">100.0</text><rect class="bar s1" x="62.7" y="18.0" width="54.9" height="236.0"/><text class="vl" x="90.1" y="14.0" text-anchor="middle">100.0</text><text class="ax" x="94.1" y="268" text-anchor="end" transform="rotate(-35 94.1 268)">Revenue</text><rect class="bar s2" x="138.9" y="18.0" width="54.9" height="85.2"/><text class="vl" x="166.4" y="14.0" text-anchor="middle">-36.1</text><text class="ax" x="170.4" y="268" text-anchor="end" transform="rotate(-35 170.4 268)">Employees</text><rect class="bar s2" x="215.2" y="103.2" width="54.9" height="26.0"/><text class="vl" x="242.6" y="99.2" text-anchor="middle">-11.0</text><text class="ax" x="246.6" y="268" text-anchor="end" transform="rotate(-35 246.6 268)">Advertising</text><rect class="bar s2" x="291.4" y="129.2" width="54.9" height="6.1"/><text class="vl" x="318.9" y="125.2" text-anchor="middle">-2.6</text><text class="ax" x="322.9" y="268" text-anchor="end" transform="rotate(-35 322.9 268)">Network, direct</text><rect class="bar s2" x="367.7" y="135.3" width="54.9" height="13.0"/><text class="vl" x="395.1" y="131.3" text-anchor="middle">-5.5</text><text class="ax" x="399.1" y="268" text-anchor="end" transform="rotate(-35 399.1 268)">Other</text><rect class="bar s2" x="443.9" y="148.3" width="54.9" height="7.1"/><text class="vl" x="471.4" y="144.3" text-anchor="middle">-3.0</text><text class="ax" x="475.4" y="268" text-anchor="end" transform="rotate(-35 475.4 268)">Depreciation</text><rect class="bar s2" x="520.2" y="155.4" width="54.9" height="1.4"/><text class="vl" x="547.6" y="151.4" text-anchor="middle">-0.6</text><text class="ax" x="551.6" y="268" text-anchor="end" transform="rotate(-35 551.6 268)">Finance</text><rect class="bar s1" x="596.4" y="156.8" width="54.9" height="97.2"/><text class="vl" x="623.9" y="152.8" text-anchor="middle">41.2</text><text class="ax" x="627.9" y="268" text-anchor="end" transform="rotate(-35 627.9 268)">Operating profit</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
 
-**Cost and revenue functions.** Revenue = billed customers times realisation (Rs 146 thousand a year each)[^7]. Employee cost is semi-fixed: more customers per salesperson lifts margin. Advertising is variable with traffic goals. Product cost per customer is near zero, so price rises drop straight to profit. Job Hai (blue-collar) adds about Rs 45 to 50 crore of annual burn against about Rs 15 crore of revenue, a 2 to 3 point margin drag[^8] <span class="badge unconfirmed">Unconfirmed</span>.
+**Cost and revenue functions.** Revenue = billed customers times realisation (Rs 146 thousand a year each)[^7]. Employee cost is semi-fixed: more customers per salesperson lifts margin. Advertising is variable with traffic goals. Product cost per customer is near zero, so price rises drop straight to profit. Job Hai (blue-collar) adds about Rs 45 to 50 crore of annual burn against about Rs 15 crore of revenue, a 2 to 3 point margin drag[^8].
 
 **Where it leaks.** (1) Paid plans with no recruiter calls (Trustpilot 1.6 of 5 from 199 reviews, small and self-selected) hit job seekers[^50]. (2) Fake postings hit trust and cost support. (3) Billed customer realisation fell from Rs 152 thousand to Rs 146 thousand as SMEs joined, which hits revenue per customer. (4) Consultants (26% of billings) grew only about 5% in H1 FY27[^7].
 
@@ -338,9 +338,9 @@ Each entry gives the way in and the idea that breaks the question down.
 
 <figure class="chart"><figcaption><b>Representative listing-portal P&amp;L per Rs 100 of billings (99acres proxy)</b> <em>Rs</em><span class="cs"> Representative unit P&L, not company accounts. Q2 FY27, quarter to 30 Sep 2026; segment cost derived as revenue minus segment result.[^4][^51]</span></figcaption><svg viewBox="0 0 680 340" role="img" aria-label="Representative listing-portal P&amp;L per Rs 100 of billings (99acres proxy) (Rs)"><line class="g" x1="52" x2="662" y1="254.0" y2="254.0"/><text class="ax" x="46" y="258.0" text-anchor="end">-30.0</text><line class="g" x1="52" x2="662" y1="206.8" y2="206.8"/><text class="ax" x="46" y="210.8" text-anchor="end">0.0</text><line class="g" x1="52" x2="662" y1="159.6" y2="159.6"/><text class="ax" x="46" y="163.6" text-anchor="end">30.0</text><line class="g" x1="52" x2="662" y1="112.4" y2="112.4"/><text class="ax" x="46" y="116.4" text-anchor="end">60.0</text><line class="g" x1="52" x2="662" y1="65.2" y2="65.2"/><text class="ax" x="46" y="69.2" text-anchor="end">90.0</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">120.0</text><line class="g" x1="52" x2="662" y1="206.8" y2="206.8" stroke-width="1.5"/><rect class="bar s1" x="69.1" y="49.5" width="87.8" height="157.3"/><text class="vl" x="113.0" y="45.5" text-anchor="middle">100.0</text><text class="ax" x="113.0" y="270" text-anchor="middle">Billings</text><rect class="bar s2" x="191.1" y="49.5" width="87.8" height="14.8"/><text class="vl" x="235.0" y="45.5" text-anchor="middle">-9.4</text><text class="ax" x="235.0" y="270" text-anchor="middle">Deferred to later</text><rect class="bar s1" x="313.1" y="64.3" width="87.8" height="142.5"/><text class="vl" x="357.0" y="60.3" text-anchor="middle">90.6</text><text class="ax" x="357.0" y="270" text-anchor="middle">Revenue</text><rect class="bar s2" x="435.1" y="64.3" width="87.8" height="144.1"/><text class="vl" x="479.0" y="60.3" text-anchor="middle">-91.6</text><text class="ax" x="479.0" y="270" text-anchor="middle">Segment cost</text><rect class="bar s1" x="557.1" y="206.8" width="87.8" height="1.6"/><text class="vl" x="601.0" y="202.8" text-anchor="middle">-1.0</text><text class="ax" x="601.0" y="270" text-anchor="middle">Segment result</text></svg><div class="lg"><span><i class="sw s1"></i>Revenue or subtotal</span><span><i class="sw s2"></i>Cost</span><span><i class="sw s3"></i>Other income</span></div></figure>
 
-**Cost and revenue functions.** Billings = paying brokers times price plus developer projects times price; revenue mix is about 45 to 47% developers, 45 to 47% brokers and 7 to 10% owners[^8] <span class="badge unconfirmed">Unconfirmed</span>. Cost is mostly sales and marketing (fixed per salesperson). Cash from operations was Rs 22.1 crore, about Rs 14.9 per Rs 100 of billings, because customers prepay[^4].
+**Cost and revenue functions.** Billings = paying brokers times price plus developer projects times price; revenue mix is about 45 to 47% developers, 45 to 47% brokers and 7 to 10% owners[^8]. Cost is mostly sales and marketing (fixed per salesperson). Cash from operations was Rs 22.1 crore, about Rs 14.9 per Rs 100 of billings, because customers prepay[^4].
 
-**Where it leaks.** (1) Developers spend on Facebook and Google and little on the portal, which hits revenue per project <span class="badge unconfirmed">Unconfirmed</span>. (2) Owners are mostly free, which leaves supply unmonetised. (3) Enquiries up 38% outrun monetisation, which hits revenue per enquiry. (4) Fake and stale listings hit seekers.
+**Where it leaks.** (1) Developers spend on Facebook and Google and little on the portal, which hits revenue per project. (2) Owners are mostly free, which leaves supply unmonetised. (3) Enquiries up 38% outrun monetisation, which hits revenue per enquiry. (4) Fake and stale listings hit seekers.
 
 **Probe in a case.** Ask for revenue per payer type (revenue line), the cost of one broker acquisition (segment cost), enquiries per listing and visit rate (value delivered), and the 30% margin target management called hopeful.
 
@@ -414,13 +414,13 @@ The models are converging: portals add transactions (Zillow mortgages and rental
 **Six rules matter in practice; each is listed with what it says, who gains or loses, and its status.**
 
 #### 1. DPDP Act and Rules 2025 (LAW, phased)
-The Act was enacted on 11 Aug 2023 and the Rules were notified on 14 Nov 2025 with an 18-month phase-in; penalties run to Rs 250 crore for security failures, Rs 200 crore for breach notice and children's data, and Rs 50 crore otherwise[^17]. For job and property portals the effect is consent for resume and lead data, retention limits and erasure requests. A search turned up no recruitment-specific clause and did not confirm the exact compliance dates for each duty <span class="badge unconfirmed">Unconfirmed</span>.
+The Act was enacted on 11 Aug 2023 and the Rules were notified on 14 Nov 2025 with an 18-month phase-in; penalties run to Rs 250 crore for security failures, Rs 200 crore for breach notice and children's data, and Rs 50 crore otherwise[^17]. For job and property portals the effect is consent for resume and lead data, retention limits and erasure requests. A search turned up no recruitment-specific clause and did not confirm the exact compliance dates for each duty.
 
 #### 2. The four labour codes (LAW)
-In force 21 Nov 2025; they replace 29 laws and create a gig and platform worker category with social security contributions from aggregators of about 1 to 2% of turnover capped at 5% of worker payouts[^18]. Brokers estimated a cost of Rs 1.5 to 2.5 per order for hyperlocal platforms[^19]. Whether job platforms count as aggregators is unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. Justdial booked a Rs 21.1 crore one-time gratuity charge from the codes in Q3 FY26[^56].
+In force 21 Nov 2025; they replace 29 laws and create a gig and platform worker category with social security contributions from aggregators of about 1 to 2% of turnover capped at 5% of worker payouts[^18]. Brokers estimated a cost of Rs 1.5 to 2.5 per order for hyperlocal platforms[^19]. Whether job platforms count as aggregators is unconfirmed. Justdial booked a Rs 21.1 crore one-time gratuity charge from the codes in Q3 FY26[^56].
 
 #### 3. State platform-worker laws (LAW, by state)
-Karnataka notified a welfare fee fixed at 1% of each payout, effective 13 Feb 2026, with a cap of Rs 1.50 per payout for professional activity providers[^20]. Telangana: the first draft rules, reported on 2 May 2026, set a monthly welfare fee of up to 2% of payouts, borne by the platform, with registration within 45 days and fines from Rs 50,000[^21]. A 14 Nov 2026 report of final rules with a 1% levy is a single summary source and not confirmed <span class="badge unconfirmed">Unconfirmed</span>. Rajasthan: not confirmed.
+Karnataka notified a welfare fee fixed at 1% of each payout, effective 13 Feb 2026, with a cap of Rs 1.50 per payout for professional activity providers[^20]. Telangana: the first draft rules, reported on 2 May 2026, set a monthly welfare fee of up to 2% of payouts, borne by the platform, with registration within 45 days and fines from Rs 50,000[^21]. A 14 Nov 2026 report of final rules with a 1% levy is a single summary source and not confirmed. Rajasthan: not confirmed.
 
 #### 4. RERA (LAW)
 Projects and agents must register; MahaRERA had 54,215 projects, 55,714 agents and 35,089 complaints filed (28,970 disposed) at 30 Apr 2026[^22]. Portals can use RERA numbers as a trust badge.
@@ -447,7 +447,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 56 web sources, 1 podcast moment, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 19 items in this module
 As of: 24 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

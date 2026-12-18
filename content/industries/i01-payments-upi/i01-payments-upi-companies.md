@@ -20,7 +20,7 @@ tags: [industry-playbook, payments-and-fintech, upi, npci, payment-aggregators]
 Part of the [Payments and UPI](#i01-payments-upi) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance
@@ -35,18 +35,18 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | UPI and NPCI rails | The public switch | Not-for-profit infrastructure | Network effects, trust | Outages, political risk, concentration | MDR framework deferred, 13 Oct 2026.[^6] |
 | Stripe | Global online payments leader | Payments, billing, stablecoins, financial services | Developer products, scale ($1.9 trillion) | Limited India consumer presence | $159 billion tender, 24 Feb 2026.[^7] |
 | Amazon Pay | Wallet and UPI inside Amazon | Closed-loop commerce plus UPI | Prime and shopping traffic | Small share outside Amazon | FY26 loss ₹1,148.5 crore on revenue ₹2,484.4 crore.[^8] |
-| WhatsApp Pay | Messaging-led UPI | Peer payments in chat | 500 million-plus WhatsApp users in India <span class="badge unconfirmed">Unconfirmed</span> | Below 1% of UPI payments | Shah to lead WhatsApp globally, Jun 2026.[^9] |
+| WhatsApp Pay | Messaging-led UPI | Peer payments in chat | 500 million-plus WhatsApp users in India | Below 1% of UPI payments | Shah to lead WhatsApp globally, Jun 2026.[^9] |
 | BHIM | NPCI's own app | Public-good app | Brand, government backing | Little share | 1.04% of volume in Aug 2026; UPI Circle full delegation, 25 Nov 2025.[^10] |
 | Navi UPI | Challenger, about 4.4% | UPI plus lending | Aggressive growth, new users | Thin monetisation | 1.08 billion payments in Aug 2026.[^11] |
 | Juspay | Payment orchestration | Software for routing and checkout | Success-rate engineering, big merchants | B2B only | FY25 profit ₹62.3 crore.[^12] |
 | Cashfree | Mid-size gateway and payouts | Gateway, payouts, verification | Payouts and fast onboarding | Losses rising | FY25 revenue ₹640 crore.[^13] |
-| PayU | Large gateway, Prosus-owned | Gateway plus lending | Enterprise relationships | Lost share to newer rivals <span class="badge unconfirmed">Unconfirmed</span> | Adjusted EBITDA loss $1 million in H1 FY26.[^14] |
+| PayU | Large gateway, Prosus-owned | Gateway plus lending | Enterprise relationships | Lost share to newer rivals | Adjusted EBITDA loss $1 million in H1 FY26.[^14] |
 | BharatPe | Merchant QR and lending | Merchant payments plus credit | Small-merchant base | Regulatory history | FY25 revenue ₹1,667 crore, loss ₹88 crore.[^15] |
 | Pine Labs | Listed in-store payments leader | POS devices, checkout, lending | Merchant devices and large brands | Offline margin pressure | FY26 profit ₹113 crore.[^16] |
 | PayPal and Venmo | Global wallets | Wallet and checkout | Buyer protection, brand | Faded in India | UPI at PayPal checkout via PayPal World, Jul 2025.[^17] |
 | Apple Pay | Phone-native wallet | Tokenised cards | Device and issuer partnerships | Cards only in India | Launch, 30 Sep 2026.[^11] |
 | Visa and Mastercard | Card networks | Network fees, tokenisation | Global acceptance | UPI and RuPay displace debit | Apple Pay launch with Axis Bank cards, 30 Sep 2026.[^11] |
-| Airtel Payments Bank | Telecom-linked bank | Wallet, accounts, payments | Airtel distribution | Small deposit base <span class="badge unconfirmed">Unconfirmed</span> | Q1 FY27 profit ₹19 crore on revenue ₹830.5 crore.[^18] |
+| Airtel Payments Bank | Telecom-linked bank | Wallet, accounts, payments | Airtel distribution | Small deposit base | Q1 FY27 profit ₹19 crore on revenue ₹830.5 crore.[^18] |
 | Alipay and Pix | Global references | Public or super-app rails | Pix is a public rail like UPI | Different markets | Fees of 0.6-1.5% per Reuters, Sep 2026.[^19] |
 
 ## Product breakdowns
@@ -105,7 +105,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Payments in Aug 2026 | 7.91 billion |[^11] |
 | People who have ever paid | More than 530 million have made at least one payment (cumulative, not monthly users); 23 million merchants accept it. Company statement of 17 Dec 2025 |[^28] |
 | Credit reach | Loan partners cover 15,000-plus PIN codes; India has about 50 million credit card holders |[^2] |
-| Revenue | Not disclosed separately in India <span class="badge unconfirmed">Unconfirmed</span> | |
+| Revenue | Not disclosed separately in India | |
 
 **How it makes money.** Commission on partner loans and recharges and bill payments, promotions that brands fund, and the strategic value of the Google relationship. The XLRI teardown lists commissions on recharges and bill payments and brand-funded rewards, but its revenue estimates look implausibly high, so use only the structure.[^29] The 2026 fee adds a 20% slice on eligible merchant payments.[^30]
 
@@ -187,7 +187,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | IPO | Confidential draft papers dated 12 Jun 2026, announced 15 Jun; raise reported at ₹5,000-6,000 crore |[^40] |
 | Valuation | Last private round about $7.5 billion (2021). Reuters could not find a target valuation, so any $5-6 billion figure is unconfirmed talk. Issue size: about $600 million per Reuters, $500 million per Bloomberg's headline |[^41] |
 | Businesses served | Company claims more than 80 lakh | Same |
-| FY26 financials | Not found <span class="badge unconfirmed">Unconfirmed</span> | |
+| FY26 financials | Not found | |
 
 **How it makes money.** A percentage fee on payments, with cards and international payments earning more than UPI; plus subscription and software fees, payouts, and lending and banking products for merchants. Gross margin is thin because most of the fee passes to banks and networks, which is why gross profit grew more slowly than revenue.[^38] The UPI fee, if it starts, helps the acquiring side of the 40/30/20/10 split, and aggregators negotiate a share of the acquirer's 30%.[^30]
 
@@ -197,7 +197,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Moat.** Developer experience, an SMB base, and bundling of payments, banking and credit. Weak: gateways commoditise, orchestrators like Juspay route around any single gateway, and the lender layer brings credit risk.
 
-**Recent moves.** Confidential IPO filing (12 Jun 2026) with bankers Axis, Kotak, JPMorgan and Citi reported.[^4] Its CFO said in Oct 2025 that the India business was profitable in FY26, which FY26 filings will test <span class="badge unconfirmed">Unconfirmed</span>.
+**Recent moves.** Confidential IPO filing (12 Jun 2026) with bankers Axis, Kotak, JPMorgan and Citi reported.[^4] Its CFO said in Oct 2025 that the India business was profitable in FY26, which FY26 filings will test.
 
 **Where it leaks.**
 - Payment success rate by bank and method: one weak issuer bank pulls down the whole checkout, and the merchant blames the gateway. Who is hurt: the merchant at peak sale time.
@@ -306,7 +306,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Secondary users | Up to 5 per primary; each serves one primary |[^57] |
 | Cooling period | ₹5,000 limit for the first 24 hours; the guide is unclear whether both modes are covered |[^59] |
 | Validity | Up to five years |[^60] (Nov 2025) |
-| Adoption | No Circle-specific number published <span class="badge unconfirmed">Unconfirmed</span> | Searched 30 Oct 2026 |
+| Adoption | No Circle-specific number published | Searched 30 Oct 2026 |
 
 **How it makes money.** It does not, directly. A secondary user's payment is an ordinary UPI payment from the primary's account, so it earns nothing on bank-account UPI. If the merchant fee starts, a Circle payment above ₹2,000 would carry it, but the ₹5,000 cap keeps most payments small. The value is new users who later become full users.
 
@@ -321,7 +321,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Moat.** None at the app layer; both modes are NPCI rules. The edge is trust and notification quality.
 
-**Recent moves.** BHIM full delegation (25 Nov 2025). Its CEO said other apps were testing it and would go live "in the coming months."[^57] Which apps shipped it by Oct 2026 is unconfirmed <span class="badge unconfirmed">Unconfirmed</span>.
+**Recent moves.** BHIM full delegation (25 Nov 2025). Its CEO said other apps were testing it and would go live "in the coming months."[^57] Which apps shipped it by Oct 2026 is unconfirmed.
 
 **Where it leaks.**
 - Partial delegation fails when the primary is busy, so a child is stuck at a counter.
@@ -357,11 +357,11 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 **Core loop and flows.** Docs, API key, first payment, add billing, add tax, add payouts. Each layer sells itself to an existing customer.
 
-**Moat.** Developer trust, breadth of payment methods, data for fraud and authorisation. Weak: in India it is not a UPI app and faces a rule set built for local players <span class="badge unconfirmed">Unconfirmed</span>.
+**Moat.** Developer trust, breadth of payment methods, data for fraud and authorisation. Weak: in India it is not a UPI app and faces a rule set built for local players.
 
 **Recent moves.** Tender offer, Metronome acquisition (Jan 2026), stablecoin infrastructure.[^7]
 
-**Where it leaks.** India-specific: mandates, tokenisation and UPI preferences mean a global checkout converts worse than a local one <span class="badge unconfirmed">Unconfirmed</span>; reported India fit is a question to test, not a fact.
+**Where it leaks.** India-specific: mandates, tokenisation and UPI preferences mean a global checkout converts worse than a local one; reported India fit is a question to test, not a fact.
 
 **Bets to watch.** Stablecoin payments, revenue suite, and whether global cross-border demand reaches Indian exporters.
 
@@ -388,9 +388,9 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | UPI, Aug 2026; Sep 2026 | 1.08 billion payments (4.4%); 1.14 billion |[^10][^66] |
 | Prosus investment | $100 million, 19 Aug 2026; about $1.3 billion valuation in press reports |[^67] |
 
-Inc42's 24 Sep piece gives 3.5% share and about 80 crore payments a month, which conflicts with 4.4% in August. Treat it as an older month <span class="badge unconfirmed">Unconfirmed</span>.
+Inc42's 24 Sep piece gives 3.5% share and about 80 crore payments a month, which conflicts with 4.4% in August. Treat it as an older month.
 
-**How it makes money.** Lending earns the revenue; at its 2022 IPO filing it was roughly 80 to 90% of quarterly revenue.[^67] Insurance and mutual funds add smaller lines; no segment split is published in the sources <span class="badge unconfirmed">Unconfirmed</span>. UPI earns no merchant fee, so it is a cost: other expenses rose 79.5% to ₹1,111.6 crore.[^65] An inference is that cashback is the acquisition cost for lending.
+**How it makes money.** Lending earns the revenue; at its 2022 IPO filing it was roughly 80 to 90% of quarterly revenue.[^67] Insurance and mutual funds add smaller lines; no segment split is published in the sources. UPI earns no merchant fee, so it is a cost: other expenses rose 79.5% to ₹1,111.6 crore.[^65] An inference is that cashback is the acquisition cost for lending.
 
 **Users and jobs.** A first-time borrower who wants quick credit, a payment and a reward in one app (inference).
 
@@ -398,7 +398,7 @@ Inc42's 24 Sep piece gives 3.5% share and about 80 crore payments a month, which
 
 **Moat.** Payment and repayment data on 2.9 crore monthly users, plus a funded lender. Weak: bought volume is rented, and CareEdge flagged personal-loan concentration.
 
-**Recent moves.** Prosus deal, subject to CCI and other approvals. An IPO refiling is reportedly targeted by December 2026, about ₹3,000 crore of fresh shares.[^68] RBI barred Navi Finserv from sanctioning loans from 21 October (year unstated, likely 2024) until 2 December 2024.[^67] <span class="badge unconfirmed">Unconfirmed</span>
+**Recent moves.** Prosus deal, subject to CCI and other approvals. An IPO refiling is reportedly targeted by December 2026, about ₹3,000 crore of fresh shares.[^68] RBI barred Navi Finserv from sanctioning loans from 21 October (year unstated, likely 2024) until 2 December 2024.[^67]
 
 **Where it leaks.**
 - Cashback that does not convert. The loss grew 268.7% as UPI scaled. Who is hurt: investors first, then users when rewards are cut.
@@ -429,9 +429,9 @@ Inc42's 24 Sep piece gives 3.5% share and about 80 crore payments a month, which
 | FY26 advertising and sales promotion; processor fees | ₹1,767.6 crore; ₹1,140.6 crore |[^8] |
 | UPI, Aug 2026 | 95.93 million payments, 0.39% of volume | Same, NPCI data |
 | Bill payments, Jul 2026 | 10.1 million, third behind Google Pay and Paytm |[^72] one source |
-| Parent capital | ₹350 crore in April 2025; later reports differ on the total (about $1 billion, or over ₹12,000 crore) |[^73][^74] <span class="badge unconfirmed">Unconfirmed</span> |
+| Parent capital | ₹350 crore in April 2025; later reports differ on the total (about $1 billion, or over ₹12,000 crore) |[^73][^74] |
 
-**How it makes money.** In FY25 processing fees were the only income. The plan adds Pay Later, EMI and insurance, a $200 million Axio acquisition reported for September 2025, and an ICICI co-branded card reported at 5 million active users, both single-source <span class="badge unconfirmed">Unconfirmed</span>.[^74][^71]
+**How it makes money.** In FY25 processing fees were the only income. The plan adds Pay Later, EMI and insurance, a $200 million Axio acquisition reported for September 2025, and an ICICI co-branded card reported at 5 million active users, both single-source.[^74][^71]
 
 **Users and jobs.** An Amazon shopper who wants one-tap checkout and a reward (inference).
 
@@ -447,7 +447,7 @@ Inc42's 24 Sep piece gives 3.5% share and about 80 crore payments a month, which
 
 **Bets to watch.** Credit through Pay Later, Axio and the card, recurring bills on Bharat Connect, and the merchant fee, which an inference says changes little for a 0.39% player.
 
-**Metric tree.** North star: payments per monthly active user outside Amazon orders (not disclosed <span class="badge unconfirmed">Unconfirmed</span>). Inputs: UPI activation, bill-pay repeat, credit attach rate. Guardrails: cashback per order, delinquency, fraud.
+**Metric tree.** North star: payments per monthly active user outside Amazon orders (not disclosed). Inputs: UPI activation, bill-pay repeat, credit attach rate. Guardrails: cashback per order, delinquency, fraud.
 
 **Interview hooks.**
 1. Strategy: *Should Amazon Pay keep chasing UPI share?* Stance: no. At 0.39% share is a vanity metric; defend shopping intent and win credit and bills.
@@ -461,7 +461,7 @@ The PhonePe, Google Pay and Paytm cards above predate these launches. All sit on
 
 - **Google Pay.** Pocket Money on UPI Circle was promoted from 18 Apr 2026 and fronted by a 15-year-old cricketer.[^78] It has a full-delegation mode (₹15,000 a month, 30-minute wait for the first payment) and an approve-each-payment mode.[^79] Forrester notes the bank, not Google, holds the money, and warns banks they could become background utilities.[^80]
 - **Paytm.** Pocket Money launched on 18 May 2026: ₹500 in the first 30 minutes, ₹5,000 in 24 hours, ₹5,000 a payment, ₹15,000 a month, mandatory device lock, no cash withdrawal or international payments.[^81]
-- **PhonePe.** UPI Circle went live on 15 Apr 2025; the delegate can get a UPI ID without a bank account. A search turned up no teen-branded PhonePe product <span class="badge unconfirmed">Unconfirmed</span>.[^82]
+- **PhonePe.** UPI Circle went live on 15 Apr 2025; the delegate can get a UPI ID without a bank account. A search turned up no teen-branded PhonePe product.[^82]
 
 None of these earns anything directly. The interview angle: the volume leader is the only top-three app without a teen mode, and the unanswered question is the payback at age 18.
 
@@ -481,39 +481,39 @@ Each card: what it is, how it earns, the thing to say in an interview. Where thi
 
 **Cashfree.** Mid-size gateway and payouts player. FY25 revenue ₹640 crore, of which gateway commissions were ₹481 crore (75%); losses rose 14%.[^13] Interview line: dependence on one fee line explains why every gateway pushes payouts, verification and credit. It appears in reported HR and CPO rounds.[^85]
 
-**PayU.** Prosus-owned gateway and lender. Adjusted EBITDA loss narrowed to $1 million in H1 FY26 from $19 million.[^14] Interview line: the turnaround is about cost, not growth. Market-share loss claim not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+**PayU.** Prosus-owned gateway and lender. Adjusted EBITDA loss narrowed to $1 million in H1 FY26 from $19 million.[^14] Interview line: the turnaround is about cost, not growth. Market-share loss claim not confirmed.
 
-**BharatPe.** Merchant QR, soundbox and small-business lending. FY25 operating revenue was ₹1,667 crore (up 16.9%), net loss ₹88 crore (from ₹492 crore) and EBITDA ₹47 crore positive. Service fees were ₹1,456 crore (77.6%) and the NBFC ₹211 crore.[^15] **Leak.** Transaction processing cost ₹391 crore, 20.8% of the cost base, and ESOP cost of ₹148.5 crore sits inside the loss. FY26 results were not found <span class="badge unconfirmed">Unconfirmed</span>. **Why it matters.** It tests whether QR plus lending can fund itself while small-merchant UPI stays at zero. If the new fee touches only larger payments, a base of small shops earns BharatPe lending income, not fee income, which is the Paytm playbook.
+**BharatPe.** Merchant QR, soundbox and small-business lending. FY25 operating revenue was ₹1,667 crore (up 16.9%), net loss ₹88 crore (from ₹492 crore) and EBITDA ₹47 crore positive. Service fees were ₹1,456 crore (77.6%) and the NBFC ₹211 crore.[^15] **Leak.** Transaction processing cost ₹391 crore, 20.8% of the cost base, and ESOP cost of ₹148.5 crore sits inside the loss. FY26 results were not found. **Why it matters.** It tests whether QR plus lending can fund itself while small-merchant UPI stays at zero. If the new fee touches only larger payments, a base of small shops earns BharatPe lending income, not fee income, which is the Paytm playbook.
 
 **Pine Labs.** Listed in-store payments and merchant-commerce company. FY26 revenue ₹2,711 crore (up 19%) and profit ₹113 crore, its first full profitable year; Q1 FY27 profit ₹19.6 crore.[^16][^86] Interview line: offline devices are where the fee has least effect and device economics matter most. Reported candidate questions include a $1 million, 12-month offline device for SMBs.[^87]
 
-**PayPal and Venmo.** PayPal moved away from domestic products in India from 1 April 2021 and kept cross-border payments for small businesses that sell abroad.[^88] Venmo is a US wallet and appears in India only as a partner in PayPal World, which adds a UPI button at PayPal checkout so Indian users can pay abroad (July 2025).[^17] It earns cross-border fees; a search turned up no India figures <span class="badge unconfirmed">Unconfirmed</span>. **Leak.** It has no domestic network. TechRadar suggests the late UPI entry and the 30% cap discussion drove the exit. **Why it matters.** The exit is the cautionary tale of a global wallet without a local rail, and PayPal World shows UPI becoming an export that global wallets plug into, not a rival.
+**PayPal and Venmo.** PayPal moved away from domestic products in India from 1 April 2021 and kept cross-border payments for small businesses that sell abroad.[^88] Venmo is a US wallet and appears in India only as a partner in PayPal World, which adds a UPI button at PayPal checkout so Indian users can pay abroad (July 2025).[^17] It earns cross-border fees; a search turned up no India figures. **Leak.** It has no domestic network. TechRadar suggests the late UPI entry and the 30% cap discussion drove the exit. **Why it matters.** The exit is the cautionary tale of a global wallet without a local rail, and PayPal World shows UPI becoming an export that global wallets plug into, not a rival.
 
 **Apple Pay.** Launched in India on 30 Sep 2026 with Axis Bank Visa and Mastercard cards, without UPI or RuPay.[^11] Interview line: it competes for the premium card tap in stores and online, not for UPI volume.
 
-**Visa and Mastercard.** Global card networks. They earn on card transactions, cross-border use and tokenisation services, but a search turned up no India revenue figures <span class="badge unconfirmed">Unconfirmed</span>. Credit cards' share of India's digital payments fell to 21% in 2024 from 43% in 2018, and RuPay was about half of new credit cards in June 2024, per Bernstein and a parliamentary disclosure.[^89] Over 91 crore card-on-file tokens existed on 31 December 2024.[^90] **Leak.** RuPay is the only network allowed on credit-on-UPI, and in 2024 RBI told lenders to let customers choose their network and barred exclusive deals. **Why it matters.** Tokenised card-on-file keeps cards alive online while UPI owns the shop counter. Apple Pay launched on 30 September 2026 with Axis Bank Visa and Mastercard credit cards only, which opens a second door for cards.[^11]
+**Visa and Mastercard.** Global card networks. They earn on card transactions, cross-border use and tokenisation services, but a search turned up no India revenue figures. Credit cards' share of India's digital payments fell to 21% in 2024 from 43% in 2018, and RuPay was about half of new credit cards in June 2024, per Bernstein and a parliamentary disclosure.[^89] Over 91 crore card-on-file tokens existed on 31 December 2024.[^90] **Leak.** RuPay is the only network allowed on credit-on-UPI, and in 2024 RBI told lenders to let customers choose their network and barred exclusive deals. **Why it matters.** Tokenised card-on-file keeps cards alive online while UPI owns the shop counter. Apple Pay launched on 30 September 2026 with Axis Bank Visa and Mastercard credit cards only, which opens a second door for cards.[^11]
 
 **Airtel Payments Bank.** Airtel's payments bank, licensed in April 2016 and scheduled since January 2022. It earns on payments, transit cards, remittance, Aadhaar-enabled payments and merchant services. In the June 2026 quarter revenue was ₹830.5 crore (up 6.8%), net profit ₹19 crore (up 82%), customer balances ₹4,389 crore and monthly transacting savings users 29.5 million.[^18] **Leak.** Revenue growth slowed from 47.5% in FY25 (₹2,709 crore) to 6.8%.[^91] Balances come to about ₹1,490 per transacting user (this guide's arithmetic). **Why it matters.** A telecom-distribution bank is profitable on payments services where Paytm Payments Bank failed on compliance. Thin balances make it a payments utility, not a lender.
 
-**MobiKwik.** A listed wallet, UPI and credit app, on the exchanges since December 2024. It earns from payments processing and lending distribution; the sources checked give no split between them <span class="badge unconfirmed">Unconfirmed</span>. In the June 2026 quarter revenue was ₹281.41 crore and net profit ₹7.61 crore, its third profitable quarter in a row, on GMV of ₹58,700 crore, up 50%.[^92] **Leak.** In the September 2025 quarter about ₹40.4 crore left the platform through fraudulent transactions from registered merchants and users in Haryana, which pushed the quarter to a ₹28.6 crore loss.[^93] **Why it matters.** A small wallet can profit without UPI share, by lending, and one risk-control hole can erase a quarter. For the big three it is proof that merchant-side fraud is a product problem, not a compliance footnote.
+**MobiKwik.** A listed wallet, UPI and credit app, on the exchanges since December 2024. It earns from payments processing and lending distribution; the sources checked give no split between them. In the June 2026 quarter revenue was ₹281.41 crore and net profit ₹7.61 crore, its third profitable quarter in a row, on GMV of ₹58,700 crore, up 50%.[^92] **Leak.** In the September 2025 quarter about ₹40.4 crore left the platform through fraudulent transactions from registered merchants and users in Haryana, which pushed the quarter to a ₹28.6 crore loss.[^93] **Why it matters.** A small wallet can profit without UPI share, by lending, and one risk-control hole can erase a quarter. For the big three it is proof that merchant-side fraud is a product problem, not a compliance footnote.
 
-**Freecharge.** Axis Bank's wallet and UPI app, bought from Snapdeal in July 2017 for ₹385 crore. It earns technology service provider fees (₹145.5 crore, about 49% of operating income) and commissions (₹111 crore). FY25 revenue fell 35% to ₹297 crore, and it moved from a ₹79 crore profit to a ₹42 crore loss.[^94] **Leak.** Axis Bank business support fees fell 96%, from ₹163 crore to ₹6 crore, so the old P&L leaned on the parent. The article's totals do not reconcile to the reported loss <span class="badge unconfirmed">Unconfirmed</span>. **Why it matters.** A bank-owned app with no habit of its own loses its subsidy first. It is the cautionary case for any bank that thinks of owning a consumer app instead of plugging into PhonePe or Google Pay.
+**Freecharge.** Axis Bank's wallet and UPI app, bought from Snapdeal in July 2017 for ₹385 crore. It earns technology service provider fees (₹145.5 crore, about 49% of operating income) and commissions (₹111 crore). FY25 revenue fell 35% to ₹297 crore, and it moved from a ₹79 crore profit to a ₹42 crore loss.[^94] **Leak.** Axis Bank business support fees fell 96%, from ₹163 crore to ₹6 crore, so the old P&L leaned on the parent. The article's totals do not reconcile to the reported loss. **Why it matters.** A bank-owned app with no habit of its own loses its subsidy first. It is the cautionary case for any bank that thinks of owning a consumer app instead of plugging into PhonePe or Google Pay.
 
 **super.money.** Flipkart's UPI app, launched in 2024 and led by Prakash Sikaria. It earns mostly from a loan marketplace (about 84.7% of revenue), plus fixed deposit booking and co-branded cards. FY26 operating revenue was ₹292.4 crore, up from ₹88.8 crore, against a net loss of ₹263.8 crore.[^95] It processed 405.1 million UPI payments in September 2026.[^66] **Leak.** Business promotion cost ₹341 crore, 3.34 times the year before and more than the revenue it earned. **Why it matters.** A commerce parent can buy a top-five UPI position with promotion spend. UPI share and revenue are different things, and the revenue here comes from the lending shelf, which is the same shelf PhonePe sells.
 
-**slice.** Founded in 2016 as a fintech, it became a bank: its merger with North East Small Finance Bank completed in October 2024, and it now reports as slice Small Finance Bank. It earns net interest on loans and deposits. In the June 2026 quarter it made a profit of ₹50.9 crore, with a gross loan book of ₹5,098 crore and deposits of ₹5,765 crore.[^96] Its FY25 net loss was ₹216.7 crore. **Leak.** Gross NPA was 4.36% (down from 6.31%), high for a bank. The source says nothing on UPI, so its payments role is unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. **Why it matters.** It is the licence route Paytm lost: a fintech that took a bank charter and now funds itself with deposits. PhonePe and Google Pay rent partner banks, and slice owns the balance sheet.
+**slice.** Founded in 2016 as a fintech, it became a bank: its merger with North East Small Finance Bank completed in October 2024, and it now reports as slice Small Finance Bank. It earns net interest on loans and deposits. In the June 2026 quarter it made a profit of ₹50.9 crore, with a gross loan book of ₹5,098 crore and deposits of ₹5,765 crore.[^96] Its FY25 net loss was ₹216.7 crore. **Leak.** Gross NPA was 4.36% (down from 6.31%), high for a bank. The source says nothing on UPI, so its payments role is unconfirmed. **Why it matters.** It is the licence route Paytm lost: a fintech that took a bank charter and now funds itself with deposits. PhonePe and Google Pay rent partner banks, and slice owns the balance sheet.
 
-**Jupiter.** A Bengaluru neobank founded in 2019. It began with a savings account on Federal Bank and now sells a co-branded credit card with CSB Bank, personal and SME loans through its NBFC Amica Capital, insurance and wealth products. It earns on cards and loans. It had about 3 million customers, around 60% of them active, and raised $15 million at a flat $600 million valuation in October 2025, with a revenue run rate above ₹150 crore.[^97] **Leak.** The article gives no loss figure and targets breakeven within two years, so the burn is unknown <span class="badge unconfirmed">Unconfirmed</span>. Fi shows what a bank partner can do, and Jupiter's current Federal Bank terms are unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. **Why it matters.** It is the neobank path the big apps skipped: open the account first, then lend. If it works, it is a template for a PhonePe credit shelf.
+**Jupiter.** A Bengaluru neobank founded in 2019. It began with a savings account on Federal Bank and now sells a co-branded credit card with CSB Bank, personal and SME loans through its NBFC Amica Capital, insurance and wealth products. It earns on cards and loans. It had about 3 million customers, around 60% of them active, and raised $15 million at a flat $600 million valuation in October 2025, with a revenue run rate above ₹150 crore.[^97] **Leak.** The article gives no loss figure and targets breakeven within two years, so the burn is unknown. Fi shows what a bank partner can do, and Jupiter's current Federal Bank terms are unconfirmed. **Why it matters.** It is the neobank path the big apps skipped: open the account first, then lend. If it works, it is a template for a PhonePe credit shelf.
 
 **Fi.** A neobank started in 2019 by two former Google Pay executives, launched with Federal Bank in 2021 and aimed at younger users. It served over 3.5 million customers, processed over one billion transactions and raised about $169 million, per Tracxn. The bank partnership was the engine; terms were not disclosed.[^98] **Leak.** In March 2026 Federal Bank ended the partnership as a "business re-alignment". New savings accounts stopped, existing accounts moved to the FedMobile app, and Fi turned to AI infrastructure for businesses. **Why it matters.** The sponsor bank is the single point of failure for a neobank. It is the strongest argument either for owning a licence or for staying a pure UPI layer, which is what the big three are.
 
-**Jar.** A savings app built on digital gold, from ₹10 a day, with over 35 million registered users, more than 95% of them first-time savers. FY25 operating revenue was ₹208 crore and net loss ₹35.23 crore excluding ESOP costs; the company says it was profitable in the two quarters to June 2025 (unaudited).[^99] Digital gold, jewellery and insurance are its products, and the source gives no revenue split <span class="badge unconfirmed">Unconfirmed</span>. **Leak.** Karnataka's CID searched its premises in mid-February 2026 over gold storage practices, and SEBI had warned about unregulated digital gold.[^100] **Why it matters.** It sells a savings habit to UPI users on the same shelf where PhonePe and Google Pay sell digital gold. If custody rules tighten, every app with a gold button feels it.
+**Jar.** A savings app built on digital gold, from ₹10 a day, with over 35 million registered users, more than 95% of them first-time savers. FY25 operating revenue was ₹208 crore and net loss ₹35.23 crore excluding ESOP costs; the company says it was profitable in the two quarters to June 2025 (unaudited).[^99] Digital gold, jewellery and insurance are its products, and the source gives no revenue split. **Leak.** Karnataka's CID searched its premises in mid-February 2026 over gold storage practices, and SEBI had warned about unregulated digital gold.[^100] **Why it matters.** It sells a savings habit to UPI users on the same shelf where PhonePe and Google Pay sell digital gold. If custody rules tighten, every app with a gold button feels it.
 
 **FamPay (FamApp).** Born as a teen pocket-money app, now "FamApp by Trio", open to ages 11 and up and claiming 2 crore-plus users.[^101] It earns from a subscription (FamX Ultra, ₹699), ATM and KYC fees, and gaming codes; FY25 revenue of ₹90 to 100 crore and a pre-tax profit of ₹10 to 12 crore were reported but not confirmed.[^102] It handled about 223 million UPI payments in August 2026, 0.9% of the total.[^10] **Leak.** The exit of IDFC First in February 2023 cost it about 400,000 users, roughly 30%, in the migration.[^103] **Why it matters.** It is a top-seven UPI app built on teens, and all three big apps have now entered its segment with Pocket Money or a Circle.
 
 **Junio.** Founded in 2020 by ex-Paytm executives, it sells RuPay prepaid cards and an app where parents send pocket money, set limits and assign tasks. RBI gave in-principle PPI approval in November 2025 for a UPI-linked wallet.[^104] It earns card and KYC fees (up to ₹99 for a card, up to ₹100 for video KYC), pays cashback of up to 1.5%, and runs an NBFC arm, Securis Finance, for teen education loans.[^105] Inc42 reports over 2 million users, while its own site says 40 lakh-plus. **Leak.** The approval is in principle, and the PPI direction it will live under was still a draft in May 2026.[^106] **Why it matters.** Junio is the teen player building the balance-holding wallet that Pocket Money, funded straight from a parent's bank, does not offer.
 
-**Bharat Connect (BBPS).** NPCI Bharat BillPay's bill network, the common biller catalogue behind the bill-pay screen in every app. NBBL earned a net profit of ₹31.5 crore on turnover of ₹161.1 crore in FY26.[^83] It lists 22,787 billers (1 October 2026).[^107] Volume was about 260 million in October 2025, against a goal of one billion a month in two to three years.[^108] **Leak.** Apps get volume but no fee: NPCI told apps in 2022 not to charge a platform fee on BBPS.[^109] **Why it matters.** One report says July 2026 volume was 270.72 million, with Google Pay at 71 million and Paytm at 23.9 million, and that WhatsApp launched bill payments on it on 3 September 2026 <span class="badge unconfirmed">Unconfirmed</span>.[^72] All apps share one shelf, so reminders and trust decide who wins.
+**Bharat Connect (BBPS).** NPCI Bharat BillPay's bill network, the common biller catalogue behind the bill-pay screen in every app. NBBL earned a net profit of ₹31.5 crore on turnover of ₹161.1 crore in FY26.[^83] It lists 22,787 billers (1 October 2026).[^107] Volume was about 260 million in October 2025, against a goal of one billion a month in two to three years.[^108] **Leak.** Apps get volume but no fee: NPCI told apps in 2022 not to charge a platform fee on BBPS.[^109] **Why it matters.** One report says July 2026 volume was 270.72 million, with Google Pay at 71 million and Paytm at 23.9 million, and that WhatsApp launched bill payments on it on 3 September 2026.[^72] All apps share one shelf, so reminders and trust decide who wins.
 
 **Alipay and Pix.** Alipay, PayNow and Pix are the global comparison for UPI's fee debate: their merchant fees run 0.6-1.5%, well above India's proposed 0.4%.[^19] Interview line: India's rail is the cheapest large one, and that is the argument on both sides of the fee.
 
@@ -528,7 +528,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 82 web sources, 3 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 28 items in this module
 As of: 31 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

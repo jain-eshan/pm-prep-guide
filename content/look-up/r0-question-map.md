@@ -145,7 +145,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB BTC session notes: winning product case competitions 2026
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

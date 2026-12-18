@@ -19,7 +19,7 @@ tags: [industry-playbook, retail-fmcg-and-logistics]
 Read this before any interview at a consumer goods, retail, parcel or supply chain company, or any case about missing stock, failed deliveries or store margins. In 15 minutes you will know who pays at each step, who holds the stock, what PMs here worry about, and the questions you are likely to get. Five depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -81,7 +81,7 @@ Full breakdowns: [Hindustan Unilever](#i23-retail-fmcg-supply-chain-companies~hi
 
 - **Growth against margin.** HUL grew volume 7% and price about 8% in July to September 2026, yet its EBITDA margin fell 140 basis points.[^1][^17] Price rises covered the extra rupee cost but not the margin percentage, so a pricing tool has to show margin per pack.
 - **The cost of each parcel.** Meesho's delivery cost per order fell from ₹55.6 to ₹46.3 between FY23 and FY25.[^18] Routing and address features are judged against that rupee number.
-- **Channel conflict.** Shops and distributors say quick commerce undercuts them. The CCI began a preliminary inquiry in June 2025. It has made no finding.[^4] <span class="badge unconfirmed">Unconfirmed</span> No report of a formal investigation was found.
+- **Channel conflict.** Shops and distributors say quick commerce undercuts them. The CCI began a preliminary inquiry in June 2025. It has made no finding.[^4] No report of a formal investigation was found.
 - **Weak stores.** Reliance Retail opened 303 stores and still ended July to September 2026 with 222 fewer.[^12] Choosing sites and stock can matter more than app features.
 - **Riders under new rules.** A gig worker qualifies for social security after 90 days with one platform or 120 across several in the previous year.[^19] Platforms pay 1 to 2% of turnover into the fund, within a cap.[^20] Sign-up, day counting and payout screens change.
 - **A rule that reprices the shelf.** GST cuts from 22 September 2025 moved soap, shampoo and toothpaste to 5%.[^21] A brand must then choose: cut the price, add grams or keep the saving.
@@ -145,7 +145,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 22 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 22 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

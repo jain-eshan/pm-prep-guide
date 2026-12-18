@@ -22,7 +22,7 @@ Part of the [E-commerce and marketplaces](#i03-ecommerce-marketplaces) brief.
 Full breakdowns: [Amazon](#i03-ecommerce-marketplaces-companies~amazon), [Flipkart](#i03-ecommerce-marketplaces-companies~flipkart), [Meesho](#i03-ecommerce-marketplaces-companies~meesho), [Shopify](#i03-ecommerce-marketplaces-companies~shopify) and [Walmart](#i03-ecommerce-marketplaces-companies~walmart). [Short cards](#i03-ecommerce-marketplaces-companies~short-cards) for 11 more.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Test yourself first
@@ -295,7 +295,7 @@ rows:
 | Shopify | GMV $115.6B, up 32% | Q2 2026 |[^6] |
 | Others | eBay GMV $23.2B (Q3 2026); Mercado Libre GMV about $22B (Q2 2026); Etsy GMS $2.65B (Q3 2026) | As stated |[^8][^25][^4] |
 
-Do not compare these rows like for like. GMV is gross, NMV is net of returns and cancellations, and net sales is accounting revenue. The research could not open a 2026 market share estimate for India, so the two share rows are stale: one is three years old and the other is undated. <span class="badge unconfirmed">Unconfirmed</span> If an interviewer asks for the leader, say Flipkart on overall volume, Meesho on orders and users, and Amazon on premium and Prime.
+Do not compare these rows like for like. GMV is gross, NMV is net of returns and cancellations, and net sales is accounting revenue. The research could not open a 2026 market share estimate for India, so the two share rows are stale: one is three years old and the other is undated. If an interviewer asks for the leader, say Flipkart on overall volume, Meesho on orders and users, and Amazon on premium and Prime.
 
 Annual scale: Redseer projects India's online retail GMV to cross USD 90 billion in 2026, up 22 to 24%, after about USD 38 billion in the first half. Grocery has overtaken mobiles as the second-largest category after fashion. This is full-year GMV, not the festive-sale figure above.[^26]
 
@@ -311,7 +311,7 @@ Full breakdowns: [Amazon](#i03-ecommerce-marketplaces-companies~amazon), [Flipka
 
 ### The 2027 rules, step by step
 
-**From 1 January 2027 Indian platforms must show their working: the price history, the ranking logic, and who the seller is.** Read each rule as what it says, who gains, who loses, and where it stands. Dates are as reported; the rules are very recent, so check the notification before quoting detail <span class="badge unconfirmed">Unconfirmed</span>.
+**From 1 January 2027 Indian platforms must show their working: the price history, the ranking logic, and who the seller is.** Read each rule as what it says, who gains, who loses, and where it stands. Dates are as reported; the rules are very recent, so check the notification before quoting detail.
 
 #### 1. Show the lowest price of the past 30 days
 
@@ -339,7 +339,7 @@ A foreign-owned platform still cannot hold inventory sold to Indian consumers. S
 
 #### 7. Still pending
 
-The Competition Commission of India investigation into Amazon and Flipkart on preferred sellers and deep discounting has been in litigation since 2020 and a search turned up no later outcome[^32] <span class="badge unconfirmed">Unconfirmed</span>. Compliance with the ranking and audit rules is the open item for January.
+The Competition Commission of India investigation into Amazon and Flipkart on preferred sellers and deep discounting has been in litigation since 2020 and a search turned up no later outcome[^32]. Compliance with the ranking and audit rules is the open item for January.
 
 ### Feature and product stack
 
@@ -350,7 +350,7 @@ The Competition Commission of India investigation into Amazon and Flipkart on pr
 | Zero referral fee under Rs 1,000 | Amazon India, 16 Mar 2026 | Removes the seller commission on low-priced items | Over 12.5 crore products, 1,800 plus categories; Easy Ship fees down over 20% under Rs 300[^14] | What line replaces the fee, and who pays it? |
 | Zero-commission marketplace | Meesho and Shopsy | Sellers pay for logistics and ads, not commission | Revenue about 32% of NMV (derived)[^7] | Does it survive when logistics cost rises? |
 | Valmo | Meesho | Plugs independent logistics firms into one network | Asset-light | How do you hold a delivery promise you do not own? |
-| Prime tiers | Amazon India | Full, Lite and Shopping plans | Rs 1,499, 999 and 399 in an Inc42 piece of unclear date; Prime AOV Rs 1,800 to 2,000 against Rs 1,000 to 1,200 for non-Prime, a Datum estimate[^33] <span class="badge unconfirmed">Unconfirmed</span> | Which tier fits a Tier 2 buyer who values price over speed? |
+| Prime tiers | Amazon India | Full, Lite and Shopping plans | Rs 1,499, 999 and 399 in an Inc42 piece of unclear date; Prime AOV Rs 1,800 to 2,000 against Rs 1,000 to 1,200 for non-Prime, a Datum estimate[^33] | Which tier fits a Tier 2 buyer who values price over speed? |
 | Flipkart VIP | Flipkart, Oct 2023 | Rs 499 membership with support and fast delivery | Reported as faded and hard to find | Why did a membership without an ecosystem stall? |
 | Minutes | Flipkart | 10 to 30 minute delivery of a narrow range | 150 plus cities, 9,000 plus PIN codes, nearly 1,200 micro-fulfilment centres, over 77,000 products during the sale[^34] | What is the break-even orders per store? (see the [quick commerce](#i04-quick-commerce-grocery) brief) |
 | Search by text, voice or image, conversational assistant, Creator Studio | Flipkart, Big Billion Days 2026 | Narrows a vague need to products; helps sellers make content | 150 million products; over 60% more transacting sellers[^34] | How do you measure an assistant that helps people buy less? |
@@ -362,7 +362,7 @@ The Competition Commission of India investigation into Amazon and Flipkart on pr
 
 <figure class="chart"><figcaption><b>Products with zero Amazon referral fee in India (crore products)</b> <em>crore products</em><span class="cs"> Amazon India's seller-fee announcement of 1 Mar 2026: referral fee removed on eligible products under Rs 1,000, covering over 12.5 crore products in 1,800 plus categories, against over 1.2 crore products under Rs 300 earlier.[^14]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Products with zero Amazon referral fee in India (crore products) (crore products)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">3.8</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">7.5</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">11.2</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">15.0</text><text class="ax" x="146" y="79.5" text-anchor="end">Earlier cut, under Rs 300</text><rect class="bar s1" x="152" y="35.2" width="39.0" height="79.0"/><text class="vl" x="195.0" y="78.5">1.2</text><text class="ax" x="146" y="194.5" text-anchor="end">From 16 Mar 2026, under Rs 1,000</text><rect class="bar s1" x="152" y="150.2" width="406.7" height="79.0"/><text class="vl" x="562.7" y="193.5">12.5</text></svg><div class="cn">The covered list grew about 10 times (12.5 over 1.2, calculated). The fee Amazon gave up has to be recovered somewhere else, and ads are the obvious line.</div></figure>
 
-Not researched for this industry: reviews and Q&A systems, returns portals and refund speed, seller dashboards, and live shopping <span class="badge unconfirmed">Unconfirmed</span>.
+Not researched for this industry: reviews and Q&A systems, returns portals and refund speed, seller dashboards, and live shopping.
 
 ### Buyers and sellers: who the platform serves
 
@@ -370,15 +370,15 @@ Not researched for this industry: reviews and Q&A systems, returns portals and r
 
 **First-time online buyers in Tier 3 and beyond.** Flipkart says nearly one in two first-hour visits in its October 2026 sale came from Tier 3 towns and beyond, and non-metro buyers were about 60% of demand[^2]. Shopsy says about 60% of orders in its April 2026 mela came from Tier 3 and 4 plus towns[^38]. What they need is trust in the seller, a return that works, and a way to pay. Flipkart added over 750 new PIN codes for the 2026 sale, including Leh, Kargil and parts of the Northeast[^34].
 
-**Prime and loyalty buyers.** An Inc42 piece cites a Datum estimate that Prime members spend nearly double per order, and that over 65% of Prime members who shopped in the festive season were from Tier II and III cities[^33] <span class="badge unconfirmed">Unconfirmed</span>. The figures are from a past season. Use them for the direction, which is that membership raises both frequency and basket.
+**Prime and loyalty buyers.** An Inc42 piece cites a Datum estimate that Prime members spend nearly double per order, and that over 65% of Prime members who shopped in the festive season were from Tier II and III cities[^33]. The figures are from a past season. Use them for the direction, which is that membership raises both frequency and basket.
 
 **Credit-seeking buyers.** Flipkart pushes Pay Later, EMI and loans inside the sale. A buyer who cannot afford a phone outright can still buy it. The risk is default, which is the metric behind one of the book's prompts on buy-now-pay-later growth[^39].
 
-**Small sellers.** Amazon's March 2026 cut removes the referral fee on items under Rs 1,000 and says it lowers entry barriers for first-time sellers in smaller towns[^14]. Meesho grew sellers 60% to 1.13 million in a year[^7]. The Ken (3 Mar 2026) adds the seller's view: commissions on Amazon typically run 5 to 15 percent of MRP by category, according to a consultant it quotes, so Amazon's sellers looked to platforms with lower or zero commission; items under Rs 1,000 are 55 to 60 percent of listed SKUs; Flipkart cut its commissions to zero in November 2025; and Meesho then had about 846,000 sellers[^40] <span class="badge unconfirmed">Unconfirmed</span>. It also cites Redseer estimates in Meesho's IPO papers that tier-1 cities are 28% of a Rs 83 trillion retail market and the rest 72%. Flipkart says over 60% more sellers transacted in its 2026 sale than in 2025[^34].
+**Small sellers.** Amazon's March 2026 cut removes the referral fee on items under Rs 1,000 and says it lowers entry barriers for first-time sellers in smaller towns[^14]. Meesho grew sellers 60% to 1.13 million in a year[^7]. The Ken (3 Mar 2026) adds the seller's view: commissions on Amazon typically run 5 to 15 percent of MRP by category, according to a consultant it quotes, so Amazon's sellers looked to platforms with lower or zero commission; items under Rs 1,000 are 55 to 60 percent of listed SKUs; Flipkart cut its commissions to zero in November 2025; and Meesho then had about 846,000 sellers[^40]. It also cites Redseer estimates in Meesho's IPO papers that tier-1 cities are 28% of a Rs 83 trillion retail market and the rest 72%. Flipkart says over 60% more sellers transacted in its 2026 sale than in 2025[^34].
 
 **Large brands and exporters.** Brands want rank, ads and brand protection. Exporters gained a route in September 2026 when export-only inventory was allowed for foreign-funded marketplaces (see 2027 rules).
 
-**Creators and resellers.** Flipkart's Creator Studio turns a catalogue into content. The research did not find a reseller count the research could confirm <span class="badge unconfirmed">Unconfirmed</span>.
+**Creators and resellers.** Flipkart's Creator Studio turns a catalogue into content. The research did not find a reseller count the research could confirm.
 
 **Out of scope for this primer.** Women sellers and resellers as a segment, teens and children as buyers, senior buyers, rural buyers on feature phones, and business-to-business buyers (Flipkart Wholesale, Amazon Business). A search turned up no source checked that sizes them, and the [payments and UPI](#i01-payments-upi) brief covers feature-phone payments.
 
@@ -403,11 +403,11 @@ Not researched for this industry: reviews and Q&A systems, returns portals and r
 
 <figure class="chart"><figcaption><b>Meesho cost shape, Q2 FY27 (percent of net merchandise value)</b> <em>% of NMV</em><span class="cs"> Meesho shareholder letter for the quarter to 30 Sep 2026. Marketplace adjusted EBITDA was minus 1.0% of NMV after other costs.[^7]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Meesho cost shape, Q2 FY27 (percent of net merchandise value) (% of NMV)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.0</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">1.5</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">3.0</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">4.5</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">6.0</text><text class="ax" x="146" y="60.3" text-anchor="end">Contribution margin</text><rect class="bar s1" x="152" y="29.5" width="488.0" height="52.2"/><text class="vl" x="644.0" y="59.3">6.0</text><text class="ax" x="146" y="137.0" text-anchor="end">Growth spend (ads, promotions)</text><rect class="bar s1" x="152" y="106.2" width="235.9" height="52.2"/><text class="vl" x="391.9" y="136.0">2.9</text><text class="ax" x="146" y="213.7" text-anchor="end">Server costs</text><rect class="bar s1" x="152" y="182.8" width="187.1" height="52.2"/><text class="vl" x="343.1" y="212.7">2.3</text></svg><div class="cn">On a low basket, every point of NMV matters. A single extra rupee of logistics cost per parcel moves the margin more than any discount.</div></figure>
 
-Delivery cost is the lever behind that margin. The Ken's Two by Two reports that Meesho cut its cost per delivery from Rs 66 to Rs 52 over three years, and an analyst on the panel called it a logistics company dressed as an e-commerce platform[^42] <span class="badge unconfirmed">Unconfirmed</span>.
+Delivery cost is the lever behind that margin. The Ken's Two by Two reports that Meesho cut its cost per delivery from Rs 66 to Rs 52 over three years, and an analyst on the panel called it a logistics company dressed as an e-commerce platform[^42].
 
 <figure class="chart"><figcaption><b>Meesho cost per delivery, three years apart (Rs per parcel)</b> <em>Rs per parcel</em><span class="cs"> Figures from The Ken's Two by Two newsletter of 28 Nov 2025, quoting an analyst of Meesho's draft prospectus: cost per delivery fell from Rs 66 to Rs 52 over three years. The exact years are not stated.[^42]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Meesho cost per delivery, three years apart (Rs per parcel) (Rs per parcel)"><line class="g" x1="52" x2="662" y1="248.0" y2="248.0"/><text class="ax" x="46" y="252.0" text-anchor="end">0</text><line class="g" x1="52" x2="662" y1="190.5" y2="190.5"/><text class="ax" x="46" y="194.5" text-anchor="end">20</text><line class="g" x1="52" x2="662" y1="133.0" y2="133.0"/><text class="ax" x="46" y="137.0" text-anchor="end">40</text><line class="g" x1="52" x2="662" y1="75.5" y2="75.5"/><text class="ax" x="46" y="79.5" text-anchor="end">60</text><line class="g" x1="52" x2="662" y1="18.0" y2="18.0"/><text class="ax" x="46" y="22.0" text-anchor="end">80</text><text class="ax" x="204.5" y="264" text-anchor="middle">Start of period</text><rect class="bar s1" x="97.8" y="58.2" width="212.0" height="189.8"/><text class="vl" x="203.8" y="54.2" text-anchor="middle">66</text><text class="ax" x="509.5" y="264" text-anchor="middle">Latest</text><rect class="bar s1" x="402.8" y="98.5" width="212.0" height="149.5"/><text class="vl" x="508.8" y="94.5" text-anchor="middle">52</text></svg><div class="cn">A fall of Rs 14 is 21% (calculated). In the analyst's words, ten rupees off delivery is a major advantage to sellers, which is the logic behind zero commission.</div></figure>
 
-**Why returns and cash on delivery dominate.** One vendor report puts cash on delivery at 50 to 60% of orders in Tier 2 and Tier 3 cities, with fashion return rates of 25 to 40% on COD against 12 to 18% prepaid. The report does not state its method, so treat the numbers as a direction, not a benchmark.[^43] <span class="badge unconfirmed">Unconfirmed</span> The ProdMan primer uses a 40% apparel return rate as its stress case.[^41]
+**Why returns and cash on delivery dominate.** One vendor report puts cash on delivery at 50 to 60% of orders in Tier 2 and Tier 3 cities, with fashion return rates of 25 to 40% on COD against 12 to 18% prepaid. The report does not state its method, so treat the numbers as a direction, not a benchmark.[^43] The ProdMan primer uses a 40% apparel return rate as its stress case.[^41]
 
 *Illustrative numbers, invented, not company data.* Per ₹1,000 of delivered order value on a COD fashion order: the platform earns ₹200 in fees and ads. Forward shipping costs ₹70, payment and COD handling ₹15, packing ₹10, platform-funded discount ₹30, support ₹10. Contribution before returns is ₹65. At a 30% return rate and ₹120 per round trip, returns cost an expected ₹36, leaving ₹29. At 40% they cost ₹48, leaving ₹17. A move from COD to prepaid that cuts returns by 10 points adds about ₹12 per order, which is why platforms pay to push prepaid.
 
@@ -422,7 +422,7 @@ Delivery cost is the lever behind that margin. The Ken's Two by Two reports that
 - **Mar 2026.** Flipkart completes its move from Singapore to India.[^13]
 - **1 Mar 2026.** Amazon India announces zero referral fees on eligible items under Rs 1,000, effective 16 March, covering over 12.5 crore products.[^14]
 - **2 Apr 2026.** Shopsy reports that about 60% of orders in its Grand Shopsy Mela came from Tier 3 and Tier 4+ towns.[^38]
-- **15 May 2026.** Moneycontrol, citing unnamed sources, reports that Walmart asked Flipkart to defer its IPO and aim for EBITDA breakeven before the end of FY27, with no IPO or pre-IPO round before then. The call followed Walmart CEO John Furner's first India visit. Neither company has confirmed it publicly. In March 2026 Bloomberg had reported banks being invited to pitch for a listing in late 2026 or early 2027.[^46][^47] <span class="badge unconfirmed">Unconfirmed</span>
+- **15 May 2026.** Moneycontrol, citing unnamed sources, reports that Walmart asked Flipkart to defer its IPO and aim for EBITDA breakeven before the end of FY27, with no IPO or pre-IPO round before then. The call followed Walmart CEO John Furner's first India visit. Neither company has confirmed it publicly. In March 2026 Bloomberg had reported banks being invited to pitch for a listing in late 2026 or early 2027.[^46][^47]
 - **Jun 2026.** Amazon says it will take Amazon Now to 300-plus Indian cities; Flipkart Minutes reaches about 1,000 stores in 130 cities (24 Jun).[^48][^49]
 - **23 Jul and 2 Sep 2026.** India allows export-only inventory for foreign-funded marketplaces.[^31]
 - **30 Jul 2026.** Etsy completes the sale of Depop; eBay's Q3 buyer count includes Depop.[^4][^8]
@@ -459,7 +459,7 @@ Shein's India return in 2025 was on Reliance's terms: Reliance runs the app and 
 | Trust and compliance | Everyone, from Jan 2027 | Becomes a cost for all, an edge for whoever already has clean data and seller verification. |
 | Ads | Amazon, Flipkart, Walmart | Strong: first-party purchase data. Limited by buyer tolerance for clutter. |
 | Agent front doors | Amazon Rufus, Shopify UCP, Walmart Sparky, ChatGPT | Open. Amazon's CEO argued in April 2026 that third-party agents still lack pricing, product and personal data.[^35] |
-| Open network | ONDC buyer apps and seller apps | Unproven. A trade report (date inferred, about April 2025) said retail orders peaked at 6.5M in October 2024 and fell to 4.6M in February 2025, with buyer apps charging about 5% commission.[^53] <span class="badge unconfirmed">Unconfirmed</span> |
+| Open network | ONDC buyer apps and seller apps | Unproven. A trade report (date inferred, about April 2025) said retail orders peaked at 6.5M in October 2024 and fell to 4.6M in February 2025, with buyer apps charging about 5% commission.[^53] |
 | Ultra-low-price imports | Temu, Shein | Weak against regulators, strong on cost. |
 
 ### What PMs in this industry worry about
@@ -557,7 +557,6 @@ Built on:
 - XLRI Prometheus PM Casebook 2025
 - ISB BTC Handbook 2026
 Cited: 48 web sources, 1 podcast moment, 2 subscriber articles (all in the footnotes)
-Unconfirmed: 12 items in this module
 As of: 2 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

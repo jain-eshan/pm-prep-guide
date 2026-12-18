@@ -19,8 +19,7 @@ tags: [industry-playbook, developer-tools-and-cloud]
 Read this before any interview at a cloud, developer tool or security company, or any case about AI coding prices, outages or winning developers. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers near the top of this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -70,7 +69,7 @@ The cash is in capex (spending on long-lived things such as chips and buildings)
 | [Azure](#i12-dev-tools-cloud-security-companies~azure) | Cloud plus enterprise agreements | $33.2 billion in the quarter to September 2026[^3] | Sells beside Microsoft 365 and GitHub | Short of capacity |
 | [Google Cloud](#i12-dev-tools-cloud-security-companies~google-cloud) | Cloud, AI chips and office apps | $30.7 billion; signed, unbilled spend (backlog) of $561 billion, quarter to September 2026[^10] | Gemini models, its own AI chips (TPUs), data tools | Narrower enterprise sales reach; backlog converts over years |
 | [GitHub Copilot](#i12-dev-tools-cloud-security-companies~github-and-copilot) | Seat plus usage credits | Over 4.7 million paid subscribers, December 2025[^16] | GitHub already holds the code and the review step | Agent use costs more to serve than flat plans allow |
-| [Cursor](#i12-dev-tools-cloud-security-companies~cursor) | AI code editor, seat plus usage; bought by SpaceX in August 2026[^17] | $2 billion annualised revenue, February 2026[^18]; above $4 billion by early June, a press estimate[^19] <span class="badge unconfirmed">Unconfirmed</span> | Fast product loop, developer pull | Buys models from Anthropic and OpenAI, who sell rival agents |
+| [Cursor](#i12-dev-tools-cloud-security-companies~cursor) | AI code editor, seat plus usage; bought by SpaceX in August 2026[^17] | $2 billion annualised revenue, February 2026[^18]; above $4 billion by early June, a press estimate[^19] | Fast product loop, developer pull | Buys models from Anthropic and OpenAI, who sell rival agents |
 | [Datadog](#i12-dev-tools-cloud-security-companies~datadog) | Priced by host, log and event | About 4,860 customers paying over $100,000 a year, September 2026[^6] | Error records, request tracking and security in one place | Bill shock |
 | [Okta](#i12-dev-tools-cloud-security-companies~short-cards) | Sign-in and access control for companies, priced per user | $805 million revenue, quarter to 31 July 2026[^20] | Works across clouds | Microsoft bundles a rival, Entra, into Microsoft 365 |
 
@@ -137,7 +136,6 @@ The [questions page](#i12-dev-tools-cloud-security-questions) has them all, with
 Built on:
 - ISB BTC Handbook 2026
 Cited: 33 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 11 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, google]
 Part of the [Google ecosystem](#i07-google-ecosystem) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -33,7 +33,7 @@ Order: the products that face a big rival first (Search, Chrome, Android and the
 |---|---|---|---|---|---|
 | Google Search | Default way into the web, about 98% of India's search in Oct 2026[^1] | Paid clicks and, now, ads inside AI answers | Index, distribution, ad stack | AI answers earn less per query; fewer clicks for publishers | 28 Oct 2026: ads in AI Mode scale to ten countries including India[^2] |
 | Chrome | The browser where most searches begin | Free; feeds Search and Gemini | Install base, Android tie | AI browsers from OpenAI and Perplexity; heavy on low-RAM phones | 8 Oct 2026: Gemini in Chrome reaches Android in India with auto browse[^3] |
-| Android | Phone OS on about 95% of Indian mobile web traffic[^4] | Free OS; Play fees and default deals | Distribution to a billion phones | Antitrust cases; developer-verification backlash | Developer registration planned from 30 Sep 2026 in four countries, status unconfirmed <span class="badge unconfirmed">Unconfirmed</span>[^5] |
+| Android | Phone OS on about 95% of Indian mobile web traffic[^4] | Free OS; Play fees and default deals | Distribution to a billion phones | Antitrust cases; developer-verification backlash | Developer registration planned from 30 Sep 2026 in four countries, status unconfirmed[^5] |
 | Assistant and Home | Gemini replacing Assistant on phones, speakers and TVs | Free tier, paid Gemini plans | Gemini model, Android reach | Forced switch; Alexa+ is bundled with Prime | 4 Sep 2026: Assistant begins retiring on Android phones[^6] |
 | Gmail and Workspace | Mail habit plus the main rival to Microsoft 365 | Seats, Google One storage, Gemini upsell | Free base, Meet and Docs bundle | Microsoft owns enterprise defaults; storage nags | Oct 2026: subscriptions, platforms and devices at $14.29 billion[^7] |
 | Google Meet | Video layer inside Workspace | Bundled in seats | Live translation, Calendar link | Zoom and Teams; translation limits | 22 Oct 2026: live translation reaches 63 languages[^8] |
@@ -71,7 +71,7 @@ Order: the products that face a big rival first (Search, Chrome, Android and the
 | Share of Google advertising | 77% (calculated here: 63,350 of 82,012 US$ million) | Q3 2026 |[^20] |
 | AI Overviews / AI Mode reach | 2.5 billion monthly users / over 1 billion monthly users | I/O, May 2026 |[^23] |
 | AI Mode query shape | About 3 times longer; 1 in 5 by voice, image or document | Q3 2026 call |[^24] |
-| Visual searches | Over 50 billion a month (Lens alone 25 billion, secondary) | Oct 2026; Jun 2026 |[^24][^25] <span class="badge unconfirmed">Unconfirmed</span> |
+| Visual searches | Over 50 billion a month (Lens alone 25 billion, secondary) | Oct 2026; Jun 2026 |[^24][^25] |
 | Google share of search, India | 98.06% (Bing 1.11%) | Oct 2026 |[^1] |
 | Click rate with and without an AI summary (US) | 8% vs 15% of visits | Mar 2025 data |[^26] |
 
@@ -265,13 +265,13 @@ steps:
 | Gmail users (older commonly cited) | 1.8 billion | Jun 2023 |[^64] |
 | Workspace users and customers | 3 billion+ users, 13 million+ customers | 22 Apr 2026 |[^65] |
 | Workspace "paying customers" | 11 million+ | Dec 2025 |[^66] |
-| Microsoft 365 paid commercial seats | 450 million+ | 2026 |[^66] <span class="badge unconfirmed">Unconfirmed</span> |
+| Microsoft 365 paid commercial seats | 450 million+ | 2026 |[^66] |
 | Google subscriptions, platforms and devices revenue | $14.29B, up about 11% | Q3 2026 |[^67] |
 | Google One subscribers | 150 million+ (trials may be included) | May 2025 |[^68] |
 
 The two Gmail figures differ by date and definition; quote Google's claim and name the older one. Google counts Workspace organisations and Microsoft counts seats, so do not divide them.
 
-**How it makes money.** Gmail consumer: value comes from Google One upsell (the 15 GB free pool is shared across Gmail, Drive and Photos) and from Gemini paywalls (Proofread and inbox Q&A need AI Pro or Ultra)[^63]. Workspace: per-seat subscriptions. Business Starter, Standard and Plus moved to about $7, $14 and $22 per user per month after the Gemini bundling, up from $6, $12 and $18[^69]. India partner pages list Starter at Rs 270 per user per month on annual terms, but show two different prices for Standard and Plus[^70] <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** Gmail consumer: value comes from Google One upsell (the 15 GB free pool is shared across Gmail, Drive and Photos) and from Gemini paywalls (Proofread and inbox Q&A need AI Pro or Ultra)[^63]. Workspace: per-seat subscriptions. Business Starter, Standard and Plus moved to about $7, $14 and $22 per user per month after the Gemini bundling, up from $6, $12 and $18[^69]. India partner pages list Starter at Rs 270 per user per month on annual terms, but show two different prices for Standard and Plus[^70].
 
 **Users and jobs.** Consumers hire Gmail for identity, receipts and OTPs. Small Indian firms hire Workspace for a branded address and shared files. Schools hire it for zero-install collaboration.
 
@@ -403,7 +403,7 @@ Why: unlimited storage costs scale with 9 trillion items, while selective free t
 |---|---|---|---|
 | Android active devices | 3 billion+ in 190+ countries | May 2025 |[^83] |
 | Android share of mobile OS in India | 94.84 percent (iOS 5.1) | Oct 2026 |[^4] |
-| India smartphone shipments | down 26 percent to 35.8 million | Q3 2026 |[^84] <span class="badge unconfirmed">Unconfirmed</span> |
+| India smartphone shipments | down 26 percent to 35.8 million | Q3 2026 |[^84] |
 | India leaders Q1 2026 | vivo 21 percent, OPPO 14, Apple 9 | Q1 2026 |[^85] |
 | Play fee after Epic deal | 20 percent (subscriptions 10) | Mar 2026 |[^15] |
 | Subscriptions, platforms and devices revenue | $14.29B | Q3 2026 |[^67] |
@@ -434,7 +434,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves** (newest first)
-- 30 Sep 2026 (planned): developer registration required on certified devices in Brazil, Indonesia, Singapore and Thailand; global in 2027. Confirm status <span class="badge unconfirmed">Unconfirmed</span>. Affects Apple's security pitch and F-Droid[^5][^88].
+- 30 Sep 2026 (planned): developer registration required on certified devices in Brazil, Indonesia, Singapore and Thailand; global in 2027. Confirm status. Affects Apple's security pitch and F-Droid[^5][^88].
 - May 2026: Android 17 scam protections, Googlebook laptops, Gemini Intelligence on Galaxy S26 and Pixel 10[^89]. Affects Apple and Microsoft.
 - 4 Mar 2026: Epic settlement cuts Play fees and creates Registered App Stores, pending court approval[^15].
 - 21 Oct 2025: Samsung Galaxy XR on Android XR at $1,799.99[^90].
@@ -475,7 +475,7 @@ Why: it protects the Play and Search default while lowering regulatory risk.
 | Chrome share in India | 89.55 percent | Oct 2026 |[^94] |
 | Chrome share of human traffic (Cloudflare) | 68.60 percent | Q3 2026 |[^95] |
 | Edge share worldwide | 5.36 percent | Oct 2026 |[^93] |
-| Comet and Atlas users | about 18 million and 10 to 15 million | 2026 |[^96] <span class="badge unconfirmed">Unconfirmed</span> |
+| Comet and Atlas users | about 18 million and 10 to 15 million | 2026 |[^96] |
 | Search and other revenue | $63.35B, up 12 percent | Q3 2026 |[^7] |
 | Gemini app users | 1 billion | Q3 2026 |[^67] |
 
@@ -546,12 +546,12 @@ Why: free basics defend the default, paid agents fund inference cost.
 | Meet "Take notes for me" users in a month | 110 million, 8.5x year on year | Apr 2026 |[^105] |
 | Live speech translation | 63 languages, any mix in one meeting | 22 Oct 2026 |[^8] |
 | Zoom quarterly revenue | $1,277.2 million, up 4.9% | Quarter to 31 Jul 2026 |[^106] |
-| Teams monthly users | 320 million (latest figure found, stale) <span class="badge unconfirmed">Unconfirmed</span> | Oct 2023 |[^107] |
-| Meet monthly users | Google does not disclose; a third-party guess of 300 million is undated <span class="badge unconfirmed">Unconfirmed</span> | n/a |[^108] |
+| Teams monthly users | 320 million (latest figure found, stale) | Oct 2023 |[^107] |
+| Meet monthly users | Google does not disclose; a third-party guess of 300 million is undated | n/a |[^108] |
 
 Zoom's annualised revenue is about $5.1 billion (calculated from the quarter).
 
-**How it makes money.** Meet has no price of its own. It rides inside Workspace seats (reported within the Google Cloud segment <span class="badge unconfirmed">Unconfirmed</span>) and consumer Google AI plans. Gemini is the gate: translation needs Business Standard or above, or AI Pro[^8]. Room hardware is a side line.
+**How it makes money.** Meet has no price of its own. It rides inside Workspace seats (reported within the Google Cloud segment) and consumer Google AI plans. Gemini is the gate: translation needs Business Standard or above, or AI Pro[^8]. Room hardware is a side line.
 
 **Users and jobs.** Teams wanting meetings that are easy to join, summarised and understood in any language. Schools and Indian SMBs on Google accounts are the base.
 
@@ -608,7 +608,7 @@ steps:
 |---|---|---|---|
 | Lens visual searches a month | more than 25 billion (Google marketing figure, via a secondary site) | Jun 2026 |[^112] |
 | Earlier Lens figure | over 20 billion a month; the writer doubts it | Feb 2025 |[^113] |
-| Conflicting Q3 coverage | 50 billion a month named in one write-up <span class="badge unconfirmed">Unconfirmed</span> | Oct 2026 |[^114] |
+| Conflicting Q3 coverage | 50 billion a month named in one write-up | Oct 2026 |[^114] |
 | Visual search growth | up 70% worldwide in 2025 | Dec 2025 |[^115] |
 | Lens reach | one of 13 Google products above 1 billion users | May 2026 |[^14] |
 | Circle to Search devices | over 300 million Android devices | Aug 2026 |[^12] |
@@ -700,7 +700,7 @@ steps:
   - Learn | Routines and camera history refine what Ask Home can answer.
 ```
 
-**Moat.** Real: Android as the default seat, the Gemini model, and Matter tooling that lets any maker plug into Google Home[^125]. Weak: speaker volume against Amazon and Apple, and no sourced Home Assistant (open-source hub) integration facts <span class="badge unconfirmed">Unconfirmed</span>.
+**Moat.** Real: Android as the default seat, the Gemini model, and Matter tooling that lets any maker plug into Google Home[^125]. Weak: speaker volume against Amazon and Apple, and no sourced Home Assistant (open-source hub) integration facts.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves** (newest first)
@@ -738,9 +738,9 @@ steps:
 
 **Google Play.** Android's app store, earning a commission on in-app purchases. Play is above 1 billion users (May 2026)[^14]. After the Epic settlement, standard in-app fees drop from 30% to 20% and subscriptions from 15% to 10% in the US, EEA and UK from 30 Jun 2026, going global by 30 Sep 2027[^128]. A reported question asked how to raise an app's Play Store rating[^92]. Leak: rating prompts annoy users and small developers cannot reply at scale. It matters to Apple, since its App Store fee is now the benchmark under attack.
 
-**Classroom.** Google's learning management tool, free for schools. It earns indirectly through Workspace for Education and Gemini plans. In Jan 2026 Google set a goal of 75 million Indian students and nearly 2 million educators by end 2027[^16]; a search turned up no sourced Classroom user count. Gemini was reported switched on for students on 14 Aug 2026, with limited detail on controls[^129] <span class="badge unconfirmed">Unconfirmed</span>. A reported question asked whether Google should enter e-learning[^75]. Leak: students may seek answers over learning. It matters to Microsoft Teams for Education.
+**Classroom.** Google's learning management tool, free for schools. It earns indirectly through Workspace for Education and Gemini plans. In Jan 2026 Google set a goal of 75 million Indian students and nearly 2 million educators by end 2027[^16]; a search turned up no sourced Classroom user count. Gemini was reported switched on for students on 14 Aug 2026, with limited detail on controls[^129]. A reported question asked whether Google should enter e-learning[^75]. Leak: students may seek answers over learning. It matters to Microsoft Teams for Education.
 
-**Waze.** A crowd-sourced navigation app Google bought for $1.3 billion in 2013 and folded into its Geo unit alongside Maps, Earth and Street View. It earns from location ads, now sold through Google's ad stack. Nearly 150 million monthly users as of June 2023 (stale)[^17] <span class="badge unconfirmed">Unconfirmed</span>. Leak: two overlapping navigation apps split engineering and confuse advertisers. It matters to Apple Maps, which lacks Waze's live driver reports, and to Google Maps, which competes with its own sibling for the same drivers and ad budgets.
+**Waze.** A crowd-sourced navigation app Google bought for $1.3 billion in 2013 and folded into its Geo unit alongside Maps, Earth and Street View. It earns from location ads, now sold through Google's ad stack. Nearly 150 million monthly users as of June 2023 (stale)[^17]. Leak: two overlapping navigation apps split engineering and confuse advertisers. It matters to Apple Maps, which lacks Waze's live driver reports, and to Google Maps, which competes with its own sibling for the same drivers and ad budgets.
 
 **Pixel.** Google's phone line, a showcase for Gemini rather than a volume play. It earns hardware margin and pulls subscriptions. Counterpoint reports Pixel India shipments up 68% year on year in Q2 2026 in the above Rs 45,000 segment, in a market down 10%[^18], and global shipments up about 16%[^130]. Leak: Pixel 10 sells in only 22 countries. It matters to Apple and Samsung as the proof point that Google-built hardware can grow in a falling market, and it gives Gemini a clean showcase.
 
@@ -758,7 +758,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 117 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 14 items in this module
 As of: 6 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

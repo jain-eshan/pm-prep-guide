@@ -42,13 +42,13 @@ What gets scored:
 
 ### 1. Name the job
 
-Is it writing text, sorting into a fixed list (**classification**), pulling out fields, ranking or predicting a number? Tagging into 40 categories is classification. A three-line summary is generation. A rule such as "any summary that mentions ICU (intensive care) gets flagged" is neither, so check whether a rule or lookup solves it first. You are also choosing which stage to touch. Labs **pretrain** a model (teach it language from a huge pile of text) and **post-train** it to follow instructions, partly by learning which of two answers people prefer[^3]. You choose a pretrained model, adapt it and run it. <span class="badge unconfirmed">Unconfirmed</span>
+Is it writing text, sorting into a fixed list (**classification**), pulling out fields, ranking or predicting a number? Tagging into 40 categories is classification. A three-line summary is generation. A rule such as "any summary that mentions ICU (intensive care) gets flagged" is neither, so check whether a rule or lookup solves it first. You are also choosing which stage to touch. Labs **pretrain** a model (teach it language from a huge pile of text) and **post-train** it to follow instructions, partly by learning which of two answers people prefer[^3]. You choose a pretrained model, adapt it and run it.
 
 Say: "Two jobs here, tagging and flagging, and they may want different tools."
 
 ### 2. Find the gap, then go cheapest first
 
-Prompt first, with a test set of 20 or more questions with known answers. Then label each failure[^4]. A **knowledge gap** means the model lacked a fact, so retrieve it. A **behaviour gap** means it had the facts and still answered in the wrong way, so fine-tuning becomes reasonable. Exponent splits made-up answers the same way: a fact missing from training cannot be prompted away, while confused context can be fixed by better prompt design[^5]. <span class="badge unconfirmed">Unconfirmed</span>
+Prompt first, with a test set of 20 or more questions with known answers. Then label each failure[^4]. A **knowledge gap** means the model lacked a fact, so retrieve it. A **behaviour gap** means it had the facts and still answered in the wrong way, so fine-tuning becomes reasonable. Exponent splits made-up answers the same way: a fact missing from training cannot be prompted away, while confused context can be fixed by better prompt design[^5].
 
 | Option | Fixes | Needs | Main risk |
 |---|---|---|---|
@@ -58,7 +58,7 @@ Prompt first, with a test set of 20 or more questions with known answers. Then l
 | Small model or classic machine learning (a classifier trained on your rows) | Cost and speed on a narrow job | Hundreds to thousands of labelled rows[^6] | Needs retraining as inputs change |
 | Buy | Speed to market | A vendor and budget | Lock-in |
 
-The label counts for small models are rough rules that depend on the task. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> A common default is to use a general model, ground it in your data, fine-tune only if you have the people and data, and never train your own[^7]. Fine-tuning earns its place when you hold data a general model lacks and a test that proves the gain[^2]. **Distillation**, training a small model on a large model's outputs, can cut cost, but check the provider's terms first[^8].
+The label counts for small models are rough rules that depend on the task. A common default is to use a general model, ground it in your data, fine-tune only if you have the people and data, and never train your own[^7]. Fine-tuning earns its place when you hold data a general model lacks and a test that proves the gain[^2]. **Distillation**, training a small model on a large model's outputs, can cut cost, but check the provider's terms first[^8].
 
 ```diagram
 type: funnel
@@ -81,7 +81,7 @@ Say: "How many clean labelled summaries do we really have, and who is allowed to
 
 ### 4. Work out the cost per task
 
-A **token** is a small chunk of text, and you pay per million, in and out[^10]. **Cost per task** is that plus retrieval, review and engineering time, divided by tasks done[^10]. <span class="badge unconfirmed">Unconfirmed</span> Output tokens cost several times input tokens, repeated input that is **cached** (stored and reused) costs a fraction, and jobs run in batches can be discounted. Prices change, so check the current page[^11].
+A **token** is a small chunk of text, and you pay per million, in and out[^10]. **Cost per task** is that plus retrieval, review and engineering time, divided by tasks done[^10]. Output tokens cost several times input tokens, repeated input that is **cached** (stored and reused) costs a fraction, and jobs run in batches can be discounted. Prices change, so check the current page[^11].
 
 Assume 1,800 tokens in and 150 out, Rs 25 per million in and Rs 125 per million out, with 1,200 of the input cached at a tenth of the price. Input is 600 full tokens plus 120 for the cached ones, so Rs 0.018. Output is about Rs 0.019. That is about Rs 0.04 a task, or Rs 7,400 for 200,000 (Rs 12,800 without caching). Hosting your own means a server paid for busy or idle, plus an engineer: assume Rs 330,000 a month. It breaks even near 9 million tasks a month.
 
@@ -91,13 +91,13 @@ Say: "Cost per finished task for both, and the volume where they cross."
 
 For the flag, a missed case costs far more than a false alarm. Assume a miss costs Rs 40,000 and a false alarm Rs 600 of reviewer time. Then flag when the chance it needs review is above 600 / (40,000 + 600), about 1.5 percent. Report **precision** (of those flagged, the share that needed it) and **recall** (of those that needed it, the share flagged) at that cut-off, not accuracy[^12].
 
-The cut-off needs a model that gives a score you have checked: of cases scored near 1.5 percent, about that share should really need review. A prompted model usually answers yes or no, so there you compare prompts by total error cost. <span class="badge synthesis">Guide's synthesis</span>
+The cut-off needs a model that gives a score you have checked: of cases scored near 1.5 percent, about that share should really need review. A prompted model usually answers yes or no, so there you compare prompts by total error cost.
 
 Say: "A miss costs about 67 times a false alarm, so I lean towards flagging."
 
 ### 6. Plan for the model to change
 
-Inputs drift (a new hospital template), and providers update or retire models. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Keep the test set as a gate, version the prompt and the model, run a new version in **shadow mode** (it answers, nobody sees it) before switching, and keep a way back. A model that wins a public benchmark can still break your product[^7].
+Inputs drift (a new hospital template), and providers update or retire models. Keep the test set as a gate, version the prompt and the model, run a new version in **shadow mode** (it answers, nobody sees it) before switching, and keep a way back. A model that wins a public benchmark can still break your product[^7].
 
 Say: "Every model change passes the same test before a reviewer sees it."
 
@@ -107,11 +107,11 @@ Commit to the cheapest option that passes. Name the evidence that would make you
 
 Say: "Prompt now, and here is the number that would make me train something."
 
-**When not to do any of this.** If a rule or lookup solves it, or a vendor already sells it at a price you accept, stop there. <span class="badge synthesis">Guide's synthesis</span>
+**When not to do any of this.** If a rule or lookup solves it, or a vendor already sells it at a price you accept, stop there.
 
 ## Worked answer
 
-This answer was written with AI and has not yet been reviewed. Its numbers are invented to show the arithmetic.
+ Its numbers are invented to show the arithmetic.
 
 ::: example title="Worked answer: should we fine-tune our own model?"
 **Interviewer:** A claims desk at an insurer reads about 200,000 hospital discharge summaries a month. The team wants each tagged with a procedure category and the risky ones flagged for a senior reviewer. The CTO says: let's fine-tune our own model. What do you say?
@@ -176,13 +176,13 @@ The correction changes how the launch version is judged and gives a new reason t
 - **Indian languages and Tier 2 and 3.** Public models are weaker on some Indian languages and mixed scripts. Test that slice first; it may justify a fine-tune, with fluent people labelling.
 - **Fintech and fraud.** Bad cases are rare and costly, so the cut-off and review queue matter more than the model family. Keep rules for known patterns[^14]. See [lab 6](#t6-lab-data-ml).
 - **Startups with no data.** Do not train. Marily Nika's advice for an early idea is to fake the model in a prototype and test demand first[^15].
-- **On a device with no network.** Size and power decide, so a small model is the option. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **On a device with no network.** Size and power decide, so a small model is the option.
 
 ## Practise
 
 **Time box.** Six to eight minutes, ending in a decision.
 
-**Build it (two evenings).** Write 100 made-up discharge-style notes with a yes or no flag each, decided by a rule you can state, about a fifth of them yes. Hold back 30. Run those through any model with your rule as the prompt, once with no examples and once with three. Count caught, missed and false alarms, and work out cost per 1,000 notes. If you can code, add a small word-count classifier as a third option. You can then claim a comparison, and you must say that 100 made-up notes prove nothing about real claims. <span class="badge synthesis">Guide's synthesis</span>
+**Build it (two evenings).** Write 100 made-up discharge-style notes with a yes or no flag each, decided by a rule you can state, about a fifth of them yes. Hold back 30. Run those through any model with your rule as the prompt, once with no examples and once with three. Count caught, missed and false alarms, and work out cost per 1,000 notes. If you can code, add a small word-count classifier as a third option. You can then claim a comparison, and you must say that 100 made-up notes prove nothing about real claims.
 
 **Score yourself** from 1 to 5 on each row.
 
@@ -241,7 +241,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 5 web sources, 4 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 6 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

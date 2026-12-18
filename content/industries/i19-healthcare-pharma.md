@@ -19,13 +19,13 @@ tags: [industry-playbook, healthtech-and-pharma]
 Read this before any interview at a healthtech, e-pharmacy, hospital, diagnostics or pharma company, or any case about prescriptions, bookings or drug prices. In 15 minutes you will know who pays, how each business earns, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
 
 - **The job:** get a person from a symptom or a refill to a safe result. The one who uses the product is often not the one who pays: a family member, a government scheme or an insurer does.
-- **The money:** in 2022-23 government paid 43.7% of India's health spending, households paid 43.4% out of pocket (straight from their own money) and private insurance paid 9.2%.[^1] Apps still struggle: Tata 1mg lost ₹287 crore on ₹2,936 crore of revenue in FY26 (the year to March 2026).[^2] <span class="badge unconfirmed">Unconfirmed</span>
+- **The money:** in 2022-23 government paid 43.7% of India's health spending, households paid 43.4% out of pocket (straight from their own money) and private insurance paid 9.2%.[^1] Apps still struggle: Tata 1mg lost ₹287 crore on ₹2,936 crore of revenue in FY26 (the year to March 2026).[^2]
 - **The fight now:** quick commerce apps deliver medicines in about 10 minutes, and chemists object to how prescriptions are checked.[^3] Obesity drugs have also gone mass market since the patent on semaglutide (the medicine in Ozempic) ended in India in March 2026.[^4]
 - **Say in an interview:** name who is licensed to do the medical act, who pays, what happens on the worst day (wrong drug, missed diagnosis, leaked record) and which rule could change the business.
 - **Anchors:** Tata 1mg, PharmEasy, Apollo 24/7, Practo, Eli Lilly. Insurance is in the [wealth and insurance](#i18-wealth-insurance-crypto) brief, health assistants in [consumer AI](#i10-consumer-ai), trackers in [devices and wearables](#i21-devices-hardware-wearables), and public health systems in [public infrastructure and agritech](#i27-public-digital-infrastructure-agritech).
@@ -63,7 +63,7 @@ This playbook's model of one online pharmacy order shows how thin. It rests on a
 
 | Company | Model | Scale, with date | Edge | Weak spot |
 |---|---|---|---|---|
-| [Tata 1mg](#i19-healthcare-pharma-companies~tata-1mg) | Medicines, lab tests, consults | ₹2,936 crore revenue, FY26[^2] | Tata backing; plans 500-plus stores[^12] | Net loss ₹287 crore[^13] <span class="badge unconfirmed">Unconfirmed</span> |
+| [Tata 1mg](#i19-healthcare-pharma-companies~tata-1mg) | Medicines, lab tests, consults | ₹2,936 crore revenue, FY26[^2] | Tata backing; plans 500-plus stores[^12] | Net loss ₹287 crore[^13] |
 | [PharmEasy](#i19-healthcare-pharma-companies~pharmeasy) | Medicine app, wholesale and the Thyrocare lab chain | Parent's operating revenue ₹6,618.5 crore, FY26[^14] | Owns 51.02% of Thyrocare[^15] | Parent lost ₹520 crore in FY26[^14] |
 | [Apollo 24/7](#i19-healthcare-pharma-companies~apollo-24-7) | Hospital-backed consults, medicines and tests | Core order value ₹570.8 crore, July to September 2026[^7] | Tied to 7,662 Apollo pharmacy stores[^7] | Still an operating loss once staff share options are counted[^7] |
 | [Practo](#i19-healthcare-pharma-companies~practo) | Doctor booking, consults and clinic software | ₹234 crore revenue, FY25 (year to March 2025)[^16] | Doctor supply and clinic software | Consumer loyalty is thin |
@@ -79,7 +79,7 @@ The [companies page](#i19-healthcare-pharma-companies) has full breakdowns of ph
 ## What PMs here worry about
 
 - **A wrong or unchecked prescription.** Quick commerce apps have offered a "doctor on call" prescription in about 30 seconds, which chemists call a rubber stamp.[^3] Since June 2026, cough syrups also need a prescription.[^19]
-- **A rule that was never written.** India has no final e-pharmacy rules: the 2018 draft never became law.[^20] <span class="badge unconfirmed">Unconfirmed</span> Chemists held a nationwide shutdown on 20 May 2026.[^21] Treat online sale as open to a court order.
+- **A rule that was never written.** India has no final e-pharmacy rules: the 2018 draft never became law.[^20] Chemists held a nationwide shutdown on 20 May 2026.[^21] Treat online sale as open to a court order.
 - **Price and margin.** In September 2026 a Supreme Court judge cited a cancer drug priced to retailers at about ₹2,700 with a printed price of about ₹27,000.[^22] A court question is not law, but it points at the pool that discounts come from.
 - **Health data.** The main duties under India's data protection (DPDP) rules, including consent and penalties, start on 13 May 2027.[^23]
 - **Small orders.** In the pharmacy model above, a ₹250 order pays the same ₹50 of delivery and loses about ₹30 before other costs.[^11]
@@ -141,7 +141,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 24 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 18 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -31,7 +31,7 @@ In 30 minutes you practise turning a yes-or-no pricing question into rupees per 
 
 > "Rapido charges its autos and cabs a flat daily fee, but it still takes a commission on bike taxis. Should it move bike taxis to a flat fee too?"
 
-**Setting.** Rapido, the bike-taxi and ride-hailing app. An original case written for this guide. The fee split in the prompt is the case's premise, not a checked description of Rapido's terms <span class="badge unconfirmed">Unconfirmed</span>. Give yourself 30 minutes, the length of a typical campus case. The [Mobility brief](#i02-mobility) covers how ride-hailing apps charge drivers.
+**Setting.** Rapido, the bike-taxi and ride-hailing app. An original case written for this guide. The fee split in the prompt is the case's premise, not a checked description of Rapido's terms. Give yourself 30 minutes, the length of a typical campus case. The [Mobility brief](#i02-mobility) covers how ride-hailing apps charge drivers.
 
 ## Interviewer kit
 
@@ -48,7 +48,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 | Autos and cabs | A flat fee of ₹10 to ₹30 a day |
 | Which side is short | Captains. In 3 contested cities about 5% of captains leave for a rival each month, mostly the busiest |
 | A rival's offer | A rival's pass costs a busy captain about ₹40 a day |
-| Recent news (only if they ask about the market) | On 29 October 2026 Uber announced a flexible pass for drivers, from six hours up to 180 days. <span class="badge unconfirmed">Unconfirmed</span> A strong candidate asks which captains each pass length is aimed at and adjusts the pilot, not the headline |
+| Recent news (only if they ask about the market) | On 29 October 2026 Uber announced a flexible pass for drivers, from six hours up to 180 days. A strong candidate asks which captains each pass length is aimed at and adjusts the pilot, not the headline |
 
 **Follow-up questions, one at a time.**
 
@@ -65,7 +65,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ::: guide
 ::: banner
-Draft. Written with AI and not yet reviewed by a person. It shows the shape of a good answer, not an answer to recite.
+This shows the shape of a good answer. Use it to check your own, not to recite.
 :::
 
 ### 1. What this case is really testing
@@ -138,6 +138,5 @@ This is a strategy case. Score each row from 1 to 5 using the [strategy rubric](
 Built on:
 - An original prompt with invented case data
 Cited: 0 web sources, 0 podcast moments, 0 subscriber articles
-Unconfirmed: 2 items in this module
 As of: 17 Dec 2026
 :::

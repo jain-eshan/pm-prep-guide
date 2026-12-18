@@ -20,7 +20,7 @@ tags: [industry-playbook, e-commerce-and-marketplaces]
 Part of the [E-commerce and marketplaces](#i03-ecommerce-marketplaces) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -306,7 +306,6 @@ Built on:
 - XLRI Prometheus PM Casebook 2025
 - ISB BTC Handbook 2026
 Cited: 11 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 2 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

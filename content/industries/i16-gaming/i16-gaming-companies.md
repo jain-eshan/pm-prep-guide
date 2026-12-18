@@ -20,7 +20,7 @@ tags: [industry-playbook, gaming]
 Part of the [Gaming](#i16-gaming) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -33,9 +33,9 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 |-|-|-|-|-|-|
 | Zynga (Take-Two) | Take-Two's mobile label: FarmVille, Words With Friends, Poker, Toon Blast, Match Factory, Top Eleven[^1] | In-app purchases and ads (assumption on mix) | Mobile net bookings $707.6M, 45% of Take-Two's total, quarter to 30 Sep 2026[^2] | Mobile down from $818.1M a year earlier; the outlook flags player acquisition cost (same source). Mature titles are fading, one outlet reports[^3] | 9 Nov 2026: Take-Two reiterated FY27 net bookings of $8.0B to $8.2B; Top Goal and CSR 3 from Zynga are listed with dates to be announced (same source as Edge). |
 | Garena (Sea Ltd) | Free Fire owner, strongest in Southeast Asia and Latin America (assumption on regions) | Free-to-play, in-game item sales | Q3 2026 bookings $890.0M, up 5.9%; adjusted EBITDA $458.2M, up 45.9%; 68.6M paying users[^4] | Revenue growth of 28.6% is faster than bookings growth of 5.9% (same source), so the headline flatters demand | 10 Nov 2026: Sea Q3 release; management credits Free Fire for the bookings growth (same source). Affects Krafton India |
-| Krafton | PUBG maker; BGMI is its India game | Free-to-play with in-app purchases, esports | Q3 2026 revenue ₩971.4B, up 11.6%; operating profit ₩225B, down 35.5%[^5] | PC segment down 32.5% (same source); profit fell on higher spend | 10 Nov 2026: BGMI Air for low-end phones, 14M pre-registrations, due 10 Dec 2026 (same source) <span class="badge unconfirmed">Unconfirmed</span>. Affects Jio and Airtel bundles |
-| Supercell | Clash, Brawl Stars, Clash Royale; owner Tencent (assumption, source did not say) <span class="badge unconfirmed">Unconfirmed</span> | Free-to-play, in-app purchases | 2025 non-GAAP revenue €2.65B, EBITDA €932M, 290M monthly players[^6] | Revenue down 4%; Squad Busters shut down (same source) | 10 Feb 2026: FY25 results (same source). Affects Apple and Google store fees |
-| Candy Crush (King) | Microsoft's mobile puzzle studio | Free-to-play, boosters and lives (assumption) | About 200 staff cut in July 2025 as part of Microsoft layoffs[^7] | A source says Candy Crush Saga and Soda were far behind plan; one anonymous claim <span class="badge unconfirmed">Unconfirmed</span> | 27 Aug 2025: report of staff fearing more cuts (same source). Affects Microsoft |
+| Krafton | PUBG maker; BGMI is its India game | Free-to-play with in-app purchases, esports | Q3 2026 revenue ₩971.4B, up 11.6%; operating profit ₩225B, down 35.5%[^5] | PC segment down 32.5% (same source); profit fell on higher spend | 10 Nov 2026: BGMI Air for low-end phones, 14M pre-registrations, due 10 Dec 2026 (same source). Affects Jio and Airtel bundles |
+| Supercell | Clash, Brawl Stars, Clash Royale; owner Tencent (assumption, source did not say) | Free-to-play, in-app purchases | 2025 non-GAAP revenue €2.65B, EBITDA €932M, 290M monthly players[^6] | Revenue down 4%; Squad Busters shut down (same source) | 10 Feb 2026: FY25 results (same source). Affects Apple and Google store fees |
+| Candy Crush (King) | Microsoft's mobile puzzle studio | Free-to-play, boosters and lives (assumption) | About 200 staff cut in July 2025 as part of Microsoft layoffs[^7] | A source says Candy Crush Saga and Soda were far behind plan; one anonymous claim | 27 Aug 2025: report of staff fearing more cuts (same source). Affects Microsoft |
 | Fortnite (Epic) | Epic's live-service game | Seasonal passes, item shop, creator content with revenue share | Still the top monthly active game on PlayStation and Xbox in the US, per Circana[^8] | Hours per US console player dipped (same source) | 24 Mar 2026: Epic cut over 1,000 jobs (same source). Affects Google Play and Apple |
 
 ### India real-money and casual
@@ -45,7 +45,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Dream11 (Dream Sports) | Largest fantasy sports app before the ban, about 250M users[^9] | Contest fees before the ban; now ads, free-to-play, creator watch-alongs | Group kept FanCode, DreamSetGo, Dream Money; runway of three to four years[^10] | Lost about 95% of revenue and all profit (same source as Position) | 12 Dec 2025: split into eight units; about 800 of 1,000 staff redeployed (Edge source). Affects Razorpay, PhonePe and Paytm payments |
 | MPL (M League) | Mobile Premier League; cricket and card games before the ban | Rake and entry fees before the ban; free-to-play and US expansion now | FY25 revenue ₹1,423 crore ($166.7M), net profit $4.2M[^11] | India was about 60% of revenue (same source) | 1 Sep 2025: cut about 300 of 500 India staff[^12] |
 | Games24x7 | RummyCircle and My11Circle owner, Dream11's closest rival | Rake and contest fees before the ban | FY23 operating revenue about ₹1,988 crore[^13] | Cut about 500 staff, 70% of workforce (same source) | 11 Sep 2025: layoffs reported; no pivot confirmed in that source. Stopped deposits[^14]. BTC Handbook 2026 p.152[^15] |
-| Ludo King (Gametion) | India's best-known casual board game | Free-to-play, ads and purchases (assumption) | 500M downloads and 142M monthly users, Dec 2020[^16] | No 2026 figure found <span class="badge unconfirmed">Unconfirmed</span> | Named as a likely winner of the shift to casual play in a sponsored piece, 7 Jul 2026[^17] <span class="badge unconfirmed">Unconfirmed</span>. A BTC Handbook 2026 p.146[^18] round asked to improve it |
+| Ludo King (Gametion) | India's best-known casual board game | Free-to-play, ads and purchases (assumption) | 500M downloads and 142M monthly users, Dec 2020[^16] | No 2026 figure found | Named as a likely winner of the shift to casual play in a sponsored piece, 7 Jul 2026[^17]. A BTC Handbook 2026 p.146[^18] round asked to improve it |
 | Nazara | Listed Indian gaming group (kids apps, PC and console, esports) | Subscriptions, in-app purchases, publishing | Q2 FY27 revenue ₹803 crore, up 53%; EBITDA ₹120 crore; profit ₹35 crore[^19] | FY26 carried a ₹9.1 billion impairment on its Moonshine stake, a real-money business[^20] | 27 Oct 2026: record quarter; Bluetile and BestPlay added ₹329 crore in two months (Edge source) |
 
 ### Global platforms and stores
@@ -53,7 +53,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
 | Roblox | Largest user-built games platform | Robux sales, creators paid a share | 138M daily users in Q3 2026; revenue $1.57B, up 16%[^21] | Daily users down 9%, bookings down 12% to about $1.7B (same source) | 29 Oct 2026: guided bookings down 10% to 15%; 64% of daily players age-checked (same source). 22 Apr 2026: $35.8M settlement with three US states[^22] |
-| Steam (Valve) | Leading PC game store | Store cut on sales (30% headline, assumption, not re-sourced) <span class="badge unconfirmed">Unconfirmed</span> | Record 43,505,724 concurrent users, 11 Oct 2026[^23] | Steam Machine from $1,049, priced above most consoles[^24] | 22 Jun 2026: Steam Machine reservation queue, first purchase emails from 29 Jun (same source) |
+| Steam (Valve) | Leading PC game store | Store cut on sales (30% headline, assumption, not re-sourced) | Record 43,505,724 concurrent users, 11 Oct 2026[^23] | Steam Machine from $1,049, priced above most consoles[^24] | 22 Jun 2026: Steam Machine reservation queue, first purchase emails from 29 Jun (same source) |
 | Epic Games | Fortnite, Unreal Engine, Epic Games Store | Game sales, store fee, engine royalties (assumption) | Fortnite back on US Google Play, 12 Dec 2025[^25] | Layoffs of over 1,000 and a $500M cost cut; CEO cites slow mobile return after Apple and Google fights (Edge source in Fortnite row) | 24 Mar 2026: layoffs. Affects Apple and Google store fees |
 | Minecraft (Microsoft) | Best-selling sandbox game, also used in schools (assumption) | Game sales, marketplace content (assumption) | Record revenue and engagement in Microsoft Q1 FY27, no figure given[^26] | Revenue sits inside a line that fell 2% (same source) | 28 Oct 2026: Nadella cites record quarter (same source). Affects Microsoft |
 
@@ -85,7 +85,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | GST principal demand | INR 28,294.18 Cr cut to INR 6,690.87 Cr | 16 Oct 2026 |[^35] |
 | DreamSetGo travellers | 30,000+, average package INR 3.5 lakh | 17 Apr 2026 |[^36] |
 
-Two sources disagree on the tax bill: Inc42 on 6 Nov 2026 still says dues above INR 20,000 Cr[^37], while the 16 Oct 2026 revision shows principal of INR 6,690.87 Cr. The second figure may exclude interest and penalty <span class="badge unconfirmed">Unconfirmed</span>.
+Two sources disagree on the tax bill: Inc42 on 6 Nov 2026 still says dues above INR 20,000 Cr[^37], while the 16 Oct 2026 revision shows principal of INR 6,690.87 Cr. The second figure may exclude interest and penalty.
 
 **How it makes money.** Contest entry fees are gone. The new app runs on advertising in year one, then a premium section and in-app purchases with a virtual currency called DreamBucks[^34]. FanCode sells sports streams per match or tournament, with some subscriptions[^38]. DreamSetGo sells hospitality and travel packages.
 
@@ -104,7 +104,7 @@ steps:
   - Return | Push alerts and the next fixture bring the fan back.
 ```
 
-**Moat.** Real: a very large registered base, a decade of sports data and tech (open-sourced as HorizonOS) and cash; one source says most of the $840M raised in 2021 is still in the bank[^33] <span class="badge unconfirmed">Unconfirmed</span>. Weak: creators are paid not owned, and broadcasters such as JioStar and SonyLIV own the match.
+**Moat.** Real: a very large registered base, a decade of sports data and tech (open-sourced as HorizonOS) and cash; one source says most of the $840M raised in 2021 is still in the bank[^33]. Weak: creators are paid not owned, and broadcasters such as JioStar and SonyLIV own the match.
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
@@ -177,7 +177,7 @@ steps:
 - 2025: Brazil soft launch[^46].
 - Jan 2025: GameDuell earned 70% of its revenue from free games[^49].
 
-A search turned up no 2026 product launch or FY26 figures for MPL <span class="badge unconfirmed">Unconfirmed</span>. Affects: Google Play and Apple (billing on in-app packs) and ad networks such as AppLovin and Unity ([ad tech](#i15-adtech-martech)).
+A search turned up no 2026 product launch or FY26 figures for MPL. Affects: Google Play and Apple (billing on in-app packs) and ad networks such as AppLovin and Unity ([ad tech](#i15-adtech-martech)).
 :::
 
 **Where it leaks.** Profit is thin: a margin near 2.5% on INR 1,423 Cr (calculated from the table figures) can vanish if user acquisition costs rise. Advertising is 42% of cost, so growth is bought. India, still the largest market at about 60% of FY25 revenue, now has no cash games, and the team there shrank. A GST demand overhang remains.
@@ -188,7 +188,7 @@ A search turned up no 2026 product launch or FY26 figures for MPL <span class="b
 
 **Metric tree.** North star: D30 contribution margin per install cohort (lifetime revenue minus acquisition cost). Inputs: cost per install, D1 and D7 retention, revenue per daily user, payer conversion. Guardrails: ad frequency complaints, refund rate, store rating.
 
-**Interview hooks.** No MPL interview report was found in the casebook <span class="badge unconfirmed">Unconfirmed</span>; the nearest is a Winzo game-concept case[^50].
+**Interview hooks.** No MPL interview report was found in the casebook; the nearest is a Winzo game-concept case[^50].
 1. Improve: a payback dashboard per country cohort. Grounded in 42% of cost on advertising. Metric: share of cohorts paying back inside 90 days. Risk: teams cut spend too fast.
 2. Design: Blast+ onboarding for Indian indie developers. Grounded in the publishing plan. Metric: titles reaching a set D30 retention. Risk: low-quality supply.
 3. Improve: small-pack pricing for India free games. Ludo King's INR 9 pack lifted new buyers a lot per Gametion[^51]. Metric: payer conversion. Risk: cannibalises ads.
@@ -212,7 +212,7 @@ A search turned up no 2026 product launch or FY26 figures for MPL <span class="b
 | Peak fantasy teams claimed | 500 million+ | 2025 |[^53] |
 | Accelerator intake | 17 startups from 330+ applicants | 2024-25 cohort |[^52] |
 
-The FY23 figures differ by source; both are the latest audited numbers the research could find, and FY24 and FY25 results were not confirmed <span class="badge unconfirmed">Unconfirmed</span>.
+The FY23 figures differ by source; both are the latest audited numbers the research could find, and FY24 and FY25 results were not confirmed.
 
 **How it makes money.** Before the Act, it took a platform fee from rummy tables and fantasy contests (assumption, no chip). Now it runs free games such as Ultimate Teen Patti and Ultimate Rummy[^52]; ad and in-app purchase revenue is an assumption, and no split is public.
 
@@ -241,7 +241,7 @@ steps:
 - 1 Sep 2025: second layoff round; unclear whether it joins the A23 challenge[^48].
 - Aug 2025: My11Circle and others shut real-money operations[^54].
 
-The research could not confirm a 2026 free-to-play launch <span class="badge unconfirmed">Unconfirmed</span>. Affects: Google Play, and payments firms that lose contest volume.
+The research could not confirm a 2026 free-to-play launch. Affects: Google Play, and payments firms that lose contest volume.
 :::
 
 **Where it leaks.** Brand equity sits in cash games, so the free product starts cold. Two layoff rounds cut product and data skills. A large tax liability remains. Reported candidates were told to know the company's current offerings well[^55].
@@ -276,7 +276,7 @@ The research could not confirm a 2026 free-to-play launch <span class="badge unc
 | India non-cash games market | $1.5B, up 17%; gamer base 609 to 555 million | 2025 |[^17] |
 | India mobile game in-app revenue | $106M+ | Q2 2026 |[^58] |
 
-**How it makes money.** Rewarded video ads are the main model, with low-priced in-app packs and paid social features such as voice chat and chat upgrades[^51]. The Play page lists ads and in-app purchases[^59]. Gametion reported $20M of revenue for 2020[^56]; later revenue is not public <span class="badge unconfirmed">Unconfirmed</span>.
+**How it makes money.** Rewarded video ads are the main model, with low-priced in-app packs and paid social features such as voice chat and chat upgrades[^51]. The Play page lists ads and in-app purchases[^59]. Gametion reported $20M of revenue for 2020[^56]; later revenue is not public.
 
 **Users and jobs.** A family on one phone during a power cut. A teen with a Tier 3 low-end Android and spotty data. Modes include computer, local pass-and-play, online and private rooms[^56].
 
@@ -302,7 +302,7 @@ steps:
 - Q2 2026: rank 1 in India downloads; arrow puzzle titles chase it with ad-led models[^58].
 - 2024: crossed 1 billion downloads[^60].
 
-A search turned up no Gametion funding or product announcement in 2026 <span class="badge unconfirmed">Unconfirmed</span>. Affects: Google (Play, Play Points) and Unity (ads engine).
+A search turned up no Gametion funding or product announcement in 2026. Affects: Google (Play, Play Points) and Unity (ads engine).
 :::
 
 **Where it leaks.** Monetisation: over 40% of revenue from India, yet under a cent per Android download, and Naavik says it prioritises engagement over monetisation[^51]. Ad load: ad-heavy play can sour a casual session. Trust: the Play data safety page says it may collect financial information and share some data with third parties[^59], a worry for child users.
@@ -339,7 +339,7 @@ A search turned up no Gametion funding or product announcement in 2026 <span cla
 
 Per-DAU maths: $1,697M over 138M is about $12.30 bookings per DAU in the quarter, and 34B hours over 138M is about 246 hours per DAU, or 2.7 hours a day (calculated).
 
-**How it makes money.** Players buy Robux, mostly through app stores and the web. Creators earn Robux and cash them out through DevEx. The help page shows $0.0035 per Robux[^63], and on 5 Sep 2025 Roblox raised the rate 8.5% for all creators[^64], so about $0.0038 (calculated). A further June 2026 rise for US over-18 spend is confirmed by Roblox only as "targeted"[^61]; a $0.0054 rate is reported by a blog[^65] <span class="badge unconfirmed">Unconfirmed</span>. Ads (Sponsored Ads in over 70% of the top 100 games) and the Roblox Plus subscription are newer lines.
+**How it makes money.** Players buy Robux, mostly through app stores and the web. Creators earn Robux and cash them out through DevEx. The help page shows $0.0035 per Robux[^63], and on 5 Sep 2025 Roblox raised the rate 8.5% for all creators[^64], so about $0.0038 (calculated). A further June 2026 rise for US over-18 spend is confirmed by Roblox only as "targeted"[^61]; a $0.0054 rate is reported by a blog[^65]. Ads (Sponsored Ads in over 70% of the top 100 games) and the Roblox Plus subscription are newer lines.
 
 **Users and jobs.** Kids 9 to 12 want to play with friends. Teens want hangouts and chat. Over-18 players spend 50% more than under-18 players, per CEO David Baszucki[^62]. Creators want a payout and an audience.
 
@@ -362,7 +362,7 @@ steps:
 **Recent moves.**
 - 29 Oct 2026: Q3 results; settlement expense $49M in the quarter and $140M for nine months, tied to US state youth-safety matters[^61]. Affects Google (Play billing share), Apple, Microsoft and Meta as app-store and platform rivals.
 - 22 Oct 2026: India daily users up 64% in the quarter to 30 Jun 2026; more than 250 Indian creators were payout-eligible in 2025[^66].
-- 2 Nov 2026 (tracker): federal case MDL 3166 (N.D. California) shows 196 pending cases, and the tracker lists suits by 10 states and Los Angeles County plus six state settlements[^67] <span class="badge unconfirmed">Unconfirmed</span>.
+- 2 Nov 2026 (tracker): federal case MDL 3166 (N.D. California) shows 196 pending cases, and the tracker lists suits by 10 states and Los Angeles County plus six state settlements[^67].
 - 7 Jan 2026: age checks became required to chat, using face estimation by vendor Persona; images deleted after processing[^68].
 :::
 
@@ -396,7 +396,7 @@ No reported campus question found for Roblox; XLRI casebook p.30[^69] only names
 | Effective cut on third-party games | 24% (Valve said developers got 76%) | 2025 |[^74] |
 | Gross Steam revenue (estimate) | $16.9B (GameDiscoverCo) vs $17.7B (Alinea) | 2025 |[^74][^70] |
 | Steam Machine, 512GB / 2TB | $1,049 / $1,349 | on sale 29 Jun 2026 |[^75][^76] |
-| Steam Frame, 256GB | $1,059; reservations from 14 Sep 2026 | Nov 2026 |[^77] <span class="badge unconfirmed">Unconfirmed</span> |
+| Steam Frame, 256GB | $1,059; reservations from 14 Sep 2026 | Nov 2026 |[^77] |
 | Steam Direct fee | $100 per game, recouped after $1,000 of sales | current |[^78] |
 
 **How it makes money.** Valve keeps a cut of every sale, DLC and in-game purchase on Steam, plus a cut of Community Market resales, plus its own games (Counter-Strike 2 is most of an estimated $1.95B first-party revenue)[^74]. Hardware is a small, newer line.
@@ -420,13 +420,13 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 14 Sep 2026: Steam Frame reservations opened; some buyers are told to expect orders in December 2026 or 2027[^77] <span class="badge unconfirmed">Unconfirmed</span>. Affects Meta (Quest) and Sony.
+- 14 Sep 2026: Steam Frame reservations opened; some buyers are told to expect orders in December 2026 or 2027[^77]. Affects Meta (Quest) and Sony.
 - 2 Jul 2026: no official Steam Machine launch in India; parallel imports estimated at Rs 1.0 to 1.15 lakh for 512GB, against a PS5 disc at Rs 54,990[^79].
-- 22 Oct 2025: a Counter-Strike 2 trade-up change took the skin market from about $6.06B to about $4.13B in a day[^80]. A promoter's tracker put it near $3.40B in Sep 2026 <span class="badge unconfirmed">Unconfirmed</span>.
+- 22 Oct 2025: a Counter-Strike 2 trade-up change took the skin market from about $6.06B to about $4.13B in a day[^80]. A promoter's tracker put it near $3.40B in Sep 2026.
 - 3 Aug 2025: Valve said payment processors cited a Mastercard brand-damage rule when it removed adult games; Mastercard denied requiring it[^81]. Affects Razorpay and PhonePe-type processors if the same rule logic reaches India (inference).
 :::
 
-**Where it leaks.** Regional pricing: India is about 35% of US price on a snapshot, so grey-market key resale and refunds follow[^82] <span class="badge unconfirmed">Unconfirmed</span>. Skins: Valve reportedly takes 15% of Community Market sales[^83] <span class="badge unconfirmed">Unconfirmed</span>, but a patch can erase a billion dollars of player holdings overnight. Content: processors, not Valve, set the line.
+**Where it leaks.** Regional pricing: India is about 35% of US price on a snapshot, so grey-market key resale and refunds follow[^82]. Skins: Valve reportedly takes 15% of Community Market sales[^83], but a patch can erase a billion dollars of player holdings overnight. Content: processors, not Valve, set the line.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** SteamOS living-room hardware, Frame as a PC-VR headset, and whether Valve keeps the 20 percent top tier as Epic offers 12 percent.
@@ -453,13 +453,13 @@ No reported Steam or Valve question was found in the casebook scan (the only hit
 |---|---|---|---|
 | Layoffs | over 1,000, about 20% of staff; about 4,000 remain | Mar 2026 |[^84][^85] |
 | UEFN creator payouts | over $1B paid since 2023 | 17 Jun 2026 |[^86][^87] |
-| Epic Games Store | 317M customers, 78M monthly users; $1.16B PC spend, up 6% | Dec 2025 |[^85] <span class="badge unconfirmed">Unconfirmed</span> |
+| Epic Games Store | 317M customers, 78M monthly users; $1.16B PC spend, up 6% | Dec 2025 |[^85] |
 | Store cut | 12% (developer keeps 88%); first $1M free from Jun 2025 | 2026 |[^88] |
 | Unreal Engine royalty | 5% of gross above $1M per product; Epic Games Store sales exempt | current |[^89] |
 | V-Bucks price | 800 V-Bucks now $10, about 20% more | Mar 2026 |[^90] |
-| Epic revenue (estimate) | above $6B in 2025, unconfirmed | 2025 |[^85] <span class="badge unconfirmed">Unconfirmed</span> |
+| Epic revenue (estimate) | above $6B in 2025, unconfirmed | 2025 |[^85] |
 
-**How it makes money.** V-Bucks sold in Fortnite, creator islands sharing revenue, the store's 12% cut, and Unreal royalties. Creator payouts (reported as 40% of island revenue) are one source only[^86] <span class="badge unconfirmed">Unconfirmed</span>. About 3,000 islands earn more from in-game transactions than from the standard payout model, per Hannah Lowry (same source).
+**How it makes money.** V-Bucks sold in Fortnite, creator islands sharing revenue, the store's 12% cut, and Unreal royalties. Creator payouts (reported as 40% of island revenue) are one source only[^86]. About 3,000 islands earn more from in-game transactions than from the standard payout model, per Hannah Lowry (same source).
 
 **Users and jobs.** Players want events and friends. Creators want a payout for islands. Studios want a cheaper store and a free engine below $1M.
 
@@ -481,12 +481,12 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 30 Jun 2026: the US Supreme Court agreed to hear Apple's appeal of the contempt ruling, limited to whether Apple's 27% fee on link-out buys broke the 2021 order; ruling expected by June 2027[^91]. Affects Apple and, via link-outs, Razorpay and PhonePe-type payment partners.
-- 4 Mar 2026: Google settled, cutting Play fees to 20% (10% for subscriptions) with new rules from 30 Jun 2026 in US, EEA and UK; Fortnite returns to Play[^92]. Court approval status in Nov 2026 not confirmed <span class="badge unconfirmed">Unconfirmed</span>. Affects Google.
+- 4 Mar 2026: Google settled, cutting Play fees to 20% (10% for subscriptions) with new rules from 30 Jun 2026 in US, EEA and UK; Fortnite returns to Play[^92]. Court approval status in Nov 2026 not confirmed. Affects Google.
 - Mar 2026: Epic cut over 1,000 jobs; Tim Sweeney: "we're spending significantly more than we're making"[^93].
 - 20 May 2025: Fortnite returned to US iOS after the April 2025 contempt ruling[^94].
 :::
 
-**Where it leaks.** Fortnite is the weak point: engagement fell and prices rose 20%[^90]. Past dark patterns cost $520M in a 2022 FTC settlement, with $72M refunded to over 600,000 users by 2024[^84] <span class="badge unconfirmed">Unconfirmed</span>. India: a search turned up no Epic India figures, so treat Epic's India reach as unknown <span class="badge unconfirmed">Unconfirmed</span>.
+**Where it leaks.** Fortnite is the weak point: engagement fell and prices rose 20%[^90]. Past dark patterns cost $520M in a 2022 FTC settlement, with $72M refunded to over 600,000 users by 2024[^84]. India: a search turned up no Epic India figures, so treat Epic's India reach as unknown.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Unreal Engine 6 merging UE5 and UEFN, with early access targeted for end 2027[^87]; the Supreme Court fee ruling; Epic Games Store on Android.
@@ -516,7 +516,7 @@ No reported campus question found for Epic or Fortnite beyond XLRI casebook p.30
 | Mobile; PC revenue | KRW 504.3B, up 3.2%; KRW 238.9B, down 32.5% | Q3 2026 |[^96][^5] |
 | Nine-month revenue | KRW 3.633T, up 51%; operating profit KRW 1.1975T, up 14% | Jan to Sep 2026 |[^96] |
 | BGMI users | 240M users (JoongAng); over 260M downloads (company release) | end 2025; Nov 2026 |[^98][^99] |
-| BGMI monthly actives vs Free Fire in India | 20.8M vs 77.4M (Sensor Tower) | Jun 2026 |[^100] <span class="badge unconfirmed">Unconfirmed</span> |
+| BGMI monthly actives vs Free Fire in India | 20.8M vs 77.4M (Sensor Tower) | Jun 2026 |[^100] |
 | BGMI Air pre-registrations | over 14M; launch 10 Dec 2026, about 1GB | 5 Nov 2026 |[^99] |
 | India investment | USD 250M made, USD 250M more over three to four years | 7 Sep 2026 |[^101][^98] |
 
@@ -544,9 +544,9 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 10 Nov 2026: Q3 results. BGMI Air launches 10 Dec after a Mumbai, Delhi and Kolkata closed beta on 20 to 24 Nov; inZOI full release and PS5 version moved to 2027; PUBG DED.NET targets 2027[^99][^97]. Affects Google Play and Apple (the stores that carry both games) and Garena.
-- 28 Oct 2026: Free Fire India launched, ending a four-year gap; it is the direct rival[^100]. A report says Krafton India faces allegations of paid PR against it; these are allegations only[^5] <span class="badge unconfirmed">Unconfirmed</span>.
+- 28 Oct 2026: Free Fire India launched, ending a four-year gap; it is the direct rival[^100]. A report says Krafton India faces allegations of paid PR against it; these are allegations only[^5].
 - 7 Sep 2026: after meeting Prime Minister Modi, Chairman Chang Byung-gyu pledged another USD 250M; Krafton also bought Nautilus Mobile (Real Cricket) and started KIGI Academy[^101].
-- Jun 2026: BMPS 2026 prize pool doubled to INR 4 crore[^103] <span class="badge unconfirmed">Unconfirmed</span>.
+- Jun 2026: BMPS 2026 prize pool doubled to INR 4 crore[^103].
 - Apr 2026: USD 670M Unicorn Growth Fund with Naver and Mirae Asset (ANI release says INR 6,000 crore)[^98].
 - May 2023: BGMI returned on a three-month government trial after the 28 Jul 2022 removal under Section 69A; Krafton pledged USD 150M[^104][^95].
 :::
@@ -580,7 +580,7 @@ steps:
 | Adjusted EBITDA | USD 458.2M, up 46%; about 54% of revenue (calculated) | Q3 2026 |[^107][^108] |
 | Quarterly active users | 671.7M, against 670.8M a year earlier | Q3 2026 |[^107] |
 | Paying users; ratio | 68.6M; 10.2% (9.8% a year earlier) | Q3 2026 |[^4] |
-| Free Fire monthly actives in India (pre-return) | 77.4M, against 20.8M for BGMI (Sensor Tower) | Jun 2026 |[^100] <span class="badge unconfirmed">Unconfirmed</span> |
+| Free Fire monthly actives in India (pre-return) | 77.4M, against 20.8M for BGMI (Sensor Tower) | Jun 2026 |[^100] |
 | Free Fire World Series Global Finals | 24 teams (up from 18), Bangkok, 6 to 29 Nov 2026 | announced 19 Jan 2026 |[^110][^111] |
 
 Bookings are cash sold to players and revenue is what the accounts recognise, so revenue up 29% on bookings up 6% means earlier sales are being recognised (an inference, the gap needs deferred revenue to confirm). Bookings per paying user are about USD 13 a quarter (calculated). Sea gave no Free Fire-only figures and no Garena bookings guidance in what the research opened[^106].
@@ -644,7 +644,7 @@ steps:
 | Esports; ad tech | INR 23 Cr, down 74%; INR 124 Cr, down 14% | Q2 FY27 |[^115] |
 | Bluetile and BestPlay deal | USD 303M cash; 2.0x revenue, 10.9x EBITDA; CY25 revenue USD 153.6M, EBITDA USD 27.7M | closed 3 Aug 2026 |[^117][^118] |
 | Moonshine (PokerBaazi parent) impairment | INR 914.7 Cr; carrying value cut to INR 96.53 Cr | Sep 2025 quarter |[^119] |
-| Share price; market cap | INR 399.95; about INR 16,402 Cr | 26 Oct 2026 |[^115] <span class="badge unconfirmed">Unconfirmed</span> |
+| Share price; market cap | INR 399.95; about INR 16,402 Cr | 26 Oct 2026 |[^115] |
 
 Advertising spend was INR 417 Cr of INR 768 Cr total costs, about 54%[^115]. Two months of Bluetile and BestPlay brought INR 329 Cr, about 41% of the quarter (calculated), so the 53% growth is mostly bought.
 
@@ -673,7 +673,7 @@ steps:
 - 1 Sep 2026: Raymond Stauffer became CEO[^113].
 - 12 Aug 2026: deal terms reset to fixed cash, with no earn-outs[^117].
 - Nov 2025: Nodwin reclassified as an associate, booking a INR 1,098.46 Cr fair-value gain[^119]. Nodwin is preparing a pre-IPO round and IPO.
-- Sep 2024: bought a stake in Moonshine, reported as 47.7% for about USD 100M plus USD 18M new capital[^120]. Another report says 35.07% for INR 820 Cr in Jan 2025[^121] <span class="badge unconfirmed">Unconfirmed</span>.
+- Sep 2024: bought a stake in Moonshine, reported as 47.7% for about USD 100M plus USD 18M new capital[^120]. Another report says 35.07% for INR 820 Cr in Jan 2025[^121].
 :::
 
 **Where it leaks.** Money: the Moonshine loss is a ban casualty, and GST show-cause notices against Halaplay and Moonshine-linked entities top INR 1.19 lakh crore, which Nazara calls arbitrary and has not provided for[^119]. Growth quality: advertising is 54% of cost. Parts that lag: Fusebox revenue fell 4% and Kiddopia profit fell on higher acquisition spend. Players: ad-heavy casual games trade session quality for revenue. Ludo King is not a Nazara asset in anything the research opened, so read its own card.
@@ -704,9 +704,9 @@ steps:
 
 **Fortnite.** Fortnite is Epic's live-service game. The loop is a seasonal story, a battle pass and daily item shop, and creator-built islands that share revenue. After 1,000-plus layoffs on 24 Mar 2026, Epic's CEO cited weaker game spending, competition and a slow mobile return after the Apple and Google fights[^8]. He also said growth now comes mainly from creator content, a lower-margin business (same source). Leak: each season must beat the last one, and hours per US console player dipped. Why it matters: Fortnite returned to US Google Play on 12 Dec 2025[^25], so Google and Apple store fees are the issue.
 
-**Candy Crush.** Candy Crush Saga is the flagship of King, which Microsoft owns. King earns from in-app purchases of boosters and extra lives, plus ads (assumption on mix). About 200 King staff were cut in July 2025 during Microsoft's wider layoffs[^7]. Leak: one anonymous source says Candy Crush Saga and Soda were far behind plan, and staff reportedly saw AI replacing level and copy work <span class="badge unconfirmed">Unconfirmed</span>. Why it matters: it is the oldest running match-three loop, and the benchmark Zynga's Toon Blast and Match Factory are measured against (an inference). It also shows how a parent's cost pressure shapes a studio.
+**Candy Crush.** Candy Crush Saga is the flagship of King, which Microsoft owns. King earns from in-app purchases of boosters and extra lives, plus ads (assumption on mix). About 200 King staff were cut in July 2025 during Microsoft's wider layoffs[^7]. Leak: one anonymous source says Candy Crush Saga and Soda were far behind plan, and staff reportedly saw AI replacing level and copy work. Why it matters: it is the oldest running match-three loop, and the benchmark Zynga's Toon Blast and Match Factory are measured against (an inference). It also shows how a parent's cost pressure shapes a studio.
 
-**Supercell.** Supercell is the Finnish studio behind Clash of Clans, Clash Royale and Brawl Stars, and Tencent is its owner (assumption from background, not in the source) <span class="badge unconfirmed">Unconfirmed</span>. It earns from free-to-play purchases and passes. In 2025 non-GAAP revenue fell 4% to €2.65B, with EBITDA of €932M and 290M monthly players[^6]. Leak: new games do not always land; Squad Busters became the first live game it shut down (same source). Why it matters: Supercell kills weak games early and keeps a handful of old hits alive, which is the discipline Zynga and King face with mature titles. Apple and Google fees hit its margin.
+**Supercell.** Supercell is the Finnish studio behind Clash of Clans, Clash Royale and Brawl Stars, and Tencent is its owner (assumption from background, not in the source). It earns from free-to-play purchases and passes. In 2025 non-GAAP revenue fell 4% to €2.65B, with EBITDA of €932M and 290M monthly players[^6]. Leak: new games do not always land; Squad Busters became the first live game it shut down (same source). Why it matters: Supercell kills weak games early and keeps a handful of old hits alive, which is the discipline Zynga and King face with mature titles. Apple and Google fees hit its margin.
 
 
 ::: sources
@@ -717,7 +717,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 113 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 35 items in this module
 As of: 15 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

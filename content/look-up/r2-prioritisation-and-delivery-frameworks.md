@@ -252,7 +252,7 @@ The choice changes rankings. An idea scoring 10, 10, 1 gets 100 multiplied and 7
 - **IIMC.** Speed and simplicity are the strengths. Risks are subjectivity and a pull toward low-hanging fruit. With several concurrent objectives, agree one definition per scale with other teams.[^57]
 - **XLRI.** Use ICE in hackathons, early MVPs and lean teams. Pick by stage: RICE for mature products with data, ICE for early ideas, MoSCoW to align cross-functional teams, Kano for long-term differentiation.[^58][^40]
 - **Itamar Gilad.** Impact is the hardest term, and evidence should lower it: if you showed twelve customers and one liked it, do not score high. See [Confidence meter and GIST](#r2-prioritisation-and-delivery-frameworks~confidence-meter-and-gist).[^62][^63]
-- **Aakash Gupta.** RICE suits comparing unlike initiatives across a big backlog. His ten-framework page does not cover ICE, so the split of ICE for experiment backlogs with unclear audience sizes is general practice, not his.[^13] <span class="badge unconfirmed">Unconfirmed</span>
+- **Aakash Gupta.** RICE suits comparing unlike initiatives across a big backlog. His ten-framework page does not cover ICE, so the split of ICE for experiment backlogs with unclear audience sizes is general practice, not his.[^13]
 
 **Where sources disagree.** Multiply or average (table above). Ease or Effort: Ellis and Gilad say Ease, most people say Effort. Do not mix Ease and Effort in one table, since a high Ease is good and a high Effort is bad.[^10]
 
@@ -398,7 +398,7 @@ IIMA ProdMan PrepBook 2025-26, p.32; FMS ProdSoc Product Casebook 2025-26, p.62-
 3. Take the most common category per feature (discrete), or convert answers to scores and average (continuous). A high share of "Questionable" answers means the wording or attention is the problem.[^86]
 4. Meet the must-haves first, add performance features to match rivals, then add a delighter.[^58]
 
-**Formula.** Better = (A + O) / (A + O + M + I), from 0 to +1. Worse = minus (O + M) / (A + O + M + I), from -1 to 0. A, O, M, I are respondent counts for Attractive, One-dimensional, Must-be, Indifferent. Near +1 on Better signals delight potential, near -1 on Worse a non-negotiable basic. One vendor doc is the only fetched source for these, so check a standard Kano text before you quote them.[^87] <span class="badge unconfirmed">Unconfirmed</span>
+**Formula.** Better = (A + O) / (A + O + M + I), from 0 to +1. Worse = minus (O + M) / (A + O + M + I), from -1 to 0. A, O, M, I are respondent counts for Attractive, One-dimensional, Must-be, Indifferent. Near +1 on Better signals delight potential, near -1 on Worse a non-negotiable basic. One vendor doc is the only fetched source for these, so check a standard Kano text before you quote them.[^87]
 
 **Mini example (illustrative).** 100 users of a telemedicine app in Tier 2 towns.
 
@@ -416,7 +416,7 @@ Hindi is a must-be: Better = (10 + 20) / 100 = 0.30, Worse = -(20 + 55) / 100 = 
 - **IIMB-CB.** The chart runs from Frustrated to Delighted against implementation from None to Best. Its PRD guide warns against force-fitting Kano or MoSCoW.[^89][^90]
 - **Paul Adams (Intercom).** A plain two-force version: differentiation attracts, table stakes are the entry ticket. Use it to audit a roadmap. Intercom over-invested in differentiation until customers could not buy for lack of a basic report.[^91][^92]
 - **Jared Spool and the University of Edinburgh web team.** Delight decays: yesterday's delighter becomes tomorrow's must-have.[^93][^94]
-- **Gibson Biddle.** His DHM strategy (delight customers in hard-to-copy, margin-enhancing ways) asks you to pick how to delight, then whether rivals can copy it. The link to Kano delighters is my reading, not his. <span class="badge unconfirmed">Unconfirmed</span>[^95]
+- **Gibson Biddle.** His DHM strategy (delight customers in hard-to-copy, margin-enhancing ways) asks you to pick how to delight, then whether rivals can copy it. The link to Kano delighters is my reading, not his.[^95]
 
 **Where sources disagree.** Category count and names (table). Terry Grapentine's critique is the honest caveat: in one banking study a feature was "attractive" 59 percent of the time under present/not-present wording and 22 percent under high/low performance wording. He argues for conjoint or qualitative work.[^96]
 
@@ -1204,7 +1204,7 @@ Past velocity 26, 30, 28, so plan to 28. These four stories total 18, leaving 10
 4. Track the four flow metrics: WIP, throughput (items finished per time), work item age (time since start, to today) and cycle time (start to finish).[^219]
 5. Set a service level expectation from historical cycle time, and fix the column where cards wait.
 
-**Formula.** Average cycle time = WIP / throughput (Little's law). <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Formula.** Average cycle time = WIP / throughput (Little's law).
 
 **Mini example (illustrative).** A support-tooling team holds 6 cards in progress and finishes 12 a week. Cycle time is 6 / 12 = 0.5 weeks. Cut WIP to 4 and, at the same throughput, cycle time falls to 0.33 weeks, so each fix reaches users faster.
 
@@ -1680,7 +1680,7 @@ Guardrails: payment success within 0.5 points of the 97.0% baseline, crash-free 
 - **Matt MacInnis.** A forgotten temporary flag left a new install on a blank screen.[^299]
 - **Itamar Gilad.** Early rungs before rollout are alpha programmes and "fish food", use inside your own team. If an idea is low risk, launch without a test.[^300][^66]
 
-**Where sources disagree.** The ramps differ: Apple fixes it in days, Google sets percentages by hand, and the table above is generic. For a mobile app a store halt stops new installs of that version but does not pull it from devices that already updated. Only a server-side kill switch or a hotfix can.[^290] This is my synthesis of the store page and Hodgson's definition. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Where sources disagree.** The ramps differ: Apple fixes it in days, Google sets percentages by hand, and the table above is generic. For a mobile app a store halt stops new installs of that version but does not pull it from devices that already updated. Only a server-side kill switch or a hotfix can.[^290] This is my synthesis of the store page and Hodgson's definition.
 
 **In the interview.** Expect "how would you roll this out?" Give stages, guardrails with numbers, the stop rule and who is told. 60 to 90 seconds.
 
@@ -2062,7 +2062,6 @@ Built on:
 - ISB BTC session notes: winning product case competitions 2026
 - ISB Software Product Management course
 Cited: 96 web sources, 122 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

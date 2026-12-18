@@ -20,7 +20,7 @@ tags: [industry-playbook, auto-ev-and-energy]
 Part of the [Auto, EV and energy](#i22-auto-ev-energy) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -250,10 +250,10 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 - *Bring.* The annual pass had 26.55 crore transactions, about 28 percent of car transactions on national highways, so about 95 crore car transactions (calculated) across about 1,150 plazas[^15]. Pass users pay Rs 15 a crossing (calculated here: Rs 3,000 over 200), well below a single-trip toll, which dents yield.
 - *Strong looks like.* A sanity check against the national figure. Trap: ignoring pass and EV-waiver users.
 
-**B7. Driverless electric vehicle for India (Design).** BTC Handbook 2026 p.144[^2], ThoughtSpot, Product Manager R1, as reported.[^2] <span class="badge unconfirmed">Unconfirmed</span>
+**B7. Driverless electric vehicle for India (Design).** BTC Handbook 2026 p.144[^2], ThoughtSpot, Product Manager R1, as reported.[^2]
 - *Asked.* Design a driverless EV and its safety system for India. The interviewer, a VP with 15 years or more, pressed on fundamentals.
 - *Structure.* Start from first principles: who rides, which trips, what must never fail. Then sensors and fallback, remote help, geofenced routes, safety metrics, rollout.
-- *Bring.* Lane markings are often inconsistent in India, which hurts lane-keeping[^23]. Waymo reached 500,000 paid rides a week by March 2026[^24]. A search turned up no Indian approval path for driverless cars <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Lane markings are often inconsistent in India, which hurts lane-keeping[^23]. Waymo reached 500,000 paid rides a week by March 2026[^24]. A search turned up no Indian approval path for driverless cars.
 - *Strong looks like.* The page says focus on fundamentals and a business sense beyond frameworks. Trap: a gadget list with no economics.
 
 **B8. AI in TVS dealership software (Behavioural, resume).** BTC Handbook 2026 pp.144, 145[^25], TVS Motors, Senior Manager, Lead Digital Owner R1, as reported.[^2][^26]
@@ -283,7 +283,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B12. Petrol pumps Delhi needs in two years (Guesstimate).** BTC Handbook 2026 p.155[^36], Media.net, APM R2, as reported.[^36]
 - *Asked.* How many petrol pumps are needed to serve Delhi's traffic over the next 2 years.
 - *Structure.* Vehicles by type, fuel per vehicle per day, litres a pump serves a day, pumps needed, minus existing pumps. Then adjust for growth and the shift to electric.
-- *Bring.* Delhi EV Policy 2.0 took effect on 1 July 2026 and phases out new petrol two-wheelers from 1 April 2028[^37]. <span class="badge unconfirmed">Unconfirmed</span> PV EV share was 7.30 percent in October 2026[^38]. The research opened no pump count; label it an assumption.
+- *Bring.* Delhi EV Policy 2.0 took effect on 1 July 2026 and phases out new petrol two-wheelers from 1 April 2028[^37]. PV EV share was 7.30 percent in October 2026[^38]. The research opened no pump count; label it an assumption.
 - *Strong looks like.* The page gives no feedback. Trap: assuming fuel demand only grows.
 
 **B13. Market size for an EV battery maker entering India (Guesstimate, design).** BTC Handbook 2026 pp.159, 174[^39], Swiggy, APM R1, as reported.[^40][^41]
@@ -399,7 +399,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 36 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 21 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

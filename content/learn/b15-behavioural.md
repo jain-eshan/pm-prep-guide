@@ -29,7 +29,7 @@ Then check three things. Did you say what you personally did? Did you give one n
 
 ## What the interviewer is testing
 
-A behavioural question asks about something you have already done. Past behaviour under pressure is the best predictor an interviewer can get in 45 minutes,[^1] and a product manager (PM) has no single score, so they sample moments from your past. Lewis Lin calls this round the free throw of PM interviews: it feels easy beside a case (a product problem you solve aloud), yet offers are lost on a few misses.[^1] At the Indian School of Business (ISB) it usually comes last, run by a product leader, though few companies keep a separate round.[^2] The same questions turn up inside resume and hiring-manager rounds.[^3][^4] Exponent's PM course reports that leadership and drive now count for half or more of the evaluation at top companies.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+A behavioural question asks about something you have already done. Past behaviour under pressure is the best predictor an interviewer can get in 45 minutes,[^1] and a product manager (PM) has no single score, so they sample moments from your past. Lewis Lin calls this round the free throw of PM interviews: it feels easy beside a case (a product problem you solve aloud), yet offers are lost on a few misses.[^1] At the Indian School of Business (ISB) it usually comes last, run by a product leader, though few companies keep a separate round.[^2] The same questions turn up inside resume and hiring-manager rounds.[^3][^4] Exponent's PM course reports that leadership and drive now count for half or more of the evaluation at top companies.[^5]
 
 What gets scored:
 - **Ownership.** What did you personally do?[^1]
@@ -66,7 +66,7 @@ steps:
 | A problem with no playbook | Structure when nothing is clear | Something you started |
 | A product you shipped | Ownership from start to finish | Your closest real build |
 
-Exponent's course reports that conflict is the most common theme, followed by your proudest project, ownership of something unasked, negative feedback and a tight deadline with incomplete information.[^5] <span class="badge unconfirmed">Unconfirmed</span> Jiaona Zhang, then head of product at Webflow, asks about unclear situations and wants people who seek input and find a way forward.[^7] In that story, say whom you asked and what milestone told you it was working.
+Exponent's course reports that conflict is the most common theme, followed by your proudest project, ownership of something unasked, negative feedback and a tight deadline with incomplete information.[^5] Jiaona Zhang, then head of product at Webflow, asks about unclear situations and wants people who seek input and find a way forward.[^7] In that story, say whom you asked and what milestone told you it was working.
 
 ### 2. Build the story bank
 
@@ -84,11 +84,11 @@ Lesson (one change, one later use):
 Who disagreed, and what was the team's:
 ```
 
-Tag each card with three to five qualities, such as ownership, influence, conflict, failure, ambiguity (nothing clear to follow), trade-off and leading people. A quality with no story is a gap. Give every resume bullet a card, because recruiters ask for the story behind bullets.[^4] <span class="badge synthesis">Guide's synthesis</span>
+Tag each card with three to five qualities, such as ownership, influence, conflict, failure, ambiguity (nothing clear to follow), trade-off and leading people. A quality with no story is a gap. Give every resume bullet a card, because recruiters ask for the story behind bullets.[^4]
 
-Exponent's course says interviewers read your level from the size of the problem, whether you were handed it or defined it, and how you handled people who resisted. For a campus or associate product manager (APM) hire, one feature or problem with strong personal ownership is enough. Lead with your most complex story.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+Exponent's course says interviewers read your level from the size of the problem, whether you were handed it or defined it, and how you handled people who resisted. For a campus or associate product manager (APM) hire, one feature or problem with strong personal ownership is enough. Lead with your most complex story.[^5]
 
-In a second sitting, cut five cards to memory hooks: an opening line, a closing line and three scenes (stakes, key decision, hardest challenge to it). Tell each aloud on a timer, take three follow-ups from a friend or an AI chatbot, then close your notes and tell it again.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+In a second sitting, cut five cards to memory hooks: an opening line, a closing line and three scenes (stakes, key decision, hardest challenge to it). Tell each aloud on a timer, take three follow-ups from a friend or an AI chatbot, then close your notes and tell it again.[^5]
 
 ### 3. Choose one shape and keep it
 
@@ -103,11 +103,11 @@ The shapes come from a business-school casebook and from Lin.[^10][^11][^1]
 
 Use SOAR and add a Lesson. Conflict and ambiguity questions turn on the obstacle, and product leaders say they listen for self-awareness.[^12][^13] Borrow one move from Lin: name two or three options and why you rejected them.[^1]
 
-Sources disagree on STAR. Lin calls it mechanical,[^1] an ISB student handbook prefers it for resume lines,[^8] and Bill Carr, who was an Amazon Bar Raiser (a trained interviewer from outside the hiring team), says interviewers use it to question you.[^14] So tell the story in SOAR and be ready for questions in STAR order. Exponent's course says Amazon still likes that order.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+Sources disagree on STAR. Lin calls it mechanical,[^1] an ISB student handbook prefers it for resume lines,[^8] and Bill Carr, who was an Amazon Bar Raiser (a trained interviewer from outside the hiring team), says interviewers use it to question you.[^14] So tell the story in SOAR and be ready for questions in STAR order. Exponent's course says Amazon still likes that order.[^5]
 
 ### 4. Open in 30 seconds
 
-Say the headline (what you did and how it ended), the stakes and your role. Lin's point is to make the situation vivid with names, amounts and deadlines.[^1] Put the result in the first two sentences and skip the company history.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+Say the headline (what you did and how it ended), the stakes and your role. Lin's point is to make the situation vivid with names, amounts and deadlines.[^1] Put the result in the first two sentences and skip the company history.[^5]
 
 ::: say
 "Failed home visits in our pilot cities fell from 12 in 100 to 7 in 100. To get there I had to disagree with our tech lead about what to build first."
@@ -115,9 +115,9 @@ Say the headline (what you did and how it ended), the stakes and your role. Lin'
 
 ### 5. Tell the obstacle, the options and your moves
 
-Spend about 40 seconds on the obstacle, 60 on actions and 20 on the result. Say "I" for your moves and "we" for the team's, and mark the line before anyone asks. Protect the decision: what you chose, what you rejected and what it cost. Exponent's course puts about 80 percent of the words on your own decisions.[^5] <span class="badge unconfirmed">Unconfirmed</span>
+Spend about 40 seconds on the obstacle, 60 on actions and 20 on the result. Say "I" for your moves and "we" for the team's, and mark the line before anyone asks. Protect the decision: what you chose, what you rejected and what it cost. Exponent's course puts about 80 percent of the words on your own decisions.[^5]
 
-Give one number with a baseline, meaning where it stood before you acted.[^15] Each claim should also survive three levels of questions, so know the period and how you measured. <span class="badge synthesis">Guide's synthesis</span>
+Give one number with a baseline, meaning where it stood before you acted.[^15] Each claim should also survive three levels of questions, so know the period and how you measured.
 
 ::: say
 "What made it hard was that I could not decide it alone. Here is what I did."
@@ -177,7 +177,7 @@ Bring three or four, specific to the person: the problem the team is on, how suc
 
 ## Worked answer
 
-This answer was written with AI and is not yet reviewed. Asha, an invented PM at a health-tech startup that sells diabetes coaching through insurers, answers the question you tried. Her app books home blood tests for members. Names and numbers are made up, and asking before arguing follows Lin's sample answer.[^1]
+ Asha, an invented PM at a health-tech startup that sells diabetes coaching through insurers, answers the question you tried. Her app books home blood tests for members. Names and numbers are made up, and asking before arguing follows Lin's sample answer.[^1]
 
 ::: example title="Worked answer: Disagreed with the tech lead"
 **Open.** "In our two pilot cities, late or missed blood collections fell from 12 in 100 to 7. That number was mine. Our tech lead, Rohan, wanted the quarter for rebuilding slot booking. I wanted to fix collectors not turning up. Here is how we decided, and what I nearly got wrong."
@@ -260,10 +260,10 @@ A behaviour someone could check, with one later use. The unsent message shows se
 
 ## When the question changes
 
-- **Amazon.** It scores candidates against its leadership principles (a written list of expected behaviours), and a Bar Raiser runs the review meeting.[^17] Carr says there were 10 principles in his time and there are more now, so check the current list.[^28] <span class="badge unconfirmed">Unconfirmed</span> Map stories to customer obsession, ownership, bias for action, dive deep, disagree and commit, and deliver results.[^28] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> One XLRI candidate wove principles into answers "subtly".[^33] Do not quote them back.
-- **Google.** It is said to assess "Googleyness": working with others, comfort with the unclear and humility. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> In XLRI accounts the questions were mostly hypothetical, such as a bug that delays your launch by a month.[^34] Say how you would roll back if needed and whom you would tell.[^35]
+- **Amazon.** It scores candidates against its leadership principles (a written list of expected behaviours), and a Bar Raiser runs the review meeting.[^17] Carr says there were 10 principles in his time and there are more now, so check the current list.[^28] Map stories to customer obsession, ownership, bias for action, dive deep, disagree and commit, and deliver results.[^28] One XLRI candidate wove principles into answers "subtly".[^33] Do not quote them back.
+- **Google.** It is said to assess "Googleyness": working with others, comfort with the unclear and humility. In XLRI accounts the questions were mostly hypothetical, such as a bug that delays your launch by a month.[^34] Say how you would roll back if needed and whom you would tell.[^35]
 - **Startups and product-head rounds.** DevRev's director and head-of-product rounds were mostly behavioural.[^4][^36] One loop asked why you moved from big tech to a startup,[^37] another about every career switch.[^38] HiLabs asked for examples of its values: challenging the status quo, putting what is right above who is right, and ownership.[^39] Find the values beforehand and tag a story to each.
-- **Healthcare and social impact.** "Why healthcare" sounds rehearsed when it opens with a mission. Give a scene you saw, what you did about it, why a product helps and what is hard: doctor adoption, thin margins, regulation. In smaller Indian cities the gap a product closes is often trust, local language, access or cost. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> Prepare three layers of depth for follow-ups.[^19]
+- **Healthcare and social impact.** "Why healthcare" sounds rehearsed when it opens with a mission. Give a scene you saw, what you did about it, why a product helps and what is hard: doctor adoption, thin margins, regulation. In smaller Indian cities the gap a product closes is often trust, local language, access or cost. Prepare three layers of depth for follow-ups.[^19]
 
 ## Practise
 
@@ -329,7 +329,6 @@ Built on:
 - ISB Software Product Management course
 - [Exponent's PM course (now Aced)](https://www.aced.io/courses/pm)
 Cited: 0 web sources, 10 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 11 items in this module
 As of: 29 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

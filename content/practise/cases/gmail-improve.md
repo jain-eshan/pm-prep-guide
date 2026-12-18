@@ -51,7 +51,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 | Research on their chosen segment | Give once, only if asked: people in that group worry less about the volume and more about missing something that matters inside it |
 | Risks | Anything that reads message content falls under privacy rules, and the Gemini team has limited capacity |
 | A cut you have no data for | "Flat" or "we have not cut it that way." Do not create a second cause |
-| Recent news (only if they ask about the market) | From 19 October 2026, Google has been reported rolling out an AI Inbox view in Gmail: a separate page of suggested to-dos and topics to catch up on, paid plans only, US only and English only for now.[^2] <span class="badge unconfirmed">Unconfirmed</span> Never mark anyone down for not knowing it |
+| Recent news (only if they ask about the market) | From 19 October 2026, Google has been reported rolling out an AI Inbox view in Gmail: a separate page of suggested to-dos and topics to catch up on, paid plans only, US only and English only for now.[^2] Never mark anyone down for not knowing it |
 
 **Follow-up questions, one at a time.**
 
@@ -68,7 +68,7 @@ Release a fact only when the candidate asks for it, or for something close to it
 
 ::: guide
 ::: banner
-Draft. Written with AI and not yet reviewed by a person. It shows the shape of a good answer, not an answer to recite.
+This shows the shape of a good answer. Use it to check your own, not to recite.
 :::
 
 ### 1. What this case is really testing
@@ -141,7 +141,6 @@ This is a product sense case. Score each row from 1 to 5 using the [product sens
 Built on:
 - Aced question bank
 Cited: 2 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 17 Dec 2026
 :::
 

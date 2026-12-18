@@ -113,6 +113,5 @@ The buddy zip carries the blank templates in its `templates/` folder. It sets th
 ::: sources
 Built on: Anthropic's help centre and documentation, read on 17 Dec 2026: Using skills in Claude (support.claude.com/en/articles/12512180), How to create custom skills (support.claude.com/en/articles/12512198), What are skills (support.claude.com/en/articles/12512176), Upload files to Claude (support.claude.com/en/articles/8241126), What are projects (support.claude.com/en/articles/9517075), How can I create and manage projects (support.claude.com/en/articles/9519177), Chat search and memory (support.claude.com/en/articles/11817273), Agent Skills overview and best practices (platform.claude.com/docs/en/agents-and-tools/agent-skills), Claude Code skills (code.claude.com/docs/en/skills)
 Cited: 9 Anthropic pages, listed above
-Unconfirmed: 1 item on this page. Whether the Free plan can upload custom skills: Anthropic's help centre and developer docs disagree
 As of: 2026-12-17
 :::

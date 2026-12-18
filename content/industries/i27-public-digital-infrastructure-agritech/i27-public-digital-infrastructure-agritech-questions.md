@@ -20,7 +20,7 @@ tags: [industry-playbook, govtech-public-rails-and-agritech]
 Part of the [Public digital infrastructure and agritech](#i27-public-digital-infrastructure-agritech) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -206,7 +206,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B4. Launch KYC in Malaysia; improve Airtel's KYC (GTM).** BTC Handbook 2026 p.125 and p.148[^5], Airtel, R2, as reported.[^6]
 - *Asked.* How would you launch a KYC product in a new market (Malaysia chosen), and how would you improve Airtel's KYC today? Also Q2.
 - *Structure.* Market rules first, then verifier partner, agents, pricing, pilot. For Airtel's own flow: funnel and drop-off.
-- *Bring.* Rs 3.60 per successful eKYC shows what a cheap rail costs.[^10] Malaysia rules are unresearched <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Rs 3.60 per successful eKYC shows what a cheap rail costs.[^10] Malaysia rules are unresearched.
 - *Strong looks like.* The page advises showing strong intent to join Airtel. Trap: assuming Aadhaar-style rails exist abroad.
 
 **B5. KYC metrics; API versus SDK (metrics).** BTC Handbook 2026 p.125 and p.148[^5], Airtel, R3, as reported.[^6]
@@ -304,7 +304,7 @@ Q: What is DigiYatra's trust problem?
 A: A private not-for-profit outside RTI runs it, with 10 crore journeys and a Delhi High Court dispute over passenger data.[^27]
 
 Q: What did GeM do in FY26 and in Oct 2026?
-A: GMV fell 7.4% to Rs 5.03 lakh crore; <span class="badge unconfirmed">Unconfirmed</span> the fee was cut to 0.30% and the MSE exemption raised to Rs 10 lakh.[^28][^29]
+A: GMV fell 7.4% to Rs 5.03 lakh crore; the fee was cut to 0.30% and the MSE exemption raised to Rs 10 lakh.[^28][^29]
 
 Q: What does DeHaat's P&L show?
 A: FY25 revenue Rs 3,010 crore, about 80% output trading, a loss near Rs 207 crore before a non-cash gain; FY26 revenue Rs 2,715 crore.[^30][^31]
@@ -328,7 +328,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 26 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 2 items in this module
 As of: 26 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -22,7 +22,7 @@ Part of the [Mobility and ride-hailing](#i02-mobility) brief.
 Full breakdowns: [Uber](#i02-mobility-companies~uber), [Ola](#i02-mobility-companies~ola), [Rapido](#i02-mobility-companies~rapido), [Namma Yatri and ONDC mobility](#i02-mobility-companies~namma-yatri-and-ondc-mobility) and [Waymo](#i02-mobility-companies~waymo). [Short cards](#i02-mobility-companies~short-cards) for 12 more.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Test yourself first
@@ -129,19 +129,19 @@ Figure 1 shows how large the three big mobility books are in one quarter.
 | Global | Uber: 3,867M trips in the quarter (all products), 208M monthly active consumers, Mobility gross bookings $28,988M (+22%) | Q2 2026, reported 5 Aug 2026 |[^11] |
 | US | Lyft: 262.4M rides (+12%), 30.5M active riders (+17%) | Q2 2026, reported 6 Aug 2026 |[^6] |
 | SE Asia | Grab: Mobility GMV $2,214M (+18%), 54M monthly transacting users across On-Demand | Q2 2026 |[^7] |
-| China | Didi: core platform daily orders above 55M, GTV RMB 133.9B (+22.2%) | Q2 2026, reported 13 Aug 2026 |[^12] <span class="badge unconfirmed">Unconfirmed</span> |
+| China | Didi: core platform daily orders above 55M, GTV RMB 133.9B (+22.2%) | Q2 2026, reported 13 Aug 2026 |[^12] |
 | India cabs | Uber about 50% of cab hailing | Apr 2025 |[^3] |
 | India 2W and 3W | Rapido 31%, Ola 26% | Apr 2025 |[^3] |
 | India 4W | Ola share down to 20 to 25% from over 50% two years earlier | Dec 2025 |[^13] |
 | India volume | Rapido about 2.5M rides a day; Uber about 800,000 trips a day on average over its 10 years in India (3 billion rides in total) | Apr 2025 |[^3] |
-| India open network | Namma Yatri about 190,000 rides a day; Bharat Taxi about 10,000 a day <span class="badge unconfirmed">Unconfirmed</span> | Feb 2026 |[^14] |
+| India open network | Namma Yatri about 190,000 rides a day; Bharat Taxi about 10,000 a day | Feb 2026 |[^14] |
 | Robotaxi | Waymo: over 500,000 paid rides a week across 15 US metros | Oct 2026 |[^15] |
 
-Two cautions. The India shares are 18 months old and the market has moved, so say "as of April 2025" in an interview. And the research could not confirm a current US share split between Uber and Lyft from an opened source <span class="badge unconfirmed">Unconfirmed</span>.
+Two cautions. The India shares are 18 months old and the market has moved, so say "as of April 2025" in an interview. And the research could not confirm a current US share split between Uber and Lyft from an opened source.
 
 Structure by region: a winner-takes-most pattern in each city, a regional champion in each region (Grab in SE Asia, Didi in China, Bolt in Europe and Africa), and Uber as the one global operator. Hamilton Helmer's view is that Uber and Lyft have network effects but probably not strong network economies, and that Uber won through a war of attrition and a scale economy tied to specific cities[^16]. Read that as: scale is local, so every city is its own fight.
 
-<figure class="chart"><figcaption><b>Rides a day in India, by app</b> <em>million rides a day</em><span class="cs"> Reported rides a day. Rapido and Uber are from Rest of World, April 2025 (Uber is its average over ten years in India); Namma Yatri and Bharat Taxi are from an Economic Times report of February 2026 that the research could not re-open.[^3][^14] <span class="badge unconfirmed">Unconfirmed</span></span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Rides a day in India, by app (million rides a day)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.00</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">0.62</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">1.25</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">1.88</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">2.50</text><text class="ax" x="146" y="50.8" text-anchor="end">Rapido</text><rect class="bar s1" x="152" y="26.6" width="488.0" height="38.8"/><text class="vl" x="644.0" y="49.8">2.50</text><text class="ax" x="146" y="108.2" text-anchor="end">Uber (avg)</text><rect class="bar s1" x="152" y="84.1" width="156.2" height="38.8"/><text class="vl" x="312.2" y="107.2">0.80</text><text class="ax" x="146" y="165.8" text-anchor="end">Namma Yatri</text><rect class="bar s1" x="152" y="141.6" width="37.1" height="38.8"/><text class="vl" x="193.1" y="164.8">0.19</text><text class="ax" x="146" y="223.2" text-anchor="end">Bharat Taxi</text><rect class="bar s1" x="152" y="199.1" width="2.0" height="38.8"/><text class="vl" x="158.0" y="222.2">0.01</text></svg><div class="cn">The dates differ and the open-network figures are unverified <span class="badge unconfirmed">Unconfirmed</span>. Use the chart for order of magnitude, not for share.</div></figure>
+<figure class="chart"><figcaption><b>Rides a day in India, by app</b> <em>million rides a day</em><span class="cs"> Reported rides a day. Rapido and Uber are from Rest of World, April 2025 (Uber is its average over ten years in India); Namma Yatri and Bharat Taxi are from an Economic Times report of February 2026 that the research could not re-open.[^3][^14]</span></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Rides a day in India, by app (million rides a day)"><line class="g" x1="152.0" x2="152.0" y1="18" y2="248"/><text class="ax" x="152.0" y="264" text-anchor="middle">0.00</text><line class="g" x1="274.0" x2="274.0" y1="18" y2="248"/><text class="ax" x="274.0" y="264" text-anchor="middle">0.62</text><line class="g" x1="396.0" x2="396.0" y1="18" y2="248"/><text class="ax" x="396.0" y="264" text-anchor="middle">1.25</text><line class="g" x1="518.0" x2="518.0" y1="18" y2="248"/><text class="ax" x="518.0" y="264" text-anchor="middle">1.88</text><line class="g" x1="640.0" x2="640.0" y1="18" y2="248"/><text class="ax" x="640.0" y="264" text-anchor="middle">2.50</text><text class="ax" x="146" y="50.8" text-anchor="end">Rapido</text><rect class="bar s1" x="152" y="26.6" width="488.0" height="38.8"/><text class="vl" x="644.0" y="49.8">2.50</text><text class="ax" x="146" y="108.2" text-anchor="end">Uber (avg)</text><rect class="bar s1" x="152" y="84.1" width="156.2" height="38.8"/><text class="vl" x="312.2" y="107.2">0.80</text><text class="ax" x="146" y="165.8" text-anchor="end">Namma Yatri</text><rect class="bar s1" x="152" y="141.6" width="37.1" height="38.8"/><text class="vl" x="193.1" y="164.8">0.19</text><text class="ax" x="146" y="223.2" text-anchor="end">Bharat Taxi</text><rect class="bar s1" x="152" y="199.1" width="2.0" height="38.8"/><text class="vl" x="158.0" y="222.2">0.01</text></svg><div class="cn">The dates differ and the open-network figures are unverified. Use the chart for order of magnitude, not for share.</div></figure>
 
 Full breakdowns: [Uber](#i02-mobility-companies~uber), [Ola](#i02-mobility-companies~ola), [Rapido](#i02-mobility-companies~rapido), [Namma Yatri and ONDC mobility](#i02-mobility-companies~namma-yatri-and-ondc-mobility) and [Waymo](#i02-mobility-companies~waymo). [Short cards](#i02-mobility-companies~short-cards) for 12 more.
 
@@ -152,11 +152,11 @@ Full breakdowns: [Uber](#i02-mobility-companies~uber), [Ola](#i02-mobility-compa
 Ride-hailing is licensed, so regulation is a product input.
 
 - **Aggregator licences.** Some Ola state licences had expired with renewals pending (May 2026 report)[^17].
-- **Autonomous vehicles.** In the US, state permits plus federal safety oversight. NHTSA granted Zoox an exemption on 30 Jul 2026, after which Zoox began paid rides in Las Vegas[^18] <span class="badge unconfirmed">Unconfirmed</span>.
+- **Autonomous vehicles.** In the US, state permits plus federal safety oversight. NHTSA granted Zoox an exemption on 30 Jul 2026, after which Zoox began paid rides in Las Vegas[^18].
 
 ### Rules step by step
 
-**India has no single rulebook for ride-hailing: a central guideline sets the template, each state writes its own licence, and a separate set of labour laws now sits on top.** Read each rule as: what it says, who gains, who loses, and where it stands. Status is as reported on 31 Oct 2026, and several items rest on one news report, so they carry <span class="badge unconfirmed">Unconfirmed</span>.
+**India has no single rulebook for ride-hailing: a central guideline sets the template, each state writes its own licence, and a separate set of labour laws now sits on top.** Read each rule as: what it says, who gains, who loses, and where it stands. Status is as reported on 31 Oct 2026, and several items rest on one news report.
 
 #### 1. Central template: Motor Vehicle Aggregator Guidelines 2025
 
@@ -164,17 +164,17 @@ The Centre's guidelines allow surge up to 2x base fare, set an off-peak floor of
 
 #### 2. Maharashtra Motor Vehicle Aggregator Rules 2026
 
-Maharashtra went further on cancellations. A driver who cancels after accepting pays 10% of fare capped at Rs 100, rising to 50% of fare for cancellations on airport, railway station or hospital trips; a driver more than 10 minutes late adds Rs 100; a rider who cancels without reason pays 5% capped at Rs 100 to the driver[^20]. Aggregators must build an "essential rides" feature, take a state licence renewed every three years, send drivers through a five-day induction, and arrange a replacement ride within 30 minutes in a city or 60 minutes on an intercity trip over 100 km. Registration was due by 1 September (the report gives no year; 2026 is assumed) <span class="badge unconfirmed">Unconfirmed</span>. Riders on critical trips gain; drivers who game cancellations lose; platforms carry a compliance cost. This is the first rule in this research that makes a product feature mandatory.
+Maharashtra went further on cancellations. A driver who cancels after accepting pays 10% of fare capped at Rs 100, rising to 50% of fare for cancellations on airport, railway station or hospital trips; a driver more than 10 minutes late adds Rs 100; a rider who cancels without reason pays 5% capped at Rs 100 to the driver[^20]. Aggregators must build an "essential rides" feature, take a state licence renewed every three years, send drivers through a five-day induction, and arrange a replacement ride within 30 minutes in a city or 60 minutes on an intercity trip over 100 km. Registration was due by 1 September (the report gives no year; 2026 is assumed). Riders on critical trips gain; drivers who game cancellations lose; platforms carry a compliance cost. This is the first rule in this research that makes a product feature mandatory.
 
 #### 3. Bike taxis: a state-by-state fight
 
-Bike taxis are legal only where a state says so, and the states disagree. Karnataka's High Court allowed bike taxis with permits on 23 Jan 2026 and the state appealed to the Supreme Court in April 2026[^21]. Delhi has no operating policy: in Aug 2023 the Supreme Court stayed a High Court order that had let Rapido and Uber run until a scheme was notified, and Uber said about 35,000 bike taxis were affected[^22]. That is three years old, so check the current Delhi position before quoting it <span class="badge unconfirmed">Unconfirmed</span>.
+Bike taxis are legal only where a state says so, and the states disagree. Karnataka's High Court allowed bike taxis with permits on 23 Jan 2026 and the state appealed to the Supreme Court in April 2026[^21]. Delhi has no operating policy: in Aug 2023 the Supreme Court stayed a High Court order that had let Rapido and Uber run until a scheme was notified, and Uber said about 35,000 bike taxis were affected[^22]. That is three years old, so check the current Delhi position before quoting it.
 
-Maharashtra is the hardest line. Its Bike Taxi Rules 2025 allow only electric, yellow-painted two-wheelers. Aggregators got 30-day provisional licences in Jul 2025, did not comply, and had them revoked in March 2026. In October 2026 the state reportedly told aggregators to go fully electric within nine months (six for petrol fleets, three more for those with pending applications), rejected a 50:50 petrol and electric mix, and floated a 2% fare levy for a driver welfare fund[^23] <span class="badge unconfirmed">Unconfirmed</span>. In Pune the collector ordered Rapido to suspend bike taxis on 15 Oct 2026, an FIR followed on 16 Oct, and police wrote to Google and Apple asking them to remove the app; Rapido's licence application of 11 Aug is pending, and Rapido's side was not in the report[^24] <span class="badge unconfirmed">Unconfirmed</span>. Likely winners (an inference): electric two-wheeler makers and rental fleets such as Yulu. Likely losers: petrol-bike drivers, who must change vehicles or leave, and Rapido's Maharashtra growth.
+Maharashtra is the hardest line. Its Bike Taxi Rules 2025 allow only electric, yellow-painted two-wheelers. Aggregators got 30-day provisional licences in Jul 2025, did not comply, and had them revoked in March 2026. In October 2026 the state reportedly told aggregators to go fully electric within nine months (six for petrol fleets, three more for those with pending applications), rejected a 50:50 petrol and electric mix, and floated a 2% fare levy for a driver welfare fund[^23]. In Pune the collector ordered Rapido to suspend bike taxis on 15 Oct 2026, an FIR followed on 16 Oct, and police wrote to Google and Apple asking them to remove the app; Rapido's licence application of 11 Aug is pending, and Rapido's side was not in the report[^24]. Likely winners (an inference): electric two-wheeler makers and rental fleets such as Yulu. Likely losers: petrol-bike drivers, who must change vehicles or leave, and Rapido's Maharashtra growth.
 
 #### 4. Labour laws: drivers as platform workers
 
-The four labour codes came into force on 21 Nov 2025. The Code on Social Security lets the Centre ask aggregators to pay 1 to 2% of annual turnover, capped at 5% of what they pay workers, and gives registered gig workers a portable Aadhaar-linked account for health, accident and old-age schemes[^25]. The rate and the scheme detail depend on rules the research could not confirm as final <span class="badge unconfirmed">Unconfirmed</span>. Karnataka went first at state level: its Platform Based Gig Workers (Social Security and Welfare) Act 2025 led to a per-transaction welfare fee notified in Feb 2026, reported as 50 paise to Re 1 depending on category, paid quarterly, with benefit schemes still to be notified[^26] <span class="badge unconfirmed">Unconfirmed</span>. Telangana has an approved draft bill and Rajasthan is reported to be moving. Gain: drivers get a safety net. Loss: platforms get a new cost per ride, which pushes them to raise fares or cut incentives. For a PM, the cost shows up as a line in contribution per trip.
+The four labour codes came into force on 21 Nov 2025. The Code on Social Security lets the Centre ask aggregators to pay 1 to 2% of annual turnover, capped at 5% of what they pay workers, and gives registered gig workers a portable Aadhaar-linked account for health, accident and old-age schemes[^25]. The rate and the scheme detail depend on rules the research could not confirm as final. Karnataka went first at state level: its Platform Based Gig Workers (Social Security and Welfare) Act 2025 led to a per-transaction welfare fee notified in Feb 2026, reported as 50 paise to Re 1 depending on category, paid quarterly, with benefit schemes still to be notified[^26]. Telangana has an approved draft bill and Rajasthan is reported to be moving. Gain: drivers get a safety net. Loss: platforms get a new cost per ride, which pushes them to raise fares or cut incentives. For a PM, the cost shows up as a line in contribution per trip.
 
 #### 5. Consumer protection and tax
 
@@ -182,7 +182,7 @@ In Sept 2026 the CCPA fined Rapido's operator Rs 10 lakh for dark patterns, incl
 
 #### 6. App takedown as a regulatory tool
 
-In May 2026 Maharashtra Cyber reportedly used Section 79(3)(b) of the IT Act for a takedown order covering Ola, Uber and Rapido, and in Oct 2026 Pune police asked app stores to remove Rapido[^24] <span class="badge unconfirmed">Unconfirmed</span>. Distribution through an app store is now a regulatory dependency, a point few PMs plan for.
+In May 2026 Maharashtra Cyber reportedly used Section 79(3)(b) of the IT Act for a takedown order covering Ola, Uber and Rapido, and in Oct 2026 Pune police asked app stores to remove Rapido[^24]. Distribution through an app store is now a regulatory dependency, a point few PMs plan for.
 
 ### Feature and product stack
 
@@ -203,7 +203,7 @@ In May 2026 Maharashtra Cyber reportedly used Section 79(3)(b) of the IT Act for
 | Uber One | Uber, global | Membership across rides and delivery | Over 50M members, reported 8 May 2026[^31] | What benefit raises frequency, not just discounts? |
 | Essential rides | Mandated by Maharashtra 2026 | Protects airport, hospital and rail trips from cancellation | Penalty 50% of fare for a driver cancel | How do you route a rare high-stakes trip? |
 
-Not in the table: pooled and scheduled rides, which this page does not cover for this industry <span class="badge unconfirmed">Unconfirmed</span>.
+Not in the table: pooled and scheduled rides, which this page does not cover for this industry.
 
 ### Safety and the user segments
 
@@ -219,7 +219,7 @@ Not in the table: pooled and scheduled rides, which this page does not cover for
 
 **Tier 2 and 3 and rural.** Rapido's co-founder says demand exists in smaller markets but supply is fragmented[^34]. Namma Yatri reports operations in more than 15 cities[^9]. Low density and thin supply make a flat fee attractive here, because incentives cannot buy density in a town of 200,000.
 
-**Seniors, riders with disabilities and children.** The book asks for Uber designed for older riders and for blind riders[^35][^36], and for sizing a kids' ride-hailing market[^37]. The research did not find a launched India product for any of the three in the sources checked, so treat them as design space, not market facts <span class="badge unconfirmed">Unconfirmed</span>. Minors riding alone also raises a licence and liability question the research could not confirm.
+**Seniors, riders with disabilities and children.** The book asks for Uber designed for older riders and for blind riders[^35][^36], and for sizing a kids' ride-hailing market[^37]. The research did not find a launched India product for any of the three in the sources checked, so treat them as design space, not market facts. Minors riding alone also raises a licence and liability question the research could not confirm.
 
 **Feature-phone users and non-English readers.** Out of scope for this primer: the sources checked do not cover them, and the [payments and UPI](#i01-payments-upi) brief already covers UPI on feature phones.
 
@@ -264,14 +264,14 @@ Demand has hard shape too: commuter peaks, weather, events, airports. A good ans
 - **21 Nov 2025.** The four labour codes come into force, including aggregator contributions for gig workers[^25].
 - **Dec 2025.** S&P cuts Ola's operating company to CCC-[^13].
 - **Jan 2026.** Karnataka HC lets bike taxis operate with permits (23 Jan)[^21].
-- **Feb 2026.** Karnataka notifies its gig-worker welfare fee[^26] <span class="badge unconfirmed">Unconfirmed</span>.
+- **Feb 2026.** Karnataka notifies its gig-worker welfare fee[^26].
 - **Feb 2026.** Bharat Taxi launched after a two-month pilot; Waymo raises $16B at a $126B valuation[^14][^44].
-- **Mar 2026.** Maharashtra revokes aggregators' provisional bike taxi licences[^23] <span class="badge unconfirmed">Unconfirmed</span>.
+- **Mar 2026.** Maharashtra revokes aggregators' provisional bike taxi licences[^23].
 - **May 2026.** Rapido raises $240M at $3B; Ola begins an IPO process; Uber puts $330M into its India arm[^34][^17].
-- **Aug 2026.** Zoox starts paid rides in Las Vegas (10 Aug); Wayve gets a London licence on Uber's network (5 Aug)[^18] <span class="badge unconfirmed">Unconfirmed</span>[^8].
+- **Aug 2026.** Zoox starts paid rides in Las Vegas (10 Aug); Wayve gets a London licence on Uber's network (5 Aug)[^18][^8].
 - **Sept 2026.** CCPA fines Rapido for dark patterns (15 Sep)[^27].
 - **Oct 2026.** Alphabet reports Waymo above 500,000 paid rides a week and a goal of 1M by year end (28 Oct)[^15].
-- **Oct 2026.** Maharashtra reportedly orders an all-electric bike taxi fleet within nine months (7 Oct report); Pune suspends Rapido bike taxis (15 Oct) and police ask app stores to remove the app (reported 26 Oct)[^24] <span class="badge unconfirmed">Unconfirmed</span>.
+- **Oct 2026.** Maharashtra reportedly orders an all-electric bike taxi fleet within nine months (7 Oct report); Pune suspends Rapido bike taxis (15 Oct) and police ask app stores to remove the app (reported 26 Oct)[^24].
 
 ### India versus global
 
@@ -293,7 +293,7 @@ Five other differences:
 
 - **Subscription vs commission.** Zero commission wins driver sign-ups and loses the platform's alignment with trips. If the driver pays a flat fee, the platform earns the same whether the driver completes one trip or twenty, so it must find another way to push quality (ratings, bans, nudges).
 - **Rider habit.** Who owns the rider's first tap? Uber is trying to own it through membership (over 50M Uber One members, reported 8 May 2026 after Q1 results)[^31]. Rapido owns it among two-wheeler riders.
-- **Robot supply.** Waymo is a competitor and a supplier. Uber says it has about 120,000 AVs committed by partners and over $10B of capital to commit, and that its category share in Los Angeles, San Francisco and Phoenix is higher than a year ago (Q2 2026)[^8]. Waymo is on Uber only in Austin and Atlanta[^18] <span class="badge unconfirmed">Unconfirmed</span>.
+- **Robot supply.** Waymo is a competitor and a supplier. Uber says it has about 120,000 AVs committed by partners and over $10B of capital to commit, and that its category share in Los Angeles, San Francisco and Phoenix is higher than a year ago (Q2 2026)[^8]. Waymo is on Uber only in Austin and Atlanta[^18].
 - **State rules.** One product cannot launch the same way in Bengaluru, Pune and Delhi. Maharashtra wants electric bike taxis in nine months, Karnataka is in the Supreme Court, and Delhi has no scheme. The question is whether to build for the strictest state or to ship a different app per state.
 - **Open network.** Does ONDC make rider apps a commodity? Not yet. Uber's ONDC pact had not been implemented as of April 2025[^3].
 
@@ -377,7 +377,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Q8. Respond to dark-pattern enforcement without losing conversion (strategy).**
 - *Way in.* Conversion from a dark pattern is borrowed, and you repay it in complaints, refunds and churn. Stance: measure completed rides and retention, and the trade-off mostly goes away.
-- *Breaks down with.* Tap conversion against durable conversion (completed rides per app open, 30-day retention), with complaint and dispute rate as guardrails. The CCPA's 2023 guidelines list 13 named patterns <span class="badge unconfirmed">Unconfirmed</span>.
+- *Breaks down with.* Tap conversion against durable conversion (completed rides per app open, 30-day retention), with complaint and dispute rate as guardrails. The CCPA's 2023 guidelines list 13 named patterns.
 
 ::: sources
 Built on:
@@ -386,7 +386,6 @@ Built on:
 - IIMB Sigma PM Casebook 2025-26
 - ISB BTC Handbook 2026
 Cited: 34 web sources, 7 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 22 items in this module
 As of: 1 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

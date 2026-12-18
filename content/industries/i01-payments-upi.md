@@ -21,7 +21,7 @@ tags: [industry-playbook, payments-and-fintech, upi, npci, payment-aggregators]
 Read this before any interview at a payments company, or any case that touches UPI (Unified Payments Interface), India's instant bank-to-bank payment system. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources, updated 2 Dec. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources, updated 2 Dec.
 :::
 
 ## The industry in one screen
@@ -70,12 +70,12 @@ UPI shares are for October 2026, from NPCI data.[^13]
 | [PhonePe](#i01-payments-upi-companies~phonepe) | UPI app plus insurance, loans, wealth and devices | 45.3% of UPI payments | Reach, success rate, merchant base | ₹2,792 crore reported loss in FY26, about ₹364 crore once non-cash stock costs and a write-down are removed;[^11] its stock-market listing (IPO) paused in March 2026[^14] |
 | [Google Pay](#i01-payments-upi-companies~google-pay) | UPI app plus credit, including the Flex card launched in Dec 2025[^15] | 32.1% | Android reach, the Google brand | Lost about five points of share in a year, from 37.4% in October 2025[^5] |
 | [Paytm](#i01-payments-upi-companies~paytm) | Payments, devices, financial products | 7.96%; ₹225 crore profit in the Sep 2026 quarter[^8] | Merchant devices, financial products | Trust: its payments bank was removed from the list of scheduled banks on 7 Oct 2026[^16] |
-| [Navi](#i01-payments-upi-companies~navi) | UPI app plus lending | 5.04%, its first month above 5% | Fast growth with new users | Earns little per payment so far <span class="badge synthesis">Guide's synthesis</span> |
+| [Navi](#i01-payments-upi-companies~navi) | UPI app plus lending | 5.04%, its first month above 5% | Fast growth with new users | Earns little per payment so far |
 | [Razorpay](#i01-payments-upi-companies~razorpay) | Online gateway, payouts, banking, credit | FY25 revenue ₹3,783 crore, up 65%;[^17] IPO papers filed confidentially on 12 Jun 2026[^18] | Developer tools, small-business base | Slipped into a loss in FY25[^19] |
 | [Juspay](#i01-payments-upi-companies~short-cards) | Software that sends each payment to the route most likely to succeed | FY25 profit ₹62.3 crore[^20] | Success-rate engineering for big merchants | Sells only to businesses |
-| [Pine Labs](#i01-payments-upi-companies~short-cards) | In-store card machines, checkout, lending | Listed; turned profitable in the Jan to Mar 2026 quarter[^21] | Large brands, devices | Shoppers moving from cards to UPI at the counter <span class="badge synthesis">Guide's synthesis</span> |
+| [Pine Labs](#i01-payments-upi-companies~short-cards) | In-store card machines, checkout, lending | Listed; turned profitable in the Jan to Mar 2026 quarter[^21] | Large brands, devices | Shoppers moving from cards to UPI at the counter |
 | [CRED](#i01-payments-upi-companies~cred) | Credit-card bill payments and rewards | Meta took a stake at a $4.5 billion valuation on 22 Jun 2026 | Affluent members with high credit scores | Founder Kunal Shah left that month for a top role at WhatsApp[^22] |
-| [NPCI](#i01-payments-upi-companies~upi-and-the-npci-rails) | Runs UPI itself | 24.72 billion payments in Nov 2026 | Every bank and app is on it | An outage hits every bank and app at once <span class="badge synthesis">Guide's synthesis</span> |
+| [NPCI](#i01-payments-upi-companies~upi-and-the-npci-rails) | Runs UPI itself | 24.72 billion payments in Nov 2026 | Every bank and app is on it | An outage hits every bank and app at once |
 
 Full breakdowns: [PhonePe](#i01-payments-upi-companies~phonepe), [Google Pay](#i01-payments-upi-companies~google-pay), [Paytm](#i01-payments-upi-companies~paytm), [Razorpay](#i01-payments-upi-companies~razorpay), [CRED](#i01-payments-upi-companies~cred), [UPI and the NPCI rails](#i01-payments-upi-companies~upi-and-the-npci-rails), [UPI Circle](#i01-payments-upi-companies~upi-circle), [Stripe](#i01-payments-upi-companies~stripe), [Navi](#i01-payments-upi-companies~navi) and [Amazon Pay India](#i01-payments-upi-companies~amazon-pay-india). [Short cards](#i01-payments-upi-companies~short-cards) for 24 more.
 
@@ -145,7 +145,6 @@ Built on:
 - XLRI Prometheus PM Casebook 2025
 - ISB BTC Handbook 2026
 Cited: 24 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 2 Dec 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

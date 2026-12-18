@@ -20,7 +20,7 @@ tags: [industry-playbook, mobility]
 Part of the [Mobility and ride-hailing](#i02-mobility) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -259,7 +259,7 @@ Each drill is timed. Say the answer out loud and record yourself.
 
 - **[Payments and UPI](#i01-payments-upi).** Cash and UPI paid to the driver means the platform cannot see the fare; compare with checkout flows where the platform sees every rupee.
 - **[E-commerce](#i03-ecommerce-marketplaces).** Supply and demand liquidity, take rates and ad monetisation are the same moves in a different category.
-- **Food and [quick commerce](#i04-quick-commerce-grocery).** <span class="badge unconfirmed">Unconfirmed</span> Drivers and couriers share the same two-wheeler supply pool, as Brazil Moto showed when delivery platforms competed for it.
+- **Food and [quick commerce](#i04-quick-commerce-grocery).** Drivers and couriers share the same two-wheeler supply pool, as Brazil Moto showed when delivery platforms competed for it.
 - **Healthcare.** Scheduled patient transport is a ride-hailing job with a fixed route and a payer; see the Namma Yatri hook.
 - **Fintech and insurance.** Cross-selling insurance on rides (question 34) and driver cover mandated by MVAG 2025.
 - **Travel.** redBus and flight bookings on Rapido show how mobility apps expand into trip planning.
@@ -325,7 +325,6 @@ Built on:
 - IIMB Sigma PM Casebook 2025-26
 - ISB BTC Handbook 2026
 Cited: 1 web source, 1 podcast moment, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 1 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

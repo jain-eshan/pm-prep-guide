@@ -38,7 +38,7 @@ What gets scored:
 
 ## The approach
 
-The same questions come up in every partner meeting: how users log in, which services show, what you send back, what the limits are. A platform answers them with settings instead of new code. <span class="badge synthesis">Guide's synthesis</span>
+The same questions come up in every partner meeting: how users log in, which services show, what you send back, what the limits are. A platform answers them with settings instead of new code.
 
 ### 1. Scope it and put one number on it
 
@@ -50,9 +50,9 @@ Say: "Before I design anything: which journeys, how many partners, and what has 
 
 An **API** (application programming interface) is a fixed way for one program to ask another for data or an action. An **endpoint** is one address on it that does one job, such as "get booking" or "create booking"[^3][^4]. The caller sends a **request** and gets back a **response** with a status code and usually data. The data is often **JSON**, text with named fields such as `{"booking_id": "B17", "status": "pending"}`[^5][^6].
 
-**REST** is the common style for web APIs. It uses the web's ordinary verbs and keeps no memory between calls: GET reads, POST creates, PUT or PATCH changes, DELETE removes[^6]. Creating the same thing twice does harm, which matters in step 6. <span class="badge synthesis">Guide's synthesis</span>
+**REST** is the common style for web APIs. It uses the web's ordinary verbs and keeps no memory between calls: GET reads, POST creates, PUT or PATCH changes, DELETE removes[^6]. Creating the same thing twice does harm, which matters in step 6.
 
-Status codes tell you who has to fix something. 200 is success, 400 means the caller sent something wrong, 500 means the server failed[^6], and 429 means too many requests. Codes starting with 4 are the caller's to fix, codes starting with 5 are yours. <span class="badge synthesis">Guide's synthesis</span>
+Status codes tell you who has to fix something. 200 is success, 400 means the caller sent something wrong, 500 means the server failed[^6], and 429 means too many requests. Codes starting with 4 are the caller's to fix, codes starting with 5 are yours.
 
 The contract is the list of objects (a policy, a booking, a report), their fields, and the calls that change them. Version it, because partners cannot upgrade on your schedule.
 
@@ -74,13 +74,13 @@ Say: "The partner already knows the user, so they pass us a signed token and the
 
 A **synchronous** call waits for the answer, such as showing a free slot. An **asynchronous** one says "received" and finishes later, such as producing a medical report. Anything slow, or dependent on a human or a third party, should be asynchronous. A **queue** holds the work until the next service is ready, so a spike does not crash the system. IIMA's picture is an order waiting at the dispatch counter for a rider[^4][^9].
 
-A **webhook** is the other system calling you when something happens, at an address you registered in advance, the **callback URL**[^3]. **Polling** is asking again and again. It works when the other side cannot call you, but it is slow to notice and wasteful at scale. A webhook is fast, but your receiver must be reachable and must cope with repeats. <span class="badge synthesis">Guide's synthesis</span>
+A **webhook** is the other system calling you when something happens, at an address you registered in advance, the **callback URL**[^3]. **Polling** is asking again and again. It works when the other side cannot call you, but it is slow to notice and wasteful at scale. A webhook is fast, but your receiver must be reachable and must cope with repeats.
 
 Say: "What does real time mean here: under two seconds, or within the user's session? And what is the retry rule if our callback URL is down?"
 
 ### 6. Plan for failure
 
-Calls time out, arrive twice and arrive out of order. A **timeout** is how long the caller waits before giving up. A **retry** tries again, and **backoff** makes each wait longer. An **idempotency key** is a unique id the caller attaches to a write (a call that creates or changes something), so a repeat returns the stored result without acting again. A **dead-letter queue** parks messages that keep failing. A **reconciliation** job compares both sides every night and fixes drift. <span class="badge synthesis">Guide's synthesis</span>
+Calls time out, arrive twice and arrive out of order. A **timeout** is how long the caller waits before giving up. A **retry** tries again, and **backoff** makes each wait longer. An **idempotency key** is a unique id the caller attaches to a write (a call that creates or changes something), so a repeat returns the stored result without acting again. A **dead-letter queue** parks messages that keep failing. A **reconciliation** job compares both sides every night and fixes drift.
 
 ```diagram
 type: tree
@@ -115,7 +115,7 @@ Say: "Every write carries an idempotency key, the user sees 'confirming' until w
 
 Pick by partner strength. A large insurer with a strong tech team may want the API, a small broker wants embedded screens, and a platform offers all three from one contract. "Is API better than SDK?" was asked in an Airtel interview round[^12]. IIMA lists API-first design and uptime backed by a written promise as shared traits of B2B (business to business) fintech platforms[^13], and calls shipping APIs and SDKs together standard for AI platforms[^14].
 
-Whatever the mode, offer a **sandbox** (a practice copy of your API with fake data) and clear documents. <span class="badge synthesis">Guide's synthesis</span>
+Whatever the mode, offer a **sandbox** (a practice copy of your API with fake data) and clear documents.
 
 ### 8. Say what you will measure and promise
 
@@ -123,17 +123,17 @@ Track time to first successful call, time to go-live, error rate and webhook del
 
 Three terms get mixed up. The **SLI** (service level indicator) is the number you measure. The **SLO** (objective) is your internal target for it. The **SLA** (agreement) is the promise to customers, often with penalties[^9]. B2B fintech platforms advertise SLAs of 99.95% or more[^13].
 
-A year has 525,600 minutes, so 99.9% uptime allows about 526 minutes (8.8 hours) of downtime a year, 99.99% about 53, and 99.999% about 5. Ask of any uptime claim: measured at which endpoints, over what window, and is a partner's own downtime excluded? A company can also set a floor, such as action when uptime drops below 99.9%[^17]. <span class="badge synthesis">Guide's synthesis</span>
+A year has 525,600 minutes, so 99.9% uptime allows about 526 minutes (8.8 hours) of downtime a year, 99.99% about 53, and 99.999% about 5. Ask of any uptime claim: measured at which endpoints, over what window, and is a partner's own downtime excluded? A company can also set a floor, such as action when uptime drops below 99.9%[^17].
 
 Say: "I would watch days to go-live, error rate and webhook delivery by partner, and I would want to know how that 99.99% is measured."
 
 ### When not to build a platform
 
-With two partners and no likely third, a clean custom integration is cheaper. Build the platform when the same questions repeat and slow go-lives are costing revenue. <span class="badge synthesis">Guide's synthesis</span>
+With two partners and no likely third, a clean custom integration is cheaper. Build the platform when the same questions repeat and slow go-lives are costing revenue.
 
 ## Worked answer
 
-This answer was written with AI and has not yet been reviewed. The situation and its numbers are invented for practice.
+ The situation and its numbers are invented for practice.
 
 ::: example title="Worked answer: the 31st partner"
 
@@ -209,7 +209,7 @@ The correction withdraws the earlier claim for this case, names what the request
 
 **Time box.** Five to seven minutes for a design prompt: scope, contract against configuration, the failure path, one number to watch.
 
-**Build it first (10 minutes).** On a food-ordering site in a desktop browser, right-click, choose Inspect and open the Network tab (a list of the page's requests). Search for something, click a new row, and note the verb, address, status code and JSON. Ask what would go wrong if the same write were sent twice. <span class="badge synthesis">Guide's synthesis</span>
+**Build it first (10 minutes).** On a food-ordering site in a desktop browser, right-click, choose Inspect and open the Network tab (a list of the page's requests). Search for something, click a new row, and note the verb, address, status code and JSON. Ask what would go wrong if the same write were sent twice.
 
 **Score yourself** from 1 to 5 on each row.
 
@@ -270,7 +270,6 @@ Built on:
 - IIMC PM Casebook 2023-24
 - ISB BTC Handbook 2024
 Cited: 4 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 0 items in this module
 As of: 6 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

@@ -20,7 +20,7 @@ tags: [industry-playbook, banking-and-lending]
 Part of the [Banking, lending and cards](#i17-banking-lending-cards) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -241,7 +241,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B4. Navi: GTM for an ads platform (GTM).** BTC Handbook 2026 pp.88, 89[^13], Navi, APM, round 1, as reported.[^14][^15]
 - *Asked.* Navi launches an ads platform: find the best segment of brands to target, give a GTM strategy and a two-year scale-up plan.
 - *Structure.* Wedge, supply, demand, expand, measure. Supply is Navi's own inventory and first-party signals (UPI, loans, insurance users). Pick one brand segment (for example lenders, insurers and fintechs who want in-app intent), then widen. Name the privacy and RBI data limits.
-- *Bring.* Navi's first-party audience is lending-heavy: about 92 percent of AUM is personal loans[^6]. RBI's digital lending rules limit data collection to what the loan needs and ask for separate consent, so loan data cannot simply feed ad targeting[^16] <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Navi's first-party audience is lending-heavy: about 92 percent of AUM is personal loans[^6]. RBI's digital lending rules limit data collection to what the loan needs and ask for separate consent, so loan data cannot simply feed ad targeting[^16].
 - *Strong looks like.* The page gives no feedback on this question. Trap: ignoring that the audience is borrowers and that consent rules apply.
 
 **B5. Paytm: postpaid conversion fell (RCA).** BTC Handbook 2026 p.90[^17], Paytm, Product Manager round 2, as reported.[^17]
@@ -265,7 +265,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B8. Cred: lift conversion from 25 percent (Design).** BTC Handbook 2026 pp.108, 109[^24], Razorpay, Product Manager round 1, as reported.[^25][^26]
 - *Asked.* Improve Cred's conversion rate from 25 percent. It took an hour using CIRCLES, MVP, metrics and GTM.
 - *Structure.* Define which conversion (member to bill payer, offer to purchase), pick one segment and one product, ideas, one MVP, metrics. The candidate's own lesson: they ran three segments and three products at once, ignored the prioritisation signal and fell short on metrics.
-- *Bring.* Cred's value rests on card spend by prime users. September 2026 card spend was 2.04 lakh crore rupees across 12.53 crore cards, a pool that includes the premium cohort[^8]. This page does not cover Cred's own numbers <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Cred's value rests on card spend by prime users. September 2026 card spend was 2.04 lakh crore rupees across 12.53 crore cards, a pool that includes the premium cohort[^8]. This page does not cover Cred's own numbers.
 - *Strong looks like.* One segment, one product, metrics shown. Trap: a matrix of nine solutions.
 
 **B9. ADP and Visa card; trends in banking (Strategy, resume).** BTC Handbook 2026 pp.123, 124[^27], ADP, 2024 rounds, as reported.[^28][^29]
@@ -277,7 +277,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B10. Airtel: KYC product with no facial biometrics; KYC in Malaysia; KYC metrics (Design, strategy, metrics).** BTC Handbook 2026 pp.125, 148[^31], Airtel, Product Manager, as reported.[^32][^33]
 - *Asked.* Design a KYC product that does not use facial biometrics; launch it in Malaysia; improve Airtel's KYC today; define success metrics; and API versus SDK.
 - *Structure.* Design: user, moment, alternatives to face match (document check, OTP-linked records, assisted agent), pick one, metric, fraud risk. Launch: local law first, then partners, pilot, scale. Metrics: completion rate, time to verify, fraud rate, cost per KYC.
-- *Bring.* Bank KYC is a gate for every product on the [banking and lending](#i17-banking-lending-cards) brief, from cards to loans. The research did not verify current RBI KYC and video-KYC rules, so state them only with a check <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Bank KYC is a gate for every product on the [banking and lending](#i17-banking-lending-cards) brief, from cards to loans. The research did not verify current RBI KYC and video-KYC rules, so state them only with a check.
 - *Strong looks like.* The page says discussion centred on industry knowledge in fintech, and feedback was to show strong intent for Airtel. Trap: skipping the fraud versus drop-off trade-off.
 
 **B11. HCL Software: ICICI iMobile Pay issues and fixes (Resume, improve).** BTC Handbook 2026 p.132[^34], HCL Software, Product Manager round 1, as reported.[^34]
@@ -325,7 +325,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B18. Epifi: design a bill payment feature (Design).** BTC Handbook 2026 p.165[^47], Epifi (fi.money), Product Manager round 2, as reported.[^47]
 - *Asked.* Design a bill payment feature for Epifi.
 - *Structure.* User (salaried young adult), moment (a bill due date), three ideas (auto-detect bills, smart reminders, split or schedule), pick one, metric (bills paid in app, repeat rate), risk (failed payment).
-- *Bring.* Bill payment is a retention loop for a primary-account bank: if the account holds the salary, bills are the next recurring flow. The research did not confirm Epifi's current status, so check it before the interview <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Bill payment is a retention loop for a primary-account bank: if the account holds the salary, bills are the next recurring flow. The research did not confirm Epifi's current status, so check it before the interview.
 - *Strong looks like.* The page says rounds were technical and product-design heavy, with behavioural questions in almost every round. Trap: naming features with no repeat metric.
 
 **B19. Navi: launch our credit card (Design, GTM).** BTC Handbook 2026 p.170[^48], Navi, Product Manager round 2, as reported.[^48]
@@ -337,7 +337,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 **B20. Navi: EMI payment MVP in 15 days; pizza business in three years (Design, GTM).** BTC Handbook 2026 p.170[^48], Navi, Associate Product Manager rounds 1 and 2, as reported.[^48]
 - *Asked.* Design an MVP for EMI payment on the Navi insurance app, to launch in 15 days; also start a pizza business in Bangalore and scale to the biggest in three years.
 - *Structure.* MVP: one user, one job (pay a premium in instalments), cut scope to one payer path, reuse existing rails, a manual fallback, success metric, launch gate. Pizza: market, wedge, unit economics, scale plan.
-- *Bring.* Navi already has lending and UPI, so reuse them. Its FY26 disbursements were 23,332 crore rupees, up 73 percent[^6]. Insurance regulation belongs to the [wealth and insurance](#i18-wealth-insurance-crypto) brief, so flag it and move on <span class="badge unconfirmed">Unconfirmed</span>.
+- *Bring.* Navi already has lending and UPI, so reuse them. Its FY26 disbursements were 23,332 crore rupees, up 73 percent[^6]. Insurance regulation belongs to the [wealth and insurance](#i18-wealth-insurance-crypto) brief, so flag it and move on.
 - *Strong looks like.* The page says Navi looks for thinking on the spot and clarity. Trap: a 15-day plan with six features.
 
 **B21. Flipkart BNPL up 20 percent a month: guardrails (Metrics, handbook practice question).** BTC Handbook 2026 p.181[^50], handbook question bank, not a reported interview.[^50]
@@ -438,7 +438,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 31 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 16 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

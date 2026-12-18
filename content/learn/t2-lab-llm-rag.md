@@ -51,7 +51,7 @@ A model reads and writes **tokens**, small pieces of text, each a word or part o
 
 Text in Indian scripts can cost several times more tokens per word than English. One Indian model maker cites 4 to 8 tokens per word against about 1.4 for English in some earlier multilingual models, which is a vendor's own figure[^9]. A bigger window also does not mean better recall: research found models use facts at the start and end of a long input better than facts in the middle[^10].
 
-For a rough cost, assume 50 cents per million input tokens and 3 dollars per million output tokens. A three-page report at 258 tokens a page[^11] is 774 tokens. Add 600 for instructions and examples, about 1,400 in. A form of about forty fields, each with name, value, unit, range and date, is long, so assume 1,700 tokens out. That is 0.0007 dollars in plus 0.0051 out, about 0.006 dollars for one call. Price every call the design makes. <span class="badge synthesis">Guide's synthesis</span> This cost repeats with every user, and the ISB course on software product management warns that at production volume the token bill can exceed what the people it replaces would cost[^6].
+For a rough cost, assume 50 cents per million input tokens and 3 dollars per million output tokens. A three-page report at 258 tokens a page[^11] is 774 tokens. Add 600 for instructions and examples, about 1,400 in. A form of about forty fields, each with name, value, unit, range and date, is long, so assume 1,700 tokens out. That is 0.0007 dollars in plus 0.0051 out, about 0.006 dollars for one call. Price every call the design makes. This cost repeats with every user, and the ISB course on software product management warns that at production volume the token bill can exceed what the people it replaces would cost[^6].
 
 Say: "I would estimate tokens in and out per request, because cost and delay come from there."
 
@@ -75,7 +75,7 @@ Say: "I would check whether the right passage shows up before I judge the answer
 
 ### 5. Build the retrieval pipeline
 
-**Retrieval-augmented generation** (RAG) fetches passages from your own documents and gives them to the model, so it answers from fresh, specific material and can point to it[^17][^18]. It has two halves[^19]. Offline, you clean the documents, cut them into chunks, embed each and store it with its details. Online, you retrieve the top few chunks, tell the model to answer only from them and cite them, then check the citations. Chunks that are too small lose meaning, and chunks that are too large bury the useful line. Cut by section or table row and keep tables whole. <span class="badge synthesis">Guide's synthesis</span>
+**Retrieval-augmented generation** (RAG) fetches passages from your own documents and gives them to the model, so it answers from fresh, specific material and can point to it[^17][^18]. It has two halves[^19]. Offline, you clean the documents, cut them into chunks, embed each and store it with its details. Online, you retrieve the top few chunks, tell the model to answer only from them and cite them, then check the citations. Chunks that are too small lose meaning, and chunks that are too large bury the useful line. Cut by section or table row and keep tables whole.
 
 RAG improves what a model knows. The **Model Context Protocol** (MCP) is an open standard that lets an assistant use tools and take actions, and retrieval can be one of those tools[^20].
 
@@ -99,7 +99,7 @@ Say: "A prompt and a test set first, retrieval if it fails on facts, fine-tuning
 
 An **eval** is a set of realistic cases with a pass rule fixed before launch. If you cannot write it, you have not specified the requirement[^6]. Use real inputs, have someone who knows the domain write the answer key, give critical fields their own threshold and re-run it after every change. IIMA lists shallow evals as a common pitfall[^22]. [Lab 3](#t3-lab-evals) covers this.
 
-"96% accurate" can mean 96 of every 100 fields. A report has about forty fields. If errors were independent, the chance that all forty are right is 0.96 to the power 40, about 0.2. So four reports in five carry at least one wrong field. A misread lab address is cosmetic, a misread creatinine (a kidney test) is not. <span class="badge synthesis">Guide's synthesis</span>
+"96% accurate" can mean 96 of every 100 fields. A report has about forty fields. If errors were independent, the chance that all forty are right is 0.96 to the power 40, about 0.2. So four reports in five carry at least one wrong field. A misread lab address is cosmetic, a misread creatinine (a kidney test) is not.
 
 Say: "Accuracy of what, per field or per report, on which sample, against whose answer key?"
 
@@ -139,7 +139,7 @@ A fixed layout from one source needs a template, which is cheaper and predictabl
 
 ## Worked answer
 
-This answer was written with AI and has not yet been reviewed. The situation and its numbers are invented for practice.
+ The situation and its numbers are invented for practice.
 
 ::: example title="Worked answer: a lab-report reader inside an insurer's app"
 
@@ -209,7 +209,7 @@ One headline number becomes a routing rule and a harm-weighted test. The correct
 ## When the question changes
 
 - **B2B2C (business to business to consumer: you live inside an insurer's app).** The partner owns the member, so your wrong summary becomes their complaint. Agree wording and who answers before launch.
-- **Healthcare and insurance.** Consent, how long you keep data and access logs are part of the feature. Ask early whether your model provider keeps or trains on what you send. IIMA's AI sector page lists data residency (where data is stored) and compliance with India's Digital Personal Data Protection (DPDP) law among enterprise pain points[^25]. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+- **Healthcare and insurance.** Consent, how long you keep data and access logs are part of the feature. Ask early whether your model provider keeps or trains on what you send. IIMA's AI sector page lists data residency (where data is stored) and compliance with India's Digital Personal Data Protection (DPDP) law among enterprise pain points[^25].
 - **Tier 2 and 3 India.** Expect skewed, dim photos, handwriting and regional languages. Test on those, add a retake prompt and check token cost for Indian scripts.
 - **Internal or support assistant.** Permissions by user, a visible source and a "not found" answer. Refresh the index when documents change, or it quotes yesterday's policy.
 
@@ -217,7 +217,7 @@ One headline number becomes a routing rule and a harm-weighted test. The correct
 
 **Time box.** Six to eight minutes for a design prompt: stakes, the split between model and code, the failure path, per-field accuracy and one cost number.
 
-**Build it first (15 minutes).** Paste a made-up three-row report with one value missing into any chat assistant. Ask for a form, once with "return null if a value is not on the page" and once without. Then ask something the report cannot answer, with and without "say not found". Write what each result means for the design. <span class="badge synthesis">Guide's synthesis</span>
+**Build it first (15 minutes).** Paste a made-up three-row report with one value missing into any chat assistant. Ask for a form, once with "return null if a value is not on the page" and once without. Then ask something the report cannot answer, with and without "say not found". Write what each result means for the design.
 
 **Score yourself** from 1 to 5 on each row.
 
@@ -275,7 +275,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 Cited: 9 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 6 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

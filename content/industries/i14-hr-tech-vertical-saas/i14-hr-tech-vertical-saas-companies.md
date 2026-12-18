@@ -20,7 +20,7 @@ tags: [industry-playbook, hr-tech-and-vertical-saas]
 Part of the [HR tech and vertical SaaS](#i14-hr-tech-vertical-saas) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -32,7 +32,7 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
 | Workday | Large-enterprise HR and finance suite | Per-employee subscription | Over 5,500 customers already use an agent[^1] | Growth near 13%, and fewer staff means fewer seats | 27 Aug 2026: revenue $2.649B, up 12.8%; Workday Learning powered by Sana is live, a rival to LinkedIn Talent and Microsoft Copilot learning (an inference)[^2] |
-| Darwinbox | India-born enterprise HR for Asia and the Middle East | Per-employee subscription | Over 1,000 enterprise customers, Indian rules built in[^3] | Valuation undisclosed; FY24 revenue reported at about ₹392 crore (same source) <span class="badge unconfirmed">Unconfirmed</span>; the FY25 release gives ₹334 crore[^35] | 14 Aug 2025: $40M from Teachers' Venture Growth for North America and agentic AI. 16 Sep 2026: a second Teachers' investment, about $40M by deal reporting[^96] <span class="badge unconfirmed">Unconfirmed</span> |
+| Darwinbox | India-born enterprise HR for Asia and the Middle East | Per-employee subscription | Over 1,000 enterprise customers, Indian rules built in[^3] | Valuation undisclosed; FY24 revenue reported at about ₹392 crore (same source); the FY25 release gives ₹334 crore[^35] | 14 Aug 2025: $40M from Teachers' Venture Growth for North America and agentic AI. 16 Sep 2026: a second Teachers' investment, about $40M by deal reporting[^96] |
 | Keka | Indian HR and payroll for growing firms | Per-employee subscription | Revenue ₹133.9 crore in FY25, up 54.5%[^4] | Net loss about ₹71.8 crore (same source) | 10 Aug 2026: plans 100+ AI engineers over two years, ARR on track for 10X since 2022[^5] |
 | Zoho People | HR module of a bootstrapped software group | Per-employee, in bundles (assumption) | Over 1 million Zoho customers[^6] | India payroll is a separate product or partner[^7] | Apr 2026: Zoho FY25 revenue ₹12,313 crore, profit ₹3,191 crore, down from ₹3,299 crore[^8] |
 | Rippling | HR, IT and spend on one employee record | Per-employee from $8 a month, plus modules[^9] | $1B ARR; payroll plus IT bundle[^10] | Quote-based price; Deel lawsuit drag | 26 Sep 2026: Judge Breyer let its racketeering claims continue, no trial date found[^11]; $16.8B valuation, May 2025[^12] |
@@ -45,10 +45,10 @@ Researched Oct to Nov 2026 from public sources. Numbers move; open the linked so
 
 | Company | Position | Model | Edge | Weakness | Latest move |
 |-|-|-|-|-|-|
-| Petpooja | Indian restaurant POS | Software subscription and add-ons | Over 1 lakh clients; about 25% of Zomato and Swiggy online order volume[^16] | Depends on two aggregators; FY25 loss ₹21.4 crore[^17] <span class="badge unconfirmed">Unconfirmed</span> | 30 Sep 2025: ₹137 crore Series C, about ₹910 crore valuation; no IPO filing found |
+| Petpooja | Indian restaurant POS | Software subscription and add-ons | Over 1 lakh clients; about 25% of Zomato and Swiggy online order volume[^16] | Depends on two aggregators; FY25 loss ₹21.4 crore[^17] | 30 Sep 2025: ₹137 crore Series C, about ₹910 crore valuation; no IPO filing found |
 | OkCredit | Indian shop ledger app | Free ledger, payments and credit attach | Multilingual reminders and reports | Expenses ₹48.5 crore against ₹23.3 crore revenue[^18] | Oct 2025: FY25 loss down 34% to ₹23.2 crore (same source) |
-| Khatabook and Vyapar | Indian ledger and billing apps | Free core, paid billing and payments | Reach among small traders | Vyapar FY25 revenue ₹69 crore, loss ₹63 crore, cash ₹6 crore[^19] | 28 Nov 2025: Vyapar cash down 93% (same source); Khatabook FY24 revenue ₹113.8 crore, loss ₹116.2 crore[^20] <span class="badge unconfirmed">Unconfirmed</span> |
-| Toast | US restaurant POS, payments and capital | Software plus payments take | ARR $2.5B, up 24%; 189,000 locations[^21] | Payments growth slowing (reported, not checked) <span class="badge unconfirmed">Unconfirmed</span> | 3 Nov 2026: Q3 results, locations up 21% (same source) |
+| Khatabook and Vyapar | Indian ledger and billing apps | Free core, paid billing and payments | Reach among small traders | Vyapar FY25 revenue ₹69 crore, loss ₹63 crore, cash ₹6 crore[^19] | 28 Nov 2025: Vyapar cash down 93% (same source); Khatabook FY24 revenue ₹113.8 crore, loss ₹116.2 crore[^20] |
+| Toast | US restaurant POS, payments and capital | Software plus payments take | ARR $2.5B, up 24%; 189,000 locations[^21] | Payments growth slowing (reported, not checked) | 3 Nov 2026: Q3 results, locations up 21% (same source) |
 | Veeva | Life sciences software, near-monopoly | Subscription | Vault CRM live at over 180 customers[^22] | Fights with IQVIA and Salesforce | 26 Aug 2026: revenue $928.0M, up 18%; Falcon AI agents in early use (same source) |
 | Procore | Construction management | Subscription on work volume (assumption) | Gross retention 95%[^23] | GAAP operating loss $7.2M[^24] | Q3 2026: revenue $402.3M, up 19%; NVIDIA and IBM tie-ups announced (same source) |
 | Shopify POS | In-store checkout on a commerce platform | Subscription, hardware, payments | Payments penetration 68%[^25] | About 32% of GMV off Shopify Payments (calculated) | 3 Nov 2026: offline GMV up 30%, GMV $119.1B (same source) |
@@ -105,7 +105,7 @@ steps:
 - 1 Oct 2025: Paradox deal closed; Sana closed by 19 Nov 2025[^33][^34].
 :::
 
-**Where it leaks.** Bias liability: the case is a nationwide age collective over AI screening, and Workday's own filing says the plaintiff may also pursue its customers[^28]. Free cash flow fell to $460M from $588M even as margin rose[^1]. Workforce cuts: FY26 restructuring was $303M, and itdaily reports a further 2% cut in 2026, which the release's zero restructuring for the half does not show[^27] <span class="badge unconfirmed">Unconfirmed</span>. Customers who cut staff buy fewer seats, which hits a per-employee price.
+**Where it leaks.** Bias liability: the case is a nationwide age collective over AI screening, and Workday's own filing says the plaintiff may also pursue its customers[^28]. Free cash flow fell to $460M from $588M even as margin rose[^1]. Workforce cuts: FY26 restructuring was $303M, and itdaily reports a further 2% cut in 2026, which the release's zero restructuring for the half does not show[^27]. Customers who cut staff buy fewer seats, which hits a per-employee price.
 
 ::: depth title="Bets to watch (optional)"
 **Bets to watch.** Agent credits that decouple revenue from headcount, Paradox for frontline hiring, Sana as the single employee front door, and Data Cloud with Google and AWS.
@@ -129,15 +129,15 @@ steps:
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
-| Revenue | ₹533.9 Cr, up from ₹334 Cr <span class="badge unconfirmed">Unconfirmed</span> (about 60% on total, calculated; Entrackr cites about 50% for operating revenue; earlier reports put FY24 at about ₹392 Cr) | FY25 (17 Oct 2025) |[^35] |
+| Revenue | ₹533.9 Cr, up from ₹334 Cr (about 60% on total, calculated; Entrackr cites about 50% for operating revenue; earlier reports put FY24 at about ₹392 Cr) | FY25 (17 Oct 2025) |[^35] |
 | Overseas revenue; share of new sales abroad | up 83%; 63% | FY25 |[^35] |
 | Adjusted loss change; excluding US investment | improved 7%; improved 23% | FY25 |[^35] |
 | Enterprise customers; employees served | 1,400+; about 4.5M | 4 Aug 2026 |[^36][^37] |
 | Earlier customer count | 1,016 | Oct 2025 |[^35] |
-| Capital raised; investments from Ontario Teachers' venture arm | $290M+; $40M in Aug 2025, then a second, about $40M by deal reporting <span class="badge unconfirmed">Unconfirmed</span> | Oct 2025; 14 Aug 2025 and 16 Sep 2026 |[^35][^38][^96] |
+| Capital raised; investments from Ontario Teachers' venture arm | $290M+; $40M in Aug 2025, then a second, about $40M by deal reporting | Oct 2025; 14 Aug 2025 and 16 Sep 2026 |[^35][^38][^96] |
 | Native payroll countries | 11, six of them in the Gulf and Middle East | 8 Oct 2025 |[^39] |
 
-Customers rose from 1,016 to 1,400+ in ten months, a gap the sources do not explain; the counting basis may differ <span class="badge unconfirmed">Unconfirmed</span>.
+Customers rose from 1,016 to 1,400+ in ten months, a gap the sources do not explain; the counting basis may differ.
 
 **How it makes money.** A per-employee subscription for the suite, with payroll, hiring and engagement as modules, plus implementation fees (basis is an assumption from industry practice; Darwinbox does not publish prices). Native payroll in more countries raises revenue per employee.
 
@@ -160,7 +160,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 16 Sep 2026: Teachers' Venture Growth invested a second time; the company gave no amount, and deal reporting puts it at about $40M[^96] <span class="badge unconfirmed">Unconfirmed</span>.
+- 16 Sep 2026: Teachers' Venture Growth invested a second time; the company gave no amount, and deal reporting puts it at about $40M[^96].
 - 4 Aug 2026: Cortex launched, an AI-native HCM platform with Signal, Context Graph, Agent Platform and Experience layers; pilots with Microsoft, Slack and Glean; design partners Visteon and Transcarent[^36][^37].
 - 17 Oct 2025: FY25 results; US launched about two years earlier and gaining traction[^35].
 - 8 Oct 2025: second year as Gartner Challenger; claimed first HCM MCP server; Super Agent combining 12+ agents and 45+ AI capabilities[^39].
@@ -223,7 +223,7 @@ steps:
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
 - 2 Sep 2026: product site updated with Keka AI (responds, collaborates, anticipates), Perform, PSA and PeopleOS, with regional sites for the Gulf, the US and the Philippines[^44].
-- Labour Codes guide for users: most steps manual; automatic gratuity for fixed-term staff after one year was promised "by December" on an undated page[^47] <span class="badge unconfirmed">Unconfirmed</span>.
+- Labour Codes guide for users: most steps manual; automatic gratuity for fixed-term staff after one year was promised "by December" on an undated page[^47].
 - 29 Jun 2026: the EPF Scheme 2026 took effect, adding consolidated monthly return duties in Form V[^48].
 - 18 Dec 2024: FY24 filings showed losses up 2.8 times[^43].
 :::
@@ -365,7 +365,7 @@ steps:
 
 **Interview hooks.**
 1. Improve: an ECC readiness scorecard that shows custom-code debt and a migration cost range per module. Grounded in the 39% and 95% figures. Metric: share of ECC base signed to RISE. Risk: customers choose third-party support instead.
-2. Design: a payroll exception assistant in SuccessFactors Payroll for India that flags wage-structure changes after the new Labour Codes <span class="badge unconfirmed">Unconfirmed</span>. Grounded in the reliability gap. Metric: off-cycle payroll runs per 1,000 employees. Risk: a wrong auto-fix creates a statutory penalty.
+2. Design: a payroll exception assistant in SuccessFactors Payroll for India that flags wage-structure changes after the new Labour Codes. Grounded in the reliability gap. Metric: off-cycle payroll runs per 1,000 employees. Risk: a wrong auto-fix creates a statutory penalty.
 3. Metrics: how do you prove Business AI pays? Grounded in 9 of 50 deals. Task completion rate against a human baseline, with error cost as guardrail.
 4. Strategy: should SAP extend ECC support further to protect goodwill? Stance: no. Keep the 2030 and 2033 options but price them upward, because a soft deadline slows the cloud backlog that drives the whole story.
 
@@ -538,7 +538,7 @@ steps:
 - 18 Aug 2025: Veeva and IQVIA dropped all claims and counterclaims with prejudice, paid no damages, and signed data and partnership deals[^82][^83].
 - 12 Aug 2025: Salesforce readied Life Sciences Cloud and agents; Veeva would not renew its Salesforce platform deal after Sept 2025[^84].
 
-**India angle.** Veeva lists a Hyderabad office on its careers site[^85]. A search turned up no sourced count of Indian Vault CRM customers, so treat Indian pharma exposure as unconfirmed <span class="badge unconfirmed">Unconfirmed</span>. For the [healthcare](#i19-healthcare-pharma) brief healthcare, the same compliance-first pattern applies to Indian drug makers.
+**India angle.** Veeva lists a Hyderabad office on its careers site[^85]. A search turned up no sourced count of Indian Vault CRM customers, so treat Indian pharma exposure as unconfirmed. For the [healthcare](#i19-healthcare-pharma) brief healthcare, the same compliance-first pattern applies to Indian drug makers.
 :::
 
 **Where it leaks.** The CRM move is the visible risk: Veeva CRM on Salesforce is supported to the end of 2029, brought forward from September 2030 in March 2026[^97][^98], and large firms typically need 18 to 36 months to migrate[^86]. Reps and data teams carry the cost, with customers able to choose a Salesforce-native option or a hybrid. Services margin took a hit from hiring[^80]. Pharma budgets are concentrated in a few buyers.
@@ -574,7 +574,7 @@ Strategy: should Veeva price agents per seat or per outcome? Stance: per task bu
 | OkCredit revenue and loss | Rs 23.3 crore revenue, up 64%; loss Rs 23.2 crore, down 34% | FY25 (Oct 2025) |[^18] |
 | Funding | Vyapar about $35M to $36M; OkCredit about $84M; Khatabook over $100M | latest reported |[^19][^18][^89] |
 
-Spend is about 2 rupees for each rupee of Vyapar revenue (calculated here: Rs 141 crore over Rs 69 crore) and about 2.2 for Khatabook (Rs 230.08 crore over Rs 102.7 crore, using the same YourStory source). A search turned up no consolidated Khatabook FY25 filing <span class="badge unconfirmed">Unconfirmed</span>.
+Spend is about 2 rupees for each rupee of Vyapar revenue (calculated here: Rs 141 crore over Rs 69 crore) and about 2.2 for Khatabook (Rs 230.08 crore over Rs 102.7 crore, using the same YourStory source). A search turned up no consolidated Khatabook FY25 filing.
 
 **How it makes money.** Vyapar sells licences and subscriptions: licences were 90% of its income[^19]. Khatabook keeps the ledger free and earns from financial services layered on top, reported as payments and lending[^90]. The shared plan is credit: use ledger and billing data to underwrite loans, and earn a fee from a lender.
 
@@ -602,7 +602,7 @@ steps:
 - 24 Oct 2025: OkCredit cut its loss 34% on revenue up 64%[^18].
 - Nov 2025: Vyapar filings showed cash down 93%[^19].
 
-**India angle.** GST e-invoicing applies above Rs 5 crore of turnover and the 30-day reporting cutoff above Rs 10 crore, per one vendor blog[^94] <span class="badge unconfirmed">Unconfirmed</span>. That demand sits with larger traders than the kirana, so billing apps need a path up. Google Pay for Business offers QR and payment tracking with no settlement fee[^95].
+**India angle.** GST e-invoicing applies above Rs 5 crore of turnover and the 30-day reporting cutoff above Rs 10 crore, per one vendor blog[^94]. That demand sits with larger traders than the kirana, so billing apps need a path up. Google Pay for Business offers QR and payment tracking with no settlement fee[^95].
 :::
 
 **Where it leaks.** Free UPI means a payment attach earned nothing. Now the 0.4% fee exists, but the pool runs to banks and apps first; Bernstein put the pool near Rs 22,000 crore a year by FY28[^91]. The research did not verify whether Khatabook or Vyapar hold a payment-app role that earns a share. Merchants below Rs 1 lakh a month, the bulk of kiranas, stay at zero. Credit needs lenders, which take the margin. Vyapar's cash fell to Rs 6 crore, so time is short.
@@ -629,7 +629,7 @@ Strategy: should a ledger app become a lender? Stance: no, partner and take a fe
 
 **OkCredit.** A multilingual digital ledger app where small shops record who owes them, send payment reminders and print reports. It earns little from the ledger itself, so payments and credit attach is the plan. FY25 operating revenue was ₹23.3 crore, up about 64%, and the loss narrowed 34% to ₹23.2 crore[^18] (Oct 2025). Expenses of ₹48.5 crore ran about twice revenue (calculated), and it has raised about $84M (same source). Leak: the article gives no revenue split, so how it earns is unconfirmed. It matters to Razorpay, PhonePe and Paytm, which want the same shopkeeper for payments and loans, and it is the cautionary peer for Khatabook and Vyapar.
 
-**Petpooja.** An Indian restaurant POS and operations suite that handles billing, inventory, online-order aggregation and reports. It earns software subscriptions and add-ons. It has over 1 lakh clients across India, the UAE and South Africa, and says it handles around 25% of online order volume on Zomato and Swiggy[^16] (30 Sep 2025). Series C was ₹137 crore at about ₹910 crore valuation (same source). Inc42 lists FY25 revenue of ₹102.3 crore and a net loss of ₹21.4 crore[^17] <span class="badge unconfirmed">Unconfirmed</span>. A search turned up no IPO filing or dated IPO plan. Leak: its order flow depends on two aggregators. It matters to Zomato, Swiggy and Razorpay POS, who all want the restaurant's till.
+**Petpooja.** An Indian restaurant POS and operations suite that handles billing, inventory, online-order aggregation and reports. It earns software subscriptions and add-ons. It has over 1 lakh clients across India, the UAE and South Africa, and says it handles around 25% of online order volume on Zomato and Swiggy[^16] (30 Sep 2025). Series C was ₹137 crore at about ₹910 crore valuation (same source). Inc42 lists FY25 revenue of ₹102.3 crore and a net loss of ₹21.4 crore[^17]. A search turned up no IPO filing or dated IPO plan. Leak: its order flow depends on two aggregators. It matters to Zomato, Swiggy and Razorpay POS, who all want the restaurant's till.
 
 **Procore.** Construction management software for owners, general contractors and subcontractors. It earns annual subscriptions priced on the volume of construction work run through the platform (assumption). Q3 2026 revenue was $402.3M, up 19% (2 points from DroneDeploy), with $94.4M non-GAAP operating income[^24] (Q3 2026). Gross revenue retention was 95%[^23]. Leak: GAAP operating loss of $7.2M, after $26.6M of acquisition costs (same Procore page). It matters to Autodesk and Trimble, and to Microsoft and Google as AI partners, since Procore announced NVIDIA and IBM collaborations.
 
@@ -643,7 +643,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 93 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 16 items in this module
 As of: 13 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

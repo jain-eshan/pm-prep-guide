@@ -19,7 +19,7 @@ tags: [industry-playbook, b2b-saas]
 Read this before any interview at a workplace software company such as Zoho, Freshworks, Microsoft, Salesforce or Atlassian, or any case about seats, renewals or pricing an AI agent. In 15 minutes you will know how the money moves, what the current fight is, what PMs here worry about and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -79,7 +79,7 @@ Full breakdowns: [Microsoft 365](#i11-b2b-saas-collaboration-crm-companies~micro
 
 Full breakdowns also cover [Notion](#i11-b2b-saas-collaboration-crm-companies~notion), [Canva](#i11-b2b-saas-collaboration-crm-companies~canva) and [Adobe](#i11-b2b-saas-collaboration-crm-companies~adobe). [Short cards](#i11-b2b-saas-collaboration-crm-companies~short-cards) cover Zoho, Freshworks, DevRev, HubSpot, Intercom and others.
 
-For India, hold two facts. Indian SaaS earns most of its money abroad, and many tools used by India teams are chosen by a global parent company's contract (this guide's assumption). Small Indian firms churn more and pay less than large ones. A claimed benchmark puts micro-business retention at 75 to 85%, with no primary source found.[^18] <span class="badge unconfirmed">Unconfirmed</span>
+For India, hold two facts. Indian SaaS earns most of its money abroad, and many tools used by India teams are chosen by a global parent company's contract (this guide's assumption). Small Indian firms churn more and pay less than large ones. A claimed benchmark puts micro-business retention at 75 to 85%, with no primary source found.[^18]
 
 ## What PMs here worry about
 
@@ -147,7 +147,6 @@ Built on:
 - IIMA ProdMan PrepBook 2025-26
 - ISB BTC Handbook 2026
 Cited: 26 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 10 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

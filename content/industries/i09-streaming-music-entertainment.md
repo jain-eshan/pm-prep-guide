@@ -19,7 +19,7 @@ tags: [industry-playbook, media-and-entertainment]
 Read this before any interview at a streaming, music, audio or ticketing company, or any case about falling watch time, plan pricing or a concert sale. In 15 minutes you will know how the money moves, who the players are, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -64,8 +64,8 @@ The one sentence to remember: **content is paid for before the audience arrives,
 | Company | Model | Scale, with date | Edge | Weak spot |
 |---|---|---|---|---|
 | [JioHotstar](#i09-streaming-music-entertainment-companies~jiohotstar) (JioStar) | Plans, ads, live sport | 440 million monthly users on average, July to September 2026[^7] | Cricket and Jio distribution | JioStar's profit fell while revenue rose[^7] |
-| [Netflix](#i09-streaming-music-entertainment-companies~netflix) | Plans, a cheaper plan with ads, live events | $12.9 billion revenue, July to September 2026[^1]; about 20 million paid in India, one bank's estimate, January 2026[^8] <span class="badge unconfirmed">Unconfirmed</span> | Original shows and global scale | Cut its ad forecast; low revenue per user in India |
-| [Prime Video](#i09-streaming-music-entertainment-companies~prime-video) (Amazon) | Part of Prime; ads by default since June 2025[^9] | About 65 million paid in India, one bank's estimate, January 2026[^8] <span class="badge unconfirmed">Unconfirmed</span> | Shopping membership and Amazon's ad system | No separate revenue disclosed |
+| [Netflix](#i09-streaming-music-entertainment-companies~netflix) | Plans, a cheaper plan with ads, live events | $12.9 billion revenue, July to September 2026[^1]; about 20 million paid in India, one bank's estimate, January 2026[^8] | Original shows and global scale | Cut its ad forecast; low revenue per user in India |
+| [Prime Video](#i09-streaming-music-entertainment-companies~prime-video) (Amazon) | Part of Prime; ads by default since June 2025[^9] | About 65 million paid in India, one bank's estimate, January 2026[^8] | Shopping membership and Amazon's ad system | No separate revenue disclosed |
 | [Spotify](#i09-streaming-music-entertainment-companies~spotify) | Free with ads, Premium, audiobooks | 788 million monthly users, 306 million Premium, September 2026[^10] | Personal recommendations and habit | Thin gross margin; music labels hold pricing power |
 | [BookMyShow](#i09-streaming-music-entertainment-companies~bookmyshow) | Ticket fees and live events | ₹1,869 crore total income in FY25, the year to March 2025[^11] | Cinema tie-ups and event supply | Concert sale disputes; Zomato's District competes |
 | [Kuku FM](#i09-streaming-music-entertainment-companies~kuku-fm-and-pocket-fm) | Indian audio and video series, by subscription | ₹1,484.2 crore operating revenue in FY26[^4] | Hindi and regional serials | Spent ₹1,105 crore on marketing; profit helped by a tax credit[^4] |
@@ -137,7 +137,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 20 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 2 items in this module
 As of: 8 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

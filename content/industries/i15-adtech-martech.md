@@ -19,7 +19,7 @@ tags: [industry-playbook, ad-tech-and-martech]
 Read this before any interview at an ad platform, an ad tech firm or a marketing software company, or any case about ad revenue, click rates or push notifications. In 15 minutes you will know how the money moves, who keeps it, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
@@ -75,7 +75,7 @@ For a platform, ad revenue is the number of impressions times the price of each.
 
 Full breakdowns: [Google Ads](#i15-adtech-martech-companies~google-ads), [Meta Ads](#i15-adtech-martech-companies~meta-ads), [Amazon Ads](#i15-adtech-martech-companies~amazon-ads), [The Trade Desk](#i15-adtech-martech-companies~the-trade-desk), [Media.net](#i15-adtech-martech-companies~media-net), [AppsFlyer](#i15-adtech-martech-companies~appsflyer), [MoEngage](#i15-adtech-martech-companies~moengage), [CleverTap](#i15-adtech-martech-companies~clevertap), [Braze](#i15-adtech-martech-companies~braze) and [Klaviyo](#i15-adtech-martech-companies~klaviyo). [Short cards](#i15-adtech-martech-companies~short-cards) for 9 more.
 
-Media.net, an Indian-founded network that matches ads to page content, shows up often in reported interviews. Its current revenue is only a database estimate.[^28] <span class="badge unconfirmed">Unconfirmed</span> See its [card](#i15-adtech-martech-companies~media-net) and the [short cards](#i15-adtech-martech-companies~short-cards).
+Media.net, an Indian-founded network that matches ads to page content, shows up often in reported interviews. Its current revenue is only a database estimate.[^28] See its [card](#i15-adtech-martech-companies~media-net) and the [short cards](#i15-adtech-martech-companies~short-cards).
 
 ## What PMs here worry about
 
@@ -140,7 +140,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 31 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 14 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

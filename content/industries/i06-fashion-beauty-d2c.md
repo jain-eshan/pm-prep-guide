@@ -19,13 +19,13 @@ tags: [industry-playbook, fashion-beauty-and-d2c]
 Read this before any interview at a fashion, beauty, eyewear or D2C (direct-to-consumer, a brand that sells straight to the shopper) company, or any case about returns, fit or discounts. In 15 minutes you will know how the money moves, who earns what, what PMs here worry about, and the questions you are likely to get. Four depth pages, linked at the end, hold the full research.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## The industry in one screen
 
 - **The job:** sell things people pick by look, fit and trust through a screen: a ₹1,499 kurta for a cousin's wedding, the same serum every few months, a pair of glasses after an eye test. The hard part is making what arrives match what was on the page.
-- **The money:** marketplaces earn seller commission, ads and delivery fees. Brands that own their product earn the margin on it. In FY26 (the year to March 2026) Myntra's operating revenue fell 13.5% to ₹5,242.5 crore and it lost ₹581.8 crore.[^1] <span class="badge unconfirmed">Unconfirmed</span> Lenskart earned ₹9,002 crore of revenue at a 19.9% EBITDA margin (operating profit before interest, tax and the wearing out of assets, as a share of revenue).[^2]
+- **The money:** marketplaces earn seller commission, ads and delivery fees. Brands that own their product earn the margin on it. In FY26 (the year to March 2026) Myntra's operating revenue fell 13.5% to ₹5,242.5 crore and it lost ₹581.8 crore.[^1] Lenskart earned ₹9,002 crore of revenue at a 19.9% EBITDA margin (operating profit before interest, tax and the wearing out of assets, as a share of revenue).[^2]
 - **The fight now:** speed and owning the customer. Myntra, Nykaa and Ajio are adding quick delivery, while brands such as Honasa and Lenskart push their own stores.
 - **Say in an interview:** returns decide who earns a margin. A company that owns the product or the store keeps more of each sale than one that rents traffic for other people's goods. Ads pay a marketplace well, but each extra ad slot costs some trust.
 - **Anchors:** Myntra, Nykaa, Lenskart, Honasa (the owner of Mamaearth) and boAt. General marketplaces are in the [e-commerce](#i03-ecommerce-marketplaces) brief, 10-minute delivery in [quick commerce](#i04-quick-commerce-grocery) and earbuds and watches in [devices and wearables](#i21-devices-hardware-wearables).
@@ -51,7 +51,7 @@ steps:
 |---|---|---|
 | Marketplace commission | Seller or brand | Myntra: ₹2,657 crore in FY26, 50.7% of operating revenue.[^1] Some new D2C brands now pay none[^3] |
 | Advertising | Brand | Myntra: ₹1,236 crore in FY26, up 35.2%[^1] |
-| Logistics and shipping | Seller | Myntra: ₹1,119 crore in FY26, down 53.2%, reason not given <span class="badge unconfirmed">Unconfirmed</span>[^1] |
+| Logistics and shipping | Seller | Myntra: ₹1,119 crore in FY26, down 53.2%, reason not given[^1] |
 | Retail margin on stock it owns | Shopper | Nykaa: gross margin (what is left after paying for the goods) about 45.9% in April to June 2026[^4] |
 | Margin on its own product | Shopper | Lenskart: 70.3% product margin in April to June 2026[^5] |
 | Paid membership | Shopper | Lenskart Gold: ₹500 a year, ₹199.5 crore of fees in FY26[^6][^2] |
@@ -69,19 +69,19 @@ Also separate GMV (gross merchandise value, everything sold at full value) from 
 | [Lenskart](#i06-fashion-beauty-d2c-companies~lenskart) | Makes eyewear and sells it in its own stores | 3,459 stores, Jun 2026[^10] | Free eye test leads to the sale; keeps the factory margin | India net promoter score (how willing customers are to recommend) slipped from 79.8 to 77.6[^10] |
 | Honasa | Beauty brands sold online and in shops | ₹2,391.9 crore operating revenue, FY26[^11] | Gross margin near 70%[^12] | Ads took 31.8% of revenue, Apr to Jun 2026[^13] |
 | [boAt](#i06-fashion-beauty-d2c-companies~boat) | Brands audio and watches that partners build | ₹2,931 crore revenue, FY26, down about 5%[^14][^15] | 29.2% of India wearables shipments, 2025[^16][^17] | Thin margin, and switching costs buyers almost nothing |
-| Zudio ([Trent](#i06-fashion-beauty-d2c-companies~short-cards)) | Low-price own labels in small stores | Past 1,000 stores, Oct 2026[^18] | The price anchor for budget fashion | Growth is store-led; same-store growth not in the source <span class="badge unconfirmed">Unconfirmed</span> |
+| Zudio ([Trent](#i06-fashion-beauty-d2c-companies~short-cards)) | Low-price own labels in small stores | Past 1,000 stores, Oct 2026[^18] | The price anchor for budget fashion | Growth is store-led; same-store growth not in the source |
 | [Ajio](#i06-fashion-beauty-d2c-companies~short-cards) (Reliance) | Fashion marketplace plus Reliance's own labels | 3.3 million options, Jul to Sep 2026[^19] | Reliance stores and capital | No disclosed Ajio sales or margin |
 
 Full breakdowns: [Myntra](#i06-fashion-beauty-d2c-companies~myntra), [Nykaa](#i06-fashion-beauty-d2c-companies~nykaa), [Lenskart](#i06-fashion-beauty-d2c-companies~lenskart), [boAt](#i06-fashion-beauty-d2c-companies~boat) and [Mamaearth](#i06-fashion-beauty-d2c-companies~mamaearth-honasa). [Short cards](#i06-fashion-beauty-d2c-companies~short-cards) for 11 more.
 
 ## What PMs here worry about
 
-- **Returns.** Trade estimates put online apparel returns at 25% to 40%, with no filing behind them.[^20] <span class="badge unconfirmed">Unconfirmed</span> Myntra has tried charging repeat returners, with a ₹199 to ₹299 fee in 2023.[^21]
+- **Returns.** Trade estimates put online apparel returns at 25% to 40%, with no filing behind them.[^20] Myntra has tried charging repeat returners, with a ₹199 to ₹299 fee in 2023.[^21]
 - **COD refusals.** RTO (return to origin, when the parcel comes back undelivered) was about 26% for COD orders against under 2% for prepaid in FY25, on a software vendor's data.[^22]
 - **Stock accuracy.** Quick fashion often holds one or two units of each size, so a stale stock feed means a cancelled order.[^23]
 - **Speed that pays.** Myntra's quick service, M-Now, had more than 80 dark stores by late 2025 and about 10% of orders where it was live, a second-hand figure.[^24] Faster delivery does nothing to stop a return.
 - **Ad load.** Myntra's ad line grew 35.2% in FY26.[^1] More sponsored slots mean money now and weaker search later.
-- **Trust and rules.** The advertising self-regulator, ASCI, flagged over 500 beauty and personal care brands from 2025 to January 2026.[^25] Platforms selling imported goods have needed a country-of-origin filter since 1 July 2026.[^26] Tighter rules on dark patterns (screen tricks that push you to pay or buy) start 1 January 2027, on a single secondary source.[^27] <span class="badge unconfirmed">Unconfirmed</span>
+- **Trust and rules.** The advertising self-regulator, ASCI, flagged over 500 beauty and personal care brands from 2025 to January 2026.[^25] Platforms selling imported goods have needed a country-of-origin filter since 1 July 2026.[^26] Tighter rules on dark patterns (screen tricks that push you to pay or buy) start 1 January 2027, on a single secondary source.[^27]
 
 ## Metrics that matter
 
@@ -144,7 +144,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 27 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 5 items in this module
 As of: 5 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

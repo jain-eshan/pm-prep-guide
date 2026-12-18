@@ -20,7 +20,7 @@ tags: [industry-playbook, data-and-enterprise-ai]
 Part of the [Data, analytics and enterprise AI](#i13-data-analytics-enterprise-ai) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -36,14 +36,14 @@ Figures are the latest found as of 11 Nov 2026. Snowflake's Q3 FY27 results are 
 | ThoughtSpot | Conversational BI Leader | per seat and consumption | 35+ customers over $1M ARR (company)[^9] | No ARR or funding found | 1 Jul 2026: Gartner Leader, Spotter agents |
 | Fractal | Indian listed AI services firm | project and licence fees | Q2 profit up 139%[^10] | Shares about 21% under issue price (calculated) | 4 Nov 2026: Q2 FY27 results |
 | Sarvam | Indian sovereign AI model maker | API, enterprise contracts | HCLTech-led $300M round[^11] | No revenue disclosed | 15 Jun 2026: Series B at $1.5B |
-| OpenAI | Largest consumer-plus-API lab | tokens, seats | About $50B run rate[^12] | Share 31% of API spend[^7] | Reported new round near $1.25T[^13] <span class="badge unconfirmed">Unconfirmed</span> |
+| OpenAI | Largest consumer-plus-API lab | tokens, seats | About $50B run rate[^12] | Share 31% of API spend[^7] | Reported new round near $1.25T[^13] |
 | Anthropic | Enterprise API leader | tokens, seats | 55% of API spend (Menlo link above) | Outages in March and Oct 2026[^14] | 28 May 2026: $65B at $965B[^15] |
 | Snowflake | Warehouse turned AI data cloud | consumption | Net retention 126%[^16] | Bill shock, Databricks pressure | 2 Sep 2026: product revenue $1.49B, up 37% |
 | Databricks | Lakehouse and AI platform | consumption | Over $7B run rate, up 80%+[^17] | Private, valuation near 27x run rate (calculated) | 13 Aug 2026: $5B at $190B |
 | Palantir | Ontology and AI platform for operations | contracts, bootcamps | Revenue $2.31B, up 96%[^18] | US commercial contract value up only 11%[^19] | 2 Nov 2026: Q3 results |
 | Glean | Work search and agents | seats plus usage | About $300M ARR[^20] | Competes with Copilot ([B2B SaaS](#i11-b2b-saas-collaboration-crm)) | 2026: $7.2B valuation (same source) |
 | Amplitude | Product analytics | subscription | ARR $431M, up 24%[^21] | Still GAAP loss | 4 Nov 2026: Q3 results |
-| Mixpanel | Product analytics | usage-based plans | No 2026 figure found <span class="badge unconfirmed">Unconfirmed</span> | Not checked | Not checked |
+| Mixpanel | Product analytics | usage-based plans | No 2026 figure found | Not checked | Not checked |
 | dbt and Fivetran | Data pipeline merger | subscriptions, open source | 100,000+ data teams[^22] | No ARR disclosed | 1 Jun 2026: merger complete |
 | Hugging Face | Open model hub | cloud, subscriptions | About $150M run rate[^23] | Under a chip vendor if deal closes | 2 Sep 2026: Nvidia deal agreed, reported |
 | Scale AI | Data labelling | per project | $29B valuation, 2025[^24] | Lost lab customers after Meta stake | Jun 2025: Meta stake, no newer move found |
@@ -69,7 +69,7 @@ Figures are the latest found as of 11 Nov 2026. Snowflake's Q3 FY27 results are 
 
 **How it makes money.** Customers buy credits for compute and pay separately for storage and data transfer. Product revenue is recognised on consumption, not on contract length, and customers may exceed or roll over capacity[^26]. Editions (Standard, Enterprise, Business Critical) carry different credit prices, and prepaid capacity earns a discount[^27]. Management lists AI credit pricing and Iceberg tables as pricing choices that can move consumption[^16].
 
-**Users and jobs.** Data engineers load and transform data. Analysts query it. Data scientists and app builders now add AI functions. CFOs and CIOs buy and then argue about the bill. India: Indian GCCs and banks are plausible buyers <span class="badge unconfirmed">Unconfirmed</span>; the Snowflake sources checked do not describe an India business.
+**Users and jobs.** Data engineers load and transform data. Analysts query it. Data scientists and app builders now add AI functions. CFOs and CIOs buy and then argue about the bill. India: Indian GCCs and banks are plausible buyers; the Snowflake sources checked do not describe an India business.
 
 **Core loop and flows.**
 
@@ -89,7 +89,7 @@ steps:
 
 ::: depth title="Recent moves (dated detail, open when you need the news)"
 **Recent moves.**
-- 2 Sep 2026: FQ2 results; CoCo passed 9,100 accounts and CoWork reached 5,800 (names not defined in the release <span class="badge unconfirmed">Unconfirmed</span>), and Cortex AI Gateway added through the Natoma deal[^16].
+- 2 Sep 2026: FQ2 results; CoCo passed 9,100 accounts and CoWork reached 5,800 (names not defined in the release), and Cortex AI Gateway added through the Natoma deal[^16].
 - 2 Jun 2026: ThoughtSpot integrated with Snowflake Cortex AI and Semantic Views[^28].
 - 8 Jan 2026: agreed to buy Observe, an observability company built on Snowflake, reportedly near $1B; closing not confirmed in what the research opened[^29][^30].
 - Jun 2025: Crunchy Data (Postgres) deal, about $250M, and Openflow data integration on Apache NiFi[^31][^32].
@@ -152,7 +152,7 @@ steps:
 - 24 Sep 2026: bought Row Zero, a live spreadsheet for humans and agents, to give Genie a spreadsheet view[^37].
 - 13 Aug 2026: $5B round at $190B; CEO said an IPO is planned but markets would be a distraction, and in June said it was "a terrible year to go public"; no S-1 seen as of 21 Oct 2026[^34].
 - 9 Feb 2026: $5.4B run-rate, about $5B equity at $134B plus $2B debt capacity[^35].
-- 3 Feb 2026: Lakebase generally available on AWS, beta on Azure[^38]. The Neon deal behind it was reportedly $1B[^39] <span class="badge unconfirmed">Unconfirmed</span>.
+- 3 Feb 2026: Lakebase generally available on AWS, beta on Azure[^38]. The Neon deal behind it was reportedly $1B[^39].
 :::
 
 **Where it leaks.** Pricing is hard to forecast, since cost depends on cluster choice and idle time, and finance teams complain about it (general pattern, not measured here). Genie and text-to-SQL can return a wrong number with a confident tone when metric definitions are loose. Mid-size firms without platform engineers struggle to set it up and are hurt most. Microsoft invested in the round[^35].
@@ -179,9 +179,9 @@ steps:
 
 | Metric | Figure | As of | Source |
 |---|---|---|---|
-| Revenue | undisclosed; third-party guess of $250M to $500M <span class="badge unconfirmed">Unconfirmed</span> | Oct 2026 |[^40] |
-| Funding raised | about $664M per one data site <span class="badge unconfirmed">Unconfirmed</span> | Oct 2026 |[^40] |
-| Last priced round | Series F, $100M, valuation $4.2B | listed by Wikipedia, year unclear <span class="badge unconfirmed">Unconfirmed</span> |[^41] |
+| Revenue | undisclosed; third-party guess of $250M to $500M | Oct 2026 |[^40] |
+| Funding raised | about $664M per one data site | Oct 2026 |[^40] |
+| Last priced round | Series F, $100M, valuation $4.2B | listed by Wikipedia, year unclear |[^41] |
 | Reach | 40% of the Fortune 25 | 28 Oct 2025 |[^42] |
 | Spotter use | over 52% of customers active | 28 Oct 2025 |[^42] |
 | Pro plan | $50 per user per month, 25 Spotter queries per user | Nov 2026 |[^43] |
@@ -377,9 +377,9 @@ steps:
 | Vendor benchmark: cost per query | $0.58 for Glean against $2.98 for Claude Cowork (vendor claim) | 26 Aug 2026 |[^70] |
 | Sacra ARR estimate | $208M at end 2025 | 2026 |[^71] |
 
-The research could not confirm a 2026 funding round. One deal site lists a $768M round on 29 Aug 2026, but another tracker shows $768.2M as total raised across six rounds, so treat it as a mislabel <span class="badge unconfirmed">Unconfirmed</span>[^72]. TechCrunch also warns the $300M is partly an annualised run rate, since consumption revenue does not strictly recur.
+The research could not confirm a 2026 funding round. One deal site lists a $768M round on 29 Aug 2026, but another tracker shows $768.2M as total raised across six rounds, so treat it as a mislabel[^72]. TechCrunch also warns the $300M is partly an annualised run rate, since consumption revenue does not strictly recur.
 
-**How it makes money.** Two models: pure consumption, or a hybrid of a fixed monthly fee for active users plus usage fees for model consumption[^68]. Third-party estimates put seats near $50 to $75 a month with minimums around 100 seats <span class="badge unconfirmed">Unconfirmed</span>[^73]. Rivals list Microsoft 365 Copilot at $30 a user a month and Gemini Enterprise from $21[^74].
+**How it makes money.** Two models: pure consumption, or a hybrid of a fixed monthly fee for active users plus usage fees for model consumption[^68]. Third-party estimates put seats near $50 to $75 a month with minimums around 100 seats[^73]. Rivals list Microsoft 365 Copilot at $30 a user a month and Gemini Enterprise from $21[^74].
 
 **Users and jobs.** An employee finds the latest policy or contract. A support rep drafts a reply from past tickets. A CIO wants one governed AI layer. Swiggy's CTO is cited as saving nearly two hours per employee per day, a customer claim[^75].
 
@@ -439,7 +439,7 @@ steps:
 | Azure, Foundry | Azure up 48%; over 120,000 Foundry customers | Q1 FY27 |[^2] |
 | Google Cloud | $30.7B, up 103%; first-party models at about 32B tokens a minute | Q3 2026 |[^6][^79] |
 
-Anthropic's valuation is about 15 times its July run rate (calculated). OpenAI's run rate is disputed: a $70B year-end target is reported, and the FT is said to put current revenue about $20B below it <span class="badge unconfirmed">Unconfirmed</span>. Anthropic and OpenAI together now take 86% of API spend[^7].
+Anthropic's valuation is about 15 times its July run rate (calculated). OpenAI's run rate is disputed: a $70B year-end target is reported, and the FT is said to put current revenue about $20B below it. Anthropic and OpenAI together now take 86% of API spend[^7].
 
 **How it makes money.** Tokens are the meter, input and output priced per million. Menlo lists Claude Opus 5.5 at $4 input and $20 output, and GPT-6 Astra at $10 and $60[^7]. Azure lists Astra at $10 and $50, Sol at $2 and $10, and Luna at $0.10 and $0.50, with data-zone rates about 10% above global[^80]. The two Astra output prices disagree, so quote both with their dates. Seats are the second meter: OpenAI lists business seats at $20 to $25 standard and $100 to $125 premium, and reports over 50% of revenue from enterprise[^78].
 
@@ -449,7 +449,7 @@ Anthropic's valuation is about 15 times its July run rate (calculated). OpenAI's
 |---|---|---|---|---|---|
 | Models | GPT-6 Astra, Sol, Luna | Opus 5, Sonnet 5, Haiku 4.5 | Claude, OpenAI GPT-6 Astra and Sol, open models | OpenAI models, 28 global regions for GPT-6[^80] | Gemini 4[^79] |
 | Meter | tokens, seats, usage-based agents | tokens, seats | tokens, throughput commitments | tokens, Provisioned Throughput | tokens |
-| Residency, India | not confirmed in sources read <span class="badge unconfirmed">Unconfirmed</span> | India in-country only via Bedrock so far <span class="badge unconfirmed">Unconfirmed</span> | Mumbai and Hyderabad geographic inference, 29 Sep 2026[^5] | Hyderabad region live 21 Sep 2026, Foundry "in the coming months"[^3] | not checked <span class="badge unconfirmed">Unconfirmed</span> |
+| Residency, India | not confirmed in sources read | India in-country only via Bedrock so far | Mumbai and Hyderabad geographic inference, 29 Sep 2026[^5] | Hyderabad region live 21 Sep 2026, Foundry "in the coming months"[^3] | not checked |
 | Retention, indemnity | no training on API data by default; Copyright Shield[^81] | no training by default; indemnity negotiable on enterprise terms (same source) | Bedrock stores no inputs or outputs by default (Bedrock post above) | no-training default (terms source) | indemnity for some generative features (terms source) |
 | Agents, MCP | Codex, agent apps | Claude Code; MCP originated here | AgentCore, a managed agent service[^82] | Foundry production agents | Gemini agentic features |
 
@@ -514,7 +514,6 @@ steps:
 Built on:
 - ISB BTC Handbook 2026
 Cited: 80 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 14 items in this module
 As of: 12 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

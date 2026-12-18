@@ -20,7 +20,7 @@ tags: [industry-playbook, ad-tech-and-martech]
 Part of the [Ad tech and martech](#i15-adtech-martech) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Question bank
@@ -355,7 +355,7 @@ No model answers. Each entry gives the way in and the idea that breaks the quest
 
 **Drill 3, RCA, 10 minutes.** Aman, 26, is the growth manager at a Bengaluru fintech on CleverTap. Push click rate fell 20% in the week after the October release, and his team has just added more reminders. Diagnose it. Android is 94% of India installs.[^40] List the cuts you ask for, in order, then the fix, the metric and the guardrail.
 
-**Drill 4, strategy, 10 minutes.** You are the PM at The Trade Desk. Ritu, 41, heads programmatic at a Mumbai agency that puts about Rs 40 crore a year through you (assumption). Amazon's DSP quotes about 1%. Do you cut the fee, defend it with product, or both? The Trade Desk's revenue fell 0.5% to $736M, Q4 is guided at least $755M (about 11% below a year ago, calculated) and retention is above 95%.[^41][^42] Needham puts the fee gap at 12% to 15% against about 1%.[^43] <span class="badge unconfirmed">Unconfirmed</span> Give a stance in two lines, the number you watch and what would change your mind.
+**Drill 4, strategy, 10 minutes.** You are the PM at The Trade Desk. Ritu, 41, heads programmatic at a Mumbai agency that puts about Rs 40 crore a year through you (assumption). Amazon's DSP quotes about 1%. Do you cut the fee, defend it with product, or both? The Trade Desk's revenue fell 0.5% to $736M, Q4 is guided at least $755M (about 11% below a year ago, calculated) and retention is above 95%.[^41][^42] Needham puts the fee gap at 12% to 15% against about 1%.[^43] Give a stance in two lines, the number you watch and what would change your mind.
 
 **Cross-apply A, with [quick commerce](#i04-quick-commerce-grocery) and [food delivery](#i05-food-delivery-restaurants), 10 minutes.** You are the PM for ads on a quick-commerce app. Sneha, 28, orders groceries in Hyderabad and sees an ad from a credit card and a trading app on the order-tracking screen. Should the app sell slots to banks and other non-endemic advertisers, and how do you size the line? Quick-commerce ads were about Rs 4,000 crore in 2025 and about Rs 6,000 crore in 2026.[^44] A former Zepto executive put non-endemic ads (brands that do not sell on the app) at 8 to 15% of ad revenue, and Elara counts Rs 3,000 to 3,500 crore across the top three (single source, The Ken, Mar 2025).[^45] Name the metric and the guardrail.
 
@@ -414,7 +414,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 69 web sources, 0 podcast moments, 1 subscriber article (all in the footnotes)
-Unconfirmed: 1 item in this module
 As of: 14 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

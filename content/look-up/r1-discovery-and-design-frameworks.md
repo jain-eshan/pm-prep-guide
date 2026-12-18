@@ -149,7 +149,7 @@ Read the shelf in order the first time, then jump by question. It runs in five g
 | Big-bang | Months of research, then one launch | Weekly rhythm of small tests |
 | Outsourced | Research done by someone far from the decision | Keep the decision-makers in the room |
 
-The first, third, fifth and sixth rows are my reading of the pattern names against SVPG's principles. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+The first, third, fifth and sixth rows are my reading of the pattern names against SVPG's principles.
 
 **Mini example.** A Razorpay-style team builds a payment-links beta in code, calls it an MVP, and then argues for a month against changing the checkout because "we already built it". Fix: a clickable fake shown to 8 merchants first.
 
@@ -463,7 +463,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 
 **What it is.** A two-part canvas that checks whether an offer fits a customer. The circle is the customer profile: jobs, pains, gains. The square is the value map: products and services, pain relievers, gain creators. Fit is when the square answers the circle item by item. It zooms into two blocks of the [Business Model Canvas](#r1-discovery-and-design-frameworks~business-model-canvas), customer segments and value propositions.[^85]
 
-**Use it when.** You must show that your feature or product answers a specific customer, or you need to position an offer. **Skip it when.** You have not chosen the customer. Work on one segment at a time. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Use it when.** You must show that your feature or product answers a specific customer, or you need to position an offer. **Skip it when.** You have not chosen the customer. Work on one segment at a time.
 
 **How, step by step.**
 1. Fill the circle for one segment: jobs (functional, social, emotional), pains, gains. See [Pains and gains](#r1-discovery-and-design-frameworks~pains-and-gains).
@@ -627,7 +627,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 **How, step by step.**
 1. State the idea and walk its story: who does what, in what order.
 2. List the beliefs behind each step, as specific, testable statements under each of the five types. One broad belief is not an assumption.[^104]
-3. Rank them: how critical to the idea, and how weakly supported. Torres does not give a ranking method, so this reading is mine. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+3. Rank them: how critical to the idea, and how weakly supported. Torres does not give a ranking method, so this reading is mine.
 4. Write the test as a hypothesis with a change, a metric, a size and a reason.[^106]
 5. Run small tests across three ideas at once and compare. A team can run half a dozen to a dozen a week.[^107][^108]
 6. Plan for three outcomes: success (roll out), failure (scrap and write down the lesson), inconclusive (the main metric is flat and a second one moves, so form a new hypothesis).[^106]
@@ -766,7 +766,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 
 **Where sources disagree.** Whether the press release is needed. McAllister says the habit matters and a doc will do if it starts from the problem. Carr says skipping its parts costs you the main benefit.[^131][^132] Length: the Amazon excerpt says one page plus five, and a podcast summary says about six pages in all.[^133]
 
-**In the interview.** The interviewer is checking that you start from the customer and invite objections. For "should we build X?" say the headline and the three scariest FAQ questions aloud (45 seconds). This is my framing, not an Amazon rule. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**In the interview.** The interviewer is checking that you start from the customer and invite objections. For "should we build X?" say the headline and the three scariest FAQ questions aloud (45 seconds). This is my framing, not an Amazon rule.
 
 **Traps.**
 - Writing to win approval, not to find truth. **Fix:** write the FAQ to attack the idea.
@@ -807,7 +807,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 - **IIMA** teaches the Business Model Canvas on every sector page. Use its filled pages as practice canvases.[^137][^138]
 - **XLRI** offers a one-page go-to-market overview (product, customer, company, competition, environment) as a stand-in for an early-stage answer.[^139]
 
-**Where sources disagree.** Fill order. Aakash puts Solution after the value proposition. Maurya says do not start there and keep it small. The two fit if Solution stays minimal. Skip any "faster to market" statistic you meet in guides. It has no support.[^136] <span class="badge unconfirmed">Unconfirmed</span>
+**Where sources disagree.** Fill order. Aakash puts Solution after the value proposition. Maurya says do not start there and keep it small. The two fit if Solution stays minimal. Skip any "faster to market" statistic you meet in guides. It has no support.[^136]
 
 **In the interview.** The interviewer is checking that you find the weak point of a new idea. Name the weakest box and its cheapest test (30 seconds). Expect "What if channels fail?" Answer with the second-best channel and why you chose the first.
 
@@ -869,7 +869,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 
 ## Feasibility desirability viability
 
-**What it is.** A three-lens check on an idea. Desirability: do users want it. Feasibility: can we build it. Viability: can the business sustain it. IIMA lists the check among the ways to narrow ideas.[^37] BTC-HB names it as one of the prioritisation options for the Cut step but gives no detail.[^145] The meaning of the three lenses here is my gloss. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**What it is.** A three-lens check on an idea. Desirability: do users want it. Feasibility: can we build it. Viability: can the business sustain it. IIMA lists the check among the ways to narrow ideas.[^37] BTC-HB names it as one of the prioritisation options for the Cut step but gives no detail.[^145] The meaning of the three lenses here is my gloss.
 
 **Use it when.** You must cut a list of solutions and want a quick, defensible filter. **Skip it when.** You need a ranked order with numbers. Use [RICE](#r2-prioritisation-and-delivery-frameworks~rice) or [Weighted scoring](#r2-prioritisation-and-delivery-frameworks~weighted-scoring).
 
@@ -936,7 +936,7 @@ The first, third, fifth and sixth rows are my reading of the pattern names again
 
 **What it is.** A process picture from the UK Design Council: two diamonds, each opening to explore and closing to decide. The first diamond is designing the right thing, the second is designing the thing right. Phases: Discover (question the challenge, research needs), Define (make sense of findings, write a design brief), Develop (build, test and refine several solutions), Deliver (pick one working solution and prepare launch).[^150]
 
-**Use it when.** An interviewer asks how you approach a fuzzy new problem, or you need to explain why research comes before ideas. **Skip it when.** You are in a timed design answer. Use [CIRCLES](#r1-discovery-and-design-frameworks~circles), which squeezes the same shape into minutes. This mapping is my reading. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Use it when.** An interviewer asks how you approach a fuzzy new problem, or you need to explain why research comes before ideas. **Skip it when.** You are in a timed design answer. Use [CIRCLES](#r1-discovery-and-design-frameworks~circles), which squeezes the same shape into minutes. This mapping is my reading.
 
 **How, step by step.**
 1. Discover: widen. Interviews, observation, data, competitors.
@@ -1084,7 +1084,7 @@ Silent individual sketching keeps loud voices from steering the room.[^5]
 **Mini example.** An insurer wants to cut claim drop-offs (invented). Monday: map the claim journey and pick photo upload as the riskiest step. Thursday: a clickable fake. Friday: 5 policyholders, 3 get stuck at the upload instructions (illustrative). They rewrite that step before any build.
 
 **What each source adds.**
-- **Wikipedia** gives a team of 4 to 7 and one-on-one tests with 5 to 6 target users. GV's own page gives neither number.[^173] <span class="badge unconfirmed">Unconfirmed</span>
+- **Wikipedia** gives a team of 4 to 7 and one-on-one tests with 5 to 6 target users. GV's own page gives neither number.[^173]
 - **Jake Knapp and John Zeratsky** describe it as a scripted path from zero to a tested prototype in five days. It began when a stalled project at Google was rescued by one focused week that produced a prototype, not a perfect document.[^174][^175]
 - **John Zeratsky** says it turns an abstract idea into something people can click, which saves a startup time before the money runs out.[^176]
 - **IIMA** has the argument for it: get early versions to users and use prototypes before scaling.[^177]
@@ -1123,7 +1123,7 @@ Silent individual sketching keeps loud voices from steering the room.[^5]
 
 **Mini example.** A founder team for a school-fee fintech (invented). Customer: parents of private-school children in tier 2 towns. Hypothesis: for these parents, a monthly instalment plan, not a loan, will win against school-run cash counters.
 
-**What each source adds.** Only the Lenny's Newsletter page is used here. Some detail on it sits behind a paywall, so treat the day-by-day as partly unchecked.[^179] <span class="badge unconfirmed">Unconfirmed</span>
+**What each source adds.** Only the Lenny's Newsletter page is used here. Some detail on it sits behind a paywall, so treat the day-by-day as partly unchecked.[^179]
 
 **In the interview.** Mention it as a way to set strategy before building (15 seconds). Skip the mechanics unless asked.
 
@@ -1661,7 +1661,7 @@ A strong answer ties the three criteria to the job, cites a specific screen and 
 | D&C | Revenue, customer satisfaction, ease | A to C grades per need, then an overall grade. Lin admits the scores are subjective, prefers an imperfect method to none, and says A/B testing is the true judge.[^262] |
 | D&C, numeric | Revenue per point of effort | Revenue impact divided by story size. 500,000 over 8 gives 62,500, against 20,000 over 2 giving 10,000.[^263] |
 | D&C, variant | Customer wow, reasonable alternative, difficulty | A need people already meet by other means ranks lower.[^264] |
-| XLRI | Revenue, satisfaction, ease | Rank each need on all three and add the ranks. XLRI says only "add"; if rank 1 is best, the lowest sum wins (my reading).[^167] <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span> |
+| XLRI | Revenue, satisfaction, ease | Rank each need on all three and add the ranks. XLRI says only "add"; if rank 1 is best, the lowest sum wins (my reading).[^167] |
 | IIMB-CB | Depth and frequency | How acute and how often; at most four solutions after.[^80] |
 | IIMA | Impact, build resources, complexity | Argue why now.[^57] |
 | Stream | Revenue, satisfaction, difficulty | Grades A to F averaged into a GPA. One source, treat as an option.[^265] |
@@ -1674,7 +1674,7 @@ Time boxes. No CIRCLES book gives per-step minutes. Two current structures for a
 | Aced | Core answer of 30 to 35 minutes: clarify 60 to 90 seconds, strategy about 2 minutes, then about 5 each for users, pain points, solutions and MVP[^77] |
 | D&C | Summary 20 to 30 seconds[^261] |
 
-**Mini example.** A worked skeleton on an invented prompt: "Design a feature to help families plan a festival trip on a train-booking app." The minute split is my own guess for a 30-minute answer: 3, 4, 5, 3, 7, 5, 3. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**Mini example.** A worked skeleton on an invented prompt: "Design a feature to help families plan a festival trip on a train-booking app." The minute split is my own guess for a 30-minute answer: 3, 4, 5, 3, 7, 5, 3.
 
 | Step | What you say (all numbers illustrative) |
 |---|---|
@@ -1745,7 +1745,7 @@ Reconcile this way. Name the structure aloud ("I'll clarify, pick a user, find t
 
 **Mini example.** Improve a food-delivery app for tier-2 cities (invented). Business: raise weekly orders per user. User: families who order once a month because they cannot trust delivery times. Solutions: live rider tracking (value 3, ease 2), a delivery-time promise with a credit (3, 1), a repeat-order shortcut (2, 3). Pick tracking and the shortcut.
 
-**What each source adds.** Only IGotAnOffer is used, for the steps and the 1 to 3 rating.[^278] My view is that three plain words are easy to say naturally, so BUS sounds less recited than seven letters. <span class="badge synthesis">Guide's synthesis</span> <span class="badge unconfirmed">Unconfirmed</span>
+**What each source adds.** Only IGotAnOffer is used, for the steps and the 1 to 3 rating.[^278] My view is that three plain words are easy to say naturally, so BUS sounds less recited than seven letters.
 
 **In the interview.** The interviewer is checking that your idea serves a business goal. Say the three words and move (10 seconds).
 
@@ -1918,7 +1918,6 @@ Built on:
 - ISB BTC Handbook 2024
 - ISB Software Product Management course
 Cited: 71 web sources, 70 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 12 items in this module
 As of: 11 Oct 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::

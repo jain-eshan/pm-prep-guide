@@ -20,8 +20,7 @@ tags: [industry-playbook, food-delivery]
 Part of the [Food delivery and restaurants](#i05-food-delivery-restaurants) brief.
 
 ::: banner
-Researched Oct to Nov 2026 from public sources. Numbers move; open the linked source before you quote one in an interview.
-Some numbers on this page are marked Unconfirmed: no source has backed them yet.
+Researched Oct to Nov 2026 from public sources.
 :::
 
 ## Players at a glance {ref}
@@ -254,7 +253,7 @@ Q3 2026 results were not out on 3 Nov 2026.[^35]
 
 **Rapido Ownly.** Rapido's restaurant delivery app, with zero commission and zero listing fees for restaurants; revenue is a flat customer fee of about ₹30 plus GST, and it claims prices about 15% below the incumbents. It moved from a pilot (August 2025) to citywide in Bengaluru (3 March 2026), claims close to 10% there and 25,000 restaurants by August 2026.[^5][^41][^7] Leak: Bengaluru only, claims unaudited. Matters: it makes commission the central fight.
 
-**Dineout and EazyDiner.** Table booking and dining deals. Swiggy's Dineout is the one with numbers (GOV ₹1,508 crore, 66,000 restaurants, adjusted EBITDA positive seven quarters).[^3] A search turned up no 2026 EazyDiner figures <span class="badge unconfirmed">Unconfirmed</span>. Leak: discount dependence. Matters: District and Dineout are the platforms' answer to the saturating delivery market. BTC reports a Dineout metrics question and a Swiggy table-booking launch case.[^42][^43]
+**Dineout and EazyDiner.** Table booking and dining deals. Swiggy's Dineout is the one with numbers (GOV ₹1,508 crore, 66,000 restaurants, adjusted EBITDA positive seven quarters).[^3] A search turned up no 2026 EazyDiner figures. Leak: discount dependence. Matters: District and Dineout are the platforms' answer to the saturating delivery market. BTC reports a Dineout metrics question and a Swiggy table-booking launch case.[^42][^43]
 
 **ONDC food.** The open network lets any buyer app list any seller, with commission near 10% in Flipkart's Bengaluru pilot against 24 to 25% for incumbents. Eternal's letter says ONDC has struggled with food delivery.[^7][^2] Leak: poor reliability and thin demand. Matters: a pricing lever for restaurants.
 
@@ -262,13 +261,13 @@ Q3 2026 results were not out on 3 Nov 2026.[^35]
 
 **McDonald's (Westlife).** Q2 FY27 revenue ₹747 crore (+16%), same-store growth 10.1%, digital over 75% of sales, 492 restaurants in 80 cities.[^9] Globally nearly 210 million 90-day active loyalty users at end 2025, with a goal of 250 million by 2027.[^46] Leak: delivery share undisclosed. Matters: loyalty beats aggregator as a channel.
 
-**Starbucks.** FY26 global comparable sales +7.2% in Q4 (ticket +5.2%, transactions +1.8%), full-year revenue $37.9 billion, 41,607 stores; China retail became a licensed JV.[^10] BTC reports a guesstimate on India coffee sales.[^27] Leak: India figures and rewards counts not found <span class="badge unconfirmed">Unconfirmed</span>. Matters: mobile ordering as a restaurant channel.
+**Starbucks.** FY26 global comparable sales +7.2% in Q4 (ticket +5.2%, transactions +1.8%), full-year revenue $37.9 billion, 41,607 stores; China retail became a licensed JV.[^10] BTC reports a guesstimate on India coffee sales.[^27] Leak: India figures and rewards counts not found. Matters: mobile ordering as a restaurant channel.
 
 **Deliveroo.** UK delivery firm bought by DoorDash at 180p a share (about £2.9 billion, $3.9 billion), closed 2 October 2025; contributed $365 million of Q3 2026 revenue.[^47][^11][^28] Leak: UK margins. Matters: shows who buys when growth slows.
 
 **Rebel Foods.** Cloud-kitchen operator (Faasos, Behrouz Biryani and 45+ brands). FY26 operating revenue ₹1,951.6 crore (+20.7%), net loss ₹281.8 crore, EBITDA loss ₹62.4 crore; IPO reportedly eyed, not confirmed.[^12] Leak: still loss-making. Matters: the cloud kitchen is the platform's most dependent merchant.
 
-**Chai Point.** Tea chain with stores and office delivery. A search turned up no verified 2026 figures <span class="badge unconfirmed">Unconfirmed</span>. Matters: office-hours demand, a segment platforms chase; included only to keep the list complete.
+**Chai Point.** Tea chain with stores and office delivery. A search turned up no verified 2026 figures. Matters: office-hours demand, a segment platforms chase; included only to keep the list complete.
 
 **Toast.** US restaurant software. Q2 2026: about 180,000 locations (+22%), gross payment volume $60.7 billion, ARR $2.409 billion; Q3 2026 results were not out on 3 Nov 2026.[^13] Leak: take rate not disclosed. Matters: the POS is where the restaurant's online ordering starts; Petpooja is the Indian parallel ([HR tech and vertical SaaS](#i14-hr-tech-vertical-saas)).
 
@@ -279,7 +278,6 @@ Built on:
 - ISB BTC Handbook 2026
 - ISB BTC Handbook 2025
 Cited: 40 web sources, 0 podcast moments, 0 subscriber articles (all in the footnotes)
-Unconfirmed: 3 items in this module
 As of: 4 Nov 2026
 Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).
 :::
