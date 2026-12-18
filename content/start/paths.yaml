@@ -1,0 +1,107 @@
+# The 2, 6 and 12-week paths: the single source for the Start page tables and My plan.
+# Each week lists its records by id, in reading order, and one practice target.
+# A record is a page id, or a "choose" slot the reader fills in:
+#   weakest-types       the question types they scored 1 or 2 on the self-test
+#   target-industries   the industry brief for each company they are interviewing with
+#   any-industries      industry briefs that interest them
+# Score bands are totals of the ten self-test prompts, each scored 1 to 5.
+
+rules:
+  - "Any question type you scored 1 or 2 on the self-test comes first, whatever your path."
+  - "If your interview comes sooner than your path allows, use the two-week path anyway and start with the types you scored 1 or 2."
+
+paths:
+  - id: two-weeks
+    title: Two weeks
+    score: { min: 38, max: 50 }
+    suits: "You have the basics and an interview soon. Sharpen weak types and learn your companies' industries."
+    weeks:
+      - week: 1
+        records:
+          - choose: weakest-types
+          - b2-product-design
+          - b3-product-improvement
+          - b6-metrics
+          - b8-rca
+        practice: "Three prompts a day, scored"
+      - week: 2
+        records:
+          - choose: target-industries
+            example: i01-payments-upi
+          - b15-behavioural
+        practice: "A full mock every other day"
+
+  - id: six-weeks
+    title: Six weeks
+    score: { min: 25, max: 37 }
+    suits: "You can structure some answers but not all. Work through every question type once, with practice."
+    weeks:
+      - week: 1
+        records: [a1-pm-role-and-interviews, b1-product-sense, b2-product-design]
+        practice: "Two prompts a day"
+      - week: 2
+        records: [b3-product-improvement, b4-prioritisation, b5-execution-toolkit]
+        practice: "Two prompts a day"
+      - week: 3
+        records: [b6-metrics, b7-experimentation, b8-rca]
+        practice: "Two prompts a day, one mock"
+      - week: 4
+        records: [b9-strategy, b10-gtm, b11-pricing, b12-estimation]
+        practice: "Two prompts a day, one mock"
+      - week: 5
+        records: [b13-tech, b14-ai, b15-behavioural]
+        practice: "Your stories, told aloud and timed"
+      - week: 6
+        records:
+          - choose: target-industries
+        practice: "A mock every day, scored"
+
+  - id: twelve-weeks
+    title: Twelve weeks
+    score: { min: 10, max: 24 }
+    suits: "You are new to product. Build foundations first, then question types, then mocks."
+    weeks:
+      - week: 1
+        records: [a1-pm-role-and-interviews, r7-interview-answer-structures]
+        practice: "One prompt a day, out loud"
+      - week: 2
+        records: [a2-toolkit, r7-interview-answer-structures]
+        practice: "One prompt a day, out loud"
+      - week: 3
+        records: [b1-product-sense, b2-product-design, b3-product-improvement]
+        practice: "Two prompts a day, one mock a week"
+      - week: 4
+        records: [b4-prioritisation, b5-execution-toolkit]
+        practice: "Two prompts a day, one mock a week"
+      - week: 5
+        records: [b6-metrics, b7-experimentation, b8-rca]
+        practice: "Two prompts a day, one mock a week"
+      - week: 6
+        records: [b9-strategy, b10-gtm]
+        practice: "Two prompts a day, one mock a week"
+      - week: 7
+        records: [b11-pricing, b12-estimation]
+        practice: "Two prompts a day, one mock a week"
+      - week: 8
+        records: [b13-tech, b14-ai, b15-behavioural]
+        practice: "Two prompts a day, one mock a week"
+      - week: 9
+        records:
+          - t1-lab-integrations
+          - t2-lab-llm-rag
+          - t3-lab-evals
+          - choose: any-industries
+        practice: "Two prompts a day, one mock a week"
+      - week: 10
+        records:
+          - t4-lab-agents
+          - t5-lab-models
+          - t6-lab-data-ml
+          - choose: any-industries
+        practice: "Two prompts a day, one mock a week"
+      - week: 11
+        records: []
+        practice: "A mock every day, scored"
+      - week: 12
+        records: []
+        practice: "A mock every day, scored"

@@ -1,0 +1,32 @@
+{
+  "_readme": "Source registry for the public edition. scripts/lint.py checks page numbers against it. Titles, editions and owners only: no file paths. Cites use the printed page number; offset is the PDF page minus the printed page, for anyone holding a copy. Casebooks and handbooks are cited as plain text and never hosted.",
+  "on_request": "Casebooks and handbooks are not hosted here. [Ask for a copy through the contact section](/#contact).",
+  "books": {
+    "IIMA": {"title": "IIMA ProdMan PrepBook", "edition": "2025-26", "owner": "ProdMan Club, IIM Ahmedabad", "kind": "casebook", "short": "IIMA PrepBook", "offset": 0, "pages": 312},
+    "IIMB-S": {"title": "IIMB Sigma PM Casebook", "edition": "2025-26", "owner": "Sigma, IIM Bangalore", "kind": "casebook", "short": "IIMB Sigma casebook", "offset": 0, "pages": 120},
+    "IIMB-CB": {"title": "IIMB One Stop ConceptBook", "edition": "", "owner": "IIM Bangalore", "kind": "casebook", "short": "IIMB ConceptBook", "offset": 1, "pages": 89, "note": "cites use the printed 'N of 88' number"},
+    "BTC-CB": {"alias": "IIMB-CB"},
+    "IIMC": {"title": "IIMC PM Casebook", "edition": "2023-24", "owner": "PMTech, IIM Calcutta", "kind": "casebook", "short": "IIMC casebook", "offset": 0, "pages": 100},
+    "XLRI": {"title": "XLRI Prometheus PM Casebook", "edition": "2025", "owner": "Prometheus, XLRI", "kind": "casebook", "short": "XLRI casebook", "offset": 4, "pages": 229, "note": "cites use the printed footer number"},
+    "FMS": {"title": "FMS ProdSoc Product Casebook", "edition": "2025-26", "owner": "ProdSoc, FMS Delhi", "kind": "casebook", "short": "FMS casebook", "offset": 0, "pages": 173},
+    "GPM": {"title": "Google PM Strategy Q&A Series", "edition": "", "owner": "Ashish Gayakwar", "kind": "casebook", "short": "Google PM Q&A", "offset": 0, "pages": 98, "questions": 12},
+    "IIMA-C": {"title": "IIMA Consult Club Casebook", "edition": "2026-27", "owner": "Consult Club, IIM Ahmedabad", "kind": "casebook", "short": "IIMA consulting casebook", "offset": null, "pages": null, "note": "descriptive title; confirm against the cover; offset not verified"},
+    "IIMB-ICON": {"title": "IIMB ICON Consulting Casebook", "edition": "2026-27", "owner": "ICON, IIM Bangalore", "kind": "casebook", "short": "IIMB ICON casebook", "offset": null, "pages": null, "note": "descriptive title; confirm against the cover; offset not verified"},
+    "FMS-C": {"title": "FMS Consulting Club Casebook", "edition": "2026-27", "owner": "Consulting Club, FMS Delhi", "kind": "casebook", "short": "FMS consulting casebook", "offset": null, "pages": null, "note": "descriptive title; confirm against the cover; offset not verified"},
+    "BTC-HB": {"title": "ISB BTC Handbook", "edition": "2024", "owner": "Business Technology Club, ISB", "kind": "handbook", "short": "BTC Handbook 2024", "offset": 0, "pages": 142},
+    "BTC-HB25": {"title": "ISB BTC Handbook", "edition": "2025", "owner": "Business Technology Club, ISB", "kind": "handbook", "short": "BTC Handbook 2025", "offset": 0, "pages": 115},
+    "BTC-HB26": {"title": "ISB BTC Handbook", "edition": "2026", "owner": "Business Technology Club, ISB", "kind": "handbook", "short": "BTC Handbook 2026", "offset": 0, "pages": 191},
+    "BTC-CC": {"title": "ISB BTC session notes: winning product case competitions", "edition": "2026", "owner": "Business Technology Club, ISB", "kind": "handbook", "short": "BTC case-comp notes", "offset": 0, "pages": 10},
+    "D&C": {"title": "Decode and Conquer", "author": "Lewis C. Lin", "edition": "2nd edition", "owner": "Lewis C. Lin", "kind": "book", "short": "Decode and Conquer", "offset": 0, "pages": 218, "chapters": 16, "note": "commercial book: credit and link to buy, never host"}
+  },
+  "courses": {
+    "SWPM": {"title": "ISB Software Product Management course", "owner": "Indian School of Business", "note": "credit the course and its session number; never name who taught it"},
+    "Exponent": {"title": "Exponent's PM course (now Aced)", "owner": "Exponent, now Aced", "url": "https://www.aced.io/courses/pm", "url_checked": "16 Dec 2026"}
+  },
+  "podcasts": {
+    "Lenny": {"title": "Lenny's Podcast", "owner": "Lenny Rachitsky", "episodes": "build/lenny_yt.json"}
+  },
+  "kg": {"title": "The Product Management Knowledge Graph", "author": "Chandrashekhar V", "licence": "CC BY-NC-SA 4.0", "url": "https://claude.ai/artifact/DaCB7WDyyGY8f2FtCaqReZ"},
+  "aced": {"label": "Aced question", "source": "question-bank CSVs: each question's own Aced url"},
+  "subscriber_hosts": ["the-ken.com", "economist.com", "wsj.com", "ft.com", "bloomberg.com", "theinformation.com", "themorningcontext.com", "thearcweb.com", "economictimes.indiatimes.com/prime"]
+}

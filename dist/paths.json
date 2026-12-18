@@ -1,0 +1,511 @@
+{
+ "version": 1,
+ "source": "content/start/paths.yaml",
+ "paths": [
+  {
+   "id": "two-weeks",
+   "title": "Two weeks",
+   "score": {
+    "min": 38,
+    "max": 50
+   },
+   "suits": "You have the basics and an interview soon. Sharpen weak types and learn your companies' industries.",
+   "weeks": [
+    {
+     "week": 1,
+     "records": [
+      {
+       "choose": "weakest-types"
+      },
+      "b2-product-design",
+      "b3-product-improvement",
+      "b6-metrics",
+      "b8-rca"
+     ],
+     "practice": "Three prompts a day, scored",
+     "to": 1,
+     "pages": [
+      {
+       "id": "b2-product-design",
+       "url": "/pm-prep/learn/b2-product-design",
+       "title": "Designing a new product"
+      },
+      {
+       "id": "b3-product-improvement",
+       "url": "/pm-prep/learn/b3-product-improvement",
+       "title": "Improving an existing product"
+      },
+      {
+       "id": "b6-metrics",
+       "url": "/pm-prep/learn/b6-metrics",
+       "title": "Product metrics and success metrics"
+      },
+      {
+       "id": "b8-rca",
+       "url": "/pm-prep/learn/b8-rca",
+       "title": "Root cause analysis"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "records": [
+      {
+       "choose": "target-industries",
+       "example": "i01-payments-upi"
+      },
+      "b15-behavioural"
+     ],
+     "practice": "A full mock every other day",
+     "to": 2,
+     "pages": [
+      {
+       "id": "i01-payments-upi",
+       "url": "/pm-prep/industries/i01-payments-upi",
+       "title": "Payments and UPI"
+      },
+      {
+       "id": "b15-behavioural",
+       "url": "/pm-prep/learn/b15-behavioural",
+       "title": "Behavioural and leadership rounds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "six-weeks",
+   "title": "Six weeks",
+   "score": {
+    "min": 25,
+    "max": 37
+   },
+   "suits": "You can structure some answers but not all. Work through every question type once, with practice.",
+   "weeks": [
+    {
+     "week": 1,
+     "records": [
+      "a1-pm-role-and-interviews",
+      "b1-product-sense",
+      "b2-product-design"
+     ],
+     "practice": "Two prompts a day",
+     "to": 1,
+     "pages": [
+      {
+       "id": "a1-pm-role-and-interviews",
+       "url": "/pm-prep/learn/a1-pm-role-and-interviews",
+       "title": "The PM role and how PM interviews work"
+      },
+      {
+       "id": "b1-product-sense",
+       "url": "/pm-prep/learn/b1-product-sense",
+       "title": "Product sense and app critique"
+      },
+      {
+       "id": "b2-product-design",
+       "url": "/pm-prep/learn/b2-product-design",
+       "title": "Designing a new product"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "records": [
+      "b3-product-improvement",
+      "b4-prioritisation",
+      "b5-execution-toolkit"
+     ],
+     "practice": "Two prompts a day",
+     "to": 2,
+     "pages": [
+      {
+       "id": "b3-product-improvement",
+       "url": "/pm-prep/learn/b3-product-improvement",
+       "title": "Improving an existing product"
+      },
+      {
+       "id": "b4-prioritisation",
+       "url": "/pm-prep/learn/b4-prioritisation",
+       "title": "Prioritisation"
+      },
+      {
+       "id": "b5-execution-toolkit",
+       "url": "/pm-prep/learn/b5-execution-toolkit",
+       "title": "Execution toolkit"
+      }
+     ]
+    },
+    {
+     "week": 3,
+     "records": [
+      "b6-metrics",
+      "b7-experimentation",
+      "b8-rca"
+     ],
+     "practice": "Two prompts a day, one mock",
+     "to": 3,
+     "pages": [
+      {
+       "id": "b6-metrics",
+       "url": "/pm-prep/learn/b6-metrics",
+       "title": "Product metrics and success metrics"
+      },
+      {
+       "id": "b7-experimentation",
+       "url": "/pm-prep/learn/b7-experimentation",
+       "title": "Experimentation and A/B testing"
+      },
+      {
+       "id": "b8-rca",
+       "url": "/pm-prep/learn/b8-rca",
+       "title": "Root cause analysis"
+      }
+     ]
+    },
+    {
+     "week": 4,
+     "records": [
+      "b9-strategy",
+      "b10-gtm",
+      "b11-pricing",
+      "b12-estimation"
+     ],
+     "practice": "Two prompts a day, one mock",
+     "to": 4,
+     "pages": [
+      {
+       "id": "b9-strategy",
+       "url": "/pm-prep/learn/b9-strategy",
+       "title": "Product strategy questions"
+      },
+      {
+       "id": "b10-gtm",
+       "url": "/pm-prep/learn/b10-gtm",
+       "title": "Go-to-market and launch"
+      },
+      {
+       "id": "b11-pricing",
+       "url": "/pm-prep/learn/b11-pricing",
+       "title": "Pricing and monetisation"
+      },
+      {
+       "id": "b12-estimation",
+       "url": "/pm-prep/learn/b12-estimation",
+       "title": "Estimation and guesstimates"
+      }
+     ]
+    },
+    {
+     "week": 5,
+     "records": [
+      "b13-tech",
+      "b14-ai",
+      "b15-behavioural"
+     ],
+     "practice": "Your stories, told aloud and timed",
+     "to": 5,
+     "pages": [
+      {
+       "id": "b13-tech",
+       "url": "/pm-prep/learn/b13-tech",
+       "title": "Technical fluency and system design for PMs"
+      },
+      {
+       "id": "b14-ai",
+       "url": "/pm-prep/learn/b14-ai",
+       "title": "AI product management"
+      },
+      {
+       "id": "b15-behavioural",
+       "url": "/pm-prep/learn/b15-behavioural",
+       "title": "Behavioural and leadership rounds"
+      }
+     ]
+    },
+    {
+     "week": 6,
+     "records": [
+      {
+       "choose": "target-industries"
+      }
+     ],
+     "practice": "A mock every day, scored",
+     "to": 6,
+     "pages": []
+    }
+   ]
+  },
+  {
+   "id": "twelve-weeks",
+   "title": "Twelve weeks",
+   "score": {
+    "min": 10,
+    "max": 24
+   },
+   "suits": "You are new to product. Build foundations first, then question types, then mocks.",
+   "weeks": [
+    {
+     "week": 1,
+     "records": [
+      "a1-pm-role-and-interviews",
+      "r7-interview-answer-structures"
+     ],
+     "practice": "One prompt a day, out loud",
+     "to": 1,
+     "pages": [
+      {
+       "id": "a1-pm-role-and-interviews",
+       "url": "/pm-prep/learn/a1-pm-role-and-interviews",
+       "title": "The PM role and how PM interviews work"
+      },
+      {
+       "id": "r7-interview-answer-structures",
+       "url": "/pm-prep/learn/r7-interview-answer-structures",
+       "title": "Interview answer structures"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "records": [
+      "a2-toolkit",
+      "r7-interview-answer-structures"
+     ],
+     "practice": "One prompt a day, out loud",
+     "to": 2,
+     "pages": [
+      {
+       "id": "a2-toolkit",
+       "url": "/pm-prep/learn/a2-toolkit",
+       "title": "The thinking and communication toolkit"
+      },
+      {
+       "id": "r7-interview-answer-structures",
+       "url": "/pm-prep/learn/r7-interview-answer-structures",
+       "title": "Interview answer structures"
+      }
+     ]
+    },
+    {
+     "week": 3,
+     "records": [
+      "b1-product-sense",
+      "b2-product-design",
+      "b3-product-improvement"
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 3,
+     "pages": [
+      {
+       "id": "b1-product-sense",
+       "url": "/pm-prep/learn/b1-product-sense",
+       "title": "Product sense and app critique"
+      },
+      {
+       "id": "b2-product-design",
+       "url": "/pm-prep/learn/b2-product-design",
+       "title": "Designing a new product"
+      },
+      {
+       "id": "b3-product-improvement",
+       "url": "/pm-prep/learn/b3-product-improvement",
+       "title": "Improving an existing product"
+      }
+     ]
+    },
+    {
+     "week": 4,
+     "records": [
+      "b4-prioritisation",
+      "b5-execution-toolkit"
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 4,
+     "pages": [
+      {
+       "id": "b4-prioritisation",
+       "url": "/pm-prep/learn/b4-prioritisation",
+       "title": "Prioritisation"
+      },
+      {
+       "id": "b5-execution-toolkit",
+       "url": "/pm-prep/learn/b5-execution-toolkit",
+       "title": "Execution toolkit"
+      }
+     ]
+    },
+    {
+     "week": 5,
+     "records": [
+      "b6-metrics",
+      "b7-experimentation",
+      "b8-rca"
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 5,
+     "pages": [
+      {
+       "id": "b6-metrics",
+       "url": "/pm-prep/learn/b6-metrics",
+       "title": "Product metrics and success metrics"
+      },
+      {
+       "id": "b7-experimentation",
+       "url": "/pm-prep/learn/b7-experimentation",
+       "title": "Experimentation and A/B testing"
+      },
+      {
+       "id": "b8-rca",
+       "url": "/pm-prep/learn/b8-rca",
+       "title": "Root cause analysis"
+      }
+     ]
+    },
+    {
+     "week": 6,
+     "records": [
+      "b9-strategy",
+      "b10-gtm"
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 6,
+     "pages": [
+      {
+       "id": "b9-strategy",
+       "url": "/pm-prep/learn/b9-strategy",
+       "title": "Product strategy questions"
+      },
+      {
+       "id": "b10-gtm",
+       "url": "/pm-prep/learn/b10-gtm",
+       "title": "Go-to-market and launch"
+      }
+     ]
+    },
+    {
+     "week": 7,
+     "records": [
+      "b11-pricing",
+      "b12-estimation"
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 7,
+     "pages": [
+      {
+       "id": "b11-pricing",
+       "url": "/pm-prep/learn/b11-pricing",
+       "title": "Pricing and monetisation"
+      },
+      {
+       "id": "b12-estimation",
+       "url": "/pm-prep/learn/b12-estimation",
+       "title": "Estimation and guesstimates"
+      }
+     ]
+    },
+    {
+     "week": 8,
+     "records": [
+      "b13-tech",
+      "b14-ai",
+      "b15-behavioural"
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 8,
+     "pages": [
+      {
+       "id": "b13-tech",
+       "url": "/pm-prep/learn/b13-tech",
+       "title": "Technical fluency and system design for PMs"
+      },
+      {
+       "id": "b14-ai",
+       "url": "/pm-prep/learn/b14-ai",
+       "title": "AI product management"
+      },
+      {
+       "id": "b15-behavioural",
+       "url": "/pm-prep/learn/b15-behavioural",
+       "title": "Behavioural and leadership rounds"
+      }
+     ]
+    },
+    {
+     "week": 9,
+     "records": [
+      "t1-lab-integrations",
+      "t2-lab-llm-rag",
+      "t3-lab-evals",
+      {
+       "choose": "any-industries"
+      }
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 9,
+     "pages": [
+      {
+       "id": "t1-lab-integrations",
+       "url": "/pm-prep/learn/t1-lab-integrations",
+       "title": "Tech lab 1: APIs, webhooks and integration platforms"
+      },
+      {
+       "id": "t2-lab-llm-rag",
+       "url": "/pm-prep/learn/t2-lab-llm-rag",
+       "title": "Tech lab 2: LLMs, tokens, embeddings and RAG"
+      },
+      {
+       "id": "t3-lab-evals",
+       "url": "/pm-prep/learn/t3-lab-evals",
+       "title": "Tech lab 3: AI evals"
+      }
+     ]
+    },
+    {
+     "week": 10,
+     "records": [
+      "t4-lab-agents",
+      "t5-lab-models",
+      "t6-lab-data-ml",
+      {
+       "choose": "any-industries"
+      }
+     ],
+     "practice": "Two prompts a day, one mock a week",
+     "to": 10,
+     "pages": [
+      {
+       "id": "t4-lab-agents",
+       "url": "/pm-prep/learn/t4-lab-agents",
+       "title": "Tech lab 4: Agents, tool use and MCP"
+      },
+      {
+       "id": "t5-lab-models",
+       "url": "/pm-prep/learn/t5-lab-models",
+       "title": "Tech lab 5: Building and adapting models"
+      },
+      {
+       "id": "t6-lab-data-ml",
+       "url": "/pm-prep/learn/t6-lab-data-ml",
+       "title": "Tech lab 6: Data, recommenders, fraud, queues and privacy"
+      }
+     ]
+    },
+    {
+     "week": 11,
+     "records": [],
+     "practice": "A mock every day, scored",
+     "to": 11,
+     "pages": []
+    },
+    {
+     "week": 12,
+     "records": [],
+     "practice": "A mock every day, scored",
+     "to": 12,
+     "pages": []
+    }
+   ]
+  }
+ ]
+}
