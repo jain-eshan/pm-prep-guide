@@ -21,7 +21,7 @@ Part of the [Wealth, insurance and crypto](#i18-wealth-insurance-crypto) brief.
 
 ## Voices and operators {ref}
 
-Eight views from people who run brokers, wealth apps, insurers, insurance marketplaces and crypto exchanges, in India and the US. Everything below was read as a web page on 16 Nov 2026, so wording is paraphrase.
+Eight views from people who run brokers, wealth apps, insurers, insurance marketplaces and crypto exchanges, in India and the US. Everything below is in my own words.
 
 1. **Nithin Kamath, co-founder and CEO of Zerodha. Annual letter, 26 Aug 2026 (read via Outlook Business report), and a Substack post, 20 Jul 2026.** The letter's hard numbers: the margin trading funding (MTF) book is about Rs 9,000 crore, with about Rs 6,000 crore borrowed by clients, roughly 25 percent of Zerodha's net worth and about 10 percent of revenue. He called it a growing worry and said MTF is not suitable for most customers. He added that brokers may lend up to five times net worth, which can spread a shock if leveraged positions unwind. New customer additions slowed after the market peak of Sep 2024, and regulatory changes cut revenue, but assets under management kept growing. In July he said Zerodha has grown five or six times since about 2018-19 with roughly 1,000 people, no outside capital, no ads and no sales targets. Roughly, in their words: "The problem with leverage is that it gives you a boost when things are good." Use for any "how would you grow or defend Zerodha" answer: the founder himself names leverage as the risk, so a guardrail metric on MTF exposure is on-brand. Affects: PhonePe (Share.Market), Paytm (Paytm Money), Navi (MF).[^1][^2]
 

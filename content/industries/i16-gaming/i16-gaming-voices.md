@@ -21,7 +21,7 @@ Part of the [Gaming](#i16-gaming) brief.
 
 ## Voices and operators {ref}
 
-Eight views from people who run games and gaming platforms, in India and abroad, with what each said, where and when. Interviews and earnings letters were read in full on 14 Nov 2026 through web fetches; wording is paraphrase.
+Eight views from people who run games and gaming platforms, in India and abroad, with what each said, where and when. These come from interviews and earnings letters, in my own words.
 
 1. **Harsh Jain, co-founder and CEO of Dream Sports (Dream11). Storyboard18 interview, 25 Aug 2025, with Business Standard and Inc42 write-ups on 26 Aug 2025.** Four days after Parliament passed the Act he said he would not challenge it in court, that he had wanted regulation, not a prohibition, and that Tamil Nadu's mix of KYC, player limits and time limits could have been the national model. He admits the industry failed to self-regulate or unite behind one body. About 95 percent of revenue was gone, yet no layoffs: marketing and partnership spend gets cut and about 500 engineers move to AI and sports products, with FanCode, DreamSetGo, DreamCricket and DreamMoney as the focus. His "Dream11 3.0" is a free-to-play app funded by ads and sponsors. Roughly, in their words: Talent is our most important asset. Affects: Dream11/Sporta, Games24x7, Swiggy (as a later advertiser, assumption).[^1][^2][^3]
 

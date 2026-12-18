@@ -58,4 +58,4 @@ Claude did most of the research, the drafting and the code. I decided what went 
 
 ## About the figures
 
-I used AI to research and write this, from public sources, as of the date on each page. I don't update it often, so some figures will be out of date, and a few may be wrong. The sources are in the footnotes and on [Credits](#credits). If you spot a mistake, [tell me](/#contact) and I'll fix it.
+I used AI to research and write this, from public sources, in late 2026. I don't update it often, so some figures will be out of date, and a few may be wrong. The sources are in the footnotes and on [Credits](#credits). If you spot a mistake, [tell me](/#contact) and I'll fix it.

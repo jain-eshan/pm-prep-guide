@@ -16,7 +16,7 @@ Download the zips from eshanjain.com/pm-prep/coach and follow the steps there.
 
 ## Status
 
-It was researched and written with AI from public sources, as of the date on each page, so some figures may be out of date. Found something wrong? Open an issue with the page link and the correction.
+It was researched and written with AI from public sources, in late 2026, so some figures may be out of date. Found something wrong? Open an issue with the page link and the correction.
 
 ## Credits and licence
 
