@@ -35,8 +35,8 @@
    "terms": [
     "upi"
    ],
-   "words": 1637,
-   "bytes": 13175,
+   "words": 1647,
+   "bytes": 13214,
    "headings": [
     {
      "level": 2,
@@ -34351,15 +34351,15 @@
    "url": "/pm-prep/coach",
    "file": "pages/coach.html",
    "title": "Your AI coach",
-   "description": "Install the study buddy and the case interviewer in Claude, set up a Project or a folder with the core pack, and keep your progress in your own files.",
+   "description": "Practise PM interviews out loud with Claude. See what a session looks like, what to type first, and how to set it up in a few minutes.",
    "section": "coach",
    "page_type": "coach",
    "parent": "",
    "order": 0,
    "status": "researched-unchecked",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "level": "reference",
-   "minutes": 15,
+   "minutes": 8,
    "group": "",
    "question_type": "",
    "industry": "",
@@ -34380,67 +34380,79 @@
    "terms": [
     "agent"
    ],
-   "words": 1463,
-   "bytes": 11031,
+   "words": 1711,
+   "bytes": 12901,
    "headings": [
     {
      "level": 2,
-     "id": "what-you-get",
-     "text": "What you get",
+     "id": "what-a-session-looks-like",
+     "text": "What a session looks like",
      "tier": ""
     },
     {
      "level": 2,
-     "id": "pick-where-you-will-work",
-     "text": "Pick where you will work",
+     "id": "what-to-type-first",
+     "text": "What to type first",
      "tier": ""
     },
     {
      "level": 2,
-     "id": "option-a-the-claude-app",
-     "text": "Option A: the Claude app",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "1-turn-on-code-execution",
-     "text": "1. Turn on code execution",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "2-upload-the-two-skills",
-     "text": "2. Upload the two skills",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "3-create-a-project",
-     "text": "3. Create a Project",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "4-start",
-     "text": "4. Start",
-     "tier": ""
-    },
-    {
-     "level": 3,
-     "id": "how-your-progress-is-saved",
-     "text": "How your progress is saved",
+     "id": "try-it-in-a-few-minutes",
+     "text": "Try it in a few minutes",
      "tier": ""
     },
     {
      "level": 2,
-     "id": "option-b-claude-code",
-     "text": "Option B: Claude Code",
+     "id": "the-full-setup",
+     "text": "The full setup",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "1-put-the-guide-in-a-folder",
+     "text": "1. Put the guide in a folder",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "2-add-the-two-skills",
+     "text": "2. Add the two skills",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "3-make-a-project-from-the-folder",
+     "text": "3. Make a Project from the folder",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "4-type-start",
+     "text": "4. Type start",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "your-progress-saves-itself",
+     "text": "Your progress saves itself",
      "tier": ""
     },
     {
      "level": 2,
-     "id": "what-to-type",
-     "text": "What to type",
+     "id": "if-you-don-t-have-the-desktop-app-or-a-paid-plan",
+     "text": "If you don't have the desktop app or a paid plan",
+     "tier": ""
+    },
+    {
+     "level": 2,
+     "id": "if-you-use-claude-code",
+     "text": "If you use Claude Code",
+     "tier": ""
+    },
+    {
+     "level": 2,
+     "id": "everything-you-can-type",
+     "text": "Everything you can type",
      "tier": ""
     },
     {
@@ -34457,19 +34469,21 @@
     }
    ],
    "anchors": [
-    "1-turn-on-code-execution",
-    "2-upload-the-two-skills",
-    "3-create-a-project",
-    "4-start",
+    "1-put-the-guide-in-a-folder",
+    "2-add-the-two-skills",
+    "3-make-a-project-from-the-folder",
+    "4-type-start",
+    "everything-you-can-type",
     "good-to-know",
-    "how-your-progress-is-saved",
-    "option-a-the-claude-app",
-    "option-b-claude-code",
-    "pick-where-you-will-work",
+    "if-you-don-t-have-the-desktop-app-or-a-paid-plan",
+    "if-you-use-claude-code",
+    "the-full-setup",
     "the-templates",
     "top",
-    "what-to-type",
-    "what-you-get"
+    "try-it-in-a-few-minutes",
+    "what-a-session-looks-like",
+    "what-to-type-first",
+    "your-progress-saves-itself"
    ]
   },
   {

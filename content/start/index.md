@@ -35,7 +35,7 @@ The guide has a page for each type of PM interview question, a brief on each ind
 
 Claude also gets things wrong. I caught examples that didn't hold up, and we redid them. Treat what it says as something to argue with.
 
-You can set up the same thing in about 15 minutes. The [AI coach](/pm-prep/coach) page has the study buddy and the case interviewer to download, with blank versions of the files. If you don't use Claude, everything here still works with a friend and the [mock partner guide](#mock-partner).
+You can set up the same thing in about 15 minutes, and after that Claude saves your progress by itself. The [AI coach](/pm-prep/coach) page shows you what a session looks like, what to type first and how to set it up. If you don't use Claude, everything here still works with a friend and the [mock partner guide](#mock-partner).
 
 ## How a week with the guide works
 

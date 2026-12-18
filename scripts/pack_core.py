@@ -23,13 +23,15 @@ What is inside:
 - `look-up/`: the reference shelf: question map, frameworks, formulas, glossary, interviewer rubrics.
 - `project-instructions.md`: paste it into your Claude Project's instructions, or save it as CLAUDE.md in your prep folder.
 
-Set up a Claude Project:
-1. Install the two skills, pm-prep-buddy and pm-case-interviewer (see eshanjain.com/pm-prep/coach).
-2. Create a Project. Paste the part of project-instructions.md below its line into the Project's instructions.
-3. Add the files in learn/ and look-up/ to the Project's files. Claude's help page lists TXT among the accepted types and does not name Markdown. If a file is refused, change its ending from .md to .txt and upload it again; the content is the same.
-4. Start a chat in the Project and type: start. The first chat ends with an EXPORT block holding your four starting files (profile, plan, progress and session log, made from the templates in the buddy skill). Add each one to the Project as a new file, with the same .md or .txt ending as the rest. After each later session, replace the files the EXPORT block gives you.
+Set it up in the Claude desktop app (paid plans):
+1. Keep this folder (pm-prep-core-pack) somewhere permanent. Claude reads the guide from it and saves your progress in it.
+2. Add the two skills, pm-prep-buddy and pm-case-interviewer (steps at eshanjain.com/pm-prep/coach).
+3. In Projects, click the plus button, choose "Use an existing folder" and pick this folder. Paste the part of project-instructions.md below its line into the Project's instructions.
+4. Open a chat in the Project and type: start. Claude saves your progress in this folder by itself.
 
-Set up a folder (Claude Code or Cowork): the folder this pack unzips to (pm-prep-core-pack) is your prep folder. Rename project-instructions.md inside it to CLAUDE.md, open Claude in that folder, and type: start
+With Claude Code: rename project-instructions.md to CLAUDE.md, open Claude Code in this folder, and type: start
+
+On the Free plan or in the browser: see eshanjain.com/pm-prep/coach.
 
 Casebooks and handbooks are cited by name and page, not included in this pack. Ask for a copy through the contact section on eshanjain.com.
 """
