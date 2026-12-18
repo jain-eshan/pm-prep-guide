@@ -34359,7 +34359,7 @@
    "status": "researched-unchecked",
    "as_of": "2026-12-18",
    "level": "reference",
-   "minutes": 8,
+   "minutes": 10,
    "group": "",
    "question_type": "",
    "industry": "",
@@ -34380,13 +34380,43 @@
    "terms": [
     "agent"
    ],
-   "words": 1711,
-   "bytes": 12901,
+   "words": 2283,
+   "bytes": 16552,
    "headings": [
     {
      "level": 2,
      "id": "what-a-session-looks-like",
      "text": "What a session looks like",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "1-pick-the-case-by-typing",
+     "text": "1. Pick the case, by typing",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "2-claude-gets-it-ready",
+     "text": "2. Claude gets it ready",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "3-switch-to-voice-and-do-the-case",
+     "text": "3. Switch to voice and do the case",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "4-get-your-score-then-save-it",
+     "text": "4. Get your score, then save it",
+     "tier": ""
+    },
+    {
+     "level": 3,
+     "id": "a-few-things-that-help-in-voice",
+     "text": "A few things that help in voice",
      "tier": ""
     },
     {
@@ -34469,10 +34499,15 @@
     }
    ],
    "anchors": [
+    "1-pick-the-case-by-typing",
     "1-put-the-guide-in-a-folder",
     "2-add-the-two-skills",
+    "2-claude-gets-it-ready",
     "3-make-a-project-from-the-folder",
+    "3-switch-to-voice-and-do-the-case",
+    "4-get-your-score-then-save-it",
     "4-type-start",
+    "a-few-things-that-help-in-voice",
     "everything-you-can-type",
     "good-to-know",
     "if-you-don-t-have-the-desktop-app-or-a-paid-plan",

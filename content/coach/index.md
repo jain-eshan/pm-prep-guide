@@ -3,7 +3,7 @@ id: coach
 title: Your AI coach
 section: coach
 order: 0
-minutes: 8
+minutes: 10
 level: reference
 status: researched-unchecked
 as_of: 2026-12-18
@@ -18,28 +18,73 @@ You can read about PM interviews for weeks and still freeze in the first one. Wh
 
 ## What a session looks like
 
-You type a few words and the interview starts. Here's an example, so you know what to expect:
+A mock has four parts: you pick a case, Claude gets it ready, you talk it through in voice mode, and then you get your score. Here's a shortened example, using the [Cars24 case](#cars24-phone-scan-inspection) from this guide.
 
-> **You:** quick rep metrics
->
-> **Claude:** You're the PM for the reorder button on Swiggy Instamart. How would you know if it's working?
->
-> **You:** Can I first check what the button is for? Is it to save people time, or to get more orders?
->
-> **Claude:** More repeat orders from people who already buy from us.
->
-> **You:** Then I'd look at repeat orders per customer in a month, and whether people who use the button come back sooner.
->
-> **Claude:** Say repeat orders go up, and so do cancellations. What would you do?
+### 1. Pick the case, by typing
 
-That one takes about ten minutes. Claude only tells you something if you ask for it, and it doesn't give hints while the case is on. In the Claude app you can do the whole thing in voice mode, which is how I'd do it.
+Claude asks two things before it starts: where the question should come from, and what type and length you want.
+
+> **You:** case
+>
+> **Claude:** Two quick things. Source: the question bank, a question reported at a company, a casebook you have, or your own? Type and length: design, metrics, strategy or estimation, as a 10-minute quick rep, a 25 to 30 minute case or a 45-minute one?
+>
+> **You:** Question bank. Strategy, 30 minutes. Pick one for me.
+
+If you already know what you want, say it all at once, like `quick rep metrics from the question bank`, and it skips the questions.
+
+### 2. Claude gets it ready
+
+It reads your past mocks, picks a case and sets up the facts it will hold back. Then it tells you where you stand.
+
+> **Claude:** You've done six mocks so far, averaging 6 out of 10. This one is a strategy case, about 30 minutes. You can switch to voice mode in the Claude app if you want to practise speaking. Say "ready" when you are.
+
+### 3. Switch to voice and do the case
+
+Most of my mocks were in voice mode, because that's the closest it gets to a real interview. You can't edit an answer once you've said it. Open the same chat in the Claude app, turn on voice and say you're ready.
+
+> **You:** I'm ready, let's start.
+>
+> **Claude:** Cars24 can now run its inspection from a phone scan plus AI, instead of an inspector on site. Should it?
+>
+> **You:** Give me a minute to think. Okay. What are we trying to do here: cut the cost of inspections, or buy more cars?
+>
+> **Claude:** Buy more cars a month, at a better margin.
+>
+> **You:** How many inspections do we do, and what does one cost?
+>
+> **Claude:** About one lakh a month, around ₹800 each.
+>
+> **You:** So that's ₹8 crore a month. If the scan replaces half the visits, we save about ₹4 crore. How accurate is it?
+>
+> **Claude:** We have no data on that yet. How would you find out?
+>
+> **You:** I'd run the scan on cars an inspector is also checking, and compare the two.
+>
+> **Claude:** Okay. Take a seller hiding a flood-damaged car. What does the scan miss?
+
+It goes on like this until time is up. Claude answers only what you ask, pushes once on a point and moves on, and gives no hints. At the end it asks you to sum up in 30 seconds.
+
+### 4. Get your score, then save it
+
+> **Claude:** 6.5 out of 10. You asked for the goal before anything else, and you did the sums out loud. Keep both. Your weakest part was the decision: you went for the scan without naming any other option. Next time, say three options before you pick one.
+
+The written version in the chat has more: a score for each of five skills, what you missed, and how a strong candidate would have answered the same case from start to finish. Read that last part properly. It also tells you when to try this type of case again.
+
+Voice mode can't save files. So when you're done, go back to typing in the same chat and say `save this mock`. Your score and mistakes then go into your progress, and the next case is picked around them.
+
+### A few things that help in voice
+
+- Ask for a minute when you need one. Claude waits, like an interviewer would.
+- It sometimes hears a word wrong. If its question sounds odd, repeat what you said.
+- If it starts helping you too much, tell it to stay in the interview and save the feedback for the end.
+- Say `move on` if it stays on one point too long, and `feedback` if you want to stop early.
 
 ## What to type first
 
 | Where you are | Type this | What happens |
 |---|---|---|
 | You don't know where to begin | `start` | It asks about your dates and weak spots, runs a short self-test and plans your weeks |
-| You have ten minutes | `quick rep metrics` | One short case. Swap in `design`, `rca` or `strategy` |
+| You have ten minutes | `quick rep metrics` | One short case, after a quick question or two. Swap in `design`, `rca` or `strategy` |
 | You want the real thing | `case` | A 25 to 30 minute mock, scored at the end |
 | Your interview is in two days | `company sprint Razorpay` | A 48-hour plan for that company |
 | You're worried about your resume | `mock resume` | 25 minutes of questions on your own resume |
@@ -51,7 +96,8 @@ You don't need the full setup to see if you like it. Start with only the intervi
 
 1. Download [pm-case-interviewer.zip](/pm-prep/downloads/skills/pm-case-interviewer.zip). Don't unzip it.
 2. Add it to Claude. The clicks are in [step 2 below](#coach~2-add-the-two-skills).
-3. Open a new chat and type `quick rep design`.
+3. Open a new chat and type `quick rep design`. When it asks where the question should come from, say "question bank".
+4. When it says the case is ready, switch to voice mode and say "ready".
 
 If it helps, come back and set up the study buddy too. That's the one that remembers where you left off.
 
@@ -96,7 +142,7 @@ Open a chat in the Project and type `start`. If Claude asks to make changes in t
 
 You don't have to copy or save anything. After each stage of a session, Claude updates its own files in the folder: your plan, what you've covered, the mistakes that keep coming up and a short log. The next chat reads those files first, so it picks up where you stopped, even weeks later.
 
-Claude can only reach the folder while the desktop app is open on your computer. You can still do a mock on your phone. Next time you're at your laptop, tell Claude about it and ask it to save the result.
+Claude can only reach the folder while the desktop app is open on your computer. You can still do a mock on your phone, or in voice mode. Next time you're at your laptop, open that chat and type `save this mock`.
 
 ## If you don't have the desktop app or a paid plan
 
@@ -123,6 +169,7 @@ If you only remember one of these, remember `start`.
 | `card 1` | Practise story card 1 from your resume |
 | `company sprint Razorpay` | The 48-hour routine before an interview |
 | `case`, `quick rep metrics`, `mock like Uber` | A mock with the case interviewer |
+| `save this mock` | Saves the score and mistakes, after a voice mock |
 | `mock resume` | A 25-minute interview on your own resume |
 | `where am I` | Your progress and what to do next |
 | `shorter` | Shorter replies when you are short on time |
