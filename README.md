@@ -16,7 +16,7 @@ Download the zips from eshanjain.com/pm-prep/coach and follow the steps there.
 
 ## Status
 
-Every page shows whether its facts are researched and unchecked, spot-checked or checked. Found something wrong? Open an issue with the page link and the correction.
+Numbers carry footnotes and dates. The research was done with AI and most numbers have not been checked by a person. Found something wrong? Open an issue with the page link and the correction.
 
 ## Credits and licence
 

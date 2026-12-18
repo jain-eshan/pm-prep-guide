@@ -7,7 +7,7 @@ minutes: 3
 level: reference
 status: researched-unchecked
 as_of: 2026-12-17
-summary: What each status and badge on a page means, and what to do before you quote a number from it in an interview.
+summary: What each label and date on a page means, and what to do before you quote a number from it in an interview.
 prereqs: []
 tags: [labels, status, sources, trust]
 group: shelf
@@ -18,7 +18,7 @@ related: [credits, how-it-was-built, i01-payments-upi]
 
 # How to read the labels
 
-Every page carries a status, some sentences carry a badge, and every page with numbers carries a date. Together they tell you how far to trust a line before you say it to an interviewer. Three minutes.
+The research behind this guide was done with AI, from public sources. Numbers have footnotes, but most have not been checked by a person. So before you quote one to an interviewer, open its footnote and check that the source says the same thing. Labels mark the lines that need more care. Two minutes.
 
 ## What a label looks like on a page
 
@@ -28,15 +28,7 @@ A row from the [Payments and UPI companies page](#i01-payments-upi-companies), a
 
 The user count has no source yet, so leave it out of your answer. The leadership move has a date and a footnote: open the footnote, check it says what the line says, and quote it with "in June 2026".
 
-## Page status
-
-| Label | What it means | Before you quote a number |
-|---|---|---|
-| **Researched, unchecked** | Written from sources or from the guide's own method. Sourced numbers are footnoted, but no person has checked them against their sources yet. Most pages start here. | Open the footnote and check the source says what the sentence says. Note the date. |
-| **Spot-checked** | A person checked a sample of the numbers on the page. | Check the one number you plan to use anyway. |
-| **Checked** | A person checked every number on the page against its source. | Quote it, with its date. |
-
-## On a case's worked answer
+## On a worked answer or a case
 
 | Label | What it means | What to do |
 |---|---|---|

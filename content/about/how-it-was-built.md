@@ -32,7 +32,7 @@ Frameworks, formulas and terms live once, as cards in Look up, and modules link 
 
 ### A source on every claim
 
-Every non-obvious claim carries a source. Web pages, podcast moments and articles become numbered footnotes with links. Casebook and handbook pages are cited as plain text with the page number. Anything the guide could not confirm gets an Unconfirmed badge ([how to read the labels](#reading-the-labels)), and anything that is the guide's own reasoning gets a Guide's synthesis badge. Each module also carries a status (researched and unchecked, spot-checked, or checked), and nothing is marked checked until a person has checked its numbers. The full list of sources is on [Credits](#credits).
+Every non-obvious claim carries a source. Web pages, podcast moments and articles become numbered footnotes with links. Casebook and handbook pages are cited as plain text with the page number. Anything the guide could not confirm gets an Unconfirmed badge ([how to read the labels](#reading-the-labels)), and anything that is the guide's own reasoning gets a Guide's synthesis badge. The research was done with AI, and most numbers have not been checked by a person, so open the footnote before you quote one. The full list of sources is on [Credits](#credits).
 
 ### How the industry playbooks were researched
 

@@ -85,7 +85,7 @@ A sketch for a food delivery home screen (illustrative, not how Swiggy or Zomato
 
 ## Worked answer
 
-The question from the top of the page, as a PM at an Indian payment gateway. The numbers are illustrative.
+The question from the top of the page, as a PM at an Indian payment gateway. The numbers are illustrative. Written with AI and not yet reviewed.
 
 **Clarify.** "Which merchant, what changed, and how do we know it is fraud? Is it stolen cards, accounts taken over, or customers disputing real orders? Who pays when we miss one?" Assume the answers: a D2C electronics store with about 40,000 card orders a month at Rs 2,000 each. Disputed orders rose from about 3 in 1,000 to 12 in 1,000 over two months. Most are stolen cards on new accounts. The merchant loses the order value plus a dispute fee, and disputes arrive three to six weeks after the order.
 

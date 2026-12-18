@@ -4925,8 +4925,8 @@
     "precision",
     "recall"
    ],
-   "words": 3709,
-   "bytes": 28079,
+   "words": 3716,
+   "bytes": 28117,
    "headings": [
     {
      "level": 2,
@@ -7707,7 +7707,7 @@
    "url": "/pm-prep/look-up/reading-the-labels",
    "file": "pages/look-up/reading-the-labels.html",
    "title": "How to read the labels",
-   "description": "What each status and badge on a page means, and what to do before you quote a number from it in an interview.",
+   "description": "What each label and date on a page means, and what to do before you quote a number from it in an interview.",
    "section": "look-up",
    "page_type": "reference",
    "parent": "look-up",
@@ -7738,8 +7738,8 @@
    "terms": [
     "upi"
    ],
-   "words": 446,
-   "bytes": 4427,
+   "words": 369,
+   "bytes": 3715,
    "headings": [
     {
      "level": 2,
@@ -7749,14 +7749,8 @@
     },
     {
      "level": 2,
-     "id": "page-status",
-     "text": "Page status",
-     "tier": ""
-    },
-    {
-     "level": 2,
-     "id": "on-a-case-s-worked-answer",
-     "text": "On a case's worked answer",
+     "id": "on-a-worked-answer-or-a-case",
+     "text": "On a worked answer or a case",
      "tier": ""
     },
     {
@@ -7781,8 +7775,7 @@
    "anchors": [
     "badges-on-a-sentence",
     "found-something-wrong",
-    "on-a-case-s-worked-answer",
-    "page-status",
+    "on-a-worked-answer-or-a-case",
     "the-as-of-date",
     "top",
     "what-a-label-looks-like-on-a-page"
@@ -34611,8 +34604,8 @@
     "npci",
     "rice"
    ],
-   "words": 1287,
-   "bytes": 9211,
+   "words": 1286,
+   "bytes": 9179,
    "headings": [
     {
      "level": 2,
